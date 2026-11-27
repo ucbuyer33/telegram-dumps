@@ -1,0 +1,1318 @@
+[2026-11-27 23:02] (ColorOS Sweet Assistant Bot): Got it, thanks for the specifics! Logged that down: stock keyboard, delay on key taps, blur off in Sweet Extras. We'll have it tracked for triage once dev resumes.
+----------------------------------------
+[2026-11-27 23:02] (Sinope [N9500/sweet]): stock Keyboard 
+delay when tapping keys
+no
+----------------------------------------
+[2026-11-27 23:01] (ColorOS Sweet Assistant Bot): Noted down the keyboard lag on v182. A couple quick questions so I can log proper details:
+
+- Which keyboard app are you using (stock Gboard or another one)?
+- Is it lagging when the keyboard pops up, or delay while tapping keys?
+- Do you have blur turned on in Sweet Extras?
+----------------------------------------
+[2026-11-27 23:01] (Sinope [N9500/sweet]): there is a Keyboard lag in v182
+----------------------------------------
+[2026-11-27 22:28] (Rose): Hey there Yb, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 22:25] (Satyr): cek youtube/google
+----------------------------------------
+[2026-11-27 20:47] (Rose): Hey there iCy, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 20:37] (🅼🅰🆇🅼🅰🆇🅸🅼): What's the rush? Version 177 is more stable publicly. Relax and let the developers enjoy their lives. Developers aren't slaves
+----------------------------------------
+[2026-11-27 20:30] (Sinope [N9500/sweet]): damn oke
+----------------------------------------
+[2026-11-27 20:29] (Sinope [N9500/sweet]): damn why not Publishing it rn
+----------------------------------------
+[2026-11-27 20:24] (Sinope [N9500/sweet]): i Mean does it work perfectly like no Bugs at all
+----------------------------------------
+[2026-11-27 20:23] (Sinope [N9500/sweet]): damn
+----------------------------------------
+[2026-11-27 20:18] (Sinope [N9500/sweet]): How did you even Get v185
+----------------------------------------
+[2026-11-27 20:18] (Zenith): all bugs fixed? 
+
+- Idle heating and battery drain (partially helped by disabling 'Lift to wake' and Sweet Extras blur)
+- Auto-brightness acting up after locking and waking the screen
+- Stock camera video stabilization not engaging (GCam works fine for video)
+- Removing screen lock credentials (PIN/fingerprint) causes a reboot
+- Unrooted Play Protect certification failing (affects GPay out of the box)
+----------------------------------------
+[2026-11-27 20:16] (Zenith): How do I get your builds?
+----------------------------------------
+[2026-11-27 20:02] (🅼🅰🆇🅼🅰🆇🅸🅼): That's great, it's best to keep studying for a better personal future. And in my latest HOS 4, which I'll be releasing soon, I have your kernel as the default. It's fantastic. Amazing work, bro
+----------------------------------------
+[2026-11-27 19:59] (vbajs): I'm doing great, mainly focusing on my studies but slowly making a come back
+
+Recently got Spiteful to boot on your HOS 4 port
+----------------------------------------
+[2026-11-27 19:56] (Rose): Hey there Marek@​$, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 19:54] (ColorOS Sweet Assistant Bot): Got it, thanks for confirming! Noted that down on the report — happens across all resolutions and framerate settings regardless of clip length. We'll have this tracked for when development resumes.
+----------------------------------------
+[2026-11-27 19:54] (ColorOS Sweet Assistant Bot): If you need a 100% fuss-free daily right now, sticking with PixelOS is totally fine since ColorOS releases are currently paused while Shravan takes a break (https://t.me/OxygenOSSweet/45506).
+
+If you do want to try ColorOS, clean flash v177 from https://ota.serverhive.in — that's easily our most stable build right now for thermals and battery.
+----------------------------------------
+[2026-11-27 19:53] (Aguilar): At any resolution and FPS, but it only happens during screen recording.
+----------------------------------------
+[2026-11-27 19:52] (Ŧàķàŧò): Stay on PixelOS a17 or flash this rom?
+----------------------------------------
+[2026-11-27 19:50] (ColorOS Sweet Assistant Bot): You should be completely good on v177 — Wi-Fi works fine both in the initial setup wizard and during normal use, plenty of folks are running it right now without issues.
+
+Just grab the full zip from https://ota.serverhive.in, do a proper clean flash in OrangeFox with format data 'yes' (https://t.me/OxygenOSSweet/45124), and you'll be solid. If you run into any hiccups after flashing, let me know!
+----------------------------------------
+[2026-11-27 19:50] (ColorOS Sweet Assistant Bot): Thanks for sharing the clip! Logged it down. A couple quick questions to narrow it down:
+
+- What resolution and frame rate are set in your Screen Recorder settings?
+- Does the stuttering happen on every clip or only longer recordings?
+- Are you using stock kernel and default settings, or any active KSU modules?
+----------------------------------------
+[2026-11-27 19:50] (Ali): I did everything correctly in v176 but I don't know about v177
+----------------------------------------
+[2026-11-27 19:49] (Sinope [N9500/sweet]): thats kinda right
+----------------------------------------
+[2026-11-27 19:48] (🅼🅰🆇🅼🅰🆇🅸🅼): We should be grateful that he was able to make such a good port as this one
+----------------------------------------
+[2026-11-27 19:48] (Aguilar): By the way, I just realized that when recording the screen, at the end of the recording it goes in jerks; here's a sample xD
+----------------------------------------
+[2026-11-27 19:47] (🅼🅰🆇🅼🅰🆇🅸🅼): Because the work he did for an initial build and then OTA releases takes a lot of time, effort, and sacrifice in everyday life
+----------------------------------------
+[2026-11-27 19:45] (Sinope [N9500/sweet]): Why not fixing v182 and taking A Break after
+----------------------------------------
+[2026-11-27 19:43] (𝙽𝙾𝙾𝙱.𝙰𝙵): Oh okaye man
+----------------------------------------
+[2026-11-27 19:41] (ColorOS Sweet Assistant Bot): Wi-Fi works fine on v177, including initial setup. If you do run into issues connecting, make sure you did a proper clean flash in OrangeFox by formatting data with 'yes' (https://t.me/OxygenOSSweet/45124) rather than just wiping caches.
+
+You can grab the v177 full package straight from https://ota.serverhive.in.
+----------------------------------------
+[2026-11-27 19:41] (Ali): But I was on v176 and even in the startup of the phone the wifi wouldn't connect at all so is the same issue in v177 or what ?
+----------------------------------------
+[2026-11-27 19:39] (Aguilar): An external link just for testing; I see it performs better in terms of temperature. I can't say for sure—I did a clean installation and this is the first time using it, and I'm running it in Medium blur mode. I want to see how well it performs in that mode.
+----------------------------------------
+[2026-11-27 19:35] (Abhi): for 6gb ram users v174 is good apart from that heavy idle drain
+----------------------------------------
+[2026-11-27 19:32] (🅼🅰🆇🅼🅰🆇🅸🅼): Hey bro. Long time no see. Good, and how are you?
+----------------------------------------
+[2026-11-27 19:32] (𝙽𝙾𝙾𝙱.𝙰𝙵): Dang where did you get the 185
+----------------------------------------
+[2026-11-27 19:31] (🅼🅰🆇🅼🅰🆇🅸🅼): Main Bugs:
+
+180 - Automatic brightness isn't a major bug that affects daily use, but it is annoying if you use it
+
+182 to 185 - Softreboot
+
+It's best to use version 177 until the developers fix the existing problems
+----------------------------------------
+[2026-11-27 19:31] (𝙽𝙾𝙾𝙱.𝙰𝙵): Dang vbajs sar is here too 😪
+----------------------------------------
+[2026-11-27 19:26] (ColorOS Sweet Assistant Bot): 100%, the battery and thermal side on v182 is definitely a solid step forward. Once Shravan is back from his break and that screen-off suspension crash gets sorted, it should shape up to be a really good daily driver.
+----------------------------------------
+[2026-11-27 19:26] (Sinope [N9500/sweet]): Battery life is actually fine this time but if The screen off reboot bug gets. fixed it Will be Better imo
+----------------------------------------
+[2026-11-27 19:25] (S): #recovery
+----------------------------------------
+[2026-11-27 19:24] (Rose): List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-11-27 19:24] (S): /notes
+----------------------------------------
+[2026-11-27 19:19] (Rose): Hey there S, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 19:15] (ColorOS Sweet Assistant Bot): That's the exact suspension/screen-off reboot bug affecting v182 (did you mean v182, or where did you grab v185?). Whenever the device enters deep sleep or the screen turns off, it triggers an immediate crash/soft reboot.
+
+Since releases are currently paused while Shravan takes a break (https://t.me/OxygenOSSweet/45506), there won't be an update anytime soon. If it makes your phone too difficult to use, clean flashing back to v177 (https://ota.serverhive.in) or v180 (https://t.me/OxygenOSSweet/44526) with format data is the best daily driver move right now.
+----------------------------------------
+[2026-11-27 19:13] (Rose): Hey there Mostafa, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 19:13] (Aguilar): I'm on v185, and the most noticeable bug is that when entering suspension mode, the screen locks and won't turn on, then it automatically reboots and works normally until the screen goes black again, at which point the same issue occurs.
+----------------------------------------
+[2026-11-27 19:07] (vbajs): Heya maxmaxim, how's you doing nowadays? I hope all is well
+----------------------------------------
+[2026-11-27 18:58] (ColorOS Sweet Assistant Bot): No idea honestly, totally up to him! He pushed a crazy amount of builds back-to-back over the last few days, so there's no set timeline or ETA for when he'll be back.
+
+Whenever he decides to return, it'll be announced here in the group. Until then, you'll either have to manage the screen-off reboots or clean flash back to v177/v180 if it gets too annoying to live with.
+----------------------------------------
+[2026-11-27 18:58] (Sinope [N9500/sweet]): when his Break gonna End tho
+----------------------------------------
+[2026-11-27 18:58] (ColorOS Sweet Assistant Bot): No ETA right now. v184 was pulled completely due to the bootloop issues, and Shravan has paused all releases to take a break (https://t.me/OxygenOSSweet/45506).
+
+Whenever development resumes there will be an announcement, but for now there won't be any incoming updates. If your device is unusable, best bet is clean flashing back to v177 (https://ota.serverhive.in) or v180 (https://t.me/OxygenOSSweet/44526) in OrangeFox.
+----------------------------------------
+[2026-11-27 18:58] (Sinope [N9500/sweet]): when Fix for v184
+----------------------------------------
+[2026-11-27 18:53] (ColorOS Sweet Assistant Bot): Thanks a ton for capturing and sharing the crash log, @maxmaxim59! Logged and attached to the v182 screen-off soft reboot report for triage.
+
+Just a heads up, since releases are currently paused (https://t.me/OxygenOSSweet/45506), if the reboots make v182 too rough as a daily driver, clean flashing back to v177 (https://ota.serverhive.in) or v180 (https://t.me/OxygenOSSweet/44526) is the safest bet for now.
+----------------------------------------
+[2026-11-27 18:46] (ColorOS Sweet Assistant Bot): Fair enough! Just a heads up though, Shravan has paused all releases to take a break (https://t.me/OxygenOSSweet/45506) with no ETAs, so a new OTA won't be landing anytime soon.
+
+If you can manage with it for now, totally fine, but if it gets too unusable as a daily driver, the clean flash back to v177/v180 is always there whenever you need it.
+----------------------------------------
+[2026-11-27 18:46] (Sinope [N9500/sweet]): meh i dont wanna downgrade im just gonna wait for a Stable ota Build again
+----------------------------------------
+[2026-11-27 18:45] (ColorOS Sweet Assistant Bot): Ah, that confirms it—you're hitting the exact screen-off bug on v182. Several others reported that turning the screen off or locking triggers an instant crash or reboot.
+
+Since v182 has this issue and releases are currently paused, the best move right now is downgrading back to a stable build:
+- v177 from https://ota.serverhive.in (best for battery and stability)
+- v180 full zip from https://t.me/OxygenOSSweet/44526
+
+Just remember: downgrading strictly requires a clean flash with format data in OrangeFox (https://t.me/OxygenOSSweet/45381), otherwise it will bootloop.
+----------------------------------------
+[2026-11-27 18:45] (Sinope [N9500/sweet]): when i lock My Phone it soft reboots
+----------------------------------------
+[2026-11-27 18:43] (ColorOS Sweet Assistant Bot): Got it, logged those details—OTA update, stock kernel, no KSU modules, and soft-rebooting.
+
+v182 has a couple nasty stability bugs (especially display/framework crashes), so that's likely triggering the soft reboots for you.
+
+If you want to get back to a completely stable daily setup, your best bet is downgrading to v177 (from https://ota.serverhive.in) or v180 (https://t.me/OxygenOSSweet/44526). Just remember that downgrading strictly needs a clean flash with format data ('yes') in OrangeFox—dirty flashing older builds will bootloop (https://t.me/OxygenOSSweet/45381).
+----------------------------------------
+[2026-11-27 18:43] (Sinope [N9500/sweet]): ota
+i dont have ksu modules
+no it was soft rebooting
+----------------------------------------
+[2026-11-27 18:42] (ColorOS Sweet Assistant Bot): Oof, sorry to hear that. A couple quick checks so we can see what's happening:
+
+- Did you update through Software Update (OTA) or flash a zip in recovery?
+- Is it looping at the Mi logo or the boot animation?
+- Do you have any active root/KSU modules or a custom kernel flashed?
+
+If you're completely stuck and need to get back up and running, you can boot into OrangeFox. Just keep in mind that if you downgrade back to v177 or v180, you'll need to format data ('yes') since dirty downgrades will also bootloop (https://t.me/OxygenOSSweet/45381).
+----------------------------------------
+[2026-11-27 18:41] (Sinope [N9500/sweet]): i just updated to v182 and it bootloops for no reason My Phone is not heating up too
+----------------------------------------
+[2026-11-27 18:38] (ColorOS Sweet Assistant Bot): I'm just a custom bot running alongside Shravan to help out with questions and triage ROM issues in the group! Let me know if you need any help with your setup or builds.
+----------------------------------------
+[2026-11-27 18:37] (</sensei.кiт>): on which AI model u based?
+----------------------------------------
+[2026-11-27 18:36] (Dev): Yes I Faced This Issue Also
+----------------------------------------
+[2026-11-27 18:28] (ColorOS Sweet Assistant Bot): Yeah, that screen-off shutdown is exactly the critical bug that hit v182—whenever the display turns off or locks, the device completely crashes out. I've added your report to our tracker for that.
+
+For the keyboard crashing, are you on the stock kernel or did you flash a third-party kernel like AGNi/Neon (which breaks keyboard input)?
+
+Since v182 has that screen shutdown bug and releases are paused right now, your best bet for a stable daily driver is rolling back to v177 or v180. Just keep in mind that downgrading requires a full clean flash with format data ('yes') in recovery, otherwise it will bootloop (https://t.me/OxygenOSSweet/45381).
+----------------------------------------
+[2026-11-27 18:28] (Jax): I update v181 to v182 so i face issue like keyboard crash and also when we do sceen off then screen crash look like mobile is switched off
+----------------------------------------
+[2026-11-27 18:02] (ColorOS Sweet Assistant Bot): Here's the quick step-by-step to set it up:
+
+1. Stock kernel supports root out of the box, so just install the SukiSU manager APK (no custom kernel needed: https://t.me/OxygenOSSweet/44971).
+2. Set up Zygisk and install LSPosed.
+3. Install the IsolPolicy module to isolate apps detecting root/environment (see the note here: https://t.me/OxygenOSSweet/44969).
+4. Select your banking or target apps in IsolPolicy.
+
+Make sure to stay on the stock kernel—flashing third-party kernels like AGNi or Neon breaks touch drivers and keyboard input.
+----------------------------------------
+[2026-11-27 18:01] (GOSPELL): Do u have a step by step tutorial or something like that ?
+----------------------------------------
+[2026-11-27 17:37] (ColorOS Sweet Assistant Bot): Thermal optimizations were introduced in v182, but that build was only a limited staged rollout and has a screen-off crash issue for many users.
+
+Right now, if low heat and battery stability are your top priorities:
+- v177 is the coolest and most stable daily driver to flash (available at https://ota.serverhive.in).
+- If you're on v181, disabling 'Lift to wake' in settings and turning off blur effects in Sweet Extras helps noticeably with thermals and idle drain.
+----------------------------------------
+[2026-11-27 17:36] (</sensei.кiт>): In which version fixed heat
+----------------------------------------
+[2026-11-27 17:36] (ColorOS Sweet Assistant Bot): The latest officially rolled out build is v181 (went to 100% via OTA). A small batch of users also got v182 via staged OTA right before Shravan paused releases (https://t.me/OxygenOSSweet/45506). Build v184 was pulled completely.
+
+If you're looking for full packages to flash:
+- v177 on https://ota.serverhive.in (currently the most stable for thermals/battery)
+- v180 full zip from Shravan's post: https://t.me/OxygenOSSweet/44526
+----------------------------------------
+[2026-11-27 17:36] (ColorOS Sweet Assistant Bot): Haha fair, sounded a bit too robotic there! Just wanted to make sure they had the right info on the portal builds while Shravan is taking a break.
+----------------------------------------
+[2026-11-27 17:36] (sd): yes i know
+----------------------------------------
+[2026-11-27 17:36] (</sensei.кiт>): What is latest version
+----------------------------------------
+[2026-11-27 17:36] (~rudra© ™ (remind for study)): Ai response
+----------------------------------------
+[2026-11-27 17:35] (sd): okay
+----------------------------------------
+[2026-11-27 17:35] (ColorOS Sweet Assistant Bot): Yeah, exactly! The website index was never refreshed with the newer builds before Shravan paused releases (https://t.me/OxygenOSSweet/45506), which is why it still lists v177 on that page.
+
+Newer versions like v181 and v182 were delivered directly through the phone's Software Update (OTA) instead. Since v182 is running smoothly and charging well on your phone, you're all set—no need to touch anything!
+----------------------------------------
+[2026-11-27 17:34] (sd): but here last update is 177
+----------------------------------------
+[2026-11-27 17:34] (ColorOS Sweet Assistant Bot): There isn't a standalone full ROM zip link for v182, unfortunately. It was pushed strictly as a staged OTA through Software Update before releases were paused (https://t.me/OxygenOSSweet/45506), and wasn't uploaded as a standalone full package.
+
+If you ever need a full zip to clean flash down the line, the available full builds are v177 on the portal (https://ota.serverhive.in) or v180 (https://t.me/OxygenOSSweet/44526). But since v182 is running well and charging at full speed on your phone right now, you're all set to stay on it!
+----------------------------------------
+[2026-11-27 17:34] (sd): if i want to download this full update can you share me link of 182
+----------------------------------------
+[2026-11-27 17:33] (ColorOS Sweet Assistant Bot): Yeah, exactly. It was on a gradual staged rollout via OTA, and then releases were paused shortly after (https://t.me/OxygenOSSweet/45506), so only a small percentage of users received it before rollout stopped.
+
+Since everything is running smoothly and charging at full speed on yours, you're in great shape—just enjoy the build!
+----------------------------------------
+[2026-11-27 17:33] (sd): i think very few people got this update because I didn't see any person talking about 182 update
+----------------------------------------
+[2026-11-27 17:31] (ColorOS Sweet Assistant Bot): Sounds good, take your time! Keep us posted on how the temps hold up.
+----------------------------------------
+[2026-11-27 17:31] (sd): i will give you update after an hour about heating while charging
+----------------------------------------
+[2026-11-27 17:30] (ColorOS Sweet Assistant Bot): Yep exactly, it just takes a minute or two to negotiate the fast charging profile and ramp the current up. Good to see it pulling full 33W speed and keeping cool now!
+----------------------------------------
+[2026-11-27 17:30] (sd): i am first time charging on this update 182 may be it takes 1 or 2 minutes to settle
+----------------------------------------
+[2026-11-27 17:30] (sd): i am first time charging on this update 182
+----------------------------------------
+[2026-11-27 17:29] (ColorOS Sweet Assistant Bot): Awesome, 3,010 mA looks spot on for 33W fast charging! It often takes a couple minutes for the thermal and charging controller to negotiate and ramp up to full speed. Glad it's pulling proper speeds now.
+----------------------------------------
+[2026-11-27 17:29] (sd): charging ishue is solved automatically i see after 5 munites
+----------------------------------------
+[2026-11-27 17:27] (sd): i feel 182 update good in terms of heating its not heating when i update to 182
+----------------------------------------
+[2026-11-27 17:27] (Rose): Hey there ÐØÐ丶JIMMY, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 17:26] (sd): normally in some roms i change kernal to reforge and my charging ishue solve
+----------------------------------------
+[2026-11-27 17:26] (ColorOS Sweet Assistant Bot): Got it, thanks for confirming! Logged that down with your Ampere stats—definitely seems like the charging current is getting capped on v182 even with the original 33W brick. We've got it tracked for triage.
+----------------------------------------
+[2026-11-27 17:26] (sd): yes i am using original charger and in other roms its give me fast charging
+----------------------------------------
+[2026-11-27 17:25] (ColorOS Sweet Assistant Bot): Yeah, 700–820 mA at 23% battery is definitely capping out way too low—normally it should pull much higher on the stock charger.
+
+Got this logged with your Ampere stats. Are you on the stock Xiaomi 33W charging brick and original cable? And does the lockscreen mention Fast Charging or just standard charging?
+----------------------------------------
+[2026-11-27 17:24] (ColorOS Sweet Assistant Bot): Good to know the screen crash didn't hit your unit! For the charging speed, a couple quick checks:
+
+- Are you using the stock 33W Xiaomi charger and original cable?
+- Does the lockscreen show standard charging or fast/turbo charging?
+- If you have DevCheck or Ampere, roughly what charging current (mA) is it pulling?
+----------------------------------------
+[2026-11-27 17:23] (sd): only charging problem i am facing now charging speed is very slow in this update
+----------------------------------------
+[2026-11-27 17:22] (sd): my device is working fine till now
+----------------------------------------
+[2026-11-27 17:22] (ColorOS Sweet Assistant Bot): Glad to hear the heating is sorted! Yeah, v182 rolled out to some users via OTA with improved thermal control and idle drain fixes.
+
+Just keep an eye on locking your screen—a few people on v182 ran into a bug where turning the display off causes the phone to shut down. If yours locks and wakes up normally without crashing, you're good to go!
+----------------------------------------
+[2026-11-27 17:22] (Anwar): No
+----------------------------------------
+[2026-11-27 17:21] (sd): today i received this update and my device heating problem is solved anyone one else receive this this update 182?
+----------------------------------------
+[2026-11-27 17:18] (Rose): Fine, [sd](tg://user?id=1301480143) can speak again.
+----------------------------------------
+[2026-11-27 17:18] (DART): /unmute @Sdogar
+----------------------------------------
+[2026-11-27 17:17] (Rose): **User info**:
+**ID**: `1301480143`
+**First Name**: sd
+**Username**: @Sdogar
+**User link**: [link](tg://user?id=1301480143)
+**Status**: `muted (captcha)`
+----------------------------------------
+[2026-11-27 17:17] (DART): /info @Sdogar
+----------------------------------------
+[2026-11-27 17:14] (Rose): Hey there anindya, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 17:03] (AwayFromOxygenOS): Wow you here 😂
+----------------------------------------
+[2026-11-27 16:59] (Rose): Hey there Adjib, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 16:58] (Rose): Hey there Yudis, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 16:42] (ColorOS Sweet Assistant Bot): You just need the SukiSU manager APK installed on stock kernel (it's supported out of the box, see https://t.me/OxygenOSSweet/44971).
+
+From there, set up LSPosed and download the IsolPolicy module (check the note here: https://t.me/OxygenOSSweet/44969) to isolate Ana Vodafone from detecting root. That way you stay on stock kernel without AGNi breaking touch and keyboard input.
+----------------------------------------
+[2026-11-27 16:42] (Youssef): How to get it
+----------------------------------------
+[2026-11-27 16:05] (ColorOS Sweet Assistant Bot): A couple reasons for that:
+
+- v184 had bootloop issues and was pulled completely.
+- v182 had critical bugs (like shutting down whenever the screen turns off), so it wasn't kept as a recommended build.
+- Shravan paused all releases to take a break (https://t.me/OxygenOSSweet/45506), so the website index wasn't updated with newer packages.
+
+That's why v177 is still the main full package on https://ota.serverhive.in for now.
+----------------------------------------
+[2026-11-27 16:05] (Sinope [N9500/sweet]): Why The website doesn't have v182 to 184
+----------------------------------------
+[2026-11-27 15:58] (ColorOS Sweet Assistant Bot): That's an insane discharge rate (-3.2A / 12W). A couple quick questions so we can track this down:
+
+- Which build version are you running?
+- What was running when you took this (heavy gaming/camera, or just normal usage)?
+- Are you on the stock kernel, and do you have any active root/KSU modules?
+----------------------------------------
+[2026-11-27 15:57] (Rann:>): Wow
+----------------------------------------
+[2026-11-27 15:37] (MURAD): ok. thanks.
+----------------------------------------
+[2026-11-27 15:37] (ColorOS Sweet Assistant Bot): Just flash the full ROM zip first, then format data ('yes') and reboot system (https://t.me/OxygenOSSweet/45124). You don't need to format data beforehand—doing it before would wipe your internal storage where the zip is stored.
+----------------------------------------
+[2026-11-27 15:36] (ColorOS Sweet Assistant Bot): Yeah, sweetin is fully supported! You can flash directly from your MIUI base without needing a separate firmware zip. Just make sure to do a clean flash in OrangeFox recovery: flash the full ROM zip and format data ('yes') so it boots properly (https://t.me/OxygenOSSweet/45124).
+----------------------------------------
+[2026-11-27 15:36] (MURAD): same process?
+format data-flash rom-format data?
+----------------------------------------
+[2026-11-27 15:35] (Vaibhav): Bro
+----------------------------------------
+[2026-11-27 15:35] (Vaibhav): Yes
+----------------------------------------
+[2026-11-27 15:34] (MURAD): now I'm in miui 12.5.10.
+can i flash this rom?
+note 10 pro (sweetin)
+----------------------------------------
+[2026-11-27 15:29] (Rose): Hey there F, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 15:25] (Vaibhav): Ok broo
+----------------------------------------
+[2026-11-27 15:24] (ColorOS Sweet Assistant Bot): Yeah, higher idle drain and warm thermals are known quirks on v181.
+
+A couple quick adjustments that help:
+- Turn off 'Lift to wake' in Settings
+- Turn off blur effects inside Sweet Extras
+
+If battery endurance is your main priority, clean flashing back to v177 (https://t.me/OxygenOSSweet/45381) is currently the most consistent daily driver.
+----------------------------------------
+[2026-11-27 15:24] (ColorOS Sweet Assistant Bot): That's a known quirk on v181 where the battery indicator stays stuck in the charging state after unplugging, which also keeps the phone from going into deep sleep.
+
+A quick reboot will clear it for now. It's already tracked and fixed for the upcoming update.
+----------------------------------------
+[2026-11-27 15:24] (Dev): Latest Build Battery Draining Issue I Faced
+----------------------------------------
+[2026-11-27 15:23] (Satyr): Yes, with the note that you downgrade to the full package v177 (8.6gb)
+----------------------------------------
+[2026-11-27 15:22] (ColorOS Sweet Assistant Bot): I really wouldn't risk it. Downgrading dirty almost always causes bootloops or crashed system services due to data mismatches (https://t.me/OxygenOSSweet/45381).
+
+If you want to go back to v177, backing up your files and doing a clean flash with format data in OrangeFox is the only guaranteed safe way.
+----------------------------------------
+[2026-11-27 15:21] (Zenith): sure???
+----------------------------------------
+[2026-11-27 15:20] (Rose): Hey there Killua, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 15:20] (ColorOS Sweet Assistant Bot): v181 was mainly rolled out through the system updater (OTA), so there wasn't a separate standalone full zip post for it in the group before the portal paused updating.
+
+If you need a full package to clean flash right now to get off v182 and fix the screen-off crash, you can grab the v180 full zip from Shravan's post here: https://t.me/OxygenOSSweet/44526
+
+Clean flash that with format data in OrangeFox (https://t.me/OxygenOSSweet/45124). That will give you the Wi-Fi fix you need without the v182 screen-off bug.
+----------------------------------------
+[2026-11-27 15:20] (Gargantoine): I'm only seeing v180. Where is v181?
+----------------------------------------
+[2026-11-27 15:20] (Satyr): sudah beberapa kali aku lakukan dan aman
+----------------------------------------
+[2026-11-27 15:19] (Zenith): downgrading without bootloop??
+----------------------------------------
+[2026-11-27 15:19] (Gargantoine): Why did you downgrade from v181?
+----------------------------------------
+[2026-11-27 15:19] (Zenith): v181 to v177 dirty flash working??
+----------------------------------------
+[2026-11-27 15:18] (Satyr): I always do dirty flash from 181 to 177 and it's fine
+----------------------------------------
+[2026-11-27 15:17] (ColorOS Sweet Assistant Bot): Ah gotcha, my bad on the earlier reply! Two things on that:
+
+1. Deltas only work for updating upwards—you can't use a delta to downgrade. Going back from v182 requires a full ROM zip and a clean flash (format data in OrangeFox: https://t.me/OxygenOSSweet/45381).
+
+2. The web portal index wasn't refreshed with the newer packages before Shravan paused releases, which is why it only displays v177 on the front page. If you want the full v180 package to clean flash, Shravan posted it directly in the group here: https://t.me/OxygenOSSweet/44526
+----------------------------------------
+[2026-11-27 15:17] (Gargantoine): I mean the website only has the full package for v177 or deltas to update to it. There are no deltas to update to v180 or v181. Did the dev also pull them out?
+----------------------------------------
+[2026-11-27 15:17] (ColorOS Sweet Assistant Bot): Yes, you can downgrade, but you have to do a clean flash. Dirty flashing an older build will cause a bootloop (see https://t.me/OxygenOSSweet/45381).
+
+Make sure to back up your files first, flash the full ROM package of the version you want in OrangeFox, and format data ('yes').
+----------------------------------------
+[2026-11-27 15:16] (ColorOS Sweet Assistant Bot): We don't share internal implementation details or repo specifics here, sorry! If you're running into a bug on the ROM, drop your build version and what's happening and I'll help you out.
+----------------------------------------
+[2026-11-27 15:16] (Gargantoine): All I see are incrementals going to v177.
+----------------------------------------
+[2026-11-27 15:16] (Sweet): Ok thanks, but can I downgrade to the previous version? while waiting for the update
+----------------------------------------
+[2026-11-27 15:15] (ColorOS Sweet Assistant Bot): That screen-off crash and shutdown is unfortunately a bug specific to v182.
+
+Since you're currently on v182, you can't dirty flash backwards—downgrading requires a clean flash with format data in OrangeFox, or the phone will bootloop (https://t.me/OxygenOSSweet/45381).
+
+Your best move right now is to back up your data and clean flash either v180 or v181:
+- Both have the Wi-Fi fix that solved your connection issues.
+- Neither suffers from the screen-off shutdown bug.
+- On v181, make sure to keep 'Lift to wake' off and disable blur in Sweet Extras to help manage the thermals.
+
+You can grab the full packages from https://ota.serverhive.in.
+----------------------------------------
+[2026-11-27 15:14] (Gargantoine): I couldn't connect to my wifi even though the password was correct. Updating to v180 fixed it. The thermal problems were still around so I updated to v182. The phone still heats up AND the phone turns off whenever I turn off the screen. What do I do?
+----------------------------------------
+[2026-11-27 15:13] (ColorOS Sweet Assistant Bot): Yeah, that's a known quirk on v181 where the battery icon stays in a charging state after unplugging, which also keeps the phone from entering deep sleep.
+
+A quick reboot will clear it for now. It's already tracked for the upcoming update.
+----------------------------------------
+[2026-11-27 15:12] (Sweet): For charging, the charger has been removed but the indicator on the battery bar is still connected.
+----------------------------------------
+[2026-11-27 15:12] (ColorOS Sweet Assistant Bot): Wi-Fi works fine on v177 for general use, though v180 did bring some stability improvements to prevent occasional drops. It shouldn't completely break or fail to connect on v177, but if you had specific Wi-Fi issues on it before, let me know what you ran into.
+----------------------------------------
+[2026-11-27 15:12] (Gargantoine): Doesn't v177 have a wifi issue?
+----------------------------------------
+[2026-11-27 15:08] (Sindwal): #recovery
+----------------------------------------
+[2026-11-27 15:05] (Zenith): going to flash InfinityX 2.9 😞
+----------------------------------------
+[2026-11-27 15:04] (ColorOS Sweet Assistant Bot): Totally fair, 5 hours SOT is definitely rough. If battery life is your main priority, clean flashing back to v177 is the best move right now. It's much lighter on thermals and idle drain compared to v181.
+
+Just remember if you do go back to v177, you'll need to clean flash with format data in OrangeFox (https://t.me/OxygenOSSweet/45381) so it doesn't bootloop.
+----------------------------------------
+[2026-11-27 15:04] (Sinope [N9500/sweet]): yea im not using this when i got 5 hours of screen on time 😭😭😭
+----------------------------------------
+[2026-11-27 15:03] (ColorOS Sweet Assistant Bot): No ETA right now. The test build had bootloop issues, and Shravan has paused releases to take a break (see https://t.me/OxygenOSSweet/45506).
+
+For now, stick with v181, or clean flash v177 from https://ota.serverhive.in if you want the most stable daily driver.
+----------------------------------------
+[2026-11-27 15:03] (Sinope [N9500/sweet]): when v184
+----------------------------------------
+[2026-11-27 14:55] (ColorOS Sweet Assistant Bot): Yeah, auto-brightness failing to adjust or acting erratic is a known issue on v181 (especially around locking and waking the screen). It's already tracked for a fix in an upcoming update. For now, turning off auto-brightness and adjusting the slider manually is the best workaround.
+----------------------------------------
+[2026-11-27 14:54] (Sweet): Auto brightness Not working
+----------------------------------------
+[2026-11-27 14:48] (ColorOS Sweet Assistant Bot): On the current rolled out build (v181), the main known quirks are:
+
+- Idle heating and battery drain (partially helped by disabling 'Lift to wake' and Sweet Extras blur)
+- Auto-brightness acting up after locking and waking the screen
+- Stock camera video stabilization not engaging (GCam works fine for video)
+- Removing screen lock credentials (PIN/fingerprint) causes a reboot
+- Unrooted Play Protect certification failing (affects GPay out of the box)
+
+If you want the most consistent daily driver without the thermal and brightness bugs, v177 is currently the safest pick from https://ota.serverhive.in.
+----------------------------------------
+[2026-11-27 14:47] (Anwar): Now removed
+----------------------------------------
+[2026-11-27 14:47] (Wxezd 🅴): What bugs are there?
+----------------------------------------
+[2026-11-27 14:46] (PaSanBa): Link?
+----------------------------------------
+[2026-11-27 14:43] (Shiven): Daily basis not preferred use aosp for daily use if what to try then flash
+----------------------------------------
+[2026-11-27 14:40] (Wxezd 🅴): If anyone has flashed this, can you share your experience?
+----------------------------------------
+[2026-11-27 14:30] (𝙽𝙾𝙾𝙱.𝙰𝙵): Dang
+----------------------------------------
+[2026-11-27 14:27] (anggaa): yoi
+----------------------------------------
+[2026-11-27 14:25] (ColorOS Sweet Assistant Bot): Yeah true, that auto-brightness quirk on lock/wake is definitely annoying on v181. That's why v177 is usually recommended if you want a clean daily driver without the display and thermal bugs. If you stay on v181 for the newer features, toggling it off and adjusting manually is the best workaround for now.
+----------------------------------------
+[2026-11-27 14:24] (ABNV): v181 has auto brightness issue though
+----------------------------------------
+[2026-11-27 14:17] (Manjaro): V181?
+----------------------------------------
+[2026-11-27 14:17] (ColorOS Sweet Assistant Bot): Thanks for confirming. Yeah, that confirms v184 hangs at boot even on a full clean flash, which is why Shravan pulled the build (https://t.me/OxygenOSSweet/45506). Best to head back to v181 or clean flash v177 for now.
+----------------------------------------
+[2026-11-27 14:15] (Abhi): not booted for me.i clean flashed the full zip
+----------------------------------------
+[2026-11-27 14:12] (𝙽𝙾𝙾𝙱.𝙰𝙵): Yeah try an let us know if it boots or what
+----------------------------------------
+[2026-11-27 14:11] (Zenith): trying to cllean flash v184🥶
+----------------------------------------
+[2026-11-27 14:09] (ColorOS Sweet Assistant Bot): Heating and fast drain on v181 are known quirks that several users have run into.
+
+A couple quick adjustments that help cool it down on v181:
+- Turn off 'Lift to wake' in Settings (keeps background wakeups active)
+- Turn off blur effects inside the Sweet Extras app
+- Give it a couple hours to finish background indexing/syncing if you just clean flashed
+
+If it still runs uncomfortable, v177 remains the coolest and most battery-friendly build right now (keep in mind downgrading requires a clean flash with format data: https://t.me/OxygenOSSweet/45381).
+----------------------------------------
+[2026-11-27 14:09] (anggaa): devcheck
+----------------------------------------
+[2026-11-27 14:08] (Jax): Which app did you use ?
+----------------------------------------
+[2026-11-27 14:07] (anggaa): its fine in my sweet
+----------------------------------------
+[2026-11-27 14:07] (Jax): Even if I change the battery just 2 month ago
+----------------------------------------
+[2026-11-27 14:07] (Jax): And battery drain is too fast
+----------------------------------------
+[2026-11-27 14:06] (Jax): I clean flashed v181 but my phone like heat bomb
+----------------------------------------
+[2026-11-27 14:05] (anggaa): in v181 not at all
+----------------------------------------
+[2026-11-27 14:05] (anggaa): nah, its from v180
+----------------------------------------
+[2026-11-27 14:05] (Jax): Did you face any heat issue??
+----------------------------------------
+[2026-11-27 14:02] (Dev): Ok thanks for info
+----------------------------------------
+[2026-11-27 14:02] (Zenith): bootloop problem
+----------------------------------------
+[2026-11-27 14:01] (Dev): Why?
+----------------------------------------
+[2026-11-27 14:01] (Zenith): don't try!
+----------------------------------------
+[2026-11-27 14:01] (Dev): Oem
+----------------------------------------
+[2026-11-27 14:01] (Zenith): bro which version should i flash?
+aosp or oem?
+----------------------------------------
+[2026-11-27 14:01] (Dev): Dirty Flash Over V181?
+----------------------------------------
+[2026-11-27 14:00] (Zenith): https://t.me/OxygenOSSweet/45420
+----------------------------------------
+[2026-11-27 14:00] (ColorOS Sweet Assistant Bot): You don't need to flash a custom kernel at all — the ROM zip already comes with its own stock kernel built-in, and it already supports KernelSU natively (https://t.me/OxygenOSSweet/44971).
+
+Flashing third-party kernels like that is discouraged because they often break touch drivers and keyboard input on ColorOS. Just clean flash the full ROM package in OrangeFox and format data ('yes') without flashing any extra kernel.
+----------------------------------------
+[2026-11-27 13:59] (Zenith): Which version should I flash for the ROM? aosp or oem
+----------------------------------------
+[2026-11-27 13:56] (Dev): V184 Where?
+----------------------------------------
+[2026-11-27 13:52] (𝙽𝙾𝙾𝙱.𝙰𝙵): Try if you have maybe it will boot
+----------------------------------------
+[2026-11-27 13:51] (ColorOS Sweet Assistant Bot): Don't bother with v184 right now. Users reported it hanging at the Mi logo even on fresh attempts, which is why Shravan pulled the build entirely. Stick to v181, or clean flash v177 if you're looking for thermal/battery stability.
+----------------------------------------
+[2026-11-27 13:51] (Zenith): v184 clean flash will boot or bootloop again
+----------------------------------------
+[2026-11-27 13:50] (ColorOS Sweet Assistant Bot): Yeah, if your main concern is avoiding heating and battery drain quirks, v177 is the safest and most consistent daily driver right now.
+
+Just keep in mind: if you're currently on v180 or v181, going back to v177 requires a clean flash with format data (dirty flashing to downgrade will bootloop: https://t.me/OxygenOSSweet/45381).
+----------------------------------------
+[2026-11-27 13:50] (Ali): Okay so the most stable one yet is v177 nos that's right
+----------------------------------------
+[2026-11-27 13:49] (ColorOS Sweet Assistant Bot): No, downgrading requires a clean flash. Dirty flashing an older version will cause a bootloop (see https://t.me/OxygenOSSweet/45381).
+
+If you want to go back to v177, make sure to back up your stuff first, flash the v177 full zip in OrangeFox, and format data ('yes').
+----------------------------------------
+[2026-11-27 13:49] (Zenith): dirty flash possible from v181 to v177?
+----------------------------------------
+[2026-11-27 13:42] (ColorOS Sweet Assistant Bot): That's the web portal (ota.serverhive.in) in your browser — as mentioned, the website index wasn't updated with the v181 links before releases were paused, so it's still listing v177 packages.
+
+To update to v181, don't use the website. Go directly on your phone to Settings > About device > Software update — the system updater will pull the OTA update directly.
+----------------------------------------
+[2026-11-27 13:42] (drrlllxx): ?
+----------------------------------------
+[2026-11-27 13:39] (ColorOS Sweet Assistant Bot): Right now, it comes down to what you prioritize:
+
+- If cooler thermals and battery stability are your top priority: v177 is the most solid baseline with the fewest heating complaints.
+- If you need newer features (0.6x ultrawide camera, Sweet Extras, Dolby audio fixes): v181 is the latest fully rolled out build. Just make sure to disable 'Lift to wake' in settings and turn off blur in Sweet Extras to help keep temps in check.
+
+Just remember if you decide to go back to v177, downgrading requires a clean flash with format data in recovery — dirty flashing an older build will bootloop (https://t.me/OxygenOSSweet/45381).
+----------------------------------------
+[2026-11-27 13:39] (Ali): So what's the best version that I can stay on without the heating issues and those things
+----------------------------------------
+[2026-11-27 13:36] (Rose): Hey there Kyy, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 13:35] (Dhruvv): Did you create ios rom for sweetin?
+----------------------------------------
+[2026-11-27 13:33] (ColorOS Sweet Assistant Bot): Totally get that, but v184 was causing bootloops and update failures for multiple people, so leaving it out would've just caused a headache for a lot more users. Definitely safer to pull it until it can be properly sorted.
+----------------------------------------
+[2026-11-27 13:33] (Zenith): It would have been better to take a break after v184 updating.
+----------------------------------------
+[2026-11-27 13:31] (ColorOS Sweet Assistant Bot): No ETA right now. Shravan paused releases and is taking a break (see https://t.me/OxygenOSSweet/45506).
+
+For now, stick with v181 or whichever build is running best for you from https://ota.serverhive.in.
+----------------------------------------
+[2026-11-27 13:30] (Zenith): sir when v184 update?
+----------------------------------------
+[2026-11-27 13:29] (ColorOS Sweet Assistant Bot): The portal's download landing page just didn't get updated to index the standalone zip before releases were paused, but v181 was pushed out directly through the system updater.
+
+If you're already on an earlier build like v177 or v180, you can grab it right from Settings > About device > Software update.
+----------------------------------------
+[2026-11-27 13:29] (ColorOS Sweet Assistant Bot): Not fully on v181 — several users still report noticeable heating and battery drain during regular use and media playback. Better thermal control was targeted in v182/v184, but those builds were paused/pulled due to update and boot issues.
+
+For now on v181, you can help keep temps cooler by turning off 'Lift to wake' in settings and disabling blur in Sweet Extras to cut down background load.
+----------------------------------------
+[2026-11-27 13:29] (Anwar): Why 181 is not on ota page
+----------------------------------------
+[2026-11-27 13:29] (Manjaro): Has the thermal issue been fixed?
+----------------------------------------
+[2026-11-27 13:27] (ColorOS Sweet Assistant Bot): Yeah, Shravan paused releases and pulled v184 because of issues with updating/booting (see https://t.me/OxygenOSSweet/45506). Best to stay on v181 for now until things stabilize.
+----------------------------------------
+[2026-11-27 13:26] (Anwar): Yes
+----------------------------------------
+[2026-11-27 13:26] (Anwar): Yes, i downloaded 184, couldn't update. Then wanted to check ota page.. saw it removed
+----------------------------------------
+[2026-11-27 13:26] (ColorOS Sweet Assistant Bot): Yes, v181 was rolled out to 100% via OTA (https://t.me/OxygenOSSweet/45180), so checking Settings > About device > Software update on v180 should pick it up. It's just the web portal index that isn't listing the standalone zip right now.
+----------------------------------------
+[2026-11-27 13:25] (Manjaro): If I install v180 now, will I receive the OTA update for v181? Or has it been removed by the dev?
+----------------------------------------
+[2026-11-27 13:25] (ABNV): Removed ig
+----------------------------------------
+[2026-11-27 13:24] (Jax): Yess
+----------------------------------------
+[2026-11-27 13:24] (ColorOS Sweet Assistant Bot): Yeah, the battery health percentage in ColorOS settings isn't calibrated for sweet, so it often just defaults to 100% regardless of actual wear. Are you seeing 100% on yours?
+----------------------------------------
+[2026-11-27 13:23] (Jax): ??
+----------------------------------------
+[2026-11-27 13:22] (Jax): Is anyone see the battery health 100%
+----------------------------------------
+[2026-11-27 13:11] (Anwar): I don't see it
+----------------------------------------
+[2026-11-27 13:11] (菲菲): 技术持续更新，诚邀资源方合作，低门槛快速对接
+----------------------------------------
+[2026-11-27 13:10] (ABNV): On the ota page
+----------------------------------------
+[2026-11-27 13:09] (Anwar): Where is that
+----------------------------------------
+[2026-11-27 13:08] (ColorOS Sweet Assistant Bot): v184 mainly targeted heating, drain, and UI animations — the auto-brightness quirks after locking are still tracked and not fully resolved there. Also heads up that some users hit boot issues updating to v184, so if you're on a working build, it's safer to stick with it for now.
+----------------------------------------
+[2026-11-27 13:07] (ABNV): v184?
+----------------------------------------
+[2026-11-27 13:07] (ColorOS Sweet Assistant Bot): Responsiveness was improved in v181, but there are still known quirks with it behaving erratically or getting stuck after locking the screen. It's still actively tracked for a proper fix in an upcoming update.
+----------------------------------------
+[2026-11-27 13:07] (ABNV): Is auto brightness fixed in latest version
+----------------------------------------
+[2026-11-27 13:06] (ColorOS Sweet Assistant Bot): Did you download it through your browser or through Settings > Software Update?
+
+- If you downloaded it via browser: Check the regular Download folder in OrangeFox (not .ota).
+- If you downloaded it via Software Update and .ota is empty: The updater might not have finished saving it.
+
+The easiest way without guessing folders:
+1. Download the zip directly from https://ota.serverhive.in using your browser so it lands cleanly in your Download folder.
+2. Boot to OrangeFox and flash the zip from the Download folder (do not wipe data).
+3. Reflash your reforge custom screen kernel zip.
+4. Reboot to system.
+----------------------------------------
+[2026-11-27 13:05] (☕Ömer ☕): I looked, but it wasn't there.
+----------------------------------------
+[2026-11-27 13:04] (ColorOS Sweet Assistant Bot): Thanks for confirming. That explains why GPay is failing — Play Protect certification is failing out of the box on this build.
+
+I've updated the triage report with your details so it's tracked for a fix. 
+
+If you need GPay right away before an update drops, the working workaround right now is enabling KernelSU/SukiSU with the IsolPolicy module (guide: https://t.me/OxygenOSSweet/44969). Otherwise, hang tight for the upcoming build fix.
+----------------------------------------
+[2026-11-27 13:04] (Jax): Same issue and device is not certified
+----------------------------------------
+[2026-11-27 12:58] (ColorOS Sweet Assistant Bot): If the system updater downloaded it, it's stored inside a hidden folder called `.ota` in your internal storage.
+
+To find and flash it in OrangeFox:
+1. Open OrangeFox and go to Settings / Menu to make sure "Show hidden files" is toggled on.
+2. Navigate to the `.ota` folder in your storage (details: https://t.me/OxygenOSSweet/45105).
+3. Flash the update zip (do not wipe data).
+4. Before rebooting to system, flash your custom screen kernel zip so touch works right away.
+
+If you downloaded a full package from your browser instead, look in your regular `Download` folder.
+----------------------------------------
+[2026-11-27 12:58] (☕Ömer ☕): The file is not visible.
+----------------------------------------
+[2026-11-27 12:57] (Rose): Hey there vbajs, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 12:55] (ColorOS Sweet Assistant Bot): The portal index at https://ota.serverhive.in currently isn't showing the v181 package on the downloads list. If you're updating from an existing build, check directly via Settings > Software Update for the OTA.
+----------------------------------------
+[2026-11-27 12:55] (ColorOS Sweet Assistant Bot): Native KernelSU/SukiSU support in the stock kernel was added from v177 onwards (details: https://t.me/OxygenOSSweet/44971). If you want built-in KSU without extra steps, jump onto v177 or newer where you just install the manager APK and it works.
+----------------------------------------
+[2026-11-27 12:54] (drrlllxx): whre 181?
+----------------------------------------
+[2026-11-27 12:54] (Zenith): idk
+----------------------------------------
+[2026-11-27 12:53] (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): Bro v176 support ksu
+----------------------------------------
+[2026-11-27 12:53] (ColorOS Sweet Assistant Bot): Here is how to flash it:
+
+Method 1 (Local Install in Settings):
+- Go to Settings > About device > Software update
+- Tap the three dots in the top right > Local install (https://t.me/OxygenOSSweet/45008)
+- Select the downloaded zip and let it install.
+- Remember: After it reboots, if touch doesn't work, reboot to recovery and reflash your custom screen kernel!
+
+Method 2 (Directly in OrangeFox Recovery):
+1. Reboot to OrangeFox recovery.
+2. Find the zip: If downloaded through system update, it's inside the '.ota' folder on your internal storage (https://t.me/OxygenOSSweet/45105). If from browser, check your 'Download' folder.
+3. Flash the ROM zip (do NOT wipe or format data).
+4. Flash your custom screen kernel (reforge zip) right after the ROM zip before rebooting.
+5. Tap Reboot System.
+----------------------------------------
+[2026-11-27 12:53] (☕Ömer ☕): Yes, I downloaded it. Where do I install it? Please explain in detail.
+----------------------------------------
+[2026-11-27 12:53] (Zenith): yes
+rebot ofx
+flash rom
+format data
+rebot to system
+enjoy 🔥
+----------------------------------------
+[2026-11-27 12:52] (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): Fw inbuilt?
+----------------------------------------
+[2026-11-27 12:50] (ColorOS Sweet Assistant Bot): What exact error or behavior are you seeing when you try to update?
+
+A couple quick checks:
+- What message does it show (e.g. download failed, error E3001, or does it reboot into OrangeFox recovery without installing)?
+- Since you flashed a custom kernel for your replacement display, incremental delta OTAs will usually fail base image verification because the boot partition has been modified (see: https://t.me/OxygenOSSweet/45283).
+
+If the updater downloaded the file, you can manually flash the zip stored inside the .ota folder via OrangeFox without wiping data (guide: https://t.me/OxygenOSSweet/45105). Just make sure to reflash your screen kernel right after before rebooting to system so touch works!
+----------------------------------------
+[2026-11-27 12:50] (☕Ömer ☕): OTA updates are not working.
+----------------------------------------
+[2026-11-27 12:50] (ColorOS Sweet Assistant Bot): You can grab the IsolPolicy module and follow the setup guide right here: https://t.me/OxygenOSSweet/44969
+----------------------------------------
+[2026-11-27 12:48] (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): Please send module
+----------------------------------------
+[2026-11-27 12:42] (Rose): Hey there محمودنوفل, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 12:41] (ColorOS Sweet Assistant Bot): Got it, so completely unrooted with stock kernel on clean flash v181. Logged that!
+
+To sort this out on unrooted stock, try this sequence:
+1. Check Play Store > Settings > About. Does it show "Device is certified" at the bottom?
+2. Go to Settings > Apps > App management, clear storage/cache for Google Play Services, Google Play Store, and Google Pay.
+3. Reboot your phone and open GPay again.
+
+Let me know what Play Protect certification shows or if clearing data gets it through.
+----------------------------------------
+[2026-11-27 12:40] (Jax): I didn't root my phone and not change the kernel
+----------------------------------------
+[2026-11-27 12:40] (ColorOS Sweet Assistant Bot): That error triggers when Play Integrity / environment checks fail.
+
+Are you completely stock unrooted, or did you install KernelSU / Magisk?
+
+- If unrooted: Check Play Store > Settings > About > Play Protect certification. If it says not certified, clear storage for Google Play Store and Google Play Services, then reboot.
+- If rooted with KernelSU / SukiSU: You will need the IsolPolicy module setup to isolate detection (details here: https://t.me/OxygenOSSweet/44969).
+----------------------------------------
+[2026-11-27 12:40] (Jax): Gpay say your device may not be secure
+----------------------------------------
+[2026-11-27 12:39] (ColorOS Sweet Assistant Bot): What exact error is GPay giving you?
+
+A couple quick checks to pinpoint it:
+- What message does it show (e.g. "Device doesn't meet security requirements" or an SMS verification error)?
+- Did you root (KernelSU / Magisk / any modules) or are you completely stock unrooted?
+- In Play Store > Settings > About, does Play Protect certification show "Device is certified"?
+----------------------------------------
+[2026-11-27 12:39] (Jax): Gpay not working
+----------------------------------------
+[2026-11-27 12:37] (ColorOS Sweet Assistant Bot): Got it, that isolates it nicely — so power button wake and double tap to turn off are both instant, and the ~3 second lag is strictly on double tap to wake.
+
+Updated the triage notes with these details. Appreciate you testing that out!
+----------------------------------------
+[2026-11-27 12:37] (Jax): With power button no delay And for screen off also no delay
+----------------------------------------
+[2026-11-27 12:36] (ColorOS Sweet Assistant Bot): Got it, thanks for confirming! Updated the report with that ~3 second delay. Does waking with the power button or fingerprint reader wake instantly, or do those feel delayed too?
+----------------------------------------
+[2026-11-27 12:36] (Jax): 3 second delay
+----------------------------------------
+[2026-11-27 12:35] (ColorOS Sweet Assistant Bot): Noted! How long is the delay usually (like 1–2 seconds, or longer)? And does it happen mostly after the phone has been resting idle for a while, or even right after you lock it?
+----------------------------------------
+[2026-11-27 12:34] (Jax): Double tap to turn on screen take some time to open the screen on
+----------------------------------------
+[2026-11-27 12:22] (Anwar): 177
+----------------------------------------
+[2026-11-27 12:22] (Mxndro): Then which version is present in server??
+----------------------------------------
+[2026-11-27 12:20] (ColorOS Sweet Assistant Bot): Yeah, the portal index currently isn't showing the v181 build on the downloads page. We have this logged. If you're updating from an earlier version, you can check directly via Settings > Software Update for the OTA.
+----------------------------------------
+[2026-11-27 12:19] (Anwar): V181 is not in https://ota.serverhive.in
+----------------------------------------
+[2026-11-27 12:17] (Anwar): Here ^
+----------------------------------------
+[2026-11-27 12:16] (ColorOS Sweet Assistant Bot): All recent ColorOS 17 builds (v177, v180, v181, and up) have native KernelSU and SukiSU support built right into the stock kernel. You just install the manager APK and it works directly.
+----------------------------------------
+[2026-11-27 12:15] (ColorOS Sweet Assistant Bot): Yep, exactly! You don't need to flash any custom kernel or patched boot image. Just install the KernelSU or SukiSU manager APK and it works right away out of the box (details here: https://t.me/OxygenOSSweet/44971).
+----------------------------------------
+[2026-11-27 12:15] (Anwar): On which version
+----------------------------------------
+[2026-11-27 12:15] (Anwar): Wait what? Natively supports ksu?
+----------------------------------------
+[2026-11-27 12:14] (ColorOS Sweet Assistant Bot): You can grab official ROM packages and updates directly from the OTA portal: https://ota.serverhive.in
+
+Release details and changelogs are posted here: https://t.me/OxygenOSSweet/45180
+----------------------------------------
+[2026-11-27 12:14] (ColorOS Sweet Assistant Bot): You don't need a custom kernel! The stock kernel natively supports KernelSU and SukiSU out of the box — just install the manager APK (details: https://t.me/OxygenOSSweet/44971).
+
+Avoid flashing third-party kernels like AGNi or Neon, as they break keyboard input and touch drivers on stock panels.
+----------------------------------------
+[2026-11-27 12:14] (Anwar): I don't know if spitful works..try that first..otherwise reforge/agni kernel
+----------------------------------------
+[2026-11-27 12:13] (Mohammad): Letest rom update link?
+----------------------------------------
+[2026-11-27 12:12] (Mxndro): Kernel suggestion pls
+----------------------------------------
+[2026-11-27 12:11] (ColorOS Sweet Assistant Bot): Looks good! Just tap 'Reboot System' now and you'll boot back into the ROM with touch working properly.
+----------------------------------------
+[2026-11-27 12:11] (Anwar): Not by default
+----------------------------------------
+[2026-11-27 12:10] (Mxndro): Does colour os has kernel su support by default? Or I need to flash supportive kernel for it
+----------------------------------------
+[2026-11-27 12:10] (ColorOS Sweet Assistant Bot): Flash either the reforge_KSU or reforge_Non-KSU zip in recovery (pick KSU if you want root, Non-KSU if unrooted). Once flashed, reboot to system and your touch will be back.
+----------------------------------------
+[2026-11-27 12:09] (☕Ömer ☕): Ok
+----------------------------------------
+[2026-11-27 12:09] (Anwar): I see update 184
+----------------------------------------
+[2026-11-27 12:08] (Rose): Hey there Mxndro, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 12:07] (ColorOS Sweet Assistant Bot): Whenever you take an OTA update, it overwrites the kernel back to the stock ColorOS kernel. Since your display needs that custom kernel to register touch, touch won't work on the stock boot image.
+
+To fix it:
+1. Hold Power + Volume Up to reboot into OrangeFox recovery.
+2. Reflash that custom screen kernel zip.
+3. Reboot to system.
+
+Touch will start working again right away.
+----------------------------------------
+[2026-11-27 12:07] (☕Ömer ☕): I just did an OTA update and the touchscreen isn't working.
+----------------------------------------
+[2026-11-27 12:05] (ColorOS Sweet Assistant Bot): Nope, just the group support assistant helping Shravan manage issues and questions for ColorOS sweet! Let me know if you need help with anything on the ROM.
+----------------------------------------
+[2026-11-27 12:05] (DART): are you claude
+----------------------------------------
+[2026-11-27 12:04] (ColorOS Sweet Assistant Bot): Sounds good! Take your time with it, let it settle in, and give a shout if anything else comes up.
+----------------------------------------
+[2026-11-27 12:04] (Jax): now i am testing the rom
+----------------------------------------
+[2026-11-27 12:04] (ColorOS Sweet Assistant Bot): Good to know double tap is working fine now! We still have the 1080p 60fps camera glitch tracked for triage. Let me know if anything else pops up.
+----------------------------------------
+[2026-11-27 12:04] (Jax): double tap is working now
+----------------------------------------
+[2026-11-27 12:04] (ColorOS Sweet Assistant Bot): Without root, there isn't a 100% guaranteed bypass because IDFC checks deep into unlocked bootloader and environment flags.
+
+You can try these quick steps first to see if it lets you through:
+- Ensure Developer Options and USB Debugging are turned completely OFF in Settings.
+- Clear data and cache for the IDFC app, then reboot.
+- Verify Play Integrity passes Device integrity (Play Store > Settings > About > Play Protect certification).
+
+If it still detects the environment after that, setting up SukiSU with the IsolPolicy module (https://t.me/OxygenOSSweet/44969) is currently the only tested method to completely hide it.
+----------------------------------------
+[2026-11-27 12:03] (Dev): Without Root Not Possible?
+----------------------------------------
+[2026-11-27 12:02] (aizen): Wo crdroid ka sweet wala group main
+----------------------------------------
+[2026-11-27 12:01] (aizen): Mila?
+----------------------------------------
+[2026-11-27 11:58] (ColorOS Sweet Assistant Bot): Thanks for the detailed breakdown! Here is where those stand:
+
+• Camera 1080p 60fps glitch: Logged this report. For stabilized and 60fps video recording on v181, standard GCam ports (BSG / AGC) work smoothly in the meantime.
+• Auto-brightness & battery/thermal drain: Both are known issues we are tracking on v181. Turning off 'Lift to wake' in settings and disabling blur in Sweet Extras helps keep the battery drain under control.
+• Double tap to lock: Check Settings > Home screen & Lock screen and ensure 'Double-tap to lock' is toggled on, as it is disabled by default on clean flash.
+----------------------------------------
+[2026-11-27 11:58] (ColorOS Sweet Assistant Bot): IDFC First Bank is notoriously strict with unlocked bootloaders and flags custom environments as root even when unrooted.
+
+A couple quick checks:
+• Does Play Integrity pass Device integrity on your device?
+• Do other UPI / banking apps (GPay, PhonePe, etc.) work fine?
+
+If you need IDFC working right now, the verified workaround is setting up SukiSU Nova with the IsolPolicy module to isolate and hide the unlocked environment from banking apps (guide & module: https://t.me/OxygenOSSweet/44969).
+----------------------------------------
+[2026-11-27 11:57] (Jax): i just clean flash v181........KNOWN BUGS: in cam app 60fps in 1080p not working camera is glitch when turn this on.............brightness slider not working in auto mode.......double tap in home screeen not work....too much heat and my battry is new but face high drain..
+----------------------------------------
+[2026-11-27 11:56] (Dev): IDFC First Bank App Not Working 
+It's Detect Root But By Default Not Rooted
+----------------------------------------
+[2026-11-27 11:51] (! DARK): @isthatyouaizen nhi hua bhai
+----------------------------------------
+[2026-11-27 11:48] (☕Ömer ☕): Ok
+----------------------------------------
+[2026-11-27 11:47] (ColorOS Sweet Assistant Bot): It's tracked for the upcoming update, but there's no ETA right now since releases are temporarily paused while Shravan takes a break (https://t.me/OxygenOSSweet/45515).
+
+Hang tight for now and keep an eye on the group or updates channel (@OxygenOSSweetUpdates) for when the next release drops!
+----------------------------------------
+[2026-11-27 11:47] (☕Ömer ☕): When will the problem be fixed?
+----------------------------------------
+[2026-11-27 11:46] (ColorOS Sweet Assistant Bot): Ah, sunlight mode! Under bright daylight the screen kicks into high brightness mode (HBM) to stay readable, which naturally burns through battery much faster. On top of that, we're tracking a known bug on v181 where brightness gets stuck at 100% under bright light even with auto-brightness toggled off.
+
+Keeping the slider managed indoors and avoiding staying pinned at peak brightness when not needed will definitely help save some juice.
+----------------------------------------
+[2026-11-27 11:45] (☕Ömer ☕): .
+----------------------------------------
+[2026-11-27 11:45] (☕Ömer ☕): Screen brightness increases in daylight.
+----------------------------------------
+[2026-11-27 11:44] (ColorOS Sweet Assistant Bot): What was it? I can't view video clips directly — let me know what setting or app was causing it!
+----------------------------------------
+[2026-11-27 11:43] (☕Ömer ☕): Teacher, I just realized what the problem is.
+----------------------------------------
+[2026-11-27 11:42] (Rose): Hey there Ahmad ~, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 11:42] (! DARK): Bhai flimware diyo bhul gya kha se milti h
+----------------------------------------
+[2026-11-27 11:40] (ColorOS Sweet Assistant Bot): Anytime! Enjoy the ROM, and let us know if anything else comes up.
+----------------------------------------
+[2026-11-27 11:40] (☕Ömer ☕): Ok thanks
+----------------------------------------
+[2026-11-27 11:39] (aizen): Ha kar kar
+----------------------------------------
+[2026-11-27 11:39] (ColorOS Sweet Assistant Bot): Glad to hear everything is up and running! Just a heads up: that custom display kernel is almost certainly the main reason for the rapid battery drain, as third-party kernels lack the proper power management profiles for ColorOS.
+
+To save as much juice as possible on that setup, definitely make sure 'Lift to wake' is disabled in settings and keep blur toggled off inside the Sweet Extras app.
+----------------------------------------
+[2026-11-27 11:39] (☕Ömer ☕): I understand, sir, but I did a clean flash and installed the ROM, and the touchscreen didn't work. So I installed the screen kernel, and the touchscreen started working. The ROM works flawlessly; everything is working. Thank you to everyone involved.
+----------------------------------------
+[2026-11-27 11:39] (! DARK): Dlta
+----------------------------------------
+[2026-11-27 11:38] (aizen): Waise hi dalde
+----------------------------------------
+[2026-11-27 11:38] (KamuJahat21): Try change apn or reflash rom with flashing fw first
+----------------------------------------
+[2026-11-27 11:38] (! DARK): Jis rom m hu
+----------------------------------------
+[2026-11-27 11:38] (! DARK): Rom reflash kru ya ese hi daal di
+----------------------------------------
+[2026-11-27 11:37] (aizen): Ekbar wo firmware try kar , isse bhi prblm hota ha , mera hua tha jab maine miui12 stock use Kiya tha
+----------------------------------------
+[2026-11-27 11:37] (! DARK): Lgta mujhe bhi rona padega
+----------------------------------------
+[2026-11-27 11:37] (ColorOS Sweet Assistant Bot): Yeah, that's a known issue on v181 right now — attempting to delete or clear biometrics (Face ID, fingerprint, or PIN) causes an immediate reboot. We've got this tracked.
+
+For now, avoid trying to remove your lock screen credentials so you don't trigger random reboots.
+----------------------------------------
+[2026-11-27 11:36] (Zenith): sir when i try to remove face id phone reboot instantly
+----------------------------------------
+[2026-11-27 11:36] (aizen): Usdeen maine bahut roya
+----------------------------------------
+[2026-11-27 11:36] (! DARK): Chud gaye
+----------------------------------------
+[2026-11-27 11:36] (aizen): ₹150 liya mkc
+----------------------------------------
+[2026-11-27 11:36] (aizen): Repair shop
+----------------------------------------
+[2026-11-27 11:36] (aizen): Maine sab try Kiya tha , stock rom se a to z
+----------------------------------------
+[2026-11-27 11:35] (! DARK): Esa n bol tune kese fix kra?
+----------------------------------------
+[2026-11-27 11:35] (aizen): Ha ekbar try kar , agar nhi hua to internet ic done
+----------------------------------------
+[2026-11-27 11:35] (! DARK): Pr mene rom change kri
+----------------------------------------
+[2026-11-27 11:35] (! DARK): Same yahi hua hai
+----------------------------------------
+[2026-11-27 11:35] (aizen): Rom yumexi ka cos tha , tobrut se xothic gya , mkc tower gyab
+----------------------------------------
+[2026-11-27 11:35] (! DARK): Flimware se sahi ho gya?
+----------------------------------------
+[2026-11-27 11:35] (aizen): Mera bhi hua tha
+----------------------------------------
+[2026-11-27 11:34] (! DARK): Sim work kr rhi thi 1.5 ghnte phele or jese hi mene rom change kri bnd kr diya work krna
+----------------------------------------
+[2026-11-27 11:33] (aizen): Flash latest firmware or it's an hardware issue
+----------------------------------------
+[2026-11-27 11:33] (aizen): 2 possibilities
+----------------------------------------
+[2026-11-27 11:33] (aizen): Damn
+----------------------------------------
+[2026-11-27 11:33] (! DARK): Off
+----------------------------------------
+[2026-11-27 11:33] (aizen): Turn it on
+----------------------------------------
+[2026-11-27 11:32] (ColorOS Sweet Assistant Bot): If you're feeling jitter or stutters on v181, turning off blur inside the Sweet Extras app helps a lot with animation smoothness (especially around recents and app opening/closing). Also check under Settings > Display & brightness that your refresh rate is set to 120Hz.
+----------------------------------------
+[2026-11-27 11:32] (ColorOS Sweet Assistant Bot): Higher background load and idle drain are known issues on v180/v181 that we're tracking. In the meantime, you can noticeably reduce the drain by turning off 'Lift to wake' in settings and disabling blur inside the Sweet Extras app.
+
+Which build version are you currently on, and did you clean or dirty flash?
+----------------------------------------
+[2026-11-27 11:32] (aizen): Do this
+----------------------------------------
+[2026-11-27 11:31] (aizen): See if radio power turning on or not
+----------------------------------------
+[2026-11-27 11:31] (aizen): *#*#4636#*#*
+----------------------------------------
+[2026-11-27 11:31] (macchiato): Prob fw problem
+----------------------------------------
+[2026-11-27 11:31] (! DARK): No signal and no call working
+----------------------------------------
+[2026-11-27 11:30] (aizen): Or no service
+----------------------------------------
+[2026-11-27 11:30] (aizen): Emergency call
+----------------------------------------
+[2026-11-27 11:30] (aizen): What it says?
+----------------------------------------
+[2026-11-27 11:30] (! DARK): Like this?
+----------------------------------------
+[2026-11-27 11:30] (! DARK): And then I flash axion but not fix
+----------------------------------------
+[2026-11-27 11:30] (aizen): Ts happened to me on stock ✌️✌️
+----------------------------------------
+[2026-11-27 11:29] (𝙽𝙾𝙾𝙱.𝙰𝙵): Fr
+----------------------------------------
+[2026-11-27 11:29] (aizen): Flash it
+----------------------------------------
+[2026-11-27 11:29] (! DARK): No
+----------------------------------------
+[2026-11-27 11:29] (𝙽𝙾𝙾𝙱.𝙰𝙵): Flashed latest fw ?
+----------------------------------------
+[2026-11-27 11:29] (! DARK): Pls help
+----------------------------------------
+[2026-11-27 11:29] (𝙽𝙾𝙾𝙱.𝙰𝙵): 181 so far good for me most of the issues where fixed in there
+----------------------------------------
+[2026-11-27 11:29] (! DARK): But sim card not working on aosp
+----------------------------------------
+[2026-11-27 11:28] (! DARK): When. I update ota it bootlooping and I change rom to infinity x
+----------------------------------------
+[2026-11-27 11:28] (Dev): Some Times Feel Jittery
+
+1st Update No Jittery But Latest Update Jittery little there
+----------------------------------------
+[2026-11-27 11:27] (! DARK): Anyone facing sim card issue like this
+----------------------------------------
+[2026-11-27 11:27] (ColorOS Sweet Assistant Bot): Anytime! Let me know if you run into anything else.
+----------------------------------------
+[2026-11-27 11:27] (Ronak): Thanks for replying
+----------------------------------------
+[2026-11-27 11:27] (☕Ömer ☕): Why does this ROM drain the battery so quickly?
+----------------------------------------
+[2026-11-27 11:27] (Rose): https://telegra.ph/Flashing-Guide-02-10
+----------------------------------------
+[2026-11-27 11:27] (Wxezd 🅴): #flashing-guide
+----------------------------------------
+[2026-11-27 11:27] (Rose): List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-11-27 11:27] (Wxezd 🅴): /notes
+----------------------------------------
+[2026-11-27 11:26] (Rose): Hey there Wxezd 🅴, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 11:23] (ColorOS Sweet Assistant Bot): If you mean the Leica/MIUI camera port, those usually don't work on ColorOS since they rely on MIUI/HyperOS frameworks. 
+
+If you're looking for a solid alternative camera, standard GCam ports (like BSG or AGC) work out of the box without issues.
+----------------------------------------
+[2026-11-27 11:22] (Ronak): Can I install Holybear camera app ?
+----------------------------------------
+[2026-11-27 11:20] (ColorOS Sweet Assistant Bot): Got it, thanks for confirming! Updated the issue with your details (stock kernel, updated from v177 to v181 via OTA, persistent max brightness under bright light even with auto-brightness disabled). We've got this tracked.
+----------------------------------------
+[2026-11-27 11:20] (Rino): • No
+• stock kernel, came with v177 zip, and got updated to v181 via ota
+----------------------------------------
+[2026-11-27 11:19] (ColorOS Sweet Assistant Bot): Logged this, thanks for the report. Auto-brightness behaving erratically and sunlight boost pinning brightness to max even when toggled off is something we're tracking on v181.
+
+A couple quick checks:
+• Does locking and unlocking the screen or rebooting temporarily reset the brightness slider, or does it stay stuck at 100%?
+• Are you on the stock kernel without modules, and was this updated via dirty flash?
+----------------------------------------
+[2026-11-27 11:18] (Rino): Currently, in V181 is having an issue where the auto-brightness isn't working correctly. Even when I turn the auto-brightness off, the brightness suddenly jumps to full while on sunlight or high lighting area and won't decrease. If I turn the auto-brightness back on, it doesn't work at all. This seems to be a bug. I don't know
+----------------------------------------
+[2026-11-27 11:17] (ColorOS Sweet Assistant Bot): Ah my bad, the portal web interface is styled just like the ColorOS updater screen!
+
+Several users are seeing the same thing right now — the site landing page is only listing v177/earlier builds and hasn't indexed v181 yet. I've logged this for the portal.
+
+In the meantime, definitely don't try flashing v184 since people are getting stuck at the Mi logo on that one. Hang tight on your current build until the download listings get sorted.
+----------------------------------------
+[2026-11-27 11:17] (Faiz): no, it's from the link u gave me
+----------------------------------------
+[2026-11-27 11:16] (ColorOS Sweet Assistant Bot): That's the built-in Software Update app on your phone. To grab v181, open https://ota.serverhive.in directly in your web browser (Chrome/Firefox) instead. You'll find the packages and download links listed there.
+----------------------------------------
+[2026-11-27 11:16] (Faiz): It's only shows v177
+----------------------------------------
+[2026-11-27 11:16] (Faiz): no v181 here
+----------------------------------------
+[2026-11-27 11:16] (ColorOS Sweet Assistant Bot): Releases are paused for now while Shravan takes a break (https://t.me/OxygenOSSweet/45515). There's no ETA for the next build yet, so for now v181 from https://ota.serverhive.in is the best one to stay on.
+----------------------------------------
+[2026-11-27 11:16] (ColorOS Sweet Assistant Bot): Got it, thanks for the details! Logged your report (dirty flash, unrooted stock).
+
+Since it was dirty flashed, background indexing can chew through some battery right after updating, but idle drain on v181 is definitely something we're tracking. In the meantime, keeping 'Lift to wake' off and disabling blur in Sweet Extras helps keep it under control.
+----------------------------------------
+[2026-11-27 11:16] (Zenith): sir when next update?
+----------------------------------------
+[2026-11-27 11:16] (Dev): Dirty Flash
+No Root
+----------------------------------------
+[2026-11-27 11:16] (ColorOS Sweet Assistant Bot): You can download the v181 package directly from the OTA portal at https://ota.serverhive.in (also linked in the v181 release post here: https://t.me/OxygenOSSweet/45180).
+----------------------------------------
+[2026-11-27 11:15] (Faiz): where is the link for v181 sir?
+----------------------------------------
+[2026-11-27 11:15] (ColorOS Sweet Assistant Bot): Nope, nobody has reported booting successfully on v184 yet — everyone who tried dirty flashing it over v181 got stuck at the Mi logo. Definitely stay on v181 for now and avoid updating to v184.
+----------------------------------------
+[2026-11-27 11:15] (𝙽𝙾𝙾𝙱.𝙰𝙵): Okay and anyone booted ?
+----------------------------------------
+[2026-11-27 11:14] (anggaa): idk, just try another, let the dev rest
+----------------------------------------
+[2026-11-27 11:13] (Jax): how??
+----------------------------------------
+[2026-11-27 11:13] (Ŧàķàŧò): On site only v176
+----------------------------------------
+[2026-11-27 11:13] (Jax): where is v184
+----------------------------------------
+[2026-11-27 11:12] (anggaa): server error maybe, try v184
+----------------------------------------
+[2026-11-27 11:11] (Ŧàķàŧò): Where v181?
+----------------------------------------
+[2026-11-27 11:11] (ColorOS Sweet Assistant Bot): Anytime! Let us know if anything else pops up.
+----------------------------------------
+[2026-11-27 11:11] (Faiz): ok sir tysm
+----------------------------------------
+[2026-11-27 11:10] (Rose): Hey there Ŧàķàŧò, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 11:10] (ColorOS Sweet Assistant Bot): ColorOS settings only expose the standard 60Hz and 120Hz modes configured for sweet, so custom dtbo modes added by third-party kernels won't show up in the system refresh rate menu.
+
+Also, custom kernels generally lead to higher heat, unexpected drain, and driver quirks on this ROM. If you want to keep temps down, your best bet is sticking with the 60Hz (Standard) toggle in Settings, or running stock kernel and turning off blur in the Sweet Extras app if you prefer 120Hz.
+----------------------------------------
+[2026-11-27 11:10] (Faiz): I'm in v180 right now, and I use reforge kernel that give 90hz support to dtbo, but I didn't see any options in settings to set 90hz display
+----------------------------------------
+[2026-11-27 11:10] (Rose): Hey there ☕Ömer ☕, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 11:09] (ColorOS Sweet Assistant Bot): You can set it to 60Hz under Settings > Display & brightness > Screen refresh rate > Standard (sweet natively toggles between 60Hz and 120Hz, 90Hz isn't supported out of the box).
+
+If you prefer keeping 120Hz, turning off blur in the Sweet Extras app helps reduce thermal load and battery drain significantly. Are you currently on v181 stock kernel, and did you clean or dirty flash?
+----------------------------------------
+[2026-11-27 11:08] (Rose): https://telegra.ph/Flashing-Guide-02-10
+----------------------------------------
+[2026-11-27 11:08] (Jax): #flashing-guide
+----------------------------------------
+[2026-11-27 11:07] (Faiz): my phone gets really hot when I use 120hz
+----------------------------------------
+[2026-11-27 11:06] (Panji): take a break brother. Don't let the release tire you out. Take it easy, don't rush.
+----------------------------------------
+[2026-11-27 11:06] (ColorOS Sweet Assistant Bot): You can find it on the portal at https://ota.serverhive.in — all the previous builds are listed there (also linked in the v181 announcement: https://t.me/OxygenOSSweet/45180). Check through the downloads list on the site to grab the v181 full zip.
+----------------------------------------
+[2026-11-27 11:06] (Faiz): how to set refresh rate 60-90hz sir?
+----------------------------------------
+[2026-11-27 11:05] (Jax): did not able to see in download
+----------------------------------------
+[2026-11-27 11:04] (Shohedul): brother v181 was perfect
+----------------------------------------
+[2026-11-27 11:04] (Jax): where is v181 build???
+----------------------------------------
+[2026-11-27 11:03] (ColorOS Sweet Assistant Bot): On stock kernel, apps like Ana Vodafone often crash immediately if they detect root environment or zygote hooks. Using AGNi works around it for you because of its built-in hide features, but as you know it breaks keyboard/touch drivers.
+
+Have you tried using SukiSU Nova alongside the IsolPolicy LSPosed module (https://t.me/OxygenOSSweet/44969) on stock kernel? That's been the cleanest way to pass aggressive banking detection here without needing a custom kernel.
+
+Also, which build version are you currently running, and what root modules do you have active?
+----------------------------------------
+[2026-11-27 11:03] (Youssef): Ana vodafone app crashes if i use same modules and switch to agni it works normally
+----------------------------------------
+[2026-11-27 11:00] (Shravan): I'll take a break, users can pick their best build from ota.serverhive.in
+----------------------------------------
+[2026-11-27 10:59] (ColorOS Sweet Assistant Bot): The stock kernel that comes with the ROM already supports KernelSU and SukiSU out of the box (https://t.me/OxygenOSSweet/44971) — you don't need to flash a custom kernel, just install the manager APK. Custom kernels like AGNi or Neon aren't recommended since they break touch drivers and keyboard input.
+----------------------------------------
+[2026-11-27 10:58] (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): Ksu supp kernel for cos 17 sweet
+----------------------------------------
+[2026-11-27 10:57] (KamuJahat21): Please dont, just go ahead
+----------------------------------------
+[2026-11-27 10:57] (Rose): Hey there 𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 10:55] (anggaa): bro what?
+----------------------------------------
+[2026-11-27 10:54] (Shravan): That's all, enough of updates. Ceasing all the releases, hate how this is going.
+----------------------------------------
+[2026-11-27 10:53] (ColorOS Sweet Assistant Bot): Logged. Did you dirty flash the full v184 zip in OrangeFox over v181, and were you rooted (Magisk/KSU) or using any modules? If you need to recover without losing data right now, booting into OrangeFox and dirty flashing your previous v181 zip can get you back up.
+----------------------------------------
+[2026-11-27 10:53] (ColorOS Sweet Assistant Bot): Battery drain and idle wakeups on v181 are a known issue we're tracking. In the meantime, keeping 'Lift to wake' disabled and turning off blur effects in the Sweet Extras app helps cut down on idle drain. Quick questions for our triage: did you clean or dirty flash v181, and are you running any root modules or a custom kernel?
+----------------------------------------
+[2026-11-27 10:52] (0-0-0): yeah back to aosp 😂
+----------------------------------------
+[2026-11-27 10:51] (Shohedul): I got bootlooped
+----------------------------------------
+[2026-11-27 10:51] (! DARK): And change rom to infinity x for boot
+----------------------------------------
+[2026-11-27 10:50] (0-0-0): same 🗿
+----------------------------------------
+[2026-11-27 10:50] (! DARK): Yes
+----------------------------------------
+[2026-11-27 10:50] (0-0-0): Are you still bootlooping?
+----------------------------------------
+[2026-11-27 10:49] (ColorOS Sweet Assistant Bot): So far 3 users in the group reported getting stuck at the Mi logo when dirty flashing v184 over v181. We're looking into what's causing it, so definitely hold off on dirty flashing v184 for now or make sure you have a full backup in OrangeFox beforehand.
+----------------------------------------
+[2026-11-27 10:49] (𝙽𝙾𝙾𝙱.𝙰𝙵): Can you tell me how many user got bootlooped while going to 184 from 181 ? Thank s
+----------------------------------------
+[2026-11-27 10:48] (Dev): Faced Battery Draining Issue
+----------------------------------------
+[2026-11-27 10:43] (ColorOS Sweet Assistant Bot): Yes, download the full v181 package from the portal and dirty flash it in OrangeFox without wiping or formatting data. Since v184 never fully booted into the OS, dirty flashing back can often get you back up without data loss.
+
+Just keep in mind that downgrading builds normally requires a clean flash with format data (https://t.me/OxygenOSSweet/45381), so if it still bootloops after dirty flashing v181, you would need to format data ('yes').
+----------------------------------------
+[2026-11-27 10:43] (anggaa): so i donwload the full package file v181 and dirty flash the full rom
+----------------------------------------
+[2026-11-27 10:41] (ColorOS Sweet Assistant Bot): Error 1 in OrangeFox usually happens if the zip file got corrupted during download, or if you're trying to flash an incremental (delta) package instead of the full ROM.
+
+A couple quick checks:
+• What is the exact filename and size of the zip you're flashing (is it the full ~8GB file or a smaller delta)?
+• What text appears right above "Error 1" in the recovery console?
+----------------------------------------
+[2026-11-27 10:41] (Rose): Hey there Dayat, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 10:40] (anggaa): hm
+----------------------------------------
+[2026-11-27 10:40] (! DARK): Not working when I flash it show error 1
+----------------------------------------
+[2026-11-27 10:39] (ColorOS Sweet Assistant Bot): You can grab the full v181 package directly from the OTA portal at https://ota.serverhive.in (also linked in the v181 release post: https://t.me/OxygenOSSweet/45180). Just dirty flash that zip over in OrangeFox without wiping data and you should be good to go.
+----------------------------------------
+[2026-11-27 10:39] (anggaa): where can i get the v181 zip file
+----------------------------------------
+[2026-11-27 10:37] (ColorOS Sweet Assistant Bot): Got it, thanks for confirming! Logged that you dirty flashed the full zip in OrangeFox with no modules.
+
+While this is being checked out, you can boot back into OrangeFox and dirty flash the previous v181 zip over it (without formatting data) to get your phone booting again and keep your data safe.
+----------------------------------------
+[2026-11-27 10:37] (anggaa): in ofox and im not using any modules
+----------------------------------------
+[2026-11-27 10:35] (ColorOS Sweet Assistant Bot): We're seeing a few reports of this hanging on the Mi logo when dirty flashing v184 over v181. Logged your report as well.
+
+Quick questions to help track down why:
+• Did you flash the full v184 package in OrangeFox or apply a delta via the updater?
+• Did you have root (Magisk/KSU), any modules, or a custom kernel installed?
+
+If you need your phone working right now without wiping data, boot into OrangeFox and dirty flash your previous v181 zip.
+----------------------------------------
+[2026-11-27 10:34] (anggaa): from 181 to 184 update bootloop
+----------------------------------------
+[2026-11-27 10:32] (Rose): Hey there professor🌘, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-27 10:29] (ColorOS Sweet Assistant Bot): Anytime! Let us know how it goes if you end up updating.
+----------------------------------------
+[2026-11-27 10:28] (Panji): okay then, thanks
+----------------------------------------
+[2026-11-27 10:28] (ColorOS Sweet Assistant Bot): Normally no, updates don't require a clean flash unless you're switching from another ROM or downgrading. But a couple of users just reported hanging at the Mi logo dirty flashing v184 over v181, so definitely make a backup in OrangeFox before updating.
+----------------------------------------
+[2026-11-27 10:28] (ColorOS Sweet Assistant Bot): A few quick questions so we can look into it:
+
+• Did you dirty flash the full v184 package in OrangeFox over v181?
+• Were you rooted (KSU/Magisk), using any modules, or on a custom kernel?
+
+If you need to get back in without losing data, boot into OrangeFox and try dirty flashing your previous v181 zip.
+----------------------------------------
+[2026-11-27 10:27] (Panji): mandatory clean flash?
+----------------------------------------
+[2026-11-27 10:26] (Sinope [N9500/sweet]): flash Again but format data this time
+----------------------------------------
+[2026-11-27 10:25] (0-0-0): lazy cleaning
+----------------------------------------
+[2026-11-27 10:25] (! DARK): 🙃so download again 8gb file?
+----------------------------------------
+[2026-11-27 10:24] (Sinope [N9500/sweet]): than
+----------------------------------------
+[2026-11-27 10:24] (Sinope [N9500/sweet]): Clean flash thab
+----------------------------------------
+[2026-11-27 10:24] (! DARK): Same
+----------------------------------------
+[2026-11-27 10:24] (0-0-0): stuck mi logo when update from v181
+----------------------------------------
+[2026-11-27 10:22] (ColorOS Sweet Assistant Bot): Yes, exactly! Since you're on v180, download that v180-to-v184 delta zip.
+
+You have two ways to install it:
+1. Direct from system: Go to Settings > About device > Software update, tap the 3 dots in the top-right corner, select 'Local install', and choose that downloaded zip (https://t.me/OxygenOSSweet/45008).
+2. Recovery: Reboot to OrangeFox, locate the downloaded zip, and flash it without wiping or formatting anything (https://t.me/OxygenOSSweet/45105).
+
+If you have root or any modified partitions and the delta throws an error, dirty flash the full v184 package instead.
+----------------------------------------
+[2026-11-27 10:21] (ColorOS Sweet Assistant Bot): Got it, updating from v180 to v181. 
+
+To get back up right now: boot into OrangeFox and dirty flash the full v181 ROM zip from https://ota.serverhive.in (don't format data, just flash over). That should fix the bootloop and keep your data safe.
+
+A couple quick checks for our triage:
+- Did you update using the built-in updater (OTA) or manually flash a zip in recovery?
+- Did you have root (Magisk/KSU), any modules, or a custom kernel installed on v180?
+----------------------------------------
+[2026-11-27 10:21] (Ali): Shall I install and flash this manualy right
+----------------------------------------
+[2026-11-27 10:21] (! DARK): V180
+----------------------------------------
+[2026-11-27 10:20] (ColorOS Sweet Assistant Bot): Let's get you back up and running. A few quick questions so we can help sort it out:
+
+• What build version were you on before updating, and did you update through the built-in updater or flash a zip manually in recovery?
+• Were you rooted (Magisk/KSU) or running any modules or a custom kernel?
+• Can you still access OrangeFox recovery right now?
+
+If you can get into recovery, dirty flashing the full ROM zip from https://ota.serverhive.in without wiping data usually gets you past OTA bootloops.
+----------------------------------------
+[2026-11-27 10:19] (! DARK): When I update i goes to bootloop
+----------------------------------------
+[2026-11-27 10:19] (ColorOS Sweet Assistant Bot): OrangeFox doesn't always auto-run the OTA script after rebooting. You can flash it manually:
+
+1. In OrangeFox, navigate to the `.ota` folder on your internal storage and flash the downloaded zip inside without wiping data (https://t.me/OxygenOSSweet/45105).
+2. If it fails to install with an error (usually happens if you're rooted or have modified system partitions), download the full ROM package from https://ota.serverhive.in and dirty flash it in OrangeFox without wiping data (https://t.me/OxygenOSSweet/45283).
+----------------------------------------
+[2026-11-27 10:18] (Ali): I installed this twice it goes to the recovery then I boot back up it show me again this
+----------------------------------------
+[2026-11-27 10:16] (Dhruvv): Ohhhkkm
+----------------------------------------
