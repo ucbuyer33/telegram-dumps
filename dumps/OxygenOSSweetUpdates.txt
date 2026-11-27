@@ -1,47 +1,42 @@
-[2026-11-27 03:55] (OxygenOSSweetUpdates): ColorOS Sweet v181 is live — rolled out to 100% of users!
-
-Changelogs, downloads, and full details: https://ota.serverhive.in
-
----
-
-The last 3 days have been wild — tons of bug fixes, optimizations, and polish packed in back-to-back. The best part is that most of this was one-time groundwork, so going forward, new upstream ColorOS updates should land much faster (likely same-day) now that everything is dialed in.
-
-After maybe one more small incremental update, we'll be taking a short breather on releases and will pick right back up when the next upstream base drops (e.g., the December security patch).
-
-It's honestly crazy how fast things have moved while keeping an OEM-level experience. What started as a tiny boredom-driven hobby project has quickly grown into something really special — thank you all for sticking around, testing, and supporting it!
-
-Also, we've added an autonomous AI support assistant to the group to help with any questions you have. You can report bugs and share logcats directly with it too — everything gets tracked for the next major update.
-
-Thanks everyone!
+[2026-11-22 11:30] #72 (OxygenOSSweetUpdates): long time no see
 ----------------------------------------
-[2026-11-25 07:40] (OxygenOSSweetUpdates): Insane! 🔥
+[2026-11-22 11:31] #73 (OxygenOSSweetUpdates): we're making a comeback
 ----------------------------------------
-[2026-11-25 04:05] (OxygenOSSweetUpdates): Any more bugs? : D
+[2026-11-23 09:48] #74 (OxygenOSSweetUpdates): #ColorOS #Port #A17 #EROFS #Sweet #Sweetin #ROM
+**ColorOS 17 — PORT | Android 17**
+**Released:** __23/11/'26__
+
+▪️ [Download](https://ota.serverhive.in/downloads/ColorOS17-sweet-v161-20261123.zip) | [Mirror](https://gofile.io/d/OwA9Y76j)
+▪️ [Screenshots](https://t.me/OxygenOSSweet/42415)
+▪️ [Support](https://t.me/OxygenOSSweet) | [Channel](https://t.me/OxygenOSSweetUpdates)
+▪️ MD5: `1d4e79a1213ed5002ac760f4eecd2fe1`
+
+**Notes:**
+• EROFS build
+• Seamless OTA updates supported (monthly & bi-monthly)
+• Flash using the latest official OrangeFox Recovery
+• Give the device at least 15 minutes to settle after initial boot
+
+**Bugs:**
+• Everything tested is working and stable
+
+**Credits:**
+• ServerHive (@ServerRentals) for sponsoring infrastructure for OTA
+• VantomKernel team for their work on the kernel source
+• @yupdrugs for testing
+
+**By** @Shra1V32
+**Follow** @OxygenOSSweetUpdates
+**Join** @OxygenOSSweet
 ----------------------------------------
-[2026-11-25 03:58] (OxygenOSSweetUpdates): New Public Preview Release, v176
+[2026-11-23 16:56] #76 (OxygenOSSweetUpdates) [replying to #74]: * We've fixed the OTA server which fixes the mid download interrupt issues
+* A new OTA update v162 will land shortly with the Oplus camera fixes
 
-Full Package: https://ota.serverhive.in/downloads/ColorOS17-sweet-v176-20261124.zip
-
-Changelogs:
-
-- FM Radio: Restores the built-in FM Radio app for wired headphones.
- - Charging: Adds custom charging limit and bypass charging, and improves PC USB / Power Delivery fast-charging detection.
- - Haptics: Fixes an issue where system touch vibration (including in the notification panel) could continue when System haptics is turned off, and fixes
-   ringtone/alarm vibration previews.
- - Communication: Fixes manual carrier network selection and NFC Quick Settings tile responsiveness.
- - Camera: Supports both 1080p 120 fps and 720p 240 fps slow-motion recording and improves cold startup stability.
- - Biometrics & Privacy: Improves Face Unlock and App Lock / privacy password reliability across reboots and multiple user profiles.
- - Performance: Restores real-time FPS display in Game Assistant and improves overall system stability.
+We'll follow up with more updates as we learn more!
 ----------------------------------------
-[2026-11-24 17:33] (OxygenOSSweetUpdates): We'll continue releasing updates as users report bugs. Thanks to OTA updates, both you and I will be able to roll out updates seamlessly without any hassle.
-
-Our current focus is to make the port as stable and reliable as possible rather than rushing into adding mods, hacks, spoofs, etc. We'll eventually get there, but our priority will always remain fixing reported bugs and improving overall stability.
-
-Thanks for your continued feedback and support!
+[2026-11-24 04:22] #77 (OxygenOSSweetUpdates): We're going to release an OTA update v165 with fixes to all the reported issues yesterday, it'll land shortly within a few hrs.
 ----------------------------------------
-[2026-11-24 11:01] (OxygenOSSweetUpdates): We'll release the OTA update once everything is confirmed stable by the users.
-----------------------------------------
-[2026-11-24 11:00] (OxygenOSSweetUpdates): Preview Release URL, v172: https://ota.serverhive.in/downloads/ColorOS17-sweet-v172-20261124.zip
+[2026-11-24 11:00] #79 (OxygenOSSweetUpdates): Preview Release URL, v172: https://ota.serverhive.in/downloads/ColorOS17-sweet-v172-20261124.zip
 
 **Changelogs:**
 
@@ -86,41 +81,46 @@ Thanks for your continued feedback and support!
 ** Important notes**
  - If you previously enrolled fingerprints on an earlier build and experience unlock issues after updating, re-enroll your fingerprints in Settings.
 ----------------------------------------
-[2026-11-24 04:22] (OxygenOSSweetUpdates): We're going to release an OTA update v165 with fixes to all the reported issues yesterday, it'll land shortly within a few hrs.
+[2026-11-24 11:01] #80 (OxygenOSSweetUpdates) [replying to #79]: We'll release the OTA update once everything is confirmed stable by the users.
 ----------------------------------------
-[2026-11-23 16:56] (OxygenOSSweetUpdates): * We've fixed the OTA server which fixes the mid download interrupt issues
-* A new OTA update v162 will land shortly with the Oplus camera fixes
+[2026-11-24 17:33] #81 (OxygenOSSweetUpdates): We'll continue releasing updates as users report bugs. Thanks to OTA updates, both you and I will be able to roll out updates seamlessly without any hassle.
 
-We'll follow up with more updates as we learn more!
+Our current focus is to make the port as stable and reliable as possible rather than rushing into adding mods, hacks, spoofs, etc. We'll eventually get there, but our priority will always remain fixing reported bugs and improving overall stability.
+
+Thanks for your continued feedback and support!
 ----------------------------------------
-[2026-11-23 09:48] (OxygenOSSweetUpdates): #ColorOS #Port #A17 #EROFS #Sweet #Sweetin #ROM
-**ColorOS 17 — PORT | Android 17**
-**Released:** __23/11/'26__
+[2026-11-25 03:58] #82 (OxygenOSSweetUpdates) [replying to #80]: New Public Preview Release, v176
 
-▪️ [Download](https://ota.serverhive.in/downloads/ColorOS17-sweet-v161-20261123.zip) | [Mirror](https://gofile.io/d/OwA9Y76j)
-▪️ [Screenshots](https://t.me/OxygenOSSweet/42415)
-▪️ [Support](https://t.me/OxygenOSSweet) | [Channel](https://t.me/OxygenOSSweetUpdates)
-▪️ MD5: `1d4e79a1213ed5002ac760f4eecd2fe1`
+Full Package: https://ota.serverhive.in/downloads/ColorOS17-sweet-v176-20261124.zip
 
-**Notes:**
-• EROFS build
-• Seamless OTA updates supported (monthly & bi-monthly)
-• Flash using the latest official OrangeFox Recovery
-• Give the device at least 15 minutes to settle after initial boot
+Changelogs:
 
-**Bugs:**
-• Everything tested is working and stable
-
-**Credits:**
-• ServerHive (@ServerRentals) for sponsoring infrastructure for OTA
-• VantomKernel team for their work on the kernel source
-• @yupdrugs for testing
-
-**By** @Shra1V32
-**Follow** @OxygenOSSweetUpdates
-**Join** @OxygenOSSweet
+- FM Radio: Restores the built-in FM Radio app for wired headphones.
+ - Charging: Adds custom charging limit and bypass charging, and improves PC USB / Power Delivery fast-charging detection.
+ - Haptics: Fixes an issue where system touch vibration (including in the notification panel) could continue when System haptics is turned off, and fixes
+   ringtone/alarm vibration previews.
+ - Communication: Fixes manual carrier network selection and NFC Quick Settings tile responsiveness.
+ - Camera: Supports both 1080p 120 fps and 720p 240 fps slow-motion recording and improves cold startup stability.
+ - Biometrics & Privacy: Improves Face Unlock and App Lock / privacy password reliability across reboots and multiple user profiles.
+ - Performance: Restores real-time FPS display in Game Assistant and improves overall system stability.
 ----------------------------------------
-[2026-11-22 11:31] (OxygenOSSweetUpdates): we're making a comeback
+[2026-11-25 04:05] #83 (OxygenOSSweetUpdates): Any more bugs? : D
 ----------------------------------------
-[2026-11-22 11:30] (OxygenOSSweetUpdates): long time no see
+[2026-11-25 07:40] #84 (OxygenOSSweetUpdates): Insane! 🔥
+----------------------------------------
+[2026-11-27 03:55] #85 (OxygenOSSweetUpdates): ColorOS Sweet v181 is live — rolled out to 100% of users!
+
+Changelogs, downloads, and full details: https://ota.serverhive.in
+
+---
+
+The last 3 days have been wild — tons of bug fixes, optimizations, and polish packed in back-to-back. The best part is that most of this was one-time groundwork, so going forward, new upstream ColorOS updates should land much faster (likely same-day) now that everything is dialed in.
+
+After maybe one more small incremental update, we'll be taking a short breather on releases and will pick right back up when the next upstream base drops (e.g., the December security patch).
+
+It's honestly crazy how fast things have moved while keeping an OEM-level experience. What started as a tiny boredom-driven hobby project has quickly grown into something really special — thank you all for sticking around, testing, and supporting it!
+
+Also, we've added an autonomous AI support assistant to the group to help with any questions you have. You can report bugs and share logcats directly with it too — everything gets tracked for the next major update.
+
+Thanks everyone!
 ----------------------------------------
