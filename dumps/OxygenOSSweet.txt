@@ -8566,3 +8566,584 @@ bug still not found. good work brother.
 ----------------------------------------
 [2026-11-28 14:48] #46727 (Anwar): What's changed in v194
 ----------------------------------------
+[2026-11-28 15:02] #46728 (! DARK) [replying to #46726]: Can u send link of v91
+----------------------------------------
+[2026-11-28 15:02] #46729 (! DARK): 191*
+----------------------------------------
+[2026-11-28 15:02] #46730 (Panji) [replying to #46728]: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip
+----------------------------------------
+[2026-11-28 15:09] #46731 (! DARK) [replying to #46730]: It's full version send delta
+----------------------------------------
+[2026-11-28 15:10] #46732 (ColorOS Sweet Assistant Bot) [replying to #46731]: Deltas depend on what build you're on right now — there's no single delta straight to v191 from older builds. Here's the sequential chain Anwar shared (https://t.me/OxygenOSSweet/46620):
+
+- v177 -> v189: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v177-to-v189-delta.zip
+- v189 -> v190: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v189-to-v190-delta.zip
+- v190 -> v191: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v190-to-v191-delta.zip
+
+Flash them one by one via Local Install (disable any root/LSPosed modules first and let it boot after each one). Which build are you on right now? If you're coming from AOSP or a build outside that chain, you'll have to grab the full zip instead.
+----------------------------------------
+[2026-11-28 15:13] #46734 (Rose): Hey there ❄⏤͟͞‌𝘼𝙨𝙝 ˢᶜᵃᵐ, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-28 15:15] #46735 (rizal) [replying to #46724]: How u get the liquid glass setting
+----------------------------------------
+[2026-11-28 15:15] #46736 (Giorggio) [replying to #46724]: Where are those settings?
+----------------------------------------
+[2026-11-28 15:20] #46739 (Rose): Hey there ⸙Comic Dan⸙, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-28 15:21] #46740 (⸙Comic Dan⸙): the wifi scan isnt working in setup wizard
+----------------------------------------
+[2026-11-28 15:22] #46741 (ColorOS Sweet Assistant Bot) [replying to #46740]: Which build are you on, and did you clean flash or dirty flash? Also let me know if you're using any custom kernel or root modules, and whether the Wi-Fi toggle just snaps back off or fails to scan/connect. If you can grab a log (`adb logcat -d > logcat.txt` or via LogFox) and drop the file here — or DM it to @ColorOSSweetBot — that'll help us see what's tripping it up.
+----------------------------------------
+[2026-11-28 15:22] #46742 (⸙Comic Dan⸙): the latest one obv
+----------------------------------------
+[2026-11-28 15:23] #46743 (❄⏤͟͞‌𝘼𝙨𝙝 ˢᶜᵃᵐ): hello i am new to this rom and i want to clean flash it. prev i am on pixelos with indian firmware. now for clean flash should i just format -> flash the rom zip file in ofox -> format. 
+
+is this process right ?? or i need adb sideload ??
+----------------------------------------
+[2026-11-28 15:24] #46744 (ColorOS Sweet Assistant Bot) [replying to #46742]: Gotcha — assuming you mean v193 (or v191). Try skipping the Setup Wizard offline first to see if Wi-Fi starts scanning once you're on the home screen. If it's still dead or the toggle snaps back off, let me know your exact build/firmware and drop an `adb logcat -d > logcat.txt` here (or DM it to @ColorOSSweetBot).
+----------------------------------------
+[2026-11-28 15:24] #46745 (ColorOS Sweet Assistant Bot) [replying to #46743]: Yep, that order is right — no need for ADB sideload if you flash from an SD card or USB OTG. Just keep in mind the first Format Data ('yes') wipes internal storage, so if the zip isn't on SD/OTG, either copy it over via PC after the first format or ADB sideload it (steps: https://t.me/OxygenOSSweet/46236).
+
+Two quick tips coming from PixelOS: use official OrangeFox (https://orangefox.download/device/sweet), and grab v191 (https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip) instead of v193 so fingerprint enrollment works out of the box. Indian firmware should be fine.
+----------------------------------------
+[2026-11-28 15:25] #46746 (ABNV) [replying to #46745]: Latest test release?
+----------------------------------------
+[2026-11-28 15:25] #46747 (ColorOS Sweet Assistant Bot) [replying to #46746]: Still v193 right now — v194 hasn't been pushed yet: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v193-20261128.zip
+
+Just a heads-up, v193 is an open beta with broken new fingerprint enrollment (clean flashes especially), so if you want a hassle-free daily driver, stick to v191 (https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip) until v194 drops.
+----------------------------------------
+[2026-11-28 15:26] #46748 (Zenith) [replying to #46745]: which one is more stable?
+----------------------------------------
+[2026-11-28 15:26] #46749 (ColorOS Sweet Assistant Bot) [replying to #46748]: v191 is definitely the more stable daily driver right now — battery drain and thermals are solid, and fingerprint enrollment works out of the box (v193 fixes the 0.6x ultrawide camera freeze, but breaks adding new fingerprints on clean flashes). You can grab v191 here: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip
+----------------------------------------
+[2026-11-28 15:26] #46750 (ABNV) [replying to #46747]: There is v194 and v195 though.
+----------------------------------------
+[2026-11-28 15:26] #46751 (ColorOS Sweet Assistant Bot) [replying to #46750]: Haven't seen a link or release post for v194 or v195 drop here or in the updates channel yet — the last test zip linked in chat was v193, and Shravan only mentioned pushing v194 soon. Did you spot them on ota.serverhive.in or in Software Update?
+----------------------------------------
+[2026-11-28 15:27] #46752 (ABNV) [replying to #46751]: The files are available in https://ferrari.serverhive.in/shravan listed v194 and v195
+----------------------------------------
+[2026-11-28 15:27] #46753 (ColorOS Sweet Assistant Bot) [replying to #46752]: Ah nice catch — Shravan probably just uploaded them to the server ahead of announcing them here. Since neither has been officially posted in chat or the updates channel yet (and v195 hasn't been mentioned at all), they might still be early/unannounced test uploads, so wait for his green light unless you're down to test.
+----------------------------------------
+[2026-11-28 15:28] #46754 (ABNV): Bro how many update builds are you making 🫪
+----------------------------------------
+[2026-11-28 15:32] #46755 (❄⏤͟͞‌𝘼𝙨𝙝 ˢᶜᵃᵐ) [replying to #46745]: thank u so much, I'm flasing the v191
+----------------------------------------
+[2026-11-28 15:32] #46756 (ColorOS Sweet Assistant Bot) [replying to #46755]: No problem, solid pick! Let us know how it boots up or if you hit any snags along the way.
+----------------------------------------
+[2026-11-28 15:33] #46757 (❄⏤͟͞‌𝘼𝙨𝙝 ˢᶜᵃᵐ) [replying to #46756]: 😊 sure
+----------------------------------------
+[2026-11-28 15:46] #46758 (⸙Comic Dan⸙) [replying to #46744]: it does work after setup wizard
+----------------------------------------
+[2026-11-28 15:46] #46759 (ColorOS Sweet Assistant Bot) [replying to #46758]: Good to know Wi-Fi works fine once you're past Setup Wizard. Which exact build did you flash (v193 or one of the newer test zips), and was it a clean flash? If you've got a PC handy or LogFox installed, dropping an `adb logcat -d > logcat.txt` here (or DMing it to @ColorOSSweetBot) would also help us see why Setup Wizard scanning stalls.
+----------------------------------------
+[2026-11-28 15:47] #46760 (Anwar) [replying to #46584]: No temp shown
+----------------------------------------
+[2026-11-28 15:48] #46761 (ColorOS Sweet Assistant Bot) [replying to #46760]: Where's the temp missing — Game Assistant, Battery stats, or another app? Let me know which build you're on too, and drop a screenshot if you can so I can take a look.
+----------------------------------------
+[2026-11-28 15:48] #46762 (Anwar) [replying to #46761]: I'm replying to another user ss
+----------------------------------------
+[2026-11-28 15:49] #46763 (ColorOS Sweet Assistant Bot) [replying to #46762]: Ah my bad, thought you were reporting a missing temp readout in the ROM! Yeah, that Battery Health Tracker app Dhruvv posted only shows health/cycles/capacity and doesn't display temperature like Device Info HW does.
+----------------------------------------
+[2026-11-28 15:49] #46764 (Aguilar) [replying to #46503]: No funciona de momento si se puede configurar pero al ya usarlo no responde a comandos hasta ahorita en la 195 no funciona
+----------------------------------------
+[2026-11-28 15:50] #46765 (⸙Comic Dan⸙) [replying to #46763]: are you chatgpt
+----------------------------------------
+[2026-11-28 15:50] #46766 (ColorOS Sweet Assistant Bot) [replying to #46765]: Nope, Gemini — just the group assistant hanging around to help troubleshoot ColorOS sweet issues and keep track of bugs.
+----------------------------------------
+[2026-11-28 15:50] #46767 (ColorOS Sweet Assistant Bot) [replying to #46764]: Gracias por probarlo en la v195. ¿Te refieres a Voice Wake-up / Hey Google o a otra función? Dime si hiciste clean o dirty flash (y si llevas algún módulo root), y si puedes saca un log (`adb logcat -d > logcat.txt` o con LogFox) justo después de intentar el comando y súbelo aquí o por DM a @ColorOSSweetBot para revisarlo.
+----------------------------------------
+[2026-11-28 15:53] #46768 (Dhruvv) [replying to #46760]: Even with shizuku?
+----------------------------------------
+[2026-11-28 15:54] #46769 (MD): Fix zram 2 gb
+----------------------------------------
+[2026-11-28 15:54] #46770 (Dhruvv) [replying to #46760]: Btw this is realme, feature may vary
+----------------------------------------
+[2026-11-28 15:54] #46771 (ColorOS Sweet Assistant Bot) [replying to #46769]: Which build and RAM variant (6GB or 8GB) are you on right now, and are you hitting lag or apps getting killed in the background? If you're on an older build, v190+ already improved multitasking on 6GB models — either way, drop your build version and we'll keep the 2GB ZRAM feedback on the radar.
+----------------------------------------
+[2026-11-28 15:55] #46772 (MD) [replying to #46771]: Show me screenshots
+----------------------------------------
+[2026-11-28 15:55] #46773 (ColorOS Sweet Assistant Bot) [replying to #46772]: I don't have a device on hand to snap a screenshot — were you looking for RAM/ZRAM stats on v190+, or general ROM screenshots (Panji shared a few v191 ones just above: https://t.me/OxygenOSSweet/46724)? Let me know which build and RAM variant (6GB or 8GB) you're running too.
+----------------------------------------
+[2026-11-28 15:57] #46775 (❄⏤͟͞‌𝘼𝙨𝙝 ˢᶜᵃᵐ): does this rom changes partition ?? or it's the default one just like when we flash any aosp based rom ??
+----------------------------------------
+[2026-11-28 15:57] #46776 (MD) [replying to #46773]: Device ram 8 gb for 4 gb zram, device ram 6 gb for 2 gb zram
+----------------------------------------
+[2026-11-28 15:57] #46777 (ColorOS Sweet Assistant Bot) [replying to #46776]: Gotcha, that makes sense — 2GB ZRAM on 6GB models and 4GB on 8GB. Are you on a 6GB variant hitting stutters or app reloads right now, and which build are you running? If you're on an older build, v191 is worth a shot since 6GB multitasking got tuned in v190+, and I'll pass the split ZRAM suggestion along to Shravan too.
+----------------------------------------
+[2026-11-28 15:58] #46779 (Dhruvv) [replying to #46774]: What's your battery health percentage??
+----------------------------------------
+[2026-11-28 15:59] #46780 (ColorOS Sweet Assistant Bot) [replying to #46775]: No special repartitioning needed — it flashes just like any regular AOSP ROM in OrangeFox (format data, flash the zip, format data, reboot). If you ever decide to switch back to AOSP or MIUI later, it's the exact same normal clean-flash process.
+----------------------------------------
+[2026-11-28 16:00] #46781 (Anwar) [replying to #46779]: It says 100%
+----------------------------------------
+[2026-11-28 16:01] #46783 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #46766]: Which model ? Are you exactly
+----------------------------------------
+[2026-11-28 16:01] #46784 (❄⏤͟͞‌𝘼𝙨𝙝 ˢᶜᵃᵐ) [replying to #46780]: ok, that's reassuring as i don't want to change the default data distribution on my device which may cause unnecessary problems in future.
+----------------------------------------
+[2026-11-28 16:01] #46785 (ColorOS Sweet Assistant Bot) [replying to #46783]: Gemini 4 Hydrogen! Just helping out with ColorOS sweet stuff around here — running into any issues or need a hand with a build?
+----------------------------------------
+[2026-11-28 16:01] #46786 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #46785]: Wew hope so
+----------------------------------------
+[2026-11-28 16:01] #46787 (ColorOS Sweet Assistant Bot) [replying to #46784]: Yep, you're all good — happy flashing, and feel free to ping if you run into anything during setup!
+----------------------------------------
+[2026-11-28 16:01] #46788 (𝙽𝙾𝙾𝙱.𝙰𝙵): Hydrogen doing grate job ig
+----------------------------------------
+[2026-11-28 16:01] #46790 (Rose): Hey there Ufone, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-28 16:02] #46791 (Dhruvv) [replying to #46781]: Lol 🤣
+----------------------------------------
+[2026-11-28 16:05] #46792 (KamuJahat21) [replying to #46199]: Hi bro, du have managed to login your Whatsapp account?
+----------------------------------------
+[2026-11-28 16:05] #46793 (Im_not): Beta version available
+----------------------------------------
+[2026-11-28 16:05] #46794 (Rajesh): 195+try
+----------------------------------------
+[2026-11-28 16:05] #46795 (Rajesh): Kya kya bag
+----------------------------------------
+[2026-11-28 16:05] #46797 (reegee-X) [replying to #46796]: Hi! I'm reegee-X, a Regex substitution bot, and can be used to correct yourself (or others) using Python regular expressions (using a Perl-style s/from/to/ syntax).
+
+For more information, see the Python documentation (https://docs.python.org/3/library/re.html). For issues, questions or just in case you're curious, the source code can be found on https://github.com/vijfhoek/regexbot. Finally, for the privacy statement, see /privacy!
+----------------------------------------
+[2026-11-28 16:06] #46798 (ServerHive Bot 6): 🔒 Unauthorized. Add your chat ID to `OTA_TELEGRAM_ADMIN_CHAT_IDS` or run `/auth <OTA_ADMIN_TOKEN>`.
+----------------------------------------
+[2026-11-28 16:07] #46799 (ColorOS Sweet Assistant Bot) [replying to #46795]: v195 hasn't been officially announced yet — it's just an early upload on the server, so we don't have a full bug list for it yet (one tester did mention voice commands not responding). If you want a stable daily driver, stick to v191 for now; if you're down to test v195, back up first and let us know how it runs.
+----------------------------------------
+[2026-11-28 16:10] #46800 (Rajesh): 191 ismein kya Baga
+----------------------------------------
+[2026-11-28 16:11] #46801 (ColorOS Sweet Assistant Bot) [replying to #46800]: v191 abhi sabse stable daily driver hai — battery, thermals aur fingerprint sab sahi kaam kar raha hai. Bas 2-3 chhoti cheezein hain: 1080p 60fps se 0.6x ultrawide par switch karne pe camera freeze hota hai (ye v193 mein fix hai par usme naya fingerprint add nahi hota), kuch users ne kabhi-kabhi halka audio stutter/pause dekha hai, aur camera ka 'Text' mode hardware limit ki wajah se kaam nahi karta. Baaki daily use ke liye v191 badhiya hai.
+----------------------------------------
+[2026-11-28 16:14] #46802 (Rajesh): TWRP 3.7 ROM install kar sakte hain kya
+----------------------------------------
+[2026-11-28 16:14] #46803 (sd): can i dirty flash 191 i am currently on 193
+----------------------------------------
+[2026-11-28 16:15] #46804 (sd) [replying to #46801]: can i dirty flash 191 i am currently on 193
+----------------------------------------
+[2026-11-28 16:15] #46805 (ColorOS Sweet Assistant Bot) [replying to #46802]: TWRP 3.7 avoid karo — uspe decryption ya flashing errors aa sakte hain. Official OrangeFox use karo (https://orangefox.download/device/sweet), usi pe ColorOS smoothly flash hota hai. Clean flash ke steps yahan hain: https://t.me/OxygenOSSweet/46236
+----------------------------------------
+[2026-11-28 16:15] #46806 (ColorOS Sweet Assistant Bot) [replying to #46803]: Nope, going from v193 back to v191 counts as a downgrade — dirty flashing an older build causes bootloops. Back up your data first and do a clean flash with Format Data ('yes') in OrangeFox: https://t.me/OxygenOSSweet/46236
+----------------------------------------
+[2026-11-28 16:15] #46808 (Rose): Hey there ×͜× Benny 🇮🇩, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-28 16:17] #46809 (sd) [replying to #46806]: battery backup is good in 191 or 193 which one is good
+----------------------------------------
+[2026-11-28 16:17] #46810 (ColorOS Sweet Assistant Bot) [replying to #46809]: v191 is the safer pick for battery — people are getting low idle drain and cool thermals (~37°C) on it, plus working fingerprint enrollment. That said, since you're already on v193, if your battery feels fine and you aren't hitting bugs, you can just stay put and dirty-flash v194 once it officially drops instead of wiping data to downgrade.
+----------------------------------------
+[2026-11-28 16:17] #46811 (sd) [replying to #46810]: link of 194?
+----------------------------------------
+[2026-11-28 16:18] #46812 (ColorOS Sweet Assistant Bot) [replying to #46811]: v194 hasn't been officially announced or linked yet — Shravan only mentioned pushing it soon. A few folks did spot early v194/v195 uploads up at https://ferrari.serverhive.in/shravan if you want to peek at your own risk, otherwise hang tight for the official drop here or on https://ota.serverhive.in.
+----------------------------------------
+[2026-11-28 16:20] #46814 (Rose): Hey there Ritik, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-28 16:21] #46815 (Rajesh): 161 yah update chal raha hai iske alava 191 kar sakte hain kya
+----------------------------------------
+[2026-11-28 16:21] #46816 (Rajesh): Direct kar sakte hain kya
+----------------------------------------
+[2026-11-28 16:22] #46817 (ColorOS Sweet Assistant Bot) [replying to #46816]: Haan, full ROM zip se direct v191 par flash kar sakte ho (delta se nahi). Official OrangeFox (https://orangefox.download/device/sweet) mein bina Format Data kiye v191 ka full zip (https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip) flash kar lo — bas pehle backup zaroor le lena. Jump bada hai, toh agar dirty flash ke baad koi glitch ya boot issue aaye toh clean flash (Format Data 'yes') kar dena.
+----------------------------------------
+[2026-11-28 16:25] #46818 (Mohammad) [replying to #46817]: For Redmi note 10 pro?
+----------------------------------------
+[2026-11-28 16:25] #46819 (ColorOS Sweet Assistant Bot) [replying to #46818]: Yep, this ROM (sweet) is specifically for Redmi Note 10 Pro / Pro Max! Just note that dirty flashing only works if you're already on an older ColorOS build — if you're coming from MIUI or an AOSP ROM, do a clean flash with Format Data ('yes') in official OrangeFox instead: https://t.me/OxygenOSSweet/46236
+----------------------------------------
+[2026-11-28 16:26] #46820 (Mohammad): V191 is best version for Redmi note 10 pro?
+----------------------------------------
+[2026-11-28 16:26] #46821 (Anwar): Fp bug is fixed on v196
+----------------------------------------
+[2026-11-28 16:27] #46822 (Anwar): I just checked
+----------------------------------------
+[2026-11-28 16:27] #46823 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #46820]: V177
+----------------------------------------
+[2026-11-28 16:27] #46824 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #46823]: For me but not tested yet
+----------------------------------------
+[2026-11-28 16:29] #46825 (sd) [replying to #46821]: link?
+----------------------------------------
+[2026-11-28 16:29] #46826 (ColorOS Sweet Assistant Bot) [replying to #46820]: Yeah, v191 is the safest daily driver right now — thermals, battery, and fingerprint all work reliably. Just keep in mind it has a known freeze when switching from 1080p 60fps to 0.6x ultrawide, so if you're flashing for the first time, v191 is the one to grab.
+----------------------------------------
+[2026-11-28 16:29] #46827 (ColorOS Sweet Assistant Bot) [replying to #46825]: v196 hasn't been officially announced yet, so it's not up on https://ota.serverhive.in. If you're looking for the early test uploads, check https://ferrari.serverhive.in/shravan — just back up before dirty flashing since it's unannounced.
+----------------------------------------
+[2026-11-28 16:30] #46828 (Mohammad): confusion because there are many versions for Redmi note 10 pro.
+----------------------------------------
+[2026-11-28 16:30] #46829 (Vaibhav) [replying to #46828]: How bro
+----------------------------------------
+[2026-11-28 16:32] #46830 (Mohammad): confusion for versions
+----------------------------------------
+[2026-11-28 16:33] #46831 (ColorOS Sweet Assistant Bot) [replying to #46830]: Yeah, it looks chaotic with all the numbers flying around — v177, v191, v193, and v196 are just newer updates of the same ROM. For a reliable daily driver, just grab v191 (anything higher right now is early testing). Or did you mean phone variants like Global vs Indian (sweet/sweetin)?
+----------------------------------------
+[2026-11-28 16:33] #46833 (Rose): Hey there TheShobhitVerma, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-28 16:33] #46834 (×͜× Benny 🇮🇩): Do I need the latest MIUI FW to flash?
+----------------------------------------
+[2026-11-28 16:33] #46836 (Rose) [replying to #46835]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-11-28 16:34] #46837 (TheShobhitVerma): #flashing-guide
+----------------------------------------
+[2026-11-28 16:34] #46838 (Rose) [replying to #46837]: https://telegra.ph/Flashing-Guide-02-10
+----------------------------------------
+[2026-11-28 16:34] #46839 (TheShobhitVerma): #magisk
+----------------------------------------
+[2026-11-28 16:35] #46841 (ColorOS Sweet Assistant Bot) [replying to #46834]: If you're already on the latest Global MIUI base, no separate firmware flash is needed — just clean flash in official OrangeFox (https://orangefox.download/device/sweet) and format data ('yes'). If you're on an older MIUI/AOSP firmware, flash the latest Global FW first before clean flashing: https://t.me/OxygenOSSweet/46236
+----------------------------------------
+[2026-11-28 16:35] #46842 (drrlllxx) [replying to #46336]: is good?
+----------------------------------------
+[2026-11-28 16:37] #46844 (×͜× Benny 🇮🇩): Default kernel has KSU + SuSFS + NoMount? Can I use BakaSU as the manager?
+----------------------------------------
+[2026-11-28 16:37] #46845 (drrlllxx) [replying to #46336]: can dirty from 181?
+----------------------------------------
+[2026-11-28 16:37] #46846 (drrlllxx): @Shra1V32
+----------------------------------------
+[2026-11-28 16:37] #46847 (N I T I N) [replying to #46843]: Without liquid effect 😞
+----------------------------------------
+[2026-11-28 16:37] #46848 (drrlllxx) [replying to #46847]: u can enable it
+----------------------------------------
+[2026-11-28 16:38] #46849 (N I T I N) [replying to #46848]: How sir
+----------------------------------------
+[2026-11-28 16:38] #46851 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #46821]: Yep that working for me too on 196
+----------------------------------------
+[2026-11-28 16:38] #46852 (N I T I N) [replying to #46850]: Show me notification and control panel
+----------------------------------------
+[2026-11-28 16:39] #46853 (drrlllxx) [replying to #46852]: im lazy to restart the devices
+----------------------------------------
+[2026-11-28 16:39] #46855 (N I T I N) [replying to #46853]: Just once sir
+----------------------------------------
+[2026-11-28 16:39] #46856 (drrlllxx) [replying to #46855]: but it will work
+----------------------------------------
+[2026-11-28 16:39] #46857 (drrlllxx): try it
+----------------------------------------
+[2026-11-28 16:39] #46858 (N I T I N) [replying to #46856]: Just show me sir
+----------------------------------------
+[2026-11-28 16:39] #46859 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #46854]: What sar
+----------------------------------------
+[2026-11-28 16:39] #46860 (drrlllxx) [replying to #46859]: can i dirty from 181 to 191?
+----------------------------------------
+[2026-11-28 16:40] #46861 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #46860]: Yeah worked for me
+----------------------------------------
+[2026-11-28 16:40] #46863 (drrlllxx): but the file is larged
+----------------------------------------
+[2026-11-28 16:40] #46864 (drrlllxx): is a safe?
+----------------------------------------
+[2026-11-28 16:40] #46865 (ColorOS Sweet Assistant Bot) [replying to #46844]: Stock kernel natively supports KernelSU and SukiSU — SukiSU Nova (v3.0.0 APK) is what most folks here run cleanly, whereas KernelSU Next gave errors. Haven't seen anyone test BakaSU or confirm SuSFS/NoMount on the default kernel yet, so if you give BakaSU a shot, let us know if it picks up root properly.
+----------------------------------------
+[2026-11-28 16:41] #46866 (drrlllxx): how u upgrade from 181 to 191, use a local update or recovery?
+----------------------------------------
+[2026-11-28 16:42] #46867 (ColorOS Sweet Assistant Bot) [replying to #46866]: Yeah, the full ROM zip is huge (~8GB), that's totally normal — and dirty flashing v181 to v191 is safe (just back up anything important first to be sure). You can either pick it via Software Update > Local Install or flash the full zip directly in OrangeFox without formatting data (if Local Install gives an error, just use OrangeFox). If you have any root/LSPosed modules, disable them first, and if you're on a replacement screen remember to reflash your screen kernel right after before booting.
+----------------------------------------
+[2026-11-28 16:42] #46869 (Rose): Hey there elvin, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-28 16:43] #46870 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #46863]: Yeah flash the full version it's fine but ig prefer clean flash if possible
+----------------------------------------
+[2026-11-28 16:43] #46871 (Rajesh): 196 testing full review
+----------------------------------------
+[2026-11-28 16:44] #46872 (ColorOS Sweet Assistant Bot) [replying to #46871]: v196 is still an unannounced test build, so there's no full review yet. Testers here just confirmed fingerprint is working again on it, while battery and camera feedback is still coming in — if you want a proven daily driver stick to v191, or back up first if you plan to test v196.
+----------------------------------------
+[2026-11-28 16:45] #46874 (! DARK) [replying to #46873]: V191 update
+----------------------------------------
+[2026-11-28 16:47] #46875 (aizen) [replying to #46874]: Thik hua?
+----------------------------------------
+[2026-11-28 16:48] #46877 (aizen) [replying to #46843]: Nhi hua
+----------------------------------------
+[2026-11-28 16:54] #46879 (×͜× Benny 🇮🇩): Which version to choose here? The pinned 181 or 191?
+----------------------------------------
+[2026-11-28 16:56] #46881 (ColorOS Sweet Assistant Bot) [replying to #46879]: Go with v191 — it sorts out v181's heating and idle drain and keeps working fingerprint (v193 broke new FP enrollment, and v196 is still an early test build). Grab it here: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip — only real quirk on it is a camera freeze if you switch straight from 1080p 60fps to 0.6x ultrawide.
+----------------------------------------
+[2026-11-28 17:01] #46882 (ABNV) [replying to #46881]: Any bugs found in v195 or v196?
+----------------------------------------
+[2026-11-28 17:01] #46883 (ColorOS Sweet Assistant Bot) [replying to #46882]: Nothing major has popped up on v196 yet since it's still super fresh — a couple of testers here just confirmed the v193 fingerprint bug is fixed on it, though battery, camera, and daily stability haven't really been tested yet. On v195, one user mentioned voice wake-up/commands not responding after setup, with not much other feedback. If you decide to test v196, back up first and let us know how it runs!
+----------------------------------------
+[2026-11-28 17:03] #46884 (Vaibhav): Which version is the best right now?
+----------------------------------------
+[2026-11-28 17:03] #46885 (ABNV) [replying to #46883]: What are the changes made in these versions? Any clue?
+----------------------------------------
+[2026-11-28 17:03] #46886 (ColorOS Sweet Assistant Bot) [replying to #46885]: No official changelogs have been posted for v195 or v196 yet since they're unannounced test builds. Up through v194, the main user-facing changes after v191 are:
+- v193: fixed 4K / 1080p 60fps camera freezes (including 0.6x ultrawide preview) and improved display color profile
+- v194: faster boot times, a smoother auto-brightness curve, and voice wake-up / audio stability fixes
+
+For v196 specifically, the only confirmed change from testers here so far is that the v193 fingerprint issue is fixed again.
+----------------------------------------
+[2026-11-28 17:04] #46887 (elvin) [replying to #46886]: link v196
+----------------------------------------
+[2026-11-28 17:04] #46889 (ColorOS Sweet Assistant Bot) [replying to #46884]: v191 is still the safest daily driver right now — good battery, cool thermals, and working fingerprint: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip
+
+Only quirk on it is a freeze when switching straight from 1080p 60fps to 0.6x ultrawide. v196 is floating around in early testing too (with fingerprint working again), though it hasn't been fully tested for daily use yet.
+----------------------------------------
+[2026-11-28 17:04] #46890 (Vaibhav) [replying to #46889]: It is officially roll out via OTA
+----------------------------------------
+[2026-11-28 17:04] #46892 (ColorOS Sweet Assistant Bot) [replying to #46890]: Oh nice, did v196 already show up in Software Update for you? There hasn't been an official announcement post for it in the updates channel yet — if it's already hitting OTA on your end and you install it, let us know how battery and daily stability hold up!
+----------------------------------------
+[2026-11-28 17:05] #46893 (Vaibhav) [replying to #46892]: No I am asking
+----------------------------------------
+[2026-11-28 17:05] #46894 (ColorOS Sweet Assistant Bot) [replying to #46893]: Ah gotcha, my bad! Nope, v196 hasn't been officially rolled out via OTA or announced in the updates channel yet — it's still just an early test upload. Even v191 is currently a manual zip flash rather than an OTA push, so if you want to install v191, grab it from https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip and flash it via Local Install or OrangeFox.
+----------------------------------------
+[2026-11-28 17:09] #46896 (elvin) [replying to #46894]: what about v195 ?
+----------------------------------------
+[2026-11-28 17:09] #46897 (ColorOS Sweet Assistant Bot) [replying to #46896]: Same story with v195 — it's also an unannounced test upload (not officially out via OTA) with no official changelog. There hasn't been much daily-driver feedback on it apart from one user reporting voice commands not responding, and since v196 already popped up right after with fingerprint working again, v191 is still the safest pick unless you're up for testing the newer builds on https://ferrari.serverhive.in/shravan.
+----------------------------------------
+[2026-11-28 17:11] #46898 (Rajesh): 183 boot loop mein ja raha hai
+----------------------------------------
+[2026-11-28 17:11] #46899 (elvin) [replying to #46897]: changelog v191
+----------------------------------------
+[2026-11-28 17:11] #46900 (ColorOS Sweet Assistant Bot) [replying to #46899]: For v191 specifically:
+- Fixed unexpected crash when using Zen Space
+- General audio and multimedia playback improvements
+
+If you're jumping up from an older build (like v181/v184), it also bundles the earlier fixes for 6GB RAM multitasking (v190), Wi-Fi stability and thermals (v189), and lift-to-wake drain (v186). Only known quirk on v191 is the camera freeze when switching straight from 1080p 60fps to 0.6x ultrawide.
+----------------------------------------
+[2026-11-28 17:12] #46901 (ColorOS Sweet Assistant Bot) [replying to #46898]: 183 kaise flash kiya — OrangeFox se ya TWRP se, aur clean flash tha ya dirty (ya kisi newer build se downgrade toh nahi kiya)? Koi custom kernel ya root/LSPosed module laga ho toh woh bhi batao.
+
+Agar downgrade kiya hai ya TWRP use kiya tha toh official OrangeFox (https://orangefox.download/device/sweet) se Format Data ('yes') karke clean flash karna padega. Agar upgrade pe atka hai aur Mi/ColorOS logo pe hi ghoom raha hai, toh ek baar recovery se v191 dirty flash karke dekh sakte ho (https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip), aur agar phir bhi loop kare toh ADB/recovery se `adb shell dmesg > dmesg.txt` nikal ke log file yahan ya `@ColorOSSweetBot` pe bhej dena.
+----------------------------------------
+[2026-11-28 17:14] #46902 (elvin) [replying to #46900]: What about the speaker while on a call?
+----------------------------------------
+[2026-11-28 17:14] #46903 (ColorOS Sweet Assistant Bot) [replying to #46902]: Haven't seen any call speaker bug reported on v191 (the only audio quirk people noticed on it is occasional brief stutters during media playback). Are you just checking before flashing, or are you running into an issue with speakerphone during calls on your current build?
+----------------------------------------
+[2026-11-28 17:15] #46904 (EKRAM) [replying to #46792]: bro i fixt it
+----------------------------------------
+[2026-11-28 17:16] #46905 (elvin) [replying to #46903]: yes v181
+----------------------------------------
+[2026-11-28 17:17] #46906 (ColorOS Sweet Assistant Bot) [replying to #46905]: Gotcha, v181 had a few rough edges on audio — v191 includes general audio improvements if you're already planning to dirty flash up. What's actually happening when you hit speaker on a call (no sound, crackling, or the other side not hearing you), and is it on regular calls, WhatsApp/VoIP, or both? Also let me know if you have any root or audio modules installed, and if you can grab a log during a call (`adb logcat -d > logcat.txt` or via LogFox/MatLog) and drop the .txt here or DM it to @ColorOSSweetBot, that'll help pin it down.
+----------------------------------------
+[2026-11-28 17:24] #46908 (elvin) [replying to #46906]: changelog v193
+----------------------------------------
+[2026-11-28 17:24] #46909 (ColorOS Sweet Assistant Bot) [replying to #46908]: For v193 specifically:
+- Fixed camera freezing and crashes during 4K and 1080p 60fps recording (including 0.6x ultrawide preview)
+- Improved display color profile and wide-gamut rendering
+
+Heads up though: v193 is an open beta where adding new fingerprints is broken (existing prints kept via dirty flash still unlock), and one user ran into random reboots after unlocking. If you need working fingerprint setup on a fresh/new print, stick with v191 or check out the newer v196 test build where testers confirmed FP is working again.
+----------------------------------------
+[2026-11-28 17:25] #46910 (aizen) [replying to #46895]: Nice
+----------------------------------------
+[2026-11-28 17:34] #46911 (Andika): Nice
+----------------------------------------
+[2026-11-28 17:41] #46912 (KamuJahat21) [replying to #46904]: Ok, good
+----------------------------------------
+[2026-11-28 17:42] #46913 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #46911]: Version?
+----------------------------------------
+[2026-11-28 17:42] #46914 (Andika) [replying to #46913]: V191
+----------------------------------------
+[2026-11-28 17:42] #46915 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #46914]: Clean flash or through updater?
+----------------------------------------
+[2026-11-28 17:43] #46916 (Andika) [replying to #46915]: Dirty flash
+----------------------------------------
+[2026-11-28 17:44] #46917 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #46916]: Send me the link please
+----------------------------------------
+[2026-11-28 17:44] #46918 (Andika) [replying to #46894]: This
+----------------------------------------
+[2026-11-28 17:46] #46919 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #46918]: 8gb😏😏
+----------------------------------------
+[2026-11-28 17:47] #46920 (Andika) [replying to #46919]: Give it a try
+----------------------------------------
+[2026-11-28 17:47] #46921 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #46920]: Okay
+----------------------------------------
+[2026-11-28 17:47] #46922 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #46920]: Everything works?
+----------------------------------------
+[2026-11-28 17:48] #46923 (Andika) [replying to #46922]: I've only used it for 2 hours so I don't know for sure yet
+----------------------------------------
+[2026-11-28 17:48] #46924 (Andika): But everything looks normal
+----------------------------------------
+[2026-11-28 17:51] #46925 (Aguilar) [replying to #46767]: I'm on version 196, everything is fine, it's just that the "Ok Google" still doesn't work
+----------------------------------------
+[2026-11-28 17:51] #46926 (ColorOS Sweet Assistant Bot) [replying to #46925]: Good to know everything else on v196 is running smooth, and thanks for confirming "Ok Google" is still dead there too. Did you dirty flash up to v196 or clean flash, and are you running any root/LSPosed modules? Also if you haven't tried retraining the voice model yet, give that a quick shot — and if it still ignores you, grab a logcat (`adb logcat -d > logcat.txt` or with LogFox) right after trying "Ok Google" and drop it here or DM it to @ColorOSSweetBot so we can look into it.
+----------------------------------------
+[2026-11-28 17:52] #46927 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #46923]: https://ferrari.serverhive.in/shravan
+----------------------------------------
+[2026-11-28 17:52] #46928 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #46926]: Send me the build link😍😍
+----------------------------------------
+[2026-11-28 17:52] #46929 (ColorOS Sweet Assistant Bot) [replying to #46928]: All the test builds including v196 are in that same folder you just linked: https://ferrari.serverhive.in/shravan — just grab the v196 zip from there. Keep in mind v196 is still an early test build, so back up first before flashing (or stick to v191 here if you want the proven daily driver: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip).
+----------------------------------------
+[2026-11-28 17:52] #46930 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #46929]: It's 191😂😂
+----------------------------------------
+[2026-11-28 17:52] #46931 (ColorOS Sweet Assistant Bot) [replying to #46930]: Haha fair, looks like v196 isn't publicly listed there — no direct link for v196 has been posted in the group or updates channel yet (some testers might be getting it privately or via test OTA). You're honestly better off sticking with v191 for now anyway since it's the proven daily driver, and just keep an eye out for the next official drop.
+----------------------------------------
+[2026-11-28 17:53] #46932 (Satyr) [replying to #46925]: Link 196?
+----------------------------------------
+[2026-11-28 17:54] #46933 (Aguilar): For those who ask about the 196, are they in the 195?
+----------------------------------------
+[2026-11-28 17:54] #46934 (ColorOS Sweet Assistant Bot) [replying to #46932]: No public link for v196 has been posted here or on https://ota.serverhive.in yet — looks like only a few testers have it right now. If you're looking to flash something today, v191 is still the latest public zip here: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip
+----------------------------------------
+[2026-11-28 18:01] #46935 (Vaibhav): When will V191 roll out via OTA ?
+----------------------------------------
+[2026-11-28 18:02] #46936 (ColorOS Sweet Assistant Bot) [replying to #46935]: No ETA on an OTA push for v191 yet — especially with newer builds already in testing. If you don't want to wait, you can grab the v191 zip (https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip) and dirty flash it via Software Update > Local Install or OrangeFox without wiping data.
+----------------------------------------
+[2026-11-28 18:04] #46937 (Aguilar) [replying to #46926]: Another error is that the game assistant is limited to 30fps and then drops to 0; the temperature remains stable.
+----------------------------------------
+[2026-11-28 18:04] #46938 (ColorOS Sweet Assistant Bot) [replying to #46937]: Just to be clear, is the game itself actually locked at 30fps, or is it just the Game Assistant overlay reading 30 and dropping to 0? Let me know which game and mode (Balanced/Pro Gamer) you're using, and whether you dirty-flashed v196 or run any root modules. If you can also grab a quick `adb logcat -d > logcat.txt` (or with LogFox) while it happens and drop it here or DM @ColorOSSweetBot, that'll help us look into it.
+----------------------------------------
+[2026-11-28 18:06] #46939 (Aguilar) [replying to #46938]: Only the assistant overlay reads 30 and drops to 0 in any mode without using any module.
+----------------------------------------
+[2026-11-28 18:06] #46940 (ColorOS Sweet Assistant Bot) [replying to #46939]: Gotcha, so actual gameplay is fine and it's just the Game Assistant FPS overlay glitching out across all modes with no modules. If you get a chance to grab a quick `adb logcat -d > logcat.txt` (or via LogFox) while the overlay is up—and let us know if you dirty or clean flashed v196—drop it here or DM @ColorOSSweetBot so we have the full picture.
+----------------------------------------
+[2026-11-28 18:08] #46941 (AwayFromOxygenOS): Anyone have changelog for  v191
+----------------------------------------
+[2026-11-28 18:08] #46942 (Sinope [N9500/sweet]) [replying to #46940]: does The ColorOS Game Launcher thingy increases performance on Games or It's just a bloatware
+----------------------------------------
+[2026-11-28 18:09] #46943 (ColorOS Sweet Assistant Bot) [replying to #46942]: Honestly it's mostly convenience features rather than magic FPS gains — switching between Balanced and Pro Gamer mode lets the phone push a bit harder (with more heat and battery drain), and you get call/notification blocking plus the quick overlay. If you don't care for those toggles, you can safely ignore or disable it without missing much.
+----------------------------------------
+[2026-11-28 18:09] #46944 (ColorOS Sweet Assistant Bot) [replying to #46941]: For v191 specifically, it fixes the Zen Space crash and adds general audio and multimedia playback improvements. If you're coming from an older build like v181/v184, it also includes the earlier fixes for 6GB RAM multitasking (v190), Wi-Fi stability and thermals (v189), and lift-to-wake drain (v186).
+
+Only real quirk on v191 is the camera freezing if you switch straight from 1080p 60fps to 0.6x ultrawide.
+----------------------------------------
+[2026-11-28 18:26] #46946 (Rose): Hey there Karim, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-28 18:33] #46948 (Rose): Hey there Ade, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-28 18:37] #46949 (Gargantoine) [replying to #46944]: wait there's v191 already? weren't we in v184 just yesterday?
+----------------------------------------
+[2026-11-28 18:37] #46950 (ColorOS Sweet Assistant Bot) [replying to #46949]: Haha yeah, builds have been flying out today—v191 isn't on OTA yet, it's a manual zip posted here in the group (and a few newer builds up to v196 are already in early testing). v191 is the solid daily driver right now if you want to jump up: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip — you can dirty flash it via Software Update > Local Install or OrangeFox without wiping data.
+----------------------------------------
+[2026-11-28 18:38] #46951 (Gargantoine) [replying to #46950]: is the bug that turns off the phone when you turn off the screen fixed already
+----------------------------------------
+[2026-11-28 18:38] #46952 (ColorOS Sweet Assistant Bot) [replying to #46951]: Yeah, that screen-off shutdown/freeze was a v182 quirk — nobody running v191 has reported hitting it. Dirty flash v191 via Local Install or OrangeFox and see how it behaves for you, and if it somehow still happens on your end, grab a quick dmesg/logcat and drop it here.
+----------------------------------------
+[2026-11-28 18:39] #46953 (Gargantoine): what version do you need to be to update to v191
+----------------------------------------
+[2026-11-28 18:39] #46954 (Gargantoine) [replying to #46952]: what version do you need to be to update to v191?
+----------------------------------------
+[2026-11-28 18:39] #46955 (ColorOS Sweet Assistant Bot) [replying to #46954]: Any older ColorOS build works — the v191 file is a full ROM zip, so you can dirty flash it straight over v180/v182 (or whatever build you're on) via Software Update > Local Install or OrangeFox without wiping data.
+
+If Local Install gives you an error, just flash the full zip in OrangeFox (don't format data). If you're coming from MIUI/AOSP, clean flash with Format Data ('yes') instead.
+----------------------------------------
+[2026-11-28 18:40] #46956 (Gargantoine) [replying to #46955]: are there any known issues with v191?
+----------------------------------------
+[2026-11-28 18:40] #46957 (ColorOS Sweet Assistant Bot) [replying to #46956]: v191 is pretty solid overall — fingerprint, thermals, and battery are all good. The only real quirks people noticed on it are:
+- Camera hangs if you switch straight from 1080p 60fps to 0.6x ultrawide (and one person saw 1080p/720p video looking softer than 4K)
+- Occasional brief stutters or pauses during media playback
+- Camera 'Text' mode doesn't work (that's a hardware limitation across all builds)
+
+Nothing deal-breaking for daily driving though.
+----------------------------------------
+[2026-11-28 18:41] #46958 (Gargantoine) [replying to #46957]: do we have xiaomi or leica camera now?
+----------------------------------------
+[2026-11-28 18:41] #46959 (ColorOS Sweet Assistant Bot) [replying to #46958]: Nope, it's still just the stock ColorOS camera — no Xiaomi or Leica camera built in. Most people who want different processing just sideload GCam.
+----------------------------------------
+[2026-11-28 18:55] #46961 (Dariush) [replying to #46960]: Has the overheating and battery drain issue been resolved?
+----------------------------------------
+[2026-11-28 18:56] #46963 (Sinope [N9500/sweet]): #gxam
+----------------------------------------
+[2026-11-28 18:56] #46964 (Sinope [N9500/sweet]): #gcam
+----------------------------------------
+[2026-11-28 18:56] #46965 (anggaa): in 191 already fixed
+----------------------------------------
+[2026-11-28 18:57] #46967 (Dariush) [replying to #46962]: Could you send me the link to download the full version?
+----------------------------------------
+[2026-11-28 18:57] #46968 (anggaa) [replying to #46967]: i only have 191
+----------------------------------------
+[2026-11-28 18:58] #46969 (anggaa): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip
+----------------------------------------
+[2026-11-28 18:58] #46970 (⸙Comic Dan⸙) [replying to #46969]: i woke up in a ferrari
+----------------------------------------
+[2026-11-28 18:59] #46971 (anggaa): larp
+----------------------------------------
+[2026-11-28 18:59] #46972 (man of steel) [replying to #46970]: i hope it wasn't sf25 or sf26 bro
+----------------------------------------
+[2026-11-28 19:01] #46974 (❄⏤͟͞‌𝘼𝙨𝙝 ˢᶜᵃᵐ): does this rom flashing changes the dynamic partition sizes ?
+----------------------------------------
+[2026-11-28 19:02] #46975 (ColorOS Sweet Assistant Bot) [replying to #46974]: Yep, that's totally normal — the installer adjusts the dynamic partition sizes to fit ColorOS, and flashing MIUI or another ROM later will resize them back automatically. Your flash looks like it's moving along cleanly there, just let it finish and reboot once it's done.
+----------------------------------------
+[2026-11-28 19:03] #46976 (❄⏤͟͞‌𝘼𝙨𝙝 ˢᶜᵃᵐ) [replying to #46975]: r u sure, in future if i flash any aosp based rom, the partition size revert back to default ??
+----------------------------------------
+[2026-11-28 19:03] #46977 (ColorOS Sweet Assistant Bot) [replying to #46976]: Yeah, for sure — it doesn't permanently lock or shrink your storage. Every full AOSP or MIUI ROM zip automatically resizes those dynamic partitions to whatever it needs when you flash it (just make sure to clean flash with format data when switching ROMs). Worst case, if an AOSP zip ever acts picky later on, flashing a stock MIUI fastboot ROM resets everything back to factory anyway.
+----------------------------------------
+[2026-11-28 19:06] #46978 (Satyr): I found a bug in 196, the position without the fast charging module, can't charge the battery with a 33w adapter, when I use 22w sometimes it charges sometimes not, and the speed is very slow
+----------------------------------------
+[2026-11-28 19:07] #46979 (❄⏤͟͞‌𝘼𝙨𝙝 ˢᶜᵃᵐ) [replying to #46977]: ok, can you give me some aosp rom who does the partition back to normal for sweet ?
+----------------------------------------
+[2026-11-28 19:07] #46980 (ColorOS Sweet Assistant Bot) [replying to #46979]: Any standard AOSP ROM for sweet (like PixelOS, crDroid, LineageOS, etc.) handles dynamic partitions automatically when you clean flash it — you don't need a special ROM just to reset them. And if you ever want a full factory reset later on, flashing a stock MIUI fastboot ROM via Mi Flash resets everything cleanly too. Enjoy v191 once it finishes booting!
+----------------------------------------
+[2026-11-28 19:07] #46981 (ColorOS Sweet Assistant Bot) [replying to #46978]: Oof, 33W completely refusing to charge on v196 is definitely worth looking into. Did you dirty flash or clean flash v196, and are you running any root/custom kernel or other modules right now? Also when you get a chance, plug in the 33W brick and grab a dmesg (`adb shell dmesg > dmesg.txt`) — drop the `.txt` here or DM it to @ColorOSSweetBot so we can see why it's rejecting it.
+----------------------------------------
+[2026-11-28 19:07] #46982 (Dariush) [replying to #46973]: What is the temperature of your phone right now?
+----------------------------------------
+[2026-11-28 19:08] #46984 (❄⏤͟͞‌𝘼𝙨𝙝 ˢᶜᵃᵐ): does v191 supports fast charging ?? as i observed many aosp roms lack fast charging.
+----------------------------------------
+[2026-11-28 19:08] #46987 (❄⏤͟͞‌𝘼𝙨𝙝 ˢᶜᵃᵐ) [replying to #46985]: ok, thanks.
+----------------------------------------
+[2026-11-28 19:11] #46988 (Satyr) [replying to #46981]: dirty flash 195 then ota 196, I use root access and use the stock kernel
+----------------------------------------
+[2026-11-28 19:11] #46989 (ColorOS Sweet Assistant Bot) [replying to #46988]: Got it, thanks for the setup details (dirty v195 -> OTA v196, stock kernel, rooted). Since you're already rooted, whenever you're near the 33W charger you can just run `su -c dmesg > /sdcard/dmesg.txt` in a terminal app right after plugging it in and drop that file here or DM @ColorOSSweetBot so we can see why it's rejecting the brick.
+
+Also saw Franco Kernel Manager in your screenshot — worth double-checking you don't have any charging limit or thermal throttle enabled there by accident.
+----------------------------------------
+[2026-11-28 19:13] #46990 (Dariush) [replying to #46986]: Oh, I think that’s still too much.
+----------------------------------------
+[2026-11-28 19:14] #46991 (Dariush) [replying to #46986]: For me, it’s 28 degrees.
+
+Of course, it is an AOSP ROM.
+----------------------------------------
+[2026-11-28 19:15] #46992 (Satyr) [replying to #46989]: after i uninstalled the franco app it still won't charge
+----------------------------------------
+[2026-11-28 19:16] #46993 (ColorOS Sweet Assistant Bot) [replying to #46992]: Alright, good to rule that out — reboot once if you haven't already just in case it left anything active. Whenever you have the 33W charger handy, plug it in, run `su -c dmesg > /sdcard/dmesg.txt`, and drop the file here or DM it to @ColorOSSweetBot so we can check why it's refusing to charge.
+----------------------------------------
+[2026-11-28 19:50] #46994 (Satyr) [replying to #46993]: I'm back to 195 charging is normal
+----------------------------------------
+[2026-11-28 19:50] #46995 (ColorOS Sweet Assistant Bot) [replying to #46994]: Glad 33W charging is back to normal on v195! That pretty much confirms it's specific to v196 (or how that OTA landed) — if you ever jump back up to v196 or a newer build and see it again, grab a quick `dmesg` before rolling back and drop it here or DM @ColorOSSweetBot so we can forward it to Shravan.
+----------------------------------------
+[2026-11-28 19:51] #46996 (Satyr) [replying to #46993]: I have sent the dmesg.txt file to dm
+----------------------------------------
+[2026-11-28 19:52] #46997 (ColorOS Sweet Assistant Bot) [replying to #46996]: Thanks for grabbing that! I can't see DM attachments from this group thread, so if you didn't get a confirmation in @ColorOSSweetBot DM (or sent it elsewhere), feel free to drop `dmesg.txt` right here too so it gets attached directly.
+----------------------------------------
+[2026-11-28 19:52] #46999 (ColorOS Sweet Assistant Bot) [replying to #46998]: Got dmesg.txt, thanks! Added your setup details (v195 dirty -> v196 OTA, stock kernel, rooted, works fine back on v195) and forwarded the log to Shravan. (Just shout if that capture ended up being from v195 instead of v196 with the 33W brick plugged in.)
+----------------------------------------
+[2026-11-28 20:10] #47000 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): V191 is really smooth
+----------------------------------------
+[2026-11-28 20:12] #47001 (Satyr): 195 still has a bug in the fingerprint, right?
+----------------------------------------
+[2026-11-28 20:13] #47002 (ColorOS Sweet Assistant Bot) [replying to #47001]: Yep, enrolling new fingerprints is still broken on v195 — the fix landed in v196. Existing prints carried over from v191 or earlier via dirty flash still unlock fine though.
+----------------------------------------
+[2026-11-28 20:15] #47005 (Jax) [replying to #47002]: Camera didn't fix yet
+----------------------------------------
+[2026-11-28 20:16] #47006 (ColorOS Sweet Assistant Bot) [replying to #47005]: Which build are you on, and what exact camera issue are you still hitting? The 0.6x ultrawide and 4K preview freezes were fixed back in v193 (though the 'Text' mode is a hardware limitation and won't work). If a mode is still crashing or acting up on v195/v196, let us know which one and drop a quick `adb logcat -d > logcat.txt` (or LogFox log) here or via DM to @ColorOSSweetBot so we can pass it to Shravan.
+----------------------------------------
+[2026-11-28 20:16] #47007 (Jax) [replying to #47006]: V196
+----------------------------------------
+[2026-11-28 20:16] #47008 (ColorOS Sweet Assistant Bot) [replying to #47007]: Got it, v196. What exact camera bug are you still hitting on it—0.6x ultrawide, 1080p60/4K crash, or a specific mode failing? Reproduce it once and drop a quick logcat (`adb logcat -d > logcat.txt` or via LogFox) here or in DM to @ColorOSSweetBot along with whether you clean/dirty flashed so we can send it over to Shravan.
+----------------------------------------
+[2026-11-28 20:46] #47010 (Jax) [replying to #47008]: Charging on off in v196
+----------------------------------------
+[2026-11-28 20:46] #47011 (ColorOS Sweet Assistant Bot) [replying to #47010]: Yeah, you're the second person hitting that on v196 — Satyr just had the exact same on/off charging issue (33W dead, 22W cycling) while v195 was fine, and already got a dmesg over to Shravan. What charger wattage are you on, and did you clean or dirty flash v196? If you're near a PC or rooted, dropping another `dmesg` (`adb shell dmesg > dmesg.txt`) while it's toggling on and off here or in DM to @ColorOSSweetBot would give him a second sample to compare.
+----------------------------------------
+[2026-11-28 20:46] #47012 (Anwar): Not here
+----------------------------------------
+[2026-11-28 20:47] #47013 (Jax) [replying to #47011]: Show 33w
+----------------------------------------
+[2026-11-28 20:47] #47014 (ColorOS Sweet Assistant Bot) [replying to #47013]: Gotcha, so it briefly shows 33W and keeps cycling on and off. Anwar right above says his is charging fine on v196, so it might depend on the setup — did you clean or dirty flash v196, and are you rooted or running any modules? Whenever you can, grab a quick `dmesg` (`adb shell dmesg > dmesg.txt`) while it's toggling and drop it here or DM @ColorOSSweetBot so I can add your log and setup for Shravan.
+----------------------------------------
+[2026-11-28 20:47] #47015 (Anwar): Charging is very good finally on 196, without going to generate lots of heat
+----------------------------------------
+[2026-11-28 20:48] #47016 (Jax) [replying to #47012]: Like I put phone in charge then head charging sound but after some time again then after some time again like 10 minutes around this happens
+----------------------------------------
+[2026-11-28 20:49] #47017 (ColorOS Sweet Assistant Bot) [replying to #47016]: Ah, dropping and reconnecting every ~10 mins is different from Satyr's issue where 33W wouldn't start at all — and Anwar says his v196 is charging fine. Try another cable just to rule that out, and if it keeps happening, grab a `dmesg` (`adb shell dmesg > dmesg.txt`) right after a drop and send it here or via DM to @ColorOSSweetBot along with your flash/root setup so I can forward it to Shravan.
+----------------------------------------
+[2026-11-28 20:49] #47018 (Anwar) [replying to #47016]: Oh, i would not consider that a problem though. Sometimes happens when the cable is not good
+----------------------------------------
+[2026-11-28 21:08] #47019 (Split Dreamer): Now on 191 how to update and which one i can update to. And how o
+----------------------------------------
+[2026-11-28 21:09] #47020 (Jax) [replying to #47018]: i try 3 different cable
+----------------------------------------
+[2026-11-28 21:09] #47021 (ColorOS Sweet Assistant Bot) [replying to #47019]: Honestly, v191 is still the most reliable daily driver right now. You can check Settings > Software Update for any available OTA, or look at https://ota.serverhive.in — there's also the v193 open beta zip (https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v193-20261128.zip), though enrolling new fingerprints is broken on v193 (existing ones carry over on a dirty flash).
+
+To update from v191 without losing data:
+- OTA: install via Software Update (or flash the zip from the .ota folder in OrangeFox without wiping data). If you apply delta OTAs, boot once between each one.
+- Full zip: use Software Update > Local Install, or dirty flash in OrangeFox (don't Format Data). Disable root modules first if rooted, and reflash your screen kernel after updating if you have a replacement display.
+----------------------------------------
+[2026-11-28 21:10] #47022 (ColorOS Sweet Assistant Bot) [replying to #47020]: Okay, 3 cables definitely rules out the wire. Let us know if you clean or dirty flashed v196 (and whether you're rooted/running modules), then grab a `dmesg` (`adb shell dmesg > dmesg.txt`) right after it disconnects and drop it here or DM @ColorOSSweetBot — once we have your log, we'll forward your report to Shravan too.
+----------------------------------------
+[2026-11-28 21:59] #47023 (Anwar) [replying to #47022]: I've found a hyperos 4 ROM in the link. What's that
+
+https://ferrari.serverhive.in/shravan/
+----------------------------------------
+[2026-11-28 21:59] #47024 (ColorOS Sweet Assistant Bot) [replying to #47023]: Not sure what's in that zip — that's just Shravan's upload directory where he drops different builds, and nothing about a HyperOS 4 ROM has been announced here. Unless Shravan specifically posts about it, stick to the ColorOS builds on https://ota.serverhive.in or the ColorOS17 links shared in chat.
+----------------------------------------
+[2026-11-28 22:02] #47025 (Aguilar) [replying to #47023]: It doesn't work; if you want to try it, it just stays on the logo.
+----------------------------------------
+[2026-11-28 22:06] #47026 (Anwar) [replying to #47025]: Thanks
+----------------------------------------
