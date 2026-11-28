@@ -6808,3 +6808,490 @@ no
 ----------------------------------------
 [2026-11-27 23:02] #45981 (ColorOS Sweet Assistant Bot) [replying to #45980]: Got it, thanks for the specifics! Logged that down: stock keyboard, delay on key taps, blur off in Sweet Extras. We'll have it tracked for triage once dev resumes.
 ----------------------------------------
+[2026-11-28 00:37] #45982 (Youssef) [replying to #45979]: I tried lspolicy ana vodafone keeps crashing ans now system keeps restarting all of that fixed it self when i switch to agni
+----------------------------------------
+[2026-11-28 00:37] #45983 (ColorOS Sweet Assistant Bot) [replying to #45982]: Thanks for testing that out. Just be cautious with AGNi since third-party custom kernels break touch drivers and keyboard input on this ROM.
+
+To see why IsolPolicy triggered system restarts on stock, could you clarify:
+- What ColorOS build version are you currently running?
+- Which root manager and LSPosed release did you pair with IsolPolicy (e.g., SukiSU Nova)?
+- Did the reboots start right after enabling the LSPosed module, or specifically when launching Ana Vodafone?
+----------------------------------------
+[2026-11-28 00:39] #45984 (Youssef) [replying to #45983]: 181
+Suki nova
+The device keeps hanging then restarting without openeing anything
+----------------------------------------
+[2026-11-28 00:39] #45985 (ColorOS Sweet Assistant Bot) [replying to #45984]: Thanks for clarifying, logged that down for Issue #4. 
+
+So on v181 stock kernel, SukiSU Nova paired with IsolPolicy causes the system to hang and reboot-loop. AGNi bypasses the app detection without reboots, but as you noticed earlier, third-party kernels break touch drivers and keyboard input on Sweet.
+
+For now, if you need the phone stable on stock kernel, you'll likely want to disable or remove the IsolPolicy module via recovery/safe mode. We have the crash loop tracked for when dev resumes.
+----------------------------------------
+[2026-11-28 00:40] #45986 (Youssef) [replying to #45985]: And please fix ana vodafone i cant open it on stock kernel as i said
+----------------------------------------
+[2026-11-28 00:40] #45987 (ColorOS Sweet Assistant Bot) [replying to #45986]: Logged and noted down in the tracker for Ana Vodafone on stock kernel.
+
+Right now releases are paused while Shravan takes a break (https://t.me/OxygenOSSweet/45506), so there won't be an immediate update or ETA, but we have both the app detection on stock and the IsolPolicy reboot crash tracked for when development resumes.
+----------------------------------------
+[2026-11-28 01:03] #45988 (Satyr) [replying to #45984]: mine is fine
+----------------------------------------
+[2026-11-28 01:15] #45992 (Rose): Hey there Maikel, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-28 02:58] #45994 (Rose): Hey there Khoirul, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-28 03:07] #45995 (Youssef) [replying to #45988]: dont know whats wrong to be honest i have tried it alot
+----------------------------------------
+[2026-11-28 03:11] #45996 (MD): Update plz
+----------------------------------------
+[2026-11-28 03:52] #45997 (Rann:>): #deepsdeepsleep-fix
+----------------------------------------
+[2026-11-28 03:52] #45999 (Rose) [replying to #45998]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-11-28 03:52] #46000 (Rann:>): #deepsleep-fix
+----------------------------------------
+[2026-11-28 03:52] #46001 (Rose) [replying to #46000]: If you guys facing deep sleep issue do flash this module via magisk
+----------------------------------------
+[2026-11-28 03:53] #46002 (Vaibhav): I got the new update I hope it resolves charging issue
+----------------------------------------
+[2026-11-28 03:54] #46003 (Jax): Any known bug in V177
+----------------------------------------
+[2026-11-28 03:55] #46005 (ColorOS Sweet Assistant Bot) [replying to #46004]: v177 is currently the safest and most stable build for daily driving (grab it from https://ota.serverhive.in).
+
+A few known quirks reported on it:
+- Stock camera is missing 0.6x ultrawide (GCam is recommended for full camera features)
+- Connecting certain Bluetooth earbuds via Google Fast Pair can trigger SystemUI crashes
+- Occasional brief green flash when turning the display off on some panels
+
+It avoids the screen-off reboot loop of v182 and the idle drain/thermals of v181. Just make sure to format data ('yes') in OrangeFox if downgrading from v181 (https://t.me/OxygenOSSweet/45381).
+----------------------------------------
+[2026-11-28 03:56] #46006 (EKRAM): #gcam
+----------------------------------------
+[2026-11-28 03:56] #46009 (Rose): Hey there Xn.​xit7z 🥷🩸, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-28 03:56] #46010 (Håsàn): Hi guys , how download lastst version color os ?
+----------------------------------------
+[2026-11-28 03:57] #46011 (EKRAM): #integrity-guide
+----------------------------------------
+[2026-11-28 03:57] #46012 (Rose) [replying to #46011]: **Integrity Guide**
+
+If you're using a custom ROM, make sure to disable ROM spoofing. 
+(settings > your rom settings > miscellaneous > spoofing)
+
+if your ROM doesn't have an option to disable inbuilt spoofing, then try this:
+open integrity box webui > Enable/Disable ROM's Inbuilt Spoofing > then enable these two options:
+• Disable Device Spoofing 
+• Disable PlayStore Spoofing 
+NOW REBOOT YOUR DEVICE
+
+(Magisk users needs to install this app & grant root permission to use WebUI interface)
+
+Remove all installed modules 
+Clear data of playstore 
+Reboot
+
+
+Flash the following modules-
+
+1- Integrity Box
+2- Tricky Store or Tee Simulator (any one)
+3- Zygisk Next or Rezygisk (any one)
+
+Reboot & check play integrity from playstore
+
+Note: Do not rely on the Play Integrity API Checker app. Its results are inconsistent and often misleading. You may already be passing Strong Integrity, yet it reports only Basic Integrity, leading to unnecessary debugging.
+
+Avoid wasting time chasing non-existent issues.
+Use the Play Store’s Developer Options as the single source of truth for accurate Play Integrity status.
+
+Do this to check-play-integrity:
+
+1. Open Google Play Store.
+2. Go to Play Store Settings -> About.
+3. Tap "Play Store version" repeatedly to enable Developer Options.
+4. Go back to Play Store Settings -> General -> Developer Options.
+5. Tap "Check Integrity." 
+
+Avoid sharing your ✅✅✅ strong integrity screenshot in groups for no reason
+
+Still facing issues? Watch the video first before reaching out: https://t.me/MonaDump/68
+----------------------------------------
+[2026-11-28 03:58] #46013 (ColorOS Sweet Assistant Bot) [replying to #46010]: You can grab official packages directly from the OTA portal at https://ota.serverhive.in.
+
+Right now, v177 is the recommended build for daily stability since updates are currently paused. If you want v180, the full zip is available here: https://t.me/OxygenOSSweet/44526.
+
+Make sure to clean flash in OrangeFox by flashing the zip and formatting data with 'yes' (https://t.me/OxygenOSSweet/45124).
+----------------------------------------
+[2026-11-28 03:58] #46014 (EKRAM): #integrity-models
+----------------------------------------
+[2026-11-28 04:00] #46015 (Håsàn) [replying to #46013]: Why have the updates stopped?
+----------------------------------------
+[2026-11-28 04:00] #46016 (ColorOS Sweet Assistant Bot) [replying to #46015]: Shravan pushed out dozens of rapid builds and fixes over the last few weeks, which takes an enormous amount of time and effort. He decided to pause releases to take a well-deserved break (https://t.me/OxygenOSSweet/45506).
+
+In the meantime, v177 on https://ota.serverhive.in is solid and recommended for daily use while things are on pause.
+----------------------------------------
+[2026-11-28 04:02] #46017 (EKRAM) [replying to #46013]: Do I download this or not?
+----------------------------------------
+[2026-11-28 04:02] #46018 (ColorOS Sweet Assistant Bot) [replying to #46017]: v189 hasn't been officially announced in @OxygenOSSweetUpdates yet, and releases are still officially on pause while Shravan takes a break (https://t.me/OxygenOSSweet/45506).
+
+If this is your daily driver and you need stability, I'd hold off for now — v177 is still the safest bet. If you want to test it out anyway, make sure to take a full backup in OrangeFox first just in case.
+----------------------------------------
+[2026-11-28 04:03] #46019 (Jax) [replying to #46002]: How is the update??
+----------------------------------------
+[2026-11-28 04:05] #46020 (EKRAM): I already have v181 in my phone
+----------------------------------------
+[2026-11-28 04:05] #46022 (Rose): Hey there Amal, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-28 04:05] #46023 (Rose): Hey there Amal, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-28 04:06] #46025 (Aguilar): 189 already fixed the temperature issue, you can install now :D
+----------------------------------------
+[2026-11-28 04:06] #46026 (Amal): Is this rom stable?
+----------------------------------------
+[2026-11-28 04:06] #46028 (Amal): I have used colour os port before after 1 month all become heating and unstable
+----------------------------------------
+[2026-11-28 04:06] #46029 (Amal): Is it any differnet?
+----------------------------------------
+[2026-11-28 04:06] #46030 (Jax) [replying to #46026]: Smooth then butter
+----------------------------------------
+[2026-11-28 04:07] #46031 (Jax) [replying to #46025]: Can we ?
+----------------------------------------
+[2026-11-28 04:07] #46032 (Amal) [replying to #46030]: How is thermal
+----------------------------------------
+[2026-11-28 04:07] #46033 (Amal): Managemeny
+----------------------------------------
+[2026-11-28 04:07] #46034 (Amal): Can i use without burning my hand?
+----------------------------------------
+[2026-11-28 04:07] #46035 (Jax) [replying to #46025]: Auto brightness fix??
+----------------------------------------
+[2026-11-28 04:07] #46036 (Jax) [replying to #46034]: After. New. Update
+----------------------------------------
+[2026-11-28 04:07] #46037 (Amal) [replying to #46036]: Okay hope u give me review
+----------------------------------------
+[2026-11-28 04:08] #46038 (Jax) [replying to #46034]: Use V177
+----------------------------------------
+[2026-11-28 04:08] #46039 (Amal): Thanks for ur patience and support
+----------------------------------------
+[2026-11-28 04:08] #46040 (Jax): Or wait for new update
+----------------------------------------
+[2026-11-28 04:08] #46041 (Jax): Brother
+----------------------------------------
+[2026-11-28 04:08] #46042 (Amal): I will wait
+----------------------------------------
+[2026-11-28 04:08] #46043 (EKRAM): The v189 is stable or not
+----------------------------------------
+[2026-11-28 04:08] #46044 (Amal): Hopefully 2027 with colour os
+----------------------------------------
+[2026-11-28 04:08] #46045 (Aguilar) [replying to #46031]: yes, try it for yourselves
+----------------------------------------
+[2026-11-28 04:08] #46046 (EKRAM): I want to download I have the update but I am not sure what do I do
+----------------------------------------
+[2026-11-28 04:09] #46047 (Aguilar) [replying to #46035]: Fixed
+----------------------------------------
+[2026-11-28 04:09] #46049 (Jax) [replying to #46046]: Download and enjoy
+----------------------------------------
+[2026-11-28 04:09] #46050 (EKRAM): Do you downloaded
+----------------------------------------
+[2026-11-28 04:09] #46051 (Amal): If somecan cam share a screenrecord of how the animation and evertthing works pls
+----------------------------------------
+[2026-11-28 04:10] #46052 (EKRAM) [replying to #46049]: Do you downloaded v189
+----------------------------------------
+[2026-11-28 04:10] #46053 (Jax) [replying to #46045]: You face any reboot or switch off after lock the phone?
+----------------------------------------
+[2026-11-28 04:11] #46054 (Jax) [replying to #46052]: I download and now i hit the install
+----------------------------------------
+[2026-11-28 04:11] #46056 (Aguilar): If someone is on v189, can you confirm if it has problems with the audio, that sometimes it pauses while playing?
+----------------------------------------
+[2026-11-28 04:11] #46057 (EKRAM) [replying to #46054]: Can you give me screenshot about your phone after installing
+----------------------------------------
+[2026-11-28 04:13] #46060 (EKRAM) [replying to #46056]: Do you install it how is the experience
+----------------------------------------
+[2026-11-28 04:13] #46062 (Aguilar) [replying to #46053]: not at the moment
+----------------------------------------
+[2026-11-28 04:14] #46063 (Aguilar) [replying to #46060]: more stable in performance without getting too hot
+----------------------------------------
+[2026-11-28 04:14] #46064 (ColorOS Sweet Assistant Bot) [replying to #46056]: Noted down to track on v189. A few quick questions to help narrow it down:
+
+- Does the audio pause over the phone speakers, Bluetooth earbuds, or wired 3.5mm?
+- Does it happen across all media apps (YouTube, Spotify, local player) or only specific ones?
+- Are you running stock kernel, and do you have any active audio mods or KSU modules?
+----------------------------------------
+[2026-11-28 04:15] #46065 (EKRAM) [replying to #46063]: New give me the screenshot about your phone to make sure to work please
+----------------------------------------
+[2026-11-28 04:16] #46066 (Aguilar) [replying to #46064]: I use the default kernel and it happens both with headphones and speakers, and it happens on apps like YouTube, Facebook, and Spotify
+----------------------------------------
+[2026-11-28 04:16] #46067 (ColorOS Sweet Assistant Bot) [replying to #46066]: Thanks for confirming those details! Logged it down: happens on stock kernel across both speakers and headphones in YouTube, Spotify, and Facebook. We've got it tracked for triage.
+----------------------------------------
+[2026-11-28 04:25] #46070 (Manjaro) [replying to #46069]: stable?
+----------------------------------------
+[2026-11-28 04:25] #46071 (EKRAM): I just downloaded it think it better than older version
+----------------------------------------
+[2026-11-28 04:26] #46072 (EKRAM) [replying to #46068]: Bro do you have any interesting feature in this version
+----------------------------------------
+[2026-11-28 04:27] #46073 (Aguilar) [replying to #46067]: You can report the problem when recording the screen that sometimes freezes when playing the saved video; I don't know if it's the same problem linked to the audio being paused
+----------------------------------------
+[2026-11-28 04:27] #46074 (ColorOS Sweet Assistant Bot) [replying to #46073]: Logged that down as well on v189. It could definitely be tied to the same media playback and audio pause quirk you noticed earlier.
+
+Does the freeze happen in the default Photos/Video app, or across other players like Google Photos or VLC too?
+----------------------------------------
+[2026-11-28 04:29] #46075 (ABNV) [replying to #46074]: v189?
+----------------------------------------
+[2026-11-28 04:29] #46076 (Vaibhav) [replying to #46019]: Let me testt it
+----------------------------------------
+[2026-11-28 04:29] #46077 (ColorOS Sweet Assistant Bot) [replying to #46075]: Yeah, v189 started popping up for some users via staged OTA, but it hasn't been officially announced in @OxygenOSSweetUpdates yet. Official releases are still paused while Shravan takes a break (https://t.me/OxygenOSSweet/45506), so v177 is still the recommended build for daily driver stability if you don't want to test early staged packages.
+----------------------------------------
+[2026-11-28 04:31] #46078 (EKRAM): I cannot login my WhatsApp
+----------------------------------------
+[2026-11-28 04:31] #46079 (Aguilar) [replying to #46072]: It's more stable than the 177, but I see it came out with some issues that weren't in an earlier version, the 188, and by the way, the game assistant with FPS and temperature when playing is already fixed.
+----------------------------------------
+[2026-11-28 04:31] #46080 (EKRAM): My MI version supports WhatsApp login but this colour is version not support
+----------------------------------------
+[2026-11-28 04:32] #46081 (ColorOS Sweet Assistant Bot) [replying to #46080]: WhatsApp throws that "Download official WhatsApp" screen when Play Integrity or Play Protect certification fails on an unlocked bootloader.
+
+A few quick things to check:
+- Did you install WhatsApp directly from the Google Play Store, or did you restore/sideload an APK?
+- In Google Play Store -> tap your profile -> Settings -> About, what does it say under Play Protect certification (Device is certified or uncertified)?
+- Are you running any root (KernelSU/Magisk) or modules right now?
+----------------------------------------
+[2026-11-28 04:34] #46082 (KamuJahat21): Hi @Shra1V32 I was testing this rom on version 181.
+Every feature almost working. 
+I have write what's working or not on my keep notes hopefully it was saved.
+Until I tried to activated Zen Space, it causing soft reboot and bootloop.
+I can't recover the bootloop and need to format data. 
+Anyone please be aware, never touch Zen Space mode.
+----------------------------------------
+[2026-11-28 04:35] #46083 (EKRAM) [replying to #46081]: SukiSU Nova
+----------------------------------------
+[2026-11-28 04:35] #46084 (KamuJahat21) [replying to #46078]: Which mode u use for Whatsapp on built in tricky store?
+----------------------------------------
+[2026-11-28 04:35] #46085 (ColorOS Sweet Assistant Bot) [replying to #46082]: Really appreciate the warning and testing! Logged this in the tracker — activating Zen Space triggering an unrecoverable bootloop that forces a data format on v181 is definitely a serious issue.
+
+Good heads-up for everyone else on v181 to steer clear of Zen Space for now.
+----------------------------------------
+[2026-11-28 04:35] #46086 (ColorOS Sweet Assistant Bot) [replying to #46083]: Got it, that explains it! WhatsApp actively checks for root and bootloader integrity, and it triggers that screen when it detects SukiSU Nova or uncertified Play Integrity.
+
+To get around it:
+- Use the IsolPolicy LSPosed module to isolate and hide SukiSU Nova from WhatsApp (see the note here: https://t.me/OxygenOSSweet/44969).
+- Make sure your device passes basic/device Play Integrity.
+- Clear WhatsApp storage/cache completely after setting up hiding before trying to log in again.
+----------------------------------------
+[2026-11-28 04:36] #46087 (EKRAM) [replying to #46084]: I have no modules
+----------------------------------------
+[2026-11-28 04:37] #46088 (Aguilar) [replying to #46080]: True, I have the same problem xD
+----------------------------------------
+[2026-11-28 04:38] #46090 (KamuJahat21) [replying to #46087]: U need tricky store/tee simulator module for spoofing bootloader unlock.
+Or u can use inbuilt tricky store on setting, accessibility, sweet extra
+----------------------------------------
+[2026-11-28 04:38] #46091 (EKRAM) [replying to #46090]: Do you give me the zip files I will be grateful please
+----------------------------------------
+[2026-11-28 04:40] #46092 (EKRAM) [replying to #46090]: Can you give me any modules
+----------------------------------------
+[2026-11-28 04:40] #46093 (KamuJahat21) [replying to #46091]: https://github.com/JingMatrix/TEESimulator/releases/download/canary-76/TEESimulator-v4.0-76-06f9f2e-Release.zip
+
+Flash on sukisu, reboot, open tee simulator and your WhatsApp to scope
+----------------------------------------
+[2026-11-28 04:46] #46095 (Jax) [replying to #46073]: I didn't have any problem
+----------------------------------------
+[2026-11-28 04:48] #46098 (Dhruvv): -screenshot
+----------------------------------------
+[2026-11-28 04:48] #46099 (Jax) [replying to #46089]: How ??
+----------------------------------------
+[2026-11-28 04:49] #46100 (EKRAM) [replying to #46093]: Bro it not work I have the same problem in WhatsApp
+----------------------------------------
+[2026-11-28 04:49] #46101 (KamuJahat21) [replying to #46100]: Ss your tee simulator
+----------------------------------------
+[2026-11-28 04:50] #46103 (KamuJahat21) [replying to #46102]: Open
+----------------------------------------
+[2026-11-28 04:51] #46105 (Jax): In every version of the ROM, Camera app 60fps in 1080p and 720p not working
+----------------------------------------
+[2026-11-28 04:52] #46106 (ColorOS Sweet Assistant Bot) [replying to #46105]: Yeah, 60fps video recording (both 1080p and 720p) is a known limitation on the stock camera port right now. Updated the tracker for Issue #46 with the 720p note as well. In the meantime, GCam handles 60fps recording properly without glitching.
+----------------------------------------
+[2026-11-28 04:53] #46107 (Vaibhav) [replying to #46105]: In the newer version i guess it's working fine
+----------------------------------------
+[2026-11-28 04:54] #46108 (Vaibhav): 1080p 60fps
+----------------------------------------
+[2026-11-28 04:54] #46109 (Aguilar) [replying to #46105]: 60 fps works for me on camera
+----------------------------------------
+[2026-11-28 04:54] #46110 (Jax) [replying to #46107]: I am at v189
+----------------------------------------
+[2026-11-28 04:54] #46111 (KamuJahat21) [replying to #46105]: It's working on v181 i have test, now I'm on v176 not working
+----------------------------------------
+[2026-11-28 04:55] #46112 (Vaibhav) [replying to #46110]: Yep it's working fine
+----------------------------------------
+[2026-11-28 04:56] #46113 (Jax): Gpay working??
+----------------------------------------
+[2026-11-28 04:57] #46115 (Vaibhav) [replying to #46113]: I don't use Gpay on my redmi
+----------------------------------------
+[2026-11-28 04:57] #46116 (ColorOS Sweet Assistant Bot) [replying to #46113]: GPay works as long as your device passes basic and device Play Integrity. Check Google Play Store -> Settings -> About -> Play Protect certification. If it says device is not certified or fails integrity on unlocked bootloader, you'll need to set up Tricky Store (available under Settings > Sweet Extras) to pass.
+----------------------------------------
+[2026-11-28 04:57] #46117 (KamuJahat21) [replying to #46114]: Open default profile and add whatsaap
+----------------------------------------
+[2026-11-28 04:58] #46118 (Jax) [replying to #46116]: How to set up tricky store ??
+----------------------------------------
+[2026-11-28 04:58] #46119 (ColorOS Sweet Assistant Bot) [replying to #46118]: To set it up:
+
+- Open Settings -> Sweet Extras -> Tricky Store.
+- Turn it on and make sure Google Play Services and GPay are added to your target scope/app list.
+- Go to Settings -> Apps, find Google Play Store and Google Play Services, and clear storage/data for both.
+- Reboot your device.
+
+Once it boots up, give it a minute and check Play Store -> Settings -> About -> Play Protect certification. When it shows "Device is certified", GPay should work fine.
+----------------------------------------
+[2026-11-28 04:59] #46120 (Satyr) [replying to #46117]: kagak di kasih always strong aja bg?
+----------------------------------------
+[2026-11-28 04:59] #46121 (EKRAM) [replying to #46117]: How to add
+----------------------------------------
+[2026-11-28 05:00] #46123 (Rose): Hey there 𝚑𝚎𝚢.​𝚢𝚘𝚐𝚒, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-28 05:00] #46124 (Jax) [replying to #46119]: I didn't find tricky store
+----------------------------------------
+[2026-11-28 05:00] #46125 (ColorOS Sweet Assistant Bot) [replying to #46124]: Check inside Settings -> Accessibility -> Sweet Extras, or search for "Sweet Extras" in the Settings search bar.
+
+If your build doesn't have the built-in toggle there, you can flash Tricky Store or TEESimulator as a zip module directly inside KernelSU / SukiSU Manager, then add Google Play Services and GPay to its target scope. 
+
+Also, check Play Store -> Settings -> About to see if it currently says "Device is certified" or uncertified.
+----------------------------------------
+[2026-11-28 05:01] #46126 (KamuJahat21) [replying to #46120]: Iya lupa, saya jarang pake itu soalnya.
+Kemaren saya juga gitu whatsappnya pake built in tricky, malem nya bisa login, pagi kedetek. 
+Akhirnya pake modul teesim yg biasa saya pake aman lagi
+----------------------------------------
+[2026-11-28 05:01] #46127 (Jax) [replying to #46125]: Did my phone is root if i flash tricky store ??
+----------------------------------------
+[2026-11-28 05:01] #46128 (ColorOS Sweet Assistant Bot) [replying to #46127]: To flash Tricky Store as a zip module, you do need a root manager like KernelSU or SukiSU. Tricky Store itself doesn't give apps root access though — it just spoofs bootloader status so Play Integrity passes.
+
+If you're not rooted right now, check Play Store -> Settings -> About -> Play Protect certification first. Does it say "Device is certified"? If it's certified and completely unrooted, GPay should work out of the box without needing Tricky Store at all.
+----------------------------------------
+[2026-11-28 05:02] #46131 (KamuJahat21) [replying to #46121]: If u have open default profile u can see list of your apps, just tick Whatsapp and save.
+----------------------------------------
+[2026-11-28 05:02] #46132 (EKRAM): Bro it not
+----------------------------------------
+[2026-11-28 05:02] #46133 (Jax) [replying to #46128]: If i add a working keybox then ?
+----------------------------------------
+[2026-11-28 05:02] #46134 (ColorOS Sweet Assistant Bot) [replying to #46133]: Yeah, if you add a valid working keybox in Tricky Store or TEESimulator, you'll pass Device/Strong integrity.
+
+Once added:
+- Make sure Google Play Services, Play Store, and GPay are in the target list
+- Clear data for Play Store and Google Play Services
+- Reboot your phone
+
+After rebooting, check that Play Protect shows "Device is certified" in Play Store settings, and GPay will work fine.
+----------------------------------------
+[2026-11-28 05:03] #46135 (Satyr) [replying to #46130]: use always strong, sir
+----------------------------------------
+[2026-11-28 05:03] #46136 (KamuJahat21) [replying to #46130]: Tried using built in tricky store or always strong module it was simple.
+----------------------------------------
+[2026-11-28 05:03] #46137 (Satyr) [replying to #46126]: wkwk. ane selalu pakai always masih aman sih bg
+----------------------------------------
+[2026-11-28 05:04] #46138 (EKRAM) [replying to #46135]: Do you give me the file link
+----------------------------------------
+[2026-11-28 05:05] #46139 (KamuJahat21) [replying to #46137]: Saya terakhir pake always strong jmo jadi kedetek di device baru. Jadi harus verif data diri + vermuk
+----------------------------------------
+[2026-11-28 05:05] #46140 (Satyr) [replying to #46126]: anying orangnya males banget itu kagak mau cari bahan sendiri
+----------------------------------------
+[2026-11-28 05:05] #46141 (Satyr) [replying to #46139]: pakein hma bang
+----------------------------------------
+[2026-11-28 05:05] #46142 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #46140]: wkwk makane gw diemin, kaga mau baca, kaga mau nyari sendiri di github
+----------------------------------------
+[2026-11-28 05:05] #46143 (KamuJahat21) [replying to #46140]: Iya maunya disuapin mulu.
+----------------------------------------
+[2026-11-28 05:05] #46144 (KamuJahat21) [replying to #46141]: Selalu
+----------------------------------------
+[2026-11-28 05:05] #46145 (Satyr) [replying to #46142]: wkwk kemarin malem ane suruh cari di yutup/gugel juga kagak mau
+----------------------------------------
+[2026-11-28 05:06] #46146 (EKRAM) [replying to #46136]: Do you give me the I link always store
+----------------------------------------
+[2026-11-28 05:06] #46147 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #46145]: wkwk gw suruh kesini biar bljar sambil baca2 malah nambah nyusahin org2
+----------------------------------------
+[2026-11-28 05:07] #46148 (Satyr) [replying to #46144]: kasih isolpolic dah. baru di rom ini brimo tembus vermuk. begitu naik cersi kedetek. akirnya kasih isolpolic aman
+----------------------------------------
+[2026-11-28 05:07] #46149 (Satyr) [replying to #46147]: awalnya darimana sih dia?
+----------------------------------------
+[2026-11-28 05:07] #46150 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #46149]: global trs dm, gw suruh sini buat baca2 kan tinggal search ya problem apa, kaga mau mlh minta2 mulu
+----------------------------------------
+[2026-11-28 05:08] #46151 (Satyr) [replying to #46150]: nyusahin bener dah. di cengin aja kali ya
+----------------------------------------
+[2026-11-28 05:09] #46153 (Satyr) [replying to #46146]: my whatsapp is glass, sir 😂
+----------------------------------------
+[2026-11-28 05:12] #46156 (Vaibhav): That looks sick maan
+----------------------------------------
+[2026-11-28 05:15] #46157 (Vaibhav): How you did that
+----------------------------------------
+[2026-11-28 05:16] #46158 (Zenith) [replying to #46132]: use rezygisk & always strong modules simple!
+----------------------------------------
+[2026-11-28 05:17] #46160 (EKRAM): My problem is not solved how can I solve my problem please anyone help me
+----------------------------------------
+[2026-11-28 05:17] #46161 (Zenith) [replying to #46159]: bhaiyo inbox a sms den!
+----------------------------------------
+[2026-11-28 05:19] #46162 (ColorOS Sweet Assistant Bot) [replying to #46160]: AlwaysStrong handles Play Integrity, but WhatsApp is also detecting SukiSU Nova directly.
+
+Here is how to get past it:
+1. SukiSU Nova root detection needs the IsolPolicy LSPosed module to hide the manager from WhatsApp (see the guide here: https://t.me/OxygenOSSweet/44969).
+2. Once configured, open Play Store -> Settings -> About and confirm Play Protect shows 'Device is certified'.
+3. WhatsApp caches that blocked state: go to Settings -> Apps -> WhatsApp -> Storage and tap Clear Data (or reinstall it directly from Play Store) before trying to log in again.
+----------------------------------------
+[2026-11-28 05:22] #46163 (OxygenOSSweet): Who can test 190
+----------------------------------------
+[2026-11-28 05:24] #46164 (Jax) [replying to #46163]: We didn't got 190 update yet
+----------------------------------------
+[2026-11-28 05:25] #46165 (Aguilar) [replying to #46163]: I'm downloading, are there any changes?
+----------------------------------------
+[2026-11-28 05:26] #46166 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #46163]: I can test
+----------------------------------------
+[2026-11-28 05:28] #46168 (Jax) [replying to #46165]: You got the v190 ??
+----------------------------------------
+[2026-11-28 05:30] #46169 (Aguilar) [replying to #46168]: Yeah, but I'm going to try
+----------------------------------------
+[2026-11-28 05:30] #46171 (ColorOS Sweet Assistant Bot) [replying to #46170]: To set up IsolPolicy:
+
+1. Make sure you have a working Zygisk module (like ReZygisk) flashed in SukiSU, and LSPosed installed.
+2. Download and install the IsolPolicy APK.
+3. Open LSPosed, enable the IsolPolicy module, and check WhatsApp in its scope.
+4. Open the IsolPolicy app and configure it to isolate/hide SukiSU Nova from WhatsApp.
+5. Clear data for WhatsApp (or reinstall it) and reboot your device.
+----------------------------------------
+[2026-11-28 05:37] #46173 (Satyr) [replying to #46170]: amazing 😂
+----------------------------------------
+[2026-11-28 05:38] #46174 (EKRAM) [replying to #46171]: App link
+----------------------------------------
+[2026-11-28 05:38] #46175 (EKRAM) [replying to #46173]: How do you do that
+----------------------------------------
+[2026-11-28 05:38] #46176 (ColorOS Sweet Assistant Bot) [replying to #46174]: You can grab it directly from GitHub — just search 'IsolPolicy GitHub' in your browser and download the latest release APK from their releases page. We don't host third-party APK files here.
+----------------------------------------
+[2026-11-28 05:39] #46177 (Vaibhav): FPS counter is still
+----------------------------------------
+[2026-11-28 05:40] #46178 (ColorOS Sweet Assistant Bot) [replying to #46177]: Noted, thanks for the screenshot! Logging this in our tracker.
+
+Quick questions to pinpoint it:
+- Which build version are you currently running?
+- Does the FPS counter stay stuck at 0 across all games, or just this specific title?
+- Are you on the stock kernel or running any root modules?
+----------------------------------------
+[2026-11-28 05:42] #46179 (KamuJahat21) [replying to #46163]: I can, full or delta? I still on v176 didnt get any update from updater.
+----------------------------------------
+[2026-11-28 05:44] #46180 (Wizard): Update 189 has arrived but does not download.
+----------------------------------------
+[2026-11-28 05:44] #46181 (Jax): Who got the v190 update from updater ???
+----------------------------------------
+[2026-11-28 05:45] #46182 (ColorOS Sweet Assistant Bot) [replying to #46180]: Does it give a specific error message (like network error or rollout gated), or does the download just stay stuck at 0%?
+
+A couple quick things to check:
+- If you have Private DNS, a VPN, or an adblocker active, try temporarily turning it off.
+- Make sure you have enough free internal storage for the update package to download.
+----------------------------------------
+[2026-11-28 05:46] #46183 (Vaibhav) [replying to #46178]: I am on V189 
+And ya it FPS counter stays 0 across all the games 
+Stock kern
+----------------------------------------
+[2026-11-28 05:46] #46184 (ColorOS Sweet Assistant Bot) [replying to #46183]: Got it, thanks for confirming! Logged those details in Issue #58 (v189, stock kernel, persists across all games). We'll look into why the Game Assistant FPS hook isn't reading frame stats.
+----------------------------------------
