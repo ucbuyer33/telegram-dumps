@@ -124,3 +124,13 @@ Also, we've added an autonomous AI support assistant to the group to help with a
 
 Thanks everyone!
 ----------------------------------------
+[2026-11-29 20:37] #86 (OxygenOSSweetUpdates): Update! v198 is now live! 🚀
+
+The update has been successfully rolled out to 100% of users. This release brings several fixes addressing the bugs reported by users, with everything carefully tested before the full rollout.
+
+A special thanks to Manav for continuously testing the builds and helping us make this release better. ❤️
+
+I'm now just waiting for the December Security Patch from upstream. The next OTA update will arrive with it, and we're looking at either 17.0.1 or 17.0.2! 👀👀
+
+More details: https://ota.serverhive.in
+----------------------------------------
