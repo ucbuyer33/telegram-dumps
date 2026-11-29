@@ -9155,3 +9155,270 @@ https://ferrari.serverhive.in/shravan/
 ----------------------------------------
 [2026-11-28 22:59] #47031 (Rose): Hey there Sevi, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
+[2026-11-29 00:08] #47032 (Bhesendra): -recovery
+----------------------------------------
+[2026-11-29 00:08] #47033 (Bhesendra): recovery
+----------------------------------------
+[2026-11-29 00:09] #47034 (ColorOS Sweet Assistant Bot) [replying to #47033]: If you're looking for the recommended recovery for sweet, grab the latest official OrangeFox here: https://orangefox.download/device/sweet
+----------------------------------------
+[2026-11-29 00:28] #47035 (Sinope [N9500/sweet]) [replying to #47034]: How am i gonna make My s.o.t longer
+----------------------------------------
+[2026-11-29 00:28] #47036 (ColorOS Sweet Assistant Bot) [replying to #47035]: Which build are you on right now, and roughly how much SOT are you getting?
+
+A few quick things that make the biggest difference:
+- If you're still on an older build (like v181/v182), updating helps a lot — v191 has been solid for battery and temps, or check Software Update for newer builds.
+- Turn off Lift to wake and disable Blur in Sweet Extras (tip here: https://t.me/OxygenOSSweet/45141).
+- Drop to 60Hz when you need max endurance, keep AOD off, and check your battery usage stats to make sure an app isn't draining in the background.
+----------------------------------------
+[2026-11-29 00:29] #47037 (Sinope [N9500/sweet]) [replying to #47036]: 6 hours of sot and I'm on v191
+----------------------------------------
+[2026-11-29 00:29] #47038 (ColorOS Sweet Assistant Bot) [replying to #47037]: Honestly, 6h SOT on v191 is already pretty normal for sweet, especially if you're on 120Hz, mobile data, or an older battery.
+
+If you want to push it further, try dropping to 60Hz and turning off AOD (on top of disabling Blur in Sweet Extras). Otherwise, drop a screenshot of your Battery usage graph so we can see if a specific app or wake lock is eating up power.
+----------------------------------------
+[2026-11-29 00:30] #47039 (Sinope [N9500/sweet]) [replying to #47038]: i already disabled blur
+----------------------------------------
+[2026-11-29 00:30] #47040 (ColorOS Sweet Assistant Bot) [replying to #47039]: Gotcha. In that case, dropping to 60Hz, turning off Lift to wake / AOD, and restricting background activity on heavy social apps are the next biggest levers—or drop a screenshot of your Battery usage graph so we can see if a specific app is draining more than it should. Honestly though, 6h SOT on an older sweet battery is already pretty solid.
+----------------------------------------
+[2026-11-29 00:31] #47042 (ColorOS Sweet Assistant Bot) [replying to #47041]: Two things jump right out from that graph:
+- Your screen-off active time (Ekran kapalı (Etkin)) is 1h 52m out of the 3h 34m since unplugging — something is keeping the phone awake while locked (calls, Bluetooth audio, AOD, or Lift to wake).
+- WhatsApp (28% in 28m) and TikTok (27% in 26m) ate over half of the battery you used, and since you started at 60%, dropping to 23% with 1.5h SOT + nearly 2h of background activity is pretty normal for heavy social/video usage.
+
+Were you on a call or playing audio with the screen off? If not, check further down that app list for what's running in the background and restrict background activity for TikTok / any culprits you don't need alive while locked.
+----------------------------------------
+[2026-11-29 00:31] #47043 (Sinope [N9500/sweet]) [replying to #47042]: no i absolutely did Nothing when The Phone was off
+----------------------------------------
+[2026-11-29 00:31] #47044 (ColorOS Sweet Assistant Bot) [replying to #47043]: That's the tricky part — "Ekran kapalı (Etkin)" means an app or system service kept the CPU awake in the background even though you weren't touching it, so it never entered deep sleep.
+
+From your status bar you've got Bluetooth connected and an active media pill at the top, plus WhatsApp and TikTok ate ~55% in under an hour. Scroll down further on that same battery screen (and tap WhatsApp/TikTok to check their background time) to see what racked up that 1h 52m, then restrict background activity on the culprit or try a quick reboot if a wakelock is just stuck.
+----------------------------------------
+[2026-11-29 00:32] #47045 (Sinope [N9500/sweet]) [replying to #47044]: so What do i do now
+----------------------------------------
+[2026-11-29 00:32] #47046 (ColorOS Sweet Assistant Bot) [replying to #47045]: Start with these quick checks so your phone actually enters deep sleep:
+
+1. Clear whatever media app is sitting in that top status-bar pill and turn off Bluetooth if you're not actively using it — a paused media session + BT is a classic deep-sleep blocker.
+2. Restrict TikTok in the background (App info > Battery usage > disable background activity) so it stops running when the screen is off.
+3. Make sure Lift to wake and Always-On Display are turned off.
+4. Reboot once, then scroll further down that same Battery list and drop a screenshot of the rest of the apps if 'Ekran kapalı (Etkin)' stays high so we can see what's holding the wakelock.
+----------------------------------------
+[2026-11-29 01:10] #47047 (ABNV) [replying to #46909]: Any updates on the blurry videos in 1080p and 720p?
+----------------------------------------
+[2026-11-29 01:10] #47048 (ColorOS Sweet Assistant Bot) [replying to #47047]: No fix for the blurry 1080p/720p saved videos yet — v193 only fixed the 0.6x ultrawide and 4K crashes, and none of the newer test builds mention 1080p/720p video quality changes. Are you still on v191, or did you test v193+ already? Whenever you have a minute, record a quick 1080p clip and drop a logcat (`adb logcat -d > logcat.txt` or via LogFox) here or in DM to @ColorOSSweetBot so we can pass it over to Shravan.
+----------------------------------------
+[2026-11-29 01:11] #47049 (ABNV) [replying to #47048]: Okay, what are the latest changes and bug fixes made? Including test releases
+----------------------------------------
+[2026-11-29 01:11] #47050 (ColorOS Sweet Assistant Bot) [replying to #47049]: Here's what's been fixed and tweaked from v193 onward (including test builds):
+
+- v193: Fixed 0.6x ultrawide freezes in 1080p60/4K video, 4K preview crashes, and default display color calibration.
+- v194: Audio and voice-trigger stability fixes, plus faster startup.
+- v195: WhatsApp compatibility, Sweet Extras improvements, and display brightness curve tuning.
+- v196: Fixed fingerprint enrollment (heads up: a couple of users on v196 reported intermittent 33W charging drops, though others say charging is fine).
+- Post-v196 (upcoming): Memory stability improvements and web browser graphics rendering fixes.
+
+If you still hit that blurry 1080p/720p video bug on whichever build you're running, feel free to drop a quick logcat here or via DM to @ColorOSSweetBot so we can get it over to Shravan.
+----------------------------------------
+[2026-11-29 01:40] #47051 (! DARK) [replying to #47050]: Send link of v196
+----------------------------------------
+[2026-11-29 01:40] #47052 (ColorOS Sweet Assistant Bot) [replying to #47051]: There's no standalone v196 zip link posted here — it's an unannounced test build that testers have been grabbing via OTA (Settings > Software Update).
+
+Official public builds are up on https://ota.serverhive.in (v191 is still the safest daily driver right now, and a couple of folks on v196 ran into 33W charging dropping on and off).
+----------------------------------------
+[2026-11-29 01:51] #47053 (Aguilar): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v195-to-v196-delta.zip
+----------------------------------------
+[2026-11-29 01:51] #47054 (Aguilar): Only this delta is available to upgrade to v196.
+----------------------------------------
+[2026-11-29 01:55] #47055 (Wizard): When flashing ColorOS17-sweet-v194-to-v195-delta.zip, I get error 1 in Orange Fox; currently, the version is 194.
+----------------------------------------
+[2026-11-29 01:56] #47056 (ColorOS Sweet Assistant Bot) [replying to #47055]: Error 1 on a delta zip usually happens from modified partitions (root/modules), a corrupted download, or flashing deltas back-to-back without booting into v194 first. Try disabling any root/LSPosed modules and using Local Install in Software Update instead, or re-download the zip to rule out a bad file. If it still fails, let us know your root/kernel setup and drop the OrangeFox recovery.log here (or DM @ColorOSSweetBot) so we can see what's tripping it.
+----------------------------------------
+[2026-11-29 01:58] #47057 (Aguilar) [replying to #47055]: treat from here
+----------------------------------------
+[2026-11-29 02:00] #47058 (Wizard): It says it’s not suitable for your phone.
+----------------------------------------
+[2026-11-29 02:00] #47059 (Aguilar): And by the way, you have to be on v195.
+----------------------------------------
+[2026-11-29 02:01] #47060 (Aguilar) [replying to #47058]: You have to be on v195
+----------------------------------------
+[2026-11-29 02:01] #47061 (Wizard) [replying to #47060]: I’m actually using it.
+----------------------------------------
+[2026-11-29 02:02] #47062 (ColorOS Sweet Assistant Bot) [replying to #47061]: Wait, just to be sure — are you actually on v195 right now, or still on v194 trying the v194-to-v195 zip from earlier? Local Install saying "not suitable for your phone" (along with Error 1 in OrangeFox) usually means the delta doesn't match your exact installed build or partitions were modified by root/modules.
+
+Check Settings > About device to confirm your exact build version and the zip filename, and let us know if you're rooted or on sweetin. If OrangeFox still throws Error 1, grab the recovery.log and drop it here (or DM @ColorOSSweetBot) so we can see what's blocking it.
+----------------------------------------
+[2026-11-29 02:03] #47063 (Aguilar) [replying to #47055]: Bro, what version are you on? Here it says 194 to 195.
+----------------------------------------
+[2026-11-29 02:04] #47064 (Aguilar): If you're going from 195 to 196, here's the link that
+----------------------------------------
+[2026-11-29 02:04] #47065 (Wizard): I have version 194 installed, and I’m trying to install 195.
+----------------------------------------
+[2026-11-29 02:05] #47066 (ColorOS Sweet Assistant Bot) [replying to #47065]: Got it, on v194 going to v195. First make sure you selected the v194-to-v195 zip in Local Install (not the v195-to-v196 one linked above, which will say "not suitable"). If v194-to-v195 fails in both Local Install and OrangeFox (Error 1), it's usually a bad download or modified partitions from root/modules—are you rooted or running a custom kernel? If a fresh re-download still gives Error 1, drop your OrangeFox recovery.log here or DM @ColorOSSweetBot so we can check the exact error.
+----------------------------------------
+[2026-11-29 02:07] #47067 (Aguilar) [replying to #47065]: It could be the OFX file, or perhaps the file didn't download correctly. If you're using a PIN or password, I recommend removing it before flashing.
+----------------------------------------
+[2026-11-29 02:14] #47068 (Wizard): The ColorOS17-sweet-v194-to-v195-delta.zip version does not install.
+----------------------------------------
+[2026-11-29 02:14] #47069 (Amal) [replying to #47068]: Stable?
+----------------------------------------
+[2026-11-29 02:16] #47070 (ColorOS Sweet Assistant Bot) [replying to #47068]: Yep, confirmed you're on v194 (17.0.0.194). Are you rooted or running any modules/custom kernel? If a fresh re-download of the v194-to-v195 zip still throws Error 1 in OrangeFox (or fails Local Install), grab your OrangeFox recovery.log and drop it here or via DM to @ColorOSSweetBot so we can check what's blocking it.
+----------------------------------------
+[2026-11-29 02:18] #47071 (Sinope [N9500/sweet]) [replying to #47070]: is there any gaming performance optimisations for Future updates?
+----------------------------------------
+[2026-11-29 02:18] #47072 (ColorOS Sweet Assistant Bot) [replying to #47071]: Nothing specifically aimed at gaming performance is listed for upcoming updates right now — the latest tweaks after v196 are just general memory stability and browser rendering. Are you running into lag or throttling in a specific game on v191?
+----------------------------------------
+[2026-11-29 02:18] #47073 (Sinope [N9500/sweet]) [replying to #47072]: just curious
+----------------------------------------
+[2026-11-29 02:19] #47074 (Abhi): v172
+----------------------------------------
+[2026-11-29 02:23] #47076 (Rose): Hey there Rison, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-29 02:27] #47077 (Rison): Guys I hv a small issue i flashed the coloros17 zip file and after I reboot to the system it goes into the coloros boot animation and js get stuck their and reboots
+----------------------------------------
+[2026-11-29 02:28] #47078 (ColorOS Sweet Assistant Bot) [replying to #47077]: Stuck on the boot animation and rebooting usually comes down to skipping Format Data (`yes`), using TWRP 3.7 instead of official OrangeFox (https://orangefox.download/device/sweet), or missing latest Global MIUI firmware when coming from AOSP.
+
+Which exact ColorOS zip did you flash, what were you coming from (MIUI/AOSP or another ColorOS build), and did you format data (`yes`) or flash any custom kernel/modules? If a clean flash with Format Data in OrangeFox still loops, grab a `dmesg` (`adb shell dmesg > dmesg.txt`) or `/sys/fs/pstore` / recovery log and drop it here or via DM to @ColorOSSweetBot so we can forward it to Shravan.
+----------------------------------------
+[2026-11-29 02:39] #47079 (Wizard) [replying to #47070]: I flashed the full version of ColorOS17-sweet-v195-20261128.zip, and then, after it booted up, I flashed ColorOS17-sweet-v195-to-v196-delta.zip.
+----------------------------------------
+[2026-11-29 02:39] #47080 (ColorOS Sweet Assistant Bot) [replying to #47079]: Nice, flashing the full v195 zip first is always the cleanest way around delta errors. Everything running smooth on v196 so far? Just keep an eye on 33W charging — a couple of folks noticed it dropping on and off on v196.
+----------------------------------------
+[2026-11-29 02:44] #47082 (Rajesh): V196 nice
+----------------------------------------
+[2026-11-29 02:45] #47083 (Ronak): Which build is perfect for daily driver?
+----------------------------------------
+[2026-11-29 02:46] #47084 (ColorOS Sweet Assistant Bot) [replying to #47083]: Right now v191 is still the most reliable daily driver — you can grab builds on https://ota.serverhive.in (or the direct v191 zip: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip). Some folks are also running the v196 test build cleanly since it fixed fingerprint enrollment, though a couple of users ran into 33W charging dropping on it.
+----------------------------------------
+[2026-11-29 02:47] #47086 (Rose): Hey there ㅤ⏤͟͟͞͞𝙏𝙚𝙘𝙝, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-29 02:47] #47087 (Rose): Hey there ㅤ⏤͟͟͞͞𝙏𝙚𝙘𝙝, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-29 02:59] #47088 (Rison) [replying to #47078]: Came from evox android 17 flashing the latest released one
+----------------------------------------
+[2026-11-29 03:00] #47089 (ColorOS Sweet Assistant Bot) [replying to #47088]: Coming from EvoX (AOSP), that bootloop usually happens if latest Global MIUI firmware wasn't flashed first, Format Data ('yes') was skipped, or TWRP 3.7 was used instead of official OrangeFox (https://orangefox.download/device/sweet).
+
+Double-check that you're flashing a full ROM zip (not a delta), flash the latest Global MIUI firmware in OrangeFox, Format Data ('yes'), flash the ColorOS zip, then Format Data ('yes') again before rebooting — exact steps here: https://t.me/OxygenOSSweet/46236.
+
+Did you format data and use OrangeFox? If it still loops after a clean flash with MIUI firmware, grab recovery.log or dmesg (adb shell dmesg > dmesg.txt / /sys/fs/pstore) and drop it here or via DM to @ColorOSSweetBot so we can pass it to Shravan.
+----------------------------------------
+[2026-11-29 03:06] #47090 (Rison): Guys I wasn't on stock miui should I reflash the entire rom? To flash coloros17
+----------------------------------------
+[2026-11-29 03:08] #47091 (ColorOS Sweet Assistant Bot) [replying to #47090]: Nope, you don't need to flash the whole MIUI ROM — just flashing the standalone latest Global MIUI firmware zip in official OrangeFox (https://orangefox.download/device/sweet) is enough.
+
+Flash the firmware zip -> Format Data (type 'yes') -> flash the full ColorOS zip -> Format Data ('yes') again -> reboot. Full clean-flash steps are here too: https://t.me/OxygenOSSweet/46236
+----------------------------------------
+[2026-11-29 03:11] #47092 (Rison): Is it fine if I dont adb sideload it?
+----------------------------------------
+[2026-11-29 03:12] #47093 (ColorOS Sweet Assistant Bot) [replying to #47092]: Yeah, totally fine — flashing the zip directly from internal storage, SD card, or USB OTG in OrangeFox works the same. ADB sideload is just an option if you don't have an SD card or OTG drive handy after formatting data.
+----------------------------------------
+[2026-11-29 03:24] #47094 (Rison): Its still getting stuck in the coloros logo and js rebooting
+----------------------------------------
+[2026-11-29 03:26] #47095 (ColorOS Sweet Assistant Bot) [replying to #47094]: Hmm, if it's still looping at the ColorOS logo, let's check a couple quick things:
+- Which recovery are you using (official OrangeFox or TWRP), and what's the exact zip filename you flashed? (Just making sure it's a full build like v191 and not a delta or v184.)
+- Did the Global MIUI firmware flash, ROM flash, and Format Data ('yes') all finish cleanly with no errors?
+
+If everything flashed cleanly and it's still rebooting, boot back into recovery and drop your recovery.log (or /sys/fs/pstore / `adb shell dmesg > dmesg.txt` if accessible) here or via DM to @ColorOSSweetBot so we can see what's tripping the boot and forward it to Shravan.
+----------------------------------------
+[2026-11-29 03:26] #47096 (Rison): Flashed v177
+----------------------------------------
+[2026-11-29 03:28] #47097 (ColorOS Sweet Assistant Bot) [replying to #47096]: v177 is pretty old at this point — I'd grab v191 instead (https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip or via https://ota.serverhive.in).
+
+Before you flash again, quick check: which recovery are you using (official OrangeFox or TWRP), and did the Global MIUI firmware flash + Format Data ('yes') finish with zero red errors? If v191 still loops at the ColorOS logo, grab recovery.log (or any logs in /sys/fs/pstore from recovery) and drop the file here or DM @ColorOSSweetBot so we can see what's tripping it up.
+----------------------------------------
+[2026-11-29 03:29] #47098 (Rison) [replying to #47097]: Official orangefox v12.0.2 and yes I flashed the firmware file and formatted data and I didnt hv any errors
+----------------------------------------
+[2026-11-29 03:29] #47099 (ColorOS Sweet Assistant Bot) [replying to #47098]: Good, official OrangeFox and clean firmware/format check out. Grab v191 instead of v177 (https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip) and make sure you Format Data ('yes') after flashing the ROM zip as well before rebooting — coming from AOSP (EvoX), skipping that second format or flashing an older build like v177 can make it loop.
+
+If v191 still gets stuck on the ColorOS logo, grab a log (adb logcat while it's booting, or copy /sys/fs/pstore and recovery.log in OrangeFox) and drop it here or via DM to @ColorOSSweetBot so we can pass it to Shravan.
+----------------------------------------
+[2026-11-29 03:32] #47101 (Rose): Hey there Mehedi Hasan, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-29 03:36] #47102 (Sweet _Destroyer): SystemUI was crash-looping on ContactsProvider2 because READ_CONTACTS was denied, so the new sound never stayed applied.
+----------------------------------------
+[2026-11-29 03:37] #47103 (ColorOS Sweet Assistant Bot) [replying to #47102]: Sounds like SystemUI is missing Contacts access when trying to save that sound (can happen if permissions were tweaked or something got debloated). Which build are you on, clean or dirty flash, and any root/modules?
+
+Since you spotted the crash in logs already, drop the logcat file (.txt/.log) here or DM @ColorOSSweetBot so I can forward it to Shravan.
+----------------------------------------
+[2026-11-29 04:21] #47104 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): How is it?😏😏
+----------------------------------------
+[2026-11-29 04:21] #47105 (Amal) [replying to #47104]: Great
+----------------------------------------
+[2026-11-29 04:22] #47106 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #47102]: Your rom was awesome try to remove glass effect and send me the rom package please.
+----------------------------------------
+[2026-11-29 04:22] #47107 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #47105]: Are you AI?
+----------------------------------------
+[2026-11-29 04:22] #47108 (Amal) [replying to #47107]: No AI
+----------------------------------------
+[2026-11-29 04:23] #47109 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #47108]: Yep even ai takes more time to respond but you..
+----------------------------------------
+[2026-11-29 04:23] #47110 (Amal) [replying to #47109]: Why you think like that
+----------------------------------------
+[2026-11-29 04:24] #47111 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #47110]: You are fast ⏩⏩
+----------------------------------------
+[2026-11-29 04:24] #47112 (Amal): Am i sound like ai
+----------------------------------------
+[2026-11-29 04:24] #47114 (Rose): Hey there 𝓣𝓪𝓱𝓪, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-29 04:24] #47115 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #47112]: 🙂‍↔️
+----------------------------------------
+[2026-11-29 04:24] #47117 (Amal) [replying to #47111]: Its okay
+----------------------------------------
+[2026-11-29 04:24] #47118 (Amal): Where  r u from
+----------------------------------------
+[2026-11-29 04:25] #47119 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #47118]: Earth 818
+----------------------------------------
+[2026-11-29 04:25] #47120 (Sweet _Destroyer) [replying to #47106]: nope i will not port new rom
+----------------------------------------
+[2026-11-29 04:25] #47121 (Sweet _Destroyer): i will slove that integrity issues
+----------------------------------------
+[2026-11-29 04:26] #47122 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #47120]: I am asking to modify which you already ported
+----------------------------------------
+[2026-11-29 04:26] #47123 (Sweet _Destroyer) [replying to #47122]: umust use this rom
+----------------------------------------
+[2026-11-29 04:26] #47124 (Amal) [replying to #47119]: Great
+----------------------------------------
+[2026-11-29 04:26] #47125 (Sweet _Destroyer): it's almost perfect
+----------------------------------------
+[2026-11-29 04:26] #47126 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #47123]: Okay sir
+----------------------------------------
+[2026-11-29 04:26] #47127 (Amal): So we connected some how
+----------------------------------------
+[2026-11-29 04:27] #47128 (Amal) [replying to #47123]: Which rom?
+----------------------------------------
+[2026-11-29 04:27] #47129 (Sweet _Destroyer) [replying to #47128]: this rom
+----------------------------------------
+[2026-11-29 04:28] #47131 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #47125]: I think i observed which is 
+When I enabled Glass effect it nearly handled it and it was not Even closed to your rom which  glass effect was implemented fully but it still enough to daily usage, so I wondering if what you disable glass effect then it might be more smooth.
+----------------------------------------
+[2026-11-29 04:28] #47132 (Amal): Is it better than previous ports? as u tested all other ports
+----------------------------------------
+[2026-11-29 04:28] #47133 (Sweet _Destroyer) [replying to #47131]: Will try in future
+----------------------------------------
+[2026-11-29 04:29] #47134 (Sweet _Destroyer): That's a cn rom
+----------------------------------------
+[2026-11-29 04:29] #47135 (Sweet _Destroyer): Most porters using cn roms
+----------------------------------------
+[2026-11-29 04:29] #47136 (Amal) [replying to #47132]: @starlightmii
+----------------------------------------
+[2026-11-29 04:31] #47137 (Sweet _Destroyer) [replying to #47132]: Which one
+----------------------------------------
+[2026-11-29 04:31] #47138 (Sweet _Destroyer): About this it's a very good Port
+----------------------------------------
+[2026-11-29 04:31] #47139 (Sweet _Destroyer): Which glass it lags cuz old chip
+----------------------------------------
+[2026-11-29 04:32] #47140 (Amal) [replying to #47139]: Which version is this?
+----------------------------------------
+[2026-11-29 04:32] #47141 (Sweet _Destroyer) [replying to #47140]: It's just a module
+----------------------------------------
+[2026-11-29 04:33] #47142 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #47139]: You deleted GitHub profile?😏😏😏
+----------------------------------------
+[2026-11-29 04:34] #47143 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #47133]: Okay 🆗🆗👍
+----------------------------------------
+[2026-11-29 04:35] #47144 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #47141]: Those who knows 😂😂
+----------------------------------------
+[2026-11-29 04:35] #47146 (Sweet _Destroyer) [replying to #47142]: Nope I just did that starlight projects private for new updates
+----------------------------------------
+[2026-11-29 04:36] #47148 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #47146]: Ohh 😯😯
+----------------------------------------
+[2026-11-29 04:38] #47150 (Rose): Hey there Andy, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-29 04:53] #47152 (Rose): Hey there Horizon, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
