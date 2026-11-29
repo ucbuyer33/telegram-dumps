@@ -11095,13 +11095,61 @@ any major improvement you feel in this update?
 ----------------------------------------
 [2026-11-29 20:37] #47950 (OxygenOSSweet): Update! v198 is now live! 🚀
 
-The update has been successfully rolled out to 100% of users. This release brings several fixes addressing the bugs reported by users, with everything carefully tested before the full rollout.
+The update has successfully reached 100% of users. This release includes several fixes addressing bugs reported by the community, with everything carefully tested before the full rollout.
 
-A special thanks to Manav for continuously testing the builds and helping us make this release better. ❤️
+A special thanks to Manav for continuously testing the builds and helping us deliver a smoother, more stable release. ❤️
 
-I'm now just waiting for the December Security Patch from upstream. The next OTA update will arrive with it, and we're looking at either 17.0.1 or 17.0.2! 👀👀
+Another big shoutout to ServerHive serverhive.in (@ServerRentals) for providing faster CI build machines. This has been one of the key factors allowing us to identify, fix, and ship reported issues within just a week!
+
+I'm now just waiting for the December Security Patch from upstream. The next OTA update will arrive with it, potentially bringing 17.0.1 or 17.0.2! 👀👀
 
 More details: https://ota.serverhive.in
 ----------------------------------------
 [2026-11-29 20:39] #47952 (Rose): Hey there PrimeBox, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-29 20:46] #47954 (ColorOS Sweet Assistant Bot) [replying to #47953]: The default kernel on v197/v198 doesn't come with KSU built in anymore (and OTAs restore the stock kernel), which is why SukiSU Nova shows "Not installed". If you want root back, just flash the KSU kernel zip shared here in OrangeFox without wiping data: https://t.me/OxygenOSSweet/47811
+----------------------------------------
+[2026-11-29 20:50] #47955 (CHOPPER) [replying to #47950]: Could you enable fast flashing(multi core flashing) for the rom ?
+----------------------------------------
+[2026-11-29 21:50] #47956 (anggaa) [replying to #47954]: bug charging in v198 fixed?
+----------------------------------------
+[2026-11-29 21:50] #47957 (ColorOS Sweet Assistant Bot) [replying to #47956]: Yeah, v198 is live now (https://t.me/OxygenOSSweet/47950) and includes charging fixes/improvements, especially for fast charging. Which charging issue were you running into—slow 33W charging or the stuck charging indicator? Give v198 a shot and let us know how it behaves on your end.
+----------------------------------------
+[2026-11-29 21:56] #47958 (ㅤ⏤͟͟͞͞𝙏𝙚𝙘𝙝): @ColorOSSweetBot what is the integrity status on default no root
+----------------------------------------
+[2026-11-29 21:56] #47959 (ColorOS Sweet Assistant Bot) [replying to #47958]: Not 100% sure what Play Integrity verdict stock non-root v198 is passing right now since nobody's posted a fresh check yet and Google's checks change pretty often. Usually without root you'll get Basic (and sometimes Device), while Strong or stricter banking apps often need root with Play Integrity Fix and Tricky Store (plus IsolPolicy for strict detection: https://t.me/OxygenOSSweet/44968). Are you trying to run a specific banking app or GPay?
+----------------------------------------
+[2026-11-29 22:15] #47960 (Ash) [replying to #47959]: does not pass play integrity
+----------------------------------------
+[2026-11-29 22:15] #47961 (ColorOS Sweet Assistant Bot) [replying to #47960]: Gotcha, thanks for confirming on v198! Failing Play Integrity out of the box without root is pretty normal on unlocked bootloaders since Google keeps tightening checks. If you need banking or UPI working, flash the KSU kernel zip shared in the group with SukiSU Nova Manager (https://t.me/OxygenOSSweet/47276), then run Zygisk Next + Play Integrity Fix + Tricky Store (plus IsolPolicy if any app is extra strict: https://t.me/OxygenOSSweet/44968). Is it failing all three verdicts, or blocking a specific app?
+----------------------------------------
+[2026-11-29 22:27] #47963 (Rose): Hey there Thoushik Mondol, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-29 22:31] #47964 (Youssef) [replying to #47961]: How to get ksu on latest
+----------------------------------------
+[2026-11-29 22:31] #47965 (ColorOS Sweet Assistant Bot) [replying to #47964]: Since the stock kernel on v198 doesn't have KSU built in anymore, just grab the KSU kernel zip shared in the group and flash it over your current setup:
+
+1. Download the KSU kernel zip here: https://t.me/OxygenOSSweet/47811
+2. Boot into official OrangeFox and flash it directly (no wipe needed).
+3. Reboot to system and install SukiSU Nova Manager: https://t.me/Sukiksu/7114 (from https://t.me/OxygenOSSweet/47276).
+
+Just skip KernelSU-Next (it throws version errors) and avoid third-party kernels like AGNi/Neon so touch and Gboard don't break.
+----------------------------------------
+[2026-11-29 22:40] #47966 (Youssef) [replying to #47965]: Ana vodafone fixed on latest update 198 thanks
+----------------------------------------
+[2026-11-29 22:40] #47967 (ColorOS Sweet Assistant Bot) [replying to #47966]: Awesome, glad v198 sorted it out! Did it work straight out of the box on stock, or did you flash the KSU kernel and modules for it?
+----------------------------------------
+[2026-11-29 22:41] #47968 (Youssef) [replying to #47967]: Straight out
+----------------------------------------
+[2026-11-29 22:41] #47969 (ColorOS Sweet Assistant Bot) [replying to #47968]: Nice, even better! Good to know v198 runs it cleanly out of the box without needing root or extra modules.
+----------------------------------------
+[2026-11-29 23:02] #47970 (Ali) [replying to #47969]: Is the v198 good as daily driver I'm on v191 now and it's good but the charging slow
+----------------------------------------
+[2026-11-29 23:02] #47971 (ColorOS Sweet Assistant Bot) [replying to #47970]: Yeah, v198 is solid so far—it's live for everyone now (https://t.me/OxygenOSSweet/47950) and includes fast-charging improvements along with better battery/thermals, memory stability, and UI smoothness over v191.
+
+You can update via Software Update (or grab the packages from https://ota.serverhive.in)—just remove your lockscreen PIN and disable any root/LSPosed modules before updating. Heads up if you're still using SukiSU Nova: the default kernel on v197/v198 no longer ships with KSU built in, so you'll need to flash the KSU kernel zip (https://t.me/OxygenOSSweet/47811) in OrangeFox afterward to keep root.
+----------------------------------------
+[2026-11-29 23:14] #47972 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #47971]: Does it support ksu? Or sukisu?
+----------------------------------------
+[2026-11-29 23:14] #47973 (ColorOS Sweet Assistant Bot) [replying to #47972]: The stock kernel on v198 doesn't have KSU built in out of the box anymore. If you want root, flash the SukiSU-Nova kernel zip shared here (https://t.me/OxygenOSSweet/47811) in OrangeFox without wiping data, then use SukiSU Nova Manager (https://t.me/OxygenOSSweet/47276) — KernelSU Next isn't supported.
 ----------------------------------------

@@ -126,11 +126,13 @@ Thanks everyone!
 ----------------------------------------
 [2026-11-29 20:37] #86 (OxygenOSSweetUpdates): Update! v198 is now live! 🚀
 
-The update has been successfully rolled out to 100% of users. This release brings several fixes addressing the bugs reported by users, with everything carefully tested before the full rollout.
+The update has successfully reached 100% of users. This release includes several fixes addressing bugs reported by the community, with everything carefully tested before the full rollout.
 
-A special thanks to Manav for continuously testing the builds and helping us make this release better. ❤️
+A special thanks to Manav for continuously testing the builds and helping us deliver a smoother, more stable release. ❤️
 
-I'm now just waiting for the December Security Patch from upstream. The next OTA update will arrive with it, and we're looking at either 17.0.1 or 17.0.2! 👀👀
+Another big shoutout to ServerHive serverhive.in (@ServerRentals) for providing faster CI build machines. This has been one of the key factors allowing us to identify, fix, and ship reported issues within just a week!
+
+I'm now just waiting for the December Security Patch from upstream. The next OTA update will arrive with it, potentially bringing 17.0.1 or 17.0.2! 👀👀
 
 More details: https://ota.serverhive.in
 ----------------------------------------
