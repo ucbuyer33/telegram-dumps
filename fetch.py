@@ -2,13 +2,16 @@ import os
 from datetime import datetime, timezone
 from telethon.sync import TelegramClient
 from telethon.sessions import StringSession
-from telethon.tl.functions.channels import GetForumTopicsRequest
+
+try:
+    from telethon.tl.functions.messages import GetForumTopicsRequest
+except ImportError:
+    from telethon.tl.functions.channels import GetForumTopicsRequest
 
 api_id = int(os.environ["API_ID"])
 api_hash = os.environ["API_HASH"]
 session_str = os.environ["STRING_SESSION"]
 
-# Configure each channel/group and its custom start date (UTC)
 targets = {
     "OxygenOSSweetUpdates": datetime(2026, 11, 22, 0, 0, tzinfo=timezone.utc),
     "OxygenOSSweet": datetime(2026, 11, 22, 0, 0, tzinfo=timezone.utc),
@@ -19,7 +22,6 @@ os.makedirs("dumps", exist_ok=True)
 
 
 def get_topic_map(client, entity):
-    """Map forum topic IDs to topic titles (e.g., Releases, Bug Is Features)."""
     topic_map = {1: "General"}
     if not getattr(entity, "forum", False):
         return topic_map
@@ -48,28 +50,28 @@ with TelegramClient(StringSession(session_str), api_id, api_hash) as client:
                 continue
 
             text = msg.text.strip()
-            # Filter out short filler replies and bot commands in discussion groups
             if username != "OxygenOSSweetUpdates" and (len(text) < 4 or text.startswith("/")):
                 continue
 
             sender = getattr(msg.sender, "first_name", "") or username
 
-            # Resolve forum topic label if the group uses Topics
             topic_tag = ""
+            actual_reply_id = msg.reply_to_msg_id
             if is_forum:
                 r = msg.reply_to
                 if r and getattr(r, "forum_topic", False):
                     topic_id = r.reply_to_top_id or r.reply_to_msg_id or 1
+                    # If reply_to_top_id is None, msg is a top-level post in the topic, not a user reply
+                    actual_reply_id = r.reply_to_msg_id if r.reply_to_top_id else None
                 else:
                     topic_id = 1
                 topic_tag = f" [{topic_map.get(topic_id, f'Topic #{topic_id}')}]"
 
-            reply_tag = f" [replying to #{msg.reply_to_msg_id}]" if msg.reply_to_msg_id else ""
+            reply_tag = f" [replying to #{actual_reply_id}]" if actual_reply_id else ""
             messages.append(
                 f"[{msg.date:%Y-%m-%d %H:%M}]{topic_tag} #{msg.id} ({sender}){reply_tag}: {text}\n{'-'*40}\n"
             )
 
-        # Write oldest to newest for chronological reading
         messages.reverse()
         with open(f"dumps/{username}.txt", "w", encoding="utf-8") as f:
             f.writelines(messages)
