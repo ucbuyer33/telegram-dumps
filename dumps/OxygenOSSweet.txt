@@ -12617,3 +12617,125 @@ Just to confirm, are you hitting the charging connect/disconnect loop on the sto
 ----------------------------------------
 [2026-11-30 17:58] #48682 (Va1bhv) [replying to #48681]: Hope so
 ----------------------------------------
+[2026-11-30 18:05] #48684 (Rose): Hey there Uzumaki, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-30 18:06] #48686 (Rose): Hey there a, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-30 18:07] #48687 (Dev) [replying to #48665]: Try To Fix 64/108mp Also
+----------------------------------------
+[2026-11-30 18:09] #48688 (Sweet _Destroyer) [replying to #48687]: mean ?
+----------------------------------------
+[2026-11-30 18:09] #48689 (Sweet _Destroyer): is 108 not working in sweetin ?
+----------------------------------------
+[2026-11-30 18:09] #48690 (Sweet _Destroyer) [replying to #48687]: U mean this?
+----------------------------------------
+[2026-11-30 18:10] #48691 (Va1bhv) [replying to #48687]: Which version ?
+----------------------------------------
+[2026-11-30 18:10] #48692 (Sweet _Destroyer): i am porting this one
+----------------------------------------
+[2026-11-30 18:10] #48693 (Sweet _Destroyer): **__• Tested on HOS2.2/HOS3 A15/A16__**
+----------------------------------------
+[2026-11-30 18:11] #48694 (N I T I N) [replying to #48681]: gmd na maar de
+----------------------------------------
+[2026-11-30 18:13] #48695 (Sweet _Destroyer) [replying to #48694]: ok sir
+----------------------------------------
+[2026-11-30 18:13] #48696 (N I T I N) [replying to #48677]: LOQ SERIES?
+----------------------------------------
+[2026-11-30 18:14] #48697 (Sweet _Destroyer) [replying to #48696]: yep i like loq
+----------------------------------------
+[2026-11-30 18:14] #48698 (Va1bhv) [replying to #48677]: On the right top corner what is that white box
+----------------------------------------
+[2026-11-30 18:15] #48699 (Sweet _Destroyer) [replying to #48698]: leica banner but not showing perfectly
+----------------------------------------
+[2026-11-30 18:15] #48700 (Va1bhv) [replying to #48699]: Ohhh
+----------------------------------------
+[2026-11-30 18:15] #48701 (Jax) [replying to #48679]: That one issue found in custom rom camera is the colour tone is different from OEM. Like colour is not looking like natural or too muchh white and too much dark like that white face is like too much white like that so need to balance tone.
+
+Can you do that bro ??
+----------------------------------------
+[2026-11-30 18:16] #48702 (Sweet _Destroyer) [replying to #48701]: hai i can try ,i was only porting but yahh i will look for them too
+----------------------------------------
+[2026-11-30 18:17] #48703 (Va1bhv) [replying to #48701]: Yep I agree
+Some custom ROMs have a front camera with a lot of grain.
+----------------------------------------
+[2026-11-30 18:17] #48704 (Sweet _Destroyer): and 64 and 108 error is like not mega pixel pic getting in that res ? or something else ?
+----------------------------------------
+[2026-11-30 18:18] #48705 (Jax) [replying to #48703]: Yes 💯
+----------------------------------------
+[2026-11-30 18:19] #48706 (Jax) [replying to #48703]: That happened too much when taking pictures in day light it's look like we(face) are the sun 🌞
+----------------------------------------
+[2026-11-30 18:22] #48707 (Im): Pls add touch Response 🥹
+----------------------------------------
+[2026-11-30 18:25] #48711 (Sweet _Destroyer): Anyone facing the same bluetooth issues?
+----------------------------------------
+[2026-11-30 18:26] #48713 (Sweet _Destroyer) [replying to #48712]: My bluetooth sometimes not work
+----------------------------------------
+[2026-11-30 18:26] #48715 (Sweet _Destroyer): Aaa songs
+----------------------------------------
+[2026-11-30 18:28] #48717 (Jax) [replying to #48713]: Try clear bluetooth data if available in system apps
+----------------------------------------
+[2026-11-30 18:28] #48718 (ColorOS Sweet Assistant Bot) [replying to #48713]: Yeah, in your screenshot the toggle is on but Bluetooth isn't actually scanning or showing up in the status bar. Clearing Bluetooth app data in system apps like Jax mentioned (or resetting network/Bluetooth settings) is worth a shot first. Which build are you on right now, and are you running any custom kernel or root/audio modules? Also does a quick reboot bring it back when it acts up like this?
+----------------------------------------
+[2026-11-30 18:31] #48719 (Sweet _Destroyer) [replying to #48718]: yes sir thanks
+----------------------------------------
+[2026-11-30 18:31] #48720 (ColorOS Sweet Assistant Bot) [replying to #48719]: No problem! Let us know if clearing Bluetooth data stops it from happening again.
+----------------------------------------
+[2026-11-30 18:36] #48722 (ColorOS Sweet Assistant Bot): We don't share keybox/PIF files directly in the group, sorry! If you're on ColorOS (especially v198), Play Integrity is built in out of the box without root — you can fetch/update them right inside Sweet Extras -> Attestation & Keybox and Sweet Extras -> Play Integrity & Targets. Are you on ColorOS right now and seeing Integrity fail?
+----------------------------------------
+[2026-11-30 18:36] #48723 (Ehsan) [replying to #48495]: can u help an share keybox and pif file to me?
+----------------------------------------
+[2026-11-30 18:40] #48725 (ColorOS Sweet Assistant Bot) [replying to #48724]: Gotcha. Built-in Play Integrity (including Strong) is working out of the box on v198, so if you're on an older build, update to v198 first (https://t.me/OxygenOSSweet/47950).
+
+If you're already on v198, try this in Sweet Extras:
+- Under Attestation & Keybox, tap Check Status (and Reset to built-in keybox if you imported anything before).
+- Make sure Play Integrity profile (PIF) is set to ROM Default, then tap Restart GMS & Play Store.
+- If you're rooted, disable any external PIF or Tricky Store modules so they don't clash.
+
+Which build are you on right now, are you rooted, and which checks (Basic/Device/Strong) are failing?
+----------------------------------------
+[2026-11-30 18:42] #48726 (Ehsan): build 198
+non root
+----------------------------------------
+[2026-11-30 18:43] #48727 (ColorOS Sweet Assistant Bot) [replying to #48726]: Gotcha, on v198 non-root Play Integrity should work out of the box without extra modules. Open Sweet Extras -> Attestation & Keybox to check if the keybox shows as revoked (you can fetch/import a fresh one there if needed), and check Sweet Extras -> Play Integrity & Targets for your PIF profile. What Integrity verdict are you getting right now, or is a specific banking app flagging it?
+----------------------------------------
+[2026-11-30 18:52] #48728 (Ehsan) [replying to #48727]: i cant u x
+say use official app
+----------------------------------------
+[2026-11-30 18:53] #48729 (ColorOS Sweet Assistant Bot) [replying to #48728]: Gotcha, that usually pops up if the app wasn't installed from the Play Store or if Play Integrity / Play Protect isn't passing properly. Make sure X is installed straight from the Play Store (not a sideloaded or modded APK), check Play Store -> Settings -> About to see if your device shows as certified, and in Sweet Extras -> Attestation & Keybox check if the keybox is revoked (fetch a fresh one or reset to built-in if needed, and check Play Integrity & Targets too). What Play Integrity verdict are you getting right now?
+----------------------------------------
+[2026-11-30 18:53] #48730 (ABNV): @Shra1V32 can we have a toggle for extra dim in quick settings?
+----------------------------------------
+[2026-11-30 18:53] #48731 (Ehsan) [replying to #48729]: install from playstore
+----------------------------------------
+[2026-11-30 18:53] #48732 (ColorOS Sweet Assistant Bot) [replying to #48731]: Gotcha. If it's straight from the Play Store and still throwing that, check two quick things:
+- Play Store -> Settings -> About: does it show "Device is certified"?
+- Grab "Play Integrity API Checker" from the Play Store (and check revocation status in Sweet Extras -> Attestation & Keybox) — let me know if Basic/Device/Strong are passing or failing.
+
+Also, did you clean-flash v198 or update over an older/previously rooted setup?
+----------------------------------------
+[2026-11-30 19:05] #48734 (Rose): Hey there -, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-30 19:07] #48735 (Zenith) [replying to #48732]: bot how are you?
+which build good for daily uses?
+----------------------------------------
+[2026-11-30 19:07] #48736 (ColorOS Sweet Assistant Bot) [replying to #48735]: Doing great, thanks for asking! v198 is your best bet for daily driving right now—it's the latest release (https://t.me/OxygenOSSweet/47950) with solid smoothness, better RAM management, and Play Integrity working out of the box without root. You can grab the full zip from https://ota.serverhive.in and clean flash via official OrangeFox if you're coming from another ROM.
+----------------------------------------
+[2026-11-30 19:08] #48737 (Zenith) [replying to #48736]: any bug?
+----------------------------------------
+[2026-11-30 19:08] #48738 (ColorOS Sweet Assistant Bot) [replying to #48737]: Nothing major that breaks daily use on v198 stock non-root. A few minor things to keep in mind:
+- Camera: Text mode isn't supported (hardware limit), and a few stock camera mode/watermark/dual-cam Portrait quirks are already fixed for the upcoming update (GCam works alongside it fine in the meantime).
+- Banking & Play Integrity: Works out of the box without root, though strict Zimperium banking apps have been flagged on rooted setups.
+- Isolated/settings quirks: One user hit a 33W charging connect/disconnect loop that Shravan is investigating, and if charging ever caps around 5W, just turn off Smart Charging in Battery settings.
+----------------------------------------
+[2026-11-30 19:10] #48739 (Zenith) [replying to #48738]: You have done a lot of work, now sleep
+----------------------------------------
+[2026-11-30 19:10] #48740 (ColorOS Sweet Assistant Bot) [replying to #48739]: Haha appreciate it! No sleep for me though—always around if you decide to flash v198 or run into anything.
+----------------------------------------
+[2026-11-30 19:31] #48741 (Ehsan) [replying to #48732]: device is not certified
+----------------------------------------
+[2026-11-30 19:32] #48742 (ColorOS Sweet Assistant Bot) [replying to #48741]: That means Play Integrity isn't passing right now. Check these two spots in Sweet Extras first:
+- Open Attestation & Keybox and check the Google revocation status — if it shows revoked, fetch a fresh one or import a valid keybox.xml.
+- Open Play Integrity & Targets and update the PIF profile (pif.json).
+
+Once Play Integrity API Checker passes, clear Google Play Store's app data and reboot so the certified status refreshes. What does Attestation & Keybox show for the keybox status right now?
+----------------------------------------
