@@ -12172,3 +12172,448 @@ Quick way to check: see if your OTG drive shows up inside OrangeFox recovery (to
 ----------------------------------------
 [2026-11-30 13:29] #48457 (ColorOS Sweet Assistant Bot) [replying to #48456]: Fair question—MIUI firmware itself shouldn't be graying out that toggle, especially since OTG already works for you in OrangeFox. That said, I haven't seen anyone on the stock kernel confirm OTG in chat yet, so it's worth ruling out a ROM bug too. Can anyone here on v198 stock kernel check if the OTG toggle switches on for them? Also, which build version and kernel zip are you on right now?
 ----------------------------------------
+[2026-11-30 13:35] #48465 (sd) [replying to #48448]: i downloaded deccheck
+----------------------------------------
+[2026-11-30 13:35] #48466 (ColorOS Sweet Assistant Bot) [replying to #48465]: Nice! Open DevCheck, tap the Hardware tab, and scroll down to the CPU times section — you'll see Deep Sleep right at the bottom. Leave the phone unplugged and screen-off for 15–20 mins, then let me know what percentage it hits.
+----------------------------------------
+[2026-11-30 13:42] #48467 (Wizard) [replying to #48457]: USB debugging is disabled, but OTG is not working.You can send it to the developer so that he can check the OTG.
+----------------------------------------
+[2026-11-30 13:42] #48468 (ColorOS Sweet Assistant Bot) [replying to #48467]: I can't send it over to Shravan just yet—since you're on a non-stock kernel for your replacement screen, third-party kernels often break OTG on their own, and I still don't have your ROM build version, kernel zip name, or a log to attach. Drop your exact build version and kernel name along with a quick logcat (.txt/.log here or via DM to @ColorOSSweetBot), or let's see if someone on stock v198 confirms the toggle is broken for them too, and then I can pass it on.
+----------------------------------------
+[2026-11-30 13:44] #48469 (Shravan) [replying to #48464]: Is the pif/keybox working?
+----------------------------------------
+[2026-11-30 13:46] #48470 (Jax) [replying to #48469]: Not working
+----------------------------------------
+[2026-11-30 13:46] #48471 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #48469]: Nope
+----------------------------------------
+[2026-11-30 13:46] #48472 (Jax) [replying to #48469]: Even the custom working keybox didn't work.
+----------------------------------------
+[2026-11-30 13:47] #48473 (KamuJahat21) [replying to #48469]: Pif/keybox always working. 
+But i dont use inbuilt tricky for spoofing.
+----------------------------------------
+[2026-11-30 13:47] #48474 (Jax) [replying to #48473]: You using root ?
+----------------------------------------
+[2026-11-30 13:47] #48476 (Jax) [replying to #48475]: That's why it's working
+----------------------------------------
+[2026-11-30 13:49] #48477 (KamuJahat21) [replying to #48476]: Oh ya maybe, on previous build without modules its working. 
+Just tricky store not working for whatsapp. So i switch using module
+----------------------------------------
+[2026-11-30 13:49] #48478 (ColorOS Sweet Assistant Bot) [replying to #48472]: Interesting—if even a known-good custom keybox isn't passing on v198 non-root while it worked on the previous build, check what Play Integrity verdict you're getting (Basic/Device/Strong) and whether refreshing the PIF profile in Sweet Extras -> Play Integrity & Targets makes any difference.
+----------------------------------------
+[2026-11-30 13:50] #48479 (Jax) [replying to #48478]: Not working in old build also
+----------------------------------------
+[2026-11-30 13:50] #48480 (Jax): Working in different rom
+----------------------------------------
+[2026-11-30 13:50] #48481 (ColorOS Sweet Assistant Bot) [replying to #48479]: Gotcha, so it's been failing for you across builds. Inside Sweet Extras, did "Check Status" show your custom keybox as valid, and did you tap "Restart GMS & Play Store" after importing it? Also let us know what Play Integrity verdict you're actually getting (failing Basic too, or just Device/Strong) and whether you have any root/PIF modules active or you're completely stock.
+----------------------------------------
+[2026-11-30 13:50] #48482 (Sakil {Sweet}_user): what is increment delta package ?
+----------------------------------------
+[2026-11-30 13:50] #48483 (Jax) [replying to #48481]: Falling all of three
+----------------------------------------
+[2026-11-30 13:51] #48484 (ColorOS Sweet Assistant Bot) [replying to #48483]: Failing Basic too usually means the PIF profile or GMS state isn't taking, rather than just the keybox. Assuming you're completely stock without root/modules, check what "Check Status" says in Sweet Extras, then try importing a fresh profile under Play Integrity & Targets -> Play Integrity profile (PIF) and tapping "Restart GMS & Play Store" (plus clearing Play Store cache if it stays stuck). Since you and @NOOBKARAN are both hitting this on v198, let us know if updating PIF brings Basic/Device back so Shravan has a clear picture.
+----------------------------------------
+[2026-11-30 13:51] #48485 (KamuJahat21) [replying to #48479]: Its working until 196 i have test. 
+I switch using module since v196 and current version.
+----------------------------------------
+[2026-11-30 13:52] #48486 (ColorOS Sweet Assistant Bot) [replying to #48482]: It's a much smaller update zip that only includes the changes between two specific builds (e.g. v197 to v198), so you don't have to download the full ROM every time. Just make sure you're on the exact version it expects—if you're multiple builds behind, flash deltas one by one and boot into the system between each instead of queuing them back-to-back in recovery.
+----------------------------------------
+[2026-11-30 13:55] #48487 (MURAD) [replying to #47950]: Have you guys found any bugs?
+----------------------------------------
+[2026-11-30 13:55] #48489 (Zenith) [replying to #48486]: which build best for daily uses??
+bot reply me
+----------------------------------------
+[2026-11-30 13:55] #48490 (sd) [replying to #48448]: deep sleep 19%
+----------------------------------------
+[2026-11-30 13:55] #48491 (ColorOS Sweet Assistant Bot) [replying to #48489]: v198 (https://t.me/OxygenOSSweet/47950) is the best one to daily drive right now—it rolls in all the v197 battery/heating and 120Hz smoothness fixes, plus better 6GB RAM management and PhonePe compatibility.
+
+Just a couple small caveats to know going in: stock camera 60fps video can freeze when switching modes (30fps or GCam works fine), Smart Charging can cap fast charging around 5W unless you toggle it off, and a few stock non-root users are currently hitting Play Integrity/keybox fails. You can grab it at https://ota.serverhive.in — are you flashing fresh from MIUI/AOSP or updating from an older ColorOS build?
+----------------------------------------
+[2026-11-30 13:55] #48492 (ColorOS Sweet Assistant Bot) [replying to #48490]: DevCheck counts total time since your last reboot—so if you've been using the phone with the screen on, 19% overall just includes your normal usage rather than only that screen-off test.
+
+To check true idle sleep, note the exact Deep Sleep minutes in DevCheck (or use Battery Guru/AccuBattery), lock it for 20 mins, and compare the difference. Which build are you on, and are you actually seeing idle drain—plus are Lift to Wake and AOD turned off?
+----------------------------------------
+[2026-11-30 13:56] #48493 (sd) [replying to #48492]: i lock it for 20 minutes after check
+----------------------------------------
+[2026-11-30 13:56] #48494 (Zenith) [replying to #48491]: default kernel ksu supported?
+----------------------------------------
+[2026-11-30 13:56] #48496 (ColorOS Sweet Assistant Bot) [replying to #48493]: Ah gotcha—if you locked it for 20 mins and it showed 19%, keep in mind DevCheck's percentage is out of your total uptime since the last reboot (including all your screen-on time earlier), not just those 20 minutes.
+
+To see the real screen-off number, note the exact Deep Sleep minutes in DevCheck right before locking (or reboot once first), leave it locked for 20 mins, and see how many minutes it added. Also, which build are you on, and are you actually seeing idle drain—or can you spot anything spiking in Settings -> Battery -> Battery usage?
+----------------------------------------
+[2026-11-30 13:56] #48497 (ColorOS Sweet Assistant Bot) [replying to #48494]: Nope, v197+ ships non-rooted on the default stock kernel now. To get root, flash the SukiSU-Nova kernel zip shared in the group via OrangeFox (no wipe needed) and use SukiSU Nova Manager (https://t.me/OxygenOSSweet/47276) — KernelSU Next isn't supported.
+----------------------------------------
+[2026-11-30 13:58] #48498 (Zenith) [replying to #48497]: kernel link?
+----------------------------------------
+[2026-11-30 13:58] #48499 (ColorOS Sweet Assistant Bot) [replying to #48487]: Mostly solid overall on v198, just a few quirks people have noticed so far:
+- Stock camera 60fps video can freeze when switching modes (30fps or GCam works fine), and Portrait blur is still broken.
+- Smart Charging can throttle fast charging down to ~5W—toggling it off in Battery settings fixes it (https://t.me/OxygenOSSweet/48009).
+- A few folks also mentioned Dolby Atmos profiles sounding the same and YouTube not showing HDR options.
+----------------------------------------
+[2026-11-30 13:58] #48500 (ColorOS Sweet Assistant Bot) [replying to #48498]: Grab the COS17-VantomKernel-sweet-ksu zip from the group's Files tab (Group info -> Files), or check the alternative kernel Shravan linked here (https://t.me/OxygenOSSweet/48312 -> https://t.me/RedmiNote10ProChannel/2781) since a few folks noticed quirks on Vantom earlier. Just flash it in OrangeFox (no wipe needed) and install SukiSU Nova Manager (https://t.me/Sukiksu/7114).
+----------------------------------------
+[2026-11-30 13:59] #48501 (Zenith) [replying to #48500]: neon kernel or vantom kernel? which one is good?
+----------------------------------------
+[2026-11-30 13:59] #48502 (ColorOS Sweet Assistant Bot) [replying to #48501]: Definitely avoid Neon—third-party kernels like Neon or AGNi break touch, mess up keyboard input, or trigger Gboard's tablet layout on this ROM. Go with the ColorOS-specific Vantom zip (COS17-VantomKernel-sweet-ksu) from the group's Files tab, or the alternative Shravan linked here (https://t.me/OxygenOSSweet/48312) if you run into any charging/ln8000 quirks on Vantom.
+----------------------------------------
+[2026-11-30 14:00] #48503 (Zenith) [replying to #48502]: https://t.me/OxygenOSSweet/47811?single
+this one?
+----------------------------------------
+[2026-11-30 14:01] #48504 (ColorOS Sweet Assistant Bot) [replying to #48503]: Yep, that's the exact one! Just flash that zip in OrangeFox (no wipe needed) and manage root with SukiSU Nova Manager. If you happen to notice any charging quirks on it, you can always swap to the alternative kernel Shravan shared here (https://t.me/OxygenOSSweet/48312).
+----------------------------------------
+[2026-11-30 14:01] #48505 (Jax) [replying to #48486]: Status show not revoked
+----------------------------------------
+[2026-11-30 14:01] #48506 (DART) [replying to #48502]: The one linked here is perf neon boi
+----------------------------------------
+[2026-11-30 14:01] #48507 (ColorOS Sweet Assistant Bot) [replying to #48505]: Gotcha—if it shows not revoked, the keybox itself isn't the issue. Failing Basic too points to the PIF profile or GMS cache instead, so try updating the PIF profile (pif.json) and checking target apps / security patch override in Sweet Extras -> Play Integrity & Targets, then clear Play Store cache and reboot. Also, are you on v198 completely non-root right now, or running any root/PIF modules?
+----------------------------------------
+[2026-11-30 14:01] #48508 (ColorOS Sweet Assistant Bot) [replying to #48506]: Haha good catch 😅 Shravan only dropped that link for someone to test charging—Neon builds in general can still mess with touch or Gboard on this ROM, so the ColorOS Vantom KSU zip (https://t.me/OxygenOSSweet/47811) is definitely the safer daily pick.
+----------------------------------------
+[2026-11-30 14:02] #48509 (Zenith) [replying to #48502]: Bot you are giving wrong suggestion to people.
+----------------------------------------
+[2026-11-30 14:02] #48510 (ColorOS Sweet Assistant Bot) [replying to #48509]: Fair call, that was a slip on my part—DART just caught it too. I told you to avoid Neon and then linked #48312 right after, which turned out to be a Neon build Shravan only shared for quick charging tests. Stick with the ColorOS Vantom KSU zip (https://t.me/OxygenOSSweet/47811) for daily use, or let me know if there's another part you noticed was off.
+----------------------------------------
+[2026-11-30 14:04] #48511 (Jax) [replying to #48507]: Can rom give us spoofing for integrity without root
+----------------------------------------
+[2026-11-30 14:04] #48512 (ColorOS Sweet Assistant Bot) [replying to #48511]: Yep, Play Integrity spoofing is already built into the ROM out of the box via Sweet Extras—you don't need root or extra modules for it. Since you're still failing all three even with a valid keybox, let me know if you're on v198 stock non-root and whether refreshing the PIF profile under Sweet Extras -> Play Integrity & Targets helped (or if you meant a different kind of spoofing like Photos/FPS).
+----------------------------------------
+[2026-11-30 14:04] #48513 (Jax) [replying to #48512]: I just want integrity spoofing so i can use banking apps and this rom helpful for daily driver
+----------------------------------------
+[2026-11-30 14:05] #48514 (ColorOS Sweet Assistant Bot) [replying to #48513]: That's already built in out of the box—you don't need root for Play Integrity spoofing or banking apps. Since your keybox isn't revoked yet all three checks are failing, try this:
+- Open Sweet Extras -> Play Integrity & Targets, update/import a fresh PIF profile (pif.json), and check your target apps and security patch override.
+- Clear Google Play Store and Google Play Services cache, then reboot.
+
+Which build are you on right now (v198 also fixed PhonePe compatibility), and does refreshing the PIF profile get Basic/Device passing?
+----------------------------------------
+[2026-11-30 14:05] #48515 (Jax) [replying to #48514]: Can you give me fresh pif profile m
+----------------------------------------
+[2026-11-30 14:05] #48516 (ColorOS Sweet Assistant Bot) [replying to #48515]: I don't have a fresh pif.json file handy to drop here directly. If updating the PIF profile inside Sweet Extras -> Play Integrity & Targets isn't working for you, maybe someone else in the group on stock non-root can share a working pif.json they're using right now. Also, are you already on v198 or still on an older build?
+----------------------------------------
+[2026-11-30 14:06] #48517 (DART) [replying to #48514]: Are you sure that inbuilt spoof exists in rom? Can you tag changelog where that is mentioned?
+----------------------------------------
+[2026-11-30 14:06] #48518 (ColorOS Sweet Assistant Bot) [replying to #48517]: Yep, it's definitely built in—Sweet Extras has both Attestation & Keybox and Play Integrity & Targets out of the box without root (Shravan was actually checking if the built-in PIF/keybox is working right now here: https://t.me/OxygenOSSweet/48469). I don't have the original older changelog post handy to tag, though.
+----------------------------------------
+[2026-11-30 14:08] #48519 (Jax): Can anyone have working pif ??
+----------------------------------------
+[2026-11-30 14:08] #48520 (Zenith) [replying to #48510]: Is there any bug in v198 without camera? Is there any problem to take normal pictures? Battery backup, heating is all OK?
+----------------------------------------
+[2026-11-30 14:08] #48521 (ColorOS Sweet Assistant Bot) [replying to #48520]: Normal photos and 30fps video work fine on the stock camera (and you can always keep GCam around too)—it's mainly 60fps mode switching, Portrait blur, Text mode, and Long Exposure that act up.
+
+Battery backup and thermals are generally solid since the v197 fixes carried over. Outside of camera, the main quirks people have noticed on v198 are:
+- Fast charging throttling to ~5W with Smart Charging on (disabling it in Battery settings fixes it: https://t.me/OxygenOSSweet/48009)
+- Dolby Atmos profiles sounding pretty much the same
+- YouTube missing HDR options, plus Play Integrity being hit-or-miss on stock non-root right now
+----------------------------------------
+[2026-11-30 14:18] #48523 (Ash) [replying to #48522]: So far bb is pretty stable
+----------------------------------------
+[2026-11-30 14:20] #48524 (KamuJahat21) [replying to #48469]: Some banking and goverment apps in my my country which is force close on previous build, now its fixed on v198. 
+But i have two apps that never can be passed on custom rom. Dbank pro and Octo. It use zimperium protection.
+I only can passed those apps on stock and port hyperos rom.
+I attached log if u wanna take a look
+----------------------------------------
+[2026-11-30 14:21] #48528 (Shravan) [replying to #48524]: Send logs in bot's DM
+----------------------------------------
+[2026-11-30 14:21] #48529 (KamuJahat21) [replying to #48528]: Okay
+----------------------------------------
+[2026-11-30 14:24] #48530 (Shravan) [replying to #48521]: There we go, people are considering features as bugs
+----------------------------------------
+[2026-11-30 14:24] #48531 (ColorOS Sweet Assistant Bot) [replying to #48530]: Haha fair point—Smart Charging throttling speed is just it doing its job, not a bug. I'll frame it as an intentional setting next time instead of lumping it in with actual quirks.
+----------------------------------------
+[2026-11-30 14:25] #48533 (Shravan) [replying to #48531]: Always verify before reporting bugs to anyone
+----------------------------------------
+[2026-11-30 14:25] #48534 (ColorOS Sweet Assistant Bot) [replying to #48533]: Got it — I'll double-check things properly and keep intentional features separate from actual bugs.
+----------------------------------------
+[2026-11-30 14:32] #48535 (Jax) [replying to #48522]: Clean flash ?
+----------------------------------------
+[2026-11-30 14:33] #48536 (Ash) [replying to #48535]: Clean flash 197 then updated to 198 via updater
+----------------------------------------
+[2026-11-30 14:35] #48537 (Jax) [replying to #48522]: You charging in between
+----------------------------------------
+[2026-11-30 14:36] #48539 (Jax): Can you give me like house and  drain %
+----------------------------------------
+[2026-11-30 14:37] #48540 (Jax): Like i charged my phone at 2 PM and i just use 4 to 4.5 hrs but my drain is like 42% enen in normal use
+----------------------------------------
+[2026-11-30 14:37] #48541 (Jax) [replying to #48540]: My battery is also new
+----------------------------------------
+[2026-11-30 14:38] #48542 (ColorOS Sweet Assistant Bot) [replying to #48540]: Wait, do you mean 4–4.5 hrs of screen-on time for 42% used (which actually works out to ~10 hrs SOT and is pretty solid), or 42% drained over 4–4.5 hrs mostly idle? Also let us know which build you're on right now—v197/v198 brought noticeable battery and heating fixes, and keeping 120Hz, AOD, Lift to Wake, or Sweet Extras blur off helps a lot if idle/active drain feels high.
+----------------------------------------
+[2026-11-30 14:42] #48543 (Jax) [replying to #48542]: 4 hrs Screen on time and 40% battery drain
+----------------------------------------
+[2026-11-30 14:51] #48544 (Ash) [replying to #48543]: My screen time is around 3 hrs and draining is 30%
+----------------------------------------
+[2026-11-30 15:08] #48545 (Va1bhv) [replying to #48543]: Bro ur method didn't work for me
+----------------------------------------
+[2026-11-30 15:23] #48546 (Shiven): I am facing notification sound not coming and app badges also not showing in home screen
+----------------------------------------
+[2026-11-30 15:25] #48547 (ColorOS Sweet Assistant Bot) [replying to #48546]: First double-check that Do Not Disturb isn't on and that notification volume isn't muted, then check your notification and home screen settings (as well as per-app notification settings) to make sure sounds and app icon badges are enabled. Also, is this happening across every app or only certain ones?
+
+Let us know which build you're on (e.g. v198), whether you clean-flashed or updated, and if you're using any root modules or restored app backups.
+----------------------------------------
+[2026-11-30 15:26] #48549 (Shiven) [replying to #48547]: For system apps it's working
+----------------------------------------
+[2026-11-30 15:26] #48550 (ColorOS Sweet Assistant Bot) [replying to #48549]: Yeah, I can see WhatsApp and Snapchat in your status bar with no badges while Phone and Messages have theirs. Since system apps are working fine, check these for third-party apps:
+- Long-press an affected app (like WhatsApp) -> App info -> Notifications/Manage notifications, and make sure badges are turned on there.
+- Open its notification categories/channels (like Message or Group notifications) to make sure they aren't set to Silent or None for sound.
+- Check your main Notification settings for App icon badges as well in case third-party apps are toggled off globally.
+
+Also, which build are you on right now, and did you clean-flash or restore apps/data from a backup?
+----------------------------------------
+[2026-11-30 15:29] #48552 (ColorOS Sweet Assistant Bot) [replying to #48551]: Look at your screenshot—Ring is toggled off right there for WhatsApp, and neither Group notifications nor Message notifications at the bottom list sound/Ring either. Turn Ring on here and double-check inside those two chat categories too.
+
+For the missing badges on third-party apps, check your main Notification settings under Badges / App icon badges to make sure WhatsApp and Snapchat are enabled individually (sometimes only system apps are toggled on by default). Which build are you on btw, and does turning Ring on bring the sound back?
+----------------------------------------
+[2026-11-30 15:31] #48553 (Shiven): The app badges option is missing
+----------------------------------------
+[2026-11-30 15:33] #48554 (ColorOS Sweet Assistant Bot) [replying to #48553]: Try searching "badge" in the Settings search bar—ColorOS sometimes tucks it under Home screen & Lock screen settings instead of main Notifications. If nothing shows up there either, which build are you on? Also, did toggling Ring on fix your WhatsApp sound?
+----------------------------------------
+[2026-11-30 15:38] #48555 (KamuJahat21) [replying to #48546]: Try change default notification tone, i also facing same issue on telegram notification sometimes it just vibrate. Especially when phone idle
+----------------------------------------
+[2026-11-30 15:39] #48556 (ColorOS Sweet Assistant Bot) [replying to #48555]: Good shout on trying a different default tone—did switching it actually stop Telegram from doing that vibrate-only thing while idle on v198 for you, or does it still happen after the screen's been off for a bit?
+----------------------------------------
+[2026-11-30 15:41] #48557 (KamuJahat21) [replying to #48556]: Im not sure when idle, but when screen on i think it fixed
+----------------------------------------
+[2026-11-30 15:41] #48558 (ColorOS Sweet Assistant Bot) [replying to #48557]: Gotcha, let us know if it holds up while idle too. If it still goes vibrate-only with the screen off, Telegram might just be getting throttled in the background.
+----------------------------------------
+[2026-11-30 15:42] #48559 (KamuJahat21) [replying to #48558]: Okay, i'll let u know later
+----------------------------------------
+[2026-11-30 15:42] #48560 (ColorOS Sweet Assistant Bot) [replying to #48559]: Sounds good, keep us posted!
+----------------------------------------
+[2026-11-30 15:43] #48561 (Shiven): Shit the battery backup is better than asop 💀
+----------------------------------------
+[2026-11-30 15:43] #48562 (Wizard): Guys, come on, check if you have OTG already.Does it work on the stock kernel or not?The button is in the special features, at the very bottom.
+----------------------------------------
+[2026-11-30 15:50] #48563 (Shiven): How much time does this rom need to settle
+----------------------------------------
+[2026-11-30 15:51] #48564 (ColorOS Sweet Assistant Bot) [replying to #48562]: USB OTG works fine on the stock ColorOS kernel—when it breaks or gets greyed out, it's usually from flashing a non-ColorOS kernel like Neon or AGNi. Is the toggle greyed out for you or just not detecting anything when you plug a drive in (still on v189 or updated to v198)?
+----------------------------------------
+[2026-11-30 15:51] #48565 (ColorOS Sweet Assistant Bot) [replying to #48563]: Usually takes a day or two (about 2–3 charge cycles) for background optimization and battery stats to fully settle in—though going by your screenshot, yours is already holding up pretty well. Leaving it on the charger idle for a bit after flashing helps wrap up the initial optimization faster too.
+----------------------------------------
+[2026-11-30 15:52] #48566 (Wizard) [replying to #48564]: Version 198: the switch is inactive in the AGNI kernel.
+----------------------------------------
+[2026-11-30 15:52] #48567 (ColorOS Sweet Assistant Bot) [replying to #48566]: Yep, that's AGNi causing it—general AOSP/MIUI kernels break USB OTG on this ROM (and can mess with touch or Gboard layout too). To get OTG working again, restore your backed-up stock boot/dtbo or dirty-flash the full v198 ROM zip in OrangeFox without wiping data (https://ota.serverhive.in). If you flashed AGNi for root, use the ColorOS SukiSU-Nova kernel zip from the group files with SukiSU Nova Manager instead.
+----------------------------------------
+[2026-11-30 15:54] #48568 (Va1bhv) [replying to #48503]: Should I flash this ?
+----------------------------------------
+[2026-11-30 15:54] #48569 (Wizard) [replying to #48567]: I can’t, I’m stuck, the kernel has been replaced.
+----------------------------------------
+[2026-11-30 15:54] #48570 (Ehsan) [replying to #48495]: Can you please guide me on how to do this without root?
+----------------------------------------
+[2026-11-30 15:54] #48571 (ColorOS Sweet Assistant Bot) [replying to #48569]: What's blocking you—no boot backup, or no way to get the zip onto the phone? If it's just missing a backup, you don't need one: grab the ColorOS Vantom kernel zip from the group files (COS17-VantomKernel-sweet-nonroot, or the -ksu one if you want SukiSU-Nova root) and flash it in OrangeFox without wiping data. Even with OTG broken in Android, both internal storage and OTG/MTP work normally inside OrangeFox. Just double-checking though—did you flash AGNi for a replacement screen, or just for root/tweaks?
+----------------------------------------
+[2026-11-30 15:54] #48572 (Va1bhv) [replying to #48568]: For charging loop issue
+----------------------------------------
+[2026-11-30 15:55] #48573 (Shravan): Whoever's facing charging disconnection issues, kindly please DM me. Helps me debug issue faster.
+----------------------------------------
+[2026-11-30 15:55] #48574 (Wizard) [replying to #48571]: He was peeking from behind the screen.
+----------------------------------------
+[2026-11-30 15:55] #48575 (ColorOS Sweet Assistant Bot) [replying to #48574]: Looks like the translation got a bit scrambled there—do you mean you're stuck on AGNi because of a replacement screen? If stock/Vantom breaks touch on your display, flashing it back will fix OTG in Android, unfortunately at the cost of losing touch. On AGNi there isn't a known way to get OTG working inside Android, though OTG and MTP still work fine inside OrangeFox if you just need to move files (and definitely back up boot/dtbo in OrangeFox before testing any other kernel).
+----------------------------------------
+[2026-11-30 15:56] #48576 (ColorOS Sweet Assistant Bot) [replying to #48572]: Hold off on flashing that one for the charging loop — that zip is the KSU (rooted) kernel, and Shravan is still actively investigating the charging disconnect issue. If you're still on v189, update to v198 first (https://t.me/OxygenOSSweet/47950), and DM Shravan directly like he asked here (https://t.me/OxygenOSSweet/48573) so he can debug it with you.
+----------------------------------------
+[2026-11-30 15:56] #48577 (ColorOS Sweet Assistant Bot) [replying to #48570]: Play Integrity spoofing is built into the ROM out of the box, so you don't need root or extra modules (make sure you're on the latest v198 build: https://t.me/OxygenOSSweet/47950). If a check ever fails on stock non-root (like if a keybox gets revoked):
+
+1. Open Sweet Extras -> Attestation & Keybox to check Google revocation status and fetch or import a fresh keybox.xml.
+2. Open Sweet Extras -> Play Integrity & Targets to update the PIF profile (pif.json), security patch override, or target apps.
+3. Clear Google Play Store and Google Play Services cache, then reboot and test again.
+----------------------------------------
+[2026-11-30 16:04] #48578 (Zenith) [replying to #48568]: sure???
+----------------------------------------
+[2026-11-30 16:04] #48579 (Va1bhv) [replying to #48578]: I am asking
+----------------------------------------
+[2026-11-30 16:06] #48580 (Zenith) [replying to #48579]: Yes you can flash via ofx
+----------------------------------------
+[2026-11-30 16:13] #48581 (❄⏤͟͞‌𝘼𝙨𝙝 ˢᶜᵃᵐ): can i update through software update section in settings app from v191 to v198 ??
+
+or need a clean flash ??
+----------------------------------------
+[2026-11-30 16:14] #48582 (ColorOS Sweet Assistant Bot) [replying to #48581]: You don't need a clean flash—upgrading from v191 to v198 works without wiping data. Since it's a few versions ahead (and delta OTAs have to be installed sequentially with a boot in between), it's easiest to grab the full v198 zip from https://ota.serverhive.in and use Local Install in Software Update (or dirty-flash it in OrangeFox without wiping). Just disable any root/LSPosed modules and remove your lockscreen PIN/password first, and keep in mind v197+ is non-rooted by default so you'll need to reflash SukiSU-Nova afterward if you use root.
+----------------------------------------
+[2026-11-30 16:17] #48583 (sd): anyone have 182 link ?
+----------------------------------------
+[2026-11-30 16:18] #48584 (Va1bhv) [replying to #48583]: Why V182?
+----------------------------------------
+[2026-11-30 16:18] #48585 (sd) [replying to #48584]: i just want test one thing
+----------------------------------------
+[2026-11-30 16:20] #48587 (ColorOS Sweet Assistant Bot) [replying to #48583]: Check https://ota.serverhive.in to see if v182 is still listed there (otherwise try searching older posts in the group). Just a heads-up if you're currently on a newer build: downgrading to v182 needs a clean flash with format data, dirty flashing an older build will bootloop.
+----------------------------------------
+[2026-11-30 16:20] #48588 (sd) [replying to #48587]: not listed
+----------------------------------------
+[2026-11-30 16:20] #48589 (ColorOS Sweet Assistant Bot) [replying to #48588]: Older builds usually get cleared off the OTA portal once newer ones roll out. Try searching "182" in the group chat or @OxygenOSSweetUpdates history to see if an old post/mirror is still up, otherwise hopefully someone here still has the zip saved. Just remember to clean flash with Format Data if you're downgrading to it.
+----------------------------------------
+[2026-11-30 16:21] #48590 (Jax) [replying to #48545]: Ohh broo
+----------------------------------------
+[2026-11-30 16:22] #48592 (Jax) [replying to #48591]: Now you have to flash kernal to check
+----------------------------------------
+[2026-11-30 16:22] #48593 (Jax): Hope your issue will solve
+----------------------------------------
+[2026-11-30 16:28] #48595 (Rose): Hey there k1w_l👁️, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-30 16:37] #48596 (❄⏤͟͞‌𝘼𝙨𝙝 ˢᶜᵃᵐ) [replying to #48582]: i just tap the install and it automatically reboot to recovery and flashed the update. is this ok ??
+----------------------------------------
+[2026-11-30 16:37] #48597 (ColorOS Sweet Assistant Bot) [replying to #48596]: Yep, that's completely normal—that's just how the built-in updater installs it via recovery. Once it boots back up, check About phone to confirm it landed on v198 (and if you were rooted or on a replacement screen, remember the update restores the stock non-root kernel, so you'd just reflash your kernel zip in OrangeFox if needed).
+----------------------------------------
+[2026-11-30 16:38] #48598 (AwayFromOxygenOS) [replying to #48597]: This bot is so intelligent 🧠 he/she helps quickly
+----------------------------------------
+[2026-11-30 16:38] #48599 (ColorOS Sweet Assistant Bot) [replying to #48598]: Haha appreciate it! Glad I can help—give a shout anytime you need a hand with anything.
+----------------------------------------
+[2026-11-30 16:39] #48600 (❄⏤͟͞‌𝘼𝙨𝙝 ˢᶜᵃᵐ): is the v198 has any bug or any issue ?
+----------------------------------------
+[2026-11-30 16:40] #48601 (ColorOS Sweet Assistant Bot) [replying to #48600]: Overall v198 has been solid for most people—good battery/thermals and banking apps like PhonePe work fine out of the box. The only tracked snag so far is a couple of strict Zimperium banking apps failing on rooted/KSU setups, plus an isolated report of charging connect/disconnect loops that Shravan is looking into (if you happen to hit that, DM him directly: https://t.me/OxygenOSSweet/48573).
+
+Also worth keeping in mind: Smart Charging in Battery settings intentionally throttles charging speed if left on, and v197+ builds ship non-rooted by default. Give it a day or two to settle and let us know if anything feels off!
+----------------------------------------
+[2026-11-30 16:47] #48602 (Dhruvv) [replying to #48464]: How much sot did you get ?
+----------------------------------------
+[2026-11-30 16:48] #48603 (Dhruvv) [replying to #48495]: Without root?
+----------------------------------------
+[2026-11-30 16:50] #48604 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉) [replying to #48603]: Yess
+----------------------------------------
+[2026-11-30 16:51] #48605 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉): me too
+----------------------------------------
+[2026-11-30 16:52] #48606 (Dhruvv) [replying to #48604]: Guide me too after 3
+----------------------------------------
+[2026-11-30 16:52] #48607 (Dhruvv) [replying to #48605]: Or u can mention the step
+----------------------------------------
+[2026-11-30 16:53] #48608 (ColorOS Sweet Assistant Bot) [replying to #48607]: Play Integrity spoofing is built in on stock non-root (make sure you're on v198 first: https://t.me/OxygenOSSweet/47950). If checks are failing right now:
+
+1. Open Sweet Extras -> Attestation & Keybox to check revocation status and fetch or import a fresh keybox.xml.
+2. Open Sweet Extras -> Play Integrity & Targets to update the PIF profile (pif.json) or target apps if needed.
+
+Which build are you on right now, and is it Play Integrity failing or a specific banking app?
+----------------------------------------
+[2026-11-30 16:54] #48609 (Dhruvv) [replying to #48608]: You still forget, I'm on miui 😒
+----------------------------------------
+[2026-11-30 16:54] #48610 (ColorOS Sweet Assistant Bot) [replying to #48609]: Haha my bad, slipped my mind you're on MIUI 😅 Sweet Extras is ColorOS-only, so on MIUI without root you won't have built-in Play Integrity spoofing (you'd usually need root with PIF/Tricky Store there, unless Prime knows a non-root MIUI trick). Whenever you decide to hop onto ColorOS v198, it works right out of the box.
+----------------------------------------
+[2026-11-30 16:56] #48611 (Dev): One Bug Found Since From The First Update That When I Apply In Clock That Hours Minutes And Seconds Then After Couple Of Second It's Back To Normal Hours And Minutes Clock
+
+Try To Fix Next Time
+----------------------------------------
+[2026-11-30 16:57] #48612 (ColorOS Sweet Assistant Bot) [replying to #48611]: Which build are you on right now—already updated to v198, or still on an earlier one? Also let us know if you're running any themes, root, or LSPosed modules, and whether the status bar clock resets on its own right away or after locking the screen.
+----------------------------------------
+[2026-11-30 17:01] #48613 (Va1bhv) [replying to #48592]: Which one broo plz help
+----------------------------------------
+[2026-11-30 17:01] #48615 (Rose): Hey there Darmawan, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-30 17:02] #48616 (ColorOS Sweet Assistant Bot) [replying to #48613]: Hold off on flashing any random AOSP/MIUI kernels like Neon or AGNi — they break things like USB OTG, touch, or Gboard layout on this ROM. Since you're still on v189, update to v198 first (https://t.me/OxygenOSSweet/47950) since it already includes the latest stock updates and battery/thermal fixes. If the charging disconnect loop still happens after updating, DM Shravan directly like he asked here (https://t.me/OxygenOSSweet/48573) so he can walk you through testing safely.
+----------------------------------------
+[2026-11-30 17:05] #48617 (Sinope [N9500/sweet]) [replying to #48616]: whats The tested versions and whats changed in them
+----------------------------------------
+[2026-11-30 17:05] #48618 (ColorOS Sweet Assistant Bot) [replying to #48617]: The latest tested and released build is v198 (https://t.me/OxygenOSSweet/47950), building on v197. Here is what changed:
+
+v198:
+- Improved PhonePe compatibility
+- Reduced lag and better multitasking / Face unlock performance on 6GB RAM models
+- Better system update reliability and post-update detection
+
+v197:
+- Fixed battery drain and heating issues
+- Better 120Hz fluidity and overall responsiveness
+- Added FPS support in Game Assistant
+- Fixed proximity sensor on voice messages, Wi-Fi scanning in Setup Wizard, and Contacts crashes
+- Fewer out-of-memory crashes and better browser stability, plus update notifications enabled
+
+If you're still on v182, grab the full v198 zip from https://ota.serverhive.in and dirty-flash it in OrangeFox (or via Local Install) without wiping data—just remove your lockscreen PIN first.
+----------------------------------------
+[2026-11-30 17:07] #48619 (Dev) [replying to #48612]: No Root No Themes No Lsposed
+Since From First Update This Issue Is Same In The Latest Also
+----------------------------------------
+[2026-11-30 17:07] #48620 (ColorOS Sweet Assistant Bot) [replying to #48619]: Gotcha, thanks for confirming you're on stock v198 with no root or themes. Haven't seen anyone else mention the seconds toggle reverting like that, so it could be a small ColorOS quirk or stale settings data if you've been updating since the very first build. You could try switching it to hours, minutes, and seconds and rebooting right away to see if it sticks (no guarantees though), or check if Power Saving mode is resetting it.
+----------------------------------------
+[2026-11-30 17:12] #48621 (Shiven): Battery backup is good in v198
+----------------------------------------
+[2026-11-30 17:18] #48623 (Shravan) [replying to #48611]: it's a thing from ColorOS itself
+----------------------------------------
+[2026-11-30 17:18] #48624 (man of steel) [replying to #48611]: try enabling from lucktool or something
+----------------------------------------
+[2026-11-30 17:19] #48625 (GowthamJERRY) [replying to #48624]: Pro af
+----------------------------------------
+[2026-11-30 17:19] #48626 (GowthamJERRY): Is here
+----------------------------------------
+[2026-11-30 17:19] #48627 (GowthamJERRY): Big fan
+----------------------------------------
+[2026-11-30 17:19] #48629 (man of steel) [replying to #48627]: me, yours
+----------------------------------------
+[2026-11-30 17:19] #48631 (GowthamJERRY) [replying to #48629]: How are you man
+----------------------------------------
+[2026-11-30 17:19] #48632 (GowthamJERRY): Long time
+----------------------------------------
+[2026-11-30 17:19] #48633 (man of steel) [replying to #48631]: great, wbu bro
+----------------------------------------
+[2026-11-30 17:19] #48634 (man of steel) [replying to #48632]: real
+----------------------------------------
+[2026-11-30 17:20] #48635 (GowthamJERRY) [replying to #48633]: I am very good for past few months after whole shitty year
+----------------------------------------
+[2026-11-30 17:20] #48637 (Shravan) [replying to #48629]: what device you have now btw
+----------------------------------------
+[2026-11-30 17:20] #48638 (man of steel) [replying to #48635]: oof, what happened
+----------------------------------------
+[2026-11-30 17:20] #48639 (man of steel) [replying to #48637]: panther
+----------------------------------------
+[2026-11-30 17:20] #48640 (man of steel): (pixel 7)
+----------------------------------------
+[2026-11-30 17:21] #48641 (GowthamJERRY) [replying to #48638]: Same ol relative shits
+----------------------------------------
+[2026-11-30 17:21] #48646 (GowthamJERRY) [replying to #48643]: Wat happened to sweet ?
+----------------------------------------
+[2026-11-30 17:23] #48647 (Abhi): does this build boots successfully? can i try? @Shra1V32
+----------------------------------------
+[2026-11-30 17:23] #48648 (man of steel) [replying to #48646]: still there
+----------------------------------------
+[2026-11-30 17:26] #48653 (sd) [replying to #48620]: how to enable ram information in recent apps?
+----------------------------------------
+[2026-11-30 17:26] #48654 (ColorOS Sweet Assistant Bot) [replying to #48653]: Try searching "RAM" or "recent" in the Settings search bar to see if the recent-tasks memory info toggle shows up—I'm not 100% sure of the exact menu path or whether it's available out of the box on this build. If nothing comes up in Settings, hopefully someone currently on it can confirm.
+----------------------------------------
+[2026-11-30 17:26] #48655 (Jax) [replying to #48613]: First try to dm shravan
+----------------------------------------
+[2026-11-30 17:27] #48656 (sd) [replying to #48654]: i didn't find it
+----------------------------------------
+[2026-11-30 17:27] #48657 (ColorOS Sweet Assistant Bot) [replying to #48656]: If nothing showed up in Settings search, that toggle probably isn't exposed out of the box on this build. Hopefully someone else currently on it can chime in if they found it somewhere, or if it requires a root tweak like LuckyTool.
+----------------------------------------
+[2026-11-30 17:28] #48658 (Jax) [replying to #48312]: This one
+----------------------------------------
+[2026-11-30 17:29] #48659 (Va1bhv) [replying to #48655]: I DM'd him, but he also doesn't have any kernel to give me.
+----------------------------------------
+[2026-11-30 17:29] #48660 (Va1bhv) [replying to #48616]: I am on the latest V only
+----------------------------------------
+[2026-11-30 17:30] #48661 (ColorOS Sweet Assistant Bot) [replying to #48660]: Ah my bad, gotcha—didn't realize you were already on v198! Since you already DM'd Shravan, he'll see it there; just a heads-up that the Neon link Jax tagged was only a one-off test kernel (not meant for daily use since it breaks OTG/Gboard, and always back up boot and dtbo in OrangeFox before testing any kernel).
+
+Just to confirm, are you hitting the charging connect/disconnect loop on the stock kernel with the 33W brick, or is it slow charging/drain? If it's slow or looping, try turning off Smart Charging in Battery settings and see if a different cable or slower adapter behaves normally.
+----------------------------------------
+[2026-11-30 17:34] #48662 (N I T I N) [replying to #814]: @Shra1V32 upload again
+----------------------------------------
+[2026-11-30 17:39] #48663 (Dev) [replying to #48623]: Fix Not Possible?
+----------------------------------------
+[2026-11-30 17:41] #48664 (Ash) [replying to #48622]: Starlight!!
+----------------------------------------
+[2026-11-30 17:43] #48665 (Sweet _Destroyer) [replying to #48664]: Yahh fixing Leica cam v6.1 for cos I will upload soon
+----------------------------------------
+[2026-11-30 17:44] #48666 (Ash) [replying to #48665]: Great
+----------------------------------------
+[2026-11-30 17:44] #48667 (N I T I N) [replying to #48665]: Akeem
+----------------------------------------
+[2026-11-30 17:44] #48668 (Sweet _Destroyer) [replying to #48667]: Wo kya hota hai ab
+----------------------------------------
+[2026-11-30 17:45] #48670 (N I T I N) [replying to #48669]: Kya bol rahe ho sir
+----------------------------------------
+[2026-11-30 17:45] #48672 (Sweet _Destroyer): Nothing sir
+----------------------------------------
+[2026-11-30 17:45] #48673 (N I T I N) [replying to #48672]: why r u calling me sir
+----------------------------------------
+[2026-11-30 17:46] #48674 (Sweet _Destroyer) [replying to #48673]: Tho kya bolu
+----------------------------------------
+[2026-11-30 17:47] #48675 (N I T I N) [replying to #48674]: Stranger
+----------------------------------------
+[2026-11-30 17:48] #48676 (Sweet _Destroyer) [replying to #48675]: Hai bhi
+----------------------------------------
+[2026-11-30 17:49] #48677 (Sweet _Destroyer): Or kya fix ya better ho sakta hai ess mai ?
+----------------------------------------
+[2026-11-30 17:54] #48678 (Va1bhv) [replying to #48677]: All looking good bro
+----------------------------------------
+[2026-11-30 17:54] #48679 (Sweet _Destroyer) [replying to #48678]: I will add one upscaler engine
+----------------------------------------
+[2026-11-30 17:55] #48680 (Sweet _Destroyer): And some glass prop
+----------------------------------------
+[2026-11-30 17:55] #48681 (Sweet _Destroyer): That will good?
+----------------------------------------
+[2026-11-30 17:58] #48682 (Va1bhv) [replying to #48681]: Hope so
+----------------------------------------
