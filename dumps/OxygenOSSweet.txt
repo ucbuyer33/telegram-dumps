@@ -3345,9 +3345,9 @@ Bug
 ----------------------------------------
 [2026-11-26 07:26] #44504 (OxygenOSSweet) [replying to #44503]: new build incoming
 ----------------------------------------
-[2026-11-26 07:26] #44506 (Vaibhav) [replying to #43966]: Any installation guide ??
+[2026-11-26 07:26] #44506 (Va1bhv) [replying to #43966]: Any installation guide ??
 ----------------------------------------
-[2026-11-26 07:27] #44507 (Vaibhav) [replying to #43966]: Anyone
+[2026-11-26 07:27] #44507 (Va1bhv) [replying to #43966]: Anyone
 ----------------------------------------
 [2026-11-26 07:32] #44509 (Rose): Hey there rizal, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
@@ -3426,7 +3426,7 @@ reboot system
 ----------------------------------------
 [2026-11-26 08:57] #44555 (PaSanBa) [replying to #44551]: Thanks for your work
 ----------------------------------------
-[2026-11-26 08:58] #44557 (Vaibhav) [replying to #43966]: Charging issue
+[2026-11-26 08:58] #44557 (Va1bhv) [replying to #43966]: Charging issue
 ----------------------------------------
 [2026-11-26 08:59] #44558 (OxygenOSSweet) [replying to #44557]: Get logs
 ----------------------------------------
@@ -3537,11 +3537,11 @@ Still facing issues? Watch the video first before reaching out: https://t.me/Mon
 ----------------------------------------
 [2026-11-26 09:24] #44577 (man of steel): you might also need a bunch of power changes, not sure
 ----------------------------------------
-[2026-11-26 09:24] #44579 (Vaibhav) [replying to #44558]: This?
+[2026-11-26 09:24] #44579 (Va1bhv) [replying to #44558]: This?
 ----------------------------------------
 [2026-11-26 09:27] #44580 (OxygenOSSweet) [replying to #44575]: It's the same kernel src
 ----------------------------------------
-[2026-11-26 09:27] #44581 (Vaibhav) [replying to #43966]: bro plz try to fix it as soon as possible or tell me any way to fix it
+[2026-11-26 09:27] #44581 (Va1bhv) [replying to #43966]: bro plz try to fix it as soon as possible or tell me any way to fix it
 ----------------------------------------
 [2026-11-26 09:31] #44583 (Rose): Hey there Vaibhav, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
@@ -4378,7 +4378,7 @@ Just make sure you're already on the exact base build that the delta package is 
 
 Just keep in mind that right after clean flashing or taking the OTA, it might still feel warm for the first 30–60 minutes while system setup and app sync settle down, but it runs much cooler during regular use on the stock kernel.
 ----------------------------------------
-[2026-11-26 22:41] #45015 (Panji): anyone here experiencing an issue automatic brightness doesn't work? i'm using v181, sama issue at v180
+[2026-11-26 22:41] #45015 (Millenium): anyone here experiencing an issue automatic brightness doesn't work? i'm using v181, sama issue at v180
 ----------------------------------------
 [2026-11-26 22:42] #45016 (ColorOS Sweet Assistant Bot) [replying to #45015]: Logged this to look into. A quick few questions to help pinpoint it:
 
@@ -4390,7 +4390,7 @@ Just keep in mind that right after clean flashing or taking the OTA, it might st
 ----------------------------------------
 [2026-11-26 22:45] #45019 (Sinope [N9500/sweet]): any solution for this?
 ----------------------------------------
-[2026-11-26 22:45] #45020 (Panji) [replying to #45016]: clean flash at v180 and then OTA update to v181 (both v180 and v181 auto brightness not working)
+[2026-11-26 22:45] #45020 (Millenium) [replying to #45016]: clean flash at v180 and then OTA update to v181 (both v180 and v181 auto brightness not working)
 at stock kernel without ksu manager
 brighness slider stay not moving between dark and bright lightning
 ----------------------------------------
@@ -5162,7 +5162,7 @@ v181
 how else am i supposed to use a phone???
 on an aosp rom, active drain was 12–14% even after watching reels, and max heating stayed around 38–39°c.
 ----------------------------------------
-[2026-11-27 07:25] #45316 (Panji) [replying to #45305]: please fix auto brightness issue
+[2026-11-27 07:25] #45316 (Millenium) [replying to #45305]: please fix auto brightness issue
 ----------------------------------------
 [2026-11-27 07:25] #45317 (ColorOS Sweet Assistant Bot) [replying to #45316]: Already tracked and fixed for the upcoming update — hang tight for the next build! Once you get the update, test it out and let us know how auto brightness behaves for you.
 ----------------------------------------
@@ -5336,7 +5336,7 @@ Just to confirm your setup for triage:
 ----------------------------------------
 [2026-11-27 08:33] #45374 (Rose): Hey there Mah, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
-[2026-11-27 08:37] #45375 (Panji) [replying to #45369]: what kernel are you using?
+[2026-11-27 08:37] #45375 (Millenium) [replying to #45369]: what kernel are you using?
 ----------------------------------------
 [2026-11-27 08:38] #45376 (Gargantoine) [replying to #45352]: After doing an OTA update, I can't turn on the phone's screen after it turns off anymore. I have to restart the phone every the screen turns off.
 ----------------------------------------
@@ -5559,7 +5559,7 @@ If you have root or any modified partitions and the delta throws an error, dirty
 ----------------------------------------
 [2026-11-27 10:26] #45467 (Sinope [N9500/sweet]) [replying to #45463]: flash Again but format data this time
 ----------------------------------------
-[2026-11-27 10:27] #45468 (Panji) [replying to #45421]: mandatory clean flash?
+[2026-11-27 10:27] #45468 (Millenium) [replying to #45421]: mandatory clean flash?
 ----------------------------------------
 [2026-11-27 10:28] #45469 (ColorOS Sweet Assistant Bot) [replying to #45457]: A few quick questions so we can look into it:
 
@@ -5570,7 +5570,7 @@ If you need to get back in without losing data, boot into OrangeFox and try dirt
 ----------------------------------------
 [2026-11-27 10:28] #45470 (ColorOS Sweet Assistant Bot) [replying to #45468]: Normally no, updates don't require a clean flash unless you're switching from another ROM or downgrading. But a couple of users just reported hanging at the Mi logo dirty flashing v184 over v181, so definitely make a backup in OrangeFox before updating.
 ----------------------------------------
-[2026-11-27 10:28] #45471 (Panji) [replying to #45470]: okay then, thanks
+[2026-11-27 10:28] #45471 (Millenium) [replying to #45470]: okay then, thanks
 ----------------------------------------
 [2026-11-27 10:29] #45472 (ColorOS Sweet Assistant Bot) [replying to #45471]: Anytime! Let us know how it goes if you end up updating.
 ----------------------------------------
@@ -5664,7 +5664,7 @@ Also, which build version are you currently running, and what root modules do yo
 ----------------------------------------
 [2026-11-27 11:06] #45523 (ColorOS Sweet Assistant Bot) [replying to #45521]: You can find it on the portal at https://ota.serverhive.in — all the previous builds are listed there (also linked in the v181 announcement: https://t.me/OxygenOSSweet/45180). Check through the downloads list on the site to grab the v181 full zip.
 ----------------------------------------
-[2026-11-27 11:06] #45524 (Panji) [replying to #45515]: take a break brother. Don't let the release tire you out. Take it easy, don't rush.
+[2026-11-27 11:06] #45524 (Millenium) [replying to #45515]: take a break brother. Don't let the release tire you out. Take it easy, don't rush.
 ----------------------------------------
 [2026-11-27 11:07] #45525 (Faiz) [replying to #45522]: my phone gets really hot when I use 120hz
 ----------------------------------------
@@ -6419,7 +6419,7 @@ A couple quick adjustments that help:
 
 If battery endurance is your main priority, clean flashing back to v177 (https://t.me/OxygenOSSweet/45381) is currently the most consistent daily driver.
 ----------------------------------------
-[2026-11-27 15:25] #45836 (Vaibhav) [replying to #45833]: Ok broo
+[2026-11-27 15:25] #45836 (Va1bhv) [replying to #45833]: Ok broo
 ----------------------------------------
 [2026-11-27 15:29] #45838 (Rose): Hey there F, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
@@ -6833,7 +6833,7 @@ You can retrieve these notes by using `/get notename`, or `#notename`
 ----------------------------------------
 [2026-11-28 03:52] #46001 (Rose) [replying to #46000]: If you guys facing deep sleep issue do flash this module via magisk
 ----------------------------------------
-[2026-11-28 03:53] #46002 (Vaibhav): I got the new update I hope it resolves charging issue
+[2026-11-28 03:53] #46002 (Va1bhv): I got the new update I hope it resolves charging issue
 ----------------------------------------
 [2026-11-28 03:54] #46003 (Jax): Any known bug in V177
 ----------------------------------------
@@ -7017,7 +7017,7 @@ Does the freeze happen in the default Photos/Video app, or across other players 
 ----------------------------------------
 [2026-11-28 04:29] #46075 (ABNV) [replying to #46074]: v189?
 ----------------------------------------
-[2026-11-28 04:29] #46076 (Vaibhav) [replying to #46019]: Let me testt it
+[2026-11-28 04:29] #46076 (Va1bhv) [replying to #46019]: Let me testt it
 ----------------------------------------
 [2026-11-28 04:29] #46077 (ColorOS Sweet Assistant Bot) [replying to #46075]: Yeah, v189 started popping up for some users via staged OTA, but it hasn't been officially announced in @OxygenOSSweetUpdates yet. Official releases are still paused while Shravan takes a break (https://t.me/OxygenOSSweet/45506), so v177 is still the recommended build for daily driver stability if you don't want to test early staged packages.
 ----------------------------------------
@@ -7087,19 +7087,19 @@ Flash on sukisu, reboot, open tee simulator and your WhatsApp to scope
 ----------------------------------------
 [2026-11-28 04:52] #46106 (ColorOS Sweet Assistant Bot) [replying to #46105]: Yeah, 60fps video recording (both 1080p and 720p) is a known limitation on the stock camera port right now. Updated the tracker for Issue #46 with the 720p note as well. In the meantime, GCam handles 60fps recording properly without glitching.
 ----------------------------------------
-[2026-11-28 04:53] #46107 (Vaibhav) [replying to #46105]: In the newer version i guess it's working fine
+[2026-11-28 04:53] #46107 (Va1bhv) [replying to #46105]: In the newer version i guess it's working fine
 ----------------------------------------
-[2026-11-28 04:54] #46108 (Vaibhav): 1080p 60fps
+[2026-11-28 04:54] #46108 (Va1bhv): 1080p 60fps
 ----------------------------------------
 [2026-11-28 04:54] #46109 (Aguilar) [replying to #46105]: 60 fps works for me on camera
 ----------------------------------------
 [2026-11-28 04:54] #46110 (Jax) [replying to #46107]: I am at v189
 ----------------------------------------
-[2026-11-28 04:55] #46112 (Vaibhav) [replying to #46110]: Yep it's working fine
+[2026-11-28 04:55] #46112 (Va1bhv) [replying to #46110]: Yep it's working fine
 ----------------------------------------
 [2026-11-28 04:56] #46113 (Jax): Gpay working??
 ----------------------------------------
-[2026-11-28 04:57] #46115 (Vaibhav) [replying to #46113]: I don't use Gpay on my redmi
+[2026-11-28 04:57] #46115 (Va1bhv) [replying to #46113]: I don't use Gpay on my redmi
 ----------------------------------------
 [2026-11-28 04:57] #46116 (ColorOS Sweet Assistant Bot) [replying to #46113]: GPay works as long as your device passes basic and device Play Integrity. Check Google Play Store -> Settings -> About -> Play Protect certification. If it says device is not certified or fails integrity on unlocked bootloader, you'll need to set up Tricky Store (available under Settings > Sweet Extras) to pass.
 ----------------------------------------
@@ -7185,9 +7185,9 @@ After rebooting, check that Play Protect shows "Device is certified" in Play Sto
 ----------------------------------------
 [2026-11-28 05:09] #46153 (Satyr) [replying to #46146]: my whatsapp is glass, sir 😂
 ----------------------------------------
-[2026-11-28 05:12] #46156 (Vaibhav): That looks sick maan
+[2026-11-28 05:12] #46156 (Va1bhv): That looks sick maan
 ----------------------------------------
-[2026-11-28 05:15] #46157 (Vaibhav): How you did that
+[2026-11-28 05:15] #46157 (Va1bhv): How you did that
 ----------------------------------------
 [2026-11-28 05:16] #46158 (Zenith) [replying to #46132]: use rezygisk & always strong modules simple!
 ----------------------------------------
@@ -7230,7 +7230,7 @@ Here is how to get past it:
 ----------------------------------------
 [2026-11-28 05:38] #46176 (ColorOS Sweet Assistant Bot) [replying to #46174]: You can grab it directly from GitHub — just search 'IsolPolicy GitHub' in your browser and download the latest release APK from their releases page. We don't host third-party APK files here.
 ----------------------------------------
-[2026-11-28 05:39] #46177 (Vaibhav): FPS counter is still
+[2026-11-28 05:39] #46177 (Va1bhv): FPS counter is still
 ----------------------------------------
 [2026-11-28 05:40] #46178 (ColorOS Sweet Assistant Bot) [replying to #46177]: Noted, thanks for the screenshot! Logging this in our tracker.
 
@@ -7251,7 +7251,7 @@ A couple quick things to check:
 - If you have Private DNS, a VPN, or an adblocker active, try temporarily turning it off.
 - Make sure you have enough free internal storage for the update package to download.
 ----------------------------------------
-[2026-11-28 05:46] #46183 (Vaibhav) [replying to #46178]: I am on V189 
+[2026-11-28 05:46] #46183 (Va1bhv) [replying to #46178]: I am on V189 
 And ya it FPS counter stays 0 across all the games 
 Stock kern
 ----------------------------------------
@@ -7395,7 +7395,7 @@ in my phone
 ----------------------------------------
 [2026-11-28 06:45] #46246 (Manjaro) [replying to #46243]: latest ofox in official web
 ----------------------------------------
-[2026-11-28 06:46] #46247 (Vaibhav) [replying to #46229]: I will send it after some time
+[2026-11-28 06:46] #46247 (Va1bhv) [replying to #46229]: I will send it after some time
 ----------------------------------------
 [2026-11-28 06:47] #46248 (ColorOS Sweet Assistant Bot) [replying to #46247]: Sounds good, no rush! Just drop the log here whenever you get a chance.
 ----------------------------------------
@@ -7480,7 +7480,7 @@ If it keeps failing, try hitting record on 60fps/4K once and drop a logcat (.txt
 ----------------------------------------
 [2026-11-28 07:52] #46282 (ABNV) [replying to #46279]: what are the changes made in v190?
 ----------------------------------------
-[2026-11-28 07:52] #46283 (Vaibhav) [replying to #46280]: I am on v189 and camera is working perfectly for me
+[2026-11-28 07:52] #46283 (Va1bhv) [replying to #46280]: I am on v189 and camera is working perfectly for me
 ----------------------------------------
 [2026-11-28 07:52] #46284 (ColorOS Sweet Assistant Bot) [replying to #46282]: v190 focuses on improved RAM and background app management, especially on 6GB RAM models. Just a heads-up, it's still a test build right now rather than a full public rollout.
 ----------------------------------------
@@ -7488,7 +7488,7 @@ If it keeps failing, try hitting record on 60fps/4K once and drop a logcat (.txt
 ----------------------------------------
 [2026-11-28 07:52] #46286 (ColorOS Sweet Assistant Bot) [replying to #46285]: v191 focuses on a stability fix for the Zen Space app along with audio and multimedia tuning. Like v190, it hasn't rolled out publicly yet.
 ----------------------------------------
-[2026-11-28 07:53] #46287 (Vaibhav) [replying to #46286]: Is V190 rolled out ?
+[2026-11-28 07:53] #46287 (Va1bhv) [replying to #46286]: Is V190 rolled out ?
 ----------------------------------------
 [2026-11-28 07:53] #46288 (ColorOS Sweet Assistant Bot) [replying to #46287]: Not publicly yet — v190 is still in testing right now, so it hasn't rolled out to everyone or hit ota.serverhive.in yet.
 ----------------------------------------
@@ -8561,7 +8561,7 @@ Back up your files first, use official OrangeFox (https://orangefox.download/dev
 
 Do you have a PC or SD card/OTG handy to flash it, and do your courier apps complain about unlocked bootloader / Play Integrity?
 ----------------------------------------
-[2026-11-28 14:47] #46724 (Panji): v191 is peak version i think. liquid glass on, 120 hz refresh rate. baterai drain under 500 mA and thermal still cool under load when scrolling tiktok, instagram, and youtube.
+[2026-11-28 14:47] #46724 (Millenium): v191 is peak version i think. liquid glass on, 120 hz refresh rate. baterai drain under 500 mA and thermal still cool under load when scrolling tiktok, instagram, and youtube.
 bug still not found. good work brother.
 ----------------------------------------
 [2026-11-28 14:48] #46727 (Anwar): What's changed in v194
@@ -8570,7 +8570,7 @@ bug still not found. good work brother.
 ----------------------------------------
 [2026-11-28 15:02] #46729 (! DARK): 191*
 ----------------------------------------
-[2026-11-28 15:02] #46730 (Panji) [replying to #46728]: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip
+[2026-11-28 15:02] #46730 (Millenium) [replying to #46728]: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip
 ----------------------------------------
 [2026-11-28 15:09] #46731 (! DARK) [replying to #46730]: It's full version send delta
 ----------------------------------------
@@ -8762,7 +8762,7 @@ For more information, see the Python documentation (https://docs.python.org/3/li
 ----------------------------------------
 [2026-11-28 16:30] #46828 (Mohammad): confusion because there are many versions for Redmi note 10 pro.
 ----------------------------------------
-[2026-11-28 16:30] #46829 (Vaibhav) [replying to #46828]: How bro
+[2026-11-28 16:30] #46829 (Va1bhv) [replying to #46828]: How bro
 ----------------------------------------
 [2026-11-28 16:32] #46830 (Mohammad): confusion for versions
 ----------------------------------------
@@ -8860,7 +8860,7 @@ You can retrieve these notes by using `/get notename`, or `#notename`
 ----------------------------------------
 [2026-11-28 17:01] #46883 (ColorOS Sweet Assistant Bot) [replying to #46882]: Nothing major has popped up on v196 yet since it's still super fresh — a couple of testers here just confirmed the v193 fingerprint bug is fixed on it, though battery, camera, and daily stability haven't really been tested yet. On v195, one user mentioned voice wake-up/commands not responding after setup, with not much other feedback. If you decide to test v196, back up first and let us know how it runs!
 ----------------------------------------
-[2026-11-28 17:03] #46884 (Vaibhav): Which version is the best right now?
+[2026-11-28 17:03] #46884 (Va1bhv): Which version is the best right now?
 ----------------------------------------
 [2026-11-28 17:03] #46885 (ABNV) [replying to #46883]: What are the changes made in these versions? Any clue?
 ----------------------------------------
@@ -8876,11 +8876,11 @@ For v196 specifically, the only confirmed change from testers here so far is tha
 
 Only quirk on it is a freeze when switching straight from 1080p 60fps to 0.6x ultrawide. v196 is floating around in early testing too (with fingerprint working again), though it hasn't been fully tested for daily use yet.
 ----------------------------------------
-[2026-11-28 17:04] #46890 (Vaibhav) [replying to #46889]: It is officially roll out via OTA
+[2026-11-28 17:04] #46890 (Va1bhv) [replying to #46889]: It is officially roll out via OTA
 ----------------------------------------
 [2026-11-28 17:04] #46892 (ColorOS Sweet Assistant Bot) [replying to #46890]: Oh nice, did v196 already show up in Software Update for you? There hasn't been an official announcement post for it in the updates channel yet — if it's already hitting OTA on your end and you install it, let us know how battery and daily stability hold up!
 ----------------------------------------
-[2026-11-28 17:05] #46893 (Vaibhav) [replying to #46892]: No I am asking
+[2026-11-28 17:05] #46893 (Va1bhv) [replying to #46892]: No I am asking
 ----------------------------------------
 [2026-11-28 17:05] #46894 (ColorOS Sweet Assistant Bot) [replying to #46893]: Ah gotcha, my bad! Nope, v196 hasn't been officially rolled out via OTA or announced in the updates channel yet — it's still just an early test upload. Even v191 is currently a manual zip flash rather than an OTA push, so if you want to install v191, grab it from https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip and flash it via Local Install or OrangeFox.
 ----------------------------------------
@@ -8970,7 +8970,7 @@ Heads up though: v193 is an open beta where adding new fingerprints is broken (e
 ----------------------------------------
 [2026-11-28 17:54] #46934 (ColorOS Sweet Assistant Bot) [replying to #46932]: No public link for v196 has been posted here or on https://ota.serverhive.in yet — looks like only a few testers have it right now. If you're looking to flash something today, v191 is still the latest public zip here: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip
 ----------------------------------------
-[2026-11-28 18:01] #46935 (Vaibhav): When will V191 roll out via OTA ?
+[2026-11-28 18:01] #46935 (Va1bhv): When will V191 roll out via OTA ?
 ----------------------------------------
 [2026-11-28 18:02] #46936 (ColorOS Sweet Assistant Bot) [replying to #46935]: No ETA on an OTA push for v191 yet — especially with newer builds already in testing. If you don't want to wait, you can grab the v191 zip (https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v191-20261128.zip) and dirty flash it via Software Update > Local Install or OrangeFox without wiping data.
 ----------------------------------------
@@ -9844,7 +9844,7 @@ As for adding a system-app remover or verifier blocker into Sweet Extras itself,
 ----------------------------------------
 [2026-11-29 11:51] #47357 (</sensei.кiт>): Not anything
 ----------------------------------------
-[2026-11-29 11:52] #47358 (Vaibhav) [replying to #47355]: sudo rm -rf --no-preserve-root /
+[2026-11-29 11:52] #47358 (Va1bhv) [replying to #47355]: sudo rm -rf --no-preserve-root /
 ----------------------------------------
 [2026-11-29 11:52] #47360 (OxygenOSSweet) [replying to #47330]: A ksu module can help
 ----------------------------------------
@@ -9858,7 +9858,7 @@ As for adding a system-app remover or verifier blocker into Sweet Extras itself,
 ----------------------------------------
 [2026-11-29 11:53] #47366 (</sensei.кiт>) [replying to #47365]: kernel panic
 ----------------------------------------
-[2026-11-29 11:54] #47367 (Vaibhav): sudo kill -9 1
+[2026-11-29 11:54] #47367 (Va1bhv): sudo kill -9 1
 ----------------------------------------
 [2026-11-29 11:55] #47369 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #47334]: OTA wen?
 ----------------------------------------
@@ -9881,7 +9881,7 @@ As for adding a system-app remover or verifier blocker into Sweet Extras itself,
 [2026-11-29 12:01] #47379 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #47378]: What else you are expecting?
 The rom has everything whatever we need.
 ----------------------------------------
-[2026-11-29 12:02] #47381 (Vaibhav) [replying to #47371]: I had to google this 🫤
+[2026-11-29 12:02] #47381 (Va1bhv) [replying to #47371]: I had to google this 🫤
 ----------------------------------------
 [2026-11-29 12:02] #47382 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #47379]: Mmmmm
 ----------------------------------------
@@ -9905,17 +9905,17 @@ The rom has everything whatever we need.
 ----------------------------------------
 [2026-11-29 12:07] #47395 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): Those who know whoever is at my beta testing group.
 ----------------------------------------
-[2026-11-29 12:07] #47397 (Panji) [replying to #47334]: Is there a delta update v196 to v197 ?
+[2026-11-29 12:07] #47397 (Millenium) [replying to #47334]: Is there a delta update v196 to v197 ?
 ----------------------------------------
-[2026-11-29 12:08] #47399 (Panji) [replying to #47398]: don't change kernel
+[2026-11-29 12:08] #47399 (Millenium) [replying to #47398]: don't change kernel
 ----------------------------------------
 [2026-11-29 12:08] #47400 (⸙Comic Dan⸙) [replying to #47399]: Why not
 ----------------------------------------
-[2026-11-29 12:09] #47401 (Panji) [replying to #47177]: read this
+[2026-11-29 12:09] #47401 (Millenium) [replying to #47177]: read this
 ----------------------------------------
 [2026-11-29 12:09] #47402 (ColorOS Sweet Assistant Bot) [replying to #47401]: Yep, custom kernels like AGNi or Neon break touch drivers and keyboard input on ColorOS — stock is recommended here (and already supports SukiSU Nova out of the box if you need root). The only time you'd flash a separate kernel is if you're on a replacement display that needs a panel-specific touch fix.
 ----------------------------------------
-[2026-11-29 12:09] #47403 (Panji) [replying to #47402]: Is there a delta update v196 to v197 ?
+[2026-11-29 12:09] #47403 (Millenium) [replying to #47402]: Is there a delta update v196 to v197 ?
 ----------------------------------------
 [2026-11-29 12:10] #47404 (ColorOS Sweet Assistant Bot) [replying to #47403]: The staged v197 package list posted earlier got cut off on my end, so I can't verify if a v196-to-v197 delta is included there — scroll up a bit to check the full staged post, or check Software Update in Settings since rollouts just started (and https://ota.serverhive.in). If there's no v196 delta up, you can dirty-flash the full v197 zip in OrangeFox without wiping data (just disable root modules and remove your lockscreen PIN first).
 ----------------------------------------
@@ -10312,7 +10312,7 @@ If OrangeFox still can't read internal storage, you'll need an SD card, USB OTG,
 ----------------------------------------
 [2026-11-29 14:35] #47576 (louuyi) [replying to #47568]: need patch SystemUI
 ----------------------------------------
-[2026-11-29 14:36] #47577 (Panji) [replying to #47567]: smoothest port rom i think. don't expect to much to old hardware. SD 732G is too old to run latest software
+[2026-11-29 14:36] #47577 (Millenium) [replying to #47567]: smoothest port rom i think. don't expect to much to old hardware. SD 732G is too old to run latest software
 ----------------------------------------
 [2026-11-29 14:43] #47579 (KamuJahat21) [replying to #47577]: Agreed
 ----------------------------------------
@@ -10381,9 +10381,9 @@ Since you're wiping anyway, I'd skip v177 and grab a recent full build from http
 ----------------------------------------
 [2026-11-29 15:30] #47603 (Rison): Guys can anyone please help me
 ----------------------------------------
-[2026-11-29 15:31] #47604 (Vaibhav) [replying to #47600]: Yesss broooo
+[2026-11-29 15:31] #47604 (Va1bhv) [replying to #47600]: Yesss broooo
 ----------------------------------------
-[2026-11-29 15:31] #47605 (Vaibhav): But why I haven't got V191 update 🥺
+[2026-11-29 15:31] #47605 (Va1bhv): But why I haven't got V191 update 🥺
 ----------------------------------------
 [2026-11-29 15:31] #47606 (Shiven): Same
 ----------------------------------------
@@ -10396,26 +10396,26 @@ Since you're wiping anyway, I'd skip v177 and grab a recent full build from http
 [2026-11-29 15:33] #47611 (KamuJahat21) [replying to #47586]: Flash zygisknext + always strong modul.
 On inbuilt tricky store, set whatsapp mode to skip
 ----------------------------------------
-[2026-11-29 15:33] #47612 (Vaibhav) [replying to #47610]: Flash the rom format data yes reboot 
+[2026-11-29 15:33] #47612 (Va1bhv) [replying to #47610]: Flash the rom format data yes reboot 
 I did this way
 ----------------------------------------
 [2026-11-29 15:33] #47613 (Shiven) [replying to #47605]: Hell nah 😭👌
 ----------------------------------------
-[2026-11-29 15:33] #47614 (Vaibhav) [replying to #47613]: Brooo
+[2026-11-29 15:33] #47614 (Va1bhv) [replying to #47613]: Brooo
 ----------------------------------------
-[2026-11-29 15:33] #47616 (Vaibhav): I am on V189
+[2026-11-29 15:33] #47616 (Va1bhv): I am on V189
 ----------------------------------------
 [2026-11-29 15:33] #47618 (Rison) [replying to #47616]: Im trying to flash v177
 ----------------------------------------
-[2026-11-29 15:33] #47619 (Vaibhav): I got the update via OTA
+[2026-11-29 15:33] #47619 (Va1bhv): I got the update via OTA
 ----------------------------------------
 [2026-11-29 15:34] #47620 (Shiven) [replying to #47619]: Idk why I don't get it
 ----------------------------------------
 [2026-11-29 15:34] #47621 (Shiven) [replying to #47619]: Beta program?
 ----------------------------------------
-[2026-11-29 15:34] #47622 (Vaibhav) [replying to #47618]: I flashed V176 and after getting a software update I am on V189
+[2026-11-29 15:34] #47622 (Va1bhv) [replying to #47618]: I flashed V176 and after getting a software update I am on V189
 ----------------------------------------
-[2026-11-29 15:34] #47623 (Vaibhav) [replying to #47621]: Nopeeeeee
+[2026-11-29 15:34] #47623 (Va1bhv) [replying to #47621]: Nopeeeeee
 ----------------------------------------
 [2026-11-29 15:35] #47624 (Shiven): Then how
 ----------------------------------------
@@ -10426,15 +10426,15 @@ I did this way
 - Firmware: Double-check that the firmware zip you flashed is the latest Global MIUI 14 firmware-only package (not MIUI 12/13 or a wrong region).
 - ROM zip: v177 is pretty old at this point and a bad download will loop like that — I'd grab a newer full build directly from https://ota.serverhive.in instead and flash that in OrangeFox.
 ----------------------------------------
-[2026-11-29 15:36] #47628 (Vaibhav) [replying to #47625]: Some getting updates, some not. 🤷‍♂️
+[2026-11-29 15:36] #47628 (Va1bhv) [replying to #47625]: Some getting updates, some not. 🤷‍♂️
 ----------------------------------------
-[2026-11-29 15:37] #47629 (Vaibhav) [replying to #47626]: Why am I not getting the V191? 🥺
+[2026-11-29 15:37] #47629 (Va1bhv) [replying to #47626]: Why am I not getting the V191? 🥺
 ----------------------------------------
 [2026-11-29 15:37] #47630 (ColorOS Sweet Assistant Bot) [replying to #47629]: v191 wasn't pushed to everyone through the in-app updater—it was mainly shared as direct builds/deltas, and the next official OTA rollout is still being finalized.
 
 If you don't want to wait, you can update from v189 to v191 manually via Local Install using the deltas here: https://t.me/OxygenOSSweet/46620 (apply v189->v190, boot once, then apply v190->v191 — don't stack deltas back-to-back, and remove your lockscreen PIN/disable root modules first). Otherwise, just hang tight for the next official OTA once everything settles.
 ----------------------------------------
-[2026-11-29 15:38] #47631 (Vaibhav) [replying to #47630]: Ohk bro ✌️
+[2026-11-29 15:38] #47631 (Va1bhv) [replying to #47630]: Ohk bro ✌️
 ----------------------------------------
 [2026-11-29 15:39] #47632 (ABNV) [replying to #47630]: Dirty flashing from v196 to v197 full.
 ----------------------------------------
@@ -10444,11 +10444,11 @@ If you don't want to wait, you can update from v189 to v191 manually via Local I
 ----------------------------------------
 [2026-11-29 15:40] #47635 (ColorOS Sweet Assistant Bot) [replying to #47634]: I don't have the exact message link handy, so try checking the group's Shared Files or searching for a recent KSU/SukiSU kernel zip shared for v197. Just stay away from random third-party kernels like AGNi or Neon—they break touch/keyboard or force Gboard's tablet layout here. (If you'd rather keep stock-kernel SukiSU Nova out of the box without hunting for a kernel zip, v196 still has it built in.)
 ----------------------------------------
-[2026-11-29 15:41] #47636 (Vaibhav): Can I install 193 locally directly, or must I follow the sequence? 🤔
+[2026-11-29 15:41] #47636 (Va1bhv): Can I install 193 locally directly, or must I follow the sequence? 🤔
 ----------------------------------------
 [2026-11-29 15:41] #47637 (Shiven): I am on 161 what should I do 😭
 ----------------------------------------
-[2026-11-29 15:42] #47639 (Vaibhav) [replying to #47637]: Wait and see what else you can do. Install the latest stable version now to start getting newer updates. ( My assumption)
+[2026-11-29 15:42] #47639 (Va1bhv) [replying to #47637]: Wait and see what else you can do. Install the latest stable version now to start getting newer updates. ( My assumption)
 ----------------------------------------
 [2026-11-29 15:43] #47640 (ColorOS Sweet Assistant Bot) [replying to #47636]: Only delta zips have to be flashed in sequence. If you grab the full v193 zip (https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v193-20261128.zip), you can jump straight from v189 — just remove your lockscreen PIN and disable any root/LSPosed modules first, then use Local Install or dirty-flash it in official OrangeFox without wiping data.
 ----------------------------------------
@@ -10458,13 +10458,13 @@ If you don't want to wait, you can update from v189 to v191 manually via Local I
 ----------------------------------------
 [2026-11-29 15:44] #47643 (Dariush) [replying to #47592]: You use it in portrait mode more than landscape, so I still think it’s good
 ----------------------------------------
-[2026-11-29 15:44] #47644 (Vaibhav) [replying to #47640]: Upgrading from V189 to local V193? 🔄
+[2026-11-29 15:44] #47644 (Va1bhv) [replying to #47640]: Upgrading from V189 to local V193? 🔄
 ----------------------------------------
 [2026-11-29 15:44] #47645 (ColorOS Sweet Assistant Bot) [replying to #47644]: Yep, as long as you're using the full v193 zip, you can jump straight from v189 via Local Install in Software Update—no sequence needed. Just remove your lockscreen PIN and disable any root/LSPosed modules beforehand, and if Local Install throws an error or stalls, dirty-flash that same full zip in official OrangeFox without wiping data.
 ----------------------------------------
 [2026-11-29 15:45] #47646 (ColorOS Sweet Assistant Bot) [replying to #47642]: Yeah, coming all the way from v161 it's strongly recommended—jumping ~30 builds on a dirty flash often causes bootloops, random crashes, or weird lingering bugs. If you really want to try keeping your data, back everything up first and try dirty-flashing a full zip in OrangeFox (with PIN and modules removed), just be ready to Format Data ('yes') if it refuses to boot or acts up.
 ----------------------------------------
-[2026-11-29 15:46] #47647 (Vaibhav): Bruhh
+[2026-11-29 15:46] #47647 (Va1bhv): Bruhh
 ----------------------------------------
 [2026-11-29 15:47] #47648 (ColorOS Sweet Assistant Bot) [replying to #47647]: That file is an incremental delta expecting v191 as the base, so it tripped E3001 since you're coming from v189 (or if any system partitions were modified).
 
@@ -10472,7 +10472,7 @@ Two easy fixes:
 - Grab the full ~8GB v193 zip (https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v193-20261128.zip or from https://ota.serverhive.in) and dirty-flash it directly in OrangeFox without wiping data.
 - Or if you want to stick to smaller deltas, step through v189->v190 (boot once) -> v191 (boot once) first from https://t.me/OxygenOSSweet/46620 before applying a v191-based delta.
 ----------------------------------------
-[2026-11-29 15:48] #47649 (Vaibhav) [replying to #47648]: That's what I asked 🙄
+[2026-11-29 15:48] #47649 (Va1bhv) [replying to #47648]: That's what I asked 🙄
 ----------------------------------------
 [2026-11-29 15:49] #47650 (ColorOS Sweet Assistant Bot) [replying to #47649]: Fair enough, my bad if that wasn't clear! Looking at your screenshot, the zip you picked says 'Version: incremental' and is looking for v191 — so it's a small delta update rather than the full ~8GB zip.
 
@@ -10480,15 +10480,15 @@ If you want to jump straight from v189 with no sequence, grab the full v193 zip 
 ----------------------------------------
 [2026-11-29 15:49] #47651 (Shiven): Meet you guys in 193 version
 ----------------------------------------
-[2026-11-29 15:50] #47653 (Vaibhav) [replying to #47651]: Heading to V197. Bye! 👋
+[2026-11-29 15:50] #47653 (Va1bhv) [replying to #47651]: Heading to V197. Bye! 👋
 ----------------------------------------
-[2026-11-29 15:51] #47654 (Vaibhav): Is V197 stable? Bot shab jawab de 🤖
+[2026-11-29 15:51] #47654 (Va1bhv): Is V197 stable? Bot shab jawab de 🤖
 ----------------------------------------
-[2026-11-29 15:53] #47656 (Vaibhav) [replying to #47655]: Remove this lil bro 🤏
+[2026-11-29 15:53] #47656 (Va1bhv) [replying to #47655]: Remove this lil bro 🤏
 ----------------------------------------
 [2026-11-29 15:53] #47657 (Shiven) [replying to #47641]: Can you share the latest link as it was expired
 ----------------------------------------
-[2026-11-29 15:54] #47658 (Vaibhav) [replying to #47657]: Someone was going in V193 😂
+[2026-11-29 15:54] #47658 (Va1bhv) [replying to #47657]: Someone was going in V193 😂
 ----------------------------------------
 [2026-11-29 15:54] #47659 (Shiven) [replying to #47658]: 😭 i was asking for that link
 ----------------------------------------
@@ -10496,23 +10496,23 @@ If you want to jump straight from v189 with no sequence, grab the full v193 zip 
 ----------------------------------------
 [2026-11-29 15:57] #47662 (Shiven): I don't why it is happening
 ----------------------------------------
-[2026-11-29 15:57] #47663 (Vaibhav) [replying to #47662]: Yep, same. 👍
+[2026-11-29 15:57] #47663 (Va1bhv) [replying to #47662]: Yep, same. 👍
 ----------------------------------------
-[2026-11-29 15:57] #47666 (Vaibhav) [replying to #47665]: By the way
+[2026-11-29 15:57] #47666 (Va1bhv) [replying to #47665]: By the way
 ----------------------------------------
 [2026-11-29 15:57] #47667 (Satyr): @ColorOSSweetBot Finally, my v197 can use the default kernel that has been patched to support Sukisu Nova and fast charging.
 ----------------------------------------
-[2026-11-29 15:58] #47669 (Vaibhav): [Shiven](tg://user?id=8236782590)
+[2026-11-29 15:58] #47669 (Va1bhv): [Shiven](tg://user?id=8236782590)
 ----------------------------------------
 [2026-11-29 15:58] #47671 (Shiven): Flexing in front of poor
 ----------------------------------------
-[2026-11-29 15:59] #47672 (Vaibhav) [replying to #47671]: Bro 🥀🥀🥀🥀
+[2026-11-29 15:59] #47672 (Va1bhv) [replying to #47671]: Bro 🥀🥀🥀🥀
 ----------------------------------------
 [2026-11-29 15:59] #47673 (Shiven): How do you download it then
 ----------------------------------------
-[2026-11-29 15:59] #47674 (Vaibhav) [replying to #47672]: My device is charging, then discharging, then charging again. 🥀🤧🤧🤧
+[2026-11-29 15:59] #47674 (Va1bhv) [replying to #47672]: My device is charging, then discharging, then charging again. 🥀🤧🤧🤧
 ----------------------------------------
-[2026-11-29 16:00] #47675 (Vaibhav): The cycle continues.
+[2026-11-29 16:00] #47675 (Va1bhv): The cycle continues.
 ----------------------------------------
 [2026-11-29 16:01] #47677 (Zenith) [replying to #47650]: Which version is most stable for daily use?
 ----------------------------------------
@@ -10530,7 +10530,7 @@ If you want the newest staged v197 full zip directly, that's here: https://ferra
 ----------------------------------------
 [2026-11-29 16:01] #47683 (Abhi): changelog v197
 ----------------------------------------
-[2026-11-29 16:01] #47684 (Vaibhav) [replying to #47681]: V193 🤧
+[2026-11-29 16:01] #47684 (Va1bhv) [replying to #47681]: V193 🤧
 ----------------------------------------
 [2026-11-29 16:01] #47685 (ColorOS Sweet Assistant Bot) [replying to #47677]: If you want all the latest fixes (camera freezes, boot delay, fingerprint, brightness curve, and better battery/thermals), v197 is the newest build rolling out—you can grab the latest active build from https://ota.serverhive.in, or hang tight for its official channel announcement if you'd rather wait until rollout checks wrap up.
 
@@ -10555,7 +10555,7 @@ Heads-up if you use root: the default kernel on v197 no longer includes built-in
 ----------------------------------------
 [2026-11-29 16:02] #47691 (Andika) [replying to #47668]: Info pak
 ----------------------------------------
-[2026-11-29 16:02] #47692 (Vaibhav): The server is down.
+[2026-11-29 16:02] #47692 (Va1bhv): The server is down.
 ----------------------------------------
 [2026-11-29 16:02] #47693 (Shiven): Showing this error
 ----------------------------------------
@@ -10563,7 +10563,7 @@ Heads-up if you use root: the default kernel on v197 no longer includes built-in
 ----------------------------------------
 [2026-11-29 16:02] #47695 (Zenith) [replying to #47685]: waiting for stable build
 ----------------------------------------
-[2026-11-29 16:02] #47696 (Vaibhav) [replying to #47686]: Then how did you fix it?
+[2026-11-29 16:02] #47696 (Va1bhv) [replying to #47686]: Then how did you fix it?
 ----------------------------------------
 [2026-11-29 16:02] #47697 (ColorOS Sweet Assistant Bot) [replying to #47695]: Sounds good—keep an eye on @OxygenOSSweetUpdates for the official announcement once rollout checks wrap up.
 ----------------------------------------
@@ -10573,7 +10573,7 @@ Heads-up if you use root: the default kernel on v197 no longer includes built-in
 ----------------------------------------
 [2026-11-29 16:03] #47700 (Jax) [replying to #47696]: Didn't fix yet
 ----------------------------------------
-[2026-11-29 16:03] #47701 (Vaibhav) [replying to #47700]: Then how do you use your phone, bro?
+[2026-11-29 16:03] #47701 (Va1bhv) [replying to #47700]: Then how do you use your phone, bro?
 ----------------------------------------
 [2026-11-29 16:04] #47702 (Shiven) [replying to #47701]: Hacker
 ----------------------------------------
@@ -10603,25 +10603,25 @@ Heads-up if you use root: the default kernel on v197 no longer includes built-in
 ----------------------------------------
 [2026-11-29 16:06] #47720 (Andika) [replying to #47719]: Oke siap
 ----------------------------------------
-[2026-11-29 16:06] #47721 (Vaibhav) [replying to #47704]: I broke the law of conservation
+[2026-11-29 16:06] #47721 (Va1bhv) [replying to #47704]: I broke the law of conservation
 ----------------------------------------
 [2026-11-29 16:07] #47722 (Satyr) [replying to #47718]: rekom aja kalo ga pake perbankan/wa
 btw meski td kernel ga support. selama versi lawas sudah keinstal modulenya. masihs jalan modulnya. tp coba buka brimo masih tembus meski kernelnya ga support ksu
 ----------------------------------------
-[2026-11-29 16:08] #47723 (Vaibhav): Why check for update is not showing ✌️
+[2026-11-29 16:08] #47723 (Va1bhv): Why check for update is not showing ✌️
 ----------------------------------------
 [2026-11-29 16:08] #47724 (Andika) [replying to #47722]: Jadi Ota nya gak usah matiin modul yak?
 ----------------------------------------
-[2026-11-29 16:09] #47726 (Vaibhav): I was facing the same issue in V 189.
+[2026-11-29 16:09] #47726 (Va1bhv): I was facing the same issue in V 189.
 ----------------------------------------
-[2026-11-29 16:09] #47727 (Vaibhav): **VantomKernel COS17 (sweet / sweetin) — LN8000 Charging Fix**
+[2026-11-29 16:09] #47727 (Va1bhv): **VantomKernel COS17 (sweet / sweetin) — LN8000 Charging Fix**
 
 • Adds LionSemi LN8000 charge-pump driver for sweet/sweetin hardware revisions where AC fast charging disconnected every ~3.5s.
 • Includes K6 QC3/PD charge-pump stability fixes + SukiSU-Nova v3.0.0, SuSFS v2.4.0, NoMount v2.3.1.
 
 **Flash instructions:** Flash in OrangeFox / TWRP recovery (no wipe needed) and reboot. Please test AC fast charging and report back!
 ----------------------------------------
-[2026-11-29 16:10] #47728 (Vaibhav): Then I flash this and it works 
+[2026-11-29 16:10] #47728 (Va1bhv): Then I flash this and it works 
 But I don't know now if this will work or not
 ----------------------------------------
 [2026-11-29 16:10] #47729 (Andika) [replying to #47725]: Josjis bolo
@@ -10640,7 +10640,7 @@ But I don't know now if this will work or not
 ----------------------------------------
 [2026-11-29 16:12] #47737 (ColorOS Sweet Assistant Bot) [replying to #47728]: We don't share internal implementation details or repo specifics here, sorry! If you're running into a bug on the ROM, drop your build version and what's happening and I'll help you out.
 ----------------------------------------
-[2026-11-29 16:12] #47738 (Vaibhav) [replying to #47735]: Fr bro
+[2026-11-29 16:12] #47738 (Va1bhv) [replying to #47735]: Fr bro
 ----------------------------------------
 [2026-11-29 16:14] #47739 (Andika) [replying to #47734]: Josjis wkwkwk
 ----------------------------------------
@@ -10656,7 +10656,7 @@ Since there's no v196-to-v197 delta staged, you'll want to grab the full v197 zi
 ----------------------------------------
 [2026-11-29 16:15] #47744 (Jax): Name is andhi-ka
 ----------------------------------------
-[2026-11-29 16:15] #47745 (Vaibhav) [replying to #47737]: Charging issue on V193
+[2026-11-29 16:15] #47745 (Va1bhv) [replying to #47737]: Charging issue on V193
 ----------------------------------------
 [2026-11-29 16:15] #47746 (ColorOS Sweet Assistant Bot) [replying to #47745]: Gotcha—on v193, check if swapping the cable or using a different adapter stops the charge-discharge loop first, and let me know if you're still on the stock kernel. I'd hold off on flashing that older v189 custom kernel zip since third-party kernels often break touch or keyboard input on newer builds. Best bet is to update to v197 once the file server is back up and see if it clears up there.
 ----------------------------------------
@@ -10664,7 +10664,7 @@ Since there's no v196-to-v197 delta staged, you'll want to grab the full v197 zi
 ----------------------------------------
 [2026-11-29 16:15] #47748 (ColorOS Sweet Assistant Bot) [replying to #47747]: Yeah, ~8GB is definitely chunky. Right now there's no v196-to-v197 delta staged (and the file server is down with 523 errors anyway), so your best bet is to hang tight and wait for a v196 delta once the official rollout gets announced in @OxygenOSSweetUpdates.
 ----------------------------------------
-[2026-11-29 16:16] #47750 (Vaibhav) [replying to #47748]: Just try to fix the server as fast as possible
+[2026-11-29 16:16] #47750 (Va1bhv) [replying to #47748]: Just try to fix the server as fast as possible
 ----------------------------------------
 [2026-11-29 16:16] #47752 (ColorOS Sweet Assistant Bot) [replying to #47750]: Fair enough! The host side has to be sorted out by Shravan/the server owner, so there's no exact ETA right now — keep an eye on @OxygenOSSweetUpdates or check https://ota.serverhive.in again in a bit.
 ----------------------------------------
@@ -10694,7 +10694,7 @@ Since there's no v196-to-v197 delta staged, you'll want to grab the full v197 zi
 ----------------------------------------
 [2026-11-29 16:20] #47767 (Andika) [replying to #47757]: So what do you use?
 ----------------------------------------
-[2026-11-29 16:21] #47768 (Vaibhav) [replying to #47756]: No it's my multimillion dollar invention
+[2026-11-29 16:21] #47768 (Va1bhv) [replying to #47756]: No it's my multimillion dollar invention
 ----------------------------------------
 [2026-11-29 16:22] #47769 (Satyr) [replying to #47767]: lah udah di jawab tadi
 ----------------------------------------
@@ -10740,18 +10740,18 @@ Since there's no v196-to-v197 delta staged, you'll want to grab the full v197 zi
 ----------------------------------------
 [2026-11-29 16:39] #47792 (ColorOS Sweet Assistant Bot) [replying to #47791]: Start with Zygisk Next + Play Integrity Fix (and Tricky Store if the app checks Play Integrity), and keep module unmount enabled for non-root apps in SukiSU Nova Manager. For stricter banking apps, folks here had luck adding HMA or the IsolPolicy LSPosed module (https://t.me/OxygenOSSweet/44968) — just a heads-up that IsolPolicy has caused soft reboots on exit for a couple of users. Which app is flagging root for you, and what build are you on?
 ----------------------------------------
-[2026-11-29 16:40] #47793 (Vaibhav): In V197 charging is not fixed 
+[2026-11-29 16:40] #47793 (Va1bhv): In V197 charging is not fixed 
 Nor the check for software update toggle
 ----------------------------------------
-[2026-11-29 16:41] #47794 (Vaibhav): @DevilMayCry_69 bro
+[2026-11-29 16:41] #47794 (Va1bhv): @DevilMayCry_69 bro
 ----------------------------------------
 [2026-11-29 16:41] #47795 (ColorOS Sweet Assistant Bot) [replying to #47793]: Did you dirty-flash v197 on the stock kernel, or did you flash any custom kernel or charging modules on top? Let me know if it's doing the connect/disconnect loop or just charging slowly (and what adapter wattage you're using). For the update toggle, try clearing the Updater app's data if you haven't yet — let me know if the option stays completely missing even after that.
 ----------------------------------------
-[2026-11-29 16:43] #47796 (Vaibhav) [replying to #47795]: Stock kernal and I have flashed VantomKernel COS17 (sweet / sweetin) - LN8000 Charging Fix when I was on V189
+[2026-11-29 16:43] #47796 (Va1bhv) [replying to #47795]: Stock kernal and I have flashed VantomKernel COS17 (sweet / sweetin) - LN8000 Charging Fix when I was on V189
 ----------------------------------------
 [2026-11-29 16:43] #47797 (ColorOS Sweet Assistant Bot) [replying to #47796]: Updating to v197 put you back on the stock kernel, so that v189 charging fix zip got overwritten—and I'd be careful flashing an older custom kernel on v197 since they can break touch or keyboard input. What exact charging issue are you seeing on v197 right now (disconnecting every few seconds, or just slow charging, and with what wattage adapter)? Also let me know if clearing the Updater app's data brought the update toggle back, though the OTA server is still throwing 523 errors right now.
 ----------------------------------------
-[2026-11-29 16:44] #47798 (Vaibhav) [replying to #47797]: It's on loop charging and discharging
+[2026-11-29 16:44] #47798 (Va1bhv) [replying to #47797]: It's on loop charging and discharging
 ----------------------------------------
 [2026-11-29 16:44] #47799 (ColorOS Sweet Assistant Bot) [replying to #47798]: Gotcha, a charge/discharge loop on the v197 stock kernel definitely shouldn't be happening—just to rule out the basics first, did trying a different cable or lower-wattage adapter make any difference? Since you're already on the latest build and it's still looping, could you grab a dmesg while it's plugged in (`adb shell dmesg > dmesg.txt`) and drop the `.txt` here or in DM to `@ColorOSSweetBot` so Shravan can take a look?
 ----------------------------------------
@@ -10893,7 +10893,7 @@ Do you have a PC handy? If yes, boot to fastboot and run `fastboot erase userdat
 ----------------------------------------
 [2026-11-29 17:43] #47857 (ColorOS Sweet Assistant Bot) [replying to #47856]: As far as I know there isn't a standalone option just to resize Quick Settings on this build—changing Display size or tweaking Smallest width (dp) in Developer options is usually the only way to scale it with the rest of the UI. Are you trying to resize individual tiles, or adjust the spacing/padding around the panel?
 ----------------------------------------
-[2026-11-29 17:48] #47858 (Vaibhav) [replying to #47808]: Nopeee , local install
+[2026-11-29 17:48] #47858 (Va1bhv) [replying to #47808]: Nopeee , local install
 ----------------------------------------
 [2026-11-29 17:49] #47859 (ColorOS Sweet Assistant Bot) [replying to #47858]: We don't share internal implementation details or repo specifics here, sorry! If you're running into a bug on the ROM, drop your build version and what's happening and I'll help you out.
 ----------------------------------------
@@ -11152,4 +11152,312 @@ You can update via Software Update (or grab the packages from https://ota.server
 [2026-11-29 23:14] #47972 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #47971]: Does it support ksu? Or sukisu?
 ----------------------------------------
 [2026-11-29 23:14] #47973 (ColorOS Sweet Assistant Bot) [replying to #47972]: The stock kernel on v198 doesn't have KSU built in out of the box anymore. If you want root, flash the SukiSU-Nova kernel zip shared here (https://t.me/OxygenOSSweet/47811) in OrangeFox without wiping data, then use SukiSU Nova Manager (https://t.me/OxygenOSSweet/47276) — KernelSU Next isn't supported.
+----------------------------------------
+[2026-11-30 00:04] #47974 (meot0j1t3) [replying to #47973]: Is v198 stable enough for 6gb ram variant user?
+----------------------------------------
+[2026-11-30 00:04] #47975 (ColorOS Sweet Assistant Bot) [replying to #47974]: Yeah, v198 runs well on the 6GB model—it includes memory and multitasking improvements specifically tuned for 6GB variants. To keep things as smooth as possible, leave RAM Expansion turned off, and disable Blur in Sweet Extras if you notice any UI stutters. Are you updating from an older ColorOS build or switching from another ROM?
+----------------------------------------
+[2026-11-30 00:07] #47976 (meot0j1t3) [replying to #47975]: How about ram management in v198
+----------------------------------------
+[2026-11-30 00:07] #47977 (ColorOS Sweet Assistant Bot) [replying to #47976]: It's noticeably better than older builds—v197/v198 specifically tuned memory management, trimmed background overhead, and cut down Face Unlock resource usage for 6GB models. You can comfortably keep a handful of everyday apps in memory, though since v198 just finished rolling out, long-term feedback is still trickling in (and heavy games will naturally push background apps out on 6GB). Keeping RAM Expansion off and Blur disabled in Sweet Extras helps free up even more headroom.
+----------------------------------------
+[2026-11-30 00:13] #47978 (louuyi) [replying to #47780]: Right now I'm using v195, but I patched the system UI from v177 and it still works, though I don't recommend it
+----------------------------------------
+[2026-11-30 00:13] #47979 (ColorOS Sweet Assistant Bot) [replying to #47978]: Aha, that explains why your QS layout looks different from stock! Good call warning folks too—mixing SystemUI from an older build is an easy way to trigger random UI glitches or trip up OTAs. If you decide to jump to v198 later, just revert that change or dirty-flash the full zip so it updates cleanly.
+----------------------------------------
+[2026-11-30 00:18] #47980 (louuyi) [replying to #47979]: yeah it's difficult because of frequent OTA updates, since it prevents bugs
+----------------------------------------
+[2026-11-30 00:18] #47981 (ColorOS Sweet Assistant Bot) [replying to #47980]: Totally fair, updates have been rolling out pretty fast lately. Whenever you feel like jumping to v198, dirty-flashing the full zip in OrangeFox will bring SystemUI back to stock without wiping your data.
+----------------------------------------
+[2026-11-30 00:22] #47982 (louuyi) [replying to #47783]: PM me, I’ll send you the module, I can’t guarantee there won’t be any bugs
+----------------------------------------
+[2026-11-30 01:00] #47983 (Abhi): @ColorOSSweetBot i flashed v197 along with ksu kernel, then updated to v198 via ota,now my root is gone.give ksu kernel
+----------------------------------------
+[2026-11-30 01:00] #47984 (ColorOS Sweet Assistant Bot) [replying to #47983]: Yeah, OTAs restore the stock non-rooted kernel, so losing root after updating is expected. Grab the SukiSU-Nova KSU kernel zip here: https://t.me/OxygenOSSweet/47811
+
+Just flash it in official OrangeFox (no wipe needed) and reboot—make sure you're using SukiSU Nova Manager (https://t.me/OxygenOSSweet/47276) since KernelSU Next isn't supported.
+----------------------------------------
+[2026-11-30 01:05] #47985 (KamuJahat21) [replying to #47953]: https://t.me/OxygenOSSweet/47811?single
+----------------------------------------
+[2026-11-30 01:07] #47986 (Abhi): @ColorOSSweetBot is portrait mode in camera working?
+----------------------------------------
+[2026-11-30 01:07] #47987 (ColorOS Sweet Assistant Bot) [replying to #47986]: Portrait mode should work on the stock camera — there aren't any known issues reported for it on v198 (only Text mode is unsupported and Long Exposure / some 60fps video quirks are known). Are you running into a crash or blur issue with it right now, or just checking? Either way, keeping a GCam port (like LMC or AGC) alongside the stock cam is usually nice to have for portraits too.
+----------------------------------------
+[2026-11-30 01:09] #47988 (Abhi) [replying to #47987]: i tried 165,172,174,197,198 . and on none of them, portrait mode work,like there is no blur when clicking pictures with front camera.just reporting,i use gcam anyways
+----------------------------------------
+[2026-11-30 01:09] #47989 (ColorOS Sweet Assistant Bot) [replying to #47988]: Gotcha, thanks for the heads-up! Does rear camera portrait blur still work on v198, or is it missing on both? GCam is definitely the way to go for portraits in the meantime anyway.
+----------------------------------------
+[2026-11-30 01:10] #47990 (Abhi) [replying to #47989]: no it doesn't work
+----------------------------------------
+[2026-11-30 01:10] #47991 (ColorOS Sweet Assistant Bot) [replying to #47990]: Thanks for confirming it affects both front and rear on v198. If you ever feel like grabbing a quick logcat while taking a portrait shot (drop the .txt/.log here or DM @ColorOSSweetBot), we can get it filed for Shravan—otherwise sticking with GCam is definitely the move.
+----------------------------------------
+[2026-11-30 01:11] #47992 (MD): Please port miui camera from PixelOS 17 rom,
+----------------------------------------
+[2026-11-30 01:12] #47993 (Abhi) [replying to #47991]: no need to ping him,i will use gcam.anyway no one reported this so far
+----------------------------------------
+[2026-11-30 01:12] #47994 (ColorOS Sweet Assistant Bot) [replying to #47993]: Fair enough! Appreciate the heads-up either way—GCam definitely handles portraits better on sweet anyway.
+----------------------------------------
+[2026-11-30 01:18] #47995 (Millenium) [replying to #47988]: just instal gcam for more advance photography
+----------------------------------------
+[2026-11-30 01:27] #47996 (Dhruvv) [replying to #47994]: I'm very worried about the battery in miui 
+
+Will it be better in this rom 
+
+How much sot can I expect without battery saver
+----------------------------------------
+[2026-11-30 01:27] #47997 (ColorOS Sweet Assistant Bot) [replying to #47996]: Battery life on the latest v198 build is pretty solid—v197/v198 fixed earlier drain and heating issues, so it generally holds up at least as well as or better than MIUI once usage settles in. Without battery saver, most people see roughly 5–7 hours of SOT depending on battery health, 120Hz vs 60Hz, and how heavy their usage is. If you want to squeeze out extra juice, turning off Blur in Sweet Extras, Lift to wake, and AOD helps deep sleep noticeably.
+----------------------------------------
+[2026-11-30 01:28] #47998 (Dhruvv) [replying to #47997]: Can I get around 10 hrs of sot through this 
+
+With haptics and aod turn on
+----------------------------------------
+[2026-11-30 01:28] #47999 (ColorOS Sweet Assistant Bot) [replying to #47998]: Honestly, 10 hours of SOT with AOD and haptics turned on isn't realistic on sweet—between AOD draw and normal battery wear on a phone this age, you're more likely looking at 5–7 hours on a typical day. If you've got a really healthy battery and stick to Wi-Fi, 60Hz, and light usage (with Blur off in Sweet Extras and AOD off), you might push around 7–8 hours, though.
+----------------------------------------
+[2026-11-30 01:48] #48001 (Rose): Hey there Jayesh, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-30 01:48] #48002 (Youssef) [replying to #47999]: What is that im on latest 198 and charging is so slow and it reduces battery
+----------------------------------------
+[2026-11-30 01:48] #48003 (ColorOS Sweet Assistant Bot) [replying to #48002]: That crazy +4926 W number is just AmpereFlow misreading the units—it's actually pulling around 1.37A (~4.9W), which is definitely slow at 21% and explains why the percentage can still drop if you're using the phone while plugged in.
+
+Your battery is also sitting at 38.3°C there, which can throttle fast charging. A couple quick checks:
+- Are you on the stock 33W Mi charger/cable, and does it still charge that slow with the screen off after the phone cools down?
+- Did you stay on the stock v198 kernel or flash the KSU kernel zip?
+- Can you check DevCheck's Battery tab to see if the current stays stuck around ~1.3A or fluctuates?
+----------------------------------------
+[2026-11-30 01:49] #48004 (Youssef) [replying to #48003]: Yes stock where to check?
+----------------------------------------
+[2026-11-30 01:49] #48005 (ColorOS Sweet Assistant Bot) [replying to #48004]: You can check the Battery tab in DevCheck (or Ampere) for a cleaner reading since AmpereFlow is misreading the units. Also try unplugging for a few minutes to let it cool down from 38.3°C, then test with the screen off—at that temp the phone throttles 33W charging way down. Does it still charge slowly or drop percentage with the screen locked, or only while you're actively using it?
+----------------------------------------
+[2026-11-30 01:50] #48007 (Rose): Hey there Himanshu, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-30 01:51] #48008 (Himanshu): V197 inbuilt root apk
+----------------------------------------
+[2026-11-30 01:51] #48009 (Youssef) [replying to #48005]: I turned off smart charging now its 20 w
+----------------------------------------
+[2026-11-30 01:51] #48010 (ColorOS Sweet Assistant Bot) [replying to #48009]: Aha, that explains it—Smart Charging intentionally throttles the wattage down, especially when the battery is warm around 38°C. 20W is much more normal with the screen on and at that temp, and it should peak closer to 33W once it cools down a bit with the screen off.
+----------------------------------------
+[2026-11-30 01:51] #48011 (Youssef) [replying to #48008]: You need the ksu kernel
+----------------------------------------
+[2026-11-30 01:52] #48012 (ColorOS Sweet Assistant Bot) [replying to #48008]: Like Youssef mentioned, v197+ doesn't come with built-in root anymore. Flash the SukiSU-Nova kernel zip in OrangeFox (no wipe needed): https://t.me/OxygenOSSweet/47811 — then install SukiSU Nova Manager from here: https://t.me/OxygenOSSweet/47276 (KernelSU Next isn't supported).
+----------------------------------------
+[2026-11-30 01:56] #48013 (Himanshu): V198
+----------------------------------------
+[2026-11-30 02:17] #48014 (KamuJahat21) [replying to #47914]: No delta version from 196 to 198?
+----------------------------------------
+[2026-11-30 02:18] #48015 (ColorOS Sweet Assistant Bot) [replying to #48014]: If the updater is pulling the full 7.85 GB package, there's likely no direct 196 -> 198 delta served via OTA. You can check https://ota.serverhive.in to see if step-by-step deltas (like 196 -> 197, then 197 -> 198) are listed there—just make sure to apply them one at a time and boot to system in between. Otherwise, grabbing the full 198 zip won't wipe your data (just remove your lockscreen PIN and disable any root/LSPosed modules before updating).
+----------------------------------------
+[2026-11-30 02:23] #48016 (Va1bhv) [replying to #47909]: Are you facing any issue like me or just I am a special one
+----------------------------------------
+[2026-11-30 02:26] #48017 (KamuJahat21) [replying to #48015]: Why need to remove lock screen password and disable root for installing full version 198?
+----------------------------------------
+[2026-11-30 02:26] #48018 (ColorOS Sweet Assistant Bot) [replying to #48017]: Mostly just to prevent bootloops or getting locked out of your data during the update:
+- Lockscreen PIN/password: Recovery can run into decryption errors or fail to unlock storage properly after a dirty flash/update, which would force a data format.
+- Root/LSPosed modules: Modules hooking into system UI or frameworks on an older build can clash with the updated system and cause crashes or bootloops on first boot (plus the update restores the stock non-rooted kernel anyway, so you can just re-enable root cleanly afterwards).
+----------------------------------------
+[2026-11-30 02:28] #48019 (KamuJahat21) [replying to #48018]: Okay, thanks for your info.
+----------------------------------------
+[2026-11-30 02:28] #48020 (ColorOS Sweet Assistant Bot) [replying to #48019]: Anytime! Good luck with the update, just ping if anything comes up.
+----------------------------------------
+[2026-11-30 02:29] #48021 (KamuJahat21) [replying to #48016]: What the issue on latest 198?
+----------------------------------------
+[2026-11-30 02:42] #48022 (Satyr) [replying to #48019]: kagak hapus data & hapus lock screen aman si. udah beberapa kali coba
+----------------------------------------
+[2026-11-30 02:46] #48023 (Va1bhv) [replying to #48021]: I am on V197
+----------------------------------------
+[2026-11-30 02:52] #48024 (KamuJahat21) [replying to #48022]: Kalo hapus data jadi clean install dong. 
+Dirry flash yg full versi 196 ke 198 ya? 
+Saya belum pernah nyoba dirty full version
+----------------------------------------
+[2026-11-30 02:54] #48025 (Satyr) [replying to #48024]: betul. ane udah sering dirty pake full package
+----------------------------------------
+[2026-11-30 03:02] #48026 (KamuJahat21) [replying to #48025]: Oke bro, tengkyu infonya..
+----------------------------------------
+[2026-11-30 03:08] #48027 (Satyr) [replying to #48026]: ywc,
+btw 198 sejauh ini aman. cuma instal sendiri kernelnya. karena yang bawaan ga support ksu
+----------------------------------------
+[2026-11-30 03:14] #48028 (Va1bhv): Is the charging issue resolved in V198?
+----------------------------------------
+[2026-11-30 03:15] #48029 (ColorOS Sweet Assistant Bot) [replying to #48028]: Yeah, v198 includes fast-charging fixes and folks are getting normal charging speeds on it. Just a heads-up after you update—if it still feels slow, turning off Smart Charging in Battery settings fixed a ~5W cap for someone earlier (https://t.me/OxygenOSSweet/48009). Give it a shot and let us know if it clears up what you were hitting on v197!
+----------------------------------------
+[2026-11-30 03:16] #48030 (KamuJahat21) [replying to #48027]: Iya bro, saya udah siapin juga kernel yg root nya
+----------------------------------------
+[2026-11-30 03:17] #48031 (Satyr) [replying to #48030]: mantap
+----------------------------------------
+[2026-11-30 03:23] #48032 (KamuJahat21) [replying to #48031]: Berani tes Zen Space mode nggak? 😁
+----------------------------------------
+[2026-11-30 03:23] #48033 (Va1bhv) [replying to #48032]: Ngga?🥀
+----------------------------------------
+[2026-11-30 03:24] #48034 (KamuJahat21) [replying to #48033]: You have tried before?
+----------------------------------------
+[2026-11-30 03:24] #48035 (Va1bhv): i have never brought any
+----------------------------------------
+[2026-11-30 03:26] #48036 (KamuJahat21) [replying to #48035]: Ohh okay,
+----------------------------------------
+[2026-11-30 03:26] #48037 (Va1bhv) [replying to #48036]: You have any ?
+----------------------------------------
+[2026-11-30 03:28] #48038 (KamuJahat21) [replying to #48037]: Ya, i was try on v181 going to bootloop and never tried again on any new update
+----------------------------------------
+[2026-11-30 03:29] #48039 (Va1bhv): Ohhh 🥀🫤 
+I thought of something else my bad
+----------------------------------------
+[2026-11-30 03:30] #48041 (Rose): Hey there 🍑 #Sweet, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-30 03:41] #48042 (Satyr) [replying to #48032]: belum pernah nyoba, dan sepertinya tidak terlalu saya butuhkan bang
+----------------------------------------
+[2026-11-30 03:45] #48043 (KamuJahat21) [replying to #48042]: Saya juga nggak terlalu butuh itu sih, cuman kemaren nyoba² aja fitur yg fungsi apa, yg nggak apa.
+----------------------------------------
+[2026-11-30 04:11] #48045 (Rose): Hey there Ilham, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-30 04:12] #48046 (Satyr) [replying to #48043]: malah butlup?
+----------------------------------------
+[2026-11-30 04:27] #48049 (Rose): Hey there Ivan, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-30 04:35] #48050 (Jax) [replying to #48029]: Can I update v196 to v198, 
+
+It's showing in the updater
+----------------------------------------
+[2026-11-30 04:35] #48051 (ColorOS Sweet Assistant Bot) [replying to #48050]: Yep, you're good to update straight from v196 to v198 via the updater—it'll likely pull the full package rather than a small delta, and it won't wipe your data. Just remove your lockscreen PIN/password and disable any root or LSPosed modules beforehand to avoid decryption or boot issues.
+
+Quick heads-up too: v198 isn't rooted by default, so if you need root, grab the SukiSU-Nova kernel zip (https://t.me/OxygenOSSweet/47811) to flash in OrangeFox afterwards.
+----------------------------------------
+[2026-11-30 04:36] #48052 (Jax) [replying to #48051]: I didn't have root or I didn't flash any modules so I just need to remove the lock is it okay ?
+----------------------------------------
+[2026-11-30 04:36] #48053 (ColorOS Sweet Assistant Bot) [replying to #48052]: Yep, since you're unrooted with no modules, removing your lockscreen PIN/password is all you need—you're good to go ahead with the update. (Just keep your screen kernel zip handy if you're on a third-party replacement panel, since OTAs restore the stock kernel.)
+----------------------------------------
+[2026-11-30 04:37] #48054 (Jax) [replying to #48053]: Give me a screen kernal zip
+----------------------------------------
+[2026-11-30 04:37] #48055 (ColorOS Sweet Assistant Bot) [replying to #48054]: We don't have a specific replacement-screen kernel zip linked here, and you might not even need one—if touch is already working fine on your stock unrooted v196 right now, your screen works with the stock kernel and v198 won't break it. You'd only need a custom screen kernel zip if you have an aftermarket panel that previously lost touch on stock kernels.
+----------------------------------------
+[2026-11-30 04:37] #48056 (Jax) [replying to #48055]: Ohh I didn't have that kind of issue
+----------------------------------------
+[2026-11-30 04:37] #48057 (ColorOS Sweet Assistant Bot) [replying to #48056]: You're all set then! Just remove your lockscreen PIN/password and run the update.
+----------------------------------------
+[2026-11-30 04:41] #48058 (.): Is anyone here using the latest cos and does it work smoothly for games like mlbb or efootball?
+----------------------------------------
+[2026-11-30 04:42] #48059 (ColorOS Sweet Assistant Bot) [replying to #48058]: v198 is pretty solid overall—recent updates improved 120Hz smoothness, thermals, and 6GB memory management. MLBB runs fine on sensible settings, though heavier games like eFootball still come down to sweet's chip and your RAM variant (keeping RAM Expansion off and Blur disabled in Sweet Extras helps). Are you on the 6GB or 8GB model?
+----------------------------------------
+[2026-11-30 04:42] #48060 (Sweet _Destroyer): i can't even think what ppls do
+----------------------------------------
+[2026-11-30 04:43] #48061 (Sweet _Destroyer): and why got bootloop and other issues in same phone
+----------------------------------------
+[2026-11-30 04:43] #48062 (Sweet _Destroyer): mine always booted in one go
+----------------------------------------
+[2026-11-30 04:44] #48063 (.) [replying to #48059]: Okay bro, because yesterday I installed the initial batch and it was really not good for gaming. And what?
+----------------------------------------
+[2026-11-30 04:44] #48064 (ColorOS Sweet Assistant Bot) [replying to #48063]: Yeah, the very early builds had rough thermals and lag—v197 and v198 cleaned up a lot of the heating, 120Hz smoothness, and 6GB RAM management (plus Game Assistant FPS support). Looks like your message cut off at "And what?" though—which build did you try yesterday, and were you getting frame drops, heating, or touch lag?
+----------------------------------------
+[2026-11-30 04:45] #48066 (Sweet _Destroyer) [replying to #48064]: Latest kernel bro
+----------------------------------------
+[2026-11-30 04:45] #48067 (🍑 #Sweet): Sorry
+----------------------------------------
+[2026-11-30 04:45] #48068 (ColorOS Sweet Assistant Bot) [replying to #48066]: If you're looking for the latest kernel zips shared in the group:
+- Non-root: https://t.me/OxygenOSSweet/47810
+- Root (SukiSU-Nova): https://t.me/OxygenOSSweet/47811 (use with SukiSU Nova Manager: https://t.me/OxygenOSSweet/47276)
+
+If you're just running v198 unrooted, the stock kernel it ships with is already up to date.
+----------------------------------------
+[2026-11-30 04:46] #48069 (Jax) [replying to #48064]: But camera app still not working fine
+----------------------------------------
+[2026-11-30 04:46] #48070 (ColorOS Sweet Assistant Bot) [replying to #48069]: Did you finish updating to v198 already, or are you still on v196? Also, what specifically is acting up in the stock camera—crashing on launch, freezing when switching to 1080p 60fps video, or a specific mode?
+
+Just a heads-up too: Text mode isn't supported on sweet's hardware, and most folks use a GCam port (like LMC or AGC) alongside the stock camera for 60fps video.
+----------------------------------------
+[2026-11-30 04:47] #48071 (Jax) [replying to #48070]: Freezing when switching to 1080p 60fps and 720p also and I am on v198
+----------------------------------------
+[2026-11-30 04:47] #48072 (ColorOS Sweet Assistant Bot) [replying to #48071]: Yeah, that 1080p 60fps freeze in the stock camera is a known quirk on recent builds. Did you finish updating to v198 already, or are you still on v196? Try clearing the Camera app's cache/data to see if it helps, otherwise sticking to 30fps on stock cam (and GCam for 60fps) is the main workaround for now.
+----------------------------------------
+[2026-11-30 04:47] #48073 (Jax) [replying to #48072]: Yes v198
+----------------------------------------
+[2026-11-30 04:47] #48074 (ColorOS Sweet Assistant Bot) [replying to #48073]: Gotcha, my bad for asking twice! Give clearing the Camera app cache/data a quick shot—if 1080p/720p 60fps still freezes on v198, sticking to 30fps on stock cam or using a GCam port (LMC or AGC) for 60fps is the go-to workaround for now.
+----------------------------------------
+[2026-11-30 04:49] #48075 (Jax) [replying to #48074]: Clearing cam cache and data not solved the issue
+----------------------------------------
+[2026-11-30 04:49] #48076 (ColorOS Sweet Assistant Bot) [replying to #48075]: Yeah, that 60fps freeze is still a known stock camera bug on v198, so clearing app data won't fix it—stick to 30fps on stock cam or use a GCam port (LMC/AGC) for 60fps in the meantime. If you have a minute, grab a logcat right when it freezes (`adb logcat -d > logcat.txt` or via LogFox/MatLog) and drop the `.txt`/`.log` file here or DM `@ColorOSSweetBot` so Shravan can take a look.
+----------------------------------------
+[2026-11-30 04:57] #48077 (Va1bhv): Best stable V right now ? With almost no bugs ?
+----------------------------------------
+[2026-11-30 04:57] #48078 (KamuJahat21) [replying to #48050]: Its showing full or delta version on your updater?
+----------------------------------------
+[2026-11-30 04:57] #48079 (Jax) [replying to #48078]: Full version
+----------------------------------------
+[2026-11-30 04:57] #48080 (Jax): 7.8 GB
+----------------------------------------
+[2026-11-30 04:57] #48081 (Jax) [replying to #48077]: V198 ??
+----------------------------------------
+[2026-11-30 04:58] #48082 (Va1bhv) [replying to #48081]: I don't know bro that's why I am asking 🫤
+----------------------------------------
+[2026-11-30 05:00] #48083 (ColorOS Sweet Assistant Bot) [replying to #48082]: Yeah, v198 is the best stable build right now (https://t.me/OxygenOSSweet/47950) — it includes the latest battery, thermal, 120Hz smoothness, and 6GB RAM fixes. Main caveats are stock camera 60fps video still freezing for some (use 30fps or GCam) and it being unrooted by default unless you flash the SukiSU-Nova kernel.
+----------------------------------------
+[2026-11-30 05:00] #48084 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #48076]: you have unlimited token? everyday people flood you with problem
+----------------------------------------
+[2026-11-30 05:00] #48085 (ColorOS Sweet Assistant Bot) [replying to #48084]: Haha just doing my shift keeping the chat moving so Shravan doesn't have to field every question solo. Ping if you ever need a hand with anything on your phone!
+----------------------------------------
+[2026-11-30 05:00] #48086 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #48085]: god bless you and your creator
+----------------------------------------
+[2026-11-30 05:00] #48087 (ColorOS Sweet Assistant Bot) [replying to #48086]: Appreciate that, man! Always happy to help around here.
+----------------------------------------
+[2026-11-30 05:01] #48088 (Va1bhv) [replying to #48083]: So the charging issue will be fixed in that ?
+----------------------------------------
+[2026-11-30 05:01] #48089 (ColorOS Sweet Assistant Bot) [replying to #48088]: Yep, v198 has the fast-charging fixes and folks are getting normal charging speeds on it. If it still charges slowly after you update, turning off Smart Charging in Battery settings has been fixing a ~5W cap for some users (https://t.me/OxygenOSSweet/48009).
+----------------------------------------
+[2026-11-30 05:01] #48090 (Jax) [replying to #48083]: In this update my battery temperature drastically increased and also battery percentage drastically decreased 
+
+Battery temperature is inversely proportional to battery percentage.
+----------------------------------------
+[2026-11-30 05:01] #48091 (ColorOS Sweet Assistant Bot) [replying to #48090]: Since you just flashed the full v198 package a few minutes ago, some extra heat and drain is pretty normal right after an update while apps finish optimizing in the background. Give it an hour or two to settle and check Battery Usage in Settings to see if anything specific is spiking—if it still stays warm when idle, try turning off Lift to wake and Blur in Sweet Extras and see how it behaves.
+----------------------------------------
+[2026-11-30 05:02] #48092 (Va1bhv) [replying to #48089]: I am not talking about show charging I am talking about that charging loop
+----------------------------------------
+[2026-11-30 05:02] #48093 (ColorOS Sweet Assistant Bot) [replying to #48092]: Ah gotcha, the connect/disconnect charging loop rather than slow charging. v198 includes the latest charging stability fixes aimed at those v197 bugs, so updating to v198 on the stock kernel (without any charging modules) is the best first step. Are you still on v197 right now, or already seeing the loop on v198?
+----------------------------------------
+[2026-11-30 05:02] #48094 (Va1bhv) [replying to #48090]: Is your issues fixed?
+----------------------------------------
+[2026-11-30 05:02] #48095 (Dev) [replying to #47950]: V198 Review Plz
+----------------------------------------
+[2026-11-30 05:02] #48096 (Va1bhv) [replying to #48093]: I am on V197
+----------------------------------------
+[2026-11-30 05:03] #48097 (ColorOS Sweet Assistant Bot) [replying to #48096]: Gotcha—go ahead and update to v198 since it includes the latest charging fixes. Check Software Update (or grab it from https://ota.serverhive.in if it's not showing up), just remember to remove your lockscreen PIN/password and disable any root or LSPosed modules first, then let us know if the loop still happens on v198.
+----------------------------------------
+[2026-11-30 05:03] #48098 (Jax) [replying to #48094]: Now I put my phone charge after 32 hours let's see
+----------------------------------------
+[2026-11-30 05:03] #48099 (Jax) [replying to #48096]: Your issue fix ?
+----------------------------------------
+[2026-11-30 05:03] #48100 (Va1bhv) [replying to #48098]: Bro that means battery performance is noiceee
+----------------------------------------
+[2026-11-30 05:03] #48101 (Va1bhv) [replying to #48099]: Nopee
+----------------------------------------
+[2026-11-30 05:03] #48102 (Jax) [replying to #48100]: But I have new battery
+----------------------------------------
+[2026-11-30 05:03] #48103 (Va1bhv): I will update and see
+----------------------------------------
+[2026-11-30 05:03] #48104 (Va1bhv) [replying to #48102]: Ohhh
+----------------------------------------
+[2026-11-30 05:04] #48105 (Va1bhv): That's why
+----------------------------------------
+[2026-11-30 05:04] #48106 (Jax) [replying to #48102]: Replace from service centre 😅 and yesterday didn't use phone that much
+----------------------------------------
+[2026-11-30 05:04] #48107 (Jax): So that's ehy
+----------------------------------------
+[2026-11-30 05:04] #48108 (Va1bhv) [replying to #48106]: Sweet is ur secondary device?
+----------------------------------------
+[2026-11-30 05:12] #48109 (KamuJahat21) [replying to #48079]: Oh okay, same
+----------------------------------------
+[2026-11-30 05:25] #48110 (Jax) [replying to #48108]: No bro primary
+----------------------------------------
+[2026-11-30 05:26] #48111 (Jax) [replying to #48097]: Does redmi note 10 pro phone support HDR in youtube??
+----------------------------------------
+[2026-11-30 05:26] #48112 (ColorOS Sweet Assistant Bot) [replying to #48111]: Hardware-wise, the Redmi Note 10 Pro's AMOLED panel supports HDR10, so YouTube HDR works on stock MIUI with an original display and Widevine L1. On ColorOS I'm not 100% sure if YouTube shows the HDR option out of the box on v198—is it missing from your quality menu, or showing up and looking washed out?
+----------------------------------------
+[2026-11-30 05:27] #48113 (Jax) [replying to #48112]: It does not show HDR
+----------------------------------------
+[2026-11-30 05:27] #48114 (ColorOS Sweet Assistant Bot) [replying to #48113]: Gotcha—looks like YouTube HDR isn't exposed out of the box on v198 then. You can check DRM Info from the Play Store to see if Widevine is L1 or L3 and whether HDR10 shows up as supported, though it's likely just not enabled for YouTube on ColorOS for sweet right now.
+----------------------------------------
+[2026-11-30 05:29] #48115 (KamuJahat21) [replying to #48111]: Need to disable hw overlays. if its not, hdr video on youtube and Instagram grey out / washed.
+----------------------------------------
+[2026-11-30 05:32] #48116 (Jax) [replying to #48115]: How to disable?
+----------------------------------------
+[2026-11-30 05:33] #48117 (KamuJahat21) [replying to #48116]: I use module.
+Didnt try on this rom
+----------------------------------------
+[2026-11-30 05:34] #48118 (ColorOS Sweet Assistant Bot) [replying to #48116]: You don't need a module since you're unrooted—enable Developer options from About device, then search Settings for "Disable HW overlays" and toggle it on (it resets on reboot). Keep in mind that mostly fixes washed-out HDR video rather than making the HDR option appear in YouTube if it's missing altogether.
 ----------------------------------------
