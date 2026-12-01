@@ -12739,3 +12739,356 @@ which build good for daily uses?
 
 Once Play Integrity API Checker passes, clear Google Play Store's app data and reboot so the certified status refreshes. What does Attestation & Keybox show for the keybox status right now?
 ----------------------------------------
+[2026-11-30 20:39] #48743 (Ehsan) [replying to #48742]: Still the same problem.
+----------------------------------------
+[2026-11-30 20:39] #48744 (ColorOS Sweet Assistant Bot) [replying to #48743]: Let's narrow down where it's getting stuck:
+- What does Play Integrity API Checker show right now (Basic / Device / Strong)?
+- Inside Sweet Extras -> Attestation & Keybox, does it show the keybox as valid or revoked?
+- Did you clean-flash v198, or update over an older build that had root/spoofing modules?
+
+Once we know whether Integrity itself is failing or just Play Store hasn't refreshed, we can go from there.
+----------------------------------------
+[2026-11-30 20:42] #48746 (ColorOS Sweet Assistant Bot) [replying to #48745]: Got your SystemUI crash log and passed it along for Shravan to check. Could you share which build you're on, what you were doing right when it crashed, and whether you have any root modules or custom props/mods active?
+----------------------------------------
+[2026-11-30 20:43] #48747 (Sweet _Destroyer) [replying to #48746]: V198 clipboard preview
+----------------------------------------
+[2026-11-30 20:43] #48748 (ColorOS Sweet Assistant Bot) [replying to #48747]: Got it, thanks for the context. Does SystemUI crash every time you open the clipboard preview on v198, and are you running any root modules or custom props?
+----------------------------------------
+[2026-11-30 23:06] #48749 (Baraa#404) [replying to #48748]: Hey bot 
+Is the flag secure is disabled on this rom or not
+----------------------------------------
+[2026-11-30 23:06] #48750 (ColorOS Sweet Assistant Bot) [replying to #48749]: Not 100% sure offhand if FLAG_SECURE is disabled out of the box, and there isn't a toggle for it in Sweet Extras. Easiest way to check is trying a screenshot in Chrome Incognito or a banking app—if it blocks it, it's still enforced like stock ColorOS (and you'd need root + an LSPosed module to bypass it).
+----------------------------------------
+[2026-11-30 23:07] #48751 (Baraa#404) [replying to #48750]: I didn't flash the rom yet so I can't check
+Btw is there a module to disable it using ksu
+----------------------------------------
+[2026-11-30 23:07] #48752 (ColorOS Sweet Assistant Bot) [replying to #48751]: Gotcha. On v197+ you'd enable KSU by flashing the SukiSU-Nova kernel zip (COS17-VantomKernel-sweet-ksu) in OrangeFox and using SukiSU Nova Manager (KernelSU Next isn't supported). From there, the usual way is pairing Zygisk Next + LSPosed with a module like Disable-FLAG_SECURE—just keep in mind that running Zygisk/LSPosed can trigger stricter banking app checks unless you set up hiding properly.
+----------------------------------------
+[2026-11-30 23:08] #48753 (Baraa#404) [replying to #48752]: Does lsposed drains the battery
+----------------------------------------
+[2026-11-30 23:08] #48754 (ColorOS Sweet Assistant Bot) [replying to #48753]: LSPosed by itself has practically zero battery impact. What matters is which modules you run and what apps you scope them to—a lightweight FLAG_SECURE module won't noticeably affect battery, whereas heavy system-wide UI or background-hooking modules can.
+----------------------------------------
+[2026-11-30 23:26] #48756 (Rose): Hey there Shishir, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-11-30 23:28] #48757 (Sinope [N9500/sweet]) [replying to #48754]: does Virtual ram affect My performance or i can just enable it
+----------------------------------------
+[2026-11-30 23:28] #48758 (ColorOS Sweet Assistant Bot) [replying to #48757]: Best to keep RAM Expansion (virtual RAM) turned off — swapping to internal storage is much slower than real RAM and tends to hurt smoothness, storage wear, and battery life/SOT. If you're still on v182, updating to v198 (https://t.me/OxygenOSSweet/47950) also improves memory management out of the box.
+----------------------------------------
+[2026-11-30 23:28] #48759 (Sinope [N9500/sweet]) [replying to #48758]: im on v198
+----------------------------------------
+[2026-11-30 23:28] #48760 (ColorOS Sweet Assistant Bot) [replying to #48759]: Nice, then you're already getting the better memory management! Still best to keep RAM Expansion turned off though—you'll get smoother performance and better battery life without it.
+----------------------------------------
+[2026-11-30 23:29] #48761 (Sinope [N9500/sweet]) [replying to #48760]: i see unused ram is 2.66 gb
+----------------------------------------
+[2026-11-30 23:29] #48763 (ColorOS Sweet Assistant Bot) [replying to #48761]: With 2.66 GB free you've got plenty of headroom already, so you definitely don't need RAM Expansion on. Leaving it off will keep things snappier since Android doesn't have to fall back to slower storage.
+----------------------------------------
+[2026-12-01 00:45] #48766 (KamuJahat21) [replying to #48602]: Average 4hrs sot from full charge to 1%.
+My battery has replacement for 2years old with 62% bh and 1405 charging cycle. 
+Also i have a lot installed apps running on background. 
+Its normal for me, cause i have same sot if using aosp rom..
+----------------------------------------
+[2026-12-01 01:01] #48767 (Ronak): What about 
+
+Google pay
+Icici bank apps
+
+Is it working in 198 build?
+----------------------------------------
+[2026-12-01 01:02] #48768 (ColorOS Sweet Assistant Bot) [replying to #48767]: Google Pay works out of the box on v198 stock non-root since Play Integrity is built in (if it ever acts up, you can refresh the keybox/PIF in Sweet Extras -> Attestation & Keybox and Play Integrity & Targets). Haven't seen anyone specifically test ICICI's app on v198 yet, though most standard banking apps run fine as long as you stay on stock non-root.
+----------------------------------------
+[2026-12-01 01:04] #48769 (Ronak): What about Android auto feature??
+----------------------------------------
+[2026-12-01 01:05] #48770 (ColorOS Sweet Assistant Bot) [replying to #48769]: Haven't seen anyone specifically test Android Auto on v198 yet, and no recent bug reports on it either. If you're on v198 (or about to flash it), give it a shot and let us know how it behaves—or if anyone else here daily-drives AA on v198, feel free to chime in.
+----------------------------------------
+[2026-12-01 01:06] #48771 (Ronak): Please help me for Android auto feature those who already on 198 build
+----------------------------------------
+[2026-12-01 01:54] #48772 (Jax): I am facing a charging discharging issue on V198
+----------------------------------------
+[2026-12-01 01:55] #48773 (ColorOS Sweet Assistant Bot) [replying to #48772]: Is it repeatedly connecting and disconnecting on your 33W brick? Try swapping the cable or testing a slower charger first to rule out the hardware side, and let me know if you're on the stock kernel. Also, Shravan asked anyone hitting charging disconnect loops to DM him directly so he can debug it faster: https://t.me/OxygenOSSweet/48573
+----------------------------------------
+[2026-12-01 02:02] #48774 (Ronak): How's about ram management? Currently I am using hyper os 2.2 and in idle condition it uses only 28% of ram
+----------------------------------------
+[2026-12-01 02:03] #48775 (ColorOS Sweet Assistant Bot) [replying to #48774]: RAM management on v198 is solid—it actually got a dedicated multitasking boost, especially on 6GB models. ColorOS likes to keep apps cached in memory, so idle usage % can look higher than HyperOS on paper, but day-to-day switching stays smooth. Just leave RAM Expansion off in Settings and you'll be good.
+----------------------------------------
+[2026-12-01 02:04] #48776 (Ronak) [replying to #48775]: Nice to hear that but what is actually usage?
+----------------------------------------
+[2026-12-01 02:04] #48777 (ColorOS Sweet Assistant Bot) [replying to #48776]: It varies a bit depending on whether you have the 6GB or 8GB variant and how many background apps you run, so there isn't one fixed percentage. ColorOS definitely sits higher than HyperOS's 28% since it caches more in the background—for reference, someone on v198 here just mentioned seeing around 2.66 GB free—but v198 tuned multitasking specifically for 6GB models so it doesn't feel starved in daily use.
+----------------------------------------
+[2026-12-01 02:05] #48778 (Ronak) [replying to #48777]: I have 8gb ram varient
+----------------------------------------
+[2026-12-01 02:05] #48779 (ColorOS Sweet Assistant Bot) [replying to #48778]: On the 8GB variant you'll have plenty of headroom on v198. I don't have an exact idle percentage to quote for 8GB since it depends on what you run in the background, and ColorOS naturally fills more RAM than HyperOS because it caches apps instead of aggressively killing them—just keep RAM Expansion off in Settings and multitasking will stay smooth.
+----------------------------------------
+[2026-12-01 02:07] #48780 (Ronak): But has facility to stop app runs in background?
+----------------------------------------
+[2026-12-01 02:07] #48781 (Ronak): Like Autostart
+----------------------------------------
+[2026-12-01 02:09] #48782 (ColorOS Sweet Assistant Bot) [replying to #48781]: Yeah, ColorOS has built-in per-app auto-launch and background restriction controls (similar to HyperOS's Autostart), so you can block specific apps from auto-launching or running in the background whenever you want.
+----------------------------------------
+[2026-12-01 02:09] #48783 (Ronak) [replying to #48782]: Yes..that's important to stop background ram use
+----------------------------------------
+[2026-12-01 02:10] #48784 (ColorOS Sweet Assistant Bot) [replying to #48783]: For sure—between per-app background controls and keeping RAM Expansion off on the 8GB model, you'll have plenty of control over what stays in memory. Let us know if you decide to give v198 a shot or need a hand with flashing!
+----------------------------------------
+[2026-12-01 02:10] #48785 (Ronak): Only one concern about Android Auto feature
+----------------------------------------
+[2026-12-01 02:11] #48786 (Ronak): Someone pls share ss for this...pls.
+Pls
+----------------------------------------
+[2026-12-01 02:30] #48787 (Dhruvv) [replying to #48766]: Ohh gr8 then 😁
+----------------------------------------
+[2026-12-01 02:30] #48788 (Dhruvv) [replying to #48766]: What if compared to miui
+----------------------------------------
+[2026-12-01 02:31] #48789 (Jax): Device didn't sleep properly
+----------------------------------------
+[2026-12-01 02:31] #48790 (Dhruvv) [replying to #48766]: Btw I'm also using the same kind of notification layout in my Realme budget device 😁
+----------------------------------------
+[2026-12-01 02:31] #48791 (Jax): Need to sleeping pill
+----------------------------------------
+[2026-12-01 02:32] #48792 (ColorOS Sweet Assistant Bot) [replying to #48789]: Is it staying awake overnight on idle, or acting up after that charging loop you hit earlier? Try turning off Lift to Wake and AOD first since both can stop deep sleep, and check Battery usage in Settings to see if an app is holding it awake. Are you on the stock kernel and non-root on v198?
+----------------------------------------
+[2026-12-01 02:32] #48793 (~rudra© ™ (remind for study)) [replying to #48790]: Blur is off?
+----------------------------------------
+[2026-12-01 02:33] #48794 (Dhruvv) [replying to #48793]: They won't provide any kind of blur in budget device 😂
+----------------------------------------
+[2026-12-01 02:38] #48795 (Jax) [replying to #48792]: I didnt use this both
+----------------------------------------
+[2026-12-01 02:38] #48796 (ColorOS Sweet Assistant Bot) [replying to #48795]: Gotcha, so Lift to Wake and AOD are ruled out. Check Battery usage in Settings to see if any app is holding a wakelock, and see if a reboot lets it deep sleep again—that charging disconnect loop you hit earlier can sometimes keep the phone awake even after unplugging. Also, are you on the stock kernel and non-root?
+----------------------------------------
+[2026-12-01 02:38] #48797 (Jax) [replying to #48796]: They didn't show any app that is on
+----------------------------------------
+[2026-12-01 02:38] #48798 (ColorOS Sweet Assistant Bot) [replying to #48797]: If nothing stands out in Battery usage, it's probably a system/charging wakelock rather than a user app—especially after that charging disconnect issue you ran into earlier. Try a quick reboot to see if deep sleep kicks back in, and let me know if you're on the stock kernel (non-root) and roughly how much idle drain you're seeing.
+----------------------------------------
+[2026-12-01 02:59] #48800 (KamuJahat21) [replying to #48788]: Same, i always use spiteful kernel on miui for better performance.
+Stock miui kernel sucks
+----------------------------------------
+[2026-12-01 03:13] #48801 (KamuJahat21) [replying to #48790]: No blur effect on realme bugdget device?
+I never owned oppo group device. 
+I always buy devices from Xiaomi because of its custom ROM community. But i dont like MIUI. 
+I think oppo UI/UX is far better.
+----------------------------------------
+[2026-12-01 03:40] #48802 (Dev) [replying to #48690]: 64/108mp Mode
+----------------------------------------
+[2026-12-01 04:41] #48804 (Rose): Hey there Charles, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-01 04:42] #48805 (Dhruvv) [replying to #48800]: Ohh performance lover 😁
+----------------------------------------
+[2026-12-01 04:43] #48806 (Dhruvv) [replying to #48801]: Yeah they are better if the processor is goated 
+
+Like realme p3, k13 turbo, gt 7t
+----------------------------------------
+[2026-12-01 04:43] #48807 (Dhruvv) [replying to #48801]: Still better than xiaomi who provides boring grey everywhere
+----------------------------------------
+[2026-12-01 04:58] #48808 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉): Hello
+----------------------------------------
+[2026-12-01 05:01] #48809 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉): I,m  facing a bug/problem 
+
+Iam a Bgmi/Pubg Player but Today after installing v198
+
+My gyroscope is moving automacticaly without moving my hand and before ota update game give 100-90 fps 
+But after ota update game gives me only 60 fps why
+
+I have proofss.....
+----------------------------------------
+[2026-12-01 05:02] #48810 (Jax) [replying to #48809]: Damnn
+----------------------------------------
+[2026-12-01 05:02] #48811 (Jax): Bgmi air ? Or bgmi only
+----------------------------------------
+[2026-12-01 05:03] #48812 (Jax) [replying to #48809]: Really that much FPS ??
+----------------------------------------
+[2026-12-01 05:03] #48813 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉) [replying to #48811]: Bgmi and bgmi air
+----------------------------------------
+[2026-12-01 05:04] #48814 (Jax): Did it support extreme in bgmi ?
+----------------------------------------
+[2026-12-01 05:04] #48815 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉) [replying to #48812]: Stuck in 60 fps no above fps
+----------------------------------------
+[2026-12-01 05:04] #48816 (Jax): Can you share screenshot of your graphics settings??
+----------------------------------------
+[2026-12-01 05:04] #48817 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉) [replying to #48814]: Nn, 120fps by defult
+----------------------------------------
+[2026-12-01 05:05] #48818 (Jax): Smooth+ Extreme
+----------------------------------------
+[2026-12-01 05:05] #48819 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉) [replying to #48817]: Smooth and super smooth by defult 120 fps unlocked
+----------------------------------------
+[2026-12-01 05:05] #48820 (Jax) [replying to #48819]: Great
+----------------------------------------
+[2026-12-01 05:05] #48821 (Jax): Then I need to install 😁😁
+----------------------------------------
+[2026-12-01 05:05] #48822 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉): I selected ultra extream but only 60 fps
+----------------------------------------
+[2026-12-01 05:06] #48823 (Jax) [replying to #48822]: Not select that much just delete extreme
+----------------------------------------
+[2026-12-01 05:06] #48824 (Jax): Because hardware does not support that much i guess
+----------------------------------------
+[2026-12-01 05:06] #48825 (Jax): What about battery drain??
+----------------------------------------
+[2026-12-01 05:07] #48826 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉): Nn, bro before ota update game gives me 110-90fps constant
+----------------------------------------
+[2026-12-01 05:07] #48827 (ColorOS Sweet Assistant Bot) [replying to #48809]: For the 60 fps cap after updating to v198, check your Display refresh rate settings to make sure 120Hz is active and BGMI isn't set to 60Hz in per-app refresh rate, and make sure Battery Saver or Game Assistant's low-power mode isn't capping it. For the gyroscope drifting on its own, does it also move in a sensor test app (like DevCheck) or only inside BGMI? Also let us know which build you updated from and whether you're on the stock non-root kernel.
+----------------------------------------
+[2026-12-01 05:07] #48828 (Jax) [replying to #48826]: Damnn
+----------------------------------------
+[2026-12-01 05:08] #48829 (Jax) [replying to #48827]: If the adaptive rate is selected then ??
+----------------------------------------
+[2026-12-01 05:08] #48830 (ColorOS Sweet Assistant Bot) [replying to #48829]: Auto/adaptive refresh rate often drops games down to 60Hz to save battery or manage heat, which locks FPS at 60. Switching Display refresh rate to High (120Hz) — or forcing 120Hz for the game in per-app refresh rate if available — is the quickest way to rule that out.
+----------------------------------------
+[2026-12-01 05:15] #48831 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉) [replying to #48830]: Thnkss i,m not checking display refresh rate after ota update system automatically selected to standerd 
+
+
+But gyro is moving automatically how i fix this 
+Because before ota gyro is not moving automatically...
+----------------------------------------
+[2026-12-01 05:15] #48832 (ColorOS Sweet Assistant Bot) [replying to #48831]: Nice, glad switching back to 120Hz sorted the FPS! For the gyro drift, try a quick reboot, lay the phone completely flat on a table, and check the raw gyroscope values in an app like DevCheck to see if it's drifting system-wide or only inside BGMI. Also let us know which build you updated from and if you're on the stock kernel or using any custom kernel/modules.
+----------------------------------------
+[2026-12-01 05:17] #48833 (Dhruvv) [replying to #48832]: Last que 
+Is that rom encrypted?
+----------------------------------------
+[2026-12-01 05:17] #48834 (ColorOS Sweet Assistant Bot) [replying to #48833]: Yep, it's encrypted by default — that's why you need official OrangeFox recovery (TWRP 3.7 hits decryption errors) and a Format Data ('yes') when clean flashing.
+----------------------------------------
+[2026-12-01 05:18] #48835 (Jax) [replying to #48834]: What Encrypted rom give ?
+----------------------------------------
+[2026-12-01 05:18] #48836 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉) [replying to #48832]: I'm in stock kernel .
+ And I'm reboot device 2-3 time but gyro drifting is not solved, I Check gyro values is automatically drifting
+----------------------------------------
+[2026-12-01 05:18] #48837 (ColorOS Sweet Assistant Bot) [replying to #48835]: Mainly privacy and security — your personal data (photos, apps, accounts) stays locked down behind your PIN/password, so nobody can just read your internal storage from recovery or a PC if the phone is lost or stolen. It also keeps things closer to stock Android security for banking apps and Play Integrity, with the only small catch being you need a recovery that handles decryption properly (like official OrangeFox) when flashing.
+----------------------------------------
+[2026-12-01 05:18] #48838 (ColorOS Sweet Assistant Bot) [replying to #48836]: Gotcha, if the raw gyro values in DevCheck are drifting on their own on stock kernel even after multiple reboots, that's definitely system-wide and not just a BGMI quirk. Which build did you OTA from, and are you running completely non-root or any modules? If you can grab a quick logcat while it's drifting (`adb logcat -d > logcat.txt`, or using LogFox/MatLog) and drop the `.txt`/`.log` here or DM @ColorOSSweetBot, we can get it filed for Shravan to take a look.
+----------------------------------------
+[2026-12-01 05:19] #48839 (Jax) [replying to #48837]: If they change recovery then ??
+----------------------------------------
+[2026-12-01 05:19] #48840 (ColorOS Sweet Assistant Bot) [replying to #48839]: Still won't give them your files — even if someone flashes a different recovery, your storage stays encrypted and locked behind your PIN/password. Without that PIN to decrypt it, another recovery will either fail to decrypt or just see unreadable scrambled data. With an unlocked bootloader they could wipe the phone to reuse it, but they still can't read your personal data.
+----------------------------------------
+[2026-12-01 05:19] #48841 (Jax) [replying to #48840]: That's good
+----------------------------------------
+[2026-12-01 05:20] #48842 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉): I'm using v198
+And i am completly non root
+----------------------------------------
+[2026-12-01 05:20] #48843 (ColorOS Sweet Assistant Bot) [replying to #48841]: Yep, solid peace of mind!
+----------------------------------------
+[2026-12-01 05:21] #48844 (ColorOS Sweet Assistant Bot) [replying to #48842]: Gotcha, stock non-root on v198 rules out any modules interfering. Do you remember which build you updated from before this started?
+----------------------------------------
+[2026-12-01 05:21] #48845 (Jax) [replying to #48843]: Why custom rom is free of cost
+----------------------------------------
+[2026-12-01 05:21] #48846 (ColorOS Sweet Assistant Bot) [replying to #48845]: Mostly passion and community spirit! Devs build and maintain ROMs for fun, learning, and to keep older devices feeling fresh—and Android's open-source roots mean people share their work instead of paywalling it. Some devs just accept voluntary donations to help cover server costs and coffee.
+----------------------------------------
+[2026-12-01 05:22] #48847 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉): V181
+----------------------------------------
+[2026-12-01 05:23] #48848 (ColorOS Sweet Assistant Bot) [replying to #48847]: Gotcha, v181 to v198 is a pretty big jump—sometimes a large OTA hop can leave things acting weird. Try dirty-flashing the full v198 ROM zip in OrangeFox without wiping data (just remove your lockscreen PIN/password first, and grab the full zip from https://ota.serverhive.in) to see if that settles the gyro down.
+----------------------------------------
+[2026-12-01 05:27] #48849 (Dhruvv): Need this live wallpaper  to flex 🤧
+----------------------------------------
+[2026-12-01 05:28] #48850 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉): Thank for solving fps problem 
+
+Regard, anonymous
+----------------------------------------
+[2026-12-01 05:29] #48851 (Dhruvv) [replying to #45417]: And this fake fingerprint too if possible 
+
+For flexing 🥹
+----------------------------------------
+[2026-12-01 05:29] #48852 (Shravan) [replying to #48850]: Flash 197 full
+----------------------------------------
+[2026-12-01 05:29] #48853 (Dhruvv) [replying to #48849]: @Shra1V32
+----------------------------------------
+[2026-12-01 05:31] #48854 (Amal): Any new ver coming?
+----------------------------------------
+[2026-12-01 05:31] #48855 (Amal): Iam planned to tru this rom today
+----------------------------------------
+[2026-12-01 05:31] #48856 (Shravan) [replying to #48853]: live walls exist already
+----------------------------------------
+[2026-12-01 05:32] #48857 (Shravan): It's all stock COS, nothing was changed
+----------------------------------------
+[2026-12-01 05:32] #48858 (Dhruvv) [replying to #48856]: This mountains too... 
+One user with v181 maybe 
+
+He didn't have that 🤔
+----------------------------------------
+[2026-12-01 05:32] #48859 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉): Is this that
+----------------------------------------
+[2026-12-01 05:32] #48860 (DART) [replying to #48856]: Damn how does sweet handle that
+----------------------------------------
+[2026-12-01 05:33] #48861 (Dhruvv) [replying to #48860]: Even d6300 is able to handle it 
+
+Sweet have much better processor than this 😂
+----------------------------------------
+[2026-12-01 05:33] #48862 (DART) [replying to #48861]: Damn
+----------------------------------------
+[2026-12-01 05:33] #48863 (Shravan) [replying to #48860]: tbh, even I was surprised when I first optimised COS, not looking at live walls, but at the smoothness.
+----------------------------------------
+[2026-12-01 05:34] #48864 (DART) [replying to #48863]: Random ahh performance of this device
+----------------------------------------
+[2026-12-01 05:34] #48866 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉) [replying to #48859]: .....
+----------------------------------------
+[2026-12-01 05:35] #48867 (DART) [replying to #48866]: Definitely not
+----------------------------------------
+[2026-12-01 05:35] #48868 (Shravan) [replying to #48866]: It's not that, but Probably removed, wait for next update
+----------------------------------------
+[2026-12-01 05:36] #48869 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉) [replying to #48868]: Okkk i'm waiting for next update
+----------------------------------------
+[2026-12-01 05:36] #48870 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉): Expected time ?....
+----------------------------------------
+[2026-12-01 06:21] #48873 (Im) [replying to #48872]: Pls add touch Response 🥹
+----------------------------------------
+[2026-12-01 06:23] #48874 (ColorOS Sweet Assistant Bot) [replying to #48873]: That Touch Response tab in Game Assistant only shows up on select Oppo/OnePlus models out of the box, so it isn't available on sweet. Keeping Pro Gamer mode enabled like you have in the screenshot already gives you the best responsiveness available, though whether extra touch tuning can be added is up to Shravan.
+----------------------------------------
+[2026-12-01 06:33] #48875 (Jax) [replying to #48872]: In this CPU and GPU didn't able to see
+----------------------------------------
+[2026-12-01 06:34] #48876 (Jax): I play bgmi for one hour at smooth+ultra extreme and my battery drain is 19% is that good or normal or not good ????
+----------------------------------------
+[2026-12-01 06:35] #48877 (ColorOS Sweet Assistant Bot) [replying to #48876]: Yeah, ~19% for an hour of BGMI on Smooth + Ultra Extreme is totally normal—actually pretty solid considering how hard high-FPS gaming pushes the chip and 120Hz screen (plus regular battery wear on sweet). That's roughly 5 hours of non-stop heavy gaming; if you ever want more juice, dropping to Extreme (60fps) or Balanced mode in Game Assistant will cut that down a bit.
+----------------------------------------
+[2026-12-01 06:38] #48878 (Jax) [replying to #48877]: In game assistant cpu and gpu didn't show anything
+----------------------------------------
+[2026-12-01 06:38] #48879 (ColorOS Sweet Assistant Bot) [replying to #48878]: Yeah, that's normal on sweet—the FPS readout works on v197+, while the CPU/GPU meters in Game Assistant don't populate on this device. If you want live CPU/GPU stats while gaming, you'd need a third-party monitoring app for that.
+----------------------------------------
+[2026-12-01 06:38] #48880 (Jax) [replying to #48879]: Ohh that's the thing is that possible in game assistant in future??
+----------------------------------------
+[2026-12-01 06:38] #48881 (ColorOS Sweet Assistant Bot) [replying to #48880]: Not right now—those CPU and GPU meters in Game Assistant are meant for official Oppo/OnePlus devices, so they just stay blank on sweet. Whether it can ever be added down the line is up to Shravan, so for now a third-party monitor like DevCheck or Scene is your best bet if you want live stats.
+----------------------------------------
+[2026-12-01 07:16] #48882 (KamuJahat21) [replying to #48863]: Amazing 🔥
+----------------------------------------
+[2026-12-01 07:25] #48883 (GowthamJERRY) [replying to #47584]: I thought to flash v197  now 198 is out
+----------------------------------------
+[2026-12-01 07:25] #48885 (ColorOS Sweet Assistant Bot) [replying to #48883]: Haha yeah, v198 dropped right after! You can still clean flash the v197 zip already on your SD card and just take the v198 OTA in Software Update once booted, or grab the full v198 zip from https://ota.serverhive.in (https://t.me/OxygenOSSweet/47950) if you'd rather flash straight to the latest.
+----------------------------------------
+[2026-12-01 07:26] #48886 (GowthamJERRY) [replying to #48885]: Yeah gonna do that now download again what's the major changes ?
+----------------------------------------
+[2026-12-01 07:26] #48887 (ColorOS Sweet Assistant Bot) [replying to #48886]: v198 is mostly polish and stability on top of v197:
+- Better memory management and multitasking (especially noticeable on 6GB RAM models)
+- Lower background Face Unlock resource usage
+- Improved PhonePe compatibility
+- More reliable OTA installation/status detection and general system cleanup
+----------------------------------------
+[2026-12-01 07:27] #48888 (GowthamJERRY) [replying to #48887]: All i care about is multimedia and L1 support i don't use even sim card and any banking shenanigans
+----------------------------------------
+[2026-12-01 07:28] #48889 (ColorOS Sweet Assistant Bot) [replying to #48888]: For pure multimedia on stock non-root, either v197 + OTA or flashing v198 straight away will treat you well—120Hz and native Dolby Atmos work out of the box (and if HDR on YouTube/IG ever looks washed out, toggling 'Disable HW overlays' in Developer Options sorts it: https://t.me/OxygenOSSweet/48115). Not 100% sure on Widevine L1 out of the box on v198 since no one's confirmed it recently, so give DRM Info a quick check once you boot.
+----------------------------------------
+[2026-12-01 07:28] #48891 (ColorOS Sweet Assistant Bot) [replying to #48890]: Haha, I just mean nobody's checked Widevine L1 in DRM Info on v198 here recently, so I don't want to promise it's L1 out of the box. If L1 is a must for you, maybe wait for someone on v198 to confirm before wiping everything!
+----------------------------------------
+[2026-12-01 07:29] #48892 (GowthamJERRY): @Shra1V32 is l1 available?
+----------------------------------------
+[2026-12-01 07:34] #48895 (Rose): Hey there MURAD, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-01 07:39] #48897 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉): How much battery backup is everyone getting in this costom ROM right now?
+----------------------------------------
+[2026-12-01 07:39] #48898 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉) [replying to #48897]: ........
+----------------------------------------
+[2026-12-01 07:42] #48899 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉) [replying to #48897]: Anyone
+----------------------------------------
+[2026-12-01 07:42] #48900 (MURAD): guys did you find any bugs ? specially camera section and play integrity by default pass or failed
+----------------------------------------
+[2026-12-01 07:43] #48901 (⸙Comic Dan⸙) [replying to #48900]: play integrity pass by default
+----------------------------------------
+[2026-12-01 07:44] #48904 (MURAD): and camera? 1080p 60fps support or frez camera?
+----------------------------------------
+[2026-12-01 07:45] #48906 (MURAD): @BCKIT what about camera?
+----------------------------------------
+[2026-12-01 07:45] #48907 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉): Check dm
+----------------------------------------
+[2026-12-01 07:46] #48908 (ColorOS Sweet Assistant Bot) [replying to #48904]: On v198, regular photos and 30fps video work fine on the stock cam, though 60fps switching (along with Portrait blur and Text mode) can still freeze or act up. If you need 1080p 60fps reliably, running GCam alongside the stock camera is your best bet.
+----------------------------------------
+[2026-12-01 08:04] #48912 (Rose): Hey there ࿙A࿚AAA, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-01 08:16] #48913 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #48897]: For me, it's better than aosp
+----------------------------------------
+[2026-12-01 08:17] #48914 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #48913]: As of my bb health is 77 with 1576 cycle, still getting awesome backup.
+----------------------------------------
+[2026-12-01 08:22] #48915 (GowthamJERRY) [replying to #48896]: Alright thanks
+----------------------------------------

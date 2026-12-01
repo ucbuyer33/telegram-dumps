@@ -12734,7 +12734,7 @@ If you use this app in your own ROM, please give proper credit. 🙏
 ----------------------------------------
 [2026-10-29 19:43] [General] #15257 (Tin): i think i stay on hos 4 if ever release the cos17
 ----------------------------------------
-[2026-10-29 23:40] [General] #15259 (Landoo): How to solve the problem of charging below 20 percent, why does the cellphone suddenly restart itself, then when it is charged it immediately overheats?
+[2026-10-29 23:40] [General] #15259 (maxDumpsSupport): How to solve the problem of charging below 20 percent, why does the cellphone suddenly restart itself, then when it is charged it immediately overheats?
 ----------------------------------------
 [2026-10-29 23:41] [General] #15260 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #15259]: Update kernel
 ----------------------------------------
@@ -12762,7 +12762,7 @@ If you use this app in your own ROM, please give proper credit. 🙏
 ----------------------------------------
 [2026-10-30 00:19] [General] #15273 (Rose): Hey there AZHA, and welcome to MaxDumps Support! How are you?
 ----------------------------------------
-[2026-10-30 01:32] [General] #15274 (Landoo) [replying to #15260]: Just the same
+[2026-10-30 01:32] [General] #15274 (maxDumpsSupport) [replying to #15260]: Just the same
 ----------------------------------------
 [2026-10-30 01:39] [General] #15275 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #15274]: waiting cos 17 and change the rom😅😂
 ----------------------------------------
@@ -12991,13 +12991,13 @@ conf in the "vendor/etc" folder with 644 permissions, it was made specifically f
 ----------------------------------------
 [2026-11-03 05:15] [Topic #5466] #15403 (EKRAM): All banking app can use
 ----------------------------------------
-[2026-11-03 05:47] [General] #15404 (Landoo): There are other kernels that can be used besides reforge and vortex?
+[2026-11-03 05:47] [General] #15404 (maxDumpsSupport): There are other kernels that can be used besides reforge and vortex?
 ----------------------------------------
 [2026-11-03 05:48] [General] #15405 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #15404]: Nope
 ----------------------------------------
-[2026-11-03 05:48] [General] #15407 (Landoo): Uh, okay
+[2026-11-03 05:48] [General] #15407 (maxDumpsSupport): Uh, okay
 ----------------------------------------
-[2026-11-03 05:50] [General] #15408 (Landoo): How do I fix the IR blaster? I need it.
+[2026-11-03 05:50] [General] #15408 (maxDumpsSupport): How do I fix the IR blaster? I need it.
 ----------------------------------------
 [2026-11-03 06:55] [Topic #5466] #15409 (Zaman): Anyone got fix for sim sms
 ----------------------------------------
@@ -13061,7 +13061,7 @@ Keybox Working  but device in not certified please help me
 ----------------------------------------
 [2026-11-04 12:10] [General] #15448 (Rose): Hey there @​HH_n94, and welcome to MaxDumps Support! How are you?
 ----------------------------------------
-[2026-11-04 12:40] [General] #15449 (Landoo): How to fix it?
+[2026-11-04 12:40] [General] #15449 (maxDumpsSupport): How to fix it?
 ----------------------------------------
 [2026-11-04 12:48] [Topic #5466] #15450 (berkan) [replying to #15191]: Whoever created this app, thank you so much! I tried really hard to find a problem and I finally found one.
 ----------------------------------------
@@ -13579,9 +13579,9 @@ Or even can't make calls
 ----------------------------------------
 [2026-11-10 08:38] [General] #15751 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #15750]: No, by sweet_destroyer
 ----------------------------------------
-[2026-11-10 09:22] [General] #15753 (Landoo): Is this ROM good for daily needs and gaming?
+[2026-11-10 09:22] [General] #15753 (maxDumpsSupport): Is this ROM good for daily needs and gaming?
 ----------------------------------------
-[2026-11-10 09:22] [General] #15754 (Landoo): #HyperOS #Port #Global #Sweet #Sweetin
+[2026-11-10 09:22] [General] #15754 (maxDumpsSupport): #HyperOS #Port #Global #Sweet #Sweetin
 
 HyperOS 3 | Android 16
 3.0.301 (GLOBAL)
@@ -13602,17 +13602,17 @@ By: @maxmaxim59
 ----------------------------------------
 [2026-11-10 12:18] [General] #15756 (𝙅𝙤𝙝𝙣) [replying to #15753]: Yes good for Daily Usage !
 ----------------------------------------
-[2026-11-10 12:19] [General] #15757 (Landoo): I already flashed it
+[2026-11-10 12:19] [General] #15757 (maxDumpsSupport): I already flashed it
 ----------------------------------------
 [2026-11-10 13:18] [General] #15758 (𝙅𝙤𝙝𝙣) [replying to #15757]: How's it ?
 ----------------------------------------
 [2026-11-10 13:24] [General] #15759 (Rose): Hey there R, and welcome to MaxDumps Support! How are you?
 ----------------------------------------
-[2026-11-10 13:34] [General] #15760 (Landoo) [replying to #15758]: So far it's going smoothly
+[2026-11-10 13:34] [General] #15760 (maxDumpsSupport) [replying to #15758]: So far it's going smoothly
 ----------------------------------------
-[2026-11-10 13:35] [General] #15761 (Landoo): But unfortunately I can't remount to RW
+[2026-11-10 13:35] [General] #15761 (maxDumpsSupport): But unfortunately I can't remount to RW
 ----------------------------------------
-[2026-11-10 13:35] [General] #15762 (Landoo): And how can I remount to rw?
+[2026-11-10 13:35] [General] #15762 (maxDumpsSupport): And how can I remount to rw?
 ----------------------------------------
 [2026-11-10 14:47] [General] #15763 (Rose): Hey there Dadas, and welcome to MaxDumps Support! How are you?
 ----------------------------------------
@@ -13723,7 +13723,7 @@ And can you please that Russian modified rom?
 [2026-11-11 13:10] [General] #15797 (Ali) [replying to #15796]: Did you tried the rom and if so 
 How is your experience with the battery and the smoothness and he bugs bro ?
 ----------------------------------------
-[2026-11-11 13:42] [General] #15798 (Landoo) [replying to #15754]: How to make this ROM full RW?
+[2026-11-11 13:42] [General] #15798 (maxDumpsSupport) [replying to #15754]: How to make this ROM full RW?
 ----------------------------------------
 [2026-11-11 14:18] [General] #15799 (Aguilar) [replying to #15788]: https://drive.google.com/file/d/12qgFfOXDOlL0rf3_FAxZZEmzwQD4DEkb/view
 ----------------------------------------
@@ -13873,9 +13873,9 @@ You can retrieve these notes by using `/get notename`, or `#notename`
 ----------------------------------------
 [2026-11-19 09:31] [General] #15883 (Rose): Hey there Nn, and welcome to MaxDumps Support! How are you?
 ----------------------------------------
-[2026-11-19 11:53] [Topic #3] #15884 (Landoo) [replying to #12498]: What is this for?
+[2026-11-19 11:53] [Topic #3] #15884 (maxDumpsSupport) [replying to #12498]: What is this for?
 ----------------------------------------
-[2026-11-19 11:59] [General] #15885 (Landoo): Doesn't it support gcam parrot on hyper os 4 port?
+[2026-11-19 11:59] [General] #15885 (maxDumpsSupport): Doesn't it support gcam parrot on hyper os 4 port?
 ----------------------------------------
 [2026-11-19 12:33] [General] #15886 (Rose): Hey there The Hao, and welcome to MaxDumps Support! How are you?
 ----------------------------------------
@@ -13887,7 +13887,7 @@ You can retrieve these notes by using `/get notename`, or `#notename`
 ----------------------------------------
 [2026-11-19 15:14] [General] #15890 (Rose): Hey there Furkan, and welcome to MaxDumps Support! How are you?
 ----------------------------------------
-[2026-11-19 15:20] [Topic #3] #15891 (Landoo): Ouhh
+[2026-11-19 15:20] [Topic #3] #15891 (maxDumpsSupport): Ouhh
 ----------------------------------------
 [2026-11-20 05:38] [General] #15892 (Rose): Hey there Jesus, and welcome to MaxDumps Support! How are you?
 ----------------------------------------
@@ -14174,7 +14174,7 @@ Can someone tell me procedure from installing orangefox recovery to flashing hyp
 ----------------------------------------
 [2026-11-23 22:32] [Topic #5466] #16075 (Tin): @Sdogar
 ----------------------------------------
-[2026-11-23 23:11] [General] #16076 (Landoo) [replying to #16044]: Good at all
+[2026-11-23 23:11] [General] #16076 (maxDumpsSupport) [replying to #16044]: Good at all
 ----------------------------------------
 [2026-11-24 01:28] [General] #16077 (Rose): Hey there Christian, and welcome to MaxDumps Support! How are you?
 ----------------------------------------
@@ -14608,4 +14608,24 @@ Now i have to reflash os4 again
 [2026-11-30 20:17] [Topic #5466] #16382 (Amir) [replying to #16381]: Bro i should've never flahsed that shit
 ----------------------------------------
 [2026-11-30 20:17] [Topic #5466] #16383 (Amir): Ruined my phone
+----------------------------------------
+[2026-11-30 20:44] [Topic #5466] #16384 (Jonathan Ariel) [replying to #16294]: works?
+----------------------------------------
+[2026-11-30 22:50] [Topic #5466] #16385 (Amir) [replying to #16384]: Don't flash it
+----------------------------------------
+[2026-11-30 22:50] [Topic #5466] #16386 (Amir): Ruined my phone
+----------------------------------------
+[2026-11-30 22:51] [Topic #5466] #16387 (Amir): Had to reflash and clean install all over again
+----------------------------------------
+[2026-11-30 23:10] [Topic #5466] #16388 (Amir): I'm back after clean installation @ig_darkstar
+----------------------------------------
+[2026-11-30 23:58] [General] #16389 (Rose): Hey there Guido, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-01 03:39] [Topic #3] #16391 (Zayan): Does the latest hyperos 4 work smoothly with redmi note 10 pro indian varient
+I have installed pixelos 17 with pixelos recovery 
+Can someone tell me procedure from installing orangefox recovery to flashing hyperos 4
+----------------------------------------
+[2026-12-01 06:13] [General] #16392 (Rose): Hey there Jayson, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-01 06:40] [General] #16393 (Rose): Hey there MURAD, and welcome to MaxDumps Support! How are you?
 ----------------------------------------
