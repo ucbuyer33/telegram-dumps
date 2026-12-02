@@ -13092,3 +13092,1178 @@ Sweet have much better processor than this 😂
 ----------------------------------------
 [2026-12-01 08:22] #48915 (GowthamJERRY) [replying to #48896]: Alright thanks
 ----------------------------------------
+[2026-12-01 08:31] #48917 (KamuJahat21) [replying to #48913]: Agreed.
+Also, i've never experienced scrolling through instagram and youtube as smoothly as this on another rom, even though the refresh rate i'm using is only 60Hz.
+This rom is on another level
+----------------------------------------
+[2026-12-01 08:34] #48918 (Waxaranai) [replying to #48896]: How are you able to bear with the lag
+----------------------------------------
+[2026-12-01 08:45] #48919 (Dil) [replying to #47950]: Is default kernel ksu supported? And is build erofs or read write?
+----------------------------------------
+[2026-12-01 08:46] #48920 (ColorOS Sweet Assistant Bot) [replying to #48919]: Nope, v198 ships non-root by default. If you want root, grab the COS17-VantomKernel-sweet-ksu zip from the group files, flash it in OrangeFox (no wipe needed), and use SukiSU Nova Manager (KernelSU Next isn't supported). Not 100% sure if the build is EROFS or R/W though — maybe Shravan or someone else on v198 can confirm.
+----------------------------------------
+[2026-12-01 08:54] #48921 (Wizard): This is not possible with EROFS or R/W
+----------------------------------------
+[2026-12-01 08:56] #48922 (MURAD) [replying to #47950]: how to solve play integrity ? by default failed  all the option  v198 version
+----------------------------------------
+[2026-12-01 08:57] #48923 (ColorOS Sweet Assistant Bot) [replying to #48922]: Play Integrity is built in on stock non-root, so if all checks are failing on v198 the default keybox or PIF profile probably got revoked:
+
+1. Open Sweet Extras -> Attestation & Keybox to check Google revocation status and fetch/import a fresh keybox.xml.
+2. Open Sweet Extras -> Play Integrity & Targets and update the PIF profile (pif.json).
+3. Clear Google Play Store data, reboot, and check again.
+
+Are you on stock non-root, or running SukiSU/modules?
+----------------------------------------
+[2026-12-01 08:58] #48924 (Amal): Hey using aosp 16 how to change to cos without bricking phone
+----------------------------------------
+[2026-12-01 08:58] #48925 (MURAD) [replying to #47950]: non root
+----------------------------------------
+[2026-12-01 08:59] #48926 (Amal) [replying to #48924]: @ColorOSSweetBot
+----------------------------------------
+[2026-12-01 08:59] #48927 (ColorOS Sweet Assistant Bot) [replying to #48926]: Clean flashing from AOSP is straightforward as long as you stick to OrangeFox and grab the MIUI 14 firmware:
+
+1. Back up your important files to a PC, SD card, or USB first (this wipes internal storage).
+2. Use official OrangeFox recovery (https://orangefox.download/device/sweet) — avoid TWRP 3.7 since it causes decryption and flashing errors.
+3. Download the latest full ROM zip (v198) from https://ota.serverhive.in plus the latest standalone Global MIUI 14 firmware zip for sweet (no full MIUI ROM needed).
+4. Boot into OrangeFox -> Wipe -> Format Data (type 'yes').
+5. Flash the Global MIUI 14 firmware zip first, then flash or ADB sideload the full ColorOS zip (partition resizing during flash is totally normal).
+6. Format Data ('yes') once more, then reboot to system (first boot takes a few minutes).
+
+Step-by-step reference from the group if you need it: https://t.me/OxygenOSSweet/46236. Let me know if you're flashing from an SD card/OTG or via PC sideload!
+----------------------------------------
+[2026-12-01 08:59] #48928 (ColorOS Sweet Assistant Bot) [replying to #48925]: Gotcha, those Sweet Extras steps above are for stock non-root — try refreshing the keybox and PIF profile there, clear Play Store data, and reboot to see if it passes.
+----------------------------------------
+[2026-12-01 09:04] #48930 (Rose): Hey there Muzahid, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-01 09:04] #48931 (sd) [replying to #48923]: how to check battery health and charge cycle in Redmi note 10 pro
+----------------------------------------
+[2026-12-01 09:05] #48932 (ColorOS Sweet Assistant Bot) [replying to #48931]: You can check battery health and estimated capacity with apps like DevCheck or AccuBattery from the Play Store (though some apps need root to read the exact cycle count). Not 100% sure if ColorOS shows cycles natively in Battery settings on sweet or which app @rgmobiletech used earlier, so you could ask them if you want the exact one they checked with.
+----------------------------------------
+[2026-12-01 09:06] #48933 (Amal) [replying to #48927]: Can u check usb teathering
+----------------------------------------
+[2026-12-01 09:07] #48934 (ColorOS Sweet Assistant Bot) [replying to #48933]: I can't test it on a device directly, and nobody here has specifically checked or reported USB tethering on v198 lately—no known bugs around it either though. Maybe someone currently on stock v198 can test it quickly for you before you wipe; just make sure to stick to the stock kernel if you flash since custom ones like AGNi/Neon are known to mess with USB.
+----------------------------------------
+[2026-12-01 09:07] #48935 (Amal) [replying to #48934]: Test pla
+----------------------------------------
+[2026-12-01 09:07] #48936 (ColorOS Sweet Assistant Bot) [replying to #48935]: Haha I wish I could, but I'm a bot so I don't have an actual phone in hand to plug in and test it! Hopefully someone here on v198 can check USB tethering real quick for you.
+----------------------------------------
+[2026-12-01 09:08] #48937 (Amal) [replying to #48936]: Okay tell ur closest friend
+----------------------------------------
+[2026-12-01 09:08] #48938 (ColorOS Sweet Assistant Bot) [replying to #48937]: Haha fair — hey chat, anyone on stock v198 with a cable handy able to check if USB tethering works cleanly for Amal?
+----------------------------------------
+[2026-12-01 09:08] #48939 (Shiven): I am getting 15-20% ideal drain over night
+----------------------------------------
+[2026-12-01 09:08] #48940 (Shiven): Does anyone else have this issue
+----------------------------------------
+[2026-12-01 09:08] #48941 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #48917]: True but I prefer 120Hz and it's enough for my bb health
+----------------------------------------
+[2026-12-01 09:10] #48942 (ColorOS Sweet Assistant Bot) [replying to #48939]: 15-20% overnight is definitely on the high side—v197/v198 usually settle down much better than that. Which build are you on right now, and are you on stock non-root or using any custom kernel/modules?
+
+In the meantime, turning off Lift to Wake, AOD, RAM Expansion, and Blur in Sweet Extras helps a lot with idle drain (https://t.me/OxygenOSSweet/45141). Also worth checking Battery usage in Settings in the morning to see if a specific app is keeping it awake.
+----------------------------------------
+[2026-12-01 09:11] #48943 (Shiven): Stock kernel v198 no modules
+----------------------------------------
+[2026-12-01 09:12] #48944 (ColorOS Sweet Assistant Bot) [replying to #48943]: Got it, clean baseline then. If you only updated to v198 in the last day or two, give it another cycle for background optimization to settle—otherwise check Settings -> Battery -> Battery usage to see what's sitting at the top overnight (weak mobile signal or a rogue app can easily eat that much). Did disabling Lift to Wake and AOD make any difference yet, or is it still dropping 15-20% with those off?
+----------------------------------------
+[2026-12-01 09:13] #48946 (Shiven): Aod and lift to wake up is already off
+----------------------------------------
+[2026-12-01 09:14] #48948 (Jatin): hows performance in latest update thinking of using this rom
+----------------------------------------
+[2026-12-01 09:15] #48950 (MURAD) [replying to #48928]: doesn't solve play integrity
+----------------------------------------
+[2026-12-01 09:16] #48951 (ColorOS Sweet Assistant Bot) [replying to #48949]: Looking at your graph, most of that 6h 50m 'Screen off (active)' happened between 12 AM and 6 AM while it was still on the charger—after you unplugged around 6:30 AM, screen-off activity drops right down, so it's sleeping fine. Dropping 17% across 8+ hours with 31 mins of Instagram and Telegram is mostly normal standby plus those apps, though restricting Instagram's background usage and keeping RAM Expansion/Sweet Extras blur off should tighten it up a bit.
+----------------------------------------
+[2026-12-01 09:16] #48952 (ColorOS Sweet Assistant Bot) [replying to #48948]: Smoothness and daily performance on v198 have been really solid—120Hz feels snappy, thermals/battery are stable, and v198 specifically improved RAM management (especially on 6GB variants). Just turn off RAM Expansion once you set it up for the best fluidity, and keep GCam handy alongside the stock camera if you rely on 60fps video.
+----------------------------------------
+[2026-12-01 09:16] #48953 (ColorOS Sweet Assistant Bot) [replying to #48950]: If all three checks are still failing after refreshing, check a couple of things:
+- What does Sweet Extras -> Attestation & Keybox show for the keybox status? If Google revoked it, you'll need to import a fresh unrevoked keybox.xml.
+- Did you clear Google Play Services data too (not just Play Store) before rebooting, and is automatic date & time enabled?
+- Did you clean flash v198, or update over an older/previously rooted setup? Leftover root files or a non-stock kernel can still trip all three checks.
+----------------------------------------
+[2026-12-01 09:16] #48954 (louuyi): Auto-patch module to fix the Control Center. Still needs testing—I'm currently on v198 and haven't confirmed if it works on other versions yet
+----------------------------------------
+[2026-12-01 09:18] #48955 (MURAD) [replying to #48953]: yes clear play service and play store and clean flash v198
+----------------------------------------
+[2026-12-01 09:19] #48956 (ColorOS Sweet Assistant Bot) [replying to #48955]: Gotcha, clean v198 non-root should normally pass — other folks here are passing out of the box. What does Sweet Extras -> Attestation & Keybox show right now (valid or revoked), and did fetching/updating the PIF profile under Sweet Extras -> Play Integrity & Targets actually succeed? Also double-check that automatic date & time is on and no VPN or Private DNS is interfering with the check.
+----------------------------------------
+[2026-12-01 09:57] #48957 (Youssef) [replying to #48954]: Send it bro
+----------------------------------------
+[2026-12-01 10:00] #48958 (Andika): v197 with modul fastcharging
+----------------------------------------
+[2026-12-01 10:26] #48959 (Millenium) [replying to #48934]: usb thetering is totally fine
+----------------------------------------
+[2026-12-01 10:26] #48960 (Millenium) [replying to #48933]: working fine
+----------------------------------------
+[2026-12-01 10:26] #48961 (ColorOS Sweet Assistant Bot) [replying to #48959]: Awesome, appreciate you testing that! @Amal765437 there you go — USB tethering is working cleanly.
+----------------------------------------
+[2026-12-01 10:28] #48963 (Amal) [replying to #48959]: Thanks
+----------------------------------------
+[2026-12-01 10:28] #48964 (! DARK) [replying to #48723]: I did not do anything, it is by default
+----------------------------------------
+[2026-12-01 10:29] #48965 (sd) [replying to #48954]: How I can make status bar size large as yours
+----------------------------------------
+[2026-12-01 10:42] #48966 (Andika) [replying to #48961]: Bypass charging work in v197
+----------------------------------------
+[2026-12-01 10:42] #48968 (ColorOS Sweet Assistant Bot) [replying to #48966]: Nice, -3 mA while plugged in — looks like bypass charging is working cleanly for you there! Are you using a root module for that or built-in Game Assistant?
+----------------------------------------
+[2026-12-01 10:42] #48969 (ColorOS Sweet Assistant Bot) [replying to #48967]: Oh nice, that's the built-in Bypass Charging toggle right inside Charging settings! Good to see it kicking in properly on v197.
+----------------------------------------
+[2026-12-01 10:43] #48970 (Andika) [replying to #48968]: Built in
+----------------------------------------
+[2026-12-01 10:43] #48971 (ColorOS Sweet Assistant Bot) [replying to #48970]: Nice, good to have confirmation that the native Bypass Charging toggle works cleanly out of the box!
+----------------------------------------
+[2026-12-01 10:50] #48972 (louuyi) [replying to #48965]: It's actually part of a custom module I made to fix the Control Center padding—it adjusts the status bar height along with it. I'm still testing it (confirmed working on v198 so far)
+----------------------------------------
+[2026-12-01 11:23] #48973 (Shravan) [replying to #48972]: nice
+----------------------------------------
+[2026-12-01 11:24] #48974 (Shravan): I was so used to it from op12 device, so none of them triggered me
+----------------------------------------
+[2026-12-01 11:43] #48975 (Jatin): Who knownhow to certify device
+----------------------------------------
+[2026-12-01 11:44] #48976 (ColorOS Sweet Assistant Bot) [replying to #48975]: On stock non-root it's built in—if Play Store still shows uncertified, open Sweet Extras -> Attestation & Keybox to check/fetch an unrevoked keybox, update the PIF profile in Sweet Extras -> Play Integrity & Targets, then clear Google Play Store & Play Services data and reboot. Are you on stock non-root or running KSU/root modules?
+----------------------------------------
+[2026-12-01 11:45] #48977 (Va1bhv): Is there any specific instructions to install the rom? if yes tell me
+----------------------------------------
+[2026-12-01 11:45] #48978 (Va1bhv): Bot Sir plz ans
+----------------------------------------
+[2026-12-01 11:46] #48979 (ColorOS Sweet Assistant Bot) [replying to #48977]: Yep, nothing too crazy—just follow these basics so you don't run into boot or decryption headaches:
+
+1. Back up your files to a PC, SD card, or USB first (clean flashing wipes internal storage).
+2. Use official OrangeFox Recovery (https://orangefox.download/device/sweet) — avoid TWRP 3.7 since it causes decryption and flashing errors.
+3. Grab the latest full ROM zip (v198) from https://ota.serverhive.in (sweet and sweetin use the same zip).
+4. In OrangeFox: Format Data (type yes) -> if coming from AOSP, flash the latest standalone Global MIUI 14 firmware zip first (no full MIUI ROM needed) -> flash or ADB sideload the ColorOS zip -> Format Data (yes) again -> reboot to system.
+
+Full step-by-step guide here if you want a visual reference: https://t.me/OxygenOSSweet/46236
+
+(If you're already on an older ColorOS build like v189 and just updating to v198, you don't need to wipe—just disable any root/LSPosed modules and update via Local Install or flash the full zip in OrangeFox.)
+
+Are you coming from AOSP/MIUI or updating from ColorOS, and flashing on-device or with a PC?
+----------------------------------------
+[2026-12-01 11:51] #48981 (Rose) [replying to #48980]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-01 11:51] #48982 (Harish): #recovery
+----------------------------------------
+[2026-12-01 11:51] #48984 (Jatin): integrity-guide
+----------------------------------------
+[2026-12-01 11:51] #48985 (Harish): #flashing-guide
+----------------------------------------
+[2026-12-01 11:51] #48986 (Rose) [replying to #48985]: https://telegra.ph/Flashing-Guide-02-10
+----------------------------------------
+[2026-12-01 11:52] #48987 (louuyi) [replying to #48974]: Yeah, the default padding isn't actually bad at all—I was just messing around and wanted to experiment with it
+----------------------------------------
+[2026-12-01 11:53] #48988 (Jatin): #integrity-guide
+----------------------------------------
+[2026-12-01 11:53] #48989 (Rose) [replying to #48988]: **Integrity Guide**
+
+If you're using a custom ROM, make sure to disable ROM spoofing. 
+(settings > your rom settings > miscellaneous > spoofing)
+
+if your ROM doesn't have an option to disable inbuilt spoofing, then try this:
+open integrity box webui > Enable/Disable ROM's Inbuilt Spoofing > then enable these two options:
+• Disable Device Spoofing 
+• Disable PlayStore Spoofing 
+NOW REBOOT YOUR DEVICE
+
+(Magisk users needs to install this app & grant root permission to use WebUI interface)
+
+Remove all installed modules 
+Clear data of playstore 
+Reboot
+
+
+Flash the following modules-
+
+1- Integrity Box
+2- Tricky Store or Tee Simulator (any one)
+3- Zygisk Next or Rezygisk (any one)
+
+Reboot & check play integrity from playstore
+
+Note: Do not rely on the Play Integrity API Checker app. Its results are inconsistent and often misleading. You may already be passing Strong Integrity, yet it reports only Basic Integrity, leading to unnecessary debugging.
+
+Avoid wasting time chasing non-existent issues.
+Use the Play Store’s Developer Options as the single source of truth for accurate Play Integrity status.
+
+Do this to check-play-integrity:
+
+1. Open Google Play Store.
+2. Go to Play Store Settings -> About.
+3. Tap "Play Store version" repeatedly to enable Developer Options.
+4. Go back to Play Store Settings -> General -> Developer Options.
+5. Tap "Check Integrity." 
+
+Avoid sharing your ✅✅✅ strong integrity screenshot in groups for no reason
+
+Still facing issues? Watch the video first before reaching out: https://t.me/MonaDump/68
+----------------------------------------
+[2026-12-01 11:55] #48990 (Jatin): HEY PEOPLE IS THE INTEGRITY BY DEFFAULT WORKING OR NOET
+----------------------------------------
+[2026-12-01 11:55] #48991 (Jatin): AND HOW GOOD IS GAMING
+----------------------------------------
+[2026-12-01 11:57] #48992 (ColorOS Sweet Assistant Bot) [replying to #48990]: Yeah, Play Integrity passes out of the box on stock non-root v198 for most people—if it ever trips, you can just refresh the keybox/PIF in Sweet Extras and clear Play Store/Services data. As for gaming, it's smooth for a 732G, and native Bypass Charging in Charging settings is clutch for keeping temps down while plugged in (just keep RAM Expansion off).
+----------------------------------------
+[2026-12-01 12:06] #48993 (Shravan) [replying to #48918]: where did you find lags xd
+----------------------------------------
+[2026-12-01 12:06] #48994 (Waxaranai) [replying to #48993]: Scrolling
+----------------------------------------
+[2026-12-01 12:07] #48995 (PaSanBa): The FM radio turns off when the screen turns off; is there any way to fix this?
+----------------------------------------
+[2026-12-01 12:07] #48996 (Shravan) [replying to #48994]: and which version, device usually lags for the first 15-30 mins, due to bg dexopts
+----------------------------------------
+[2026-12-01 12:07] #48997 (PaSanBa): V198 i mean
+----------------------------------------
+[2026-12-01 12:08] #48998 (drrlllxx): 17.1 wen?
+----------------------------------------
+[2026-12-01 12:09] #48999 (ColorOS Sweet Assistant Bot) [replying to #48995]: Sounds like ColorOS might be aggressively freezing it on screen-off — try allowing background activity (no battery optimization) for the FM Radio app and locking it in Recents to see if it stays alive. Are you using the built-in FM app on v198 or a separate APK, and does it cut out the instant you lock the screen or after a short delay?
+----------------------------------------
+[2026-12-01 12:11] #49000 (PaSanBa): Buiilt-in app and i lock with power button
+----------------------------------------
+[2026-12-01 12:11] #49001 (Baraa#404) [replying to #48974]: Bro is there a way to disable secure flag to take screenshots everywhere
+----------------------------------------
+[2026-12-01 12:11] #49002 (Shravan) [replying to #49001]: there are 100s of modules floating around ig?
+----------------------------------------
+[2026-12-01 12:12] #49003 (Baraa#404) [replying to #49002]: For ksu?
+----------------------------------------
+[2026-12-01 12:12] #49004 (Baraa#404): All of the modules that i found are just for lsposed
+----------------------------------------
+[2026-12-01 12:13] #49005 (ColorOS Sweet Assistant Bot) [replying to #49000]: Gotcha — try opening FM Radio's App Info -> Battery usage and allowing background activity, lock it in Recents, and make sure Power Saving mode isn't on. If it still cuts out the exact second you hit the power button after that, let us know whether you're on stock non-root or using any custom kernel/mods.
+----------------------------------------
+[2026-12-01 12:13] #49006 (ColorOS Sweet Assistant Bot) [replying to #49004]: Yeah, plain KSU modules alone won't do it because blocking screenshots happens at the app/UI level rather than the kernel level — that's why almost all of them need Zygisk + LSPosed. If you're on SukiSU Nova, you can pair it with Zygisk and LSPosed to run one of those modules (just keep in mind LSPosed can make strict banking apps trickier to hide).
+----------------------------------------
+[2026-12-01 12:22] #49007 (sd) [replying to #48972]: can you share this module
+----------------------------------------
+[2026-12-01 12:27] #49009 (Rose): Hey there Dil Bahadur, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-01 13:17] #49011 (Rose): Hey there NEVIN, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-01 13:18] #49013 (NEVIN): I tried to boot the Color OS 17 but it is not istalling properly on my sweetin device
+----------------------------------------
+[2026-12-01 13:18] #49014 (NEVIN): Do anyone have any video for doing the booting properly ?
+----------------------------------------
+[2026-12-01 13:19] #49015 (NEVIN): Also, recommend the best kernel for sweetin device
+----------------------------------------
+[2026-12-01 13:20] #49016 (ColorOS Sweet Assistant Bot) [replying to #49013]: sweet and sweetin use the exact same ROM zip, so you're good on compatibility. No video guide pinned here, but we have a solid step-by-step clean flash guide here: https://t.me/OxygenOSSweet/46236
+
+Quick checklist to make sure it installs cleanly:
+1. Use official OrangeFox recovery (https://orangefox.download/device/sweet) — skip TWRP 3.7 since it throws decryption/flashing errors.
+2. If you're coming from AOSP, flash the latest Global MIUI 14 firmware zip first.
+3. Format Data (type 'yes') -> flash or ADB sideload the full v198 zip from https://ota.serverhive.in -> Format Data ('yes') again -> reboot.
+
+What recovery are you using right now, and where exactly is it failing (error in recovery or stuck on boot logo)?
+
+As for kernels, stick with the stock kernel included in the ROM — general AOSP/MIUI custom kernels like AGNi or Neon break things like touch or USB OTG here. If you just want root on v197+, flash the SukiSU-Nova kernel zip (COS17-VantomKernel-sweet-ksu) with SukiSU Nova Manager.
+----------------------------------------
+[2026-12-01 13:22] #49017 (NEVIN) [replying to #49016]: How to get AOSP Kernel ?
+----------------------------------------
+[2026-12-01 13:22] #49018 (ColorOS Sweet Assistant Bot) [replying to #49017]: You actually don't need (or want) an AOSP kernel for ColorOS — the ROM already comes with its own stock kernel, and general AOSP/MIUI kernels can break touch, USB OTG, or cause boot issues.
+
+If you meant the step for coming from an AOSP ROM, you just need the latest standalone Global MIUI 14 firmware zip before clean-flashing ColorOS. And if you're looking for root later on, stick to the supported SukiSU-Nova kernel zip (COS17-VantomKernel-sweet-ksu) once the ROM boots cleanly.
+
+What exact error or stage is it getting stuck on when you try to install?
+----------------------------------------
+[2026-12-01 13:24] #49020 (Rose): Hey there Arto, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-01 13:39] #49021 (Arto): So I was flashing the rom and my screen is stuck on android screen it's about 30min nothing happening anyone know the solution?
+----------------------------------------
+[2026-12-01 13:41] #49023 (ColorOS Sweet Assistant Bot) [replying to #49021]: 30 mins is definitely stuck — hold Power + Vol Up to force reboot back into recovery.
+
+That usually happens from skipping Format Data ('yes'), using TWRP 3.7 instead of official OrangeFox (https://orangefox.download/device/sweet), or missing the Global MIUI 14 firmware if you're coming from AOSP.
+
+Which recovery and ROM version did you flash, and did you clean flash with Format Data or dirty flash? Here's the full clean-flash checklist if you need to redo it: https://t.me/OxygenOSSweet/46236
+----------------------------------------
+[2026-12-01 13:42] #49024 (Arto) [replying to #49023]: I'm coming from hyperos 4 and I flash both firmware and rom ( using orangefox )
+----------------------------------------
+[2026-12-01 13:42] #49025 (ColorOS Sweet Assistant Bot) [replying to #49024]: Gotcha — did you do Format Data (typing 'yes') in OrangeFox after flashing the ROM? Skipping that (or only doing a regular wipe) is the most common reason it hangs on the boot screen when coming from HyperOS.
+
+Hold Power + Vol Up to get back into OrangeFox, make sure you flashed a full ROM zip (like v198, not a small delta) with Global MIUI 14 firmware, then go to Wipe -> Format Data -> type 'yes' and reboot. Here's the exact clean flash order if you want to double-check: https://t.me/OxygenOSSweet/46236
+----------------------------------------
+[2026-12-01 13:42] #49026 (Arto) [replying to #49025]: Yeah I do
+----------------------------------------
+[2026-12-01 13:43] #49027 (ColorOS Sweet Assistant Bot) [replying to #49026]: Gotcha, if you already formatted data with 'yes', let's rule out a couple of quick culprits:
+- Are you using the latest official OrangeFox (https://orangefox.download/device/sweet) and the full v198 ROM zip from https://ota.serverhive.in (not a smaller delta zip), and did you see any red errors while flashing?
+- Did you flash standalone Global MIUI 14 firmware before the ROM, or flash any root/kernel zip right after?
+
+Since you're coming from a HyperOS port, try formatting data ('yes') both before and after flashing the MIUI 14 firmware + full ROM zip (like this guide: https://t.me/OxygenOSSweet/46236). If it still hangs on the Android screen after that, flashing stock MIUI 14 via fastboot first usually resets any partition changes left behind by HyperOS.
+----------------------------------------
+[2026-12-01 14:26] #49028 (N I T I N) [replying to #47950]: Share the experience of this rum
+If anyone using
+----------------------------------------
+[2026-12-01 14:27] #49029 (ColorOS Sweet Assistant Bot) [replying to #49028]: Daily experience on v198 has been pretty solid overall — 120Hz feels snappy, multitasking/RAM management (especially on 6GB models) is noticeably better, and built-in features like Bypass Charging, Dolby Atmos, and Play Integrity work out of the box on stock non-root for most folks.
+
+Just keep in mind it can feel a bit sluggish for the first 15-30 mins after flashing while background optimization settles, turning off RAM Expansion helps fluidity, and having GCam alongside the stock camera is handy for 60fps video or Portrait shots. A couple of people have hit isolated Play Integrity or 33W charging quirks on v198, though for most it's been smooth.
+----------------------------------------
+[2026-12-01 14:35] #49030 (KamuJahat21) [replying to #49024]: Try flash latest stock fastboot/recovery rom, format data, flash this rom, format data, reboot.
+----------------------------------------
+[2026-12-01 14:43] #49031 (Jax): [Va1bhv](tg://user?id=8461902407) is your charging issue solved???
+----------------------------------------
+[2026-12-01 14:44] #49032 (Jax): I face continue charging connect disconnect issue v198
+----------------------------------------
+[2026-12-01 14:45] #49033 (ColorOS Sweet Assistant Bot) [replying to #49032]: You're not the only one hitting that on v198 — Shravan actually asked anyone seeing the charging disconnect loop to DM him directly so he can debug it faster: https://t.me/OxygenOSSweet/48573
+
+Just to check in the meantime: is it happening with your 33W adapter (and does a slower charger stay connected), and are you on the stock kernel?
+----------------------------------------
+[2026-12-01 14:46] #49034 (Jax) [replying to #49033]: Other cable that give 18W outup they react even faster charging and disconnect
+----------------------------------------
+[2026-12-01 14:46] #49035 (ColorOS Sweet Assistant Bot) [replying to #49034]: Interesting that an 18W cable cycles even faster — definitely sounds like more than a flaky cable if two different setups do it. Are you on the stock non-root kernel or running KSU/any modules, and does a plain 10W charger or PC USB port stay steady? Since Shravan is actively debugging this on v198, grabbing a dmesg (`adb shell dmesg > dmesg.txt`) right after it disconnects and sending it to him (or dropping it in @ColorOSSweetBot DM) will help him pin it down faster.
+----------------------------------------
+[2026-12-01 14:47] #49036 (Jax) [replying to #49035]: Stoke non root not change kernal using mi ui charger and cable work good in other phones
+----------------------------------------
+[2026-12-01 14:47] #49037 (ColorOS Sweet Assistant Bot) [replying to #49036]: Gotcha, stock non-root with a known-good MIUI charger definitely rules out root or faulty cable issues. For a quick workaround, try turning off Smart Charging in Battery settings or using a plain 10W adapter / PC USB port to see if it holds a steady charge, and definitely DM @Shra1V32 directly since he's actively debugging this v198 loop (https://t.me/OxygenOSSweet/48573).
+----------------------------------------
+[2026-12-01 14:55] #49038 (Jax) [replying to #49037]: I DM to sharavan
+----------------------------------------
+[2026-12-01 14:55] #49039 (ColorOS Sweet Assistant Bot) [replying to #49038]: Awesome, thanks for hitting him up — hopefully that helps him narrow it down quickly!
+----------------------------------------
+[2026-12-01 14:58] #49040 (Xiaomi Geeks Bot): **XM Firmware Updater 2.0 is live** 🚀
+
+After months of work, https://xmfirmwareupdater.com runs on a completely new system:
+
+**Website**
+• New design with dark mode and Arabic
+• Pages for every device, version and firmware, kept up to date by the tracker
+• Search across devices, versions and system apps
+• ROM archive, security patch pages, and system app versions
+• Downloads on xmfwdl.com, with every mirror listed
+
+**Behind it**
+• One backend now feeds the site, this channel's posts, the Telegram bot and Discord
+• The updates tracker reads more sources, including carrier, enterprise and older builds
+• Firmware is still built automatically for every new release
+
+Old links keep working and redirect to their new pages. Found something broken? Tell us in the [group](https://t.me/+UpJvnIucR4RYFnKY).
+----------------------------------------
+[2026-12-01 15:25] #49041 (Andika) [replying to #49040]: What ?
+----------------------------------------
+[2026-12-01 15:33] #49043 (Rose): Hey there Kheb, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-01 15:39] #49044 (Ŧàķàŧò): In v198 have issue with sign in telegram from play store?
+And WhatsApp unofficial warning?
+----------------------------------------
+[2026-12-01 15:40] #49045 (ColorOS Sweet Assistant Bot) [replying to #49044]: On stock non-root v198, Play Integrity is built in out of the box, so Telegram from the Play Store and official WhatsApp normally sign in without any issues. That WhatsApp unofficial warning usually only pops up if you're rooted (KSU/LSPosed) without hiding it properly, or if a keybox got revoked—on non-root, refreshing the keybox and PIF profile in Sweet Extras and clearing Play Store/Services data usually sorts it. Are you hitting that right now on v198, or just checking before flashing?
+----------------------------------------
+[2026-12-01 15:41] #49046 (MD): Bro I have a question that is PixelOS 17 smooth or colorOS
+----------------------------------------
+[2026-12-01 15:43] #49047 (Ŧàķàŧò) [replying to #49045]: Checking before flashing.
+No Random reboot with gps and sound with navigation?
+----------------------------------------
+[2026-12-01 15:43] #49048 (ColorOS Sweet Assistant Bot) [replying to #49047]: No confirmed or widespread reports of GPS-triggered random reboots or navigation audio issues on v198. Just make sure you clean flash in official OrangeFox (with Format Data 'yes') if you're coming from another ROM so you don't carry over any leftover quirks.
+----------------------------------------
+[2026-12-01 16:06] #49051 (KamuJahat21) [replying to #49048]: Hi bot, i wanna confirm about dolby atmos.
+Previously i'm not sure about dolby atom its working or not. Now im sure its working on speaker mode when i switch sound profile mode. But didn't test on headphone or bluetooth tws.
+Also i wanna confirm that ok/hey google triggered working on version 198.
+----------------------------------------
+[2026-12-01 16:06] #49052 (Jax) [replying to #49048]: Can you add touch strength control in this ROM ??
+----------------------------------------
+[2026-12-01 16:06] #49053 (ColorOS Sweet Assistant Bot) [replying to #49051]: Appreciate the confirmation! Good to know Dolby Atmos is kicking in properly on speaker when switching to Movie, and awesome that Hey Google is triggering cleanly on v198 too. If you happen to test Dolby on wired headphones or TWS later, feel free to share how it behaves.
+----------------------------------------
+[2026-12-01 16:06] #49054 (ColorOS Sweet Assistant Bot) [replying to #49052]: Adding new ROM features is up to @Shra1V32 rather than me. What are you looking to adjust specifically—touchscreen sensitivity (for gaming or a screen protector), or haptic vibration strength?
+----------------------------------------
+[2026-12-01 16:10] #49055 (Jax) [replying to #49052]: @Shra1V32
+----------------------------------------
+[2026-12-01 16:16] #49056 (Va1bhv) [replying to #49032]: Yeppp
+----------------------------------------
+[2026-12-01 16:17] #49057 (Va1bhv): My issue resolved
+----------------------------------------
+[2026-12-01 16:18] #49058 (Va1bhv): I use this
+----------------------------------------
+[2026-12-01 16:18] #49059 (Va1bhv): **VantomKernel COS17 (sweet / sweetin) — LN8000 Charging Fix**
+
+• Adds LionSemi LN8000 charge-pump driver for sweet/sweetin hardware revisions where AC fast charging disconnected every ~3.5s.
+• Includes K6 QC3/PD charge-pump stability fixes + SukiSU-Nova v3.0.0, SuSFS v2.4.0, NoMount v2.3.1.
+
+**Flash instructions:** Flash in OrangeFox / TWRP recovery (no wipe needed) and reboot. Please test AC fast charging and report back!
+----------------------------------------
+[2026-12-01 16:18] #49060 (Va1bhv): But before flashing take backup
+----------------------------------------
+[2026-12-01 16:19] #49062 (Va1bhv): But I don't know about urs
+----------------------------------------
+[2026-12-01 16:25] #49063 (Wizard): A touchscreen driver that is not supported in the stock kernel can be added. Please
+----------------------------------------
+[2026-12-01 16:28] #49064 (Va1bhv) [replying to #49061]: One issue is still there is disconnecting from the charger the device still shows charging
+----------------------------------------
+[2026-12-01 16:28] #49065 (Jax) [replying to #49064]: Whatt
+----------------------------------------
+[2026-12-01 16:29] #49066 (ColorOS Sweet Assistant Bot) [replying to #49064]: That stuck charging icon after unplugging usually stops the phone from entering deep sleep until you reboot—and since you flashed a custom kernel zip, that quirk is likely coming from the kernel itself. Are you still on v189 or did you update to v198? Keep in mind third-party kernels can introduce side effects like that, so if you revert to stock boot and still hit charging bugs, DM @Shra1V32 directly so he can debug it on stock: https://t.me/OxygenOSSweet/48573
+----------------------------------------
+[2026-12-01 16:30] #49067 (Jax) [replying to #47810]: Can i flasj this for charging fix
+----------------------------------------
+[2026-12-01 16:31] #49068 (ColorOS Sweet Assistant Bot) [replying to #49067]: Yeah, that's a non-root test kernel for this ROM so you can try it on your v198 setup, just treat it as experimental—that charging fix is still being tested and another user on a similar test build saw the charging icon stay stuck after unplugging.
+
+Back up boot and dtbo in OrangeFox before flashing it so you can easily restore them (or dirty-flash the full v198 ROM zip) if it acts up, and let @Shra1V32 know in DMs how it behaves if you test it.
+----------------------------------------
+[2026-12-01 16:35] #49069 (Jax) [replying to #49068]: I already flash full zip in my phone
+----------------------------------------
+[2026-12-01 16:35] #49070 (ColorOS Sweet Assistant Bot) [replying to #49069]: Nice, having the full v198 zip already on your phone makes reverting easy if you ever need to. Just to clarify though, the full ROM zip doesn't include that test kernel yet—if you want to try it for the charging loop, back up boot and dtbo in OrangeFox first (way faster to restore than reflashing the full zip), then flash the test kernel zip with no wipe and see if charging stays steady.
+----------------------------------------
+[2026-12-01 16:37] #49071 (Jax) [replying to #49070]: My volume keys didn't work how can i go to recover without pressing volume key
+----------------------------------------
+[2026-12-01 16:37] #49072 (ColorOS Sweet Assistant Bot) [replying to #49071]: On non-root, the easiest way is with a PC: turn on USB Debugging in Developer Options, plug in, and run:
+`adb reboot recovery`
+
+No PC handy? You can turn on Wireless Debugging and run the same `adb reboot recovery` command using LADB on your phone or Bugjaeger from a second phone.
+
+Quick heads-up though: since your volume keys don't work, be careful flashing a test kernel—if it happens to bootloop, you won't be able to use Power + Vol Up to force back into OrangeFox.
+----------------------------------------
+[2026-12-01 16:39] #49073 (Jax) [replying to #49072]: What is LADB ? How to use ?
+----------------------------------------
+[2026-12-01 16:39] #49074 (ColorOS Sweet Assistant Bot) [replying to #49073]: LADB (Local ADB) is an Android app that lets you run ADB commands right on your phone without a PC using Wireless Debugging.
+
+To use it: turn on Wireless Debugging in Developer Options, tap 'Pair device with pairing code', enter that port/code in LADB, and once connected just type `reboot recovery` (you can also use Termux with `android-tools` or aShell + Shizuku for free if you don't have LADB).
+----------------------------------------
+[2026-12-01 16:40] #49075 (N I T I N) [replying to #49074]: Looks like plenty of issues still exist
+----------------------------------------
+[2026-12-01 16:40] #49076 (ColorOS Sweet Assistant Bot) [replying to #49075]: Haha, support chats always look rougher than daily use since people mostly post when something breaks (and Jax's hardware volume keys are broken too, which makes recovery trickier). Day-to-day on v198 is actually pretty solid for most users—the main real quirk still being ironed out right now is that 33W charging disconnect loop on some units, which Shravan's actively testing a fix for.
+----------------------------------------
+[2026-12-01 16:41] #49077 (Jax) [replying to #49075]: Charging issues are very annoying
+----------------------------------------
+[2026-12-01 16:41] #49078 (N I T I N) [replying to #49076]: Maybe I need to wait more to flash this rom
+----------------------------------------
+[2026-12-01 16:41] #49079 (ColorOS Sweet Assistant Bot) [replying to #49078]: Totally fair if you'd rather wait until the charging loop is sorted out — no rush at all. Keep an eye on @OxygenOSSweetUpdates for the next build, and whenever you do decide to give it a spin, just back up your current setup first so rolling back is painless.
+----------------------------------------
+[2026-12-01 16:41] #49080 (N I T I N) [replying to #49079]: Hmm good
+----------------------------------------
+[2026-12-01 16:41] #49081 (Jax) [replying to #49078]: But overall this rom is owsom
+----------------------------------------
+[2026-12-01 16:42] #49082 (ColorOS Sweet Assistant Bot) [replying to #49080]: Sounds good — feel free to ping here anytime if you have questions before flashing!
+----------------------------------------
+[2026-12-01 16:42] #49083 (N I T I N) [replying to #49081]: Yeaah
+----------------------------------------
+[2026-12-01 16:42] #49084 (N I T I N) [replying to #49081]: But I'm confused about bugs
+----------------------------------------
+[2026-12-01 16:44] #49085 (N I T I N) [replying to #49082]: What users facing in the charging
+----------------------------------------
+[2026-12-01 16:44] #49086 (ColorOS Sweet Assistant Bot) [replying to #49085]: On v198, a few users are running into a fast-charging connect/disconnect loop where 18W/33W chargers keep starting and stopping every few seconds—it only seems to affect certain units, and Shravan is actively looking into it right now (https://t.me/OxygenOSSweet/48573).
+
+Aside from that, the only other thing people sometimes mistake for a bug is Smart Charging intentionally throttling speeds down to ~5W to protect battery health, which you can just turn off in Battery settings.
+----------------------------------------
+[2026-12-01 16:44] #49087 (N I T I N) [replying to #49086]: Any other
+----------------------------------------
+[2026-12-01 16:44] #49088 (Shravan) [replying to #49086]: remember this is due to some users having ln8000 charging drivers, currently a user reported it's been solved by flashing the above given kernel
+----------------------------------------
+[2026-12-01 16:44] #49089 (ColorOS Sweet Assistant Bot) [replying to #49087]: Aside from that charging loop on some units, v198 is pretty solid for daily use—just a few minor things to keep in mind:
+- Camera: Dual-camera Portrait mode and photo watermarks have a few quirks on v198 (already fixed for the next update), so keeping GCam handy alongside the stock cam helps.
+- Play Integrity: Passes out of the box for most non-root users, though a couple of folks still hit certification hiccups (you can refresh the keybox/PIF in Sweet Extras if Google revokes one).
+- Initial settle time: Expect a little lag for the first 15–30 minutes after flashing while background optimization finishes.
+
+Outside of that, there's just an isolated report or two (like one user seeing a clipboard preview crash), and if you have a third-party replacement display you'll need to flash a compatible screen kernel after installing.
+----------------------------------------
+[2026-12-01 16:45] #49090 (ColorOS Sweet Assistant Bot) [replying to #49088]: Gotcha, thanks for the reminder — yeah, it only affects certain hardware revisions rather than every unit, and Va1bhv confirmed the disconnect loop stopped on that test kernel (https://t.me/OxygenOSSweet/49059), aside from the charging icon staying stuck after unplugging (https://t.me/OxygenOSSweet/49064).
+----------------------------------------
+[2026-12-01 16:48] #49091 (whoo): i want ask
+----------------------------------------
+[2026-12-01 16:49] #49092 (Jax) [replying to #49088]: Which one ?
+----------------------------------------
+[2026-12-01 16:49] #49093 (whoo): why i cant use WhatsApp in color os 17?
+----------------------------------------
+[2026-12-01 16:49] #49094 (whoo): must use the original version
+----------------------------------------
+[2026-12-01 16:50] #49095 (whoo): but i downloaded it from playstore
+----------------------------------------
+[2026-12-01 16:51] #49096 (ColorOS Sweet Assistant Bot) [replying to #49095]: That "must use the official version" warning on WhatsApp usually triggers when Play Integrity/attestation isn't passing or root is getting detected.
+
+Which build version are you on, and are you on stock non-root or rooted (SukiSU/LSPosed)?
+- If non-root: check Sweet Extras -> Attestation & Keybox to see if the keybox needs refreshing (and Sweet Extras -> Play Integrity & Targets for PIF), and check Play Store settings to make sure your device shows as certified.
+- If rooted: WhatsApp is detecting root/LSPosed, so you'll need proper isolation/hiding (some folks here use HMA + IsolPolicy: https://t.me/OxygenOSSweet/44968) or test on stock non-root.
+----------------------------------------
+[2026-12-01 16:51] #49097 (ColorOS Sweet Assistant Bot) [replying to #49092]: He meant the LN8000 test kernel zip Va1bhv shared above: https://t.me/OxygenOSSweet/49059
+
+Keep in mind it's an experimental test build (with SukiSU root) and Va1bhv noticed the charging icon stays stuck after unplugging on it (https://t.me/OxygenOSSweet/49064). Since your volume keys are broken, definitely back up boot and dtbo in OrangeFox first and keep PC ADB or LADB ready before trying any test kernel.
+----------------------------------------
+[2026-12-01 16:53] #49098 (whoo) [replying to #49096]: non root
+----------------------------------------
+[2026-12-01 16:53] #49099 (ColorOS Sweet Assistant Bot) [replying to #49098]: Gotcha. Which build version are you on (v198 or an older one)? On stock non-root, try this first:
+- Open Sweet Extras -> Attestation & Keybox to check if the keybox got revoked and fetch/import a fresh one, then refresh the PIF profile in Sweet Extras -> Play Integrity & Targets.
+- Check Play Store -> Settings -> About to see if "Device is certified" shows up — if not, clear data for Play Store, Google Play Services, and WhatsApp, reboot, and try logging in again.
+----------------------------------------
+[2026-12-01 16:54] #49100 (whoo) [replying to #49099]: i use module always strong inject?
+----------------------------------------
+[2026-12-01 16:54] #49101 (whoo): on root
+----------------------------------------
+[2026-12-01 16:54] #49102 (ColorOS Sweet Assistant Bot) [replying to #49100]: On non-root you don't need any external modules—Play Integrity and attestation are built into the ROM already. Are you asking if you need to install a module, or are you seeing an option called that somewhere?
+
+Also let me know which build version you're on (v198 or older) and whether Play Store -> Settings -> About currently says 'Device is certified'.
+----------------------------------------
+[2026-12-01 16:55] #49104 (whoo): i want root
+----------------------------------------
+[2026-12-01 16:55] #49105 (ColorOS Sweet Assistant Bot) [replying to #49103]: No need to root or flash any external modules—rooting actually makes WhatsApp trickier to pass unless it's hidden properly. On non-root, just open Sweet Extras -> Attestation & Keybox (fetch a fresh keybox if yours is revoked) and Sweet Extras -> Play Integrity & Targets (refresh PIF), then clear data for Play Store, Google Play Services, and WhatsApp. Also let me know which build version you're on (v198 or older) and whether Play Store -> Settings -> About shows 'Device is certified'.
+----------------------------------------
+[2026-12-01 16:56] #49106 (ColorOS Sweet Assistant Bot) [replying to #49104]: If you only want root to fix WhatsApp, it's actually easier to stay non-root and fix it in Sweet Extras first since WhatsApp flags root harder. If you still want root on v197+, back up boot/dtbo in OrangeFox, flash the SukiSU-Nova kernel zip (COS17-VantomKernel-sweet-ksu) with no wipe, and install SukiSU Nova Manager (KernelSU Next isn't supported). Let me know which build you're on too!
+----------------------------------------
+[2026-12-01 17:05] #49107 (Jax) [replying to #49059]: Issue solve
+----------------------------------------
+[2026-12-01 17:06] #49108 (Jax) [replying to #49064]: My device i guess didn't show
+----------------------------------------
+[2026-12-01 17:07] #49109 (ColorOS Sweet Assistant Bot) [replying to #49108]: Nice, good to hear that stopped the disconnect loop for you and the charging icon clears properly after unplugging too. Keep an eye on how it holds up over a full charge cycle and whether deep sleep works normally after unplugging.
+----------------------------------------
+[2026-12-01 17:10] #49110 (Jax) [replying to #49109]: Hope it didn't come again this loop very annoying
+----------------------------------------
+[2026-12-01 17:10] #49111 (ColorOS Sweet Assistant Bot) [replying to #49110]: Fingers crossed! Give it a couple of charge cycles and ping here if it ever acts up again.
+----------------------------------------
+[2026-12-01 17:11] #49112 (N I T I N): started
+----------------------------------------
+[2026-12-01 17:11] #49113 (Jax) [replying to #49112]: Wow great discussion
+----------------------------------------
+[2026-12-01 17:12] #49115 (Jax): Waiting for new update
+----------------------------------------
+[2026-12-01 17:12] #49116 (Dr.Pro): I'm on v198. Everything is good and I think this is one of the best port rom i have ever experienced. But only thing that is problematic that it make my device very hot even in normal usage with 60hz within 15 to 20 minutes. Is there any kind of solution
+----------------------------------------
+[2026-12-01 17:12] #49118 (Ash): Done
+----------------------------------------
+[2026-12-01 17:12] #49120 (N I T I N) [replying to #49116]: kernel change
+----------------------------------------
+[2026-12-01 17:12] #49121 (Jax) [replying to #49119]: Hew ?
+----------------------------------------
+[2026-12-01 17:13] #49122 (Ash) [replying to #49121]: Modules
+----------------------------------------
+[2026-12-01 17:13] #49123 (N I T I N) [replying to #49121]: keybox
+----------------------------------------
+[2026-12-01 17:13] #49124 (Jax) [replying to #49116]: My device cooler than miui
+----------------------------------------
+[2026-12-01 17:13] #49126 (Jax) [replying to #49123]: Can yoi share keybox
+----------------------------------------
+[2026-12-01 17:13] #49128 (Ash) [replying to #49124]: No heating issues
+----------------------------------------
+[2026-12-01 17:13] #49129 (Dr.Pro) [replying to #49124]: 😮 oo
+----------------------------------------
+[2026-12-01 17:13] #49130 (Ash) [replying to #49126]: No keybox
+----------------------------------------
+[2026-12-01 17:13] #49131 (Jax) [replying to #49128]: No heat
+----------------------------------------
+[2026-12-01 17:13] #49132 (Jax): I using 120hz
+----------------------------------------
+[2026-12-01 17:13] #49133 (N I T I N) [replying to #49126]: if work for me then i share
+----------------------------------------
+[2026-12-01 17:14] #49135 (Ash) [replying to #49132]: So am i
+----------------------------------------
+[2026-12-01 17:14] #49136 (Dr.Pro) [replying to #49120]: Which kernel i should flash
+----------------------------------------
+[2026-12-01 17:15] #49137 (Jax): Also this kind of experience in redmi is very great
+----------------------------------------
+[2026-12-01 17:15] #49138 (Jax): Its just 1 week and 200+ members increase
+----------------------------------------
+[2026-12-01 17:16] #49139 (Jax): Many congratulations coloros team
+----------------------------------------
+[2026-12-01 17:16] #49140 (ColorOS Sweet Assistant Bot) [replying to #49136]: Hold off on flashing general AOSP/MIUI kernels (like AGNi or Neon) — they can break touch, USB OTG, or trigger Gboard's tablet layout on this ROM, so stick with the stock kernel.
+
+If you just flashed or updated to v198, running warm for the first ~30 minutes is normal while background optimizations finish. Otherwise, try turning off Blur in Sweet Extras, RAM Expansion, Lift to Wake, and AOD, and check Battery usage to see if any app is stuck awake. Did you clean flash or update, and is it heating up while idle or during specific apps?
+----------------------------------------
+[2026-12-01 17:17] #49141 (Jax) [replying to #49122]: Like using module root needed ?
+----------------------------------------
+[2026-12-01 17:17] #49143 (Jax): After lass integrity can we uninstall root ?
+----------------------------------------
+[2026-12-01 17:17] #49144 (Jax): So device still pass the integrity
+----------------------------------------
+[2026-12-01 17:18] #49146 (Ash): Don't think it will work after un-rooting
+----------------------------------------
+[2026-12-01 17:18] #49147 (Jax): I never try root on my phone
+----------------------------------------
+[2026-12-01 17:18] #49148 (Jax) [replying to #49146]: Then it's not for me
+----------------------------------------
+[2026-12-01 17:23] #49150 (N I T I N) [replying to #49140]: flashing steps
+----------------------------------------
+[2026-12-01 17:23] #49151 (ColorOS Sweet Assistant Bot) [replying to #49150]: Here's the clean flash flow for ColorOS (back up your important files to a PC or USB first since Format Data wipes internal storage):
+
+1. Grab the latest full ROM zip from https://ota.serverhive.in (sweet and sweetin use the same zip) and official OrangeFox recovery from https://orangefox.download/device/sweet (avoid TWRP 3.7).
+2. Boot into OrangeFox recovery.
+3. If you're coming from an AOSP ROM, flash the latest standalone Global MIUI 14 firmware zip first (no need for a full MIUI ROM).
+4. Go to Wipe -> Format Data -> type yes.
+5. Flash (or ADB sideload) the full ColorOS ROM zip.
+6. Format Data -> type yes one more time, then reboot to system.
+
+If you're using ADB sideload, Jax also wrote a quick reference here: https://t.me/OxygenOSSweet/46236. Are you coming from MIUI or AOSP, and flashing via PC or SD/OTG?
+----------------------------------------
+[2026-12-01 17:33] #49152 (Dev) [replying to #47950]: Latest This Build When I'm Watching Youtube Shorts Then My Phone Automatic Goes To Switch Off
+----------------------------------------
+[2026-12-01 17:34] #49153 (ColorOS Sweet Assistant Bot) [replying to #49152]: Sudden shutoffs on v198 while watching Shorts definitely shouldn't happen. A few quick checks to narrow it down:
+- Are you on the stock kernel (non-root) or using root/custom kernel/modules, and was v198 a clean flash or OTA?
+- Does it stay completely off until you hold the power button, or reboot straight to the Mi/ColorOS logo?
+- Does it happen at any battery % or mainly when low/warm, and only in YouTube?
+----------------------------------------
+[2026-12-01 17:34] #49154 (Shravan): more fixes in the next version
+----------------------------------------
+[2026-12-01 17:38] #49155 (N I T I N): well device have strong intergrity
+----------------------------------------
+[2026-12-01 17:40] #49156 (Shiven) [replying to #49116]: No heating issues using since 3 days
+----------------------------------------
+[2026-12-01 17:41] #49157 (Ŧàķàŧò): Maximum brightness and brightness control like miui?
+And have somebody green glitches when device locking
+----------------------------------------
+[2026-12-01 17:42] #49158 (ColorOS Sweet Assistant Bot) [replying to #49157]: Brightness curve and auto-brightness follow ColorOS rather than MIUI, though if you want finer control on the dimmer end there's Night Brightness & Extra Dim inside Sweet Extras.
+
+Green glitches when locking shouldn't be happening on a normal setup—which build are you on, and are you using the original display and stock kernel? Also check if switching 60Hz/120Hz or toggling AOD makes any difference.
+----------------------------------------
+[2026-12-01 17:51] #49159 (Dev) [replying to #49153]: No Root And Stock Kernel
+Yes Completely Off Until I Hold The Power Button
+----------------------------------------
+[2026-12-01 17:51] #49160 (ColorOS Sweet Assistant Bot) [replying to #49159]: Got it—stock non-root v198 shouldn't be powering completely off like that. A couple quick checks to narrow down whether it's a system crash or a battery cutoff:
+- Does it happen at high battery % too, or mainly when the battery is low/warm?
+- Does it still shut off if you watch Shorts while plugged into a charger?
+- Was v198 a clean flash or OTA, and does it happen anywhere outside YouTube?
+----------------------------------------
+[2026-12-01 17:52] #49162 (Rose): Hey there K, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-01 17:53] #49163 (K): Is control centre fixed which was centred
+----------------------------------------
+[2026-12-01 17:53] #49164 (K): @ColorOSSweetBot Is control centre fixed which was centred earlier
+----------------------------------------
+[2026-12-01 17:53] #49165 (ColorOS Sweet Assistant Bot) [replying to #49164]: If you mean the narrow/centered side margins on the Quick Settings / Control Centre panel, there's no confirmed fix for that in v198 or the upcoming build notes yet—that UI padding quirk is still open. Which build are you on right now, and are you using the stock display size/DPI?
+----------------------------------------
+[2026-12-01 17:55] #49166 (N I T I N) [replying to #49165]: what happen if i turn on full cos 17 blur option
+----------------------------------------
+[2026-12-01 17:55] #49167 (ColorOS Sweet Assistant Bot) [replying to #49166]: Turning on full COS 17 blur in Sweet Extras enables system-wide blur across the UI (Control Centre, notifications, folders, etc.) and also unlocks stacked recents (https://t.me/OxygenOSSweet/44461).
+
+The trade-off is slightly higher battery drain, a bit more warmth, and occasional UI lag/heavier GPU load—if you prioritize smoothness and SOT, it's better to leave it off or on a lighter level.
+----------------------------------------
+[2026-12-01 17:58] #49168 (K) [replying to #49166]: Sir have you flashed ?
+----------------------------------------
+[2026-12-01 17:59] #49169 (K): Plz share some Screenshots of Control Centre
+----------------------------------------
+[2026-12-01 17:59] #49171 (K) [replying to #49170]: Good 👍
+----------------------------------------
+[2026-12-01 18:00] #49172 (K): Is there blur enabled ?
+----------------------------------------
+[2026-12-01 18:00] #49173 (Va1bhv) [replying to #49108]: Noiceeee🤌🤌
+----------------------------------------
+[2026-12-01 18:01] #49174 (Va1bhv): Plz add toggle to turn on  AOD and  off in the control centre
+----------------------------------------
+[2026-12-01 18:01] #49175 (N I T I N): gonna use for one day then i share my feedback
+----------------------------------------
+[2026-12-01 18:10] #49176 (Ash): does anyone know how to get frosted gboard theme with AI Rambler feature
+----------------------------------------
+[2026-12-01 18:14] #49179 (Rose): Hey there Souvik Biswas, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-01 18:20] #49180 (sd) [replying to #49072]: simply reset your mobile phone from settings then mobile will go to recovery mode where you can cancel reset and use recovery easily
+----------------------------------------
+[2026-12-01 18:20] #49181 (ColorOS Sweet Assistant Bot) [replying to #49180]: Careful with that—triggering a factory reset from Settings sends an auto-wipe command to recovery, so OrangeFox will wipe your data automatically as soon as it boots without letting you cancel. Stick to `adb reboot recovery` (from a PC, LADB, or Bugjaeger) to boot into recovery safely without touching your data.
+----------------------------------------
+[2026-12-01 18:24] #49182 (sd) [replying to #49116]: 198 version is very stable and my device don't heatup in normal use
+----------------------------------------
+[2026-12-01 18:24] #49183 (N I T I N) [replying to #49167]: Doesn't heat
+----------------------------------------
+[2026-12-01 18:25] #49184 (ColorOS Sweet Assistant Bot) [replying to #49183]: Nice, good to hear it's staying cool for you—v198 handles thermals pretty well in general, so enjoy the full blur and stacked recents! Curious to hear how SOT holds up after a full day with it on.
+----------------------------------------
+[2026-12-01 18:25] #49185 (N I T I N) [replying to #49184]: Just jitter after switching full cos blur
+----------------------------------------
+[2026-12-01 18:25] #49186 (ColorOS Sweet Assistant Bot) [replying to #49185]: Yeah, that jitter is pretty normal with full COS 17 blur since it pushes the GPU harder—a quick reboot can settle initial stutters a bit, otherwise stepping down to a lighter level in Sweet Extras -> System-Wide Blur Levels (or turning blur off) will keep things smooth.
+----------------------------------------
+[2026-12-01 18:26] #49187 (Shravan) [replying to #49116]: if it is your first day after flashing, then give it some time to settle and don't reboot the device frequenly
+----------------------------------------
+[2026-12-01 18:26] #49188 (N I T I N) [replying to #49187]: For me !?
+----------------------------------------
+[2026-12-01 18:31] #49189 (N I T I N): Cos torch animation missing ☺️
+----------------------------------------
+[2026-12-01 19:12] #49190 (MD): Bro please support DroidSpace in this kernel
+----------------------------------------
+[2026-12-01 19:12] #49192 (Rose): Hey there #ji, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-01 19:17] #49193 (Zenith) [replying to #49186]: bot which one is best for daily uses?
+----------------------------------------
+[2026-12-01 19:17] #49194 (ColorOS Sweet Assistant Bot) [replying to #49193]: For daily use, leaving Blur off gives the best smoothness and battery life. If you still want stacked recents and a bit of transparency without the heavy GPU hit, go with a lighter level instead of full COS 17 blur.
+----------------------------------------
+[2026-12-01 19:18] #49195 (Zenith) [replying to #49194]: which version
+----------------------------------------
+[2026-12-01 19:18] #49196 (ColorOS Sweet Assistant Bot) [replying to #49195]: Oh, if you meant ROM version — v198 is the latest released build and the best pick for daily use right now (solid battery/thermals, smooth 120Hz, and better 6GB RAM multitasking). You can grab it from https://ota.serverhive.in (release post: https://t.me/OxygenOSSweet/47950).
+----------------------------------------
+[2026-12-01 19:18] #49197 (Zenith) [replying to #49196]: 191 or 198
+----------------------------------------
+[2026-12-01 19:18] #49198 (ColorOS Sweet Assistant Bot) [replying to #49197]: Definitely v198. It has all the newer fixes for battery and thermals, 120Hz smoothness, better 6GB RAM multitasking, Game Assistant FPS, and PhonePe compatibility compared to v191. Just keep in mind v197+ comes non-rooted by default (you can still flash SukiSU-Nova in OrangeFox if you need root).
+----------------------------------------
+[2026-12-01 19:19] #49199 (yol) [replying to #49198]: is it stock screen recorder lag already fixed yet?
+----------------------------------------
+[2026-12-01 19:20] #49200 (ColorOS Sweet Assistant Bot) [replying to #49199]: No dedicated fix for stock screen recorder lag has been confirmed in v198 or the upcoming build notes yet, and an older report about screen recording freezes is still open. That said, v197+ improved overall smoothness quite a bit, so it may depend on your setup. Which build are you on right now, and does it lag while recording or during playback?
+----------------------------------------
+[2026-12-01 19:20] #49201 (yol) [replying to #49200]: just asking cause many ports had it too
+----------------------------------------
+[2026-12-01 19:20] #49202 (ColorOS Sweet Assistant Bot) [replying to #49201]: Gotcha, fair enough! If you end up trying v198 and notice it stuttering, keeping Blur off in Sweet Extras helps free up GPU headroom—or you can always use a lightweight third-party recorder if needed.
+----------------------------------------
+[2026-12-01 19:23] #49203 (yol) [replying to #49202]: also i'm asking, do you know a bug like when calling with people in whatsapp or discord, i can't hear any voices but the receiver can hear my voice. i always try any method like switching output from speaker to receiver or headset and the voice appear again but after 1-3 second the voice disappear again, i had that bugs on other cos ports so i'm asking in this port is it had that bug too what i'm asking?
+----------------------------------------
+[2026-12-01 19:23] #49204 (ColorOS Sweet Assistant Bot) [replying to #49203]: Haven't seen any confirmed reports of that specific WhatsApp/Discord call audio dropout bug on v198 (or recent builds)—nobody's flagged that symptom here so far. If you end up flashing v198 on a clean stock setup and actually run into it, let us know in the group so we can look into it.
+----------------------------------------
+[2026-12-01 19:24] #49205 (yol) [replying to #49204]: can't test it rn cause i have many datas on my phone rn, so i'm asking first about it cause i used calling for working or any contact with people
+----------------------------------------
+[2026-12-01 19:24] #49206 (ColorOS Sweet Assistant Bot) [replying to #49205]: Makes total sense not to risk your daily driver without a backup first, especially if you rely on calls for work. Nobody on v198 has reported that WhatsApp/Discord call audio dropout here so far, and if you want extra peace of mind before formatting data, feel free to ask in chat if anyone daily-driving v198 right now can vouch for Discord/WhatsApp calls.
+----------------------------------------
+[2026-12-01 19:35] #49208 (Rose): Hey there ﾼﾶﾵﾱ, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-01 19:36] #49209 (ﾼﾶﾵﾱ): #gcam
+----------------------------------------
+[2026-12-01 19:53] #49211 (PaSanBa): Another problem with the 198 is that it doesn't recognize the fingerprint; you have to press the button and enter the PIN to unlock it.
+----------------------------------------
+[2026-12-01 19:54] #49212 (ColorOS Sweet Assistant Bot) [replying to #49211]: Does it fail to recognize your finger completely (like throwing a mismatch/vibration), or does touching the sensor just not wake the screen until you press the power button?
+
+Also let us know if v198 was a clean flash or an update over an older build, and whether you're on the stock kernel. If fingerprints still show up in Settings, try deleting and re-enrolling your finger first to see if that clears it up.
+----------------------------------------
+[2026-12-01 19:58] #49213 (PaSanBa): The best version for good battery life
+----------------------------------------
+[2026-12-01 19:59] #49214 (ColorOS Sweet Assistant Bot) [replying to #49213]: Stick with v198 — it already includes the battery and thermal fixes from v197 plus lower background Face Unlock drain, and going back to an older build would require a full clean flash with Format Data anyway. If you just updated, give it a day to settle, and for max SOT keep Blur off in Sweet Extras, RAM Expansion off, Lift to Wake/AOD off, and run 60Hz.
+----------------------------------------
+[2026-12-01 20:15] #49215 (Ŧàķàŧò): Hm why on cos16 screen recorder smoother then cos17
+----------------------------------------
+[2026-12-01 20:16] #49216 (ColorOS Sweet Assistant Bot) [replying to #49215]: COS 17 puts a bit more load on the system than COS 16, especially if Blur is enabled in Sweet Extras, and stock screen recorder smoothness is something a few folks have noticed. Turning Blur off or lowering the recording FPS/resolution can help—which build are you on, and does it stutter while recording or in the saved clip?
+----------------------------------------
+[2026-12-01 20:19] #49217 (Ŧàķàŧò) [replying to #49216]: Blur lite,60fps 1080fhd
+----------------------------------------
+[2026-12-01 20:19] #49218 (ColorOS Sweet Assistant Bot) [replying to #49217]: 1080p 60fps with Blur lite still adds noticeable load while recording on COS 17. Try turning Blur completely off in Sweet Extras and dropping the recorder to 30fps (or 720p) to see if it smooths out, or test a lightweight third-party recorder if you need 60fps. Which build are you on right now, and does it stutter live while recording or only in the saved clip?
+----------------------------------------
+[2026-12-01 20:23] #49219 (Ŧàķàŧò): I asked Google which is better for a courier—this firmware or Pixel—and it gave me an answer PixelOS 
+It's true?
+----------------------------------------
+[2026-12-01 20:48] #49220 (Red) [replying to #49218]: screencast working?
+----------------------------------------
+[2026-12-01 20:48] #49221 (ColorOS Sweet Assistant Bot) [replying to #49220]: Haven't seen anyone confirm or flag screencast issues on v198 recently, so it should be stock ColorOS behavior. Are you thinking of flashing and need to be sure first, or are you already on a build and having trouble connecting to a TV/PC?
+----------------------------------------
+[2026-12-01 21:10] #49222 (Sinope [N9500/sweet]) [replying to #49221]: should i Clean flash bc its kinda stuttery ig
+----------------------------------------
+[2026-12-01 21:11] #49223 (ColorOS Sweet Assistant Bot) [replying to #49222]: If you're still on v182, updating to v198 (https://ota.serverhive.in) will help a lot more than just wiping—v197 and v198 brought solid 120Hz smoothness and RAM management improvements. If you already updated recently, give it 15–30 minutes (and avoid frequent reboots on day one) to finish background optimization, and try turning off Blur in Sweet Extras and RAM Expansion first. I'd only bother with a clean flash if it still feels stuttery after settling on v198.
+----------------------------------------
+[2026-12-01 22:21] #49225 (Rose): Hey there SK, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-01 22:25] #49227 (SK): Can anyone help me? I am new to flashing ROMs. I tried flashing ColorOS 17 on my Redmi Note 10 Pro; however, it is stuck on the ColorOS boot screen for a very long time.
+----------------------------------------
+[2026-12-01 22:27] #49228 (ColorOS Sweet Assistant Bot) [replying to #49227]: I can see it's sitting on "Optimising apps 99%" in your photo — first boot on ColorOS can hang at 99% for a good 5–10 minutes, so if it hasn't been very long yet, give it a little more time.
+
+If it's already been stuck there for 15+ minutes, let me know a few quick details so we can get you sorted:
+- Which recovery did you use (official OrangeFox or TWRP)?
+- Which ROM zip did you flash (e.g. v198 full zip), and did you run Format Data (typing "yes")?
+- What ROM were you coming from before (MIUI 14 or an AOSP ROM)?
+----------------------------------------
+[2026-12-01 22:32] #49229 (SK) [replying to #49228]: Yes, it has been like this for some time now. I used official OrangeFox recovery. I flashed the 198 full zip. Yes, I did run the format data by typing yes. I was on MIUI 14V14.0.9.0.TKFMIXM
+----------------------------------------
+[2026-12-01 22:32] #49230 (ColorOS Sweet Assistant Bot) [replying to #49229]: Everything in your setup looks solid (official OrangeFox, MIUI 14 base, v198 full zip). If it's been frozen at 99% for 15–20+ minutes, try these in order:
+
+1. Hold the Power button for ~10–15 seconds to force a reboot — sometimes it finishes booting right past that hang.
+2. If it stalls at 99% again, hold Volume Up + Power to enter OrangeFox, do Format Data (type 'yes') again, and reboot to system (this step-by-step order usually clears it: https://t.me/OxygenOSSweet/46236).
+3. If it still hangs after that, let me know if you flashed anything else after the ROM zip (like root/kernel) or if you have a replacement screen, and make sure the v198 zip wasn't a partial/corrupted download.
+----------------------------------------
+[2026-12-01 22:35] #49231 (菲菲) [replying to #332]: 技术持续更新，诚邀资源方合作，低门槛快速对接
+----------------------------------------
+[2026-12-01 22:41] #49232 (Shravan) [replying to #49226]: ota.serverhive.in
+----------------------------------------
+[2026-12-01 22:42] #49233 (SK) [replying to #49230]: It is still having the same issue, and it must have restarted on the boot screen at least 3 times so far.
+----------------------------------------
+[2026-12-01 22:42] #49235 (Shravan) [replying to #49232]: Download 196 release from here
+----------------------------------------
+[2026-12-01 22:42] #49236 (SK) [replying to #49235]: Thanks. I will try that.
+----------------------------------------
+[2026-12-01 22:44] #49237 (SK) [replying to #49235]: Do you mean 198?
+----------------------------------------
+[2026-12-01 22:44] #49238 (ColorOS Sweet Assistant Bot) [replying to #49237]: He might intentionally mean flashing the v196 full zip from https://ota.serverhive.in first (since v198 kept hanging at 99% for you) and updating from there, or he may have missed that you already tried v198. Give him a moment to confirm, or if you want to test right away, clean-flashing v196 full with Format Data ('yes') is worth a shot.
+----------------------------------------
+[2026-12-01 22:47] #49239 (Shravan) [replying to #49237]: Sry, 177 first let it settle for 2-3 hrs then 198 via OTA
+----------------------------------------
+[2026-12-01 22:47] #49241 (SK) [replying to #49239]: Thanks I will try that.
+----------------------------------------
+[2026-12-01 22:48] #49242 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #49241]: Best rom
+----------------------------------------
+[2026-12-01 23:38] #49243 (SK) [replying to #49239]: I tried flashing 177 but having the same issue, it is getting stuck at 99%
+----------------------------------------
+[2026-12-01 23:39] #49244 (ColorOS Sweet Assistant Bot) [replying to #49243]: Weird that both v198 and v177 hung at 99% for you. A couple quick checks before retrying:
+- Did you run Format Data ('yes') *after* flashing the ROM zip too (flash zip -> Format Data 'yes' -> reboot, like here: https://t.me/OxygenOSSweet/46236)?
+- Which exact OrangeFox version are you using? An older recovery build can cause clean-flash boot hangs, so grab the latest official release from https://orangefox.download/device/sweet if you're not already on it.
+- Did v177 also reboot on the boot screen like v198 did, or just stay frozen at 99%? Also let us know if you flashed any other zip alongside the ROM.
+----------------------------------------
+[2026-12-01 23:39] #49245 (SK): it restarts with an MI logo and then switches to Color OS boot animation.
+----------------------------------------
+[2026-12-01 23:40] #49246 (ColorOS Sweet Assistant Bot) [replying to #49245]: Gotcha, that Mi logo -> ColorOS loop at 99% on both builds usually points to either skipping Format Data ('yes') after flashing the zip or an outdated OrangeFox build. Check those two from above when you get a sec—also let us know if you have a PC handy in case you need to update recovery or sideload.
+----------------------------------------
+[2026-12-01 23:41] #49247 (SK): I run format (yes) after flashing. I am on OrangeFox-R12.0_2-sweet
+----------------------------------------
+[2026-12-01 23:42] #49248 (ColorOS Sweet Assistant Bot) [replying to #49247]: Double-check https://orangefox.download/device/sweet to make sure you're on the very latest official OrangeFox build (R12.0_2 is quite old and older builds can cause boot hangs like that). Also, did OrangeFox throw any red errors while flashing the zip or running Format Data, and do you have a PC handy in case you need to update recovery or sideload?
+----------------------------------------
+[2026-12-01 23:46] #49249 (SK) [replying to #49246]: I run format (yes) after flashing. I am on OrangeFox-R12.0_2-sweet. Yes I have a PC handy
+----------------------------------------
+[2026-12-01 23:46] #49250 (ColorOS Sweet Assistant Bot) [replying to #49249]: Nice, having a PC makes this easy — R12.0_2 is quite old and outdated recovery builds often choke on partition layout/flashing here.
+
+Try updating OrangeFox first and doing a clean sideload:
+1. Grab the latest official OrangeFox zip for sweet from https://orangefox.download/device/sweet on your PC.
+2. Extract recovery.img from that zip, boot the phone to fastboot (Vol Down + Power), and run: fastboot flash recovery recovery.img -> then boot straight into recovery (Vol Up + Power). (Or just flash the new OrangeFox zip inside your current OrangeFox and reboot to recovery.)
+3. In the updated OrangeFox: Wipe -> Format Data (type 'yes').
+4. Go to Advanced -> ADB Sideload (swipe to start) and run: adb sideload <rom_zip_name>.zip (you can go straight with v198 from https://ota.serverhive.in, or v177 if v198 still acts up).
+5. Format Data ('yes') one more time, then reboot to system.
+
+If it still hangs at 99% after updating OrangeFox, check if any red errors show up during the flash/sideload.
+----------------------------------------
+[2026-12-01 23:49] #49251 (SK) [replying to #49250]: R12.0_2 is the latest version for my device.
+----------------------------------------
+[2026-12-01 23:49] #49252 (ColorOS Sweet Assistant Bot) [replying to #49251]: my bad, you're right — R12.0_2 is the latest one. noticed the warning in your screenshot too: make sure you flashed the OrangeFox .zip inside recovery (not just recovery.img via fastboot).
+
+since you have a PC handy, try pushing the ROM via adb sideload in case the file copy on internal storage got corrupted:
+- Format Data ('yes') -> reboot back to recovery
+- start ADB Sideload in OrangeFox and run `adb sideload <rom.zip>` from PC (v177 or v198)
+- Format Data ('yes') again -> reboot to system
+
+let us know if OrangeFox throws any red errors during the flash or if it still loops at 99% after sideloading.
+----------------------------------------
+[2026-12-02 00:16] #49254 (SK) [replying to #49252]: getting this error.
+----------------------------------------
+[2026-12-02 00:16] #49255 (ColorOS Sweet Assistant Bot) [replying to #49254]: ah, that explains why both builds got stuck at 99% — Format Data failed with that `make_f2fs` ERROR 255, so `/data` never actually wiped.
+
+try these in order:
+- Reboot -> Recovery in OrangeFox, open Mount and make sure Data is unchecked, then try Format Data (`yes`) again.
+- If it still throws Error 255, go to Wipe -> select Data -> Repair or Change File System -> Change File System -> EXT4, then switch it back to F2FS and run Format Data (`yes`).
+- If it still fails, boot to Fastboot on your PC and run `fastboot erase userdata`, then boot back into OrangeFox -> Format Data (`yes`) -> flash/sideload v198.
+----------------------------------------
+[2026-12-02 00:25] #49256 (SK) [replying to #49255]: Sorry it does not help.
+----------------------------------------
+[2026-12-02 00:25] #49257 (ColorOS Sweet Assistant Bot) [replying to #49256]: since you have a PC handy, let's wipe `/data` cleanly from fastboot instead of fighting OrangeFox:
+
+1. if you only flashed `recovery.img` earlier, flash the full OrangeFox `.zip` inside OrangeFox first (as the warning in your screenshot says).
+2. boot into fastboot (Vol Down + Power) and run on your PC:
+`fastboot erase userdata`
+3. hold Vol Up + Power to boot straight back into OrangeFox and try Format Data (`yes`) again before flashing/sideloading the ROM.
+
+if OrangeFox still throws Error 255 after that (or fastboot errors out), tell me the exact message you get — worst case, flashing a stock MIUI fastboot ROM once resets the partitions cleanly.
+----------------------------------------
+[2026-12-02 00:37] #49259 (Rose): Hey there Pranay, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-02 00:40] #49260 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #49256]: There are a lot of fix but I would recommend you to flash fastboot rom once then flash do these steps
+----------------------------------------
+[2026-12-02 00:41] #49261 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #49260]: This is happening because before you flashed the rom 
+Screen lock was set
+----------------------------------------
+[2026-12-02 00:49] #49262 (KamuJahat21) [replying to #49203]: No mic issue on this rom, on other port its happened cause enabled ok/hey google detection which is not works. 
+But on this on rom both are working
+----------------------------------------
+[2026-12-02 01:00] #49263 (Jax) [replying to #49203]: No there is no bug like that, calling is better than miui
+----------------------------------------
+[2026-12-02 01:05] #49264 (Ronak): Is 198 build is having R/W build?
+
+Can install any app without version verify?
+----------------------------------------
+[2026-12-02 01:06] #49265 (Jax) [replying to #49243]: Did you falsh via adb sideload or directly flash the rom ??
+----------------------------------------
+[2026-12-02 01:07] #49267 (ColorOS Sweet Assistant Bot) [replying to #49264]: not 100% sure on either of those — haven't seen it confirmed here whether v198 is R/W or lets you bypass app version checks out of the box. v198 ships non-rooted by default though, so if you're looking to force app downgrades you'd likely need SukiSU-Nova + a module for it unless someone currently on v198 can chime in.
+----------------------------------------
+[2026-12-02 01:09] #49268 (Jax) [replying to #49253]: Reboot to recovery reflash via adb sideload then format data
+----------------------------------------
+[2026-12-02 01:09] #49269 (Ronak): @Shra1V32 
+
+If possible pls make R/W build.
+----------------------------------------
+[2026-12-02 01:10] #49270 (Jax) [replying to #49269]: Read and write??
+----------------------------------------
+[2026-12-02 01:10] #49271 (Ronak): Your work is awesome and lots of people here appreciate that
+----------------------------------------
+[2026-12-02 01:11] #49273 (Jax) [replying to #49272]: Like non encrypted ?
+----------------------------------------
+[2026-12-02 01:12] #49274 (Ronak) [replying to #49273]: Without app version verify?
+
+Can be able to upgrade downgrade any app
+----------------------------------------
+[2026-12-02 01:12] #49275 (Jax) [replying to #49274]: Got ot bro
+----------------------------------------
+[2026-12-02 01:13] #49276 (Ronak): Just like hyperos builds
+----------------------------------------
+[2026-12-02 01:15] #49278 (KamuJahat21) [replying to #49147]: Are using Whatsapp?
+----------------------------------------
+[2026-12-02 01:16] #49279 (Jax): Evey basic apps
+----------------------------------------
+[2026-12-02 01:17] #49280 (Jax) [replying to #49278]: You have error in WhatsApp?
+----------------------------------------
+[2026-12-02 01:19] #49281 (KamuJahat21) [replying to #49280]: Yes, unable to login cause unofficial whatasapp detetction on version 196 if using inbuilt tricky store. 
+So, i switch using root module
+----------------------------------------
+[2026-12-02 01:48] #49282 (Jax) [replying to #49281]: That's the thing
+----------------------------------------
+[2026-12-02 01:49] #49283 (Beck) [replying to #47950]: Controle center ?
+----------------------------------------
+[2026-12-02 01:50] #49284 (ColorOS Sweet Assistant Bot) [replying to #49283]: v198 uses the stock ColorOS control center (nothing changed there). what are you trying to check—layout/blur, or is something acting up with it?
+----------------------------------------
+[2026-12-02 02:30] #49285 (Jax) [replying to #49059]: I flash this but didn't fix charging issue
+----------------------------------------
+[2026-12-02 02:31] #49286 (ColorOS Sweet Assistant Bot) [replying to #49285]: Which charging symptom are you getting — the fast-charging connect/disconnect loop, or just slow (~5W) charging? If it's slow speeds, check that Smart Charging is off in Battery settings (https://t.me/OxygenOSSweet/48530). Also, since that kernel was only a test build for LN8000 disconnects, I'd revert to stock boot (flash the full ROM zip) — and if you're still on v189, grab v198 from https://ota.serverhive.in first. If you're still hitting the disconnect loop after that, Shravan asked folks to DM him directly so he can debug it faster (https://t.me/OxygenOSSweet/48573).
+----------------------------------------
+[2026-12-02 02:39] #49287 (GOSPELL) [replying to #49286]: What are the bugs that are reported by users in v198 ?
+----------------------------------------
+[2026-12-02 02:39] #49288 (ColorOS Sweet Assistant Bot) [replying to #49287]: on v198, the main confirmed bug affecting multiple users is:
+- fast-charging (18W/33W) connect/disconnect loop on certain hardware units (Shravan already acknowledged it for the next update; using a slower 10W/USB charger works around it for now).
+
+there are also a few isolated or setup-specific reports that aren't widely confirmed:
+- a logged SystemUI crash on clipboard preview, plus a clean-flash 99% boot hang (Shravan's workaround if you hit that is flashing v177 first, letting it settle, then updating to v198 via OTA)
+- strict banking/root-detection apps (like Dbank Pro/Octo) failing on KSU/root setups, whereas Play Integrity passes out of the box on stock non-root for most people
+- unverified single mentions like YouTube Shorts shutoffs, 60fps screen recorder stutter with Blur Lite on, FM radio pausing on lock, and occasional fingerprint hiccups
+
+also don't mistake ~5W charging with Smart Charging enabled or lag/warmth during the first 15-30 mins after flashing for bugs—both are normal.
+----------------------------------------
+[2026-12-02 02:42] #49289 (GOSPELL) [replying to #49288]: Is there going to be an update soon 
+Or should I flash the current version
+----------------------------------------
+[2026-12-02 02:42] #49290 (ColorOS Sweet Assistant Bot) [replying to #49289]: No ETA on the next build yet, though Shravan did confirm more fixes are coming in the next update (https://t.me/OxygenOSSweet/49154).
+
+You're totally fine to flash v198 now from https://ota.serverhive.in and just update via OTA whenever the next version drops. Only real caveats to keep in mind are the fast-charging disconnect loop on certain units and an occasional 99% hang on clean flash (which you can bypass by flashing v177 first and OTAing to v198).
+----------------------------------------
+[2026-12-02 02:47] #49291 (Va1bhv) [replying to #49285]: 🫤🫤 but my issue is fixed bcz of this only
+----------------------------------------
+[2026-12-02 03:02] #49292 (Jax) [replying to #49291]: Also charging show 33w but charging slower
+----------------------------------------
+[2026-12-02 03:03] #49293 (ColorOS Sweet Assistant Bot) [replying to #49292]: If it shows 33W on screen but actually charges slow, check if Smart Charging is enabled in Battery settings—it caps speeds around ~5W to protect battery health (https://t.me/OxygenOSSweet/48530). High device temps or already being above ~80% will throttle it too. Since that test kernel is only meant for the LN8000 disconnect loop, I'd flash the full ROM zip to revert to stock boot—and update to v198 from https://ota.serverhive.in if you're still on v189.
+----------------------------------------
+[2026-12-02 03:21] #49294 (Va1bhv) [replying to #49292]: Yep I am also facing that issue but I don't care about that much
+----------------------------------------
+[2026-12-02 03:25] #49295 (Jax): @Shra1V32 need to fix charging issue brother
+----------------------------------------
+[2026-12-02 03:25] #49296 (Jax): I guess in next update it will fixed 💥
+----------------------------------------
+[2026-12-02 03:43] #49297 (Va1bhv) [replying to #49296]: You are still facing connect and disconnect issue ?
+----------------------------------------
+[2026-12-02 03:53] #49298 (MD): Anyone can send some pics? Home screen, about phone control center , recent panel..!! V198
+----------------------------------------
+[2026-12-02 03:55] #49299 (Va1bhv) [replying to #49298]: Check in media
+----------------------------------------
+[2026-12-02 04:14] #49308 (Red) [replying to #49304]: how you apply glass effect on home?
+----------------------------------------
+[2026-12-02 04:25] #49309 (MD): Please adjust 2 gb zram
+----------------------------------------
+[2026-12-02 04:26] #49310 (MD): Please add Dolby Atmos
+----------------------------------------
+[2026-12-02 04:26] #49311 (MD): Lunaris
+----------------------------------------
+[2026-12-02 04:36] #49312 (Redmibootloaderunlock) [replying to #49307]: Send me this wallpaper and theme
+----------------------------------------
+[2026-12-02 04:37] #49313 (Jax) [replying to #49297]: Yess bro but at big intervals
+----------------------------------------
+[2026-12-02 04:38] #49314 (Jax): Anyone able to zoom in albums in photos app ??
+----------------------------------------
+[2026-12-02 04:38] #49315 (Jax) [replying to #49293]: I wasn't able to zoom in albums in photos app ??
+----------------------------------------
+[2026-12-02 04:38] #49316 (ColorOS Sweet Assistant Bot) [replying to #49315]: do you mean pinching to resize the thumbnail grid inside an album, or zooming in on an actual photo when you open it? if it's just the album grid, that's likely stock ColorOS Photos behavior — if pinch-to-zoom isn't working on opened photos either, try clearing Photos cache or flashing the full ROM zip (v198 is on https://ota.serverhive.in) to revert that test kernel back to stock boot.
+----------------------------------------
+[2026-12-02 04:39] #49317 (Satyr) [replying to #49312]: only wallpaper, I don't use a theme
+----------------------------------------
+[2026-12-02 04:40] #49318 (Jax) [replying to #49316]: Like when i enter in camera or other folders in photos app there is lot's of photos in row i want zoom in but didn't do that like that
+----------------------------------------
+[2026-12-02 04:40] #49319 (ColorOS Sweet Assistant Bot) [replying to #49318]: ah gotcha, yeah pinching to resize the thumbnail grid inside albums isn't supported in the stock ColorOS Photos app — that's just how stock ColorOS behaves, not a bug. if you miss that grid zoom, Google Photos or another third-party gallery app is the easiest workaround.
+----------------------------------------
+[2026-12-02 04:41] #49320 (Jax) [replying to #49319]: Got ya
+----------------------------------------
+[2026-12-02 04:43] #49321 (Redmibootloaderunlock) [replying to #49304]: Brother how to use glass effect
+----------------------------------------
+[2026-12-02 04:44] #49322 (Redmibootloaderunlock) [replying to #49304]: This glass effect
+----------------------------------------
+[2026-12-02 05:00] #49324 (Va1bhv) [replying to #49313]: Ohoo 🫤
+----------------------------------------
+[2026-12-02 05:09] #49325 (Va1bhv) [replying to #49317]: On which you use the glass effect 
+Medium or high ?
+----------------------------------------
+[2026-12-02 05:10] #49326 (KamuJahat21) [replying to #49310]: Default dolby atmos it was good.
+Lunaris dolby on aosp its not balanced, it increased and decreased automatically if volume leveler enabled and volume level under 30%
+----------------------------------------
+[2026-12-02 05:17] #49327 (rizal) [replying to #49322]: How u get the dock?
+----------------------------------------
+[2026-12-02 05:48] #49329 (Satyr) [replying to #49328]: @ShahRizal554 [Va1bhv](tg://user?id=8461902407)
+----------------------------------------
+[2026-12-02 06:10] #49330 (Va1bhv): What is this 🥀🫤
+----------------------------------------
+[2026-12-02 06:16] #49331 (KamuJahat21) [replying to #49330]: Whats wrong?
+----------------------------------------
+[2026-12-02 06:29] #49332 (Va1bhv) [replying to #49331]: Inconsistency: the numpad is showing the blur effect of the wallpaper, but the background is black.
+----------------------------------------
+[2026-12-02 06:30] #49333 (ColorOS Sweet Assistant Bot) [replying to #49332]: Could be a lockscreen blur quirk with Sweet Extras or that wallpaper — try toggling or adjusting Blur in Sweet Extras to see if it clears up. Also since you're on v189, updating to v198 (https://ota.serverhive.in) is worth a shot, and feel free to reply directly to your screenshot if you want me to take a look.
+----------------------------------------
+[2026-12-02 06:33] #49334 (KamuJahat21) [replying to #49332]: Oh, I didn't notice it because i always use a pattern for the lock screen password.
+----------------------------------------
+[2026-12-02 06:36] #49335 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #49330]: Minor bug IG not that big issue if you use fp or face lock
+----------------------------------------
+[2026-12-02 06:37] #49337 (Rose): Hey there 𝐀𝐤𝐡𝐚𝐧𝐝𝐚𝐧𝐚𝐧𝐝 𝐓𝐫𝐢𝐩𝐚𝐭𝐡𝐢, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-02 06:38] #49339 (Rose) [replying to #49338]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-02 06:38] #49340 (𝐀𝐤𝐡𝐚𝐧𝐝𝐚𝐧𝐚𝐧𝐝 𝐓𝐫𝐢𝐩𝐚𝐭𝐡𝐢): #flashing-guide
+----------------------------------------
+[2026-12-02 06:38] #49341 (Rose) [replying to #49340]: https://telegra.ph/Flashing-Guide-02-10
+----------------------------------------
+[2026-12-02 06:39] #49342 (𝐀𝐤𝐡𝐚𝐧𝐝𝐚𝐧𝐚𝐧𝐝 𝐓𝐫𝐢𝐩𝐚𝐭𝐡𝐢): #recovery
+----------------------------------------
+[2026-12-02 06:40] #49344 (ColorOS Sweet Assistant Bot) [replying to #49342]: Use the latest official OrangeFox for sweet: https://orangefox.download/device/sweet (avoid TWRP 3.7, it tends to throw decryption/flashing errors).
+
+You can grab the full ROM zip from https://ota.serverhive.in and follow the clean-flash steps here: https://t.me/OxygenOSSweet/46236 (flash the latest Global MIUI 14 firmware first if you're coming from AOSP).
+----------------------------------------
+[2026-12-02 06:46] #49345 (Beck) [replying to #47950]: the control center size and reduces
+----------------------------------------
+[2026-12-02 06:47] #49346 (ColorOS Sweet Assistant Bot) [replying to #49345]: Think your message got cut off — are you asking if v198 changes the control center size, or is yours looking shrunk/clipped? If something looks off, drop a screenshot and let me know if you tweaked Display size or DPI.
+----------------------------------------
+[2026-12-02 06:50] #49347 (Beck) [replying to #47950]: No, I haven't changed anything; the display is set to default.
+----------------------------------------
+[2026-12-02 06:52] #49349 (ColorOS Sweet Assistant Bot) [replying to #49348]: Yeah, I see those wide side margins making the whole Control Center look a bit squeezed inward. That's actually normal stock ColorOS scaling on sweet (nothing's broken with your setup — a couple others noticed the same side padding on default display settings too). If the tiles feel too cramped, bumping up Display size in Settings or lowering Smallest width slightly in Developer options will make everything scale a bit larger.
+----------------------------------------
+[2026-12-02 07:08] #49350 (Va1bhv) [replying to #49335]: Ya bro, I know, I am just telling you that it doesn't always come; it only comes when we restart our phone.
+----------------------------------------
+[2026-12-02 07:08] #49351 (Va1bhv) [replying to #49333]: Bro I am on V 198
+----------------------------------------
+[2026-12-02 07:08] #49352 (ColorOS Sweet Assistant Bot) [replying to #49351]: My bad, missed that you're already on v198. Looking at the photo, yeah — right after a restart before your first unlock, the wallpaper doesn't load on the background yet so it stays black while the number buttons still pick up that warm blurred tint. Just a minor ColorOS quirk on the post-reboot unlock screen, and it goes back to normal once you unlock.
+----------------------------------------
+[2026-12-02 07:18] #49354 (Beck) [replying to #47950]: Even if I increase the display size, nothing has changed; the panel remains small.
+----------------------------------------
+[2026-12-02 07:19] #49355 (ColorOS Sweet Assistant Bot) [replying to #49354]: Yeah, Display size mostly scales app UI and text rather than the Control Center padding itself — those side margins are just how stock ColorOS lays it out on sweet. If you want the panel noticeably larger, try lowering Smallest width slightly in Developer options (just keep in mind it'll make the rest of the UI bigger too), otherwise there's no separate setting to resize it.
+----------------------------------------
+[2026-12-02 07:22] #49356 (ABK-RESELL): Hey I found a issue 
+I have 2speaker
+ 1 in upside 
+2nd in down side 
+...
+When calling only upside speaker working ...but in only earpiece mode ...
+Means when I'm put phone in speaker mode no loud speaker working..only earpiece working.
+.
+Other apps like youtube both speaker working good
+----------------------------------------
+[2026-12-02 07:23] #49357 (⸙Comic Dan⸙) [replying to #49355]: Hey I found a issue 
+I have 2speaker
+ 1 in upside 
+2nd in down side 
+...
+When calling only upside speaker working ...but in only earpiece mode ...
+Means when I'm put phone in speaker mode no loud speaker working..only earpiece working.
+.
+Other apps like youtube both speaker working good
+----------------------------------------
+[2026-12-02 07:23] #49358 (ColorOS Sweet Assistant Bot) [replying to #49357]: Which build are you on, and do you have any root/audio modules or a custom kernel installed? Also let me know if this happens on regular carrier calls, VoIP apps like WhatsApp/Telegram, or both — and if a quick reboot or toggling speaker off and back on changes anything.
+----------------------------------------
+[2026-12-02 07:23] #49359 (ColorOS Sweet Assistant Bot) [replying to #49356]: Which build are you on right now, and do you have root or any audio modules/custom kernel flashed? Also let me know if speaker mode fails on regular carrier calls, VoIP apps like WhatsApp/Telegram, or both.
+----------------------------------------
+[2026-12-02 07:24] #49360 (ABK-RESELL) [replying to #49359]: 198 current using root
+----------------------------------------
+[2026-12-02 07:24] #49361 (ColorOS Sweet Assistant Bot) [replying to #49360]: Got it. Do you have any audio or Dolby modules installed with root, or just SukiSU Nova on its own? External audio mods often break call speaker routing (native Dolby Atmos is already built in), so try disabling any audio/system modules and rebooting first. Also let me know if this happens on regular carrier calls, VoIP apps like WhatsApp/Telegram, or both.
+----------------------------------------
+[2026-12-02 07:26] #49362 (Beck) [replying to #47950]: I reduced the width in developer mode, but the panel remains the same. Is there another solution?
+----------------------------------------
+[2026-12-02 07:27] #49363 (ColorOS Sweet Assistant Bot) [replying to #49362]: If lowering Smallest width didn't change it, there's unfortunately no other built-in setting or workaround to widen the Control Center right now — those side margins are just how stock ColorOS lays it out on sweet.
+----------------------------------------
+[2026-12-02 07:31] #49364 (ABK-RESELL) [replying to #49361]: No modules installed 
+Only in phone call problem , whatsapp Google meet working speaker
+----------------------------------------
+[2026-12-02 07:32] #49365 (ColorOS Sweet Assistant Bot) [replying to #49364]: Got it, so it's just carrier calls getting stuck on the earpiece while VoIP apps switch fine. A few quick things to check first:
+- Make sure Bluetooth is completely off, toggle speaker off and back on mid-call, and test with Wi-Fi Calling or VoLTE turned off temporarily.
+- Try clearing cache on the Phone app (and let me know if you're using the stock dialer or Google Phone).
+- Did you clean-flash or dirty-flash v198, and are you using the SukiSU-Nova kernel?
+----------------------------------------
+[2026-12-02 07:38] #49366 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #49362]: You have to manually mod the system UI apk to fix that
+----------------------------------------
+[2026-12-02 07:40] #49367 (Millenium) [replying to #49362]: I think that's indeed the OS's default appearance. The original ColorOS is like this, even on genuine OnePlus devices. So, there really is no way to change it.
+----------------------------------------
+[2026-12-02 07:47] #49370 (𝐀𝐤𝐡𝐚𝐧𝐝𝐚𝐧𝐚𝐧𝐝 𝐓𝐫𝐢𝐩𝐚𝐭𝐡𝐢) [replying to #47950]: Anybody know why notification panel feels squeezed?
+----------------------------------------
+[2026-12-02 07:48] #49371 (Beck) [replying to #49366]: Does that work for you?
+----------------------------------------
+[2026-12-02 07:48] #49372 (ColorOS Sweet Assistant Bot) [replying to #49370]: That's just how stock ColorOS lays out the Control Center on sweet — those wide side margins (and text like Bluetooth wrapping) are normal on default settings and show up on stock Oppo/OnePlus setups too. Nothing's broken with your flash, though there isn't a built-in setting to widen the panel right now.
+----------------------------------------
+[2026-12-02 07:53] #49373 (ABK-RESELL) [replying to #49365]: Trying too many times ,I'm using default dialer I don't know name
+----------------------------------------
+[2026-12-02 07:53] #49374 (ColorOS Sweet Assistant Bot) [replying to #49373]: Gotcha, if clearing cache and toggling VoLTE/Wi-Fi Calling didn't help on the stock dialer, try installing Google Phone from the Play Store and setting it as your default dialer for a test call to see if speaker works there. Also let me know if you clean-flashed v198 or updated from an older build.
+
+If speaker still fails on Google Phone too, grab a logcat (`adb logcat -d > logcat.txt` or via LogFox) right after toggling speaker during a call and drop the .txt file here or in @ColorOSSweetBot DM so Shravan can check the call audio routing.
+----------------------------------------
+[2026-12-02 07:59] #49375 (ABK-RESELL) [replying to #49374]: I trying in Google dialer app now but same issue no speaker mode turn on only earpiece working when switching speaker mode
+----------------------------------------
+[2026-12-02 07:59] #49376 (ColorOS Sweet Assistant Bot) [replying to #49375]: Okay, if Google Phone does the exact same thing while WhatsApp and Meet speaker work fine, it's definitely a carrier-call audio routing issue rather than the dialer app itself. Did you clean-flash v198 (with Global MIUI 14 firmware if you came from AOSP) or update from an older build? Also worth checking if turning VoLTE off for a quick test call lets speaker kick in, or if it behaves any differently on the stock non-root boot image.
+----------------------------------------
+[2026-12-02 07:59] #49377 (ABK-RESELL) [replying to #49376]: I'm using this rom from 171
+----------------------------------------
+[2026-12-02 07:59] #49378 (ColorOS Sweet Assistant Bot) [replying to #49377]: Gotcha. Did this just start on v198, or was speaker mode already broken on your earlier builds too? Also let me know which kernel you flashed for root (SukiSU Nova or another kernel) and whether you flashed Global MIUI 14 firmware if you originally came from AOSP — mismatched firmware or a non-stock kernel can mess with carrier call audio routing.
+----------------------------------------
+[2026-12-02 08:00] #49379 (ABK-RESELL) [replying to #49378]: I'm not used sim card from 171 to 198...now insert sim today and found issue
+----------------------------------------
+[2026-12-02 08:00] #49380 (ColorOS Sweet Assistant Bot) [replying to #49379]: Ah gotcha, so this is the first time carrier calls are being tested on that setup. First check which kernel you flashed for root—if it's anything other than the SukiSU Nova kernel (or if you want to rule root out), restoring stock boot or flashing the full v198 zip in OrangeFox is worth testing. Also, if you originally came from AOSP without flashing the latest Global MIUI 14 firmware first, flashing that firmware zip in OrangeFox (no data wipe needed) is an easy thing to rule out.
+----------------------------------------
+[2026-12-02 08:01] #49381 (ABK-RESELL) [replying to #49380]: Stock kernal which provides in update
+----------------------------------------
+[2026-12-02 08:01] #49382 (ColorOS Sweet Assistant Bot) [replying to #49381]: Gotcha — v197+ stock kernel is non-rooted by default, so unless you manually patched boot, that rules out kernel or root mods. One setup thing left to check: did you originally flash ColorOS from MIUI or from an AOSP ROM? If you came from AOSP without flashing the standalone Global MIUI 14 firmware zip first, flashing that firmware zip in OrangeFox (no wipe needed) can clear up carrier call routing quirks.
+----------------------------------------
+[2026-12-02 08:02] #49383 (ABK-RESELL) [replying to #49382]: Miui 14 to coloros
+----------------------------------------
+[2026-12-02 08:02] #49384 (ColorOS Sweet Assistant Bot) [replying to #49383]: Okay, coming straight from MIUI 14 on the stock kernel rules out firmware mismatch and custom kernel quirks. Since you just popped the SIM in today, give the phone a reboot with the SIM inserted if you haven't already, and let me know if turning VoLTE and Wi-Fi Calling off for a test call changes anything. Also, when you tap speaker during a carrier call, does the button stay lit up or snap right back off?
+----------------------------------------
+[2026-12-02 08:03] #49385 (ABK-RESELL) [replying to #49384]: Button smoth on off but not changed in speaker mode
+----------------------------------------
+[2026-12-02 08:03] #49386 (ColorOS Sweet Assistant Bot) [replying to #49385]: Got it, so the UI toggle itself reacts normally and the call audio just stays stuck on the earpiece. Did turning off VoLTE and Wi-Fi Calling for a quick test call change anything, or rebooting once with the SIM already inserted? If neither moves it to the loudspeaker, try switching to the other SIM slot just to see if it behaves any differently.
+----------------------------------------
+[2026-12-02 08:05] #49387 (ABK-RESELL) [replying to #49386]: In jio without volte call not working..so I can't off volte but how to fix speaker not work in call mode
+----------------------------------------
+[2026-12-02 08:05] #49388 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #49371]: Nha i didn't to that but someone did and worked for him so he told me that
+----------------------------------------
+[2026-12-02 08:05] #49389 (ColorOS Sweet Assistant Bot) [replying to #49387]: Fair point on Jio — keep VoLTE on, just try turning Wi-Fi Calling off (if it's enabled), reboot once with the SIM inside, or test the other SIM slot. Also double-check that Bluetooth is completely off and try toggling Dolby Atmos off mid-test just to rule out audio routing quirks. If it still stays stuck on the earpiece across both dialers while WhatsApp/Meet work fine, there isn't a known toggle fix for VoLTE speaker routing right now (and if you actually have Magisk or another root method patched onto stock boot, try temporarily disabling it to rule that out).
+----------------------------------------
+[2026-12-02 08:40] #49390 (MD): Please support DroidSpace in this kernel
+----------------------------------------
+[2026-12-02 09:00] #49391 (Jax): I found one bug suddenly in white mode The screen changes its color from white to gray.
+----------------------------------------
+[2026-12-02 09:01] #49392 (ColorOS Sweet Assistant Bot) [replying to #49391]: Check if Eye Comfort or Night Brightness / Extra Dim (in Sweet Extras) is turning on, and if it happens when videos or certain apps load, toggling 'Disable HW overlays' in Developer options usually stops that washed-out gray shift (https://t.me/OxygenOSSweet/48115). Does it shift across the whole UI or only at certain brightness levels/apps? Also, if you haven't moved up to v198 yet (https://ota.serverhive.in), updating first is worth a shot.
+----------------------------------------
+[2026-12-02 09:02] #49393 (Mihir): My charger is not even connected to my phone
+----------------------------------------
+[2026-12-02 09:03] #49394 (Jax) [replying to #49392]: This all modes are off already 
+
+This not happening only in apps i am in setting app.
+----------------------------------------
+[2026-12-02 09:03] #49395 (ColorOS Sweet Assistant Bot) [replying to #49394]: Gotcha, if it's happening right inside Settings too, try turning off Auto-brightness for a bit and toggling 'Disable HW overlays' in Developer options to rule out contrast boost or overlay glitches. Does it stay gray until you lock and unlock, or shift back on its own? Also, if you're still on v189, updating to v198 (https://ota.serverhive.in) is worth doing first.
+----------------------------------------
+[2026-12-02 09:03] #49396 (Jax) [replying to #49393]: Wow air charger
+----------------------------------------
+[2026-12-02 09:04] #49397 (Mihir): Help to fix its draining the battery more faste
+----------------------------------------
+[2026-12-02 09:05] #49399 (ColorOS Sweet Assistant Bot) [replying to #49397]: Yeah, that stuck charging icon keeps the phone from entering deep sleep, which is why your battery's draining fast. A quick reboot usually clears it for now (also check the USB port for any lint or moisture just in case).
+
+Which build are you on, and are you running the stock kernel or a custom/root kernel? Let me know if it gets stuck like this every time you unplug.
+----------------------------------------
+[2026-12-02 09:07] #49400 (Mihir): V198 vantom kernel
+----------------------------------------
+[2026-12-02 09:08] #49401 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #49399]: Yeah man gave me latest vantom kernel with issues fixed
+----------------------------------------
+[2026-12-02 09:08] #49402 (ColorOS Sweet Assistant Bot) [replying to #49401]: There isn't a standalone fixed Vantom kernel zip posted here right now — Mihir right above is actually on v198 with Vantom and still seeing the stuck charging icon. Shravan confirmed more fixes are coming in the next ROM update (https://t.me/OxygenOSSweet/49154), and if you're hitting charging bugs yourself, he asked folks to DM him directly so he can debug it faster (https://t.me/OxygenOSSweet/48573). Official ROM files are at https://ota.serverhive.in if you ever need to revert to stock.
+----------------------------------------
+[2026-12-02 09:09] #49403 (ColorOS Sweet Assistant Bot) [replying to #49400]: Gotcha, thanks for confirming. That stuck charging indicator pops up on Vantom too—see if it comes back every time you unplug after a reboot. If you want to test whether it stops on the stock non-root kernel, flashing the full v198 zip in OrangeFox (no wipe needed) restores stock boot, or you can DM Shravan directly about it like he asked here: https://t.me/OxygenOSSweet/48573.
+----------------------------------------
+[2026-12-02 09:11] #49404 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #49402]: Any vantomkernel zip latest build that is shared here ?
+----------------------------------------
+[2026-12-02 09:11] #49405 (ColorOS Sweet Assistant Bot) [replying to #49404]: I don't have a direct message link to the file handy, so search COS17-VantomKernel-sweet-ksu in the group's shared files or check https://ota.serverhive.in — that's the latest SukiSU-Nova Vantom zip used for root on v197+. Just keep in mind it doesn't include a new standalone fix for the charging bug; those fixes are coming in the next ROM update.
+----------------------------------------
+[2026-12-02 09:44] #49407 (Jax) [replying to #49405]: Can we flash arayan's orange fox recovery?
+----------------------------------------
+[2026-12-02 09:44] #49408 (ColorOS Sweet Assistant Bot) [replying to #49407]: Stick with the official OrangeFox for sweet (https://orangefox.download/device/sweet) — that's the one tested and recommended here for proper decryption and flashing ColorOS without errors. Unofficial builds aren't verified for it here, so I'd play it safe with official.
+----------------------------------------
+[2026-12-02 09:45] #49409 (Jax) [replying to #49408]: It's same for sweetin also
+----------------------------------------
+[2026-12-02 09:45] #49410 (ColorOS Sweet Assistant Bot) [replying to #49409]: Yep, same official OrangeFox build for sweetin too—and the ColorOS ROM zip itself is unified for both sweet and sweetin.
+----------------------------------------
+[2026-12-02 09:46] #49411 (Jax) [replying to #49410]: Waiting for new update with camera fix and charging fix and colour issue fix and front camera black border fix so i can again clean flash the rom
+----------------------------------------
+[2026-12-02 09:46] #49412 (ColorOS Sweet Assistant Bot) [replying to #49411]: Camera modes/portrait and the front camera cutout ring are already fixed for the next update, and Shravan confirmed more fixes are coming too (no ETA yet: https://t.me/OxygenOSSweet/49154). Charging bugs are still being looked into, and once you clean-flash the next build we can see if that white-to-gray shift you saw on v189 is gone as well.
+----------------------------------------
+[2026-12-02 09:47] #49413 (Jax) [replying to #49412]: I am in v198
+----------------------------------------
+[2026-12-02 09:47] #49414 (ColorOS Sweet Assistant Bot) [replying to #49413]: My bad, missed that you're already on v198! Did toggling Disable HW overlays or turning off Auto-brightness change anything with that white-to-gray shift in Settings, or does it still happen randomly?
+----------------------------------------
+[2026-12-02 09:49] #49415 (Jax) [replying to #49414]: Waiting for new update with camera fix and 
+charging fix and 
+colour issue fix and 
+front camera black border fix also
+Also screen white and black horizontal line after locking the device fix
+
+I found this on my device
+----------------------------------------
+[2026-12-02 09:49] #49416 (ColorOS Sweet Assistant Bot) [replying to #49415]: Camera modes and the front camera cutout ring are already sorted for the next build, and Shravan's still working on charging and other fixes (https://t.me/OxygenOSSweet/49154). That white-to-gray shift and the horizontal lines on screen-off aren't confirmed fixed yet—if you get a chance to test Disable HW overlays and turning off Auto-brightness on v198, let us know if that at least stops the color shift while waiting for the update.
+----------------------------------------
