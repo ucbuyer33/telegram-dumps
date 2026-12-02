@@ -14267,3 +14267,273 @@ I found this on my device
 ----------------------------------------
 [2026-12-02 09:49] #49416 (ColorOS Sweet Assistant Bot) [replying to #49415]: Camera modes and the front camera cutout ring are already sorted for the next build, and Shravan's still working on charging and other fixes (https://t.me/OxygenOSSweet/49154). That white-to-gray shift and the horizontal lines on screen-off aren't confirmed fixed yet—if you get a chance to test Disable HW overlays and turning off Auto-brightness on v198, let us know if that at least stops the color shift while waiting for the update.
 ----------------------------------------
+[2026-12-02 11:00] #49418 (Rose): Hey there Daffa, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-02 11:03] #49419 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): Release Nuke Coloros 1.2 · Aashu731/NukeColoros · GitHub
+https://github.com/Aashu731/NukeColoros/releases/tag/1.2
+----------------------------------------
+[2026-12-02 11:03] #49420 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #49419]: Awesome apk for colour os
+----------------------------------------
+[2026-12-02 11:05] #49421 (Jax) [replying to #49420]: Great
+----------------------------------------
+[2026-12-02 11:07] #49422 (Jax) [replying to #49420]: Did you try this apk ?
+----------------------------------------
+[2026-12-02 11:09] #49423 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #49422]: Not yet
+----------------------------------------
+[2026-12-02 11:12] #49424 (Jax) [replying to #49423]: Give the review after use
+----------------------------------------
+[2026-12-02 11:15] #49425 (KamuJahat21) [replying to #49415]: Charging on ln8000 and horizontal line is vantom kernel issue since long time ago 😁
+Luckily, i have bq and goodix for touch screen. I never faced horizontal line issue, btw which touch screen driver u have?
+----------------------------------------
+[2026-12-02 11:16] #49426 (Jax) [replying to #49425]: Yah earlier i using pixelos they also use ventom so i face this issue in pixelos
+----------------------------------------
+[2026-12-02 11:18] #49427 (Jax) [replying to #49425]: Can you share with me how to fix
+----------------------------------------
+[2026-12-02 11:18] #49428 (Jax) [replying to #49425]: I didn't use any driver i didn't change any driver
+----------------------------------------
+[2026-12-02 11:18] #49429 (ColorOS Sweet Assistant Bot) [replying to #49427]: There isn't a settings-side fix for those screen-off horizontal lines right now — especially since you saw the same thing on PixelOS too, it's not something a toggle or clean flash will sort out. Just avoid flashing random AOSP or MIUI custom kernels to try fixing it since they can break touch or USB OTG; you can share your panel details with @KJ_21 to compare notes, otherwise hang tight for future updates.
+----------------------------------------
+[2026-12-02 11:19] #49430 (KamuJahat21) [replying to #49426]: Ya, i know it from pixelos group
+----------------------------------------
+[2026-12-02 11:20] #49433 (Jax) [replying to #49425]: What goodix you have then ?
+----------------------------------------
+[2026-12-02 11:21] #49434 (KamuJahat21) [replying to #49428]: Check this
+----------------------------------------
+[2026-12-02 11:22] #49435 (KamuJahat21) [replying to #49357]: Loud speaker working fine for me on calling, both upper and bottom
+----------------------------------------
+[2026-12-02 11:23] #49436 (Jax) [replying to #49425]: Same as your driver
+----------------------------------------
+[2026-12-02 11:24] #49437 (Shravan) [replying to #49357]: reproduced, was working yesterday for me too, will be fixed in next update
+----------------------------------------
+[2026-12-02 11:25] #49438 (Shravan) [replying to #49436]: send screenshot like him
+----------------------------------------
+[2026-12-02 11:25] #49440 (Shravan) [replying to #49439]: ln8000 cooked
+----------------------------------------
+[2026-12-02 11:25] #49442 (Shravan): which custom rom properly supports ln8000?
+----------------------------------------
+[2026-12-02 11:26] #49443 (Jax) [replying to #49442]: I didn't know 😁
+----------------------------------------
+[2026-12-02 11:27] #49444 (Ronak): Can anyone confirm and share ss for Android auto feature?
+----------------------------------------
+[2026-12-02 11:27] #49445 (Jax) [replying to #49440]: Can you do that in this
+----------------------------------------
+[2026-12-02 11:28] #49446 (Jax) [replying to #49442]: I just flash kernal you shared i guess that's why may be it is show
+
+Charging fix
+----------------------------------------
+[2026-12-02 11:29] #49447 (Jax) [replying to #49425]: You can see my ss
+----------------------------------------
+[2026-12-02 11:30] #49450 (Shravan): which custom rom works best for u
+----------------------------------------
+[2026-12-02 11:30] #49451 (Shravan): i'll take it as base
+----------------------------------------
+[2026-12-02 11:31] #49452 (ColorOS Sweet Assistant Bot) [replying to #49444]: Don't have a screenshot handy or tested Android Auto on it myself — hopefully someone using it on v198 can drop one for you. Are you just checking before flashing, or running into an issue connecting it?
+----------------------------------------
+[2026-12-02 11:32] #49453 (Jax) [replying to #49450]: I use many custom roms i like pixel experience there is no issue in that screen and minimal features. 
+
+after that pixelos in A14 there is no issue in screen but after A15 to yet issue still there.
+
+Now i like this colorOS of yours.
+
+I don't want too much modifications so i didn't go for Infinity and Other roms.
+
+I like hyperOS also but there is many bug and too laggy
+----------------------------------------
+[2026-12-02 11:35] #49454 (Shravan) [replying to #49453]: just say one best aosp custom rom which is working well for u, i'll take that as a base next time.
+----------------------------------------
+[2026-12-02 11:38] #49455 (Xen | ゼン) [replying to #49454]: So which donor would you port from then
+----------------------------------------
+[2026-12-02 11:38] #49456 (Xen | ゼン): Imma try 13r today
+----------------------------------------
+[2026-12-02 11:38] #49458 (Jax) [replying to #49454]: Bro honestly say that something issue is still in Any Custom rom 🙂
+----------------------------------------
+[2026-12-02 11:38] #49459 (Shravan) [replying to #49456]: stick to one device as base then start fixing.
+----------------------------------------
+[2026-12-02 11:38] #49460 (Shravan): don't keep changing
+----------------------------------------
+[2026-12-02 11:39] #49461 (Xen | ゼン) [replying to #49459]: Fun ngl
+----------------------------------------
+[2026-12-02 11:39] #49462 (Xen | ゼン): Nord ce6 base was smoothest
+----------------------------------------
+[2026-12-02 11:39] #49463 (Xen | ゼン): If props enabled
+----------------------------------------
+[2026-12-02 11:39] #49464 (Xen | ゼン): Oneplus 15 was the most gore
+----------------------------------------
+[2026-12-02 11:39] #49465 (Xen | ゼン): Even with hals
+----------------------------------------
+[2026-12-02 11:39] #49466 (KamuJahat21) [replying to #49451]: crdroid
+----------------------------------------
+[2026-12-02 11:40] #49467 (Xen | ゼン): Imma thinking of crossporting from marble
+----------------------------------------
+[2026-12-02 11:40] #49468 (Xen | ゼン): Their ports are stable
+----------------------------------------
+[2026-12-02 11:40] #49469 (Xen | ゼン): But doing clean port is more fun
+----------------------------------------
+[2026-12-02 11:40] #49470 (Va1bhv) [replying to #49466]: Bro 🥀🥀
+----------------------------------------
+[2026-12-02 11:40] #49471 (Amal) [replying to #49469]: Wen u do this?
+----------------------------------------
+[2026-12-02 11:43] #49472 (Jax) [replying to #49459]: What device is your base ??
+----------------------------------------
+[2026-12-02 11:44] #49473 (Xen | ゼン) [replying to #49471]: Every week
+----------------------------------------
+[2026-12-02 11:44] #49474 (Xen | ゼン): I dont have sweet
+----------------------------------------
+[2026-12-02 11:44] #49475 (Xen | ゼン): I do for breeze
+----------------------------------------
+[2026-12-02 11:45] #49476 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #49442]: Ig pixelos works fine
+----------------------------------------
+[2026-12-02 11:46] #49477 (Shravan) [replying to #49476]: PixelOS was the one which is taken now lmao
+----------------------------------------
+[2026-12-02 11:47] #49478 (Jax) [replying to #49450]: I use pixelOS 2.5+ years there is no other issues expect horizontal line after locking
+----------------------------------------
+[2026-12-02 11:47] #49479 (Jax) [replying to #49478]: For A17 i didn't know
+----------------------------------------
+[2026-12-02 11:53] #49481 (Ŧàķàŧò): About my phone
+----------------------------------------
+[2026-12-02 11:54] #49482 (ColorOS Sweet Assistant Bot) [replying to #49481]: Gotcha, you've got the ln8000 charger and gtx8 touch combo too—are you running into any fast-charging drops or screen-off line glitches on your setup, and which build are you on?
+----------------------------------------
+[2026-12-02 11:54] #49483 (Shishir) [replying to #49450]: POS, LOS
+----------------------------------------
+[2026-12-02 11:54] #49484 (Ŧàķàŧò) [replying to #49478]: Use agni reforge with 90dtbo and lines gone when locking device
+----------------------------------------
+[2026-12-02 11:55] #49485 (Ŧàķàŧò) [replying to #49482]: I am on Pixelos a17 latest
+----------------------------------------
+[2026-12-02 11:55] #49486 (ColorOS Sweet Assistant Bot) [replying to #49485]: Ah gotcha, makes sense! How's fast charging holding up for you on PixelOS A17 with ln8000—any drops/loops or does it charge normally? That's mainly what Shravan was checking since a few folks on ColorOS have been hitting ln8000 charging quirks.
+----------------------------------------
+[2026-12-02 11:55] #49487 (Ŧàķàŧò): Wait fix charger and other bugs
+----------------------------------------
+[2026-12-02 11:57] #49488 (Ŧàķàŧò) [replying to #49486]: No issues with fast charging 18w
+33w don't tested.
+Green lines when locking screen with default PixelOS kernel.
+If change to agni no green lines
+----------------------------------------
+[2026-12-02 11:57] #49489 (ColorOS Sweet Assistant Bot) [replying to #49488]: Appreciate the info! Good to know 18W is solid on PixelOS A17 with ln8000 and that those lock-screen lines show up on its stock kernel too—just a heads up if you ever hop over to ColorOS, avoid flashing AGNi here since general AOSP kernels can break touch or USB OTG.
+----------------------------------------
+[2026-12-02 12:01] #49490 (Jax) [replying to #49484]: Can you try in this coloros rom ??
+----------------------------------------
+[2026-12-02 12:08] #49491 (𝐀𝐤𝐡𝐚𝐧𝐝𝐚𝐧𝐚𝐧𝐝 𝐓𝐫𝐢𝐩𝐚𝐭𝐡𝐢): Developer is suggested to add a toggle to fix the notification panel squeezed issue or just Directly solve them whole ui is worth to use but that one is 
+
+A fly in the ointment
+
+I know that u also know the issue I'm just iykyk
+----------------------------------------
+[2026-12-02 12:09] #49492 (ColorOS Sweet Assistant Bot) [replying to #49491]: Yeah, a few folks have pointed out those tight notification and QS margins too — there's no toggle to widen it right now, though Shravan knows people want that layout cleaner. Which build are you on, and is it cutting off text on your setup?
+----------------------------------------
+[2026-12-02 12:10] #49493 (𝐀𝐤𝐡𝐚𝐧𝐝𝐚𝐧𝐚𝐧𝐝 𝐓𝐫𝐢𝐩𝐚𝐭𝐡𝐢) [replying to #49492]: Yes I'm on the latest build btw
+----------------------------------------
+[2026-12-02 12:10] #49494 (ColorOS Sweet Assistant Bot) [replying to #49493]: Gotcha, still the same on v198 then. There's no toggle for the margins right now, though nudging Display size (or Smallest width in Developer Options) a bit smaller can sometimes help stop text from wrapping—otherwise it's just waiting to see if Shravan adjusts the padding in a future update.
+----------------------------------------
+[2026-12-02 12:12] #49496 (Shravan) [replying to #49491]: Been using op12 for two years, I don't see any issue, it's probably because you're a hyperOS user in the past and referencing it with this, but this is and has been common
+----------------------------------------
+[2026-12-02 12:14] #49497 (𝐀𝐤𝐡𝐚𝐧𝐝𝐚𝐧𝐚𝐧𝐝 𝐓𝐫𝐢𝐩𝐚𝐭𝐡𝐢) [replying to #49496]: Yes I am but I also tried different roms but this one is only thing looking odd like bluetooth button has bluetoot and h in next line, I'm not saying it's not functional but it's feels odd or maybe I'm trying coloros for first time can I share the ss here ? Well u already know what i mean
+----------------------------------------
+[2026-12-02 12:16] #49498 (man of steel) [replying to #49497]: the padding in the qs is just different in coloros, as compared to hyperos/miui
+it's just how it is on their own phones too
+----------------------------------------
+[2026-12-02 12:16] #49499 (Jax) [replying to #49497]: This solve in next update the QS margin 
+
+But it smoother than HyperOS
+----------------------------------------
+[2026-12-02 12:18] #49500 (Dariush) [replying to #49454]: Evox 12.4
+----------------------------------------
+[2026-12-02 12:18] #49501 (𝐀𝐤𝐡𝐚𝐧𝐝𝐚𝐧𝐚𝐧𝐝 𝐓𝐫𝐢𝐩𝐚𝐭𝐡𝐢) [replying to #49498]: If able to do consider it plz I'm requesting on the behalf of all others who observed the same
+----------------------------------------
+[2026-12-02 12:21] #49503 (Rose): Hey there Youcef, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-02 12:27] #49504 (Youcef): This is my firt coloris rom so can i flash .v198 directly i am on infinityx ...do i need miui14 fw or hyperos fw ?
+----------------------------------------
+[2026-12-02 12:28] #49505 (Jax) [replying to #49504]: Yes miui fw
+----------------------------------------
+[2026-12-02 12:29] #49506 (Jax): If you not comming from miui
+----------------------------------------
+[2026-12-02 12:29] #49507 (ColorOS Sweet Assistant Bot) [replying to #49504]: Yup, you can clean-flash v198 directly from InfinityX — grab the latest standalone Global MIUI 14 firmware zip (not HyperOS fw, and no full MIUI ROM needed) and use official OrangeFox (https://orangefox.download/device/sweet) instead of TWRP 3.7.
+
+1. Back up your data, boot OrangeFox, and flash the Global MIUI 14 fw zip
+2. Format Data (yes)
+3. Flash or sideload the v198 full zip from https://ota.serverhive.in
+4. Format Data (yes) again and reboot
+
+Heads-up: if v198 happens to stall on boot after a clean flash, flash v177 first, let it settle for 2-3 hours, then OTA to v198 (https://t.me/OxygenOSSweet/49239).
+----------------------------------------
+[2026-12-02 12:38] #49508 (sd) [replying to #49507]: I didn't flash letest firmware before flashing colors os
+----------------------------------------
+[2026-12-02 12:38] #49509 (ColorOS Sweet Assistant Bot) [replying to #49508]: If it booted up fine and your SIM, Wi-Fi, and sensors are all working normally, you probably already had compatible MIUI 14 firmware underneath — no need to re-flash anything. Are you running into any issues on it right now, or did it boot cleanly?
+----------------------------------------
+[2026-12-02 12:39] #49510 (sd) [replying to #49509]: Yes everything working fine without any issue
+----------------------------------------
+[2026-12-02 12:39] #49511 (ColorOS Sweet Assistant Bot) [replying to #49510]: Nice, you're all set then — enjoy the ROM!
+----------------------------------------
+[2026-12-02 12:39] #49512 (sd) [replying to #49509]: I just wiped data and flash rom and everything working fine
+----------------------------------------
+[2026-12-02 12:52] #49513 (KamuJahat21) [replying to #49501]: Bluetooth title is still on a single line for me.
+----------------------------------------
+[2026-12-02 13:21] #49514 (SK) [replying to #49261]: There was no screen lock; I made sure of that before I flashed.
+----------------------------------------
+[2026-12-02 13:22] #49515 (SK) [replying to #49265]: Side load
+----------------------------------------
+[2026-12-02 13:23] #49516 (ColorOS Sweet Assistant Bot) [replying to #49515]: Gotcha — since you had no lock set and flashed via sideload, what's it getting stuck on right now (recovery decryption/password prompt, bootloop, or stalling on boot)? Also drop which recovery (OrangeFox vs TWRP) and ROM build you're flashing so we can get you unstuck.
+----------------------------------------
+[2026-12-02 13:27] #49517 (Abhi): @ColorOSSweetBot ksu kernel please
+----------------------------------------
+[2026-12-02 13:27] #49518 (ColorOS Sweet Assistant Bot) [replying to #49517]: You'll want the SukiSU-Nova kernel zip (COS17-VantomKernel-sweet-ksu) — you can grab it from https://ota.serverhive.in or search that filename in the group's Shared Files (also check the v198 post at https://t.me/OxygenOSSweet/47950). Just flash it in OrangeFox without wiping data and install SukiSU Nova Manager (KernelSU Next isn't supported).
+----------------------------------------
+[2026-12-02 13:32] #49519 (Sweet _Destroyer): Also don't download my testing apps from my GitHub actions
+----------------------------------------
+[2026-12-02 13:32] #49520 (Sweet _Destroyer): Any others things I can add ?
+----------------------------------------
+[2026-12-02 13:37] #49521 (SK): Thank you to all those who tried to help me with flashing the Color OS ROM, but there has been no success yet. Is there a YouTube video or flashing guide anyone can recommend that I can refer to? Thank you again in advance.
+----------------------------------------
+[2026-12-02 13:37] #49522 (𝐀𝐤𝐡𝐚𝐧𝐝𝐚𝐧𝐚𝐧𝐝 𝐓𝐫𝐢𝐩𝐚𝐭𝐡𝐢) [replying to #49513]: Yes I got the prob I have changed the display size to large that's why it happen but those margins 😭
+----------------------------------------
+[2026-12-02 13:38] #49523 (SK): FYI: I am coming from MIUI_SWEETININGlobal_V14.0.1.0.TKFINXM with an unlocked bootloader. Currently having installed OrangeFox-R12.0_2-sweet.
+----------------------------------------
+[2026-12-02 13:39] #49524 (ColorOS Sweet Assistant Bot) [replying to #49521]: Don't have a specific YouTube link handy, but here's our group's clean-flash / ADB sideload guide that covers the exact steps: https://t.me/OxygenOSSweet/46236
+
+Quick checklist to double-check:
+1. Use official OrangeFox (https://orangefox.download/device/sweet) — avoid TWRP 3.7.
+2. If coming from AOSP, flash the latest standalone Global MIUI 14 firmware zip first.
+3. Format Data (type 'yes') -> ADB sideload the full ROM zip -> Format Data ('yes') again -> reboot.
+
+If it's stalling on boot with v198, flashing v177 first, letting it settle for 2–3 hours, and then OTAing to v198 has been working for folks (https://t.me/OxygenOSSweet/49239). Which step or error is it failing at for you?
+----------------------------------------
+[2026-12-02 13:39] #49525 (ColorOS Sweet Assistant Bot) [replying to #49523]: Coming from MIUI 14 sweetin is totally fine (sweet and sweetin use the same zip, no extra firmware needed), and if R12.0_2 gives you trouble just grab the latest official OrangeFox from https://orangefox.download/device/sweet. Which ROM build are you trying to flash and where is it getting stuck — throwing an error during sideload, or stalling on boot? (If a v198 clean flash stalls on boot, flashing v177 first, letting it settle 2–3 hours, then OTAing to v198 usually gets past it: https://t.me/OxygenOSSweet/49239)
+----------------------------------------
+[2026-12-02 13:44] #49526 (SK): Another thing I would like to mention is that while flashing the ROM, the flashing % has not gone beyond 47%, and then the phone goes back to recovery asking to reboot. This has happened every time I've tried so far. I don't know if it means anything, but I thought I should share.
+----------------------------------------
+[2026-12-02 13:44] #49527 (Amal) [replying to #49520]: Leica?
+----------------------------------------
+[2026-12-02 13:44] #49528 (Sweet _Destroyer) [replying to #49527]: Miui camera
+----------------------------------------
+[2026-12-02 13:44] #49529 (Sweet _Destroyer): Anything I can add more ?
+----------------------------------------
+[2026-12-02 13:45] #49531 (Amal): When u release
+----------------------------------------
+[2026-12-02 13:45] #49532 (Amal): Is everything working?
+----------------------------------------
+[2026-12-02 13:45] #49533 (Amal): In camera
+----------------------------------------
+[2026-12-02 13:45] #49534 (Sweet _Destroyer) [replying to #49533]: I haven't released
+----------------------------------------
+[2026-12-02 13:45] #49535 (Sweet _Destroyer): But ppls downloading from my GitHub
+----------------------------------------
+[2026-12-02 13:45] #49536 (Sweet _Destroyer): Lol 😂
+----------------------------------------
+[2026-12-02 13:45] #49537 (Sweet _Destroyer): I am still testing
+----------------------------------------
+[2026-12-02 13:46] #49538 (Amal): Okay i wil dowload fron there
+----------------------------------------
+[2026-12-02 13:46] #49539 (Amal): Full version pls
+----------------------------------------
+[2026-12-02 13:46] #49540 (Sweet _Destroyer) [replying to #49539]: U can download
+----------------------------------------
+[2026-12-02 13:46] #49541 (Sweet _Destroyer): But it is still in testing phase
+----------------------------------------
+[2026-12-02 13:48] #49542 (Amal): Is it flashable file?
+----------------------------------------
+[2026-12-02 13:48] #49543 (ColorOS Sweet Assistant Bot) [replying to #49526]: Stopping at 47% on adb sideload and kicking back to recovery usually means either the USB transfer dropped, the zip is corrupted (or a delta instead of the full ROM), or that older OrangeFox build is failing to install it. What exact error line does OrangeFox print in the console right before it asks to reboot?
+
+Quickest things to try:
+1. Grab the latest official OrangeFox from https://orangefox.download/device/sweet and double-check you're using the full ROM zip from https://ota.serverhive.in (not a delta).
+2. Skip sideload: Format Data (yes) -> reboot back into recovery -> copy the zip to internal storage via MTP (or use USB OTG / SD card) and flash it directly in OrangeFox.
+----------------------------------------
