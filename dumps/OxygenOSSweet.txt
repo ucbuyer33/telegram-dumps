@@ -16487,3 +16487,97 @@ Overall v198 is running smooth for most people — are you planning to flash it 
 ----------------------------------------
 [2026-12-04 08:49] #50229 (ColorOS Sweet Assistant Bot) [replying to #50228]: Nope, no module can fix that one—and random charging modules usually cause more trouble than they help. If it charges fine while the screen is on, you can enable 'Stay awake' in Developer Options at lowest brightness as a temporary workaround to get a charge in, otherwise we just have to wait on Shravan's fix in a future update.
 ----------------------------------------
+[2026-12-04 10:45] #50231 (Jax) [replying to #50229]: Screen dancing in whatsapp keyboard section and  share list of instagram
+----------------------------------------
+[2026-12-04 10:45] #50232 (ColorOS Sweet Assistant Bot) [replying to #50231]: By "dancing", do you mean the layout/keyboard bouncing up and down, or the screen flickering/ghost-touching? Drop a quick screen recording if you can so I can see what it's doing on v198.
+
+In the meantime, check if it still happens at 60Hz or with Blur turned off in Sweet Extras, and let me know if you tweaked Display size/DPI or are using a custom keyboard or kernel.
+----------------------------------------
+[2026-12-04 10:47] #50233 (Jax) [replying to #50232]: Screen flickering
+----------------------------------------
+[2026-12-04 10:47] #50234 (ColorOS Sweet Assistant Bot) [replying to #50233]: Gotcha — flickering specifically when the keyboard or share sheet pops up usually points to refresh-rate switching or overlays/blur acting up. Try testing these one at a time:
+- Switch refresh rate to 60Hz in Display settings (to rule out 120Hz/auto switching)
+- Enable 'Disable HW overlays' in Developer Options
+- Turn off Blur in Sweet Extras
+
+Let me know if any of those stop it, or drop a quick screen recording if it's still flickering.
+----------------------------------------
+[2026-12-04 11:02] #50236 (Rose): Hey there Lutfi, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-04 11:06] #50237 (Lutfi) [replying to #47950]: How to install this file sir ? 
+I tried via OTA but it failed
+----------------------------------------
+[2026-12-04 11:07] #50238 (ColorOS Sweet Assistant Bot) [replying to #50237]: Don't flash those — those v199 deltas are unannounced test zips, not an official release (Shravan warned against installing them here: https://t.me/OxygenOSSweet/49691), and mismatched deltas will fail or break your setup.
+
+v198 is still the latest official build on https://ota.serverhive.in (https://t.me/OxygenOSSweet/47950). Which build are you currently on, and what error did you get when trying to update?
+----------------------------------------
+[2026-12-04 11:09] #50239 (Lutfi): I have already installed it. If I downgrade to version 198, is it safe?
+----------------------------------------
+[2026-12-04 11:10] #50240 (ColorOS Sweet Assistant Bot) [replying to #50239]: Dirty-flashing v198 over it isn't safe — downgrading to an older build causes bootloops unless you clean flash with Format Data ('yes'). If it's already booted and running fine, either stay put for now or back up your data first before clean-flashing the official v198 zip from https://ota.serverhive.in.
+----------------------------------------
+[2026-12-04 11:12] #50241 (Lutfi): Oke thx sir 👍
+----------------------------------------
+[2026-12-04 11:38] #50243 (Rose): Hey there 𝐌ᴿ𝐙𝐀𝐈𝐍, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-04 11:48] #50244 (Jax) [replying to #50237]: Don't flash this your happtic will crash.
+----------------------------------------
+[2026-12-04 13:04] #50245 (KamuJahat21): Screen off gesture working on this rom. 😁
+----------------------------------------
+[2026-12-04 13:30] #50246 (Ronak): So,finally which issues stii persist on 198 build??
+----------------------------------------
+[2026-12-04 13:31] #50247 (ColorOS Sweet Assistant Bot) [replying to #50246]: On v198 right now, the confirmed issues are:
+• Control Center padding being too cramped (tile text wrapping) — already fixed for the next update.
+• Volume slider & Control Center pull-down haptics not triggering (other haptics like gestures and keyboard work fine).
+• Charging connect/disconnect loops or screen-off charging cutoffs on some hardware variants (still being worked on; Stay awake in Developer Options helps if it charges with the screen on).
+• Earpiece/speaker audio consistency — improvements are also lined up for the next update.
+
+A few one-off reports (like screen flickering in certain sheets or Wi-Fi drops after a dirty flash) aren't confirmed as widespread bugs, and clean-flashing v198 just needs the Format Data -> Reboot Recovery -> firmware + ROM -> Format Data sequence to avoid bootloops.
+----------------------------------------
+[2026-12-04 13:35] #50248 (drrlllxx): hi surya
+----------------------------------------
+[2026-12-04 13:42] #50249 (𝐀𝐤𝐡𝐚𝐧𝐝𝐚𝐧𝐚𝐧𝐝 𝐓𝐫𝐢𝐩𝐚𝐭𝐡𝐢) [replying to #50247]: has google photos inbuilt spoof ?
+----------------------------------------
+[2026-12-04 13:42] #50250 (ColorOS Sweet Assistant Bot) [replying to #50249]: No built-in Google Photos unlimited storage spoof is listed for the ROM—Sweet Extras only handles Play Integrity and device attestation spoofing out of the box. If you need unlimited Photos backup, you'd have to root with SukiSU-Nova and use a module for it.
+----------------------------------------
+[2026-12-04 14:19] #50252 (Rose): Hey there S, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-04 14:35] #50254 (Rose): Hey there LynSnøw | RN10P, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-04 14:45] #50256 (Rose): Hey there Ayano, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-04 14:56] #50258 (Rose): Hey there Shishir, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-04 17:16] #50259 (Shishir) [replying to #47810]: charging issue fixed with this
+----------------------------------------
+[2026-12-04 19:43] #50261 (bavid233) [replying to #47950]: How to fix?
+----------------------------------------
+[2026-12-04 19:44] #50262 (ColorOS Sweet Assistant Bot) [replying to #50261]: Play Integrity is built into v198 out of the box, so if all three are failing, open Sweet Extras -> Attestation & Keybox to check if the current keybox got revoked and fetch/import a fresh keybox.xml (you can also refresh the PIF profile in Sweet Extras -> Play Integrity & Targets).
+
+If you're rooted with SukiSU Nova, make sure root is hidden/unmounted from Google Play Services and Play Store in SukiSU Nova Manager, and remove any external Play Integrity Fix or Tricky Store modules so they don't clash with the built-in one. Are you on stock non-root or rooted?
+----------------------------------------
+[2026-12-04 19:48] #50263 (bavid233) [replying to #50262]: non root l install 2 day later
+----------------------------------------
+[2026-12-04 19:48] #50264 (ColorOS Sweet Assistant Bot) [replying to #50263]: Gotcha — even on stock non-root, Play Integrity can drop if Google revokes the built-in keybox or the fingerprint needs a refresh. Open Sweet Extras -> Attestation & Keybox to check the revocation status and fetch or import a fresh keybox.xml, then update the PIF profile under Sweet Extras -> Play Integrity & Targets and re-check. Let me know what status it shows there.
+----------------------------------------
+[2026-12-04 19:49] #50267 (ColorOS Sweet Assistant Bot) [replying to #50266]: Aha, there it is — the built-in keybox just hit its expiry date today (Expired, 0d left), which is why Play Integrity is failing. If you have a valid keybox.xml, tap Import keybox.xml there to load it and check your PIF profile under Sweet Extras -> Play Integrity & Targets; otherwise we'll have to wait for an updated built-in keybox in a future update.
+----------------------------------------
+[2026-12-04 19:50] #50268 (bavid233) [replying to #50267]: Where can I get it? keybox.xml
+----------------------------------------
+[2026-12-04 19:50] #50269 (Ewwww): Dialer app is so leggy
+----------------------------------------
+[2026-12-04 19:50] #50270 (ColorOS Sweet Assistant Bot) [replying to #50268]: We don't host or distribute keybox.xml files here — valid ones aren't officially provided separately, and public ones floating around Telegram usually get revoked pretty fast anyway. Unless you have your own working keybox to import, we'll have to wait for Shravan to ship an updated built-in keybox in the next build. If you haven't already, try refreshing the PIF profile under Sweet Extras -> Play Integrity & Targets to see if Basic/Device integrity passes in the meantime.
+----------------------------------------
+[2026-12-04 19:51] #50271 (ColorOS Sweet Assistant Bot) [replying to #50269]: Which build are you on right now, and did you just flash/update recently? Calling app responsiveness is already improved for the upcoming update, though if you're already settled on v198 and the stock dialer is still stuttering, try clearing cache for Phone/Contacts and keeping RAM Expansion off (and Blur off in Sweet Extras if the whole UI feels heavy).
+----------------------------------------
+[2026-12-04 19:52] #50273 (bavid233) [replying to #47950]: what should I choose
+----------------------------------------
+[2026-12-04 19:52] #50274 (ColorOS Sweet Assistant Bot) [replying to #50272]: Tap "Reset to ROM built-in profile" if you haven't set up a custom one—the other options are for loading your own pif.json file or URL.
+
+Just a heads-up though: since the built-in keybox is showing Expired in your earlier screenshot, resetting PIF alone probably won't restore Device/Strong integrity until you import a valid keybox.xml or Shravan updates the built-in one in the next build.
+----------------------------------------
+[2026-12-04 19:53] #50275 (Ewwww) [replying to #50271]: V198
+----------------------------------------
+[2026-12-04 19:53] #50276 (ColorOS Sweet Assistant Bot) [replying to #50275]: Gotcha — calling app responsiveness is already improved for the upcoming update, so hang tight for the next build. In the meantime, did clearing cache for Phone/Contacts and keeping RAM Expansion off help at all, or is it lagging across the whole UI too?
+----------------------------------------
+[2026-12-04 19:56] #50277 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): someone bring iOS CC style on COS, awesome 😗
+----------------------------------------
