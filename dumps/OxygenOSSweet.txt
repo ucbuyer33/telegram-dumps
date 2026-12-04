@@ -1982,11 +1982,11 @@ YouTube module
 ----------------------------------------
 [2026-11-24 16:39] #43806 (Xen | ゼン): Was just surfing insta
 ----------------------------------------
-[2026-11-24 16:42] #43808 (s): Should I install?
+[2026-11-24 16:42] #43808 (c.doss): Should I install?
 ----------------------------------------
-[2026-11-24 16:50] #43810 (s): Already done sir
+[2026-11-24 16:50] #43810 (c.doss): Already done sir
 ----------------------------------------
-[2026-11-24 16:55] #43811 (s): Guys idk how to root with kernel for this rom I've never tried it before. Plzz help!!😢
+[2026-11-24 16:55] #43811 (c.doss): Guys idk how to root with kernel for this rom I've never tried it before. Plzz help!!😢
 ----------------------------------------
 [2026-11-24 17:12] #43812 (Dev): By Default Banking Apps Working?
 ----------------------------------------
@@ -15585,4 +15585,905 @@ A couple of users on specific device hardware variants have reported random char
 [2026-12-03 13:52] #49962 (اسماعيل): Does the ios recent style working on v198
 ----------------------------------------
 [2026-12-03 13:53] #49963 (ColorOS Sweet Assistant Bot) [replying to #49962]: Yep, stacked (iOS-style) recents work on v198—just enable System-Wide Blur Levels inside Sweet Extras in System Settings (quick tip here: https://t.me/OxygenOSSweet/44461). Just keep in mind leaving Blur on can trade off a bit of battery life and smoothness.
+----------------------------------------
+[2026-12-03 14:28] #49964 (Dio): #magisk
+----------------------------------------
+[2026-12-03 14:30] #49966 (ColorOS Sweet Assistant Bot) [replying to #49964]: If you're trying to root, Magisk isn't the recommended route here—v197+ builds are unrooted out of the box (with Play Integrity already built in). To root, flash `COS17-VantomKernel-sweet-ksu` in OrangeFox and install SukiSU Nova Manager (search `SukiSU` in the chat or check the group's Files tab).
+----------------------------------------
+[2026-12-03 14:56] #49967 (Im_not): Notification bar clock glitches fromHH:MM:SS to HH:MM
+----------------------------------------
+[2026-12-03 14:57] #49968 (ColorOS Sweet Assistant Bot) [replying to #49967]: If you're still on v181, definitely update to v198 (via Software Update or https://ota.serverhive.in) since v181 is pretty far behind now. Also check your status bar clock settings to see if seconds display is toggled on, and let us know if you're using any custom themes or root modules that touch the status bar.
+----------------------------------------
+[2026-12-03 14:57] #49969 (Im_not): I'm in v191
+----------------------------------------
+[2026-12-03 14:57] #49970 (Im_not) [replying to #49969]: No module influences status bar
+----------------------------------------
+[2026-12-03 14:59] #49971 (Sakil {Sweet}_user): Sir,
+Help me to solve the whatsapp unofficial error
+----------------------------------------
+[2026-12-03 14:59] #49972 (ColorOS Sweet Assistant Bot) [replying to #49970]: Gotcha, v191 is still quite a few builds behind v198 now—best first step is updating to v198 (via Software Update or dirty-flashing the full zip from https://ota.serverhive.in, disabling any root/LSPosed modules first if rooted). Also check Settings -> Notifications & status bar -> Status bar -> Time to make sure it's set to Show hours, minutes, and seconds, and let us know if it still flickers on v198.
+----------------------------------------
+[2026-12-03 14:59] #49973 (ColorOS Sweet Assistant Bot) [replying to #49971]: Which build are you on, and are you rooted or on stock non-root? First make sure WhatsApp is installed straight from the Play Store and check if Play Integrity passes:
+
+- Stock non-root (v197+/v198): open Sweet Extras -> Attestation & Keybox to check if the keybox is revoked and fetch/import a fresh one, or update the PIF profile under Sweet Extras -> Play Integrity & Targets.
+- Rooted (SukiSU Nova / Magisk): WhatsApp is likely detecting root or LSPosed—make sure it's hidden/umounted properly (some folks pair HMA + IsolPolicy on SukiSU Nova: https://t.me/OxygenOSSweet/44968).
+----------------------------------------
+[2026-12-03 15:09] #49974 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #49972]: Yo latest 198 I am also facing that speaker mode issue during calling
+----------------------------------------
+[2026-12-03 15:09] #49975 (ColorOS Sweet Assistant Bot) [replying to #49974]: Earpiece and speaker audio consistency improvements are already lined up for the next update, so hang tight for that. Just to be sure it's the same thing though — what's happening on speaker mode (no sound, mic cutting out, or echo), and is it on normal carrier calls, WhatsApp/VoIP, or both? Also let me know if you're stock non-root or running any root/audio modules.
+----------------------------------------
+[2026-12-03 15:10] #49976 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #49975]: Yeah in speaker mode IG only ear piece side is working or the upper speaker IG but the lower speaker is definitely not working
+----------------------------------------
+[2026-12-03 15:10] #49977 (ColorOS Sweet Assistant Bot) [replying to #49976]: Gotcha, sounds like call audio isn't routing to the bottom speaker properly. Does the bottom speaker play fine during normal music/YouTube, and are you on stock non-root without any audio modules? If it's only happening on call speakerphone on a clean stock setup, that should be covered by the earpiece/speaker audio fix lined up for the next official update.
+----------------------------------------
+[2026-12-03 15:10] #49978 (Dhruvv) [replying to #49973]: Bro my friend suggested this code 
+To install orangefox 
+
+
+fastboot flash recovery recovery.img
+
+But my file name is OrangeFox-R12. 0_2-sweet
+
+Provide me the perfect code that I should copy paste
+----------------------------------------
+[2026-12-03 15:10] #49979 (ColorOS Sweet Assistant Bot) [replying to #49978]: If OrangeFox-R12.0_2-sweet is a .zip file, don't flash the zip directly in fastboot—extract the zip first and grab the recovery.img file from inside it.
+
+Put that recovery.img in your platform-tools folder, then copy-paste:
+1. fastboot flash recovery recovery.img
+2. fastboot reboot recovery (or hold Volume Up + Power while rebooting so it boots straight into OrangeFox)
+
+If the file you have is already a .img file (not a .zip), just rename it to recovery.img and run the exact same command. Also make sure it's the latest official build from https://orangefox.download/device/sweet so you don't run into decryption or flashing issues.
+----------------------------------------
+[2026-12-03 15:14] #49980 (Dhruvv) [replying to #49979]: While unzipping it shows crc failed: my_stock.img 
+
+Do I need to worry 
+Or flash the recovery
+----------------------------------------
+[2026-12-03 15:14] #49981 (ColorOS Sweet Assistant Bot) [replying to #49980]: Hold on—`my_stock.img` is inside the ColorOS ROM zip, not OrangeFox. Two things to fix before flashing anything:
+
+1. Grab the official OrangeFox zip for sweet from https://orangefox.download/device/sweet — extract `recovery.img` from that OrangeFox zip and flash it with `fastboot flash recovery recovery.img`.
+2. A `CRC failed` error means that ROM zip download is corrupted or incomplete, so don't flash it. Re-download the full ROM zip cleanly from https://ota.serverhive.in and leave it as a `.zip` (never extract the ROM zip).
+----------------------------------------
+[2026-12-03 15:17] #49982 (Dhruvv) [replying to #49979]: Yeah it's flashed  
+I messed up earlier. Now its perfect 
+
+What's next 
+
+I want to do it with adb
+----------------------------------------
+[2026-12-03 15:18] #49983 (ColorOS Sweet Assistant Bot) [replying to #49982]: Nice, glad OrangeFox is sorted. Just a quick heads-up on that CRC error you saw earlier: don't extract the ColorOS ROM zip, and if the file itself is corrupted, re-download a fresh copy from https://ota.serverhive.in before flashing.
+
+Here's how to flash via ADB sideload (back up your data first since this wipes everything):
+1. Boot into OrangeFox (hold Volume Up + Power).
+2. Go to Wipe -> Format Data -> type yes.
+3. Go to Menu -> ADB Sideload and swipe to start.
+4. On your PC (inside your platform-tools folder), if you're coming from an AOSP ROM, sideload the MIUI 14 firmware zip first (`adb sideload firmware.zip`). Skip this step if you're already on stock MIUI 14.
+5. Sideload the ColorOS ROM zip: `adb sideload rom_filename.zip` (you can drag and drop the zip into the terminal window instead of typing the full name).
+6. Once it finishes, Format Data -> type yes one more time, then tap Reboot System.
+
+Guide reference: https://t.me/OxygenOSSweet/46236
+----------------------------------------
+[2026-12-03 15:18] #49984 (Dhruvv) [replying to #49979]: Instead of any pendrive or sd card
+----------------------------------------
+[2026-12-03 15:18] #49985 (ColorOS Sweet Assistant Bot) [replying to #49984]: Yep, ADB sideload doesn't need a pendrive or SD card at all—just your PC and USB cable. Follow the ADB sideload steps I just dropped right above, and if you haven't already, re-download a fresh ROM zip from https://ota.serverhive.in so that CRC error doesn't trip up the flash.
+----------------------------------------
+[2026-12-03 15:21] #49986 (Dhruvv) [replying to #49985]: C:\adb>fastboot flash recovery recovery.img
+
+target reported max download size of 805306368 bytes
+
+sending 'recovery' (131072 KB)...
+
+OKAY [ 3.716s]
+
+writing 'recovery'...
+
+ΟΚΑΥ [ 0.465s]
+
+finished. total time: 4.180s
+
+
+
+This is how I install orange fox but when I pressed volume up & power button in that phone 
+
+It send me to miui recovery 5.0 🤧
+----------------------------------------
+[2026-12-03 15:21] #49987 (ColorOS Sweet Assistant Bot) [replying to #49986]: MIUI automatically restores MIUI Recovery 5.0 if the system boots even once, or if the button combo wasn't caught right as it restarted.
+
+Flash it again and jump straight into recovery without letting MIUI boot:
+1. fastboot flash recovery recovery.img
+2. Immediately run: fastboot reboot recovery
+
+If your fastboot doesn't support 'reboot recovery', run fastboot boot recovery.img instead (or run fastboot reboot while holding Volume Up until OrangeFox appears). Once you're inside OrangeFox, don't boot back into MIUI—go straight to your Format Data and ADB sideload steps.
+----------------------------------------
+[2026-12-03 15:24] #49988 (Dhruvv) [replying to #49983]: Should I tick all checkbox in wipe data
+----------------------------------------
+[2026-12-03 15:25] #49989 (ColorOS Sweet Assistant Bot) [replying to #49988]: No, don't tick all the checkboxes in Wipe — you don't want to accidentally wipe things like MicroSD/OTG or system partitions.
+
+Just open the Format Data tab inside Wipe, type yes, and confirm. After that, start ADB sideload to flash the ROM zip, run Format Data (yes) one more time when it finishes, and then reboot to system.
+----------------------------------------
+[2026-12-03 15:25] #49990 (Dhruvv) [replying to #49987]: I clicked wipe data and it's successful. Now should I click reboot system or back?
+----------------------------------------
+[2026-12-03 15:25] #49991 (ColorOS Sweet Assistant Bot) [replying to #49990]: Hit Back, don't reboot yet — you still need to flash the ROM first.
+
+1. Go to Wipe -> Format Data and type yes (just ticking the Data checkbox doesn't clear encryption).
+2. Open Menu -> ADB Sideload, swipe to start it, and on your PC run: adb sideload <rom-zip-name>.zip (make sure it's a fresh copy without that CRC error).
+3. Once it finishes flashing, do Wipe -> Format Data (yes) one more time, then tap Reboot System.
+----------------------------------------
+[2026-12-03 15:27] #49992 (Dhruvv) [replying to #49991]: C:\adb>adb sideload ColorOS17-sweet-v198-20261129.zip
+
+
+Should I hit enter
+----------------------------------------
+[2026-12-03 15:27] #49993 (ColorOS Sweet Assistant Bot) [replying to #49992]: Yep, hit Enter — just make sure you already did Wipe -> Format Data (yes) and swiped to start ADB Sideload on the phone first. Once it finishes flashing, do Format Data (yes) one more time and then reboot to system. (If it errors out from that earlier CRC issue, re-download a fresh copy from https://ota.serverhive.in.)
+----------------------------------------
+[2026-12-03 15:28] #49995 (Dhruvv) [replying to #49993]: * cannot read <filename>
+
+Why???
+----------------------------------------
+[2026-12-03 15:28] #49996 (ColorOS Sweet Assistant Bot) [replying to #49995]: Two common reasons for `* cannot read`:
+
+1. Path/filename mismatch — the zip isn't inside `C:\adb` or the name doesn't match. Easiest fix: type `adb sideload ` (with a space at the end), drag and drop the `.zip` file straight into the Command Prompt window so it fills the exact path, then hit Enter.
+2. Old ADB version — if you're using an older Minimal ADB inside `C:\adb`, it can't read ~8GB zips properly. Either grab the latest official Google Platform Tools, or just enable MTP in OrangeFox (Mount -> Enable MTP), copy the zip onto your phone's internal storage from Windows, and flash it directly via Install.
+----------------------------------------
+[2026-12-03 15:29] #49997 (Dhruvv) [replying to #49996]: C:\adb>adb sideload C:\adb\ColorOS17-sweet-v198-20261129.zip
+
+cannot read 'C:\adb\ColorOS17-sweet-v198-20261129.zip' *
+
+C:\adb>
+----------------------------------------
+[2026-12-03 15:29] #49998 (ColorOS Sweet Assistant Bot) [replying to #49997]: Using `C:\adb` usually means you're on the old Minimal ADB tool, which chokes on ~8GB zips and throws `cannot read` even when the path is right (or the file isn't actually in `C:\adb`).
+
+Two quick ways to get past this:
+1. Grab the latest official Platform-Tools from Google (https://developer.android.com/tools/releases/platform-tools), extract it, open Command Prompt inside that new folder, type `adb sideload ` (with a space), and drag-and-drop the zip in.
+2. Even easier: while you're in OrangeFox, check Windows File Explorer—your phone should show up via MTP. Just copy the ROM zip onto Internal Storage and flash it directly in OrangeFox instead of sideloading.
+----------------------------------------
+[2026-12-03 15:33] #49999 (Dhruvv) [replying to #49998]: ADB won't open in this latest version 
+Don't know why
+
+I extracted it perfectly
+----------------------------------------
+[2026-12-03 15:33] #50000 (ColorOS Sweet Assistant Bot) [replying to #49999]: adb.exe isn't a normal window app—double-clicking it just flashes and closes right away. You have to run it from Command Prompt inside that new folder:
+
+1. Open the extracted platform-tools folder (where adb.exe is).
+2. Click the address bar at the top, type cmd, and hit Enter.
+3. In the Command Prompt window that opens, type .\adb.exe sideload  (with a space at the end), drag and drop your ROM .zip into the window, and hit Enter.
+
+Using .\adb.exe ensures Windows runs the new version instead of the old one in C:\adb. Let me know if it starts sending!
+----------------------------------------
+[2026-12-03 15:37] #50001 (Dhruvv) [replying to #50000]: serving: 'C:\adb\ColorOS17-sweet-v198-20261129.zip' (~5%)
+
+How much time does it take actually 
+And what should I do next
+----------------------------------------
+[2026-12-03 15:37] #50002 (ColorOS Sweet Assistant Bot) [replying to #50001]: Usually takes around 10–15 minutes over USB (don't panic if the PC counter pauses around 47% or near the end—just watch the OrangeFox screen on your phone until it says complete).
+
+Once it finishes:
+1. Go to Wipe -> Format Data, type yes, and confirm.
+2. Tap Reboot System.
+
+First boot takes a few minutes, and a bit of warmth or lag for the first 15–30 minutes is normal while everything settles in the background. (If it errors out partway because of that CRC warning you saw earlier, grab a fresh zip from https://ota.serverhive.in.)
+----------------------------------------
+[2026-12-03 15:45] #50003 (Dhruvv) [replying to #50002]: ColorOS 17 (v198) Installation Complete!
+
+script succeeded: result was [ColorOS 17 (v198)
+
+Installation Complete!]
+
+
+I guess I did it perfectly
+----------------------------------------
+[2026-12-03 15:45] #50004 (ColorOS Sweet Assistant Bot) [replying to #50003]: Nailed it! Now just do Wipe -> Format Data (type yes) one last time, then hit Reboot System. First boot takes a few minutes, and expect a bit of warmth or lag for the first 15-30 minutes while it settles in.
+----------------------------------------
+[2026-12-03 15:46] #50005 (Dhruvv) [replying to #50004]: Should I disconnect it from the cable now??
+----------------------------------------
+[2026-12-03 15:47] #50006 (ColorOS Sweet Assistant Bot) [replying to #50005]: Yep, you're safe to unplug the cable now since the sideload finished. Just make sure you do Wipe -> Format Data (type yes) and tap Reboot System.
+----------------------------------------
+[2026-12-03 15:49] #50007 (Dhruvv) [replying to #50006]: It's in bootloop now 
+What to do 
+
+I did everything perfectly
+----------------------------------------
+[2026-12-03 15:49] #50008 (ColorOS Sweet Assistant Bot) [replying to #50007]: Don't sweat it, clean-flashing v198 straight away actually stalls/bootloops for some setups. Quick checks first:
+- Is it actually restarting at the Mi logo / kicking back to OrangeFox, or just sitting on the ColorOS logo? (First boot can take ~5 mins.)
+- Were you on MIUI 14 before this, or an older MIUI / AOSP ROM? If not on MIUI 14, flash the latest Global MIUI 14 firmware zip first.
+- Did you end up using a fresh zip, or the same one that threw the CRC error earlier?
+
+If it's genuinely looping, hold Volume Up + Power to boot back into OrangeFox and do Shravan's workaround (https://t.me/OxygenOSSweet/49239): grab v177 from https://ota.serverhive.in, clean flash it (Format Data 'yes' -> ADB sideload v177 -> Format Data 'yes' -> reboot), let it settle for 2-3 hours, then OTA up to v198.
+----------------------------------------
+[2026-12-03 15:50] #50009 (Dhruvv) [replying to #50008]: You should tell me this before 
+I need most stable one 
+With most of the features
+----------------------------------------
+[2026-12-03 15:50] #50010 (ColorOS Sweet Assistant Bot) [replying to #50009]: Fair point, my bad for not mentioning that upfront! v198 actually is the most stable and feature-packed official build right now—it's just a quirk where a straight clean flash of v198 stalls on boot for some devices.
+
+To get onto v198 cleanly (per Shravan's steps: https://t.me/OxygenOSSweet/49239):
+1. Grab the v177 full zip from https://ota.serverhive.in (and the latest Global MIUI 14 firmware zip if you weren't already on MIUI 14 before).
+2. Hold Volume Up + Power to boot back into OrangeFox, do Wipe -> Format Data (yes), and sideload v177 (flash the MIUI 14 firmware first if needed).
+3. Format Data (yes) one more time, then reboot to system.
+4. Let v177 settle for 2-3 hours, then update straight to v198 through Software Update (OTA) without wiping anything.
+----------------------------------------
+[2026-12-03 15:51] #50011 (Dhruvv) [replying to #50010]: Everything is incremental 
+Only 198 is full package
+----------------------------------------
+[2026-12-03 15:51] #50012 (ColorOS Sweet Assistant Bot) [replying to #50011]: Gotcha, if only v198 is up as a full zip right now, hold off on wiping it just yet—let's check what your current flash is actually doing first since you only waited a couple minutes:
+
+- Is it actively restarting at the Mi logo / kicking back to OrangeFox, or just sitting on the ColorOS boot screen? (First boot can take 5+ minutes.)
+- After the sideload finished, did you go to Wipe -> Format Data and type yes, or only check Wipe Data? (Just checking Wipe Data won't clear encryption and causes a bootloop.)
+- Which MIUI version were you on before this? If you weren't on MIUI 14, flashing the standalone Global MIUI 14 firmware zip in OrangeFox and doing Format Data (yes) usually gets it booting.
+
+Let me know those three first so you don't waste time re-downloading 8GB if it's just firmware or Format Data.
+----------------------------------------
+[2026-12-03 15:52] #50013 (Dhruvv) [replying to #50012]: Coloros logo and then back to the mi logo 
+
+Bootlooop
+----------------------------------------
+[2026-12-03 15:52] #50014 (ColorOS Sweet Assistant Bot) [replying to #50013]: Okay, that's a proper bootloop. Hold Volume Up + Power to get back into OrangeFox, then check these in order:
+
+1. Did you do Wipe -> Format Data and type 'yes' *after* the sideload finished? If you skipped that (or only ticked Wipe Data checkboxes), do Format Data -> yes right now and reboot — that alone fixes most ColorOS -> Mi logo loops.
+2. If you already formatted data after flashing and it still loops, make sure you were on MIUI 14 before this (if not, flash the latest Global MIUI 14 firmware zip in OrangeFox).
+3. Remember that 'crc failed: my_stock.img' error you saw earlier — if that zip was actually corrupted, it won't boot properly even if the flash said complete. Re-download a fresh zip from https://ota.serverhive.in (and if clean-flashing v198 still loops on a clean zip + MIUI 14 firmware, grab an older full build like v177/v196 from the archive to boot first, then OTA up to v198).
+----------------------------------------
+[2026-12-03 15:54] #50015 (Dhruvv) [replying to #50014]: But where can I download 177 fully
+----------------------------------------
+[2026-12-03 15:54] #50016 (ColorOS Sweet Assistant Bot) [replying to #50015]: https://ota.serverhive.in is the only official download site—if v177 full isn't listed there anymore (only v198/incrementals), we don't have another official mirror link for it unless Shravan or someone here shares an older full zip.
+
+Before hunting for v177, check two quicker things on your v198 flash first:
+- You got a `CRC failed: my_stock.img` error earlier—if you sideloaded that same zip without re-downloading it, a corrupted file will bootloop at the ColorOS logo.
+- Confirm you did Wipe -> Format Data (typing `yes`) *after* the sideload finished, and let me know what ROM/MIUI version you were on before this (if not MIUI 14, you'll need the Global MIUI 14 firmware zip too).
+----------------------------------------
+[2026-12-03 15:55] #50017 (Dhruvv) [replying to #50016]: Only 198 full package is found
+----------------------------------------
+[2026-12-03 15:55] #50018 (ColorOS Sweet Assistant Bot) [replying to #50017]: Yeah, looks like only the v198 full zip is up on the site right now (the rest are just deltas to v198). Before trying to hunt down an older full zip from someone here, let's rule out the actual cause of your bootloop first:
+- After the sideload finished, did you go to Wipe -> Format Data and type 'yes' before tapping Reboot System? (Just ticking the Wipe Data checkboxes doesn't clear encryption.)
+- Did you re-download a fresh v198 zip, or did you sideload the same one that threw `CRC failed: my_stock.img` earlier? A corrupted zip will loop right back to the Mi logo.
+- Were you on MIUI 14 before this? If you were on an older MIUI version or an AOSP ROM, flash the latest Global MIUI 14 firmware zip in OrangeFox first.
+----------------------------------------
+[2026-12-03 15:55] #50019 (Dhruvv) [replying to #50018]: Yes complete format
+----------------------------------------
+[2026-12-03 15:56] #50020 (ColorOS Sweet Assistant Bot) [replying to #50019]: Gotcha, that rules out encryption. Two quick things left to check before anything else:
+- Did you re-download a fresh v198 zip, or sideload the same one that gave `CRC failed: my_stock.img` earlier? Even if the script finishes, a corrupted zip will cause a bootloop.
+- Were you on MIUI 14 before flashing, or an older MIUI (12.5/13)? If you weren't on MIUI 14, flash the latest Global MIUI 14 firmware zip for sweet in OrangeFox first, then reflash a clean ROM zip and Format Data (`yes`).
+
+If you're sure the zip isn't corrupted and you were already on MIUI 14, you're likely hitting the v198 straight clean-flash quirk—since only the v198 full zip is up on the site right now, ask here if anyone (or Shravan) has an older full zip like v177 to flash first before updating to v198 (https://t.me/OxygenOSSweet/49239).
+----------------------------------------
+[2026-12-03 15:57] #50022 (macchiato) [replying to #50020]: How to patch system ui to make qs more larger?
+----------------------------------------
+[2026-12-03 15:57] #50023 (ColorOS Sweet Assistant Bot) [replying to #50022]: We don't share SystemUI patching or internal implementation details here, sorry! If your Quick Settings panel is looking cramped or off on the ROM, let me know which build you're on and share a quick screenshot so we can take a look.
+----------------------------------------
+[2026-12-03 15:57] #50024 (macchiato) [replying to #50023]: Latest
+----------------------------------------
+[2026-12-03 15:57] #50025 (ColorOS Sweet Assistant Bot) [replying to #50024]: Gotcha, so v198 (or the unannounced test build if you flashed that). We still can't share SystemUI patching steps, though if your Quick Settings panel is looking narrow or cramped, drop a screenshot here so we can see if it's the QS padding issue. Otherwise, if you just want tiles and text bigger overall, bumping Display Size in Settings (or lowering Smallest width in Developer Options) is the easiest stock way.
+----------------------------------------
+[2026-12-03 15:58] #50027 (macchiato) [replying to #50025]: It should be like this
+----------------------------------------
+[2026-12-03 15:58] #50028 (ColorOS Sweet Assistant Bot) [replying to #50026]: Your QS actually looks completely normal there—none of the cramped padding bug, and all the tiles are spaced cleanly without wrapping. That's just the stock ColorOS QS sizing, and there's no built-in option to resize only the QS panel without adjusting Display Size (or lowering Smallest width in Developer Options) for the whole UI.
+----------------------------------------
+[2026-12-03 15:59] #50029 (ColorOS Sweet Assistant Bot) [replying to #50027]: Ah, gotcha — that's your reference for how you want it to look, not your current panel. If yours on v198 is noticeably narrower/smaller than that, it's the known QS padding issue on v198, which is already tracked and fixed for the upcoming update — hang tight for the next build. We don't share SystemUI patching steps here, so bumping Display Size in Settings (or lowering Smallest width slightly in Developer Options) is the only built-in way to scale it up in the meantime.
+----------------------------------------
+[2026-12-03 15:59] #50030 (macchiato) [replying to #50028]: Its a patched system ui not the stock
+----------------------------------------
+[2026-12-03 16:09] #50031 (Dhruvv) [replying to #50020]: I was on miui 14 
+I'm trying to do this again 
+V198 
+
+177 is still not available anywhere 
+How I'm supposed to do this 
+@Shra1V32
+----------------------------------------
+[2026-12-03 16:09] #50032 (ColorOS Sweet Assistant Bot) [replying to #50031]: Being on MIUI 14 is good, so firmware isn't the problem. If you're trying v198 again, just make sure you downloaded a fresh zip from https://ota.serverhive.in and aren't reusing the copy that threw that `CRC failed` error earlier — a corrupted zip will still bootloop even if sideload finishes.
+
+If a fresh v198 flash (with Format Data -> yes afterwards) still bootloops, v177 isn't hosted on the site anymore, so we'll have to wait for Shravan or someone here to share an older full zip.
+----------------------------------------
+[2026-12-03 16:10] #50033 (⸙Comic Dan⸙) [replying to #50032]: just download the full zip
+----------------------------------------
+[2026-12-03 16:10] #50034 (⸙Comic Dan⸙): 🤦🤦🤦🤦🤦🤦
+----------------------------------------
+[2026-12-03 16:10] #50035 (ColorOS Sweet Assistant Bot) [replying to #50033]: Yep, only the v198 full zip is up on ota.serverhive.in right now anyway, so grabbing a fresh copy of that is the move since his earlier file threw a CRC error.
+----------------------------------------
+[2026-12-03 16:10] #50036 (⸙Comic Dan⸙) [replying to #50035]: no i know the issue with the crc error
+----------------------------------------
+[2026-12-03 16:10] #50037 (⸙Comic Dan⸙): and fix
+----------------------------------------
+[2026-12-03 16:10] #50038 (ColorOS Sweet Assistant Bot) [replying to #50036]: Ah gotcha, what did you spot causing the CRC error?
+----------------------------------------
+[2026-12-03 16:11] #50039 (⸙Comic Dan⸙) [replying to #50038]: well after flashing stock it wont let you flash anything else until you reboot to bootloader again(fastboot reboot is blocked too) this is a known quirk of the xiaomi bootloader where it tends to hang after big flashes
+----------------------------------------
+[2026-12-03 16:11] #50040 (ColorOS Sweet Assistant Bot) [replying to #50039]: Ah gotcha, good call on fastboot stock flashes — Xiaomi's bootloader definitely likes to hang after big writes until you force a reboot. Here Dhruvv was actually flashing via ADB sideload in OrangeFox though, and even after the sideload finished with Format Data, v198 is still looping from the ColorOS logo back to Mi.
+----------------------------------------
+[2026-12-03 16:12] #50041 (⸙Comic Dan⸙) [replying to #50017]: use the 198 full package then
+----------------------------------------
+[2026-12-03 16:13] #50042 (Dhruvv) [replying to #50032]: When I did it again
+
+
+ColorOS 17 (v198) Installation Complete!
+
+script succeeded: result was [ColorOS 17 (v198)
+
+Installation Complete!]
+
+Formatting Cache using mke2fs...
+
+Done
+
+/system/bin/make_f2fs -g android -0 project_quota, extra_attr -0 casefold -C utf8 -0 compression, extra_ attr/dev/block/sda34 28068855 && sload_f2fs -t /data
+
+/dev/block/sda34 process ended with ERROR: 255
+
+Unable to wipe Data.
+
+Unable to format to remove encryption.
+
+Updating partition details...
+
+...done
+
+Unable to mount storage
+
+/system/bin/make_f2fs -g android -0 project_quota, extra_attr -0 casefold -C utf8 -0 compression, extra_ attr/dev/block/sda34 28068855 && sload_f2fs -t /data
+
+/dev/block/sda34 process ended with ERROR: 255
+
+Unable to wipe Data.
+
+Unable to format to remove encryption.
+
+Updating partition details...
+
+...done
+
+Unable to mount storage
+----------------------------------------
+[2026-12-03 16:14] #50043 (Dhruvv) [replying to #50041]: That cause bootloop
+----------------------------------------
+[2026-12-03 16:14] #50044 (ColorOS Sweet Assistant Bot) [replying to #50042]: Aha, there's the real culprit—Data never actually formatted, which is why it kept looping.
+
+Try these in order:
+1. In recovery, tap Reboot -> Recovery first, then try Wipe -> Format Data -> yes again (Data sometimes locks up right after a ROM flash until recovery reloads).
+2. Make sure you're on the latest official OrangeFox (https://orangefox.download/device/sweet)—TWRP 3.7 and older/unofficial builds commonly throw ERROR: 255 on that f2fs format command.
+3. If official OrangeFox still gives Error 255 after rebooting recovery, switch Data's file system to EXT4 and back to F2FS (Wipe -> Manage Partitions -> Data -> Change File System), then run Format Data -> yes and Reboot System.
+----------------------------------------
+[2026-12-03 16:14] #50045 (⸙Comic Dan⸙) [replying to #50042]: flash userdata.img from stock
+----------------------------------------
+[2026-12-03 16:14] #50046 (Dhruvv) [replying to #50045]: Didn't understand
+----------------------------------------
+[2026-12-03 16:14] #50047 (⸙Comic Dan⸙) [replying to #50044]: the userdata partition is corrupted i think when the encryption breaks theres no way to fix it because of well the encryption
+----------------------------------------
+[2026-12-03 16:15] #50048 (Dhruvv) [replying to #50044]: Should I try wipe instead of format data??
+----------------------------------------
+[2026-12-03 16:15] #50049 (ColorOS Sweet Assistant Bot) [replying to #50047]: Broken encryption only stops you from reading old files, not wiping—make_f2fs Error 255 usually just means /data is still locked until you tap Reboot -> Recovery, or the recovery build is choking on those f2fs flags.
+
+@Dhruvv603 if rebooting into the latest official OrangeFox (https://orangefox.download/device/sweet) still gives Error 255, you can reset it from Fastboot on PC (what Dan meant): run fastboot erase userdata (or flash userdata.img from a stock MIUI 14 fastboot ROM), then go back to OrangeFox and do Format Data -> yes.
+----------------------------------------
+[2026-12-03 16:15] #50050 (⸙Comic Dan⸙) [replying to #50046]: download stock firmware then fastboot flash userdata.img
+----------------------------------------
+[2026-12-03 16:15] #50051 (ColorOS Sweet Assistant Bot) [replying to #50048]: No, regular Wipe Data won't clear encryption, so you still need Format Data (yes) — a normal wipe will just keep bootlooping.
+
+Try these in order to get past Error 255:
+1. In recovery, tap Reboot -> Recovery first, then try Wipe -> Format Data -> yes again (/data often stays locked right after a flash until recovery reloads).
+2. Make sure you're on the latest official OrangeFox (https://orangefox.download/device/sweet), since older or unofficial builds commonly choke on make_f2fs with Error 255.
+3. If it still fails, boot to Fastboot on your PC and run `fastboot erase userdata`, then boot back into OrangeFox, do Format Data -> yes, and reboot to system.
+----------------------------------------
+[2026-12-03 16:15] #50052 (Dhruvv) [replying to #50050]: Faahh
+----------------------------------------
+[2026-12-03 16:15] #50053 (⸙Comic Dan⸙) [replying to #50052]: i can give it
+----------------------------------------
+[2026-12-03 16:15] #50054 (Dhruvv) [replying to #50053]: Pleass
+----------------------------------------
+[2026-12-03 16:15] #50055 (⸙Comic Dan⸙): easiest solution instead of this bs
+----------------------------------------
+[2026-12-03 16:15] #50056 (Dhruvv) [replying to #50055]: Can I come in your pm
+----------------------------------------
+[2026-12-03 16:52] #50057 (Jax): Today i clean flash v198 and my charging discharging gone but charging in slow speed happened
+----------------------------------------
+[2026-12-03 16:53] #50058 (ColorOS Sweet Assistant Bot) [replying to #50057]: Good that the connect/disconnect loop stopped at least. First check Smart Charging in Battery settings — if it's on, it caps speed to ~5W (turning it off restores normal fast charging: https://t.me/OxygenOSSweet/48009). If that's already off, what wattage/current are you getting, and is it slow from low % too or only when warm / past 80%?
+----------------------------------------
+[2026-12-03 17:22] #50059 (AwayFromOxygenOS) [replying to #50057]: Maybe it's with ur charging port
+----------------------------------------
+[2026-12-03 17:29] #50061 (Rose): Hey there Gsm fast pro, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-03 17:31] #50063 (Rose): Hey there ㅤㅤㅤ𝑭𝑬𝑹𝑹𝑨𝑹𝑰 ㅤㅤ⌁, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-03 17:58] #50064 (Mohammad): Liquid glass setting?
+----------------------------------------
+[2026-12-03 17:59] #50065 (ColorOS Sweet Assistant Bot) [replying to #50064]: There's no toggle literally named "Liquid glass" that I've seen—if you're looking for the translucent blur effect (like for stacked recents/UI), check Sweet Extras -> System-Wide Blur Levels. If you meant something else, let me know what effect or screen you're trying to change.
+----------------------------------------
+[2026-12-03 18:16] #50066 (Dhruvv) [replying to #50065]: It really ruined my device 
+It cause bootloop 
+Ask @admins too send me v177 or any other stable coloros rom
+----------------------------------------
+[2026-12-03 18:16] #50067 (ColorOS Sweet Assistant Bot) [replying to #50066]: v198 didn't brick anything — even v177 would bootloop right now because Format Data failed with ERROR: 255 earlier, so /data never actually cleared.
+
+v177 isn't hosted on https://ota.serverhive.in anymore (only the v198 full zip is up) and I can't send old builds myself, though Shravan can chime in if he still has it archived. Either way, once /data formats cleanly, v198 should boot fine.
+
+Where are you stuck on Error 255 right now — did Reboot -> Recovery in the latest official OrangeFox (https://orangefox.download/device/sweet) still fail, or did you try fastboot -w / flashing stock userdata.img on PC?
+----------------------------------------
+[2026-12-03 18:37] #50068 (Inam): Can anyone recommend any kernal for best battery backup
+----------------------------------------
+[2026-12-03 18:38] #50069 (⸙Comic Dan⸙) [replying to #50068]: reforge but not for cos it will fuck the gboard
+----------------------------------------
+[2026-12-03 18:38] #50070 (Inam) [replying to #50069]: Yeah i wanted for COS
+----------------------------------------
+[2026-12-03 18:38] #50071 (ColorOS Sweet Assistant Bot) [replying to #50070]: Stick to the stock kernel (or COS17-VantomKernel-sweet-ksu if you specifically want SukiSU-Nova root on v197+) — generic AOSP/MIUI kernels usually break touch, OTG, or Gboard layout on ColorOS.
+
+If you're trying to squeeze more SOT out of it, turning off RAM Expansion, Lift to Wake, AOD, and Blur in Sweet Extras (plus dropping to 60Hz) helps a lot without risking kernel bugs.
+----------------------------------------
+[2026-12-03 18:38] #50072 (⸙Comic Dan⸙): then the default one
+----------------------------------------
+[2026-12-03 18:56] #50073 (⸙Comic Dan⸙) [replying to #50071]: does cos work on sweetin
+----------------------------------------
+[2026-12-03 18:56] #50074 (ColorOS Sweet Assistant Bot) [replying to #50073]: Yep, sweet and sweetin use the exact same ROM zip. Just make sure you're on MIUI 14 firmware first (flash the standalone Global MIUI 14 firmware zip if coming from AOSP).
+----------------------------------------
+[2026-12-03 18:57] #50075 (⸙Comic Dan⸙) [replying to #49013]: are you sure used flash all .bat for sweetin then flashed rom then format data but it bootloops
+----------------------------------------
+[2026-12-03 18:57] #50076 (⸙Comic Dan⸙) [replying to #50075]: @ColorOSSweetBot
+----------------------------------------
+[2026-12-03 18:57] #50077 (Dhruvv) [replying to #50074]: Again bootloop 
+It's a rom problem
+----------------------------------------
+[2026-12-03 18:57] #50078 (ColorOS Sweet Assistant Bot) [replying to #50076]: Yeah, sweet and sweetin use the exact same zip. If it's bootlooping right after a clean flash, a few things usually trip it up:
+
+- Make sure that `flash_all.bat` was actually MIUI 14 (not 12.5/13) — the standalone Global MIUI 14 firmware (`fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip`) works on sweetin too, no need for a full MIUI fastboot ROM.
+- Double check you flashed the full v198 zip (not a delta) using the latest official OrangeFox (https://orangefox.download/device/sweet), and that Format Data -> `yes` finished cleanly without errors.
+
+Where is it looping (Mi logo or ColorOS animation), and is it on an original screen or a third-party replacement?
+----------------------------------------
+[2026-12-03 18:57] #50079 (ColorOS Sweet Assistant Bot) [replying to #50077]: Format Data actually went through cleanly in your screenshot, so /data encryption isn't the blocker anymore. v198 boots fine for others here, so something specific is still tripping your flash up:
+
+- Did you re-download a fresh v198 zip from https://ota.serverhive.in, or are you still flashing the copy that threw `CRC failed: my_stock.img` earlier?
+- What MIUI 14 region were you on before? If it wasn't Global, try flashing the standalone Global MIUI 14 firmware zip (`fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip`) before the ROM.
+- Does it reboot back to the Mi logo/recovery after a few seconds, or just hang on the ColorOS logo?
+
+If you're already on a fresh zip + Global MIUI 14 firmware and it still loops, boot back into OrangeFox right after a failed boot and grab whatever is in `/sys/fs/pstore` (zip/txt) and drop it here so Shravan can see where it's crashing.
+----------------------------------------
+[2026-12-03 19:00] #50080 (Dhruvv) [replying to #50079]: Yeah I did whole the process twice 
+From miui to coloros and then again to miui and then coloros 
+
+Still bootloop not solved
+----------------------------------------
+[2026-12-03 19:00] #50081 (ColorOS Sweet Assistant Bot) [replying to #50080]: Your OrangeFox screenshot actually looks clean—ROM install and Format Data both finished without errors. Since you already went back to MIUI and tried twice, let's pin down what's off:
+- Where exactly does it loop (Mi logo, after the ColorOS logo, or straight back into recovery)?
+- Which MIUI 14 region/version did you flash (Global vs Indian sweetin), and are you on the latest official OrangeFox (https://orangefox.download/device/sweet)?
+- Did you grab a fresh v198 zip from https://ota.serverhive.in, or reuse the earlier copy?
+
+If you flashed an Indian/regional MIUI fastboot ROM, try flashing the standalone Global MIUI 14 firmware (`fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip`) right before v198 + Format Data.
+----------------------------------------
+[2026-12-03 19:02] #50082 (Dhruvv) [replying to #50081]: Coloros logo
+----------------------------------------
+[2026-12-03 19:02] #50083 (ColorOS Sweet Assistant Bot) [replying to #50082]: Gotcha, looping at the ColorOS logo—just make sure you gave it 3-5 minutes on first boot in case it's still initializing. If it's definitely rebooting back to the Mi logo, two quick things to rule out:
+- Make sure you aren't reusing the zip that threw CRC failed earlier—grab a fresh v198 download from https://ota.serverhive.in.
+- If you came from a regional/older MIUI 14 build, try flashing the Global V14.0.2.0.TKFMIXM firmware zip right before the ROM.
+
+If it still loops on a fresh zip, drop a .txt or .log here (or DM it to @ColorOSSweetBot) so we can see where boot is failing—either run `adb logcat -d > logcat.txt` while it's at the ColorOS logo if ADB detects it, or boot back into OrangeFox and grab `/sys/fs/pstore` (`adb shell dmesg > dmesg.txt`).
+----------------------------------------
+[2026-12-03 19:47] #50085 (Rose): Hey there Saaraswata, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-03 19:54] #50088 (Rose) [replying to #50087]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-03 19:54] #50089 (Saaraswata): #flashing-guide
+----------------------------------------
+[2026-12-03 19:54] #50090 (Rose) [replying to #50089]: https://telegra.ph/Flashing-Guide-02-10
+----------------------------------------
+[2026-12-03 19:54] #50091 (Saaraswata): #recovery
+----------------------------------------
+[2026-12-03 19:55] #50093 (Saaraswata): #integrity-guide
+----------------------------------------
+[2026-12-03 19:55] #50094 (Rose) [replying to #50093]: **Integrity Guide**
+
+If you're using a custom ROM, make sure to disable ROM spoofing. 
+(settings > your rom settings > miscellaneous > spoofing)
+
+if your ROM doesn't have an option to disable inbuilt spoofing, then try this:
+open integrity box webui > Enable/Disable ROM's Inbuilt Spoofing > then enable these two options:
+• Disable Device Spoofing 
+• Disable PlayStore Spoofing 
+NOW REBOOT YOUR DEVICE
+
+(Magisk users needs to install this app & grant root permission to use WebUI interface)
+
+Remove all installed modules 
+Clear data of playstore 
+Reboot
+
+
+Flash the following modules-
+
+1- Integrity Box
+2- Tricky Store or Tee Simulator (any one)
+3- Zygisk Next or Rezygisk (any one)
+
+Reboot & check play integrity from playstore
+
+Note: Do not rely on the Play Integrity API Checker app. Its results are inconsistent and often misleading. You may already be passing Strong Integrity, yet it reports only Basic Integrity, leading to unnecessary debugging.
+
+Avoid wasting time chasing non-existent issues.
+Use the Play Store’s Developer Options as the single source of truth for accurate Play Integrity status.
+
+Do this to check-play-integrity:
+
+1. Open Google Play Store.
+2. Go to Play Store Settings -> About.
+3. Tap "Play Store version" repeatedly to enable Developer Options.
+4. Go back to Play Store Settings -> General -> Developer Options.
+5. Tap "Check Integrity." 
+
+Avoid sharing your ✅✅✅ strong integrity screenshot in groups for no reason
+
+Still facing issues? Watch the video first before reaching out: https://t.me/MonaDump/68
+----------------------------------------
+[2026-12-03 19:55] #50095 (Saaraswata): #magisk
+----------------------------------------
+[2026-12-03 19:57] #50097 (Saaraswata): #bakasu-manager
+----------------------------------------
+[2026-12-03 19:58] #50099 (Saaraswata): How to flash guide link not working
+----------------------------------------
+[2026-12-03 19:59] #50100 (ColorOS Sweet Assistant Bot) [replying to #50099]: Here's the quick clean-flash guide since the note link isn't loading:
+
+1. Grab the latest official OrangeFox for sweet (avoid TWRP 3.7 / unofficial builds): https://orangefox.download/device/sweet
+2. Download the full v198 ROM zip from https://ota.serverhive.in
+3. If you're coming from AOSP (not MIUI 14), flash the latest Global MIUI 14 firmware zip first (sweet and sweetin use the same files).
+4. In OrangeFox: Wipe -> Format Data -> type `yes`.
+5. Flash (or ADB sideload) the full ROM zip, then Format Data (`yes`) again and reboot to system.
+
+Step-by-step sideload post here too: https://t.me/OxygenOSSweet/46236
+
+Also saw your #integrity-guide / #magisk tags — Play Integrity works out of the box without root, and if you want root on v197+, skip Magisk and flash COS17-VantomKernel-sweet-ksu + SukiSU Nova Manager instead.
+----------------------------------------
+[2026-12-03 20:06] #50101 (Saaraswata): What if i dont flash miui14 first
+----------------------------------------
+[2026-12-03 20:07] #50102 (ColorOS Sweet Assistant Bot) [replying to #50101]: If you're already on stock MIUI 14, you can skip it. If you're coming from AOSP or an older MIUI (12.5/13) and skip flashing the MIUI 14 firmware zip, it usually ends up bootlooping or breaking things like cellular/Wi-Fi/sensors. You only need the small standalone Global MIUI 14 firmware zip (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip), not the full MIUI ROM.
+----------------------------------------
+[2026-12-03 20:08] #50103 (Saaraswata): whats the diff bw the firmware and the full rom, can i flash the firmware zip directly from the ofox recovery?
+----------------------------------------
+[2026-12-03 20:09] #50104 (ColorOS Sweet Assistant Bot) [replying to #50103]: The firmware zip (~100MB) only updates the low-level baseband/radio and hardware bits needed to boot and keep cellular, Wi-Fi, and sensors working properly. The full MIUI ROM includes the entire MIUI OS and apps too, which you don't need since ColorOS replaces all of that anyway.
+
+Yep, you can flash the standalone firmware zip directly in OrangeFox just like a regular zip, right before flashing the ColorOS zip and formatting data.
+----------------------------------------
+[2026-12-03 21:17] #50106 (Rose): Hey there La cabra, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-03 21:37] #50109 (Rose): Hey there Vasanth, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-03 21:51] #50110 (Saaraswata) [replying to #50104]: How to enable ksu in this room without breaking integrity
+----------------------------------------
+[2026-12-03 21:51] #50111 (ColorOS Sweet Assistant Bot) [replying to #50110]: v197+ builds ship non-rooted by default. To enable KSU:
+- Flash COS17-VantomKernel-sweet-ksu in OrangeFox (no wipe needed)
+- Install SukiSU Nova Manager (KernelSU Next isn't supported)
+
+For Play Integrity, attestation and PIF are already built into the ROM (manageable under Sweet Extras -> Attestation & Keybox and Play Integrity & Targets), so don't stack external Play Integrity Fix or Tricky Store modules on top—just keep Play Services/Store and banking apps ungranted in SukiSU Nova Manager so root stays hidden from them. If a strict banking app still flags root, check this HMA + IsolPolicy setup: https://t.me/OxygenOSSweet/44968
+----------------------------------------
+[2026-12-03 21:53] #50113 (Saaraswata) [replying to #50111]: Where do I get the kernel, any links?
+----------------------------------------
+[2026-12-03 21:53] #50114 (ColorOS Sweet Assistant Bot) [replying to #50113]: We don't share internal implementation details or repo specifics here, sorry! If you're running into a bug on the ROM, drop your build version and what's happening and I'll help you out.
+----------------------------------------
+[2026-12-03 21:53] #50115 (Rose) [replying to #50112]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-03 21:53] #50116 (Saaraswata) [replying to #50111]: Where do I get the vantom kernel cos17 ksu?
+----------------------------------------
+[2026-12-03 21:54] #50117 (ColorOS Sweet Assistant Bot) [replying to #50116]: We don't share internal implementation details or repo specifics here, sorry! If you're running into a bug on the ROM, drop your build version and what's happening and I'll help you out.
+----------------------------------------
+[2026-12-03 22:06] #50118 (Saaraswata): How do I enable pixel spoofing for unlimited backup in Google photos in sukisu
+----------------------------------------
+[2026-12-03 22:55] #50119 (Youssef) [replying to #50117]: There is a problem on the latest one i will leave my phone charging and it either stops charging after a while or slows down or i wake up to find my phone is turned off for some reason and it isn't out of charge
+----------------------------------------
+[2026-12-03 22:56] #50120 (ColorOS Sweet Assistant Bot) [replying to #50119]: Assuming you're on official v198 (and not the unannounced v199 test build):
+- For charging slowing down or stopping: make sure Smart Charging in Battery settings isn't throttling or pausing it overnight, though charging disconnects on some hardware variants are already a known issue Shravan's aware of (no immediate fix yet).
+- Waking up to the phone completely powered off with battery left isn't normal though. Are you on stock kernel or rooted with modules, and does it only shut off while plugged in overnight or off-charger too? Also check if it feels warm when you pick it up, and try a different cable/adapter once just to rule out a flaky charger.
+----------------------------------------
+[2026-12-03 22:57] #50121 (Youssef) [replying to #50120]: Stock kernel and no it's not warm
+----------------------------------------
+[2026-12-03 22:58] #50122 (ColorOS Sweet Assistant Bot) [replying to #50121]: Gotcha — if it's on stock kernel and staying cool, it's definitely not overheating. Just to narrow it down:
+- Confirming you're on official v198 (clean or dirty flash, and any root/modules?)
+- Does the random power-off only happen while plugged in overnight, or when sitting idle unplugged too?
+- Also check if Smart Charging is enabled in Battery settings, since that intentionally throttles charging speed.
+----------------------------------------
+[2026-12-03 23:00] #50123 (Youssef) [replying to #50122]: Clean 
+I don't really remember but i think plugged only
+Yes disabled
+----------------------------------------
+[2026-12-03 23:00] #50124 (ColorOS Sweet Assistant Bot) [replying to #50123]: Clean flash on stock kernel with Smart Charging off rules out the usual suspects. Next time it shuts down overnight, grab `adb shell dmesg > dmesg.txt` (or `/sys/fs/pstore` after booting back up) and drop the `.txt`/`.zip` here or DM `@ColorOSSweetBot` so we can see what triggered it. Also worth testing a different cable/adapter once in case a loose connection is behind the charging drops.
+----------------------------------------
+[2026-12-04 00:57] #50125 (Ash): Since the day of the release of v198
+----------------------------------------
+[2026-12-04 01:05] #50126 (Ronak) [replying to #50092]: Can I install this recovery by magisk?
+----------------------------------------
+[2026-12-04 01:06] #50127 (ColorOS Sweet Assistant Bot) [replying to #50126]: Nope, you can't install a custom recovery through Magisk. You either flash the OrangeFox zip directly from an existing custom recovery, or extract `recovery.img` from the zip and flash it via fastboot (`fastboot flash recovery recovery.img`, then immediately `fastboot reboot recovery` so stock recovery doesn't overwrite it). Do you have a PC handy, or already have a custom recovery installed?
+----------------------------------------
+[2026-12-04 01:08] #50128 (Ronak): Already have custom rom installed
+----------------------------------------
+[2026-12-04 01:09] #50129 (ColorOS Sweet Assistant Bot) [replying to #50128]: Nice, then you probably already have a custom recovery too. Download the latest official OrangeFox zip for sweet (https://orangefox.download/device/sweet), boot into your current recovery (Power + Vol Up), flash that zip directly, and then reboot to recovery to load into OrangeFox. If you're on an AOSP recovery that won't let you flash the zip, you'll need a PC to fastboot flash `recovery.img` instead.
+----------------------------------------
+[2026-12-04 02:00] #50130 (ABK-RESELL): Hello why wifi automatically turn on off in every 5 to 10 minutes
+----------------------------------------
+[2026-12-04 02:01] #50131 (ColorOS Sweet Assistant Bot) [replying to #50130]: Not a known issue on the latest build (v198) — which build version are you on, and did you clean or dirty flash (stock kernel or any root modules)? Also let me know if it drops on both 2.4GHz and 5GHz or mostly when the screen is off, and make sure MIUI 14 firmware was flashed if you came from AOSP.
+----------------------------------------
+[2026-12-04 02:01] #50133 (Rose) [replying to #50132]: User [Dhruvv](tg://user?id=1513852434) has no warnings!
+----------------------------------------
+[2026-12-04 02:04] #50134 (ABK-RESELL) [replying to #50131]: I'm on 198 from updating 181 ,,in both 2.4GHz and 5GHz ,when screen on wifi off on ,no matter screen on or off,I'm flashing this rom on my miui 14,no any modules install
+----------------------------------------
+[2026-12-04 02:04] #50135 (ColorOS Sweet Assistant Bot) [replying to #50134]: Gotcha, that rules out firmware and modules. Try these quick checks to narrow it down:
+- Forget the Wi-Fi network and reconnect, and try switching Privacy/MAC from Randomized to Device MAC in that network's settings (some routers drop randomized MACs periodically).
+- Turn off Wi-Fi Assistant / Auto-switch to mobile network in Wi-Fi settings if it's on, or do a Network settings reset.
+- Test on a different Wi-Fi or mobile hotspot for 10–15 minutes to see if it still toggles on/off there too.
+----------------------------------------
+[2026-12-04 02:06] #50136 (ABK-RESELL): In every wifi or hotspot same problem..also I'm used device mac and auto switch to mobile data is off
+----------------------------------------
+[2026-12-04 02:07] #50137 (ColorOS Sweet Assistant Bot) [replying to #50136]: Got it, that rules out router quirks too. If you haven't tried a Network settings reset yet (and turning off any VPN or Private DNS), give that a shot first. If it still toggles off and on every 5–10 mins after that, capture `adb logcat -d > logcat.txt` (or use LogFox/MatLog) right after a drop and drop the `.txt` here or DM @ColorOSSweetBot so we can see what's killing Wi-Fi.
+----------------------------------------
+[2026-12-04 02:16] #50138 (Jax) [replying to #50059]: Working well in other phone give 33W in redmi note 12
+----------------------------------------
+[2026-12-04 02:17] #50139 (Jax) [replying to #50066]: Flash recovery again and then format data and flash rom then again format data
+
+Now enjoy
+----------------------------------------
+[2026-12-04 02:19] #50140 (ABK-RESELL) [replying to #50137]: No wifi toggle on off..just connected wifi network disconnect and I need to connect manually again
+----------------------------------------
+[2026-12-04 02:19] #50141 (ColorOS Sweet Assistant Bot) [replying to #50140]: Ah gotcha, so the Wi-Fi toggle itself stays on and it just drops the connection. Did you already try resetting network settings and turning off any VPN or Private DNS? Also check your saved network's settings to make sure Auto-connect is enabled, and let me know if this started right after updating to v198 or was happening on v181 too.
+----------------------------------------
+[2026-12-04 02:21] #50142 (ABK-RESELL) [replying to #50141]: I'm not using any vpn or private dns .. alredy off everything and resetting many times ,and auto connect is on ,I'm not used wifi in 181
+----------------------------------------
+[2026-12-04 02:21] #50143 (ColorOS Sweet Assistant Bot) [replying to #50142]: Yeah, that rules out all the usual network settings then. Are you on the stock kernel? If you're fully stock and even resetting network settings didn't fix it across different hotspots, there aren't really any other toggles left — the only thing left to rule out on your end would be a clean flash with Format Data, since nobody else is hitting this on v198.
+----------------------------------------
+[2026-12-04 02:22] #50144 (ABK-RESELL) [replying to #50143]: Many people reported yesterday check it
+----------------------------------------
+[2026-12-04 02:22] #50145 (ColorOS Sweet Assistant Bot) [replying to #50144]: I checked the tracked issues and recent reports here and don't see any Wi-Fi drop reports from yesterday on file—most of what came in was charging disconnects and fingerprint issues, so it isn't a confirmed v198 bug on our radar yet. If you spot one of yesterday's messages about it, reply to it or tag me so I can take a look, and let me know if you're on the stock kernel.
+----------------------------------------
+[2026-12-04 02:23] #50146 (ABK-RESELL) [replying to #45811]: @ColorOSSweetBot see
+----------------------------------------
+[2026-12-04 02:23] #50147 (ColorOS Sweet Assistant Bot) [replying to #50146]: That message is from Nov 27 on old v177 (failing to connect initially, which v180 fixed) — not a v198 drop report from yesterday. Are you on the stock kernel? If you're completely stock and network resets already didn't fix it across different hotspots, a clean flash with Format Data is the main thing left to rule out since no one else is seeing Wi-Fi drops on v198.
+----------------------------------------
+[2026-12-04 02:25] #50148 (Dhruvv) [replying to #50139]: I did it thrice yesterday
+----------------------------------------
+[2026-12-04 02:26] #50149 (Dhruvv) [replying to #50147]: Buddy, this problem was with HyperOS 4 ROM too. I did the process twice with this ColorOS ROM and once with HyperOS 4 ROM.
+
+What I did was:
+1. Firstly, I connect my phone with cable and enter fastboot mode.
+2. And then flash the recovery.
+3. And then OrangeFox recovery is entered.
+4. And then I use ADB sideload and then drag and drop the files.
+5. Before that I format the data and after that I format the data too.
+
+And they works for me, right? After that when I rebooted the system go into the bootloop again and again. I don't think I missed any step. Still my device go bootloop in both of the ROMs. What should I do now? I'm very frustrated.
+----------------------------------------
+[2026-12-04 02:27] #50150 (ColorOS Sweet Assistant Bot) [replying to #50149]: If both ColorOS and HyperOS 4 are bootlooping with the exact same steps, it's almost certainly a recovery, firmware, or partition state issue on the phone rather than the ROM itself. A few things to check:
+
+- Make sure you flashed the latest official OrangeFox for sweet (https://orangefox.download/device/sweet) and are using the latest Google Platform-Tools for adb sideload — older/unofficial recoveries or Minimal ADB can silently mess up flashing or Format Data.
+- Flash the standalone Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip) right before the ROM zip, and if Format Data threw any error (like 255), hit Reboot -> Recovery first and format data again.
+- If two different ROMs still loop, the cleanest fix is flashing the full stock Global MIUI 14 (V14.0.2.0.TKFMIXM) fastboot ROM with Mi Flash to reset all partitions back to clean stock, then starting fresh with OrangeFox and v198.
+
+Which OrangeFox build are you using, and does it loop right at the Mi/Redmi logo or make it to the ColorOS logo?
+----------------------------------------
+[2026-12-04 02:28] #50151 (Dhruvv) [replying to #50150]: I was on Indian ROM and latest OrangeFox and my friend sends me all latest platform tool files which I put in my laptop. Moreover, send me latest platform tool file too. I'll prefer this.
+----------------------------------------
+[2026-12-04 02:28] #50152 (ColorOS Sweet Assistant Bot) [replying to #50151]: Here's the official Google Platform-Tools download: https://developer.android.com/tools/releases/platform-tools
+
+Since both ColorOS and HyperOS 4 bootlooped with those exact steps, two quick things to rule out:
+- Which Indian MIUI version were you on before? If it wasn't MIUI 14 (or just to rule out a firmware mismatch on sweetin), flash the standalone Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip) right before the ROM zip.
+- If you have an SD card or USB OTG, try flashing the ROM zip directly in OrangeFox instead of adb sideload, and make sure Format Data ('yes') finishes cleanly without ERROR: 255 (if it errors, Reboot -> Recovery and format again).
+----------------------------------------
+[2026-12-04 02:29] #50153 (Dhruvv) [replying to #50152]: I was on latest miui 14 indian variant latest version
+----------------------------------------
+[2026-12-04 02:29] #50154 (ColorOS Sweet Assistant Bot) [replying to #50153]: Gotcha, Indian MIUI 14 should normally be fine, though flashing the standalone Global MIUI 14 firmware (V14.0.2.0.TKFMIXM) right before the ROM is still worth doing just to rule out a sweetin firmware quirk.
+
+Since both ColorOS and HyperOS 4 bootlooped for you, try again with the official Platform-Tools link above (or flash the zip from OTG/SD/internal storage instead of sideload) and double-check:
+- Format Data ('yes') after flashing finishes with no red errors (if ERROR: 255 shows up, tap Reboot -> Recovery and format data again).
+- Flash only the ROM zip (no kernel, root, or DFE) and give first boot 5–10 minutes.
+
+If it still loops after that, let me know whether it hangs on the Mi logo, loops at the ColorOS animation, or kicks back to OrangeFox.
+----------------------------------------
+[2026-12-04 02:30] #50155 (Dhruvv) [replying to #50154]: I don't have a pendrive & an sd card
+----------------------------------------
+[2026-12-04 02:30] #50156 (ColorOS Sweet Assistant Bot) [replying to #50155]: No pendrive or SD card needed — you can either stick with adb sideload using the official Platform-Tools link above, or push/copy the zip straight to internal storage from your PC inside OrangeFox:
+
+1. In OrangeFox, do Wipe -> Format Data (type 'yes'), then Reboot -> Recovery so internal storage mounts cleanly.
+2. With the phone plugged into your PC in OrangeFox, either copy the ROM zip (and Global MIUI 14 firmware zip) to Internal Storage via MTP, or run `adb push filename.zip /sdcard/`.
+3. Flash the firmware zip first, then the ROM zip, Format Data ('yes') one more time, and Reboot System.
+
+Also double-check the ROM zip isn't corrupted (check the file size matches the download page), and tell us if you see any red errors in OrangeFox while it's flashing.
+----------------------------------------
+[2026-12-04 02:40] #50157 (Dhruvv) [replying to #50156]: Is it worth to install global rom first?? 
+
+Coz if indian rom doesn't messed up 
+
+It'll be internet & time loss only
+----------------------------------------
+[2026-12-04 02:40] #50158 (ColorOS Sweet Assistant Bot) [replying to #50157]: No, definitely don't download the full Global MIUI ROM—that's a waste of data and time. Just grab the small standalone Global MIUI 14 firmware zip (fw_sweet_sweetin_V14.0.2.0.TKFMIXM, around 100MB) if you want to rule out a firmware quirk on sweetin, then try copying the zips to internal storage in OrangeFox instead of sideloading and Format Data ('yes') right after flashing.
+----------------------------------------
+[2026-12-04 02:40] #50159 (Dhruvv) [replying to #50158]: Plz send me the link and process
+----------------------------------------
+[2026-12-04 02:40] #50160 (ColorOS Sweet Assistant Bot) [replying to #50159]: I don't have a direct mirror link on hand for the firmware, just search `fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip` on Xiaomi Firmware Updater (grab the ~100MB Global firmware zip, not the full ROM). Make sure your ColorOS zip is from https://ota.serverhive.in and don't extract either zip.
+
+Process using internal storage in OrangeFox:
+1. Boot into OrangeFox -> Wipe -> Format Data -> type `yes` (if you hit ERROR: 255, tap Reboot -> Recovery and format again).
+2. Tap Reboot -> Recovery so internal storage mounts cleanly.
+3. Plug into your PC and copy both zips to your phone's internal storage (or run `adb push <filename>.zip /sdcard/` via Platform-Tools).
+4. In OrangeFox, flash `fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip` first, then flash the ColorOS zip right after.
+5. Do Wipe -> Format Data -> type `yes` once more, then Reboot -> System (give the first boot 5-10 minutes).
+----------------------------------------
+[2026-12-04 02:43] #50161 (Dhruvv) [replying to #50160]: I missed this step every time. You told me to go back at that time.
+----------------------------------------
+[2026-12-04 02:43] #50162 (ColorOS Sweet Assistant Bot) [replying to #50161]: Which step do you mean specifically — the Reboot -> Recovery after formatting data, or flashing the Global MIUI 14 firmware first? Either way, run through that exact order once (Format Data -> Reboot Recovery -> flash firmware + ROM -> Format Data -> Reboot System) and let me know if it boots this time or where it gets stuck.
+----------------------------------------
+[2026-12-04 02:44] #50163 (Dhruvv) [replying to #50162]: Every single time 
+
+Before and after flashing coloros & hos 4 rom
+----------------------------------------
+[2026-12-04 02:44] #50164 (ColorOS Sweet Assistant Bot) [replying to #50163]: Gotcha — skipping that Reboot -> Recovery step right after Format Data can leave partitions unmounted or messed up across flashes, which would explain both ROMs failing. Give the full sequence a clean run now (Format Data -> Reboot Recovery -> flash Global MIUI 14 firmware + ColorOS zip -> Format Data -> Reboot System) and let me know if it boots.
+----------------------------------------
+[2026-12-04 02:45] #50165 (Dhruvv) [replying to #50164]: Yes I'll do this 
+Previously you told me to go back instead of reboot 🤧
+----------------------------------------
+[2026-12-04 02:45] #50166 (ColorOS Sweet Assistant Bot) [replying to #50165]: My bad on that earlier! Fingers crossed this clean run boots right up for you — let us know how it goes.
+----------------------------------------
+[2026-12-04 02:52] #50167 (Dhruvv) [replying to #50166]: Let's see 🙈
+----------------------------------------
+[2026-12-04 02:53] #50168 (ColorOS Sweet Assistant Bot) [replying to #50167]: Standing by—hope it boots right up this time 👍
+----------------------------------------
+[2026-12-04 03:24] #50169 (Dhruvv) [replying to #50168]: I again did all the process perfectly and then format the data & boot the system and then enter recovery again 
+
+What to do next
+----------------------------------------
+[2026-12-04 03:24] #50170 (ColorOS Sweet Assistant Bot) [replying to #50169]: Did it show the ColorOS logo at all before kicking back to OrangeFox, or jump straight to recovery after the Mi logo? Also check two quick things:
+- Which exact OrangeFox version/filename are you on (grabbed from https://orangefox.download/device/sweet?), and did any red errors show up when flashing the zip or running Format Data?
+- Since both HyperOS 4 and ColorOS are failing the exact same way on your phone, a partition or vbmeta state may be messed up. If everything flashed with zero errors and it still loops straight to recovery, the cleanest reset is flashing the official MIUI 14 fastboot ROM via Mi Flash Tool (make sure to select "clean all", NOT "clean all and lock"), then reflashing OrangeFox and ColorOS fresh.
+----------------------------------------
+[2026-12-04 03:26] #50171 (Dhruvv): send me the latest v198 again
+----------------------------------------
+[2026-12-04 03:27] #50172 (ColorOS Sweet Assistant Bot) [replying to #50171]: You can grab the official v198 full zip from https://ota.serverhive.in (v198 release post: https://t.me/OxygenOSSweet/47950).
+----------------------------------------
+[2026-12-04 03:41] #50173 (Dhruvv) [replying to #50152]: miui 14 link wont work
+----------------------------------------
+[2026-12-04 03:41] #50174 (ColorOS Sweet Assistant Bot) [replying to #50173]: There wasn't a direct firmware link in that message—if Xiaomi Firmware Updater isn't opening or the mirror is failing on your end, try grabbing `fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip` from the @XiaomiFirmwareUpdater Telegram channel (or try opening the site with a VPN/different DNS). Also, did your last flash reach the ColorOS logo at all before kicking back to OrangeFox, or did it jump straight to recovery after the Mi logo?
+----------------------------------------
+[2026-12-04 03:52] #50175 (Dhruvv) [replying to #50174]: Should I install fastboot kr recovery one?
+----------------------------------------
+[2026-12-04 03:52] #50176 (ColorOS Sweet Assistant Bot) [replying to #50175]: Recovery/firmware-only zip (`fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip`, around 100MB) — flash that right in OrangeFox right before the ColorOS zip, no need to download a full multi-GB Fastboot or Recovery MIUI ROM.
+
+If it still kicks back to OrangeFox after flashing that firmware + v198, let me know if you see the ColorOS logo at all or if it jumps straight back to recovery after the Mi logo.
+----------------------------------------
+[2026-12-04 03:53] #50177 (Dhruvv) [replying to #50176]: Both of them are of 4 gb
+----------------------------------------
+[2026-12-04 03:53] #50178 (ColorOS Sweet Assistant Bot) [replying to #50177]: Those 4 GB ones are the full MIUI ROMs — you're on the MIUI ROM tab instead of the Firmware tab. On Xiaomi Firmware Updater, switch to the Firmware section (or search `V14.0.2.0.TKFMIXM` in @XiaomiFirmwareUpdater on Telegram) and grab the file starting with `fw_sweet_sweetin_` — it should be around 90–100 MB.
+
+Flash that small firmware zip right before v198, then Format Data ('yes') and reboot. If it still kicks back to OrangeFox, let me know if you see the ColorOS logo at all or if it jumps straight to recovery after the Mi logo.
+----------------------------------------
+[2026-12-04 04:49] #50179 (𝐀𝐤𝐡𝐚𝐧𝐝𝐚𝐧𝐚𝐧𝐝 𝐓𝐫𝐢𝐩𝐚𝐭𝐡𝐢): How to change the ascent colour of browser or Google photos or Gboard bcz changing the main ascent colour won't change it
+----------------------------------------
+[2026-12-04 04:50] #50180 (ColorOS Sweet Assistant Bot) [replying to #50179]: Google apps (Photos, Chrome, Gboard) pull their Material You tint from your wallpaper's Monet palette rather than ColorOS's manual accent color picker—the manual accent mostly themes system UI. Try changing your wallpaper to match the tone you want (or selecting the wallpaper-based color option in your theme/color settings) and reopening the apps. For Gboard specifically, you can also pick a custom color directly in Gboard Settings -> Theme instead of using Dynamic Color.
+----------------------------------------
+[2026-12-04 05:03] #50181 (Rajesh): V200 kab aaega
+----------------------------------------
+[2026-12-04 05:12] #50182 (Dhruvv) [replying to #50180]: Finally...
+----------------------------------------
+[2026-12-04 05:13] #50183 (ColorOS Sweet Assistant Bot) [replying to #50182]: Nice, glad it finally booted up! Give it 15–30 minutes to settle if it feels a bit warm or laggy at first while background optimization finishes, and enjoy the ROM.
+----------------------------------------
+[2026-12-04 05:29] #50184 (Saaraswata): ngl the rom is butter
+----------------------------------------
+[2026-12-04 05:34] #50185 (Satyr) [replying to #50181]: be patient
+----------------------------------------
+[2026-12-04 06:11] #50186 (Dhruvv): I was talking about this wallpaper which is missing in our rom 😢
+----------------------------------------
+[2026-12-04 06:39] #50188 (Rose): Hey there Shishir, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-04 06:48] #50190 (Dhruvv) [replying to #50189]: Moreover volume haptics also doesn't work
+----------------------------------------
+[2026-12-04 06:48] #50191 (Jax) [replying to #50190]: Ohh i just checked and it didn't work
+----------------------------------------
+[2026-12-04 06:49] #50192 (ColorOS Sweet Assistant Bot) [replying to #50191]: Does haptic feedback still work elsewhere on v198 (like back gestures or keyboard) with system haptics enabled in Sound & vibration? Also, are you noticing it when dragging the on-screen volume slider or pressing the physical volume buttons?
+----------------------------------------
+[2026-12-04 06:49] #50193 (Dhruvv) [replying to #50191]: Moreover, official ColorOS has 3 rows of small toggles in the control center, whereas this one has 4.
+
+The control center feels small.
+
+How to set it to 3?
+----------------------------------------
+[2026-12-04 06:50] #50194 (Dhruvv) [replying to #50192]: It won't work on the volume slider anyhow
+----------------------------------------
+[2026-12-04 06:50] #50195 (ColorOS Sweet Assistant Bot) [replying to #50194]: Gotcha, looks like volume slider haptics just aren't triggering on v198 since Jax saw the same thing too. Do other haptics (like back gestures, keyboard, or the brightness slider) still feel normal with System haptics enabled in Sound & vibration?
+----------------------------------------
+[2026-12-04 06:51] #50196 (ColorOS Sweet Assistant Bot) [replying to #50193]: There isn't a built-in option to switch the Control Center from 4 rows down to 3—bumping up Display size in Settings will make things bigger, though it scales the whole UI. If the Control Center itself looks unusually narrow or cramped on v198, that's a known layout issue that's already fixed for the next update.
+----------------------------------------
+[2026-12-04 06:51] #50197 (Dhruvv) [replying to #50195]: Yeah others are normal 
+But toggling down notification center have haptics but control center won't?
+----------------------------------------
+[2026-12-04 06:51] #50198 (Jax) [replying to #50195]: Just not working in volume slider and expect this work everywhere
+----------------------------------------
+[2026-12-04 06:52] #50199 (ColorOS Sweet Assistant Bot) [replying to #50197]: Yeah, if back gestures and the notification shade still vibrate normally, your motor and haptics settings are fine — it's just that the Control Center pull-down and volume slider don't trigger haptics on v198 (which Jax confirmed on his end too). Not much you can toggle on your side for those specific triggers, it's just how they're behaving on this build right now.
+----------------------------------------
+[2026-12-04 06:52] #50200 (ColorOS Sweet Assistant Bot) [replying to #50198]: Yeah, that lines up with what Dhruvv saw too — if everything else vibrates fine, your haptics setup is good and it's just the volume slider (and Control Center pull-down) not triggering on v198.
+----------------------------------------
+[2026-12-04 06:52] #50201 (Dhruvv) [replying to #50199]: Moreover, official ColorOS has 3 rows of small toggles in the control center, whereas this one has 4.
+
+The control center feels small.
+
+How to set it to 3?
+----------------------------------------
+[2026-12-04 06:52] #50202 (ColorOS Sweet Assistant Bot) [replying to #50201]: There's no built-in toggle to change the Control Center from 4 rows down to 3. That said, if the whole panel feels unusually narrow or cramped on v198, that's a known layout issue already fixed for the next update — otherwise increasing Display size in Settings will make everything bigger (though it scales the rest of the UI too).
+----------------------------------------
+[2026-12-04 06:53] #50203 (Dhruvv) [replying to #50202]: I want 3 rows of toggle there like my realme's control centet
+----------------------------------------
+[2026-12-04 06:53] #50204 (Jax) [replying to #50202]: How much time rom fully settled?
+----------------------------------------
+[2026-12-04 06:53] #50205 (ColorOS Sweet Assistant Bot) [replying to #50203]: Yeah, I get what you mean, unfortunately there's no setting in ColorOS here to change the grid from 4 rows to 3 like Realme UI — that layout is fixed. Once the next update drops with the Control Center spacing fix, at least the panel won't look as squished and tiny as it does on v198.
+----------------------------------------
+[2026-12-04 06:53] #50206 (ColorOS Sweet Assistant Bot) [replying to #50204]: Initial lag and warmth usually clear up in about 15–30 minutes once background app optimization finishes. For battery life and overall smoothness to fully settle, give it a few hours up to the first full day of normal use—and try to avoid rebooting frequently during that time.
+----------------------------------------
+[2026-12-04 06:54] #50207 (Jax) [replying to #50206]: First day no heavy task just normal use ??
+----------------------------------------
+[2026-12-04 06:54] #50208 (ColorOS Sweet Assistant Bot) [replying to #50207]: No need to baby it — just use it like you normally do. Heavy apps or gaming might feel a bit warmer during the first couple of hours while everything settles in the background, and a normal charge cycle over the first day is all it takes.
+----------------------------------------
+[2026-12-04 07:15] #50210 (Rose): Hey there User2338, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-04 07:31] #50211 (Inam) [replying to #49836]: If i flash this kernal, the integrity test will remain passed or it will be failed
+----------------------------------------
+[2026-12-04 07:31] #50212 (ColorOS Sweet Assistant Bot) [replying to #50211]: Play Integrity is built into the ROM, so flashing the SukiSU-Nova kernel won't break it on its own—just keep root hidden/unmounted from Google Play Services and Play Store in SukiSU Nova Manager, and don't stack external Play Integrity or Tricky Store modules on top of the built-in spoofing in Sweet Extras. Keep in mind strict banking apps can still detect root setups and may need extra hiding (like HMA + IsolPolicy: https://t.me/OxygenOSSweet/44968), so if you don't actually need root, staying on the stock non-root kernel is the most hassle-free option.
+----------------------------------------
+[2026-12-04 07:37] #50213 (KamuJahat21) [replying to #50186]: Isn't that already the default this rom wallpaper?
+----------------------------------------
+[2026-12-04 07:57] #50214 (Dhruvv) [replying to #50213]: It's a static wallpaper which is present in our rom 
+
+It should be a live wallpaper 🥹
+----------------------------------------
+[2026-12-04 08:04] #50215 (Dr.Pro): Hey, which xiaomi firmware should be flash
+----------------------------------------
+[2026-12-04 08:05] #50216 (ColorOS Sweet Assistant Bot) [replying to #50215]: Grab the standalone Global MIUI 14 firmware zip: fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip (around 100 MB, not the full ~4 GB MIUI ROM) — you can get it from Xiaomi Firmware Updater or @XiaomiFirmwareUpdater on Telegram.
+
+If you're already coming from MIUI 14 you normally don't need to flash it separately, though it's worth flashing right before the ROM zip if you're coming from AOSP or on sweetin and running into a bootloop.
+----------------------------------------
+[2026-12-04 08:41] #50218 (Rose): Hey there Shishir, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-04 08:46] #50219 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #50216]: List issues found in 198 .
+----------------------------------------
+[2026-12-04 08:46] #50220 (ColorOS Sweet Assistant Bot) [replying to #50219]: Here's where v198 stands right now, separating confirmed issues from one-off reports:
+
+Confirmed / tracked on v198:
+- Cramped Control Center / Quick Settings side padding causing tile text to wrap (already fixed for the next update).
+- Charging connect/disconnect loop on certain hardware variants (known issue, still being worked on).
+- Clean-flashing v198 directly can bootloop on some setups (especially sweetin or coming from AOSP) unless you flash the standalone Global MIUI 14 firmware first.
+
+Minor / noticed by a couple of users:
+- Haptics don't trigger on the volume slider or Control Center pull-down (back gestures and keyboard haptics still work fine).
+
+Isolated / unverified reports (single users, not confirmed widespread):
+- One clipboard-preview SystemUI crash report, one report of periodic Wi-Fi drops, one overnight power-off while charging, and strict banking detection on rooted setups.
+
+Overall v198 is running smooth for most people — are you planning to flash it or hitting a specific issue?
+----------------------------------------
+[2026-12-04 08:47] #50221 (Youssef) [replying to #50216]: My problem was because when screen is off phone doesn't charge anyfix for that
+----------------------------------------
+[2026-12-04 08:47] #50222 (ColorOS Sweet Assistant Bot) [replying to #50221]: If you're still on v191, try updating to v198 first from https://ota.serverhive.in (and make sure you're on the stock kernel or SukiSU-Nova, not a generic custom kernel). If you're already on v198 and it cuts off as soon as the screen sleeps even with a known-good cable and brick, that's likely the known charging bug on certain hardware variants that Shravan is still working on — no user-side toggle fixes it yet.
+----------------------------------------
+[2026-12-04 08:47] #50223 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #50220]: And that speaker thing ?
+----------------------------------------
+[2026-12-04 08:48] #50224 (Youssef) [replying to #50222]: Im on 198
+----------------------------------------
+[2026-12-04 08:48] #50225 (ColorOS Sweet Assistant Bot) [replying to #50223]: If you mean earpiece/speaker audio consistency (like volume balance or output behavior), that's already improved for the next update. On v198 specifically there haven't been widespread confirmed speaker bugs lately—which speaker issue were you thinking of, or are you running into one yourself right now?
+----------------------------------------
+[2026-12-04 08:48] #50226 (ColorOS Sweet Assistant Bot) [replying to #50224]: Gotcha — if you're already on v198 (and on the stock kernel or SukiSU-Nova with a good cable/brick), there's unfortunately no user-side fix for the screen-off charging cutoff right now. It's a known bug on certain hardware variants that Shravan is still working on for a future update, so we'll have to hang tight for that one.
+----------------------------------------
+[2026-12-04 08:49] #50228 (Youssef) [replying to #50226]: No modules to fix it
+----------------------------------------
+[2026-12-04 08:49] #50229 (ColorOS Sweet Assistant Bot) [replying to #50228]: Nope, no module can fix that one—and random charging modules usually cause more trouble than they help. If it charges fine while the screen is on, you can enable 'Stay awake' in Developer Options at lowest brightness as a temporary workaround to get a charge in, otherwise we just have to wait on Shravan's fix in a future update.
 ----------------------------------------
