@@ -16581,3 +16581,125 @@ Just a heads-up though: since the built-in keybox is showing Expired in your ear
 ----------------------------------------
 [2026-12-04 19:56] #50277 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): someone bring iOS CC style on COS, awesome 😗
 ----------------------------------------
+[2026-12-04 20:22] #50279 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50278]: Why not share the plugin?
+----------------------------------------
+[2026-12-04 20:43] #50280 (Baraa#404) [replying to #50278]: Cool share it
+----------------------------------------
+[2026-12-04 21:07] #50281 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #50279]: https://github.com/immorgue/immo.yamada
+----------------------------------------
+[2026-12-04 21:07] #50282 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #50280]: https://github.com/immorgue/immo.yamada
+----------------------------------------
+[2026-12-04 21:07] #50284 (Rose): Hey there Shohag, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-04 21:24] #50285 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50278]: I have tried it, and it is nothing like that
+----------------------------------------
+[2026-12-04 21:32] #50286 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #50285]: click edit
+----------------------------------------
+[2026-12-04 21:32] #50287 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): restart system ui?
+----------------------------------------
+[2026-12-04 22:39] #50290 (Rose): Hey there Sober, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-04 22:42] #50291 (Sinope [N9500/sweet]) [replying to #50276]: whats New next update
+----------------------------------------
+[2026-12-04 22:42] #50292 (ColorOS Sweet Assistant Bot) [replying to #50291]: Here's what's lined up for the next update so far:
+- Camera fixes for camera modes, watermarks, and portrait mode
+- Dynamic front camera ring indicator and punch-hole cutout protection
+- Improved earpiece/speaker audio consistency and fixed Control Center padding
+- Reduced startup heat, snappier messaging/calling apps, and a fix for system freezes tied to battery temperature checks
+
+Shravan mentioned he's holding the release for the next upstream update (hopefully 17.0.1), and a couple of hardware-specific charging issues are still being worked on.
+----------------------------------------
+[2026-12-04 22:42] #50293 (Sober) [replying to #50292]: the updates going to be automatic updates?
+----------------------------------------
+[2026-12-04 22:42] #50294 (ColorOS Sweet Assistant Bot) [replying to #50293]: You'll get an update notification in the built-in Software Update app (on v197+) and can trigger the OTA install right from there, or grab the zip from https://ota.serverhive.in for Local Install / OrangeFox without wiping data — it won't silently force-install on its own. Just disable root/LSPosed first if you're rooted, and reflash your screen kernel right after if you're on a third-party replacement display.
+----------------------------------------
+[2026-12-04 22:42] #50295 (Sinope [N9500/sweet]) [replying to #50292]: no performance improvements or smth?
+----------------------------------------
+[2026-12-04 22:43] #50296 (ColorOS Sweet Assistant Bot) [replying to #50295]: For the next update, it's mainly reduced startup heat, snappier messaging/calling apps, and fixing system freezes tied to battery temp checks—Shravan also mentioned hoping to release it with the next upstream 17.0.1 update. If you're still on v182, updating to v198 already brings the 120Hz smoothness, responsiveness, and RAM management upgrades from v197 and v198. Keeping RAM Expansion off and Blur disabled in Sweet Extras helps keep things snappy too.
+----------------------------------------
+[2026-12-04 22:43] #50297 (Sober) [replying to #50294]: whats the recommended kernel for it
+----------------------------------------
+[2026-12-04 22:43] #50298 (ColorOS Sweet Assistant Bot) [replying to #50297]: For normal daily use, stick with the built-in stock kernel—and if you want root on v197+, use COS17-VantomKernel-sweet-ksu with SukiSU Nova Manager.
+
+Avoid generic AOSP/MIUI custom kernels (like AGNi, Neon, or Reforge) since they can break touch, USB OTG, or trigger Gboard's tablet layout. If you're asking because of a third-party replacement screen, let me know if your touch already works on stock or which screen/panel you have so you don't flash the wrong zip.
+----------------------------------------
+[2026-12-05 00:20] #50299 (Sober): can anyone send the firmware?
+----------------------------------------
+[2026-12-05 00:21] #50300 (ColorOS Sweet Assistant Bot) [replying to #50299]: You want the standalone ~100 MB Global MIUI 14 firmware: fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip (not the full MIUI zip). I can't send files directly here, so wait for someone in chat to drop it or grab that exact file from Xiaomi Firmware Updater—and note you only need it if you're coming from AOSP/older MIUI or running into a sweetin bootloop.
+----------------------------------------
+[2026-12-05 00:25] #50302 (ColorOS Sweet Assistant Bot): That's the right standalone Global MIUI 14 firmware format (not a full ROM), so it should be fine on sweet—though I haven't tested V14.0.9.0 myself and the pinned recommendation here is V14.0.2.0.TKFMIXM (especially if you're on sweetin). Are you coming from AOSP or older MIUI? If you're already on MIUI 14, you can skip flashing firmware.
+----------------------------------------
+[2026-12-05 00:34] #50303 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): @Shra1V32, I'm encountering an issue where the device gets stuck in a boot loop upon reboot. The only way I can get it back on is through a force power button.
+----------------------------------------
+[2026-12-05 00:34] #50304 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50288]: Yup it was working but UI was not like this
+----------------------------------------
+[2026-12-05 00:36] #50305 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50303]: @ColorOSSweetBot 
+Please report it to the admin
+----------------------------------------
+[2026-12-05 00:36] #50306 (ColorOS Sweet Assistant Bot) [replying to #50303]: Which build are you on, and did this start after trying that Control Center plugin or any root modules/custom kernel? Also, where does it hang during a normal reboot (Mi logo or ColorOS boot animation)?
+----------------------------------------
+[2026-12-05 00:36] #50307 (ColorOS Sweet Assistant Bot) [replying to #50305]: Can't file a report to Shravan without logs and your setup details first. Reply with the info I asked above (your build version, where it hangs, and whether that Control Center plugin or any modules/custom kernel are active)—if it still happens on clean stock v198, grab a dmesg/pstore log (.txt/.log/.zip) here or via DM to @ColorOSSweetBot and I'll pass it along.
+----------------------------------------
+[2026-12-05 00:36] #50308 (Sober): how can i root my color os
+----------------------------------------
+[2026-12-05 00:36] #50309 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50307]: Build 198
+----------------------------------------
+[2026-12-05 00:36] #50310 (ColorOS Sweet Assistant Bot) [replying to #50309]: Got it, v198. Did this start right after trying that Control Center plugin, or do you have any root modules or a custom kernel installed? Also let me know where it actually hangs on reboot (Mi logo or ColorOS animation) — if it started after that plugin/module, try uninstalling or disabling it first to see if normal reboots work again.
+----------------------------------------
+[2026-12-05 00:37] #50311 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50308]: Magisk
+----------------------------------------
+[2026-12-05 00:37] #50312 (ColorOS Sweet Assistant Bot) [replying to #50308]: On v197+, flash COS17-VantomKernel-sweet-ksu in OrangeFox (no wipe needed) and install the SukiSU Nova Manager app (KernelSU Next isn't supported). Afterwards, unmount/hide root from Google Play Services and Play Store inside SukiSU Nova so built-in Play Integrity isn't tripped.
+----------------------------------------
+[2026-12-05 00:38] #50313 (Sober) [replying to #50311]: magisk is the best option right?
+----------------------------------------
+[2026-12-05 00:38] #50314 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #49059]: Either you can flash it
+----------------------------------------
+[2026-12-05 00:38] #50315 (Sober) [replying to #50314]: is it stable enough?
+----------------------------------------
+[2026-12-05 00:38] #50316 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50315]: Same as default
+----------------------------------------
+[2026-12-05 00:38] #50317 (Sober) [replying to #50316]: so its not gonna harm
+----------------------------------------
+[2026-12-05 00:39] #50320 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50317]: Root always harm the rom
+----------------------------------------
+[2026-12-05 00:39] #50321 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): But I would recommend you to use magisk as our dev is the magisk user
+----------------------------------------
+[2026-12-05 00:40] #50322 (Sober): hmmm bet ill use magisk
+----------------------------------------
+[2026-12-05 00:40] #50323 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50322]: All the best
+----------------------------------------
+[2026-12-05 00:40] #50324 (Sober): appreciate it
+----------------------------------------
+[2026-12-05 00:56] #50326 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50269]: Wtf? Nothing is laggy bruh
+----------------------------------------
+[2026-12-05 00:57] #50327 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50326]: Liquid ass??? Activated?
+----------------------------------------
+[2026-12-05 01:41] #50328 (Amal): Here is v199
+----------------------------------------
+[2026-12-05 01:41] #50329 (Amal): Am waiting for it
+----------------------------------------
+[2026-12-05 01:49] #50330 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): @ColorOSSweetBot v199
+----------------------------------------
+[2026-12-05 01:49] #50331 (ColorOS Sweet Assistant Bot) [replying to #50330]: v199 isn't an official release — it was just an unannounced test zip, and Shravan warned not to flash it (https://t.me/OxygenOSSweet/49691). v198 is still the latest official build at https://ota.serverhive.in (https://t.me/OxygenOSSweet/47950), and the next proper update is planned around the next upstream release (17.0.1). If you're already on v199 and want back on v198, you'll need a clean flash with Format Data.
+----------------------------------------
+[2026-12-05 01:49] #50332 (Amal) [replying to #50331]: RASAP
+----------------------------------------
+[2026-12-05 01:49] #50333 (ColorOS Sweet Assistant Bot) [replying to #50332]: No ETA yet — Shravan's aiming to drop the next proper build around the upstream 17.0.1 update. Stick to v198 for now, and keep an eye on @OxygenOSSweetUpdates for when it lands.
+----------------------------------------
+[2026-12-05 02:17] #50335 (Dhruvv) [replying to #50331]: Hey bot, how much time it takes to settle down the rom
+
+My battery backup doesn't feel satisfying even after 20 hrs of flashing the rom
+----------------------------------------
+[2026-12-05 02:20] #50336 (KamuJahat21) [replying to #50303]: Stock kernel?
+I didnt face that issue till now on this rom. But i was facing that issue on earlier A17 aosp rom
+----------------------------------------
+[2026-12-05 02:25] #50338 (Rose): Hey there Dilpe⏳MY AGE APP, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-05 03:20] #50339 (Jax) [replying to #50292]: Don't forget about charging fix
+----------------------------------------
+[2026-12-05 03:21] #50340 (ColorOS Sweet Assistant Bot) [replying to #50339]: Not forgotten — Shravan mentioned the charging issue on affected hardware variants needs bigger changes, so it won't make it in right away, though he's still looking into a proper fix. If yours is still dropping when the screen turns off, keeping Stay awake on in Developer Options (with brightness all the way down) while plugged in is still the main workaround for now.
+----------------------------------------
+[2026-12-05 04:30] #50341 (Dhruvv) [replying to #50292]: Great, fix volume haptics too
+----------------------------------------
+[2026-12-05 04:30] #50342 (ColorOS Sweet Assistant Bot) [replying to #50341]: Yeah, volume slider (and Control Center pull-down) haptics are missing on v198—other folks have noticed it too, though it isn't in the fix list for the upcoming update yet.
+----------------------------------------
