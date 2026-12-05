@@ -1499,7 +1499,7 @@ Should I change?
 ----------------------------------------
 [2026-11-24 10:20] #43499 (Rose): Hey there Hx4zh, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
-[2026-11-24 10:24] #43501 (ᴀ) [replying to #43206]: do the AI work?
+[2026-11-24 10:24] #43501 (odwa #ColorOs17) [replying to #43206]: do the AI work?
 ----------------------------------------
 [2026-11-24 10:26] #43503 (Rose): Hey there R, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
@@ -1521,17 +1521,17 @@ Should I change?
 ----------------------------------------
 [2026-11-24 10:56] #43512 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #43488]: Which ksunext bro?
 ----------------------------------------
-[2026-11-24 10:57] #43514 (ᴀ) [replying to #43206]: one more thing, after I installed that update - my fingerprint stop working
+[2026-11-24 10:57] #43514 (odwa #ColorOs17) [replying to #43206]: one more thing, after I installed that update - my fingerprint stop working
 ----------------------------------------
 [2026-11-24 10:57] #43515 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #43514]: Use latest one
 ----------------------------------------
-[2026-11-24 10:57] #43516 (ᴀ) [replying to #43206]: when I try to create new one it leaves back to menu where fingerprint and face id controls
+[2026-11-24 10:57] #43516 (odwa #ColorOs17) [replying to #43206]: when I try to create new one it leaves back to menu where fingerprint and face id controls
 ----------------------------------------
-[2026-11-24 10:58] #43517 (ᴀ) [replying to #43515]: latest what? update?
+[2026-11-24 10:58] #43517 (odwa #ColorOs17) [replying to #43515]: latest what? update?
 ----------------------------------------
 [2026-11-24 10:58] #43518 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #43517]: From system updater
 ----------------------------------------
-[2026-11-24 10:58] #43519 (ᴀ) [replying to #43206]: i already use it
+[2026-11-24 10:58] #43519 (odwa #ColorOs17) [replying to #43206]: i already use it
 ----------------------------------------
 [2026-11-24 10:58] #43520 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #43519]: Show me your version
 ----------------------------------------
@@ -1582,11 +1582,11 @@ Should I change?
 ** Important notes**
  - If you previously enrolled fingerprints on an earlier build and experience unlock issues after updating, re-enroll your fingerprints in Settings.
 ----------------------------------------
-[2026-11-24 11:01] #43525 (ᴀ) [replying to #43520]: here
+[2026-11-24 11:01] #43525 (odwa #ColorOs17) [replying to #43520]: here
 ----------------------------------------
 [2026-11-24 11:01] #43527 (OxygenOSSweet): We'll release the OTA update once everything is confirmed stable by the users.
 ----------------------------------------
-[2026-11-24 11:06] #43528 (ᴀ) [replying to #43524]: it blocks my ip
+[2026-11-24 11:06] #43528 (odwa #ColorOs17) [replying to #43524]: it blocks my ip
 ----------------------------------------
 [2026-11-24 11:08] #43529 (OxygenOSSweet) [replying to #43528]: lmk now
 ----------------------------------------
@@ -1594,7 +1594,7 @@ Should I change?
 ----------------------------------------
 [2026-11-24 11:08] #43531 (macchiato): thanks for the quick update tho
 ----------------------------------------
-[2026-11-24 11:09] #43532 (ᴀ) [replying to #43529]: now its better
+[2026-11-24 11:09] #43532 (odwa #ColorOs17) [replying to #43529]: now its better
 ----------------------------------------
 [2026-11-24 11:09] #43533 (macchiato): why not push it via OTA?
 ----------------------------------------
@@ -1604,11 +1604,11 @@ Should I change?
 And face unlock is fixed 
 Ksu is working
 ----------------------------------------
-[2026-11-24 11:15] #43537 (ᴀ) [replying to #43531]: if its an update, can I install it without full wipe of system?
+[2026-11-24 11:15] #43537 (odwa #ColorOs17) [replying to #43531]: if its an update, can I install it without full wipe of system?
 ----------------------------------------
 [2026-11-24 11:15] #43538 (OxygenOSSweet) [replying to #43537]: You mean if you can dirty flash? Yes
 ----------------------------------------
-[2026-11-24 11:16] #43539 (ᴀ) [replying to #43538]: yes, just push it through adb sideload on the already existing os on phone
+[2026-11-24 11:16] #43539 (odwa #ColorOs17) [replying to #43538]: yes, just push it through adb sideload on the already existing os on phone
 ----------------------------------------
 [2026-11-24 11:16] #43540 (OxygenOSSweet): Lmk if any more bugs by tonight, will release OTA update to everyone
 ----------------------------------------
@@ -1630,7 +1630,7 @@ Ksu is working
 ----------------------------------------
 [2026-11-24 11:29] #43552 (Yo) [replying to #43527]: ota ready?
 ----------------------------------------
-[2026-11-24 11:29] #43553 (ᴀ) [replying to #43547]: Will there be any modifications or custom features in future releases?
+[2026-11-24 11:29] #43553 (odwa #ColorOs17) [replying to #43547]: Will there be any modifications or custom features in future releases?
 ----------------------------------------
 [2026-11-24 11:31] #43554 (OxygenOSSweet) [replying to #43553]: Use modules for that, currently have no plans to ship them.
 ----------------------------------------
@@ -1968,7 +1968,7 @@ YouTube module
 ----------------------------------------
 [2026-11-24 16:30] #43794 (Aguilar): NFC works well, but not in Quick Access
 ----------------------------------------
-[2026-11-24 16:32] #43795 (ᴀ): best OS ever I think
+[2026-11-24 16:32] #43795 (odwa #ColorOs17): best OS ever I think
 ----------------------------------------
 [2026-11-24 16:38] #43798 (! DARK) [replying to #43797]: Clear data bro
 ----------------------------------------
@@ -16912,4 +16912,373 @@ https://github.com/kabukabu-a11y/coloros-fcm/releases/tag/v0.2.0
 [2026-12-05 14:12] #50434 (Mritunjay) [replying to #47950]: Any solution for video call ??
 ----------------------------------------
 [2026-12-05 14:13] #50435 (ColorOS Sweet Assistant Bot) [replying to #50434]: What's happening on video calls for you — audio/mic cutting out, camera issues, or screen glare around the front camera cutout? If it's the cutout glare at high brightness or earpiece/speaker consistency, fixes for both are already lined up for the next update. Let me know which app and what exact issue you're hitting so we can narrow it down.
+----------------------------------------
+[2026-12-05 15:22] #50436 (Rajesh): V199
+----------------------------------------
+[2026-12-05 15:24] #50437 (Dhruvv) [replying to #50435]: I have something for you, buddy. I noticed some bugs and some feedbacks that I want to provide to you so that you can forward it to admins.
+----------------------------------------
+[2026-12-05 15:24] #50438 (ColorOS Sweet Assistant Bot) [replying to #50437]: Sure, fire away! Drop the list here along with which build you're on and your setup (clean/dirty flash, stock or rooted/modules) so I can check what's already known or fixed for the next update and pass along the rest.
+----------------------------------------
+[2026-12-05 15:27] #50439 (Dhruvv) [replying to #50438]: I didn't root. I am using the phone as a stock after flashing the ROM. But I am listing all the feedbacks I have:
+1. Volume haptics
+2. Control centre padding
+3. Calculator is outdated, meaning the latest version is different from this one. I can manually update it, but it should be provided with the ROM too.
+4. Moreover, Mind Pilot and AI suggest feature is not featured in this ROM.
+5. Moreover, I can't find Gallery AI features.
+6. And finally, my battery doesn't go well. I am with medium settings and the battery backup is not satisfactory. Is it possible to optimise it?
+7. I want to mention one more thing. My device also facing the problem where when I connect to the charger, it disconnected automatically, just like others.
+8. I also noticed some glitches here and there, which is very minor, but still I am mentioning it.
+
+These are the feedbacks I noticed. I hope developer make this ROM perfect. I want to use it as a daily driver.
+----------------------------------------
+[2026-12-05 15:27] #50440 (ColorOS Sweet Assistant Bot) [replying to #50439]: Appreciate the thorough rundown! Assuming you're on v198 (let me know if you're on an older build), here's where those stand:
+
+- Control Center padding: Already fixed for the next update (targeted around 17.0.1, no ETA yet).
+- Volume haptics: Known on v198 (missing on the volume slider and Control Center pull-down right now).
+- Charger disconnecting: Known issue on certain hardware variants — Shravan's working on a proper fix, though it won't land in the immediate next update. Enabling Stay awake in Developer Options (at low brightness while plugged in) stops the screen-off disconnect loop in the meantime.
+- Battery life: If you flashed recently, give it a full day to settle. Turning off RAM Expansion, Blur in Sweet Extras, Lift to Wake, and AOD (or using 60Hz) helps a lot too.
+- Outdated Calculator & missing AI features (Mind Pilot, AI Suggest, Gallery AI): Updating Calculator manually is the move for now, and those AI features aren't included in the current build — Shravan keeps an eye on feedback here for future updates.
+
+If any of those minor glitches keep bugging you, mention what they are and we can see if there's a quick tweak for them.
+----------------------------------------
+[2026-12-05 15:30] #50441 (Dhruvv) [replying to #50440]: That's the reason my phone doesn't charge at full speed. Moreover, I am on the latest build B198. And if more AI features are provided, it would be appreciable.
+
+Moreover, I flashed this ROM yesterday morning, so it might be settled now.
+----------------------------------------
+[2026-12-05 15:31] #50442 (ColorOS Sweet Assistant Bot) [replying to #50441]: If it's just charging slowly (~5W) rather than disconnecting, check Battery settings and turn off Smart Charging — it throttles speed to protect battery health, and turning it off restores normal fast charging (https://t.me/OxygenOSSweet/48009). If it's actually cutting out while the screen is off, enabling 'Stay awake' in Developer Options at low brightness while plugged in helps work around that for now.
+
+And yeah, after a full day on v198 everything should be settled now — hopefully the next 17.0.1 update brings more of those newer features along too.
+----------------------------------------
+[2026-12-05 15:33] #50443 (Dhruvv) [replying to #50442]: I forgot to mention many live wallpapers are not present in this build. I request you to take this feedback too. It would be appreciable.
+
+It might be a reason because I watched a video in which some OnePlus flagship doesn't have much live wallpapers, but Oppo phones with ColorOS 17 have these things.
+----------------------------------------
+[2026-12-05 15:33] #50444 (ColorOS Sweet Assistant Bot) [replying to #50443]: Fair point — a lot of those extra live wallpapers and heavy stock/AI add-ons aren't bundled right now, mainly to keep the build light and focused on stability. Hopefully more of the ColorOS 17 visuals make it in down the line, and in the meantime third-party live wallpaper apps work fine if you want more variety.
+----------------------------------------
+[2026-12-05 15:44] #50445 (sd) [replying to #50351]: how to turn of lift to wake
+----------------------------------------
+[2026-12-05 15:44] #50446 (ColorOS Sweet Assistant Bot) [replying to #50445]: Open Settings, type "Lift to wake" (or "Raise to wake") into the search bar at the top, and toggle it off from there.
+----------------------------------------
+[2026-12-05 16:00] #50447 (odwa #ColorOs17): i cant find stabilization in camera, does os have it?
+----------------------------------------
+[2026-12-05 16:01] #50448 (ColorOS Sweet Assistant Bot) [replying to #50447]: If you don't see a steady/stabilization icon in Video mode, the built-in ColorOS camera port likely doesn't expose it on sweet (sweet doesn't have OIS either, and a few stock camera modes aren't supported here). Your best bet for stabilized video is pairing it with GCam — it works well alongside the stock camera.
+----------------------------------------
+[2026-12-05 16:03] #50449 (odwa #ColorOs17) [replying to #50448]: i installed gcam, lmc 8.2 something like this, but it doesnt work, or i got wrong version
+----------------------------------------
+[2026-12-05 16:03] #50450 (ColorOS Sweet Assistant Bot) [replying to #50449]: LMC 8.2 is pretty old and tends to crash or act up on newer ColorOS builds. Try a newer GCam like LMC 8.4 (R18) or AGC/BigKaka with a sweet config — and if the default APK crashes or can't see all lenses, try an `aweme` or `snapcam` package variant.
+
+What's 8.2 doing on your end right now — crashing on launch, black viewfinder, or just no stabilization?
+----------------------------------------
+[2026-12-05 16:08] #50451 (Dhruvv) [replying to #50450]: I also remembered something, which is that camera is also not good. Optical zoom lens i.e. 0.6x, 1x, 2x, whatever, are placed very above the camera capture button, which is awkward and seems like a bug. Moreover, watermark doesn't work. I couldn't find any OIS or stabilisation option in that. Also there was also not filter and adjust option. I guess Oppo flagship provides Hasselblad filters too, but I found nothing, not even normal filters.
+----------------------------------------
+[2026-12-05 16:08] #50452 (ColorOS Sweet Assistant Bot) [replying to #50451]: Watermarks (along with camera modes and portrait mode) are already fixed for the next update, so hang tight for that one.
+
+As for the other stuff:
+- OIS / stabilization & Hasselblad filters: sweet doesn't have hardware OIS, and Oppo's flagship filter/adjust suites and steady video toggles aren't supported in this port.
+- Zoom buttons sitting high: that's just a UI scaling quirk on sweet's screen.
+
+If you want stabilized video and better overall processing right now, pairing the stock camera with a newer GCam (like LMC 8.4 R18 or BigKaka AGC with a sweet config) works a lot better.
+----------------------------------------
+[2026-12-05 16:09] #50453 (Dhruvv) [replying to #50452]: Does Note 10 Pro Max not have any kind of OIS? Strange. It was present in my MIUI but got removed in ColorOS. What are you talking, bro?
+----------------------------------------
+[2026-12-05 16:09] #50454 (ColorOS Sweet Assistant Bot) [replying to #50453]: Haha yeah, Redmi Note 10 Pro / Pro Max doesn't have hardware OIS — what MIUI had was software EIS (Electronic Image Stabilization / Steady Video), which smooths video by cropping the frame. Since the ColorOS camera port doesn't expose that stabilization toggle on sweet, pairing it with GCam (like LMC 8.4 or AGC) is the best way to get stabilized video here.
+----------------------------------------
+[2026-12-05 16:13] #50455 (Dhruvv) [replying to #50454]: Gcam are least prioritise camera for me because it doesn't feature even average  image colours.
+----------------------------------------
+[2026-12-05 16:13] #50456 (ColorOS Sweet Assistant Bot) [replying to #50455]: Fair enough — GCam out of the box tends to look pretty flat and washed out. Loading a good sweet XML config in LMC 8.4 or AGC usually wakes the colors right up, or you can just use the stock ColorOS camera for everyday photos and keep GCam on standby strictly for stabilized video.
+----------------------------------------
+[2026-12-05 16:16] #50457 (Dhruvv) [replying to #50456]: Suggest me best gcam 
+Let's try again
+----------------------------------------
+[2026-12-05 16:16] #50458 (ColorOS Sweet Assistant Bot) [replying to #50457]: For sweet/sweetin on ColorOS, these two are the safest bets:
+
+- LMC 8.4 (R18): Best overall if you want punchier colors and solid video stabilization once you load a sweet XML.
+- AGC 8.4 or 9.2 (BigKaka): Great image quality and very reliable across lenses; pair it with a sweet config too.
+
+A couple quick tips so it doesn't crash on you: grab the aweme or snapcam package variant (the default package often crashes or hides the 0.6x lens on ColorOS), and definitely load a sweet-specific XML from Celso Azevedo or a sweet GCam group — that's what wakes up the colors and tunes the EIS.
+----------------------------------------
+[2026-12-05 16:16] #50459 (Dhruvv) [replying to #50458]: Send me link or app buddy
+----------------------------------------
+[2026-12-05 16:16] #50460 (ColorOS Sweet Assistant Bot) [replying to #50459]: I can't drop APK files directly here, but you can grab the official builds from Celso Azevedo's GCam Hub: https://www.celsoazevedo.com/files/android/google-camera/
+
+Look under the Hasli section for LMC 8.4 (R18) or BigKaka for AGC 8.4/9.2, and download the aweme or snapcam package variant. You can also check the Configs link on that same page (or search sweet GCam groups) for a Redmi Note 10 Pro XML.
+----------------------------------------
+[2026-12-05 16:20] #50462 (Dhruvv) [replying to #50460]: Which one I should prefer?
+----------------------------------------
+[2026-12-05 16:20] #50463 (ColorOS Sweet Assistant Bot) [replying to #50462]: Yeah, AGC 9.2.14 V9.0 is a solid pick! Grab `AGC9.2.14_V9.0_aweme.apk` first (or `_snap.apk` if aweme acts up) — those package names unlock all the extra lenses like ultrawide and macro properly. Skip `samsung` and `ruler` since those are meant for Samsung devices.
+
+Once installed, tap "Configs for BigKaka's GCam 9.2" right below on that page to grab a Redmi Note 10 Pro (sweet) `.agc` config so the colors look much better.
+----------------------------------------
+[2026-12-05 16:21] #50464 (Dhruvv) [replying to #50463]: Where to grad that .agc
+----------------------------------------
+[2026-12-05 16:21] #50465 (ColorOS Sweet Assistant Bot) [replying to #50464]: Right there on that same page in your screenshot — scroll slightly down under the "Settings:" section and tap "Configs for BigKaka's GCam 9.2 >>". Look for a Xiaomi Redmi Note 10 Pro (sweet) `.agc` file in that list.
+
+Once downloaded, open AGC, tap the settings/profile icon at the top right -> Load Configs, and pick the `.agc` file you just grabbed (or drop it into `Download/AGC.9.2/configs/` if it doesn't show up right away).
+----------------------------------------
+[2026-12-05 16:23] #50466 (Im_not): Magisk failed to work and left residual files on adb folder which made payment apps not to work properly then removed it using terminal on orange fox
+----------------------------------------
+[2026-12-05 16:24] #50467 (Dhruvv) [replying to #50465]: It features redmi phones but not 10 pro max
+
+Most close 9 pro and 12 pro plus
+----------------------------------------
+[2026-12-05 16:24] #50468 (ColorOS Sweet Assistant Bot) [replying to #50467]: Look for "Redmi Note 10 Pro" or "sweet" — Pro and Pro Max use the same configs, whereas 9 Pro and 12 Pro+ have different camera sensors so skip those.
+
+If AGC 9.2 doesn't have a sweet `.agc` listed on that page, you've got two easy options:
+- Grab LMC 8.4 (R18) or AGC 8.4 from Celso Azevedo instead — those have tons of Redmi Note 10 Pro (sweet) configs ready to go.
+- Or search Telegram for a sweet AGC 9.2 config (most Note 10 Pro GCam channels have them).
+----------------------------------------
+[2026-12-05 16:25] #50469 (Dhruvv) [replying to #50468]: Should I delete that downloaded??
+----------------------------------------
+[2026-12-05 16:25] #50470 (ColorOS Sweet Assistant Bot) [replying to #50469]: No need to delete it yet—you can install it and test how AGC 9.2 looks and stabilizes video out of the box, or search Telegram for a Redmi Note 10 Pro (sweet) .agc config (Pro and Pro Max share the same configs). If you'd rather not hunt on Telegram for a config, then yeah, feel free to bin it and grab LMC 8.4 (R18) or AGC 8.4 instead since their sweet configs are listed right there on Celso Azevedo.
+----------------------------------------
+[2026-12-05 16:28] #50471 (Dhruvv) [replying to #50470]: Front camera won't work 
+Let's switch 
+
+What should I prefer 
+Which is best??
+----------------------------------------
+[2026-12-05 16:28] #50472 (Ewwww) [replying to #50390]: How to hide root in this manager
+----------------------------------------
+[2026-12-05 16:29] #50473 (ColorOS Sweet Assistant Bot) [replying to #50472]: In SukiSU Nova Manager, apps don't get root unless you explicitly grant it. Open the app list in the manager (turn on showing system apps so you can see everything) and make sure unmount is enabled for your banking apps plus Google Play Services and Play Store.
+
+A couple quick heads-ups:
+- Skip extra PIF/Tricky Store modules since Play Integrity is already built into the ROM (just note the default keybox expired recently, so Integrity may fail right now unless you import a fresh one in Sweet Extras).
+- If a strict banking app still complains, try Hide My Applist (HMA) first. There's also a community workaround using IsolPolicy (https://t.me/OxygenOSSweet/44968), though a few people on v198 hit bootloops with IsolPolicy, so stick to unmount + HMA before touching that.
+----------------------------------------
+[2026-12-05 16:29] #50474 (Dhruvv) [replying to #50470]: Front camera won't work 
+Let's switch 
+
+What should I prefer 
+Which is best??
+----------------------------------------
+[2026-12-05 16:30] #50475 (Dhruvv) [replying to #50470]: Lmc is created by whom?
+----------------------------------------
+[2026-12-05 16:30] #50476 (ColorOS Sweet Assistant Bot) [replying to #50475]: LMC is made by Hasli — look under the "Hasli" section on Celso Azevedo's GCam Hub. Grab LMC 8.4 R18 (the aweme or snapcam variant) along with a Redmi Note 10 Pro (sweet) XML config from the Configs link on that page, and it'll sort out the front camera, colors, and video stabilization.
+----------------------------------------
+[2026-12-05 16:32] #50477 (Dhruvv) [replying to #50476]: Which one?
+----------------------------------------
+[2026-12-05 16:32] #50478 (ColorOS Sweet Assistant Bot) [replying to #50477]: Grab `LMC8.4_R18F1_Aweme.apk` (or `LMC8.4_R18F1_Snapcam.apk` if Aweme acts up)—those package names let GCam access all the extra lenses like ultrawide and macro. Skip Scan3D and Iris since those are for Samsung devices.
+
+Also tap "Configs for Hasli's LMC8.4_R18 >>" right under Settings on that page to download a Redmi Note 10 Pro (sweet) XML file. Drop the XML into your internal storage `LMC8.4` folder, then double-tap the empty black space next to the shutter button inside the app to load it.
+----------------------------------------
+[2026-12-05 16:34] #50479 (Ewwww) [replying to #50473]: This?
+----------------------------------------
+[2026-12-05 16:34] #50480 (ColorOS Sweet Assistant Bot) [replying to #50479]: Yep, that purple UMOUNT badge means unmount is already active for Google Play Services and Play Store! Just make sure your banking/payment apps show that same UMOUNT tag too (you can tap any app to double-check its toggle).
+
+Also heads-up if you're testing Play Integrity right now: the default built-in keybox on v198 recently expired, so integrity checks will fail unless you import a valid private keybox.xml in Sweet Extras -> Attestation & Keybox. Are your banking apps working fine, or is one still flagging root?
+----------------------------------------
+[2026-12-05 16:37] #50482 (ColorOS Sweet Assistant Bot) [replying to #50481]: Nice, you're all set on the root-hiding side then! If Play Integrity or any banking app still complains because of the expired default keybox, import a valid keybox.xml in Sweet Extras -> Attestation & Keybox — or let me know if a specific app is still acting up.
+----------------------------------------
+[2026-12-05 16:59] #50484 (AwayFromOxygenOS): Achanak dead hua
+----------------------------------------
+[2026-12-05 17:00] #50485 (ColorOS Sweet Assistant Bot) [replying to #50484]: Ek baar Power button (ya Power + Vol Down) 15-20 sec hold karke force restart try karo. Agar kuch na ho toh charger lagake dekho koi vibration/charging screen aati hai kya, ya PC se connect karne pe Fastboot/EDL detect hota hai?
+
+Saath me yeh bhi batao kaunsi build pe the aur phone normally use karte waqt band hua ya charging/flash ke baad?
+----------------------------------------
+[2026-12-05 17:00] #50486 (AwayFromOxygenOS) [replying to #50485]: Normal use
+----------------------------------------
+[2026-12-05 17:00] #50487 (ColorOS Sweet Assistant Bot) [replying to #50486]: Power + Vol Down 15-20 sec hold karne ya charger lagane pe kuch response aaya (vibration, Mi logo, ya charging icon)? Agar bilkul dead hai aur PC pe sirf 9008/EDL ya kuch bhi detect nahi ho raha, toh normal use me achanak dead hona aksar ROM ki jagah hardware (PMIC/CPU) issue hota hai sweet me — ek baar check karke batao kya dikh raha hai.
+----------------------------------------
+[2026-12-05 17:01] #50488 (AwayFromOxygenOS) [replying to #50487]: Agar edl detect hora hai to ?
+----------------------------------------
+[2026-12-05 17:02] #50489 (ColorOS Sweet Assistant Bot) [replying to #50488]: Sabse pehle Power + Vol Down (ya sirf Power button) 20-30 second lagatar hold karke dekho — agar sirf crash hoke EDL me atka hoga toh force restart se bahar aa jayega.
+
+Agar hold karne ke baad bhi screen bilkul blank rahe aur PC pe sirf EDL (9008) hi detect ho raha hai, toh normal use me achanak dead hona sweet me hardware issue (CPU reball, PMIC ya UFS fault) hota hai. Us case me service center ya kisi achhe technician ko dikhana padega — EDL flash ke liye bhi Xiaomi pe authorized account lagta hai aur hardware fault usse fix nahi hota.
+----------------------------------------
+[2026-12-05 17:09] #50490 (Mohammad): There are no filters in the camera?
+----------------------------------------
+[2026-12-05 17:11] #50491 (ColorOS Sweet Assistant Bot) [replying to #50490]: Yeah, the built-in ColorOS camera port doesn't include filters on sweet right now. If you want filters or different looks while shooting, your best bet is using GCam (like LMC 8.4 or AGC with a sweet config) or applying them in Photos after.
+----------------------------------------
+[2026-12-05 17:29] #50492 (Mohammad) [replying to #50491]: Download link please?
+----------------------------------------
+[2026-12-05 17:29] #50493 (ColorOS Sweet Assistant Bot) [replying to #50492]: You can grab GCam from Celso Azevedo's GCam Hub:
+https://www.celsoazevedo.com/files/android/google-camera/
+
+- For LMC 8.4 (R18): look under the Hasli section and download the Aweme or Snapcam variant (those let all lenses work properly).
+- For AGC 8.4/9.2: look under BigKaka and grab the aweme or snap variant.
+
+Also tap the Configs link right on that page to grab a Redmi Note 10 Pro (sweet) XML/config so colors and lenses work right out of the box.
+----------------------------------------
+[2026-12-05 18:34] #50494 (Anwar): Can I use ksu on it
+----------------------------------------
+[2026-12-05 18:35] #50495 (ColorOS Sweet Assistant Bot) [replying to #50494]: Yeah, you can. v197+ builds are non-rooted by default, so flash COS17-VantomKernel-sweet-ksu in OrangeFox (no wipe needed) and use SukiSU Nova Manager (KernelSU Next isn't supported).
+
+Just make sure to enable unmount for Google Play Services, Play Store, and any banking apps in the manager, and skip extra PIF/Tricky Store modules since Play Integrity is already built into the ROM.
+----------------------------------------
+[2026-12-05 18:43] #50496 (Satyr) [replying to #50495]: can v198 be able to use the disable flag secure module?
+----------------------------------------
+[2026-12-05 18:43] #50497 (ColorOS Sweet Assistant Bot) [replying to #50496]: Yeah, if you're rooted on v198 with COS17-VantomKernel-sweet-ksu + SukiSU Nova, you can run Disable Flag Secure via Zygisk + LSPosed. Just keep it scoped strictly to the apps you need—leaving Play Services, Play Store, and banking apps out of LSPosed scope and unmounted in SukiSU Nova so you don't trip extra hook/root detection.
+----------------------------------------
+[2026-12-05 19:21] #50499 (Anwar): Chrome doesn't load page after flashing ksu kernel
+----------------------------------------
+[2026-12-05 19:22] #50500 (ColorOS Sweet Assistant Bot) [replying to #50499]: Which ROM build are you on, and did you flash COS17-VantomKernel-sweet-ksu or a different KSU zip? Also let me know if internet works fine in other apps/browsers or if it's only Chrome hanging, and whether you've added any modules (like AdAway/hosts) or toggled unmount for Chrome in SukiSU Nova.
+----------------------------------------
+[2026-12-05 19:23] #50501 (Anwar) [replying to #50500]: 198 build
+Flashed that kernel
+Works fine on other apps
+No module added
+----------------------------------------
+[2026-12-05 19:23] #50502 (ColorOS Sweet Assistant Bot) [replying to #50501]: Weird that it's only Chrome. Try a few quick checks:
+- Force stop Chrome and clear its cache, then test an Incognito tab.
+- In Chrome -> Settings -> Privacy and security, try toggling off 'Use secure DNS' (or check system Private DNS if you set one).
+- Does it happen on both Wi-Fi and mobile data, and does it show an error code or just hang on the loading bar?
+----------------------------------------
+[2026-12-05 19:53] #50503 (Ŧàķàŧò): I am enabled full flagship blur i think working good for 6 years old smartphone
+----------------------------------------
+[2026-12-05 19:55] #50504 (Ŧàķàŧò): And yes i can confirm green horizontal lines when device locking
+----------------------------------------
+[2026-12-05 19:56] #50505 (ColorOS Sweet Assistant Bot) [replying to #50504]: Good catch — another user ran into similar horizontal lines on screen-off earlier too. Just a heads-up though, v200 isn't an official release (v198 is still the latest official build), so test builds can have extra quirks. Does it still happen on lock if you turn off full blur or AOD, and are you on the stock kernel and original display?
+----------------------------------------
+[2026-12-05 19:58] #50506 (Ŧàķàŧò): I am on v198
+----------------------------------------
+[2026-12-05 19:59] #50507 (ColorOS Sweet Assistant Bot) [replying to #50506]: Gotcha, my bad on assuming v200 — good to know it's happening on official v198 too. Does turning off full blur or AOD make those green lines go away, and are you on the stock kernel and original display?
+----------------------------------------
+[2026-12-05 20:01] #50508 (Ŧàķàŧò): Aod off yes original display and yes stock kernel
+----------------------------------------
+[2026-12-05 20:02] #50509 (ColorOS Sweet Assistant Bot) [replying to #50508]: Got it, thanks for confirming. Since you just enabled full flagship blur, does dropping blur down or turning it off in Sweet Extras stop those green lines on lock, or does switching to 60Hz make any difference?
+----------------------------------------
+[2026-12-05 20:03] #50510 (Ŧàķàŧò) [replying to #50509]: No all the same when blur off and when blur on.
+Refresh rate the same
+----------------------------------------
+[2026-12-05 20:04] #50511 (ColorOS Sweet Assistant Bot) [replying to #50510]: Makes sense, thanks for checking those. Another user on v198 ran into similar horizontal lines on screen-off too, so it doesn't look like blur or 120Hz is causing it. Does it just flash for a split second during the lock animation, and do you have Extra Dim / Night Brightness (in Sweet Extras) or Eye Comfort turned on?
+----------------------------------------
+[2026-12-05 20:04] #50512 (Ŧàķàŧò): Ok i will try change kernel to another and write later helped this or no.
+----------------------------------------
+[2026-12-05 20:05] #50513 (Ŧàķàŧò) [replying to #50511]: No don't use dim or night mode
+----------------------------------------
+[2026-12-05 20:05] #50514 (ColorOS Sweet Assistant Bot) [replying to #50513]: Got it, that rules out blur, 120Hz, and dim modes too — looks like the same screen-off line glitch another v198 user ran into.
+
+Quick heads-up since you mentioned trying another kernel: avoid general AOSP/MIUI kernels (like AGNi, Neon, or Reforge) because they can break touch, USB OTG, or trigger Gboard's tablet layout on ColorOS. Back up boot and dtbo in OrangeFox first so you can easily revert if anything acts up, and let us know how it goes.
+----------------------------------------
+[2026-12-05 20:08] #50515 (q): the built in keybox thingy works very good with a valid keybox (couldn't get strong integrity for days on a port i used before this one, i had a valid keybox but only basic/none integrity)
+so yeah, i hope it gets a new built-in keybox next build
+----------------------------------------
+[2026-12-05 20:08] #50516 (Ŧàķàŧò) [replying to #50515]: I passed strong
+----------------------------------------
+[2026-12-05 20:09] #50517 (q) [replying to #50516]: Me too
+----------------------------------------
+[2026-12-05 20:35] #50519 (Rose): Hey there ax3l_0x_x, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-05 20:55] #50521 (Rose): Hey there Pratyaksh, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-05 20:57] #50522 (Im): Bhai mere liye ek spam kroge ek admin h jo meri baat ko ignore kr rha h bhai pls meri help kr do bhai aap log chota bhai smjh kr yrr 🥹🫴🏻
+----------------------------------------
+[2026-12-05 20:57] #50523 (Pratyaksh): hi can anyone share the recovery file on which this has to be flashed?
+
+I'm using this version:  
+https://t.me/RedmiNote10ProChannel/2699
+
+
+tried cache wipe etc., too, no good - it just reboots back to recovery from system, doesn't even show bootanim.
+----------------------------------------
+[2026-12-05 20:58] #50524 (ColorOS Sweet Assistant Bot) [replying to #50523]: Grab the official OrangeFox build for sweet here (skip unofficial recoveries and TWRP 3.7): https://orangefox.download/device/sweet
+
+Wiping cache alone won't boot ColorOS — rebooting straight back to recovery without a boot animation usually happens from an incompatible recovery or skipping Format Data. Follow this exact order (full guide: https://t.me/OxygenOSSweet/46236):
+1. Back up your data, boot official OrangeFox -> Format Data (type 'yes') -> Reboot -> Recovery.
+2. If you're coming from AOSP or on sweetin (Indian variant), flash the standalone ~100 MB Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip) first.
+3. Flash the official ROM zip (v198 from https://ota.serverhive.in).
+4. Format Data ('yes') one more time -> Reboot System.
+
+Which ROM build zip did you flash, and are you coming from MIUI or AOSP?
+----------------------------------------
+[2026-12-05 21:40] #50525 (☕Ömer ☕) [replying to #50524]: Version 198 still has the same screen brightness.
+----------------------------------------
+[2026-12-05 21:40] #50526 (ColorOS Sweet Assistant Bot) [replying to #50525]: What's the brightness doing on v198 — is auto-brightness not adjusting, max brightness feeling too dim, or the slider barely changing below ~25%?
+
+Also worth checking if Night Brightness or Extra Dim is toggled on inside Sweet Extras, and let me know if you're on the original display and stock kernel.
+----------------------------------------
+[2026-12-05 21:42] #50527 (☕Ömer ☕) [replying to #50526]: I'm using a mid-range screen, not the original one, and it has a screen protector certificate.
+----------------------------------------
+[2026-12-05 21:42] #50528 (☕Ömer ☕): What's the brightness doing on v198 — is auto-brightness not adjusting, max brightness feeling too dim, or the slider barely changing below ~25%?
+
+Also worth checking if Night Brightness or Extra Dim is toggled on inside Sweet Extras, and let me know if you're on the original display and stock kernel.
+----------------------------------------
+[2026-12-05 21:42] #50529 (ColorOS Sweet Assistant Bot) [replying to #50527]: Ah, aftermarket replacement panels usually have lower max brightness and a different dimming curve than the original OLED, and a thick or tinted screen protector can dim it further or mess with auto-brightness.
+
+Just to narrow it down: is max brightness just feeling too dim, or is auto-brightness / the slider not responding properly? Also double-check that Night Brightness and Extra Dim are off in Sweet Extras, and let me know if you're on the stock kernel or a replacement-screen kernel.
+----------------------------------------
+[2026-12-05 21:43] #50530 (☕Ömer ☕) [replying to #50529]: Now the screen brightness stays high in bright light; I'm using a screen protector.
+----------------------------------------
+[2026-12-05 21:43] #50531 (ColorOS Sweet Assistant Bot) [replying to #50530]: If it's ramping up in bright light, that's just auto-brightness doing its job. If you mean it stays stuck too bright after going back indoors or feels erratic, turn off Auto-brightness in Display settings and use the manual slider—aftermarket panels plus a screen protector near the top light sensor often skew the readings. You can also toggle Night Brightness or Extra Dim in Sweet Extras if you want it dimmer.
+----------------------------------------
+[2026-12-05 21:44] #50532 (☕Ömer ☕) [replying to #50531]: Has the brightness issue in version 198 been resolved?
+----------------------------------------
+[2026-12-05 21:44] #50533 (ColorOS Sweet Assistant Bot) [replying to #50532]: No, v198 didn't include any brightness or auto-brightness changes, and there isn't one listed for the next update either. Plus, on an aftermarket replacement panel with a screen protector, the dimming curve and light sensor readings are usually skewed anyway—so turning off Auto-brightness and using the manual slider (along with Extra Dim or Night Brightness in Sweet Extras if needed) is your best bet.
+----------------------------------------
+[2026-12-05 21:45] #50534 (☕Ömer ☕) [replying to #50533]: Which is the latest update now?
+----------------------------------------
+[2026-12-05 21:45] #50535 (ColorOS Sweet Assistant Bot) [replying to #50534]: v198 is still the latest official build (you can grab it via Software Update or https://ota.serverhive.in — release post: https://t.me/OxygenOSSweet/47950). The next official update doesn't have an ETA yet.
+----------------------------------------
+[2026-12-05 22:12] #50536 (🅼🅰🆇🅼🅰🆇🅸🅼): v198 has a glitch
+----------------------------------------
+[2026-12-05 22:13] #50537 (ColorOS Sweet Assistant Bot) [replying to #50536]: Can't watch videos directly from my end — what glitch is happening there? Let me know what triggers it (like locking, scrolling, or a specific app) and whether you're on the stock kernel with a clean or dirty flash.
+----------------------------------------
+[2026-12-05 22:15] #50538 (☕Ömer ☕) [replying to #50536]: I have the same problem.
+----------------------------------------
+[2026-12-05 22:15] #50539 (☕Ömer ☕): I used the screen management system.
+----------------------------------------
+[2026-12-05 22:17] #50540 (ColorOS Sweet Assistant Bot) [replying to #50539]: Can't see the video from here — what's the glitch you're both seeing on v198, and what do you mean by the screen management system?
+----------------------------------------
+[2026-12-05 22:18] #50541 (☕Ömer ☕) [replying to #50540]: The screen is flickering.
+----------------------------------------
+[2026-12-05 22:18] #50542 (ColorOS Sweet Assistant Bot) [replying to #50541]: Since you're on a replacement panel, screen flickering on v198 is often tied to refresh rate or dimming. Try a few quick checks:
+- Switch refresh rate to 60Hz in Display settings and see if it steadies.
+- Turn off Auto-brightness, and make sure Night Brightness / Extra Dim in Sweet Extras are off.
+
+When does it flicker—mostly at low brightness, when locking the screen, or constantly? Also let me know if you're on the stock kernel or a custom/replacement-screen kernel.
+----------------------------------------
+[2026-12-05 22:18] #50543 (☕Ömer ☕): But sometimes the room
+----------------------------------------
+[2026-12-05 22:19] #50544 (☕Ömer ☕) [replying to #50542]: I used a dedicated graphics core, and it happens occasionally, but very rarely.
+----------------------------------------
+[2026-12-05 22:19] #50545 (ColorOS Sweet Assistant Bot) [replying to #50544]: If by 'dedicated graphics core' you mean a custom kernel (like a replacement-screen kernel) or a GPU tweak, occasional rare flicker on an aftermarket panel on v198 usually comes down to either the panel's refresh/dimming behavior or that kernel. Try dropping to 60Hz or enabling 'Disable HW overlays' in Developer Options to see if it stops—and if it's a general third-party custom kernel (not just a replacement-screen fix), keep in mind those can introduce display quirks on ColorOS.
+----------------------------------------
+[2026-12-05 22:21] #50546 (☕Ömer ☕) [replying to #50545]: I'll install an original screen, which is expensive, but I'm sure this Rome is worth it.
+----------------------------------------
+[2026-12-05 22:21] #50547 (ColorOS Sweet Assistant Bot) [replying to #50546]: Appreciate the love for the ROM! Once you swap to an original panel, just dirty-flash the full v198 zip to get back on the stock kernel so everything runs cleanly and OTAs won't break touch anymore.
+----------------------------------------
+[2026-12-05 22:22] #50548 (☕Ömer ☕) [replying to #50547]: I'm really quite pleased, all the problems are solved, only the screen brightness is driving me crazy.
+----------------------------------------
+[2026-12-05 22:22] #50549 (☕Ömer ☕): Appreciate the love for the ROM! Once you swap to an original panel, just dirty-flash the full v198 zip to get back on the stock kernel so everything runs cleanly and OTAs won't break touch anymore.
+----------------------------------------
+[2026-12-05 22:22] #50550 (ColorOS Sweet Assistant Bot) [replying to #50548]: Yeah, that's almost certainly the aftermarket panel messing with the dimming curve and light sensor—the brightness behavior should feel night-and-day better once you swap to the original OLED and hop back on the stock kernel. Until then, keeping Auto-brightness off and leaning on the manual slider (plus Extra Dim in Sweet Extras at night) is the best workaround.
+----------------------------------------
+[2026-12-05 22:23] #50551 (☕Ömer ☕) [replying to #50550]: Do you think this device can run ColorOS 18?
+----------------------------------------
+[2026-12-05 22:23] #50552 (ColorOS Sweet Assistant Bot) [replying to #50551]: Hard to say for sure yet since ColorOS 18 isn't out, and right now the focus is still on ColorOS 17 updates (like 17.0.1 next). Hardware-wise the phone is getting pretty old, so it'll really depend on how demanding ColorOS 18 ends up being and whether Shravan decides to take on porting it down the line.
+----------------------------------------
+[2026-12-05 22:24] #50554 (ColorOS Sweet Assistant Bot) [replying to #50553]: We don't share the internal porting details or how the ROM is put together here, sorry! If you have any questions about using v198 or run into anything once you swap your screen, just let me know.
+----------------------------------------
+[2026-12-05 22:25] #50555 (Karim): What ?
+----------------------------------------
+[2026-12-05 22:27] #50557 (ColorOS Sweet Assistant Bot) [replying to #50556]: Play Integrity is already built into the ROM, so AlwaysStrong [Inject] is likely conflicting with it—and failing even Basic usually means Play Services / Play Store are seeing root or Zygisk.
+
+1. Remove AlwaysStrong [Inject] and reboot.
+2. In SukiSU Nova, make sure unmount is enabled for Google Play Services and Play Store (and keep them out of LSPosed scope).
+3. If Basic passes after that but Device/Strong still fail (the default built-in keybox on v198 is expired), open Sweet Extras -> Attestation & Keybox to check revocation status and import/fetch a fresh keybox.xml.
+
+Let me know which ROM build you're on if it still fails Basic after removing AlwaysStrong.
+----------------------------------------
+[2026-12-05 22:32] #50558 (Ŧàķàŧò): I am used 3h and 11 minutes and phone discharged -50% it's normal?
+----------------------------------------
+[2026-12-05 22:33] #50559 (ColorOS Sweet Assistant Bot) [replying to #50558]: Yeah, ~3h 11m of screen-on time for 50% (on track for 6+ hours total) is pretty normal—even solid—on a battery this age, especially with full blur turned on. If you want to squeeze out more SOT, dropping Blur in Sweet Extras, keeping RAM Expansion and Lift to Wake off, or switching to 60Hz helps. (If you meant 3h of idle time with the screen off though, check Battery usage to see what's keeping it awake.)
+----------------------------------------
+[2026-12-05 22:38] #50560 (☕Ömer ☕): What do you mean?
+----------------------------------------
+[2026-12-05 22:39] #50561 (ColorOS Sweet Assistant Bot) [replying to #50560]: That means all three Play Integrity checks (Basic, Device, and Strong) are failing right now, so banking or payment apps may block you.
+
+1. On v198, the built-in keybox has been revoked by Google—open Sweet Extras -> Attestation & Keybox to check revocation status and import/fetch a valid keybox.xml (and update the PIF profile under Sweet Extras -> Play Integrity & Targets if needed).
+2. Failing Basic too usually means root or conflicting modules are being detected. If you're rooted, remove any external Play Integrity/Tricky Store modules (it's already built into the ROM) and make sure root is unmounted/hidden for Google Play Services and Play Store.
+
+Are you rooted or using any spoofing modules right now?
+----------------------------------------
+[2026-12-05 22:40] #50562 (☕Ömer ☕): No root
+----------------------------------------
+[2026-12-05 22:42] #50563 (ColorOS Sweet Assistant Bot) [replying to #50562]: Got it, being unrooted makes things simpler—Play Integrity is failing because the bootloader is unlocked and v198's built-in keybox was revoked by Google. Open Sweet Extras -> Attestation & Keybox to import a valid keybox.xml, and update the PIF profile under Sweet Extras -> Play Integrity & Targets, then clear Play Store / Play Services cache and re-check.
+----------------------------------------
+[2026-12-05 22:44] #50564 (☕Ömer ☕): How do we transfer the file?
+----------------------------------------
+[2026-12-05 22:45] #50565 (ColorOS Sweet Assistant Bot) [replying to #50564]: If you have a valid keybox.xml on your PC, plug the phone in, switch USB mode to File Transfer, and drop it into your Downloads folder (or send it to your Telegram Saved Messages and save it to Downloads). Then go to Settings -> Sweet Extras -> Attestation & Keybox and import it from there—you can also try the fetch option in that menu if you don't have your own file yet, though public keyboxes get revoked pretty fast.
+----------------------------------------
+[2026-12-05 23:09] #50566 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #50556]: Settings > Sweet Extras > import keybox.xml
 ----------------------------------------
