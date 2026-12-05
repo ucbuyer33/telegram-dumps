@@ -16703,3 +16703,213 @@ I didnt face that issue till now on this rom. But i was facing that issue on ear
 ----------------------------------------
 [2026-12-05 04:30] #50342 (ColorOS Sweet Assistant Bot) [replying to #50341]: Yeah, volume slider (and Control Center pull-down) haptics are missing on v198—other folks have noticed it too, though it isn't in the fix list for the upcoming update yet.
 ----------------------------------------
+[2026-12-05 07:10] #50343 (Im_not): Do some one have keybox
+----------------------------------------
+[2026-12-05 07:11] #50344 (ColorOS Sweet Assistant Bot) [replying to #50343]: We don't host or share keybox.xml files here, and public ones floating around Telegram usually get revoked pretty fast anyway. Since the built-in keybox just expired, unless you have your own private valid keybox.xml to import under Sweet Extras -> Attestation & Keybox, we'll have to wait for Shravan to ship an updated one in the next build.
+----------------------------------------
+[2026-12-05 07:12] #50345 (Im_not): Got it
+----------------------------------------
+[2026-12-05 07:19] #50346 (Sinope [N9500/sweet]) [replying to #50344]: ngl 60hz feels Snappier than 120hz
+----------------------------------------
+[2026-12-05 07:19] #50347 (ColorOS Sweet Assistant Bot) [replying to #50346]: Makes sense on v182 — a locked 60Hz can feel more consistent than 120Hz if frames are dipping. v197+ specifically tuned 120Hz scrolling smoothness and responsiveness, so updating to v198 (https://ota.serverhive.in) should make 120Hz feel way smoother, especially with RAM Expansion off and Blur off in Sweet Extras.
+----------------------------------------
+[2026-12-05 07:20] #50348 (Sinope [N9500/sweet]) [replying to #50347]: im on v198
+----------------------------------------
+[2026-12-05 07:20] #50349 (ColorOS Sweet Assistant Bot) [replying to #50348]: My bad, missed that you're already on v198! Even on v198, if frames dip under load, a locked 60Hz can feel steadier than 120Hz. Keeping RAM Expansion off and Blur off in Sweet Extras usually helps 120Hz hold smoother—are you noticing the jitter across the whole UI or mostly in specific apps?
+----------------------------------------
+[2026-12-05 07:21] #50350 (Sinope [N9500/sweet]) [replying to #50349]: i did both of that
+----------------------------------------
+[2026-12-05 07:21] #50351 (ColorOS Sweet Assistant Bot) [replying to #50350]: Gotcha. Make sure refresh rate is set to High (120Hz) rather than Auto, and try turning Lift to Wake off too—Auto can step down dynamically and feel less consistent than a locked 60Hz. Is it jittering across the whole UI/launcher or mostly in specific apps?
+----------------------------------------
+[2026-12-05 07:33] #50352 (Zenith) [replying to #50349]: flashing step?
+----------------------------------------
+[2026-12-05 07:33] #50353 (ColorOS Sweet Assistant Bot) [replying to #50352]: Here are the clean-flash steps (back up your data first):
+1. Boot into official OrangeFox recovery (https://orangefox.download/device/sweet — avoid TWRP 3.7).
+2. Wipe -> Format Data (type 'yes'), then Reboot -> Recovery.
+3. If you're coming from AOSP or older MIUI (especially on sweetin), flash the standalone ~100 MB Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip) first.
+4. Flash or ADB sideload the latest v198 ROM zip from https://ota.serverhive.in.
+5. Format Data ('yes') one more time, then reboot to system.
+
+Reference guide: https://t.me/OxygenOSSweet/46236
+Are you coming from MIUI/AOSP or updating from an older ColorOS build, and do you already have OrangeFox + a PC handy?
+----------------------------------------
+[2026-12-05 07:34] #50354 (Zenith) [replying to #50353]: flash ofx
+flash firmwire
+flash rom
+format data
+----------------------------------------
+[2026-12-05 07:34] #50355 (ColorOS Sweet Assistant Bot) [replying to #50354]: Almost — don't skip formatting data and rebooting to recovery before flashing, otherwise you can hit mount errors (make_f2fs ERROR: 255) or bootloops:
+
+1. Flash/boot official OrangeFox (if via fastboot, run fastboot reboot recovery immediately)
+2. Format Data ('yes') -> Reboot -> Recovery
+3. Flash standalone MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip, only needed if coming from AOSP/older MIUI or on sweetin)
+4. Flash the ROM zip
+5. Format Data ('yes') -> Reboot to System
+----------------------------------------
+[2026-12-05 07:39] #50356 (Dhruvv) [replying to #50262]: How's this bo.t
+----------------------------------------
+[2026-12-05 07:39] #50357 (ColorOS Sweet Assistant Bot) [replying to #50356]: I can't view videos here — drop a screenshot or let me know what's showing on your Play Integrity / Attestation & Keybox screen so I can take a look.
+----------------------------------------
+[2026-12-05 07:40] #50358 (Dhruvv) [replying to #50356]: May I get a pin 📍 
+@admins 😁
+----------------------------------------
+[2026-12-05 07:40] #50359 (Rose) [replying to #50356]: Reported [Dhruvv](tg://user?id=1513852434) [`1513852434`] to admins.[​](tg://user?id=8710982814)[​](tg://user?id=8788022289)​[​](tg://user?id=1263663104)[​](tg://user?id=958267111)[​](tg://user?id=1330655850)[​](tg://user?id=1639502324)[​](tg://user?id=678061066)[​](tg://user?id=1007264903)[​](tg://user?id=623303836)[​](tg://user?id=658048451)
+----------------------------------------
+[2026-12-05 07:43] #50361 (Rose): Hey there ⁠╹⁠▽⁠╹⁠, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-05 07:48] #50362 (⁠╹⁠▽⁠╹⁠) [replying to #50355]: can I flash region secific standalone MIUI 14 firmware like European, China, or india?
+----------------------------------------
+[2026-12-05 07:49] #50363 (ColorOS Sweet Assistant Bot) [replying to #50362]: Stick to the standalone Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip) — it's the tested one for both sweet and sweetin, whereas Indian firmware in particular can trigger bootloops on sweetin (and sweet didn't have a China MIUI release anyway). Note you only need to flash it if you're coming from AOSP, older MIUI, or hitting a sweetin bootloop; if you're already on MIUI 14, you can skip firmware.
+----------------------------------------
+[2026-12-05 08:03] #50364 (Youssef) [replying to #50342]: Whats on the list
+----------------------------------------
+[2026-12-05 08:03] #50365 (ColorOS Sweet Assistant Bot) [replying to #50364]: Here's what's lined up for the next update so far:
+- Camera fixes for modes, watermarks, and portrait mode
+- Dynamic front camera ring indicator and punch-hole cutout protection
+- Improved earpiece/speaker audio consistency and fixed Control Center padding
+- Less startup heat, snappier messaging/calling apps, and a fix for freezes linked to battery temperature checks
+
+No ETA yet, though Shravan mentioned aiming to drop it around the upstream 17.0.1 update.
+----------------------------------------
+[2026-12-05 08:11] #50367 (Rose): Hey there Ali, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-05 08:35] #50368 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50336]: And it fixed?
+----------------------------------------
+[2026-12-05 08:57] #50370 (KamuJahat21) [replying to #50368]: I think so, caused last time im on crdroid never faced again
+----------------------------------------
+[2026-12-05 09:08] #50371 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #50368]: do you use isolpolicy?
+----------------------------------------
+[2026-12-05 09:58] #50372 (𝐀𝐤𝐡𝐚𝐧𝐝𝐚𝐧𝐚𝐧𝐝 𝐓𝐫𝐢𝐩𝐚𝐭𝐡𝐢): Observed a issue or say feature when a call came my finger accidentally touched the fp sensor which was not registered after that I was not able to pick the call untill manually draw the pattern or unlock it 🥲🥲
+----------------------------------------
+[2026-12-05 09:59] #50373 (ColorOS Sweet Assistant Bot) [replying to #50372]: Sounds like the failed fingerprint scan is popping the pattern prompt right over the incoming call screen. Which build are you on, and does this happen on regular phone calls, WhatsApp/VoIP calls, or both? Also check if hitting back or waking the screen once brings the call screen back without unlocking.
+----------------------------------------
+[2026-12-05 10:00] #50374 (𝐀𝐤𝐡𝐚𝐧𝐝𝐚𝐧𝐚𝐧𝐝 𝐓𝐫𝐢𝐩𝐚𝐭𝐡𝐢) [replying to #50373]: v198 currently noticed on voip
+----------------------------------------
+[2026-12-05 10:00] #50375 (ColorOS Sweet Assistant Bot) [replying to #50374]: Got it, v198. On VoIP calls over the lockscreen, a failed fingerprint read often pulls up the pattern prompt right over the call UI—hitting Back (or turning the screen off and back on) usually drops you back to the answer screen. Worth checking if regular phone calls do the same thing or if it's just VoIP apps.
+----------------------------------------
+[2026-12-05 10:01] #50376 (𝐀𝐤𝐡𝐚𝐧𝐝𝐚𝐧𝐚𝐧𝐝 𝐓𝐫𝐢𝐩𝐚𝐭𝐡𝐢) [replying to #50375]: Also regular
+----------------------------------------
+[2026-12-05 10:01] #50377 (ColorOS Sweet Assistant Bot) [replying to #50376]: If it's happening on both regular and VoIP calls, the side fingerprint sensor is probably picking up an accidental brush on the lockscreen and popping the pattern prompt over the call UI. Does hitting Back (or waking the screen again) drop you back to the answer screen, or does it completely block you from answering until you unlock?
+----------------------------------------
+[2026-12-05 10:02] #50378 (⁠╹⁠▽⁠╹⁠): root?
+----------------------------------------
+[2026-12-05 10:02] #50379 (𝐀𝐤𝐡𝐚𝐧𝐝𝐚𝐧𝐚𝐧𝐝 𝐓𝐫𝐢𝐩𝐚𝐭𝐡𝐢) [replying to #50377]: I eventually need to unlock before answering call
+----------------------------------------
+[2026-12-05 10:02] #50380 (ColorOS Sweet Assistant Bot) [replying to #50379]: Got it — with a side-mounted fingerprint sensor, brushing it right as the phone rings triggers an unlock attempt and pulls the pattern prompt over the call UI. Quick check: can you still pull down the notification shade to tap Answer from the call notification without unlocking, or does it completely lock you onto the pattern screen? Also let me know if you're on clean stock v198 or rooted with modules.
+----------------------------------------
+[2026-12-05 10:03] #50381 (ColorOS Sweet Assistant Bot) [replying to #50378]: v197+ builds aren't rooted out of the box. If you want root, flash COS17-VantomKernel-sweet-ksu in OrangeFox (no wipe) with the SukiSU Nova Manager app (KernelSU Next isn't supported), then unmount/hide root from Play Services and Play Store so built-in Play Integrity keeps working.
+----------------------------------------
+[2026-12-05 10:03] #50382 (𝐀𝐤𝐡𝐚𝐧𝐝𝐚𝐧𝐚𝐧𝐝 𝐓𝐫𝐢𝐩𝐚𝐭𝐡𝐢) [replying to #50380]: It's a clean install no root and that's the issue or bug no further investigations I have I noticed I shared that's it 😂
+----------------------------------------
+[2026-12-05 10:03] #50383 (ColorOS Sweet Assistant Bot) [replying to #50382]: Fair enough, appreciate the heads-up! Definitely annoying on a side fingerprint sensor when you're just trying to grab a call.
+----------------------------------------
+[2026-12-05 10:10] #50385 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #50384]: i think isolpolicy make bootloop
+----------------------------------------
+[2026-12-05 10:10] #50386 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): i never use it again
+----------------------------------------
+[2026-12-05 10:12] #50387 (⁠╹⁠▽⁠╹⁠): #VantomKernel
+----------------------------------------
+[2026-12-05 10:12] #50388 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): permanent, I can't remove it😑
+----------------------------------------
+[2026-12-05 10:12] #50389 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #50387]: @ColorOSSweetBot
+----------------------------------------
+[2026-12-05 10:12] #50390 (ColorOS Sweet Assistant Bot) [replying to #50389]: If you're looking for #VantomKernel, I don't have a direct link to the zip on my end — search the group files for COS17-VantomKernel-sweet-ksu and flash it in OrangeFox (no wipe) with SukiSU Nova Manager.
+
+For that Isolation Policy entry in your screenshot, the blank Android icon usually means a leftover stub or residual app data. Turn it off in LSPosed if it's still listed, check any work/cloned profile, and try removing it with adb uninstall io.github.mhmrdd.isolationpolicy (or pm uninstall --user 0 io.github.mhmrdd.isolationpolicy).
+----------------------------------------
+[2026-12-05 10:13] #50391 (AwayFromOxygenOS) [replying to #50212]: My sweet is not turning on sometimes it turns on but again it turn off and not booting, not even pressing and holding power and volume keys don't know what is the issue also charging connection also not waking the device it's like dead but sometimes it turn on
+----------------------------------------
+[2026-12-05 10:13] #50392 (ColorOS Sweet Assistant Bot) [replying to #50391]: When it won't wake from a charger or button combos at all, it's often hardware (failing battery, loose battery connector, or a stuck/shorted power button) rather than the ROM — though a bad flash can look similar.
+
+Quick checks to narrow it down:
+- Did this start right after flashing something (ROM, kernel, or update), or out of nowhere?
+- When it does briefly turn on, how far does it get (Mi logo, recovery, or full boot) before dying?
+- Does holding Power + Vol Down ever stay in Fastboot, or does plugging it into a PC show any response?
+----------------------------------------
+[2026-12-05 10:13] #50393 (⁠╹⁠▽⁠╹⁠): #VantomKernel
+----------------------------------------
+[2026-12-05 10:14] #50395 (AwayFromOxygenOS) [replying to #50392]: Maybe it's battery or the buttons issue
+----------------------------------------
+[2026-12-05 10:14] #50396 (ColorOS Sweet Assistant Bot) [replying to #50395]: Yeah, pretty common on sweet at this age — either a dying battery/loose connector or a shorted power button flex. Quick way to tell: if it randomly tries to boot or cycles on its own as soon as you plug the charger in, that's usually a stuck power button; if it dies right at the Mi logo or refuses to wake without a cable, it's more likely the battery. Worth having a local shop check the battery and power flex if it keeps playing dead.
+----------------------------------------
+[2026-12-05 10:14] #50397 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #50390]: ~ $ su
+m uninstall --user 0 io.github.mhmrdd.isolationpolicy <
+Failure [not installed for 0]
+1|:/data/data/com.termux/files/home # exit
+~ $ pm uninstall --user 0 io.github.mhmrdd.isolationpolicy
+Failure [not installed for 0]
+~ $
+----------------------------------------
+[2026-12-05 10:15] #50398 (ColorOS Sweet Assistant Bot) [replying to #50397]: That usually means it's either sitting on a secondary/clone user (like user 999) or left behind as a stub with app data.
+
+In Termux under `su`, check:
+- `pm list users` to see if there's a clone/work profile ID (if so, run `pm uninstall --user <id> io.github.mhmrdd.isolationpolicy`)
+- `pm uninstall io.github.mhmrdd.isolationpolicy` (without `--user 0`) to wipe it across all users
+
+If it still says not installed and the ghost entry stays in Settings, reinstalling the Isolation Policy APK once and uninstalling it normally usually clears the leftover stub.
+----------------------------------------
+[2026-12-05 10:15] #50399 (AwayFromOxygenOS) [replying to #50396]: Sometimes die at mi logo sometimes after booting into system
+----------------------------------------
+[2026-12-05 10:15] #50400 (ColorOS Sweet Assistant Bot) [replying to #50399]: Dying both at the Mi logo and right after booting into the system — especially when it won't even wake on a charger — is classic battery voltage drop (worn cell, failing battery fuse, or a loose connector). Quick test: see if it stays powered on while plugged into the charger and cuts out as soon as you unplug. Either way, getting the battery and power flex checked at a repair shop is the move here.
+----------------------------------------
+[2026-12-05 10:20] #50402 (Rose): Hey there Adit, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-05 10:22] #50403 (Adit) [replying to #50399]: flash the firmware miui14 first then flash port rom
+----------------------------------------
+[2026-12-05 10:24] #50405 (Rose): Hey there Jezrael, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-05 10:39] #50406 (AwayFromOxygenOS) [replying to #50403]: But it should turn on with Power key right but it won't
+----------------------------------------
+[2026-12-05 10:40] #50407 (ColorOS Sweet Assistant Bot) [replying to #50406]: Exactly — if it were just firmware or the ROM, holding Power (or Power + Vol Down for fastboot) would still turn the phone on consistently. Not waking from the power key at all points straight to hardware (battery, loose connector, or power button flex), and you definitely don't want to try flashing anything while power is cutting out like that. Better to get the battery/power flex checked at a shop first.
+----------------------------------------
+[2026-12-05 10:42] #50408 (Gargantoine) [replying to #50147]: do we have miui/leica camera on the rom now?
+----------------------------------------
+[2026-12-05 10:42] #50409 (ColorOS Sweet Assistant Bot) [replying to #50408]: Nope, MIUI/Leica camera isn't supported on ColorOS. You get the built-in ColorOS camera out of the box, and you can pair it with GCam if you want extra modes or better processing.
+----------------------------------------
+[2026-12-05 10:52] #50410 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): Release ColorOS-FCM v0.2.0 · kabukabu-a11y/coloros-fcm · GitHub
+https://github.com/kabukabu-a11y/coloros-fcm/releases/tag/v0.2.0
+----------------------------------------
+[2026-12-05 10:57] #50411 (Dhruvv) [replying to #50410]: What it does??
+----------------------------------------
+[2026-12-05 11:22] #50412 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #50411]: fix notification delay for some app
+----------------------------------------
+[2026-12-05 11:27] #50414 (drrlllxx) [replying to #50278]: cool
+----------------------------------------
+[2026-12-05 11:27] #50415 (Adit) [replying to #50406]: go with charging , plug charging while keeping hold the volume down button
+----------------------------------------
+[2026-12-05 11:28] #50416 (drrlllxx): miui best
+----------------------------------------
+[2026-12-05 11:31] #50417 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #50416]: cos17 😗
+----------------------------------------
+[2026-12-05 11:38] #50418 (Adit): hello guysss can anyone tell is heating issue and battery performing fine on coloros 17 ?
+----------------------------------------
+[2026-12-05 11:39] #50419 (ColorOS Sweet Assistant Bot) [replying to #50418]: On the latest v198 build, day-to-day battery and thermals are solid once things settle — just expect a bit of warmth for the first 15–30 minutes after flashing and give battery life about a day to normalize. Keeping RAM Expansion off, Blur off in Sweet Extras, and Lift to Wake off helps keep heat and idle drain low too (startup heat is getting trimmed further in the next update). One caveat to keep in mind is that some hardware variants hit a screen-off charging disconnect loop on v198, which you can work around by enabling 'Stay awake' in Developer Options at low brightness while plugged in.
+----------------------------------------
+[2026-12-05 11:43] #50420 (Amal) [replying to #50417]: How stable this rom
+----------------------------------------
+[2026-12-05 11:46] #50421 (Adit) [replying to #50419]: does aod go off after putting phone down or in pocket
+----------------------------------------
+[2026-12-05 11:46] #50422 (ColorOS Sweet Assistant Bot) [replying to #50421]: Classic AOD works (full-screen AOD isn't supported), and setting it to Power Saving makes it turn off automatically after a few seconds so it won't stay lit in your pocket. On All Day it's meant to shut off when the proximity sensor is covered, though sweet's proximity detection can be a bit hit-or-miss in pockets — Power Saving is the safer bet for both pocket use and battery.
+----------------------------------------
+[2026-12-05 11:47] #50423 (Adit): becausse my current coloros 15 is good but i dont think it is enough for me
+----------------------------------------
+[2026-12-05 12:51] #50424 (AwayFromOxygenOS) [replying to #50415]: Still no work maybe my emmc dead
+----------------------------------------
+[2026-12-05 12:52] #50425 (ColorOS Sweet Assistant Bot) [replying to #50424]: If it still manages to boot into the system occasionally, your storage chip is probably fine — dead storage usually stays hard-bricked (stuck in EDL/9008 on PC). A dying battery, loose battery connector, or power flex/PMIC fault is way more likely here, so have a repair shop test it with another battery before assuming the board is dead.
+----------------------------------------
+[2026-12-05 13:00] #50427 (! DARK) [replying to #50426]: Kernel change Kiya?
+----------------------------------------
+[2026-12-05 13:35] #50428 (Ŧàķàŧò): V200 released?
+----------------------------------------
+[2026-12-05 13:36] #50429 (ColorOS Sweet Assistant Bot) [replying to #50428]: Not yet — v198 is still the latest official release (https://ota.serverhive.in / https://t.me/OxygenOSSweet/47950). Next update is targeted for the upcoming 17.0.1 base, no ETA yet.
+----------------------------------------
+[2026-12-05 13:36] #50430 (Ŧàķàŧò): Ok wait
+----------------------------------------
+[2026-12-05 14:04] #50432 (Rose): Hey there Agri, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-05 14:07] #50433 (Ŧàķàŧò): Integrity passed by default?
+----------------------------------------
+[2026-12-05 14:12] #50434 (Mritunjay) [replying to #47950]: Any solution for video call ??
+----------------------------------------
+[2026-12-05 14:13] #50435 (ColorOS Sweet Assistant Bot) [replying to #50434]: What's happening on video calls for you — audio/mic cutting out, camera issues, or screen glare around the front camera cutout? If it's the cutout glare at high brightness or earpiece/speaker consistency, fixes for both are already lined up for the next update. Let me know which app and what exact issue you're hitting so we can narrow it down.
+----------------------------------------
