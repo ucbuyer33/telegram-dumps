@@ -17282,3 +17282,347 @@ Are you rooted or using any spoofing modules right now?
 ----------------------------------------
 [2026-12-05 23:09] #50566 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #50556]: Settings > Sweet Extras > import keybox.xml
 ----------------------------------------
+[2026-12-05 23:48] #50569 (Rose): Hey there ax3l_0x_x, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-05 23:51] #50573 (ColorOS Sweet Assistant Bot) [replying to #50570]: Your Sweet Extras screenshot shows why—that imported keybox.xml is already flagged `REVOKED (KEY_COMPROMISE)` by Google, so it won't pass Device or Strong. You'll need a non-revoked keybox.xml (you can verify with "Check Status" right there) and an updated PIF profile under `Play Integrity & Targets`.
+
+Since `MEETS_BASIC_INTEGRITY` is also failing, clear Play Store / Play Services cache after swapping it—and if you're rooted, make sure UMOUNT is enabled for Play Services and Play Store in SukiSU Nova, keep them out of LSPosed scope, and remove any extra integrity modules like AlwaysStrong [Inject].
+----------------------------------------
+[2026-12-05 23:56] #50574 (Sinope [N9500/sweet]) [replying to #50573]: My Phone is actually not that hard when i try to Open Apps and Close them quickly it just stutters so much can you Note that (it doesn't lag on 60hz i tested both and my eyes definitely doesn't lie) and yes i got blur disabled 120 Hz enabled when testing
+----------------------------------------
+[2026-12-05 23:56] #50575 (ColorOS Sweet Assistant Bot) [replying to #50574]: If you're still on v182, updating to v198 first is your best move—v197 brought major 120Hz smoothness and responsiveness improvements, and v198 tuned memory management for faster app switching (via Software Update or https://ota.serverhive.in). Also make sure RAM Expansion is turned off, since that commonly causes stutters when rapidly opening and closing apps. If you've already updated to v198 and it's still stuttering at 120Hz after settling, let me know if you're on the stock kernel or running any modules.
+----------------------------------------
+[2026-12-05 23:57] #50576 (Sinope [N9500/sweet]) [replying to #50575]: im on v198
+----------------------------------------
+[2026-12-05 23:57] #50577 (ColorOS Sweet Assistant Bot) [replying to #50576]: Gotcha, good to know you're already on v198. A few quick things to check for 120Hz app-switch stutters:
+- Make sure RAM Expansion is off in Settings — it commonly causes hiccups when opening and closing apps quickly.
+- Check your Display refresh rate setting and keep it forced to 120Hz rather than Auto so it isn't stepping down mid-transition.
+- If you only just updated to v198, give it a little time to settle.
+
+If it still stutters after checking those, let me know if you're on the 6GB or 8GB model and whether you're running the stock kernel or any root modules.
+----------------------------------------
+[2026-12-05 23:58] #50578 (Sinope [N9500/sweet]) [replying to #50577]: i dont have any Custom kernel It's The one you guys gave me also i got 8gb ram and i have mem expansion disabled Note that to the devs ig and i dont have any custom modules
+----------------------------------------
+[2026-12-05 23:58] #50579 (ColorOS Sweet Assistant Bot) [replying to #50578]: Got it—stock v198 on 8GB with RAM Expansion and Blur off rules out the usual suspects. Double-check that Power Saving mode isn't active and that Display refresh rate is set to 120Hz rather than Auto (and see if it only happens when the phone is warm). If it still stutters at 120Hz while 60Hz stays smooth, drop a quick screen recording showing the rapid open/close lag so there's something concrete to check—nobody else has reported this on v198 yet.
+----------------------------------------
+[2026-12-05 23:58] #50580 (Sinope [N9500/sweet]) [replying to #50579]: power save Mode is not enabled its not in auto mode
+----------------------------------------
+[2026-12-05 23:59] #50581 (ColorOS Sweet Assistant Bot) [replying to #50580]: Fair enough, that rules out all the usual settings. Does it still stutter when the phone is completely cool, or mainly when it warms up? You could also try toggling 'Disable HW overlays' in Developer Options to see if the animations smooth out—otherwise drop a quick screen recording of the rapid open/close stutter so we can see what the frame drops look like.
+----------------------------------------
+[2026-12-05 23:59] #50582 (Sinope [N9500/sweet]) [replying to #50581]: it still stutters when its warm also it almost uses 6gb of ram in The background
+----------------------------------------
+[2026-12-05 23:59] #50583 (ColorOS Sweet Assistant Bot) [replying to #50582]: Using around 6 GB out of 8 GB is actually normal on ColorOS—Android keeps apps cached in RAM so things reopen faster rather than leaving memory idle. For the stutter, if it's mainly happening once the phone warms up, that's usually thermal throttling stepping down CPU/GPU clocks, which is much more noticeable at 120Hz than 60Hz. Does it stay smooth when the phone is completely cool, and is anything in Battery usage keeping it warm in the background?
+----------------------------------------
+[2026-12-06 00:00] #50586 (ColorOS Sweet Assistant Bot) [replying to #50584]: Nice, that imported keybox shows valid and not revoked, so the keybox side is good. Is Play Integrity passing for you now after removing AlwaysStrong [Inject]?
+
+If it's still failing, make sure UMOUNT is enabled for Play Services and Play Store in SukiSU Nova (and keep them out of LSPosed scope), tap Play Integrity profile (PIF) right below in Sweet Extras to update it if needed, then clear Play Store/Play Services cache and re-check.
+----------------------------------------
+[2026-12-06 00:00] #50587 (Sinope [N9500/sweet]) [replying to #50585]: give file yo
+----------------------------------------
+[2026-12-06 00:00] #50588 (ColorOS Sweet Assistant Bot) [replying to #50585]: All green—Strong Integrity is passing cleanly now, you're all set!
+----------------------------------------
+[2026-12-06 00:00] #50589 (Sinope [N9500/sweet]) [replying to #50583]: genius My phones cpu is warm too it doesn't overheat much
+----------------------------------------
+[2026-12-06 00:01] #50591 (ColorOS Sweet Assistant Bot) [replying to #50589]: My bad, misread you there—if it's just normal light warmth and not actually overheating, thermal throttling isn't the culprit. Did toggling 'Disable HW overlays' in Developer Options make any difference on the 120Hz transitions? Also let me know if you're on the stock launcher or a third-party one, and if you just updated to v198 today.
+----------------------------------------
+[2026-12-06 00:03] #50592 (ax3l_0x_x) [replying to #50590]: Thanks a lot, bro.
+----------------------------------------
+[2026-12-06 00:06] #50593 (Karim) [replying to #50592]: You're welcome bro
+----------------------------------------
+[2026-12-06 00:14] #50594 (! DARK) [replying to #50488]: Mera nhi hua esa konse verm pe hai?
+----------------------------------------
+[2026-12-06 03:14] #50595 (Ŧàķàŧò): Nice
+----------------------------------------
+[2026-12-06 03:19] #50597 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50596]: BB health?
+----------------------------------------
+[2026-12-06 03:19] #50599 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50598]: Wow awesome
+----------------------------------------
+[2026-12-06 03:20] #50600 (Dhruvv) [replying to #50599]: Mine 90 
+Shown by this rom
+----------------------------------------
+[2026-12-06 03:21] #50601 (Dhruvv) [replying to #50591]: Hey, does our rom have inbuilt root 
+
+And which one?
+----------------------------------------
+[2026-12-06 03:21] #50602 (ColorOS Sweet Assistant Bot) [replying to #50601]: Nope, v197+ builds (including v198) ship non-rooted out of the box, and Play Integrity is already built in without needing root. If you do want root, flash COS17-VantomKernel-sweet-ksu in OrangeFox (no wipe) and use SukiSU Nova Manager (KernelSU Next isn't supported).
+----------------------------------------
+[2026-12-06 03:21] #50603 (Dhruvv) [replying to #50602]: Does it not wipe my any kind of data?
+----------------------------------------
+[2026-12-06 03:21] #50604 (ColorOS Sweet Assistant Bot) [replying to #50603]: Nope, flashing the kernel zip in OrangeFox won't wipe any of your data—just flash it directly and reboot (don't Format Data or wipe anything). Backing up boot and dtbo in OrangeFox beforehand is still a good habit in case you ever want to revert easily.
+----------------------------------------
+[2026-12-06 03:21] #50605 (Ŧàķàŧò): 3h 15 minutes social and etc
+4 h 49 minutes youtube
+----------------------------------------
+[2026-12-06 03:36] #50606 (AwayFromOxygenOS) [replying to #50594]: Vahi coloros lite me hua
+----------------------------------------
+[2026-12-06 03:36] #50607 (AwayFromOxygenOS): Me rom change nhi karta jyada
+----------------------------------------
+[2026-12-06 03:37] #50608 (AwayFromOxygenOS): Fir bhi kese hua pata nhi
+----------------------------------------
+[2026-12-06 03:39] #50609 (Ŧàķàŧò): Charging speed without modules.
+Block and cable old 18w original xiaomi
+----------------------------------------
+[2026-12-06 03:56] #50610 (Dhruvv): Unable to sign in
+----------------------------------------
+[2026-12-06 03:57] #50611 (Dhruvv) [replying to #50507]: Unable to sign in
+----------------------------------------
+[2026-12-06 03:57] #50612 (ColorOS Sweet Assistant Bot) [replying to #50611]: What happens when you tap "Sign in" in Zen Space—does it throw an error, spin endlessly, or just do nothing? Also let me know which ROM build you're on.
+
+Just a heads-up, Oppo/HeyTap account sign-in can be hit-or-miss on ports (and is mostly just for syncing Zen data/medals), so it may not work depending on your build or region.
+----------------------------------------
+[2026-12-06 04:02] #50613 (Dhruvv) [replying to #50612]: Do nothing
+V198
+----------------------------------------
+[2026-12-06 04:02] #50614 (ColorOS Sweet Assistant Bot) [replying to #50613]: Yeah, if tapping Sign in does nothing, Oppo account login isn't active on this build so there's nothing for it to open. You can still use Zen Space normally offline though—the only thing missing without signing in is cloud sync for your stats and medals.
+----------------------------------------
+[2026-12-06 04:03] #50615 (Dhruvv) [replying to #50614]: I have signed in with my oneplus account in setting 
+And now it can't be done here. 
+I'm on v198 btw
+----------------------------------------
+[2026-12-06 04:04] #50616 (ColorOS Sweet Assistant Bot) [replying to #50615]: Yeah, signing into your OnePlus account in Settings doesn't carry over into Zen Space on v198 — its in-app sign-in isn't working properly on the port. You can try force-stopping Zen Space or clearing its app data in App info so it re-checks your Settings login, though if tapping Sign in still does nothing, cloud sync and medals simply won't work right now and you'll just have to use Zen Space offline.
+----------------------------------------
+[2026-12-06 04:07] #50617 (Dhruvv) [replying to #50616]: Faah, I did nothing 
+But it shows this 
+
+How to fix it
+----------------------------------------
+[2026-12-06 04:07] #50618 (ColorOS Sweet Assistant Bot) [replying to #50617]: You didn't break anything—Google just revoked the built-in keybox that shipped with v198, so everyone on stock gets all red until it's swapped.
+
+To fix it:
+- Grab a non-revoked keybox.xml (Karim shared a working one earlier here: https://t.me/OxygenOSSweet/50590 — save it to Downloads)
+- Go to Settings -> Sweet Extras -> Attestation & Keybox and import it (or try fetching one there)
+- Open Settings -> Sweet Extras -> Play Integrity & Targets and update the PIF profile
+- Clear cache for Google Play Store and Google Play Services, then re-check
+
+(If you ended up rooting with VantomKernel later, let me know since there's a couple extra UMOUNT toggles to flip in SukiSU Nova.)
+----------------------------------------
+[2026-12-06 04:12] #50620 (Dhruvv) [replying to #50618]: Not able to find that import button
+----------------------------------------
+[2026-12-06 04:12] #50621 (ColorOS Sweet Assistant Bot) [replying to #50620]: Tap Cancel on that Attestation Security Patch popup first—the "Import keybox.xml" button is right at the top under Hardware Keybox (next to Check Status), it's just dimmed behind the dialog right now.
+
+Once you import a fresh keybox.xml (like the one Karim shared at https://t.me/OxygenOSSweet/50590), tap "Restart GMS & Play Store" at the bottom of that same page and check Play Integrity again.
+----------------------------------------
+[2026-12-06 04:13] #50622 (Dhruvv) [replying to #50621]: Done thanks
+----------------------------------------
+[2026-12-06 04:14] #50623 (ColorOS Sweet Assistant Bot) [replying to #50622]: No problem, glad you got it sorted!
+----------------------------------------
+[2026-12-06 04:18] #50624 (KamuJahat21) [replying to #50611]: I can login, but i never try zen mode again since i got boot loop last time. 
+Do u ever try zen mode?
+----------------------------------------
+[2026-12-06 04:24] #50626 (Dhruvv) [replying to #50625]: I always used it on my realme phone 😂
+----------------------------------------
+[2026-12-06 04:24] #50627 (KamuJahat21) [replying to #50626]: On this rom?
+----------------------------------------
+[2026-12-06 04:24] #50628 (Dhruvv) [replying to #50612]: Now it got signed in finally
+----------------------------------------
+[2026-12-06 04:24] #50629 (ColorOS Sweet Assistant Bot) [replying to #50628]: Nice, glad it finally went through! Did it kick in after you fixed Play Integrity and restarted GMS, or did it just take a bit to sync?
+----------------------------------------
+[2026-12-06 04:25] #50630 (Dhruvv) [replying to #50627]: I checked and it works on this rom too 
+
+And my narzo phone too
+----------------------------------------
+[2026-12-06 04:26] #50631 (KamuJahat21) [replying to #50630]: No soft reboot after counting down to start zen mode?
+----------------------------------------
+[2026-12-06 04:28] #50632 (Dhruvv) [replying to #50631]: Didn't understand lol
+----------------------------------------
+[2026-12-06 04:28] #50633 (Dhruvv) [replying to #50629]: What's action mode in our camera app
+----------------------------------------
+[2026-12-06 04:28] #50634 (ColorOS Sweet Assistant Bot) [replying to #50633]: Action Mode (the running-person toggle in Photo mode) bumps up the shutter speed to freeze fast-moving subjects like pets or sports with less motion blur, and works best in good lighting. Just keep in mind sweet doesn't have OIS and software video stabilization isn't supported on the port, so if you want cleaner action shots in dimmer light or steadier video, GCam is usually the better option.
+----------------------------------------
+[2026-12-06 04:28] #50635 (Dhruvv) [replying to #50634]: You still didn't shared me the gcam
+----------------------------------------
+[2026-12-06 04:29] #50637 (ColorOS Sweet Assistant Bot) [replying to #50635]: My bad—I don't have a specific GCam APK or XML link saved here to drop directly. Grabbing a recent port like AGC, LMC 8.4, or BSG from Celso Azevedo's GCam hub (or checking a Redmi Note 10 Pro photography group for a sweet XML) works well, or maybe someone here has their go-to APK/XML handy to share.
+----------------------------------------
+[2026-12-06 04:29] #50639 (Rose) [replying to #50638]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-06 04:30] #50642 (KamuJahat21) [replying to #50632]: Last time i tried deep zen for 1 min, after tapping start and counting down to enter zen mode phone soft reboot and bootloop.
+----------------------------------------
+[2026-12-06 04:32] #50643 (Dhruvv) [replying to #50642]: Oops, I tried work mode and it worked great
+----------------------------------------
+[2026-12-06 04:33] #50644 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50600]: Really 🫢☺️☺️
+----------------------------------------
+[2026-12-06 04:34] #50645 (Dhruvv) [replying to #50644]: Yess 😁
+----------------------------------------
+[2026-12-06 04:34] #50647 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50646]: Did you change the battery?
+----------------------------------------
+[2026-12-06 04:35] #50648 (Dhruvv) [replying to #50647]: Yeah but when, I forgot
+----------------------------------------
+[2026-12-06 04:35] #50649 (KamuJahat21) [replying to #50643]: Ok, thanks for your info..
+I didn't try work and study mode.
+----------------------------------------
+[2026-12-06 04:36] #50650 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50648]: Oh that's the reason 
+Mine 77 without change
+----------------------------------------
+[2026-12-06 04:36] #50651 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): Anybody knows origios port ROM?
+----------------------------------------
+[2026-12-06 04:36] #50652 (Dhruvv) [replying to #50649]: Ohh sed
+----------------------------------------
+[2026-12-06 04:36] #50653 (Dhruvv) [replying to #50650]: Ohh that's great
+----------------------------------------
+[2026-12-06 04:37] #50654 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): @starlightmii
+----------------------------------------
+[2026-12-06 04:37] #50655 (Dhruvv) [replying to #50651]: But it won't be that much perfect like this rom 😁
+----------------------------------------
+[2026-12-06 04:37] #50656 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50655]: Available for this device?
+----------------------------------------
+[2026-12-06 04:37] #50657 (Dhruvv) [replying to #50656]: Don't know... 
+Never tried
+----------------------------------------
+[2026-12-06 04:37] #50658 (Dhruvv) [replying to #50656]: Already have 2 upper mid range originos 6 device 😂
+----------------------------------------
+[2026-12-06 04:38] #50659 (Dhruvv): Not interested in one more 😂
+----------------------------------------
+[2026-12-06 04:38] #50660 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50659]: Ohh good
+----------------------------------------
+[2026-12-06 04:39] #50661 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): COS is the best for now among all android OS
+----------------------------------------
+[2026-12-06 04:42] #50662 (Dhruvv) [replying to #50661]: Yeah correct 
+But wanna try oneui once in my life
+----------------------------------------
+[2026-12-06 04:44] #50663 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50662]: Same here
+----------------------------------------
+[2026-12-06 04:45] #50664 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50662]: Reason 
+OnePlus 
+Realme
+Oppo
+3 Brand one investment ( no android skin will beat it for now)
+----------------------------------------
+[2026-12-06 04:46] #50665 (Pratyaksh): hi how long is first boot supposed to take ?
+----------------------------------------
+[2026-12-06 04:47] #50666 (ColorOS Sweet Assistant Bot) [replying to #50665]: Usually around 3–5 minutes, sometimes up to ~8–10 mins on a fresh flash. If it's been stuck past 10–15 minutes or keeps looping, let me know how long it's been sitting there and whether you formatted data ('yes') in OrangeFox after flashing (or if you came from AOSP / are on sweetin).
+----------------------------------------
+[2026-12-06 04:48] #50667 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50665]: Sometimes force reboot it mandatory
+----------------------------------------
+[2026-12-06 04:48] #50668 (Pratyaksh) [replying to #50666]: yeah nvm it booted. took 4 minutes-ish.
+----------------------------------------
+[2026-12-06 04:48] #50669 (Pratyaksh) [replying to #50667]: thanks !
+----------------------------------------
+[2026-12-06 04:48] #50670 (ColorOS Sweet Assistant Bot) [replying to #50668]: Nice, right on schedule! Expect a bit of warmth and occasional lag for the first 15-30 minutes while initial background optimization finishes up, then it'll smooth right out.
+----------------------------------------
+[2026-12-06 04:54] #50671 (Pratyaksh) [replying to #50670]: got it. but my front camera isn't working?
+----------------------------------------
+[2026-12-06 04:54] #50672 (ColorOS Sweet Assistant Bot) [replying to #50671]: What happens when you switch to it—black screen, freeze, or does the camera app crash? Try clearing Camera app data or checking the front cam in another app (like WhatsApp or GCam) to see if it's system-wide. Also let me know which build you flashed, what ROM/firmware you came from, and whether it was working right before flashing.
+----------------------------------------
+[2026-12-06 04:54] #50673 (Pratyaksh) [replying to #50672]: systemwide. came from derpfest 17
+----------------------------------------
+[2026-12-06 04:54] #50674 (Pratyaksh): black screen
+----------------------------------------
+[2026-12-06 04:55] #50675 (ColorOS Sweet Assistant Bot) [replying to #50673]: Coming from DerpFest 17 (AOSP), did you flash the standalone Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip) before flashing ColorOS? Skipping that when moving from AOSP can break camera and sensors—if you didn't, flashing that firmware zip in OrangeFox is the first thing to try.
+
+Also let me know which ColorOS build you flashed (v198?), whether your phone is sweet or sweetin, and if the front cam was working fine on DerpFest right before.
+----------------------------------------
+[2026-12-06 04:55] #50676 (Pratyaksh) [replying to #50675]: no - sadly. i didn't flash. and yes i flashed 198 - sweetin. was fine on derpfest.
+----------------------------------------
+[2026-12-06 04:55] #50677 (ColorOS Sweet Assistant Bot) [replying to #50676]: That explains it—coming from AOSP on sweetin without flashing the Global MIUI 14 firmware often breaks camera/sensors.
+
+Try this first:
+- Grab the standalone ~100 MB fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip (make sure it's the firmware-only zip, not full MIUI).
+- Boot into OrangeFox, flash the firmware zip directly (no wipe needed first), and reboot.
+
+If the front cam is still black after booting with the firmware flashed, boot back into OrangeFox, flash the v198 ROM zip again after the firmware, Format Data ('yes'), and reboot (since it's a fresh install anyway). Let me know if it comes back up!
+----------------------------------------
+[2026-12-06 04:55] #50678 (Pratyaksh) [replying to #50677]: share link
+----------------------------------------
+[2026-12-06 04:55] #50679 (ColorOS Sweet Assistant Bot) [replying to #50678]: I don't have a direct download link saved on hand—grab `fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip` from Xiaomi Firmware Updater (look under `sweet` -> Global V14.0.2.0.TKFMIXM and pick the ~100 MB Firmware-only package, not the full MIUI ROM) or check the group's shared files, or maybe someone here can drop the zip directly.
+----------------------------------------
+[2026-12-06 04:59] #50680 (Pratyaksh) [replying to #50677]: can i sideload fw?
+----------------------------------------
+[2026-12-06 04:59] #50681 (Pratyaksh): using adb sideload
+----------------------------------------
+[2026-12-06 04:59] #50682 (ColorOS Sweet Assistant Bot) [replying to #50680]: Yep, you can sideload it in OrangeFox—go to Menu -> ADB & Sideload, swipe to start, and run `adb sideload fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip` from your PC (no wipe needed), then reboot to system. Just make sure it's the ~100 MB firmware-only zip and not the full MIUI ROM.
+----------------------------------------
+[2026-12-06 05:00] #50683 (Dhruvv) [replying to #50664]: Yeah correct 💯 
+
+Most glorious and perfect ui ❤️
+----------------------------------------
+[2026-12-06 05:00] #50684 (Pratyaksh) [replying to #50683]: though i did notice we dont have contour glow
+----------------------------------------
+[2026-12-06 05:01] #50685 (Pratyaksh): enabling it does nothing
+----------------------------------------
+[2026-12-06 05:01] #50686 (Pratyaksh): also in the quick settings panel, there's too much gap on the left and right side (padding)
+----------------------------------------
+[2026-12-06 05:02] #50687 (Pratyaksh) [replying to #50682]: did. front cam still no work - same black screen. back cam works tho.
+----------------------------------------
+[2026-12-06 05:02] #50688 (ColorOS Sweet Assistant Bot) [replying to #50686]: The extra left/right padding in Quick Settings on v198 is a known issue — already tracked and lined up for the next update.
+
+As for Contour Glow, where are you toggling it (AOD or Edge Lighting)? A few flagship visual/AOD effects don't work on this port even when the toggle is visible.
+----------------------------------------
+[2026-12-06 05:03] #50689 (ColorOS Sweet Assistant Bot) [replying to #50687]: Weird that the firmware didn't bring it back. Just to rule out the flash setup—did you use official OrangeFox with Format Data (`yes`), and are you completely on the stock kernel? Try clearing Camera app data once, and if the front cam is still black, switch to it to trigger the error and drop a quick `adb logcat -d > logcat.txt` here (or DM `@ColorOSSweetBot`) since you're already plugged into your PC.
+----------------------------------------
+[2026-12-06 05:03] #50690 (Dhruvv) [replying to #50686]: Yes, it will fix in next update
+----------------------------------------
+[2026-12-06 05:03] #50691 (Dhruvv) [replying to #50687]: Camera capture and zoom lens icon gap is also high
+----------------------------------------
+[2026-12-06 05:03] #50692 (Pratyaksh) [replying to #50690]: thanks
+----------------------------------------
+[2026-12-06 05:03] #50693 (Pratyaksh) [replying to #50691]: oh okay, i didnt see that oto but understandable
+----------------------------------------
+[2026-12-06 05:03] #50694 (Dhruvv) [replying to #50684]: Don't know about contour glow
+----------------------------------------
+[2026-12-06 05:04] #50695 (Dhruvv) [replying to #50693]: Yess
+----------------------------------------
+[2026-12-06 05:04] #50696 (Pratyaksh) [replying to #50694]: i actually use op15 and 13r, and they have that glow, so i can easily distinguish
+----------------------------------------
+[2026-12-06 05:04] #50697 (Pratyaksh): im curious what's the source of this port (like which device)
+----------------------------------------
+[2026-12-06 05:04] #50698 (Dhruvv) [replying to #50696]: Ohh I have narzo 90x 
+So can't understand 😂
+----------------------------------------
+[2026-12-06 05:05] #50699 (Dhruvv) [replying to #50697]: Any oneplus device 
+Don't know which one
+----------------------------------------
+[2026-12-06 05:05] #50700 (Pratyaksh) [replying to #50698]: yeah i get that
+----------------------------------------
+[2026-12-06 05:05] #50701 (Pratyaksh) [replying to #50699]: yeah
+----------------------------------------
+[2026-12-06 05:05] #50702 (Pratyaksh): i think technically we can make Contour glow work, just that it would fuck up the performance
+----------------------------------------
+[2026-12-06 05:06] #50703 (Dhruvv) [replying to #50702]: Lol and battery too 😂
+----------------------------------------
+[2026-12-06 05:06] #50704 (Dhruvv) [replying to #50702]: Are you on high??
+----------------------------------------
+[2026-12-06 05:07] #50705 (Pratyaksh) [replying to #50704]: oh what - where is this app accessible?
+----------------------------------------
+[2026-12-06 05:07] #50706 (Dhruvv) [replying to #50697]: @ColorOSSweetBot this rom is ported from which device?
+----------------------------------------
+[2026-12-06 05:07] #50707 (ColorOS Sweet Assistant Bot) [replying to #50706]: We don't share internal port source or build details here, sorry! Let me know if you're running into any issues on the ROM though and I'll help out.
+----------------------------------------
+[2026-12-06 05:07] #50708 (Dhruvv) [replying to #50705]: In the accessibility and convenience
+----------------------------------------
+[2026-12-06 05:07] #50710 (ColorOS Sweet Assistant Bot) [replying to #50709]: haha rules are rules 😅
+----------------------------------------
+[2026-12-06 05:08] #50712 (Pratyaksh) [replying to #50708]: okay, let me check - i am currently reflashing after flashing firmware once
+----------------------------------------
+[2026-12-06 05:08] #50713 (Pratyaksh) [replying to #50711]: that's great thanks so much!!
+----------------------------------------
+[2026-12-06 05:08] #50715 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50684]: Everything has a fix bro
+----------------------------------------
+[2026-12-06 05:09] #50716 (Pratyaksh) [replying to #50715]: currently i need one for front camera 😛
+----------------------------------------
+[2026-12-06 05:09] #50717 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50716]: Glow effect?
+----------------------------------------
+[2026-12-06 05:09] #50718 (Pratyaksh) [replying to #50717]: its just not working - when i flip the camera to front, it goes black. then the back camera stops working as well
+----------------------------------------
+[2026-12-06 05:10] #50719 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50718]: Active it from sweet extras
+----------------------------------------
+[2026-12-06 05:11] #50720 (Pratyaksh) [replying to #50719]: so many things in sweet extras, wow...
+----------------------------------------
+[2026-12-06 05:11] #50721 (ColorOS Sweet Assistant Bot) [replying to #50718]: Sweet Extras doesn't have any camera toggles (it's just Keybox/Play Integrity, blur, and extra dim). If flipping to the front cam goes black and takes the back cam down with it, it's locking up the whole camera whenever it tries to open the front sensor.
+
+Did your reflash after the firmware finish cleanly with Format Data ('yes') in official OrangeFox on the stock kernel? Let me know if it's still doing the exact same thing after a reboot or in GCam.
+----------------------------------------
+[2026-12-06 05:12] #50722 (Pratyaksh) [replying to #50721]: > Did your reflash after the firmware finish cleanly with Format Data ('yes') in official OrangeFox on the stock kernel? Let me know if it's still doing the exact same thing after a reboot or in GCam.
+yes.
+----------------------------------------
