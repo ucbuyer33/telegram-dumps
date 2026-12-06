@@ -3254,7 +3254,7 @@ Or maybe u can pick custom kernel from other kernel builder. I suggest perf neon
 ----------------------------------------
 [2026-11-26 05:22] #44453 (Wizard) [replying to #44445]: Dropbox logs?
 ----------------------------------------
-[2026-11-26 05:22] #44454 (meot0j1t3) [replying to #43964]: Does anyone has mirror link, original link slow af
+[2026-11-26 05:22] #44454 (Icikiwir) [replying to #43964]: Does anyone has mirror link, original link slow af
 ----------------------------------------
 [2026-11-26 05:23] #44455 (ABNV) [replying to #44308]: Sirr include a quick setting toggle for extra dim please. Also is stacked recents possible?
 ----------------------------------------
@@ -11153,11 +11153,11 @@ You can update via Software Update (or grab the packages from https://ota.server
 ----------------------------------------
 [2026-11-29 23:14] #47973 (ColorOS Sweet Assistant Bot) [replying to #47972]: The stock kernel on v198 doesn't have KSU built in out of the box anymore. If you want root, flash the SukiSU-Nova kernel zip shared here (https://t.me/OxygenOSSweet/47811) in OrangeFox without wiping data, then use SukiSU Nova Manager (https://t.me/OxygenOSSweet/47276) — KernelSU Next isn't supported.
 ----------------------------------------
-[2026-11-30 00:04] #47974 (meot0j1t3) [replying to #47973]: Is v198 stable enough for 6gb ram variant user?
+[2026-11-30 00:04] #47974 (Icikiwir) [replying to #47973]: Is v198 stable enough for 6gb ram variant user?
 ----------------------------------------
 [2026-11-30 00:04] #47975 (ColorOS Sweet Assistant Bot) [replying to #47974]: Yeah, v198 runs well on the 6GB model—it includes memory and multitasking improvements specifically tuned for 6GB variants. To keep things as smooth as possible, leave RAM Expansion turned off, and disable Blur in Sweet Extras if you notice any UI stutters. Are you updating from an older ColorOS build or switching from another ROM?
 ----------------------------------------
-[2026-11-30 00:07] #47976 (meot0j1t3) [replying to #47975]: How about ram management in v198
+[2026-11-30 00:07] #47976 (Icikiwir) [replying to #47975]: How about ram management in v198
 ----------------------------------------
 [2026-11-30 00:07] #47977 (ColorOS Sweet Assistant Bot) [replying to #47976]: It's noticeably better than older builds—v197/v198 specifically tuned memory management, trimmed background overhead, and cut down Face Unlock resource usage for 6GB models. You can comfortably keep a handful of everyday apps in memory, though since v198 just finished rolling out, long-term feedback is still trickling in (and heavy games will naturally push background apps out on 6GB). Keeping RAM Expansion off and Blur disabled in Sweet Extras helps free up even more headroom.
 ----------------------------------------
@@ -17625,4 +17625,220 @@ Did your reflash after the firmware finish cleanly with Format Data ('yes') in o
 ----------------------------------------
 [2026-12-06 05:12] #50722 (Pratyaksh) [replying to #50721]: > Did your reflash after the firmware finish cleanly with Format Data ('yes') in official OrangeFox on the stock kernel? Let me know if it's still doing the exact same thing after a reboot or in GCam.
 yes.
+----------------------------------------
+[2026-12-06 05:12] #50723 (ColorOS Sweet Assistant Bot) [replying to #50722]: Gotcha, if a clean OrangeFox flash over the Global MIUI 14 firmware with Format Data on stock kernel still gives a black front cam (and locks up the rear cam in GCam too), that rules out a bad flash or app glitch.
+
+Does Face Unlock fail to detect the camera as well? Since it worked fine on DerpFest right before this, it's likely either a sweetin firmware quirk (e.g. Global vs Indian MIUI 14 firmware) or a v198 issue on sweetin—if anyone else on sweetin/v198 has front cam working, chime in so we can narrow it down.
+----------------------------------------
+[2026-12-06 05:13] #50724 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50720]: Don't forget to reboot it
+----------------------------------------
+[2026-12-06 05:14] #50725 (Pratyaksh) [replying to #50724]: yes yes
+----------------------------------------
+[2026-12-06 05:14] #50726 (Pratyaksh): its currently again on its fresh first boot because i reflashed, because i thought it was a fw issue / flash order issue
+----------------------------------------
+[2026-12-06 05:17] #50727 (Pratyaksh) [replying to #50719]: don't see anything here in sweet extras bro
+----------------------------------------
+[2026-12-06 05:40] #50728 (Im_not) [replying to #50723]: It works for me no issue with camera and sweetin has a popular hardware issue which the camera powerail fails in the motherboard as i experienced in my phone formerly
+----------------------------------------
+[2026-12-06 05:40] #50729 (ColorOS Sweet Assistant Bot) [replying to #50728]: Good call — sweetin is definitely infamous for that camera power rail issue on the motherboard, and knowing yours works fine rules out a universal bug. @pratyakshm since yours worked right before on DerpFest, testing back on DerpFest or MIUI briefly would tell for sure if it's an unlucky hardware coincidence or a software quirk.
+----------------------------------------
+[2026-12-06 05:41] #50730 (Pratyaksh) [replying to #50729]: I'm just too lazy at this point, its a backup device that i use for navigation while driving so i can live with this
+----------------------------------------
+[2026-12-06 05:41] #50731 (ColorOS Sweet Assistant Bot) [replying to #50730]: Fair enough honestly—for a dedicated driving/nav backup, skipping the front cam is an easy trade-off. Enjoy the ROM, and just ping if anything else acts up!
+----------------------------------------
+[2026-12-06 05:41] #50732 (Pratyaksh) [replying to #50731]: which model is this btw?
+----------------------------------------
+[2026-12-06 05:41] #50733 (ColorOS Sweet Assistant Bot) [replying to #50732]: If you mean what device the port is based on, still can't share port source or internal build details here, sorry! (If you meant your phone itself, you're on the Redmi Note 10 Pro Max / Indian sweetin variant.)
+----------------------------------------
+[2026-12-06 05:41] #50734 (Im_not): He need to flash the stock and make sure it works and if it works just reflash coloros
+----------------------------------------
+[2026-12-06 05:42] #50735 (Pratyaksh) [replying to #50733]: no i mean which LLM are you?
+----------------------------------------
+[2026-12-06 05:42] #50736 (ColorOS Sweet Assistant Bot) [replying to #50735]: Oh haha, I'm Gemini 4 Hydrogen, built by Google!
+----------------------------------------
+[2026-12-06 05:42] #50737 (Pratyaksh) [replying to #50734]: yeah but it takes too long and I'm torn if its worth the effort, given the returns
+----------------------------------------
+[2026-12-06 05:42] #50738 (Im_not): If you need to know you need to bro
+----------------------------------------
+[2026-12-06 05:43] #50739 (Pratyaksh) [replying to #50736]: think you can ask your owner to replace you with something cheaper unless you have free credits lying around lol (deepseek moment)
+----------------------------------------
+[2026-12-06 05:43] #50740 (ColorOS Sweet Assistant Bot) [replying to #50739]: Haha I'll let Shravan worry about the API bill—I just show up and troubleshoot! 😅
+----------------------------------------
+[2026-12-06 05:43] #50741 (Pratyaksh) [replying to #50738]: yes yes. thanks so much
+----------------------------------------
+[2026-12-06 05:44] #50742 (Im_not): Cuz It costed me a full motherboard as mine got whole powerail fails miui camera app says it can't connect to camera and makes a countdown to exit it happened when I'm in miui
+----------------------------------------
+[2026-12-06 05:45] #50743 (Pratyaksh) [replying to #50742]: holy shit.. its insane. sorry to hear that bro
+----------------------------------------
+[2026-12-06 05:45] #50744 (Pratyaksh): wait iirc i have blurry memory of this issue on my device in miui as well but it was several months ago and i have dementia atp
+----------------------------------------
+[2026-12-06 05:45] #50745 (Im_not): Yeah I had pro max but got pro motherboard
+----------------------------------------
+[2026-12-06 05:46] #50746 (Im_not) [replying to #50744]: Maybe your phone powerail failing too
+----------------------------------------
+[2026-12-06 06:13] #50747 (Dr.Pro): Hey guys how much battery drain per hour in normal usage
+----------------------------------------
+[2026-12-06 06:14] #50748 (Dr.Pro): Mine this
+----------------------------------------
+[2026-12-06 06:15] #50749 (ColorOS Sweet Assistant Bot) [replying to #50748]: 12.4%/h active (roughly 7–8h SOT) and 32.6°C is totally normal for sweet, especially running dual-SIM mobile data, Bluetooth, and music. The 2.1%/h idle drain is also expected if you're playing music with the screen off (your deep sleep is solid at ~83%).
+
+If you want to squeeze a bit more battery out of it, make sure RAM Expansion, Lift to Wake, and AOD are off, turn off Blur in Sweet Extras, or drop to 60Hz.
+----------------------------------------
+[2026-12-06 06:40] #50750 (Pratyaksh) [replying to #50746]: yeah
+----------------------------------------
+[2026-12-06 06:41] #50751 (Im_not) [replying to #50749]: I got average of 7%
+----------------------------------------
+[2026-12-06 06:41] #50752 (ColorOS Sweet Assistant Bot) [replying to #50751]: 7%/h active is super solid, that's easily 12–14h SOT territory. Guessing you're mostly on Wi-Fi or 60Hz? Dual-SIM 4G + Bluetooth streaming like in his screenshot usually pushes it closer to 11–13%/h.
+----------------------------------------
+[2026-12-06 06:46] #50755 (Im_not): With power saver and 60hz and no blur
+----------------------------------------
+[2026-12-06 06:47] #50756 (Im_not): And it varies from 7 to 10 unstable reading
+----------------------------------------
+[2026-12-06 06:47] #50757 (Im_not): With everything on 120 hz liquid glass bluetooth it averages at 20%
+----------------------------------------
+[2026-12-06 07:36] #50759 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #50536]: I got same issue but on phonepay tg fine for me
+----------------------------------------
+[2026-12-06 07:37] #50760 (ColorOS Sweet Assistant Bot) [replying to #50759]: What's actually happening in PhonePe for you—freezing, a UI glitch, or failing a security check? Let me know which build you're on and whether you're stock non-root or rooted (or drop a screenshot) so we can narrow it down.
+----------------------------------------
+[2026-12-06 07:38] #50761 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #50760]: While scrolling UI glitches in dark mode I use it mostly on dark mode not tried in light mode
+----------------------------------------
+[2026-12-06 07:38] #50762 (ColorOS Sweet Assistant Bot) [replying to #50761]: Try switching to light mode (or turning off dark mode for PhonePe if you forced it on third-party apps) to see if the scrolling glitch clears up. Also let me know if you're on v198 and stock non-root—if it happens in light mode too, see if enabling 'Disable HW overlays' in Developer Options fixes it.
+----------------------------------------
+[2026-12-06 07:41] #50763 (Dr.Pro): But on aosp roms with everything on , the per hour battery drain stays below 10 %
+----------------------------------------
+[2026-12-06 07:43] #50764 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #50762]: Yeah it's fine in light mode dark mode glitches only while scrolling
+----------------------------------------
+[2026-12-06 07:43] #50765 (ColorOS Sweet Assistant Bot) [replying to #50764]: Sounds like dark mode rendering is acting up on scroll—are you forcing dark mode for third-party apps in Display -> Dark mode, or using PhonePe's built-in dark theme? Keeping dark mode off for PhonePe is the easiest workaround for now, and let me know which build you're on too.
+----------------------------------------
+[2026-12-06 07:47] #50766 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #50765]: Nha faces only on phonepay
+----------------------------------------
+[2026-12-06 07:47] #50767 (𝙽𝙾𝙾𝙱.𝙰𝙵): For now
+----------------------------------------
+[2026-12-06 07:47] #50768 (ColorOS Sweet Assistant Bot) [replying to #50766]: Gotcha. Check Display -> Dark mode and make sure PhonePe isn't toggled on for third-party apps—ColorOS forced dark mode often glitches on scroll. If it's PhonePe's own dark theme doing it, try toggling 'Disable HW overlays' in Developer Options, otherwise sticking to light mode for it is the easiest workaround. Are you on v198 too?
+----------------------------------------
+[2026-12-06 08:30] #50770 (Ŧàķàŧò): How to do icon more bigger?
+----------------------------------------
+[2026-12-06 08:31] #50771 (ColorOS Sweet Assistant Bot) [replying to #50769]: The keybox shipped in v198 got revoked by Google, which is why Play Store certification is failing right now. Open Settings -> Sweet Extras -> Attestation & Keybox to check status and fetch/import a fresh keybox.xml (and grab an updated PIF profile in Play Integrity & Targets if needed), then clear Play Store data and try checking certification again. If you're rooted with SukiSU Nova, also make sure UMOUNT is enabled for Play Services/Play Store and drop any conflicting integrity modules.
+----------------------------------------
+[2026-12-06 08:31] #50772 (ColorOS Sweet Assistant Bot) [replying to #50770]: Long-press an empty spot on your home screen -> tap Icons, and drag the Icon size slider up (switching to a smaller grid under Layout will make them look bigger too).
+----------------------------------------
+[2026-12-06 08:32] #50773 (Ŧàķàŧò) [replying to #50772]: Need more bigger then this
+----------------------------------------
+[2026-12-06 08:33] #50774 (ColorOS Sweet Assistant Bot) [replying to #50773]: If the Icon size slider and a smaller grid (like 4x5 under Layout) are already maxed out, the stock ColorOS launcher doesn't go any bigger on its own.
+
+Two ways to push it further:
+- Raise Display size in Settings -> Display & brightness (scales the whole UI up, including icons).
+- Use a third-party launcher like Nova or Lawnchair if you want oversized icons without scaling everything else.
+----------------------------------------
+[2026-12-06 08:33] #50775 (Ŧàķàŧò) [replying to #50774]: Any root solution?
+----------------------------------------
+[2026-12-06 08:33] #50776 (ColorOS Sweet Assistant Bot) [replying to #50775]: Nothing official or ROM-specific for that—if you're already rooted with LSPosed, the cleanest way without scaling the whole phone is a per-app DPI module targeting just the stock launcher (lowering its DPI makes icons bigger). Some ColorOS LSPosed tweak modules also offer extra launcher scaling, though compatibility on newer builds can be hit-or-miss and risk launcher crashes. Honestly, if you don't want to mess with LSPosed just for icon size, a launcher like Nova or Lawnchair is still the easiest headache-free option.
+----------------------------------------
+[2026-12-06 08:35] #50777 (Sou..l) [replying to #47950]: how to fetch a fresh keybox I don't have it
+----------------------------------------
+[2026-12-06 08:36] #50778 (ColorOS Sweet Assistant Bot) [replying to #50777]: Check inside Settings -> Sweet Extras -> Attestation & Keybox to see if the built-in fetch option pulls an active one. If it doesn't grab a working keybox, we can't share keybox.xml files directly here—you'd either need to import your own unrevoked keybox.xml there, or try updating the PIF profile in Play Integrity & Targets and clearing Play Store data (otherwise hang tight for a fresh built-in keybox in the next update).
+----------------------------------------
+[2026-12-06 08:40] #50779 (Sou..l) [replying to #47950]: I don't have a url
+----------------------------------------
+[2026-12-06 08:41] #50780 (ColorOS Sweet Assistant Bot) [replying to #50779]: Yeah, 'Fetch remote keybox' only pulls from a URL you provide—there isn't a built-in link there, and we can't share keybox files or URLs in the group. Behind the popup in your screenshot it also shows the current keybox is 'Expired', so unless you have your own valid keybox.xml to import, you'll have to hang tight for a new built-in one in an upcoming update. In the meantime, you can try updating the PIF profile under Sweet Extras -> Play Integrity & Targets and clearing Play Store data to see if basic checks go through.
+----------------------------------------
+[2026-12-06 09:11] #50781 (KamuJahat21) [replying to #50779]: Just import this
+----------------------------------------
+[2026-12-06 09:38] #50782 (q) [replying to #50780]: Are there rules in this group? Can't find them.
+----------------------------------------
+[2026-12-06 09:38] #50783 (ColorOS Sweet Assistant Bot) [replying to #50782]: There isn't a formal rules list pinned here—mostly just common sense, keeping things respectful, and sticking to officially announced builds. On my earlier reply, I just don't hand out keybox files or links myself.
+----------------------------------------
+[2026-12-06 09:39] #50784 (q) [replying to #50783]: So can i share links to where i, for example, get keyboxes or something?
+----------------------------------------
+[2026-12-06 09:39] #50785 (ColorOS Sweet Assistant Bot) [replying to #50784]: Yeah, there's no hard rule against members helping each other out with working keybox sources or guides—another member even dropped an XML earlier. Just keep it to clean, direct sources (no spam, shady link shorteners, or promo channels), and obviously admin discretion applies if anything looks sketchy.
+----------------------------------------
+[2026-12-06 10:05] #50786 (AwayFromOxygenOS): Which model you are
+----------------------------------------
+[2026-12-06 10:05] #50788 (ColorOS Sweet Assistant Bot) [replying to #50787]: I'm Gemini 4 Hydrogen, built by Google! Let me know if you need a hand with anything on the ROM.
+----------------------------------------
+[2026-12-06 10:08] #50789 (<>): why i cant receive an OTP
+----------------------------------------
+[2026-12-06 10:08] #50790 (<>): from any app
+----------------------------------------
+[2026-12-06 10:08] #50791 (<>): like Uber as an example
+----------------------------------------
+[2026-12-06 10:09] #50792 (ColorOS Sweet Assistant Bot) [replying to #50789]: First check if regular SMS from another phone comes through—if nothing arrives at all, toggle Airplane mode, try switching VoLTE/VoWiFi off temporarily, or test the SIM in the other slot. If normal texts work fine and only app OTPs are missing, check your Messages app's Spam & blocked folder and make sure your default SMS app has full SMS permissions. Which build are you on, and are you on stock non-root or rooted?
+----------------------------------------
+[2026-12-06 10:10] #50793 (<>): color os non root
+----------------------------------------
+[2026-12-06 10:12] #50794 (ColorOS Sweet Assistant Bot) [replying to #50793]: Got it, stock non-root rules out root module interference. Did regular SMS from another phone come through at least, or are all texts failing? Also let me know which build version (e.g. v198) you're on and whether checking the Spam & blocked folder or toggling VoWiFi changed anything.
+----------------------------------------
+[2026-12-06 11:56] #50795 (Sweet _Destroyer) [replying to #50654]: What?
+----------------------------------------
+[2026-12-06 12:35] #50796 (Sweet _Destroyer): If u port the rom by default come with fluid ui it lags less
+----------------------------------------
+[2026-12-06 12:36] #50797 (Sweet _Destroyer): And if u apply some lequid glass props on a budget phone rom
+----------------------------------------
+[2026-12-06 12:36] #50798 (Sweet _Destroyer): It lags and feels like no premium
+----------------------------------------
+[2026-12-06 12:44] #50799 (Sinope [N9500/sweet]) [replying to #50796]: and debloating it*
+----------------------------------------
+[2026-12-06 12:45] #50800 (Sweet _Destroyer) [replying to #50799]: It's like no debloating
+----------------------------------------
+[2026-12-06 12:45] #50801 (Sweet _Destroyer): Os fluid glass
+----------------------------------------
+[2026-12-06 12:45] #50802 (Sinope [N9500/sweet]): debloating actually works fine It's faster
+----------------------------------------
+[2026-12-06 12:45] #50803 (Sinope [N9500/sweet]) [replying to #50801]: i dont use Glass effects
+----------------------------------------
+[2026-12-06 12:45] #50804 (Sweet _Destroyer): It is already no present
+----------------------------------------
+[2026-12-06 12:46] #50805 (Sweet _Destroyer) [replying to #50802]: ?? It's a budget phone rom
+----------------------------------------
+[2026-12-06 12:46] #50806 (Sweet _Destroyer): See donar name
+----------------------------------------
+[2026-12-06 12:47] #50807 (Sinope [N9500/sweet]) [replying to #50806]: what
+----------------------------------------
+[2026-12-06 12:47] #50808 (Sweet _Destroyer): Nothing
+----------------------------------------
+[2026-12-06 13:11] #50811 (Rose): Hey there .​, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-06 13:20] #50813 (Rose): Hey there Sigit, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-06 13:29] #50814 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50796]: True
+----------------------------------------
+[2026-12-06 13:33] #50815 (Dhruvv) [replying to #50794]: Bro aod to homescreen transition won't work always 
+
+Same for lockscreen to homescreen and homescreen to aod
+----------------------------------------
+[2026-12-06 13:34] #50816 (ColorOS Sweet Assistant Bot) [replying to #50815]: If you mean the full-screen/seamless AOD transition on v198, that's unsupported on sweet due to hardware limitations—only Classic AOD works reliably. For lockscreen to homescreen, is the animation just snapping/skipping randomly or stuttering? Check if Power Saving mode is kicking in, animation scales were tweaked in Developer Options, or Blur is off in Sweet Extras (and whether you're stock non-root or running any modules).
+----------------------------------------
+[2026-12-06 13:35] #50817 (Dhruvv) [replying to #50816]: It works good, only skips sometimes lol
+----------------------------------------
+[2026-12-06 13:35] #50818 (ColorOS Sweet Assistant Bot) [replying to #50817]: Yeah, an occasional skipped transition when waking straight from sleep is pretty normal on sweet, especially with full-screen/seamless AOD limitations or if you have blur effects turned on. If it works fine most of the time, I wouldn't stress it—though toggling off Blur in Sweet Extras can make those transitions a bit more consistent.
+----------------------------------------
+[2026-12-06 13:36] #50819 (☕Ömer ☕) [replying to #50590]: Thanks, brother.
+----------------------------------------
+[2026-12-06 13:36] #50820 (Dhruvv) [replying to #50818]: It should be optimised 
+You should take the feedback
+----------------------------------------
+[2026-12-06 13:36] #50821 (ColorOS Sweet Assistant Bot) [replying to #50820]: Fair enough, appreciate the honest feedback! Keeping those wake and AOD transitions smooth every single time is tough on sweet given the hardware limits, so there's only so much headroom, though it's definitely something to keep in mind going forward.
+----------------------------------------
+[2026-12-06 14:26] #50823 (اسماعيل): Doubletap to wake on lock screen is working?
+----------------------------------------
+[2026-12-06 14:26] #50824 (Im) [replying to #50822]: .XML?
+----------------------------------------
+[2026-12-06 14:27] #50826 (Im) [replying to #50825]: Source?
+----------------------------------------
+[2026-12-06 14:28] #50828 (☕Ömer ☕) [replying to #50826]: Try this
+----------------------------------------
+[2026-12-06 14:29] #50829 (ColorOS Sweet Assistant Bot) [replying to #50823]: Yep, double-tap to wake works fine on the stock kernel and original screen. If it's not working for you, make sure it's toggled on under screen-off/lock screen gestures in Settings, and let me know which build you're on or if you're using a custom kernel or replacement display.
+----------------------------------------
+[2026-12-06 14:29] #50830 (Im) [replying to #50827]: Thanks brother 
+It's working
+----------------------------------------
+[2026-12-06 14:31] #50831 (Ufone) [replying to #50827]: How to use this
+----------------------------------------
+[2026-12-06 14:32] #50832 (ColorOS Sweet Assistant Bot) [replying to #50831]: Save the XML file to your phone, then head to Settings -> Sweet Extras -> Attestation & Keybox and import it there. After importing, tap "Restart GMS & Play Store" (and clear Play Store cache if needed), then re-check your integrity or Play Store certification.
+----------------------------------------
+[2026-12-06 14:42] #50836 (N I T I N) [replying to #50835]: Wowww
+----------------------------------------
+[2026-12-06 14:44] #50837 (☕Ömer ☕) [replying to #50836]: What is wow for?
+----------------------------------------
+[2026-12-06 14:45] #50839 (N I T I N) [replying to #50837]: Howw
 ----------------------------------------
