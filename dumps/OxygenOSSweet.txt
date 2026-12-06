@@ -17842,3 +17842,47 @@ It's working
 ----------------------------------------
 [2026-12-06 14:45] #50839 (N I T I N) [replying to #50837]: Howw
 ----------------------------------------
+[2026-12-06 16:07] #50840 (Rajesh): V199
+----------------------------------------
+[2026-12-06 16:14] #50843 (N I T I N) [replying to #50842]: I am joking ☺️
+----------------------------------------
+[2026-12-06 16:28] #50844 (Im): Get a better gaming processor
+----------------------------------------
+[2026-12-06 16:29] #50845 (Im): Gaming processor bhot down hai yrr
+----------------------------------------
+[2026-12-06 16:29] #50846 (GowthamJERRY): Speak in English
+----------------------------------------
+[2026-12-06 16:29] #50847 (GowthamJERRY): What you talking about?
+----------------------------------------
+[2026-12-06 16:30] #50848 (Im): This ROM has a very low processor.
+----------------------------------------
+[2026-12-06 16:30] #50849 (Im): Gaming
+----------------------------------------
+[2026-12-06 16:44] #50852 (Rose): Hey there 🐾, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-06 16:45] #50853 (Dhruvv) [replying to #50841]: Why are so much keybox??
+----------------------------------------
+[2026-12-06 16:45] #50854 (GowthamJERRY) [replying to #50848]: What will you expect from 6 years old phone and processer lmao
+----------------------------------------
+[2026-12-06 16:46] #50855 (GowthamJERRY): It's one the great phone they released if u ask me
+----------------------------------------
+[2026-12-06 16:47] #50856 (Dhruvv) [replying to #50854]: Btw anyone have originos or oneui rom for sweet?
+----------------------------------------
+[2026-12-06 16:48] #50857 (GowthamJERRY) [replying to #50856]: Nope maybe some did just for testing purposes and such it will not be released are available
+----------------------------------------
+[2026-12-06 16:48] #50858 (Dhruvv) [replying to #50857]: Oops
+----------------------------------------
+[2026-12-06 16:49] #50859 (GowthamJERRY): I got my sweetin like at 1st sale remember those flash sales times? Yeah mine is 1st batch of it still works like charm only i changed is battery after 5 years
+----------------------------------------
+[2026-12-06 16:49] #50860 (GowthamJERRY): Like 2 month's ago
+----------------------------------------
+[2026-12-06 18:11] #50863 (Rose): Hey there //Λ Z I Z B Ǝ K, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-06 18:21] #50865 (Rose): Hey there dav, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-06 21:09] #50866 (Ŧàķàŧò): I found very easy solution for guys with gtx8 touch and samsung display.
+For fixing bug with horizontal lines when device locking need just flash other kernel but use dtbo file from vantom kernel by default and keyboard showing normally.
+Otg and etc idk
+----------------------------------------
+[2026-12-06 21:12] #50868 (ColorOS Sweet Assistant Bot) [replying to #50867]: Nice find on the lock-screen lines! Just a heads-up for anyone trying this: third-party kernels can still break USB OTG or touch depending on your setup, so back up your current boot and dtbo first so you can easily revert if anything acts up.
+----------------------------------------

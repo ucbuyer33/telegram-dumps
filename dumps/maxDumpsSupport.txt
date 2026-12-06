@@ -14953,3 +14953,103 @@ If you aosp it's ok you won't get bootloop
 ----------------------------------------
 [2026-12-06 14:37] [General] #16574 (Rose): Hey there 49239, and welcome to MaxDumps Support! How are you?
 ----------------------------------------
+[2026-12-06 16:19] [General] #16578 (☕Ömer ☕): ColorOS 17 😁🥰
+----------------------------------------
+[2026-12-06 16:24] [General] #16579 (EKRAM) [replying to #16577]: I just shift from coloos17 because there is no camera features no stabilization and some works
+----------------------------------------
+[2026-12-06 16:26] [General] #16580 (EKRAM): And every update I need to flash the charging module that give me some pain so I shift into hyperos4
+----------------------------------------
+[2026-12-06 16:27] [General] #16581 (☕Ömer ☕) [replying to #16580]: Global HOS 4 is still not out.
+----------------------------------------
+[2026-12-06 16:28] [General] #16582 (☕Ömer ☕): It would be nice if it came out.
+----------------------------------------
+[2026-12-06 16:31] [General] #16583 (EKRAM): Not the global version the Chinese version
+----------------------------------------
+[2026-12-06 17:54] [General] #16585 (Shivansh) [replying to #16578]: Link
+----------------------------------------
+[2026-12-06 17:54] [General] #16586 (Shivansh) [replying to #16584]: Is it smooth
+----------------------------------------
+[2026-12-06 18:30] [General] #16587 (Rose): Hey there Sandra, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-06 19:58] [General] #16588 (☕Ömer ☕) [replying to #16585]: I can't post a link here.
+----------------------------------------
+[2026-12-06 20:35] [General] #16589 (AR) [replying to #16584]: Auto Reboot Problem Fixed...? 
+Any solution..?
+----------------------------------------
+[2026-12-06 20:37] [General] #16590 (AR) [replying to #16587]: Auto Reboot Problem...?
+----------------------------------------
+[2026-12-06 20:38] [Topic #3] #16591 (AR): Auto Reboot Problem...? 
+Any Solution...?
+----------------------------------------
+[2026-12-06 20:40] [Topic #5466] #16592 (AR): Auto Reboot Problem...? 
+Any Solution....?
+----------------------------------------
+[2026-12-06 20:43] [Topic #5466] #16593 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16592]: Tbh I never faced this issue
+----------------------------------------
+[2026-12-06 20:45] [Topic #5466] #16595 (Amir) [replying to #16593]: Yeah me niether
+----------------------------------------
+[2026-12-06 20:46] [Topic #5466] #16596 (AR) [replying to #16593]: I am facing this problem; what should I do now?
+----------------------------------------
+[2026-12-06 20:47] [Topic #5466] #16597 (AR): any module flash fixed this problem..?
+----------------------------------------
+[2026-12-06 20:52] [Topic #5466] #16598 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16596]: Idk sar
+----------------------------------------
+[2026-12-06 20:52] [Topic #5466] #16599 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): Btw original battery or aftermarket?
+----------------------------------------
+[2026-12-06 20:53] [General] #16600 (Rose): Hey there Nomi, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-06 20:55] [Topic #5466] #16601 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16595]: Are You using the stock kernel? Or you updated it
+----------------------------------------
+[2026-12-06 20:56] [Topic #5466] #16602 (AR) [replying to #16599]: Yes Original battery..
+----------------------------------------
+[2026-12-06 20:57] [Topic #5466] #16603 (AR) [replying to #16601]: #AGNI #SWEETIN #SWEET
+AGNI Kernel Reforged | Android 14 - 17
+Updated: 10/11/'26
+ 
+▪️️ DOWNLOAD 
+▪️️ Source
+▪️️ Support
+
+Notes :
+• Use KSU-AOSP or Non-KSU for AOSP
+• Use OEM-KSU for Ported ROMs 
+• Always Backup before flashing
+• write #manager in support group if you noob
+
+Credits:
+• LineageOS Team for Source
+• @xfirstnamelastname for KSU Driver
+• @simonpunk for SusFS
+• @Sidex15 for SusFS NON-GKI commit
+• All contributor and tester
+
+By @MasMasBertelur || Donate 
+Follow @RedmiNote10ProChannel
+Join @RedmiNote10ProDiscussion
+----------------------------------------
+[2026-12-06 20:57] [Topic #5466] #16604 (AR) [replying to #16601]: Yes Kernel Update...
+----------------------------------------
+[2026-12-06 20:58] [Topic #5466] #16605 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16604]: Some reforge builds have random reboot issue
+----------------------------------------
+[2026-12-06 20:59] [Topic #5466] #16607 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): I'm using this build
+----------------------------------------
+[2026-12-06 20:59] [Topic #5466] #16608 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): Flash and try
+----------------------------------------
+[2026-12-06 21:00] [Topic #5466] #16610 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16609]: Supported Root manager
+----------------------------------------
+[2026-12-06 21:01] [Topic #5466] #16611 (Amir) [replying to #16601]: Stock
+----------------------------------------
+[2026-12-06 21:01] [Topic #5466] #16612 (AR) [replying to #16605]: When I plug my phone in to charge after its battery level has dropped below 10%, it automatically reboots.
+----------------------------------------
+[2026-12-06 21:02] [Topic #5466] #16613 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16612]: Hmm weird
+----------------------------------------
+[2026-12-06 21:04] [Topic #5466] #16614 (AR) [replying to #16607]: Ok thanks You..
+----------------------------------------
+[2026-12-06 21:36] [General] #16615 (هشوم) [replying to #16584]: Are phone calls working for you?
+----------------------------------------
+[2026-12-06 21:44] [General] #16617 (هشوم) [replying to #16616]: Has the problem I had, where calls weren't working, been resolved after I changed the ROM?
+----------------------------------------
+[2026-12-06 21:45] [General] #16618 (هشوم) [replying to #16616]: I want a link to download the ROM
+----------------------------------------
+[2026-12-06 21:46] [General] #16619 (Rose): Hey there Josue, and welcome to MaxDumps Support! How are you?
+----------------------------------------
