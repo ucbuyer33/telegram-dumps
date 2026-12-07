@@ -15053,3 +15053,52 @@ Join @RedmiNote10ProDiscussion
 ----------------------------------------
 [2026-12-06 21:46] [General] #16619 (Rose): Hey there Josue, and welcome to MaxDumps Support! How are you?
 ----------------------------------------
+[2026-12-06 23:53] [General] #16620 (Lisa) [replying to #16617]: sounds like the rom change did the trick for you
+----------------------------------------
+[2026-12-07 01:42] [General] #16622 (Shivansh) [replying to #16588]: Dm me then
+----------------------------------------
+[2026-12-07 04:47] [General] #16623 (Rose): Hey there BrossKiller_RN10P, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-07 04:59] [General] #16624 (EKRAM) [replying to #16590]: Not fix
+----------------------------------------
+[2026-12-07 05:01] [General] #16626 (EKRAM): #HyperOS #Port #CN #Sweet #Sweetin #V2
+
+HyperOS 4 | Android 17
+4.0.0.9 CN
+Build: 04/09/2026
+By: @maxmaxim59
+
+- [DOWNLOAD](https://drive.google.com/file/d/1bAiruYWihR8wk8qQEhXaXYBg0bEGCT4y/view?usp=drivesdk)
+
+(MIRRORS ARE TEMPORARY)
+- [MIRROR 1](https://drive.google.com/uc?id=1pWrbLJhlgLsY0a6Bth4tJPmssJmI6Vh7&export=download)
+- [MIRROR 2](https://cloud.pika.web.id/0:findpath?id=1pWrbLJhlgLsY0a6Bth4tJPmssJmI6Vh7)
+
+- [SUPPORT](https://t.me/maxDumpsSupport)
+- [DONATE](http://paypal.me/maxmaxim59)
+
+NOTES:
+- Errors are expected, don't spam. Just mention what you find
+- Port without Play certification by default. Use modules or flash vía Recovery [Zip Addon with KaoriosToolbox](https://t.me/maxDumpsSupport/14/8011) included before first start
+- The boot may take a while
+- The initial configuration and after that you may feel some lag, don't worry, the system needs time to stabilize
+- Installation steps the same as always. Recovery OFOX > flash ROM > format data > reboot system
+- Installation steps with Zip Addon OFOX > flash ROM > format data > reboot recovery > flash adoon > reboot system
+- KSU by default. Usa is the [manager](https://t.me/maxDumpsSupport/14/7024)
+
+CREDITS:
+@ Kamilek655
+@ UnionPorters
+@ ModsCenter
+@ PeaceMods
+@ dulquersalmaan22
+@ MasMasBertelur
+----------------------------------------
+[2026-12-07 05:03] [Topic #3] #16627 (EKRAM): Hey restarting problem
+----------------------------------------
+[2026-12-07 05:04] [Topic #3] #16628 (EKRAM): In hyperos4
+----------------------------------------
+[2026-12-07 05:04] [Topic #3] #16629 (EKRAM): How to fix it
+----------------------------------------
+[2026-12-07 05:08] [Topic #5466] #16630 (ax3l_0x_x): How can I fix sudden restarts? (I haven't updated the kernel (I'm still using the base kernel from my Xiaomi).
+----------------------------------------

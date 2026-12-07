@@ -17886,3 +17886,59 @@ Otg and etc idk
 ----------------------------------------
 [2026-12-06 21:12] #50868 (ColorOS Sweet Assistant Bot) [replying to #50867]: Nice find on the lock-screen lines! Just a heads-up for anyone trying this: third-party kernels can still break USB OTG or touch depending on your setup, so back up your current boot and dtbo first so you can easily revert if anything acts up.
 ----------------------------------------
+[2026-12-07 00:13] #50870 (Rose): Hey there Harun™ ダーリン #S21+ #S20U #G4, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-07 01:59] #50873 (Rose): Hey there Hammy, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-07 02:03] #50874 (Ronak): Which are the issues of build 198?
+----------------------------------------
+[2026-12-07 02:04] #50875 (Ronak): Should I install as daily driver?
+----------------------------------------
+[2026-12-07 02:05] #50876 (ColorOS Sweet Assistant Bot) [replying to #50875]: Yeah, v198 is solid enough to daily-drive overall. The main known quirks right now are:
+- Built-in Play Integrity keybox got revoked by Google, so Play Store certification / banking needs a fresh keybox.xml imported in Settings -> Sweet Extras -> Attestation & Keybox.
+- Quick Settings has a bit of extra side padding (already tracked for the next update).
+- Depending on your hardware variant, some units see screen-off charging disconnects (ln8000—turning on 'Stay awake' in Developer Options helps) or brief horizontal lines when locking (gtx8 + Samsung panels). Also only Classic AOD works, and stock camera Text mode / stabilization aren't supported.
+
+If you decide to try it, grab the zip from https://ota.serverhive.in, flash with official OrangeFox (https://orangefox.download/device/sweet), and give it 15–30 mins after boot to settle.
+----------------------------------------
+[2026-12-07 02:07] #50878 (<>): what i do guys
+----------------------------------------
+[2026-12-07 02:08] #50879 (ColorOS Sweet Assistant Bot) [replying to #50878]: The built-in keybox got revoked by Google, which is why all three checks are failing on stock non-root. Grab one of the working keybox XMLs shared earlier (like https://t.me/OxygenOSSweet/50827 or https://t.me/OxygenOSSweet/50842), import it under Settings -> Sweet Extras -> Attestation & Keybox, and update the PIF profile in Play Integrity & Targets if needed. Hit "Restart GMS & Play Store" (and clear Play Store cache if it still shows uncertified) then check again—if you don't see those menus, let me know which build you're on.
+----------------------------------------
+[2026-12-07 02:11] #50880 (Ronak): @Shra1V32 
+
+Please check out below link for camera update lica
+
+
+https://github.com/Starlightmii/starlight-camera/releases
+----------------------------------------
+[2026-12-07 03:12] #50881 (Shravan) [replying to #50880]: I'd rather make oplus camera stable.
+----------------------------------------
+[2026-12-07 03:27] #50882 (MD): Bro rom stable ?? 
+How much stable and this port rom ColorOS 17 how much smooth! ? 
+PixelOS 17 vs ColorOS 17 which better for daily use and minimal gaming .
+----------------------------------------
+[2026-12-07 03:28] #50883 (ColorOS Sweet Assistant Bot) [replying to #50882]: Yeah, v198 is solid and smooth enough for daily use and light gaming—just keep RAM Expansion off (and optionally disable Blur in Sweet Extras) for the snappiest feel. Only real heads-up on v198 right now is that Google revoked the built-in keybox, so you'll need to drop a fresh keybox.xml into Sweet Extras -> Attestation & Keybox for Play Integrity/banking, plus minor QS padding. Between PixelOS 17 and ColorOS 17, PixelOS is naturally lighter on the SD732G, while ColorOS trades a bit more overhead for full OEM features and polish—depends which vibe you prefer.
+----------------------------------------
+[2026-12-07 04:13] #50884 (MD) [replying to #50883]: Bro PixelOS 17 ventom kernel have 2 GB ZRAM and ColorOS 17 ventom kernel have 4 GB ZRAM.. plz fix 4gb zram to 2GB zram it's important
+----------------------------------------
+[2026-12-07 04:13] #50885 (ColorOS Sweet Assistant Bot) [replying to #50884]: 4GB ZRAM is intentional here—ColorOS has a heavier memory footprint than AOSP, so dropping to 2GB would cause aggressive background app kills (especially on 6GB units, and v198 already improved memory management). Just keep RAM Expansion turned off in Settings so it stays snappy. Are you actually seeing lag on v198 right now (6GB or 8GB unit?), or just comparing specs before flashing?
+----------------------------------------
+[2026-12-07 04:13] #50886 (MD) [replying to #50885]: My device 6GB
+----------------------------------------
+[2026-12-07 04:14] #50887 (ColorOS Sweet Assistant Bot) [replying to #50886]: Gotcha—on a 6GB unit, 4GB ZRAM actually helps keep ColorOS from killing your background apps too aggressively (and v198 already tuned memory management specifically for 6GB phones). Just make sure RAM Expansion is turned off in Settings. Are you already running v198 and noticing lag, or still deciding before flashing?
+----------------------------------------
+[2026-12-07 04:14] #50888 (MD) [replying to #50887]: Need kernel modification
+----------------------------------------
+[2026-12-07 04:14] #50889 (ColorOS Sweet Assistant Bot) [replying to #50888]: Got what you mean, though the stock setup won't be changed to 2GB since ColorOS genuinely needs that headroom to avoid aggressive app kills on 6GB units. If you're thinking of flashing a custom AOSP/MIUI kernel just to change it, be careful—they often break touch, USB OTG, or trigger Gboard's tablet layout (always back up boot and dtbo first). Honestly, your best bet is trying v198 stock with RAM Expansion turned off and seeing how it runs for you first.
+----------------------------------------
+[2026-12-07 04:15] #50890 (MD) [replying to #50889]: Give me kernel source
+----------------------------------------
+[2026-12-07 04:15] #50891 (ColorOS Sweet Assistant Bot) [replying to #50890]: We don't share internal implementation details or repo specifics here, sorry! If you're running into a bug on the ROM, drop your build version and what's happening and I'll help you out.
+----------------------------------------
+[2026-12-07 04:15] #50892 (MD): Kernel source link plz
+----------------------------------------
+[2026-12-07 04:53] #50894 (Rose): Hey there Razka, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-07 04:58] #50896 (Rose): Hey there kudo.​, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
