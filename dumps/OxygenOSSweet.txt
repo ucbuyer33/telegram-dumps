@@ -17942,3 +17942,296 @@ PixelOS 17 vs ColorOS 17 which better for daily use and minimal gaming .
 ----------------------------------------
 [2026-12-07 04:58] #50896 (Rose): Hey there kudo.​, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
+[2026-12-07 05:39] #50897 (Im_not): Audio is too flat Equalizer tuning is not effective
+----------------------------------------
+[2026-12-07 05:39] #50898 (Im_not): Via Bluetooth audio
+----------------------------------------
+[2026-12-07 05:40] #50899 (ColorOS Sweet Assistant Bot) [replying to #50898]: Are you tuning the built-in Dolby Atmos in Settings or using a third-party EQ/audio mod? Try switching the Dolby profile to Music (or Custom) and check the HD audio/codec toggle in that Bluetooth device's settings, since external audio modules or certain BT codecs can bypass EQ and leave sound flat. Also, if you're still on v181, try updating to v198 first so you're on the latest release.
+----------------------------------------
+[2026-12-07 05:41] #50900 (Im_not): I used the built in dolby Equalizer then used third party and I use bitchord as my music streaming app and it has Equalizer too i tuned it still it's flat even though I max out low frequency in everything
+----------------------------------------
+[2026-12-07 05:42] #50901 (ColorOS Sweet Assistant Bot) [replying to #50900]: Try disabling or uninstalling the third-party EQ and turning off the in-app EQ so only built-in Dolby Atmos is running—stacking multiple EQs (or any Magisk audio modules) often breaks Bluetooth DSP. Also test another pair of earbuds or switch the HD audio/codec toggle in that Bluetooth device's settings to see if it wakes the low end up, and if you're still on v181, update to v198 first since a lot has changed since then.
+----------------------------------------
+[2026-12-07 05:43] #50902 (Im_not): I'm in v191 i repeat
+----------------------------------------
+[2026-12-07 05:44] #50903 (ColorOS Sweet Assistant Bot) [replying to #50902]: My bad for missing that — v191 is still pretty far behind v198 (the latest build on https://ota.serverhive.in). First test with only built-in Dolby Atmos active (third-party and in-app EQs off) and try toggling HD audio / Absolute Volume in Bluetooth settings; if it still sounds flat, update to v198 and check again.
+----------------------------------------
+[2026-12-07 05:44] #50904 (Im_not): *Typo* I'm in v198
+----------------------------------------
+[2026-12-07 05:45] #50905 (ColorOS Sweet Assistant Bot) [replying to #50904]: Got it, ignore the update part then since you're already on v198. Disable the third-party EQ and Bitchord's in-app EQ so only built-in Dolby Atmos is active, then try toggling HD audio in that Bluetooth device's settings or testing another music app. Does the EQ make any difference on the phone speakers, or is it flat everywhere?
+----------------------------------------
+[2026-12-07 05:48] #50906 (Im_not): No difference at all core integration lacks
+----------------------------------------
+[2026-12-07 05:49] #50907 (ColorOS Sweet Assistant Bot) [replying to #50906]: Dolby Atmos should respond out of the box without extra mods, so either an audio module/third-party EQ is still interfering or something is off on v198. Are you rooted with any modules, and do the Dolby Custom sliders still do nothing on YouTube or the stock player after uninstalling that third-party EQ? If it still makes zero difference on stock, drop a quick `adb logcat -d > logcat.txt` while playing audio and tweaking the sliders (here or via @ColorOSSweetBot DM) so Shravan can check it out.
+----------------------------------------
+[2026-12-07 05:51] #50908 (Im_not): Well integrated dolby has no Equalizer
+----------------------------------------
+[2026-12-07 05:53] #50909 (ColorOS Sweet Assistant Bot) [replying to #50908]: Fair point—stock Dolby here is mainly preset profiles rather than a full band EQ, my bad on mentioning sliders. Still, a third-party or in-app EQ shouldn't have zero effect unless something is bypassing EQ (like a root audio module or certain BT codecs). Are you completely stock non-root on v198, or running any audio mods?
+----------------------------------------
+[2026-12-07 05:53] #50910 (Im_not): Non root
+----------------------------------------
+[2026-12-07 05:54] #50911 (ColorOS Sweet Assistant Bot) [replying to #50910]: Got it, stock non-root on v198 rules out audio mods. If toggling Dolby Atmos completely off vs. on makes zero difference on either speakers or Bluetooth—and a standalone player like Musicolet or Poweramp (with other EQ apps disabled) still sounds completely flat—then EQ effects are getting bypassed on v198. Try toggling Dolby off completely and testing one local player, or switching the Bluetooth codec (SBC/AAC) in that device's Bluetooth settings to see if anything kicks in.
+----------------------------------------
+[2026-12-07 05:58] #50912 (Im_not): No eq influences the audio switched to original effect no differences
+----------------------------------------
+[2026-12-07 05:59] #50913 (ColorOS Sweet Assistant Bot) [replying to #50912]: Gotcha—if even switching Dolby to Original and trying different EQs changes nothing on stock non-root v198, the equalizer just isn't applying on your setup right now. Only other quick thing worth checking is turning off HD audio in that Bluetooth device's settings (to fall back to SBC) or testing another pair of earbuds/speakers to rule out a Bluetooth quirk.
+----------------------------------------
+[2026-12-07 06:00] #50914 (Im_not): If I use the same earbuds on my primary phone which is on stock hyperos 3 it has proper bass and vocals
+----------------------------------------
+[2026-12-07 06:01] #50916 (ColorOS Sweet Assistant Bot) [replying to #50914]: Fair enough, that definitely rules out the earbuds. Did toggling off HD audio in that Bluetooth device's settings make any difference at all, or does it stay flat even on SBC?
+----------------------------------------
+[2026-12-07 06:03] #50917 (Im_not): No differences
+----------------------------------------
+[2026-12-07 06:04] #50918 (ColorOS Sweet Assistant Bot) [replying to #50917]: Got it—if even SBC and different EQs make zero difference on stock v198 while those earbuds sound fine on your other phone, there's not much else to toggle on the stock side. Seems like EQ and audio effects just aren't applying properly on this build right now.
+----------------------------------------
+[2026-12-07 06:04] #50919 (Im_not): Yeah you got it
+----------------------------------------
+[2026-12-07 06:05] #50920 (Im_not): Even though I increase the eq in my music app to the high level the bass feel shallow not as like in the stock
+----------------------------------------
+[2026-12-07 09:15] #50921 (☕Ömer ☕): Rom, legendary, well done!
+----------------------------------------
+[2026-12-07 09:18] #50923 (Rose): Hey there Shaqline, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-07 09:26] #50924 (Razka): Hello everyone, can you help me step by step to install the ROM?
+----------------------------------------
+[2026-12-07 09:27] #50925 (ColorOS Sweet Assistant Bot) [replying to #50924]: Sure! Here's the clean-flash process for sweet/sweetin (back up everything first, as this wipes all data):
+
+1. Grab the latest full ROM zip from https://ota.serverhive.in (don't extract it) and official OrangeFox recovery from https://orangefox.download/device/sweet (avoid TWRP 3.7 or unofficial recoveries).
+2. Boot into OrangeFox (if you flash it via fastboot on PC, run `fastboot reboot recovery` right away so stock recovery doesn't overwrite it).
+3. In OrangeFox, go to Wipe -> Format Data -> type `yes`, then Reboot -> Recovery.
+4. If you're coming from an AOSP ROM (or on sweetin), flash the standalone ~100 MB Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip) first.
+5. Flash the ROM zip (or `adb sideload` it using latest Google Platform-Tools if flashing from PC).
+6. Format Data (`yes`) one more time, then Reboot System and give first boot 3-10 minutes.
+
+You can also check this community guide for reference: https://t.me/OxygenOSSweet/46236
+
+What ROM/recovery are you on right now, and do you have a PC handy?
+----------------------------------------
+[2026-12-07 09:31] #50926 (Razka) [replying to #50925]: My default ROM is still MIUI 14.0.2.0. Do I have to flash it?
+----------------------------------------
+[2026-12-07 09:31] #50927 (ColorOS Sweet Assistant Bot) [replying to #50926]: Nope, if you're already on MIUI 14.0.2.0 you're good to skip the firmware step—just make sure your bootloader is unlocked, then go straight into OrangeFox, Format Data ('yes'), reboot to recovery, flash the ROM zip, Format Data ('yes') again, and reboot.
+
+(Only exception is if you have an Indian sweetin unit and it bootloops after flashing—then flash the standalone ~100 MB Global fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip firmware before the ROM.)
+----------------------------------------
+[2026-12-07 09:32] #50928 (Razka): Okeh miaw makasih
+----------------------------------------
+[2026-12-07 09:33] #50929 (Razka) [replying to #50927]: Makasih
+----------------------------------------
+[2026-12-07 09:33] #50930 (ColorOS Sweet Assistant Bot) [replying to #50929]: Sama-sama! Kabari aja di sini kalau nanti ada kendala pas flashing.
+----------------------------------------
+[2026-12-07 09:34] #50932 (Razka): @ColorOSSweetBot kasih link room
+----------------------------------------
+[2026-12-07 09:34] #50933 (ColorOS Sweet Assistant Bot) [replying to #50932]: Ini link download ROM resminya: https://ota.serverhive.in (post rilis v198: https://t.me/OxygenOSSweet/47950). Ambil build resmi dari situ aja ya, dan file zip-nya jangan di-extract.
+----------------------------------------
+[2026-12-07 10:00] #50934 (KamuJahat21): Using this rom for two weeks.
+This is the best coloros port rom i've ever tried.
+Only need some improvement for camera section, especially eis/steady video recording stabilization..
+----------------------------------------
+[2026-12-07 10:10] #50935 (Anwar) [replying to #50925]: Why global firmware is needed
+----------------------------------------
+[2026-12-07 10:10] #50936 (ColorOS Sweet Assistant Bot) [replying to #50935]: The ROM expects the Global MIUI 14.0.2.0 firmware base, so coming from AOSP or an Indian (sweetin) regional MIUI firmware can cause bootloops without it. If you're already on Global MIUI 14.0.2.0 you can skip it—otherwise you just need that ~100 MB standalone firmware zip (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip), not the full MIUI ROM.
+----------------------------------------
+[2026-12-07 10:11] #50937 (Anwar) [replying to #50936]: But I used sweetin fw without boot loop
+----------------------------------------
+[2026-12-07 10:11] #50938 (ColorOS Sweet Assistant Bot) [replying to #50937]: Yeah, sweetin firmware works fine for plenty of folks—Global 14.0.2.0 is just the recommended baseline if you're coming from AOSP or actually hit a bootloop on sweetin. If yours booted and everything's working normally, you're all good and don't need to touch it.
+----------------------------------------
+[2026-12-07 10:18] #50939 (Dhruvv) [replying to #50881]: Bro battery backup is not good in our rom 
+
+My friend is using hos 4 rom, which has almost 8 hrs+ sot with heavy usage and I have to charge twice or thrice with even normal usage... 
+
+I have 90% battery health btw
+----------------------------------------
+[2026-12-07 10:19] #50940 (ColorOS Sweet Assistant Bot) [replying to #50939]: Charging 2–3 times a day on normal use definitely sounds rough, even at 90% battery health. Which build are you on, and did you flash recently or have any root modules running? If you're not on v198 yet, updating helps a lot with thermals and battery—also try turning off RAM Expansion, Lift to Wake, AOD, and Blur in Sweet Extras to see if SOT improves.
+----------------------------------------
+[2026-12-07 10:19] #50941 (Dhruvv) [replying to #50938]: Hey buddy if I want to explore hyperos 4 rom for a day or something like that 
+
+Do you have any idea how to backup my full rom 
+
+So that I can get all my data back after testing??
+----------------------------------------
+[2026-12-07 10:19] #50942 (ColorOS Sweet Assistant Bot) [replying to #50941]: Honestly, full OrangeFox nandroid backups across ROM switches are pretty unreliable on encrypted devices—restoring a Data backup after formatting data often breaks encryption or bootloops, so don't rely on it alone.
+
+Safest way to do it:
+- Copy all your Internal Storage (photos, downloads, etc.) to a PC or SD card/USB OTG first, since switching ROMs requires Format Data.
+- For apps and app data: if you're rooted, use Swift Backup or Neo Backup and move the backup folder to PC/SD/OTG. If non-root, use Google Backup + Swift Backup (handles APKs, though app data still needs root).
+- Optional extra: you can try backing up Super + Boot + DTBO + Data in OrangeFox to an SD card/OTG (remove your lockscreen PIN first before backing up), just treat it as a bonus and keep your PC/app backups safe.
+
+When you want to come back, clean-flash the ColorOS zip in OrangeFox (Format Data 'yes') and restore your files/apps from there.
+----------------------------------------
+[2026-12-07 10:20] #50943 (Dhruvv) [replying to #50940]: V198 with aod on 
+Refresh rate at 120 hz 
+Ram expansion maybe 4 to 6 gb
+Lift to wake off 
+Blur set to medium
+----------------------------------------
+[2026-12-07 10:20] #50944 (ColorOS Sweet Assistant Bot) [replying to #50943]: Yeah, running AOD, 120Hz, RAM Expansion, and medium Blur all together will chew through battery pretty quickly on ColorOS. Turn off RAM Expansion (reboot after), disable Blur in Sweet Extras, and try turning AOD off or dropping to 60Hz for a cycle—those four alone make a noticeable difference on v198.
+
+Also check Settings > Battery to see if one specific app is draining in the background, and if you just flashed/updated today, give it about a day to settle.
+----------------------------------------
+[2026-12-07 10:22] #50945 (Dr.Pro) [replying to #50941]: Would you mind if you share the hos 4 rom by whom or the link
+----------------------------------------
+[2026-12-07 10:23] #50946 (Dhruvv) [replying to #50945]: Pm me
+----------------------------------------
+[2026-12-07 10:24] #50948 (Dhruvv) [replying to #50944]: I won't disable blur and aod 
+Other two settings are applied
+----------------------------------------
+[2026-12-07 10:25] #50949 (ColorOS Sweet Assistant Bot) [replying to #50948]: Fair enough, keeping AOD and blur is totally fine—just expect some extra idle and UI drain with both active. Make sure you rebooted after turning off RAM Expansion, run a full charge cycle with 60Hz, and check Settings > Battery to see if any specific app is eating battery in the background.
+----------------------------------------
+[2026-12-07 10:26] #50950 (Dhruvv) [replying to #50949]: Idle battery drain is around 1-2% which is very great 
+
+Only optimisation while usage is worst 
+
+Also I uses dark mode most of the time 
+
+Still it's not providing good backup
+----------------------------------------
+[2026-12-07 10:27] #50951 (ColorOS Sweet Assistant Bot) [replying to #50950]: 1–2% idle drain is solid, so it's not a background wakelock—active drain mostly comes down to brightness, mobile data, or heavy apps. Since you only just turned off RAM Expansion and switched to 60Hz, give it a full charge cycle to actually see the difference, and keep in mind medium Blur still adds GPU load whenever you're actively scrolling. Drop a screenshot of Settings > Battery showing your app usage and roughly how many hours of SOT you're getting so we can see what's pulling the most power.
+----------------------------------------
+[2026-12-07 10:27] #50952 (Shiven) [replying to #50950]: Battery is replaced?
+----------------------------------------
+[2026-12-07 10:28] #50953 (Dhruvv) [replying to #50952]: Yeah maybe this year or last year 
+
+But battery health is around 90%
+----------------------------------------
+[2026-12-07 10:29] #50955 (Dhruvv) [replying to #50951]: For now it's okay 
+I was far from my home for a few hours 
+
+But when I start using it, the battery drops more than expected
+----------------------------------------
+[2026-12-07 10:29] #50956 (ColorOS Sweet Assistant Bot) [replying to #50955]: Looking at that graph, you went from 81% down to 45% (36% used) over ~5.5 hours with 2h 25m SOT and 1h 40m screen-off active, with YouTube alone taking 63% (58 min). That's actually pacing around ~5.5–6h SOT on a full charge, which tracks pretty normally with a replaced battery, medium Blur + AOD still on, and outdoor brightness/streaming. Since you literally just turned off RAM Expansion (make sure you rebooted) and switched to 60Hz, charge to 100% and judge over a full cycle—and check if background playback or sync is behind that 1h 40m screen-off active time.
+----------------------------------------
+[2026-12-07 10:30] #50957 (Dhruvv) [replying to #50956]: Let's check 
+I'll drop another ss at night too
+----------------------------------------
+[2026-12-07 10:31] #50958 (ColorOS Sweet Assistant Bot) [replying to #50957]: Sounds good, ping me when you drop it tonight.
+----------------------------------------
+[2026-12-07 10:32] #50959 (Dhruvv) [replying to #50958]: I used youtube and telegram most of the time 
+
+And it consumes most of my battery in a very short time 
+
+Charging twice to thrice is not normal for me 🥲
+----------------------------------------
+[2026-12-07 10:32] #50960 (ColorOS Sweet Assistant Bot) [replying to #50959]: Yeah, needing to plug in 2–3 times a day definitely feels annoying. Looking closer at your screenshot though, you only charged to 81% on a ~90% replaced battery, and there's 1h 40m of screen-off active time alongside YouTube eating 63% in 58 minutes (usually high brightness, 4G/5G streaming, or background playback/Telegram auto-downloads). Charge up to 100% for tonight's run, set YouTube and Telegram background usage to restricted/optimized if you don't need them active screen-off, and drop that end-of-day screenshot once you've got a full cycle on 60Hz with RAM Expansion off.
+----------------------------------------
+[2026-12-07 10:34] #50961 (Dhruvv) [replying to #50960]: Buddy they eat a large amount of battery in the foreground 
+
+Idle drain is good for me 
+
+Today it was 1% battery drain in 7 hours with wifi turned off 
+
+
+I mostly consume wifi as this device doesn't have any sim
+----------------------------------------
+[2026-12-07 10:34] #50962 (Shiven) [replying to #50955]: My battery is also replaced idk why I get 16 ideal drain
+----------------------------------------
+[2026-12-07 10:34] #50963 (Dhruvv) [replying to #50962]: Oops
+----------------------------------------
+[2026-12-07 10:34] #50964 (ColorOS Sweet Assistant Bot) [replying to #50961]: 1% over 7 hours overnight definitely rules out idle drain. Looking at your graph though, 36% used (81% to 45%) for 2h 25m SOT actually paces around ~6.5h SOT on a full charge, and you only just turned off RAM Expansion and switched to 60Hz a few minutes ago. Charge to 100% and run a full cycle tonight (turning on Airplane mode + Wi-Fi since there's no SIM can also stop the modem from scanning for signal), then drop tonight's screenshot so we can see the real numbers.
+----------------------------------------
+[2026-12-07 10:34] #50965 (Shiven) [replying to #50963]: How much bb are you getting
+----------------------------------------
+[2026-12-07 10:35] #50966 (Dhruvv) [replying to #50965]: Check the ss above 👀
+----------------------------------------
+[2026-12-07 10:35] #50967 (Dhruvv) [replying to #50965]: In the foreground, my battery drops very soon 🥲
+----------------------------------------
+[2026-12-07 10:36] #50968 (Shiven) [replying to #50967]: Oh are you changing the rom or willing to continue it
+----------------------------------------
+[2026-12-07 10:38] #50969 (Dhruvv) [replying to #50968]: I don't want to change if it works well ❤️‍🩹 
+
+I'm a die hard coloros fan btw ❤️
+----------------------------------------
+[2026-12-07 11:13] #50970 (اسماعيل): the battery drain i think from google apps
+----------------------------------------
+[2026-12-07 11:32] #50971 (Hammy): @ColorOSSweetBot are battery life and daily usage performance good
+----------------------------------------
+[2026-12-07 12:59] #50974 (Rose): Hey there yuhandi, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-07 13:01] #50975 (Dhruvv) [replying to #50964]: Is that disappointing?? 
+I played a game too for not more than 45 min
+----------------------------------------
+[2026-12-07 13:01] #50976 (ColorOS Sweet Assistant Bot) [replying to #50975]: Not disappointing at all honestly, bro. You went from 81% down to 14% (67% used) and got 3h 40m SOT with 45 minutes of gaming, while still keeping AOD and medium Blur turned on.
+
+Gaming alone draws heavy power on the 732G, so pacing out to ~5.5 hours SOT from an 81% start with a replaced battery is completely normal. On a full 100% charge with mostly media/chatting, you'll easily hit 6 to 6.5+ hours.
+----------------------------------------
+[2026-12-07 13:17] #50977 (Ewwww): After plugged out it still shows charging
+----------------------------------------
+[2026-12-07 13:18] #50978 (Ŧàķàŧò): Hm i am not find this bug
+----------------------------------------
+[2026-12-07 13:18] #50979 (ColorOS Sweet Assistant Bot) [replying to #50977]: A quick reboot usually clears the stuck charging indicator for now. Which build are you on, and are you using the stock kernel or a custom one? Also let us know if it happens every time you unplug.
+----------------------------------------
+[2026-12-07 13:23] #50980 (Ewwww) [replying to #50979]: Rebooted but still the issue, v198 version with ventom kernal
+----------------------------------------
+[2026-12-07 13:23] #50981 (ColorOS Sweet Assistant Bot) [replying to #50980]: If it's still showing charging even after a reboot with nothing plugged in, try these quick checks first:
+- Inspect and gently clean the USB-C port — tiny lint or moisture inside can keep the charging state stuck.
+- Plug the cable in firmly and unplug it once, or do a full Power Off (wait ~30 seconds) instead of a restart.
+- Are you on the KSU Vantom kernel with any root/charging modules, or non-root stock?
+----------------------------------------
+[2026-12-07 13:24] #50982 (Ewwww) [replying to #50981]: KSU ventom kernal without any charging module
+----------------------------------------
+[2026-12-07 13:24] #50983 (ColorOS Sweet Assistant Bot) [replying to #50982]: Got it, thanks for confirming. Did a full Power Off (wait ~30s) or cleaning the USB-C port / testing another cable clear it? When the charging icon stays stuck even across a reboot, it's very often lint or moisture in the port.
+
+If the port is clean and it still gets stuck, try dirty-flashing the full v198 zip in OrangeFox (no wipe) to test on the stock non-root baseline and rule out the KSU kernel.
+----------------------------------------
+[2026-12-07 14:54] #50984 (Ŧàķàŧò): Nice smooth rom but my battery fucked
+----------------------------------------
+[2026-12-07 14:55] #50985 (ColorOS Sweet Assistant Bot) [replying to #50984]: Running 4G+ with GPS/delivery apps out in -9°C weather will chew through any battery pretty fast, especially if the cell is a few years old. Which build are you on, and how's your battery health? Drop a screenshot of Settings > Battery if you want us to take a closer look—turning off RAM Expansion, Sweet Extras blur, and 120Hz/AOD also helps a ton if you haven't already.
+----------------------------------------
+[2026-12-07 14:56] #50986 (Ŧàķàŧò) [replying to #50985]: Mid blur,60hz,off aod v198
+----------------------------------------
+[2026-12-07 14:56] #50987 (ColorOS Sweet Assistant Bot) [replying to #50986]: 60Hz and AOD off is already a good start. Try turning Sweet Extras blur from Mid to Off and make sure RAM Expansion is off (with a reboot) to cut extra GPU and memory overhead. Also drop a screenshot of Settings > Battery when you get a chance—if Yandex Pro/Wolt with GPS and 4G+ in -9°C cold is eating most of it, that's rough on any cell, especially if the battery is a few years old.
+----------------------------------------
+[2026-12-07 14:56] #50988 (Ŧàķàŧò): 84% health
+----------------------------------------
+[2026-12-07 15:40] #50990 (Rose): Hey there 🔥🅺🅴🅻🆅🅸🅽, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-07 15:41] #50992 (Rose): Hey there Mustafa, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-07 16:13] #50993 (Dhruvv) [replying to #50977]: Same with me
+----------------------------------------
+[2026-12-07 16:14] #50994 (Dhruvv) [replying to #50986]: Same yr 
+Battery is not charging quickly 
+
+But the battery drops very fsst
+----------------------------------------
+[2026-12-07 16:15] #50995 (ColorOS Sweet Assistant Bot) [replying to #50994]: For slow charging on v198, check Settings > Battery and turn off Smart Charging if it's enabled—it throttles charging down to ~5W to protect the battery (https://t.me/OxygenOSSweet/48009).
+
+Also saw your reply about the charging icon staying stuck after unplugging—if that doesn't clear, it can keep the phone awake out of deep sleep and make drain worse too. Are you running the stock kernel or KSU Vantom, and does a full restart or cleaning out the USB-C port clear the stuck icon?
+----------------------------------------
+[2026-12-07 16:20] #50996 (Dhruvv) [replying to #50995]: Ignore it 
+I fixed it at my own 
+
+But I'm a tech genius who knows about smart charging & I turned it off 
+
+
+Battery drain very quickly for me and charges very slow as it disconnected automatically
+----------------------------------------
+[2026-12-07 16:20] #50997 (ColorOS Sweet Assistant Bot) [replying to #50996]: Gotcha, glad the stuck icon sorted itself out. If it keeps disconnecting while charging—especially once the screen turns off—that's a known charging loop on some hardware variants in v198. Try turning on 'Stay awake' in Developer Options (with brightness turned down) while plugged in to see if it holds steady at full speed, and double-check your cable/port if it still drops even with the screen on.
+----------------------------------------
+[2026-12-07 16:21] #50998 (Dhruvv) [replying to #50997]: Naah it was perfect 
+
+I'll do this stay awake later 
+
+For now, it's 95%
+----------------------------------------
+[2026-12-07 16:22] #50999 (ColorOS Sweet Assistant Bot) [replying to #50998]: Sounds good, bro—95% is good to go. Let us know how Stay awake holds up on your next charge cycle.
+----------------------------------------
+[2026-12-07 16:22] #51000 (Dhruvv) [replying to #50999]: Let's see how much I get sot after that 
+
+After your that recommendation
+----------------------------------------
+[2026-12-07 16:22] #51001 (ColorOS Sweet Assistant Bot) [replying to #51000]: Just a quick heads-up—Stay awake only keeps charging steady while plugged in; it's dropping to 60Hz and turning off RAM Expansion from earlier that'll actually help your SOT. Run this full cycle and let us know what numbers you hit!
+----------------------------------------
+[2026-12-07 17:37] #51002 (Dhruvv) [replying to #51001]: Ok but I keep my phone switched off 
+Until the next update 
+
+
+I wanna make my battery worse
+----------------------------------------
+[2026-12-07 17:37] #51003 (ColorOS Sweet Assistant Bot) [replying to #51002]: Haha fair enough—if you're actually parking it switched off for a while though, draining it down to around 50–60% is way healthier for the battery than leaving it sitting at 95%. Battery and thermal improvements are already lined up for the upcoming update, so hang tight!
+----------------------------------------
+[2026-12-07 17:50] #51004 (اسماعيل): can any one send me link SukiSU-Nova manager
+----------------------------------------
+[2026-12-07 17:51] #51005 (ColorOS Sweet Assistant Bot) [replying to #51004]: Don't have the SukiSU Nova Manager link on hand to drop here—check the group's shared files/search for it or wait for a member to share the APK. Just a heads-up if you're on v197+: Play Integrity works out of the box without root, and if you do root with COS17-VantomKernel-sweet-ksu, make sure to enable UMOUNT for Play Services, Play Store, and banking apps.
+----------------------------------------
+[2026-12-07 17:56] #51006 (اسماعيل): bakasu-manager its same with nova
+----------------------------------------
