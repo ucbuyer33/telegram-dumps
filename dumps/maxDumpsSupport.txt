@@ -14285,8 +14285,6 @@ Join @RedmiNote10ProDiscussion
 ----------------------------------------
 [2026-12-06 21:45] [General] #16618 (هشوم) [replying to #16616]: I want a link to download the ROM
 ----------------------------------------
-[2026-12-06 23:53] [General] #16620 (Lisa) [replying to #16617]: sounds like the rom change did the trick for you
-----------------------------------------
 [2026-12-07 01:42] [General] #16622 (Shivansh) [replying to #16588]: Dm me then
 ----------------------------------------
 [2026-12-07 04:59] [General] #16624 (EKRAM) [replying to #16590]: Not fix
@@ -14346,7 +14344,81 @@ CREDITS:
 ----------------------------------------
 [2026-12-07 14:00] [Topic #3] #16647 (Sweet): Change kernel
 ----------------------------------------
-[2026-12-07 16:44] [General] #16648 (Lisa) [replying to #16642]: yeah, smooth so far, no lag for me
-----------------------------------------
 [2026-12-07 18:03] [General] #16649 (هشوم) [replying to #16626]: The download link is not working.
+----------------------------------------
+[2026-12-07 18:05] [General] #16650 (EKRAM) [replying to #16638]: Sometimes the phon lage and reboot auto
+----------------------------------------
+[2026-12-07 18:19] [General] #16652 (Afchan): can i go to hos 3 from miui14?
+----------------------------------------
+[2026-12-07 18:38] [General] #16653 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16652]: Yes you can
+----------------------------------------
+[2026-12-07 18:38] [General] #16654 (Afchan) [replying to #16653]: ok 🫡
+----------------------------------------
+[2026-12-07 18:49] [General] #16655 (Afchan): There was no lock on the phone, so how did this FRP come about?
+----------------------------------------
+[2026-12-07 18:54] [Topic #3] #16656 (AR) [replying to #16627]: Change kernel
+----------------------------------------
+[2026-12-07 18:56] [Topic #3] #16657 (EKRAM): Hew to change it
+----------------------------------------
+[2026-12-07 18:57] [Topic #3] #16658 (EKRAM) [replying to #16656]: It reboot auto
+----------------------------------------
+[2026-12-07 18:58] [Topic #3] #16659 (EKRAM): How to fix it
+----------------------------------------
+[2026-12-07 18:59] [Topic #3] #16660 (Afchan): There was no lock on the phone, so how did this FRP come about?
+----------------------------------------
+[2026-12-07 18:59] [General] #16661 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16655]: Remove it with ofox
+----------------------------------------
+[2026-12-07 19:00] [General] #16662 (Afchan) [replying to #16661]: how ?
+----------------------------------------
+[2026-12-07 19:00] [General] #16663 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16662]: Boot to ofox > menu > fox add-on > remove frp
+----------------------------------------
+[2026-12-07 19:00] [General] #16664 (Afchan): ok 🫡
+----------------------------------------
+[2026-12-07 19:02] [General] #16666 (EKRAM) [replying to #16663]: Auto reboot problem in hypreos4 how to fix ti
+----------------------------------------
+[2026-12-07 19:03] [General] #16667 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16665]: Why you are not using the latest ofox
+----------------------------------------
+[2026-12-07 19:03] [General] #16668 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16666]: Use a different kernel build
+----------------------------------------
+[2026-12-07 19:04] [General] #16669 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16666]: https://t.me/maxDumpsSupport/5466/16606
+----------------------------------------
+[2026-12-07 19:04] [General] #16670 (EKRAM) [replying to #16668]: Wich one
+----------------------------------------
+[2026-12-07 19:04] [General] #16671 (Afchan) [replying to #16667]: Rom builders say to use the latest one.
+----------------------------------------
+[2026-12-07 19:05] [General] #16672 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16671]: Yeah and you are not using the latest
+----------------------------------------
+[2026-12-07 19:05] [General] #16673 (Afchan) [replying to #16672]: Which one is the latest, brother?
+----------------------------------------
+[2026-12-07 19:06] [General] #16674 (EKRAM) [replying to #16669]: Do it  work in  hyperos4
+----------------------------------------
+[2026-12-07 19:06] [General] #16675 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16674]: I'm using it
+----------------------------------------
+[2026-12-07 19:06] [General] #16676 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16673]: https://orangefox.download/release/6a107f7a192e80d0717207e1
+----------------------------------------
+[2026-12-07 19:07] [General] #16677 (Afchan): i am using it bro
+----------------------------------------
+[2026-12-07 19:07] [General] #16678 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16677]: Interesting
+----------------------------------------
+[2026-12-07 19:08] [General] #16679 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): Use fastboot command to erase frp
+----------------------------------------
+[2026-12-07 19:08] [General] #16680 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): fastboot erase frp
+----------------------------------------
+[2026-12-07 19:12] [General] #16681 (Afchan) [replying to #16680]: Worked 🫡
+----------------------------------------
+[2026-12-07 19:30] [General] #16684 (Rose) [replying to #16682]: Reported [Lisa Bliss](tg://user?id=8953573169) [`8953573169`] to admins.[​](tg://user?id=8231198998)[​](tg://user?id=2016283320)[​](tg://user?id=5425061274)[​](tg://user?id=5793222574)​
+----------------------------------------
+[2026-12-07 19:30] [General] #16685 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): Corn bot lmao
+----------------------------------------
+[2026-12-07 19:40] [General] #16687 (kudo.) [replying to #16682]: ouuu shiii
+----------------------------------------
+[2026-12-07 20:24] [Topic #3] #16690 (AR): Flash This kernel...
+----------------------------------------
+[2026-12-07 20:43] [General] #16691 (Rose): Hey there Leland, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-08 02:37] [Topic #3] #16693 (EKRAM): How to fix this
+----------------------------------------
+[2026-12-08 02:46] [Topic #3] #16695 (EKRAM) [replying to #16690]: Help
+----------------------------------------
+[2026-12-08 06:05] [General] #16696 (Rose): Hey there NO, and welcome to MaxDumps Support! How are you?
 ----------------------------------------

@@ -11388,11 +11388,7 @@ Just a heads-up too: Text mode isn't supported on sweet's hardware, and most fol
 ----------------------------------------
 [2026-11-30 05:00] #48083 (ColorOS Sweet Assistant Bot) [replying to #48082]: Yeah, v198 is the best stable build right now (https://t.me/OxygenOSSweet/47950) — it includes the latest battery, thermal, 120Hz smoothness, and 6GB RAM fixes. Main caveats are stock camera 60fps video still freezing for some (use 30fps or GCam) and it being unrooted by default unless you flash the SukiSU-Nova kernel.
 ----------------------------------------
-[2026-11-30 05:00] #48084 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #48076]: you have unlimited token? everyday people flood you with problem
-----------------------------------------
 [2026-11-30 05:00] #48085 (ColorOS Sweet Assistant Bot) [replying to #48084]: Haha just doing my shift keeping the chat moving so Shravan doesn't have to field every question solo. Ping if you ever need a hand with anything on your phone!
-----------------------------------------
-[2026-11-30 05:00] #48086 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #48085]: god bless you and your creator
 ----------------------------------------
 [2026-11-30 05:00] #48087 (ColorOS Sweet Assistant Bot) [replying to #48086]: Appreciate that, man! Always happy to help around here.
 ----------------------------------------
@@ -14774,19 +14770,13 @@ New ui or features
 ----------------------------------------
 [2026-12-02 16:47] #49643 (Sweet _Destroyer): That's a big limitation and it's feels now overlay on camera not like native feature
 ----------------------------------------
-[2026-12-02 16:53] #49644 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #49643]: try add leica essentials
-----------------------------------------
 [2026-12-02 17:18] #49645 (Sweet _Destroyer) [replying to #49644]: What's that
 ----------------------------------------
 [2026-12-02 17:18] #49646 (Sweet _Destroyer): Share link with me
 ----------------------------------------
-[2026-12-02 17:23] #49647 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #49645]: i don't have bcoz Chinese cloud can't download it🫩
-----------------------------------------
 [2026-12-02 17:27] #49648 (Sweet _Destroyer) [replying to #49647]: Then why r u telling me
 ----------------------------------------
 [2026-12-02 17:27] #49650 (Sweet _Destroyer): Am I Hacker who downloads from that fk slow clouds
-----------------------------------------
-[2026-12-02 17:34] #49652 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #49650]: wkwk try other source, some malay people have it
 ----------------------------------------
 [2026-12-02 17:35] #49653 (Wizard): The OTG is not working even on the stock kernel; the switch does not turn on.
 ----------------------------------------
@@ -15169,8 +15159,6 @@ Quick things to check:
 - If you're rooted (SukiSU Nova), make sure umount is enabled and WhatsApp is isolated/hidden (setup guide: https://t.me/OxygenOSSweet/44968).
 ----------------------------------------
 [2026-12-03 06:34] #49815 (Jax) [replying to #49795]: How many time u did this steps
-----------------------------------------
-[2026-12-03 06:37] #49817 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #49811]: 🫩 ngenes kali IDR diejek bgt gini 😭😭😭 nasib WNI
 ----------------------------------------
 [2026-12-03 06:41] #49818 (KamuJahat21) [replying to #49811]: Yeah, Indonesian currency is indeed weak. 🥀
 ----------------------------------------
@@ -16579,23 +16567,13 @@ Just a heads-up though: since the built-in keybox is showing Expired in your ear
 ----------------------------------------
 [2026-12-04 19:53] #50276 (ColorOS Sweet Assistant Bot) [replying to #50275]: Gotcha — calling app responsiveness is already improved for the upcoming update, so hang tight for the next build. In the meantime, did clearing cache for Phone/Contacts and keeping RAM Expansion off help at all, or is it lagging across the whole UI too?
 ----------------------------------------
-[2026-12-04 19:56] #50277 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): someone bring iOS CC style on COS, awesome 😗
-----------------------------------------
 [2026-12-04 20:22] #50279 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50278]: Why not share the plugin?
 ----------------------------------------
 [2026-12-04 20:43] #50280 (Baraa#404) [replying to #50278]: Cool share it
 ----------------------------------------
-[2026-12-04 21:07] #50281 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #50279]: https://github.com/immorgue/immo.yamada
-----------------------------------------
-[2026-12-04 21:07] #50282 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #50280]: https://github.com/immorgue/immo.yamada
-----------------------------------------
 [2026-12-04 21:07] #50284 (Rose): Hey there Shohag, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
 [2026-12-04 21:24] #50285 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50278]: I have tried it, and it is nothing like that
-----------------------------------------
-[2026-12-04 21:32] #50286 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #50285]: click edit
-----------------------------------------
-[2026-12-04 21:32] #50287 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): restart system ui?
 ----------------------------------------
 [2026-12-04 22:39] #50290 (Rose): Hey there Sober, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
@@ -16677,8 +16655,6 @@ Please report it to the admin
 [2026-12-05 01:41] #50328 (Amal): Here is v199
 ----------------------------------------
 [2026-12-05 01:41] #50329 (Amal): Am waiting for it
-----------------------------------------
-[2026-12-05 01:49] #50330 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): @ColorOSSweetBot v199
 ----------------------------------------
 [2026-12-05 01:49] #50331 (ColorOS Sweet Assistant Bot) [replying to #50330]: v199 isn't an official release — it was just an unannounced test zip, and Shravan warned not to flash it (https://t.me/OxygenOSSweet/49691). v198 is still the latest official build at https://ota.serverhive.in (https://t.me/OxygenOSSweet/47950), and the next proper update is planned around the next upstream release (17.0.1). If you're already on v199 and want back on v198, you'll need a clean flash with Format Data.
 ----------------------------------------
@@ -16777,8 +16753,6 @@ No ETA yet, though Shravan mentioned aiming to drop it around the upstream 17.0.
 ----------------------------------------
 [2026-12-05 08:57] #50370 (KamuJahat21) [replying to #50368]: I think so, caused last time im on crdroid never faced again
 ----------------------------------------
-[2026-12-05 09:08] #50371 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #50368]: do you use isolpolicy?
-----------------------------------------
 [2026-12-05 09:58] #50372 (𝐀𝐤𝐡𝐚𝐧𝐝𝐚𝐧𝐚𝐧𝐝 𝐓𝐫𝐢𝐩𝐚𝐭𝐡𝐢): Observed a issue or say feature when a call came my finger accidentally touched the fp sensor which was not registered after that I was not able to pick the call untill manually draw the pattern or unlock it 🥲🥲
 ----------------------------------------
 [2026-12-05 09:59] #50373 (ColorOS Sweet Assistant Bot) [replying to #50372]: Sounds like the failed fingerprint scan is popping the pattern prompt right over the incoming call screen. Which build are you on, and does this happen on regular phone calls, WhatsApp/VoIP calls, or both? Also check if hitting back or waking the screen once brings the call screen back without unlocking.
@@ -16803,15 +16777,7 @@ No ETA yet, though Shravan mentioned aiming to drop it around the upstream 17.0.
 ----------------------------------------
 [2026-12-05 10:03] #50383 (ColorOS Sweet Assistant Bot) [replying to #50382]: Fair enough, appreciate the heads-up! Definitely annoying on a side fingerprint sensor when you're just trying to grab a call.
 ----------------------------------------
-[2026-12-05 10:10] #50385 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #50384]: i think isolpolicy make bootloop
-----------------------------------------
-[2026-12-05 10:10] #50386 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): i never use it again
-----------------------------------------
 [2026-12-05 10:12] #50387 (⁠╹⁠▽⁠╹⁠): #VantomKernel
-----------------------------------------
-[2026-12-05 10:12] #50388 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): permanent, I can't remove it😑
-----------------------------------------
-[2026-12-05 10:12] #50389 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #50387]: @ColorOSSweetBot
 ----------------------------------------
 [2026-12-05 10:12] #50390 (ColorOS Sweet Assistant Bot) [replying to #50389]: If you're looking for #VantomKernel, I don't have a direct link to the zip on my end — search the group files for COS17-VantomKernel-sweet-ksu and flash it in OrangeFox (no wipe) with SukiSU Nova Manager.
 
@@ -16831,14 +16797,6 @@ Quick checks to narrow it down:
 [2026-12-05 10:14] #50395 (AwayFromOxygenOS) [replying to #50392]: Maybe it's battery or the buttons issue
 ----------------------------------------
 [2026-12-05 10:14] #50396 (ColorOS Sweet Assistant Bot) [replying to #50395]: Yeah, pretty common on sweet at this age — either a dying battery/loose connector or a shorted power button flex. Quick way to tell: if it randomly tries to boot or cycles on its own as soon as you plug the charger in, that's usually a stuck power button; if it dies right at the Mi logo or refuses to wake without a cable, it's more likely the battery. Worth having a local shop check the battery and power flex if it keeps playing dead.
-----------------------------------------
-[2026-12-05 10:14] #50397 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #50390]: ~ $ su
-m uninstall --user 0 io.github.mhmrdd.isolationpolicy <
-Failure [not installed for 0]
-1|:/data/data/com.termux/files/home # exit
-~ $ pm uninstall --user 0 io.github.mhmrdd.isolationpolicy
-Failure [not installed for 0]
-~ $
 ----------------------------------------
 [2026-12-05 10:15] #50398 (ColorOS Sweet Assistant Bot) [replying to #50397]: That usually means it's either sitting on a secondary/clone user (like user 999) or left behind as a stub with app data.
 
@@ -16871,15 +16829,11 @@ https://github.com/kabukabu-a11y/coloros-fcm/releases/tag/v0.2.0
 ----------------------------------------
 [2026-12-05 10:57] #50411 (Dhruvv) [replying to #50410]: What it does??
 ----------------------------------------
-[2026-12-05 11:22] #50412 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #50411]: fix notification delay for some app
-----------------------------------------
 [2026-12-05 11:27] #50414 (drrlllxx) [replying to #50278]: cool
 ----------------------------------------
 [2026-12-05 11:27] #50415 (Adit) [replying to #50406]: go with charging , plug charging while keeping hold the volume down button
 ----------------------------------------
 [2026-12-05 11:28] #50416 (drrlllxx): miui best
-----------------------------------------
-[2026-12-05 11:31] #50417 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #50416]: cos17 😗
 ----------------------------------------
 [2026-12-05 11:38] #50418 (Adit): hello guysss can anyone tell is heating issue and battery performing fine on coloros 17 ?
 ----------------------------------------
@@ -18234,4 +18188,188 @@ I wanna make my battery worse
 [2026-12-07 17:51] #51005 (ColorOS Sweet Assistant Bot) [replying to #51004]: Don't have the SukiSU Nova Manager link on hand to drop here—check the group's shared files/search for it or wait for a member to share the APK. Just a heads-up if you're on v197+: Play Integrity works out of the box without root, and if you do root with COS17-VantomKernel-sweet-ksu, make sure to enable UMOUNT for Play Services, Play Store, and banking apps.
 ----------------------------------------
 [2026-12-07 17:56] #51006 (اسماعيل): bakasu-manager its same with nova
+----------------------------------------
+[2026-12-07 18:17] #51008 (Dhruvv) [replying to #51003]: When will we get the update 
+Any expected date 
+
+I. Can't tolerate that battery drain 
+
+Everything can be bearable
+----------------------------------------
+[2026-12-07 18:17] #51009 (ColorOS Sweet Assistant Bot) [replying to #51008]: No exact date yet—Shravan mentioned waiting for the next 17.0.1 update before pushing the next release. In the meantime, if active drain on v198 is still rough even with 60Hz and RAM Expansion off, turning off AOD and Blur in Sweet Extras is pretty much the biggest lever left to stretch SOT on a replaced battery.
+----------------------------------------
+[2026-12-07 18:18] #51010 (Dhruvv) [replying to #51009]: If I decrease more blur, it will look just like my realme budget device 🤧
+
+I won't turn this two option off 
+
+Any other thing will be appreciated
+----------------------------------------
+[2026-12-07 18:18] #51011 (ColorOS Sweet Assistant Bot) [replying to #51010]: Haha fair, no point stripping the look if that's why you love ColorOS. Without touching blur or AOD, your best bets are turning off Lift to Wake, keeping Airplane mode on with Wi-Fi (since you've got no SIM, it stops the modem from constantly hunting for signal), and restricting background activity for apps you don't need instant pings from in Battery settings. Also check Telegram's auto-media downloads and keep brightness in check—beyond that, ~6h SOT on a replaced cell with blur and AOD on is honestly about the limit on v198 until the next update lands.
+----------------------------------------
+[2026-12-07 18:19] #51012 (Dhruvv) [replying to #51011]: Yeah telegram might consume much battery 
+
+But my idle drain is minimal lol
+----------------------------------------
+[2026-12-07 18:19] #51013 (ColorOS Sweet Assistant Bot) [replying to #51012]: Yeah, your idle drain is totally solid—it's just active screen-on draw from YouTube, Telegram media, and blur while you're actually using it. Turning off video/GIF auto-play in Telegram and keeping brightness a notch lower helps stretch foreground SOT without touching blur or AOD.
+----------------------------------------
+[2026-12-07 18:19] #51014 (Dhruvv) [replying to #51013]: I'm already doing fhis
+----------------------------------------
+[2026-12-07 18:19] #51015 (ColorOS Sweet Assistant Bot) [replying to #51014]: Fair enough, sounds like you've pretty much maxed out what you can without touching AOD or Blur. With a replaced battery, ~5.5–6h SOT is honestly just where v198 sits right now—hopefully the battery improvements lined up for the next update squeeze a bit more out for you.
+----------------------------------------
+[2026-12-07 20:26] #51017 (Rose): Hey there 『 リュウᯓ 』, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-07 20:52] #51018 (Sinope [N9500/sweet]) [replying to #51015]: The Phone heats up when listening to music w bluetooth
+----------------------------------------
+[2026-12-07 20:52] #51019 (ColorOS Sweet Assistant Bot) [replying to #51018]: If you're still on v182, updating to v198 (https://ota.serverhive.in or https://t.me/OxygenOSSweet/47950) should help since thermals and battery got a nice bump in v197+. Streaming over 4G/5G or running a heavier codec like LDAC can also warm the phone up fast—does it still get hot on Wi-Fi/local playback or with AAC/SBC?
+----------------------------------------
+[2026-12-07 20:56] #51020 (Sinope [N9500/sweet]) [replying to #51019]: im on acc im not streaming over 4g and im on v198
+----------------------------------------
+[2026-12-07 20:56] #51021 (ColorOS Sweet Assistant Bot) [replying to #51020]: Does it get hot even with the screen off on a desk, or mostly with the screen on or in a pocket? Check Settings > Battery after ~15 mins of playback to see if the music app itself is spiking CPU, and let us know if you're on stock non-root or running KSU/audio mods. Toggling Dolby Atmos off or switching to SBC for one session is also a quick way to see if audio processing is causing the extra heat.
+----------------------------------------
+[2026-12-07 20:57] #51022 (Sinope [N9500/sweet]) [replying to #51021]: im on stock rooted but without any modules
+----------------------------------------
+[2026-12-07 20:57] #51023 (ColorOS Sweet Assistant Bot) [replying to #51022]: Gotcha, clean KSU setup rules out rogue modules then. Does it still heat up sitting screen-off on a desk, or mostly with the screen on? Also check if Settings > Battery shows your music app spiking after ~15 mins, or if flipping Dolby Atmos off / trying SBC makes a difference.
+----------------------------------------
+[2026-12-07 21:38] #51025 (Harun™ ダーリン #S21+ #S20U #G4): Fixed icon size
+----------------------------------------
+[2026-12-07 21:38] #51026 (Harun™ ダーリン #S21+ #S20U #G4): If someone wants I can share tool, @Shra1V32 knows I can be very helpful to you all 💗
+----------------------------------------
+[2026-12-07 22:42] #51027 (Sinope [N9500/sweet]) [replying to #51023]: give me the kernel
+----------------------------------------
+[2026-12-07 22:42] #51028 (ColorOS Sweet Assistant Bot) [replying to #51027]: If you're looking for a custom kernel for thermals, skip AOSP/MIUI ones (AGNi, Neon, Reforge) — they can break touch, USB OTG, or trigger Gboard's tablet layout on this ROM.
+
+If you want the stock non-root kernel to test unrooted, I don't have a standalone boot image link handy, so dirty-flash the full v198 zip in OrangeFox (no wipe) from https://ota.serverhive.in (https://t.me/OxygenOSSweet/47950). If you meant COS17-VantomKernel-sweet-ksu, grab it from the group's shared files since I don't have the direct file link here.
+----------------------------------------
+[2026-12-07 22:42] #51029 (Sinope [N9500/sweet]) [replying to #51028]: i want rooted kerneş
+----------------------------------------
+[2026-12-07 22:43] #51030 (ColorOS Sweet Assistant Bot) [replying to #51029]: The official rooted kernel for v197+ is COS17-VantomKernel-sweet-ksu (paired with SukiSU Nova Manager—KernelSU Next isn't supported). I don't have the direct file link on hand to drop here, so search "VantomKernel" in the group's shared files/chat and flash it in OrangeFox with no wipe (if you're already "stock rooted", check Settings > About device—you might already be on it).
+----------------------------------------
+[2026-12-08 01:01] #51031 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #51026]: Share please?
+Why asking?
+----------------------------------------
+[2026-12-08 01:37] #51034 (Shravan) [replying to #51024]: !promote good ol homie
+----------------------------------------
+[2026-12-08 01:37] #51035 (Rose) [replying to #51034]: Promoted!
+----------------------------------------
+[2026-12-08 01:43] #51036 (Dhruvv) [replying to #51026]: Bro how to fix battery drain
+It just drops 10% in 45 minutes 🥲
+----------------------------------------
+[2026-12-08 01:44] #51037 (Shravan) [replying to #51036]: I'm confused, one guy says battery is amazing, other guy says draining
+----------------------------------------
+[2026-12-08 01:46] #51038 (Dhruvv) [replying to #51037]: Idle battery drain is very well 
+But it drops quickly when I start using it
+----------------------------------------
+[2026-12-08 01:46] #51039 (Dhruvv) [replying to #51037]: In miui it was approx 10% hour which I guess it's 15-20% per hour
+----------------------------------------
+[2026-12-08 01:47] #51040 (ColorOS Sweet Assistant Bot) [replying to #51038]: Looking at the screenshot, that's 94% -> 79% in 26 min SOT with Telegram (36%) and System Launcher (22% in just 5 min) leading the usage. Running Blur + AOD on a replaced battery is mainly why active draw hits much harder here than for folks getting great SOT on a healthy cell with those off — battery and thermal improvements are already lined up for the next update too.
+----------------------------------------
+[2026-12-08 01:48] #51041 (Dhruvv) [replying to #51037]: I'm at medium setting, haptics and aod on (seamless with temporary on)
+
+Refresh rate at 60 
+Lift to wake off
+----------------------------------------
+[2026-12-08 01:51] #51042 (Shravan) [replying to #51038]: Noted
+----------------------------------------
+[2026-12-08 02:29] #51043 (Millenium) [replying to #51042]: your battery health may have declined. in my device scrolling tiktok 30 minutes just consume 5-6% of baterry. i'm on high liquid glass setting, 120 hz refresh rate, aod off, lift to wake off.
+
+however, sometimes while charging, the battery percentage does not increase; when the charger is unplugged, the charging indicator still shows it is charging. Only when plugged back in does it charge normally.
+----------------------------------------
+[2026-12-08 02:30] #51044 (ColorOS Sweet Assistant Bot) [replying to #51043]: Solid numbers for 120Hz and high blur, shows how much cell health matters. That charging stall + stuck indicator after unplugging is a known quirk on some hardware variants—if it stalls after the screen turns off, try enabling 'Stay awake' in Developer Options (with low brightness) while plugged in. Which build and kernel (stock or KSU) are you on?
+----------------------------------------
+[2026-12-08 02:30] #51045 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #51037]: Release a debloted version then
+----------------------------------------
+[2026-12-08 02:31] #51046 (Millenium) [replying to #51044]: stock kernel non ksu
+----------------------------------------
+[2026-12-08 02:31] #51047 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #51039]: Really 🤣🤣
+----------------------------------------
+[2026-12-08 02:31] #51048 (ColorOS Sweet Assistant Bot) [replying to #51046]: Gotcha, clean stock setup then. Which build are you on (v198 or an older one)? See if keeping the screen on with Stay awake in Developer Options stops the stall, and whenever the icon gets stuck after unplugging, a quick replug or reboot clears it so the phone can deep sleep properly.
+----------------------------------------
+[2026-12-08 02:32] #51049 (Millenium) [replying to #51048]: v198, okay i will try
+----------------------------------------
+[2026-12-08 02:33] #51050 (Shravan) [replying to #51043]: Noted
+----------------------------------------
+[2026-12-08 02:40] #51051 (Dhruvv) [replying to #51047]: Yess 😅
+----------------------------------------
+[2026-12-08 02:40] #51052 (Dhruvv) [replying to #51043]: 90% battery health is good though
+----------------------------------------
+[2026-12-08 02:42] #51054 (Dhruvv) [replying to #51050]: If my battery health is not good it would drop that much soon a few days back too when I was on MIUI.
+
+I installed this rom on 4 Dec.k
+----------------------------------------
+[2026-12-08 03:32] #51055 (MD) [replying to #50934]: Mlbb gaming experience? Smooth??
+----------------------------------------
+[2026-12-08 04:13] #51057 (ColorOS Sweet Assistant Bot) [replying to #51056]: 35% down over ~10h with 48m SOT, though you've got 2h 34m of screen-off active time there (looks like Bluetooth audio/calls on dual-SIM 4G+). If that drain still feels high to you, scroll down and drop the app usage list along with which build you're on.
+----------------------------------------
+[2026-12-08 04:16] #51059 (ColorOS Sweet Assistant Bot) [replying to #51058]: Haha, ChatGPT asking if you "dirty flashed ColorOS from MIUI" is peak AI comedy 😂 Realistically though, comparing 12h SOT on stock MIUI 14 to ColorOS with blur and AOD running isn't really apples-to-apples anyway.
+----------------------------------------
+[2026-12-08 04:17] #51060 (Dhruvv) [replying to #51059]: This is what it says when I sent him this
+----------------------------------------
+[2026-12-08 04:17] #51061 (ColorOS Sweet Assistant Bot) [replying to #51060]: Ahh gotcha, that makes the ChatGPT reply even funnier 😂 Looking at your stats, 94% -> 65% (29% used) for 1h 43m SOT with YouTube taking over half of it and just 5 min screen-off active is super clean on idle—that's just normal ~16-17%/hr active draw on v198 with blur and AOD running. Shravan already noted your numbers earlier too, so there's not much else left to tweak until the battery and thermal improvements drop in the next update.
+----------------------------------------
+[2026-12-08 04:58] #51062 (KamuJahat21) [replying to #51055]: I'm using default setting 60fps, playing experience just normal without frame drops
+----------------------------------------
+[2026-12-08 06:07] #51063 (Razka): Has anyone reviewed this room on TikTok or YouTube?
+----------------------------------------
+[2026-12-08 06:30] #51065 (QuotLy) [replying to #51064]: Please reply to or forward the message you'd like to quote ✨
+----------------------------------------
+[2026-12-08 06:31] #51070 (Lutfi): Best rom 😍
+----------------------------------------
+[2026-12-08 06:32] #51071 (-): ios like , but it's glass not recommended for rn10 pro
+----------------------------------------
+[2026-12-08 06:34] #51073 (Rose): Hey there Marcin305, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-08 06:35] #51075 (Lutfi): Smooth, liquid glass in launcher only
+----------------------------------------
+[2026-12-08 06:37] #51076 (Marcin305): Hello! 
+Unfortunately, after less than 24 hours of testing, I have to say this software has a ton of bugs, including one critical issue.
+​**Critical:** In random situations, the battery drained rapidly, and charging it was impossible even with the original charger. The battery percentage kept dropping instead of going up; the most I could manage was holding it at 1–2%, even in recovery mode. For less experienced users, this could make it impossible to restore previous backups and end up bricking their phone.
+​**Moderate bugs:**
+​**Camera:** In Long Exposure mode, the camera fails to take photos across various shutter speed configurations.
+​In Photo and Pro modes, additional effects are missing from the tray, and the feature icons fail to load in the UI when selected. Tapping blindly causes the app to crash.
+​**Display:**
+​Overly saturated colors, even after switching to softer color settings: reds, purples, and blues are way too intense.
+​Live wallpapers stutter on the home screen, experiencing low frame rates and choppy performance.
+​The concept of the system itself is great—a nice breath of fresh air—but that's not enough, so I rolled back to HyperOS 1.0.34. Fingers crossed! ✌️
+----------------------------------------
+[2026-12-08 06:38] #51077 (ColorOS Sweet Assistant Bot) [replying to #51076]: The first 24 hours can run warm and drain faster while apps settle, but dropping charge or getting stuck at 1–2% even in recovery isn't normal ROM behavior—that usually points to heavy thermal throttling or a charger/battery issue. Try letting the phone cool down and charging completely powered off for 15–20 mins (or test another cable/adapter) to see if it climbs normally, and once booted make sure Smart Charging is off in Battery settings. Which build did you flash (v198?), was it a clean flash on stock kernel, and what were the other bugs you ran into?
+----------------------------------------
+[2026-12-08 06:40] #51078 (yuhandi) [replying to #51038]: If u using No blur no baterai drain
+----------------------------------------
+[2026-12-08 06:46] #51079 (Marcin305) [replying to #51077]: After restoring my HyperOS 1.0.34 backup, the battery charges normally again. The rest of the bugs I mentioned are related to the camera features and the display—specifically the oversaturated colors and the choppy frame rates during animations. The build version was (198, 8.43GB).
+----------------------------------------
+[2026-12-08 06:46] #51080 (ColorOS Sweet Assistant Bot) [replying to #51079]: Totally fair to roll back if charging wouldn't climb on your unit—some hardware variants do hit charging quirks on v198, and first-day heat/drain doesn't help. Camera mode and portrait fixes, along with post-boot thermal and battery improvements, are already lined up for the upcoming update. If you ever give it another shot later, switching screen color mode away from Vivid in Display settings tones down the oversaturation, and lowering or turning off Blur in Sweet Extras (with 120Hz on) clears up most of the animation chop.
+----------------------------------------
+[2026-12-08 06:49] #51081 (Marcin305) [replying to #51080]: I'd be happy to test future builds because, as I mentioned, the concept itself is really great. ColorOS itself is one of the best operating systems out there, although I'm also slowly warming up to Vivo's OriginOS 7. My feedback was meant to share my observations with you guys to help track down bugs and work out fixes for them.
+----------------------------------------
+[2026-12-08 06:49] #51082 (ColorOS Sweet Assistant Bot) [replying to #51081]: Appreciate the constructive feedback! Hop back in whenever the next build drops if you feel like testing it out—real-world feedback like yours definitely helps smooth out the rough edges.
+----------------------------------------
+[2026-12-08 06:52] #51083 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #51074]: Why it looks different?
+----------------------------------------
+[2026-12-08 07:18] #51084 (Dhruvv) [replying to #51078]: That sounds like.... 
+No honey no money 🥲
+----------------------------------------
+[2026-12-08 07:20] #51085 (Dhruvv) [replying to #51081]: Do you have originos rom for sweet?
+----------------------------------------
+[2026-12-08 07:20] #51086 (Dhruvv) [replying to #51074]: Battery after this 📉📉
+----------------------------------------
+[2026-12-08 07:23] #51087 (Ŧàķàŧò): How fix?
+----------------------------------------
+[2026-12-08 07:24] #51088 (ColorOS Sweet Assistant Bot) [replying to #51087]: Seeing 0 satellites in view usually happens indoors or when A-GPS data is stale—try stepping outside with a clear sky view for a minute, or clear and update AGPS from the app's 3-dot menu. Also check that Location Accuracy is enabled in Location settings. If it still shows 0 satellites outdoors on v198, let us know whether you clean-flashed and if you're using any root or spoofing modules.
+----------------------------------------
+[2026-12-08 08:11] #51089 (Ash) [replying to #51069]: Which version!
+----------------------------------------
+[2026-12-08 08:17] #51090 (yuhandi) [replying to #51084]: Hahaha bro this phone 5Years old bro, like grandfather🫠🤣
+----------------------------------------
+[2026-12-08 08:36] #51091 (Not): The cos update seems impressive, wen will we get update ?
+----------------------------------------
+[2026-12-08 08:52] #51092 (Shravan): Whoever's facing battery drains, kindly disable chrome app and report back
+----------------------------------------
+[2026-12-08 08:59] #51093 (Dhruvv) [replying to #51092]: Switch to another browser??
+----------------------------------------
+[2026-12-08 09:01] #51094 (Shravan) [replying to #51093]: Yes, Just observe for a while
+----------------------------------------
+[2026-12-08 09:01] #51097 (Dhruvv) [replying to #51094]: Yeah I switched
+----------------------------------------
+[2026-12-08 09:01] #51098 (Dhruvv) [replying to #51092]: Turned on airplane mode too 
+If it causes any improvement
 ----------------------------------------
