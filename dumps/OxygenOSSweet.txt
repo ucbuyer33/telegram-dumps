@@ -16587,7 +16587,7 @@ Just a heads-up though: since the built-in keybox is showing Expired in your ear
 
 Shravan mentioned he's holding the release for the next upstream update (hopefully 17.0.1), and a couple of hardware-specific charging issues are still being worked on.
 ----------------------------------------
-[2026-12-04 22:42] #50293 (Sober) [replying to #50292]: the updates going to be automatic updates?
+[2026-12-04 22:42] #50293 (Лера) [replying to #50292]: the updates going to be automatic updates?
 ----------------------------------------
 [2026-12-04 22:42] #50294 (ColorOS Sweet Assistant Bot) [replying to #50293]: You'll get an update notification in the built-in Software Update app (on v197+) and can trigger the OTA install right from there, or grab the zip from https://ota.serverhive.in for Local Install / OrangeFox without wiping data — it won't silently force-install on its own. Just disable root/LSPosed first if you're rooted, and reflash your screen kernel right after if you're on a third-party replacement display.
 ----------------------------------------
@@ -16595,13 +16595,13 @@ Shravan mentioned he's holding the release for the next upstream update (hopeful
 ----------------------------------------
 [2026-12-04 22:43] #50296 (ColorOS Sweet Assistant Bot) [replying to #50295]: For the next update, it's mainly reduced startup heat, snappier messaging/calling apps, and fixing system freezes tied to battery temp checks—Shravan also mentioned hoping to release it with the next upstream 17.0.1 update. If you're still on v182, updating to v198 already brings the 120Hz smoothness, responsiveness, and RAM management upgrades from v197 and v198. Keeping RAM Expansion off and Blur disabled in Sweet Extras helps keep things snappy too.
 ----------------------------------------
-[2026-12-04 22:43] #50297 (Sober) [replying to #50294]: whats the recommended kernel for it
+[2026-12-04 22:43] #50297 (Лера) [replying to #50294]: whats the recommended kernel for it
 ----------------------------------------
 [2026-12-04 22:43] #50298 (ColorOS Sweet Assistant Bot) [replying to #50297]: For normal daily use, stick with the built-in stock kernel—and if you want root on v197+, use COS17-VantomKernel-sweet-ksu with SukiSU Nova Manager.
 
 Avoid generic AOSP/MIUI custom kernels (like AGNi, Neon, or Reforge) since they can break touch, USB OTG, or trigger Gboard's tablet layout. If you're asking because of a third-party replacement screen, let me know if your touch already works on stock or which screen/panel you have so you don't flash the wrong zip.
 ----------------------------------------
-[2026-12-05 00:20] #50299 (Sober): can anyone send the firmware?
+[2026-12-05 00:20] #50299 (Лера): can anyone send the firmware?
 ----------------------------------------
 [2026-12-05 00:21] #50300 (ColorOS Sweet Assistant Bot) [replying to #50299]: You want the standalone ~100 MB Global MIUI 14 firmware: fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip (not the full MIUI zip). I can't send files directly here, so wait for someone in chat to drop it or grab that exact file from Xiaomi Firmware Updater—and note you only need it if you're coming from AOSP/older MIUI or running into a sweetin bootloop.
 ----------------------------------------
@@ -16618,7 +16618,7 @@ Please report it to the admin
 ----------------------------------------
 [2026-12-05 00:36] #50307 (ColorOS Sweet Assistant Bot) [replying to #50305]: Can't file a report to Shravan without logs and your setup details first. Reply with the info I asked above (your build version, where it hangs, and whether that Control Center plugin or any modules/custom kernel are active)—if it still happens on clean stock v198, grab a dmesg/pstore log (.txt/.log/.zip) here or via DM to @ColorOSSweetBot and I'll pass it along.
 ----------------------------------------
-[2026-12-05 00:36] #50308 (Sober): how can i root my color os
+[2026-12-05 00:36] #50308 (Лера): how can i root my color os
 ----------------------------------------
 [2026-12-05 00:36] #50309 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50307]: Build 198
 ----------------------------------------
@@ -16628,25 +16628,25 @@ Please report it to the admin
 ----------------------------------------
 [2026-12-05 00:37] #50312 (ColorOS Sweet Assistant Bot) [replying to #50308]: On v197+, flash COS17-VantomKernel-sweet-ksu in OrangeFox (no wipe needed) and install the SukiSU Nova Manager app (KernelSU Next isn't supported). Afterwards, unmount/hide root from Google Play Services and Play Store inside SukiSU Nova so built-in Play Integrity isn't tripped.
 ----------------------------------------
-[2026-12-05 00:38] #50313 (Sober) [replying to #50311]: magisk is the best option right?
+[2026-12-05 00:38] #50313 (Лера) [replying to #50311]: magisk is the best option right?
 ----------------------------------------
 [2026-12-05 00:38] #50314 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #49059]: Either you can flash it
 ----------------------------------------
-[2026-12-05 00:38] #50315 (Sober) [replying to #50314]: is it stable enough?
+[2026-12-05 00:38] #50315 (Лера) [replying to #50314]: is it stable enough?
 ----------------------------------------
 [2026-12-05 00:38] #50316 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50315]: Same as default
 ----------------------------------------
-[2026-12-05 00:38] #50317 (Sober) [replying to #50316]: so its not gonna harm
+[2026-12-05 00:38] #50317 (Лера) [replying to #50316]: so its not gonna harm
 ----------------------------------------
 [2026-12-05 00:39] #50320 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50317]: Root always harm the rom
 ----------------------------------------
 [2026-12-05 00:39] #50321 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): But I would recommend you to use magisk as our dev is the magisk user
 ----------------------------------------
-[2026-12-05 00:40] #50322 (Sober): hmmm bet ill use magisk
+[2026-12-05 00:40] #50322 (Лера): hmmm bet ill use magisk
 ----------------------------------------
 [2026-12-05 00:40] #50323 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50322]: All the best
 ----------------------------------------
-[2026-12-05 00:40] #50324 (Sober): appreciate it
+[2026-12-05 00:40] #50324 (Лера): appreciate it
 ----------------------------------------
 [2026-12-05 00:56] #50326 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #50269]: Wtf? Nothing is laggy bruh
 ----------------------------------------
@@ -18372,4 +18372,421 @@ No honey no money 🥲
 ----------------------------------------
 [2026-12-08 09:01] #51098 (Dhruvv) [replying to #51092]: Turned on airplane mode too 
 If it causes any improvement
+----------------------------------------
+[2026-12-08 09:24] #51099 (MD): @Shra1V32 sister can you give me kernel source
+----------------------------------------
+[2026-12-08 09:25] #51100 (MD): I will development
+----------------------------------------
+[2026-12-08 09:25] #51101 (MD): Kernel side
+----------------------------------------
+[2026-12-08 09:26] #51102 (Shravan) [replying to #51099]: Development halted
+----------------------------------------
+[2026-12-08 09:27] #51103 (anindya) [replying to #47950]: sorry give me boot.img this rom
+----------------------------------------
+[2026-12-08 09:28] #51104 (ColorOS Sweet Assistant Bot) [replying to #51103]: There isn't a standalone boot.img hosted separately—you can grab the full v198 zip from https://ota.serverhive.in. If you need it to restore stock boot, just dirty-flash the full zip in OrangeFox (no wipe); if you're trying to root v198, flash COS17-VantomKernel-sweet-ksu in OrangeFox with SukiSU Nova Manager instead. What are you trying to do?
+----------------------------------------
+[2026-12-08 09:31] #51105 (anindya) [replying to #51104]: Actually, I want to restart into recovery mode, but my volume buttons are broken. That’s why I want to root my device using Magisk Manager—so I can reboot into recovery.
+----------------------------------------
+[2026-12-08 09:31] #51106 (ColorOS Sweet Assistant Bot) [replying to #51105]: You don't actually need root or Magisk just to boot into recovery—flashing a Magisk-patched boot image would need fastboot on a PC anyway (and on v198, SukiSU Nova + VantomKernel is recommended over Magisk if you ever do root).
+
+Easiest ways to reboot to recovery without volume buttons:
+- With a PC: enable USB Debugging in Developer Options and run: adb reboot recovery
+- Phone-only (no PC): enable Wireless Debugging in Developer Options and use a local ADB app (like aShell or LADB) or Bugjaeger from another phone to run: reboot recovery
+
+Do you have a PC handy, or are you trying to do it phone-only?
+----------------------------------------
+[2026-12-08 09:33] #51107 (anindya) [replying to #51106]: I don't have a PC, so I want to do it using phone only...
+----------------------------------------
+[2026-12-08 09:33] #51108 (ColorOS Sweet Assistant Bot) [replying to #51107]: Without a PC or recovery access, you wouldn't be able to flash a Magisk-patched boot.img anyway—easiest phone-only way to boot into recovery is using Wireless Debugging over Wi-Fi:
+
+1. Enable Developer Options (About device -> tap Build number 7 times), connect to Wi-Fi, and turn on Wireless debugging.
+2. Install Termux (from F-Droid/GitHub) or LADB and keep it in split-screen/floating window alongside the Wireless debugging screen.
+3. In Termux, run `pkg install android-tools`, tap "Pair device with pairing code" in Settings, then run `adb pair localhost:<pairing_port>` and enter the code.
+4. Run `adb connect localhost:<port>` using the port shown on the main Wireless debugging screen, then `adb reboot recovery`.
+
+If you don't have Wi-Fi handy, another Android phone + an OTG cable with the Bugjaeger app can also run `adb reboot recovery` over USB.
+----------------------------------------
+[2026-12-08 09:49] #51109 (MD) [replying to #51103]: I will give you wait 5 min
+----------------------------------------
+[2026-12-08 09:49] #51110 (Harun™ ダーリン #S21+ #S20U #G4) [replying to #51031]: ONetBox, need LSPosed
+----------------------------------------
+[2026-12-08 09:50] #51111 (MD) [replying to #51110]: LSPosed 
+https://t.me/shovonxos/48
+----------------------------------------
+[2026-12-08 09:52] #51113 (Harun™ ダーリン #S21+ #S20U #G4): Better to use Vector
+----------------------------------------
+[2026-12-08 09:58] #51114 (Sinope [N9500/sweet]) [replying to #51030]: Why ram expansion makes The Phone lag as you say so
+----------------------------------------
+[2026-12-08 09:58] #51115 (ColorOS Sweet Assistant Bot) [replying to #51114]: RAM Expansion uses your phone's internal storage as extra virtual memory, and storage is way slower than real RAM. Reading and writing to it causes stutters, lag, and extra battery drain—especially since the ROM already handles background apps well on its own. Turning it off (with a quick reboot) usually keeps things noticeably snappier.
+----------------------------------------
+[2026-12-08 10:33] #51117 (MD) [replying to #51116]: V198 boot.img
+----------------------------------------
+[2026-12-08 11:49] #51118 (Shiven): Is v198 final update ?
+----------------------------------------
+[2026-12-08 12:42] #51119 (Va1bhv) [replying to #51118]: Right now yes I guess
+----------------------------------------
+[2026-12-08 13:47] #51121 (Rose): Hey there Funny Bunny, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-08 13:53] #51122 (SS): Thank you for this port 🫶🏻
+Just flashed it and it's so smooth
+----------------------------------------
+[2026-12-08 13:53] #51123 (SS): Can I install the ota updates?
+----------------------------------------
+[2026-12-08 13:54] #51124 (ColorOS Sweet Assistant Bot) [replying to #51123]: Glad you're liking it! Yes, you can install official OTA updates normally via Settings > Software Update (v198 is the latest official release right now). Just disable root/LSPosed modules first if you're rooted, and if you're on a third-party replacement screen, reflash your screen kernel zip in OrangeFox right after since OTAs restore the stock kernel.
+----------------------------------------
+[2026-12-08 13:55] #51125 (Funny Bunny) [replying to #51124]: Brother what about integrity, I haven't flashed the rom yet
+----------------------------------------
+[2026-12-08 13:55] #51126 (SS): Thanks so much 😋
+----------------------------------------
+[2026-12-08 13:55] #51127 (ColorOS Sweet Assistant Bot) [replying to #51125]: Play Integrity is built right into the ROM out of the box—no root, Zygisk, PIF, or Tricky Store needed. If Google revokes the included keybox and checks fail, just head to Sweet Extras > Attestation & Keybox to fetch or import a fresh keybox.xml (and you can update the PIF profile in Sweet Extras > Play Integrity & Targets if needed). Are you planning to run it stock non-root or root it?
+----------------------------------------
+[2026-12-08 13:56] #51128 (Funny Bunny) [replying to #51127]: I use root only to restore backedup apps then I prefer only non root
+----------------------------------------
+[2026-12-08 13:56] #51129 (ColorOS Sweet Assistant Bot) [replying to #51128]: That's super easy to do on v198 since it's non-root out of the box. Clean-flash the ROM first, back up your stock boot and dtbo in OrangeFox, then flash COS17-VantomKernel-sweet-ksu with SukiSU Nova Manager to restore your app backups. Once you're done, restore your stock boot backup in OrangeFox (or dirty-flash the full v198 zip without wiping) and uninstall the manager app—you'll be right back on clean non-root with built-in Play Integrity working normally.
+----------------------------------------
+[2026-12-08 13:58] #51130 (Funny Bunny) [replying to #51129]: Okkk nice
+----------------------------------------
+[2026-12-08 13:59] #51131 (Funny Bunny): I recently replaced my screen, but it's Super amoled display as double tap to doze works normally.
+----------------------------------------
+[2026-12-08 13:59] #51132 (Funny Bunny): Do I need anything extra to flash ?
+----------------------------------------
+[2026-12-08 13:59] #51134 (Rose) [replying to #51133]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-08 14:00] #51135 (ColorOS Sweet Assistant Bot) [replying to #51132]: If it's an OEM-spec AMOLED and touch already works on stock kernels without any display-fix zip, you don't need anything extra for the screen—just clean-flash normally. (If your current setup did need a replacement-screen kernel for touch, keep that zip handy to flash right after the ROM and after any future OTAs, since OTAs restore stock kernel; just steer clear of general kernels like AGNi, Neon, or Reforge.)
+
+Otherwise, all you need is official OrangeFox (https://orangefox.download/device/sweet) and the v198 zip from https://ota.serverhive.in:
+1. Format Data ('yes') -> Reboot to Recovery
+2. If coming from AOSP (or on sweetin and it bootloops), flash the ~100 MB Global MIUI 14.0.2.0 firmware zip first
+3. Flash the ROM zip -> Format Data ('yes') again -> reboot (first boot takes 3-10 mins)
+----------------------------------------
+[2026-12-08 14:03] #51136 (Funny Bunny) [replying to #51135]: Thank you bro.
+----------------------------------------
+[2026-12-08 14:03] #51137 (ColorOS Sweet Assistant Bot) [replying to #51136]: Anytime! Good luck with the flash, just ping if you run into anything.
+----------------------------------------
+[2026-12-08 14:09] #51138 (SS) [replying to #51127]: Where do I find Sweet extras?
+----------------------------------------
+[2026-12-08 14:09] #51139 (ColorOS Sweet Assistant Bot) [replying to #51138]: Open the main Settings app and look for Sweet Extras there—easiest way is to just type "Sweet Extras" in the Settings search bar at the top.
+----------------------------------------
+[2026-12-08 14:11] #51140 (SS) [replying to #51139]: Can't find it, maybe I need to update it first?
+----------------------------------------
+[2026-12-08 14:11] #51141 (ColorOS Sweet Assistant Bot) [replying to #51140]: Yeah, likely—if you flashed an older base build, Sweet Extras won't be there yet. Check Settings > About device to see what version you're on, then update to v198 via Settings > Software Update; once you're on the latest build you'll find it inside Settings (under System settings).
+----------------------------------------
+[2026-12-08 14:12] #51142 (SS) [replying to #51141]: Okay thanks so much I really loved this rom 😋🫶🏻
+----------------------------------------
+[2026-12-08 14:12] #51143 (ColorOS Sweet Assistant Bot) [replying to #51142]: Anytime, glad you're enjoying it! Have fun with the ROM and feel free to ping if you run into anything after updating.
+----------------------------------------
+[2026-12-08 14:31] #51144 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #51143]: No eta ?
+----------------------------------------
+[2026-12-08 14:32] #51145 (ColorOS Sweet Assistant Bot) [replying to #51144]: No ETA right now—Shravan mentioned earlier today that development is halted (https://t.me/OxygenOSSweet/51102), so v198 is the latest official release for now. If anything changes, it'll be announced in @OxygenOSSweetUpdates.
+----------------------------------------
+[2026-12-08 15:51] #51146 (Dhruvv) [replying to #51145]: You told me to send ss at night 
+Here's the update
+----------------------------------------
+[2026-12-08 15:51] #51147 (ColorOS Sweet Assistant Bot) [replying to #51146]: That's actually looking pretty clean—overnight idle from 12 AM to ~5 AM is completely flat, and you've got 4h 47m SOT on 81% used (94% down to 13%), mostly from YouTube and Telegram, with Chrome gone from the list.
+
+If you're still running 120Hz or Blur in Sweet Extras on a 5-year-old battery, ~5–5.5h SOT on a full charge is fairly normal active draw on v198. How does it compare to before you disabled Chrome? (And if you want to squeeze a bit more SOT, dialing back Blur in Sweet Extras or Lift to Wake usually makes the biggest difference.)
+----------------------------------------
+[2026-12-08 15:51] #51148 (Krishna): hey guys, when i plug charge it's auto connect disconnect continuously
+----------------------------------------
+[2026-12-08 15:52] #51149 (ColorOS Sweet Assistant Bot) [replying to #51148]: Does that happen even with the screen on, or only when the display turns off? Some units hit a screen-off charging disconnect loop — turning on Developer Options > Stay awake (with low brightness while plugged in) usually stops it. Also worth checking another cable/adapter or cleaning lint out of the USB-C port, and let us know which build you're on and whether you're on the stock kernel.
+----------------------------------------
+[2026-12-08 15:52] #51150 (Dhruvv) [replying to #51147]: Switched to 60 hz 
+Lift to wake always off 
+
+
+Still not good 
+I was expecting 7 hrs sot 🥲
+----------------------------------------
+[2026-12-08 15:52] #51151 (ColorOS Sweet Assistant Bot) [replying to #51150]: Honestly, 4h 47m on 81% used puts you around ~5.5h on a full 100–0% run, which is pretty realistic on a 4–5 year old Note 10 Pro battery—hitting 7h SOT on ColorOS usually takes a fresh battery cell or lighter usage than YouTube and Telegram streaming. If you still have RAM Expansion, AOD, or Blur in Sweet Extras enabled, turning those off (with a reboot) can squeeze out a bit more, and it's worth checking what's keeping the phone busy during that 1h 37m of screen-off active time.
+----------------------------------------
+[2026-12-08 15:54] #51152 (Krishna): it's same for both screen on and off, same when enable stay wake.
+i come from project infinity x rom but not know to how to tell which kernal i have
+----------------------------------------
+[2026-12-08 15:55] #51153 (ColorOS Sweet Assistant Bot) [replying to #51152]: You can check both your build version and kernel in Settings > About device (if you didn't flash a separate kernel zip, you're on stock).
+
+Since it keeps reconnecting even with the screen on and Stay awake enabled, a couple of quick checks to narrow it down:
+- Test another cable/adapter (and check the USB-C port for lint), and see if it still loops while powered off or booted into OrangeFox—that separates hardware from the ROM.
+- Coming from Infinity X (AOSP), did you clean-flash with Format Data ('yes') and flash the standalone MIUI 14.0.2.0 Global firmware?
+----------------------------------------
+[2026-12-08 16:01] #51154 (Krishna): i have 4.14.357 openela kernel and coloros v198
+
+also it's working fine when i connect usb from computer, same for orangefox. it's keep charging.
+
+the steps i follow:
+wipe => wipe dalvik cache, cache, metadata, data, internal storage
+format Data => yes
+adb sideload => flash v198 rom
+adb sideload => miui firmware
+
+reboot to system
+----------------------------------------
+[2026-12-08 16:02] #51155 (ColorOS Sweet Assistant Bot) [replying to #51154]: Since PC USB and OrangeFox both hold a steady charge, your USB port itself looks fine — it's likely tripping when fast charging kicks in on the wall brick. Have you tested a different wall adapter and cable (or a basic slower charger) yet, and does toggling Smart Charging in Settings > Battery make any difference? Also let us know which exact MIUI firmware zip you flashed (for future flashes, flash Global 14.0.2.0 firmware before the ROM zip rather than after).
+----------------------------------------
+[2026-12-08 16:03] #51156 (Krishna): should i change the kernel?
+----------------------------------------
+[2026-12-08 16:04] #51157 (ColorOS Sweet Assistant Bot) [replying to #51156]: No, skip flashing random AOSP/MIUI custom kernels (like AGNi, Neon, or Reforge)—they break touch, USB OTG, and layout stuff on ColorOS. Since you're already on the stock v198 kernel and PC USB / OrangeFox hold a steady charge, try a different wall brick/cable (or a slower non-fast charger) and toggle Smart Charging in Settings > Battery first to see if fast-charge negotiation is what's tripping it.
+----------------------------------------
+[2026-12-08 16:05] #51158 (⸙Comic Dan⸙) [replying to #51157]: only if you flash the dtbo of custom kernel
+----------------------------------------
+[2026-12-08 16:05] #51159 (ColorOS Sweet Assistant Bot) [replying to #51158]: Fair point—flashing a custom kernel's dtbo is usually what triggers layout and display weirdness, though general AOSP/MIUI kernels still aren't supported on ColorOS and can break touch or OTG anyway. For Krishna's charging loop, checking another brick/cable and toggling Smart Charging makes way more sense before messing with kernels.
+----------------------------------------
+[2026-12-08 16:06] #51160 (Funny Bunny) [replying to #51148]: Which kernel u r using right now, and is ur charging driver is LN8000
+----------------------------------------
+[2026-12-08 16:06] #51161 (Krishna) [replying to #51160]: 4.14.357 openela
+----------------------------------------
+[2026-12-08 16:06] #51162 (⸙Comic Dan⸙): so the default one
+----------------------------------------
+[2026-12-08 16:06] #51164 (Rose): Hey there Rohit, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-08 16:06] #51165 (Funny Bunny) [replying to #51161]: Perf ?
+----------------------------------------
+[2026-12-08 16:07] #51166 (Krishna): no default one
+----------------------------------------
+[2026-12-08 16:07] #51167 (Rohit): #bakasu-manager
+----------------------------------------
+[2026-12-08 16:08] #51169 (Funny Bunny) [replying to #51166]: I assume perf is default one, I asked this because mine is same charging driver, and vantom kernel and perf both gives same charging disconnect loop every single time, that's why I always use strix kernels/reforge
+----------------------------------------
+[2026-12-08 16:09] #51170 (Funny Bunny): Spiteful also good for me.
+----------------------------------------
+[2026-12-08 16:09] #51171 (ColorOS Sweet Assistant Bot) [replying to #51169]: Yeah, that charging loop on LN8000 variants is a known issue on v198—Shravan already noted it isn't a quick fix on the current base. Still, general AOSP/MIUI kernels like Reforge or Strix aren't supported on ColorOS and can break touch, OTG, or UI scaling, so we don't recommend daily-driving them (if you test anything anyway, always back up boot and dtbo in OrangeFox first).
+----------------------------------------
+[2026-12-08 16:09] #51172 (Ŧàķàŧò): If you don't want break anything flash boot.img from other kernel and dtbo.img from stock cos17
+----------------------------------------
+[2026-12-08 16:10] #51173 (Funny Bunny) [replying to #51171]: Even spiteful not supported ?
+----------------------------------------
+[2026-12-08 16:10] #51174 (ColorOS Sweet Assistant Bot) [replying to #51173]: Nope, Spiteful isn't officially supported either—only the stock kernel and COS17-VantomKernel-sweet-ksu (for root) are supported on ColorOS. Third-party AOSP/MIUI kernels are untested here and can still break touch, OTG, or cause random quirks, so if you decide to test one anyway just back up your stock boot and dtbo in OrangeFox first so you can easily revert.
+----------------------------------------
+[2026-12-08 16:11] #51175 (Funny Bunny) [replying to #51174]: That's good.
+----------------------------------------
+[2026-12-08 16:11] #51176 (Shiven): Can one facing ideal drain
+----------------------------------------
+[2026-12-08 16:11] #51177 (Shiven): In this rom
+----------------------------------------
+[2026-12-08 16:12] #51178 (ColorOS Sweet Assistant Bot) [replying to #51177]: Idle drain on v198 is generally pretty solid—most folks see around 1–2% overnight once the ROM settles after the first day.
+
+If you're seeing high idle drain right now, try turning off Lift to Wake, AOD, RAM Expansion, and Blur in Sweet Extras, and Shravan also suggested disabling Chrome to see if it helps (https://t.me/OxygenOSSweet/51092). Are you hitting idle drain yourself, and which build are you on?
+----------------------------------------
+[2026-12-08 16:15] #51179 (❄⏤͟͞‌𝘼𝙨𝙝 ˢᶜᵃᵐ): i want to change the color os rom from my redmi note 10 pro, should i directly flash the new rom ( like pixel os or derpest rom ) ?? or i need to flash the miui 1st then aosp based rom ?? 
+
+i am asking because during flashing the color os rom changes the partition sizes, so i asked ?
+----------------------------------------
+[2026-12-08 16:16] #51180 (ColorOS Sweet Assistant Bot) [replying to #51179]: You don't need to flash full MIUI first—a normal clean flash handles switching back to AOSP. Just back up your Internal Storage to a PC/USB first since switching ROMs requires formatting data:
+
+1. Boot into official OrangeFox -> Format Data (type yes) -> Reboot > Recovery.
+2. Flash the standalone MIUI 14 Global firmware zip (only if the target ROM doesn't bundle firmware—check the PixelOS/DerpFest thread), then flash the new ROM zip.
+3. Format Data (yes) again if needed and reboot.
+
+If the AOSP ROM specifically tells you to use its own recovery/sideload method, just follow that after formatting data in OrangeFox.
+----------------------------------------
+[2026-12-08 16:16] #51181 (SS): Is there any way to get dolby atmos?
+----------------------------------------
+[2026-12-08 16:17] #51182 (❄⏤͟͞‌𝘼𝙨𝙝 ˢᶜᵃᵐ) [replying to #51180]: the partition size change will revert back to orginal or not ?
+----------------------------------------
+[2026-12-08 16:17] #51183 (ColorOS Sweet Assistant Bot) [replying to #51182]: Yeah, each ROM sets up the layout it needs when you flash it, so flashing PixelOS or DerpFest cleanly in OrangeFox will automatically adjust things for that ROM without keeping ColorOS's sizing. You shouldn't need to do anything extra—just clean-flash normally (and only if a specific ROM ever complains about partition space, flashing a stock fastboot MIUI build via Mi Flash resets everything back to factory).
+----------------------------------------
+[2026-12-08 16:17] #51184 (ColorOS Sweet Assistant Bot) [replying to #51181]: Dolby Atmos is already built into the ROM out of the box, so you don't need any Magisk modules or external ports. Just search for "Dolby" in Settings (usually under Sound & vibration)—and if you haven't finished updating to v198 via Software Update yet, do that first if it's missing on your current build.
+----------------------------------------
+[2026-12-08 16:18] #51186 (Krishna) [replying to #51169]: right bro, strix and spiteful is great. 
+
+also the issue i got is only with fast charging
+i change to normal charger, it's working fine but i change the adepter with fast charging then loop continue
+----------------------------------------
+[2026-12-08 16:19] #51187 (SS) [replying to #51184]: Yeah But that isn't working well for me 😔
+----------------------------------------
+[2026-12-08 16:19] #51188 (ColorOS Sweet Assistant Bot) [replying to #51187]: What's happening with it—is it not making a difference when you switch presets, or sounding off on speaker vs headphones/Bluetooth? Also let me know which build you're on in Settings > About device (did you end up updating to v198 yet?) and whether you're using root or any audio modules.
+----------------------------------------
+[2026-12-08 16:19] #51189 (ColorOS Sweet Assistant Bot) [replying to #51186]: That lines up with the known v198 fast-charging disconnect loop on LN8000 units—Shravan already noted it isn't a quick fix right now. Since a normal slower charger works steadily, sticking with that (or checking if enabling Smart Charging in Settings > Battery stops the fast brick from looping) is the safest workaround, since kernels like Strix or Spiteful aren't supported here and can break touch or OTG.
+----------------------------------------
+[2026-12-08 16:20] #51190 (SS) [replying to #51188]: Yes it's making no difference and I'm using iems. Non rooted
+----------------------------------------
+[2026-12-08 16:21] #51191 (ColorOS Sweet Assistant Bot) [replying to #51190]: Gotcha—are those IEMs on the 3.5mm jack or a USB-C DAC? External USB-C DACs (or hi-res/direct output modes in players like Poweramp) often bypass system Dolby processing completely, so presets won't do anything there. Also check Settings > About device to see if you're on v198 yet since you were on an older base earlier—updating first is worth doing, and let me know if Dolby makes any difference on the phone speakers.
+----------------------------------------
+[2026-12-08 16:22] #51192 (SS) [replying to #51191]: 3.5mm and I'm on the Lastest build
+----------------------------------------
+[2026-12-08 16:22] #51193 (ColorOS Sweet Assistant Bot) [replying to #51192]: Got it, stock v198 on 3.5mm. A couple quick checks to narrow it down:
+- Which app are you playing audio through? Players like Poweramp or Neutron with Hi-Res/Direct output enabled bypass system Dolby processing even on the 3.5mm jack, so try YouTube or switch back to standard output.
+- Does toggling Dolby off/on or switching presets make any difference on the phone's built-in speakers or Bluetooth?
+
+Someone else on stock v198 mentioned Dolby presets not changing much recently too, so checking speaker vs 3.5mm will tell us if it's just headphone routing or system-wide.
+----------------------------------------
+[2026-12-08 16:24] #51194 (SS) [replying to #51193]: For me dolby atmos isn't working with the phone speaker(there's no option) and when I connect the iems, even when I change the presets it doesn't make any difference and I tried it on YouTube and metrolist
+----------------------------------------
+[2026-12-08 16:25] #51195 (ColorOS Sweet Assistant Bot) [replying to #51194]: YouTube uses standard audio output, so it shouldn't be bypassing Dolby on 3.5mm. Try toggling Dolby Atmos off and back on with the IEMs plugged in and doing a quick reboot if you haven't already—also let me know if you clean-flashed v198 or updated via OTA, and whether Bluetooth sounds any different.
+
+If a reboot doesn't change anything, grab a quick log (`adb logcat -d > logcat.txt` or via LogFox) right after playing YouTube and switching presets, and drop the `.txt` here or DM @ColorOSSweetBot so Shravan can take a look.
+----------------------------------------
+[2026-12-08 16:25] #51196 (❄⏤͟͞‌𝘼𝙨𝙝 ˢᶜᵃᵐ) [replying to #51183]: does device's firmware file contains the partition size data ?
+----------------------------------------
+[2026-12-08 16:25] #51197 (ColorOS Sweet Assistant Bot) [replying to #51196]: No, the standalone firmware zip only updates low-level firmware like modem and bootloader — it doesn't touch partition sizes. The ROM zip itself handles sizing when you flash it in recovery, and only a full stock fastboot MIUI flash via Mi Flash resets the factory partition layout from scratch.
+----------------------------------------
+[2026-12-08 16:28] #51199 (SS) [replying to #51195]: I updated via Ota
+----------------------------------------
+[2026-12-08 16:28] #51200 (ColorOS Sweet Assistant Bot) [replying to #51199]: Got it—an official OTA gives you the exact same system setup as a full flash, so no need to re-flash the ROM. Did toggling Dolby off/on with the IEMs plugged in and doing a quick reboot change anything, or does Bluetooth also ignore the presets? Also double-check that no in-app EQ inside Metrolist or another audio app is overriding it.
+----------------------------------------
+[2026-12-08 16:30] #51201 (Binku): @ColorOSSweetBot hello my dearest gimp, where can I find the latest download link
+----------------------------------------
+[2026-12-08 16:30] #51202 (ColorOS Sweet Assistant Bot) [replying to #51201]: You can grab the latest official builds at https://ota.serverhive.in (v198 is the latest released build: https://t.me/OxygenOSSweet/47950). Just stick to the officially announced builds there and skip any random test links.
+----------------------------------------
+[2026-12-08 16:30] #51203 (Binku): ok yay
+----------------------------------------
+[2026-12-08 16:31] #51204 (Binku) [replying to #51202]: known bugs as of now?
+----------------------------------------
+[2026-12-08 16:31] #51205 (ColorOS Sweet Assistant Bot) [replying to #51204]: On v198, here's the main stuff users and Shravan have run into so far:
+- Charging quirks: Certain hardware variants hit a fast-charging disconnect loop (using a slower charger or enabling Stay awake in Developer Options helps), and some users see the charging icon stay stuck after unplugging until replugging or rebooting.
+- Battery drain (mixed): Most folks get ~1–2% idle drain, while a few report higher screen-on drain—Shravan suggested disabling Chrome and testing another browser, plus turning off RAM Expansion, AOD, Lift to Wake, and Sweet Extras blur.
+- Camera & minor UI quirks: Occasional Portrait/mode/watermark hiccups (already tracked and fixed for the next update; GCam or 30fps works well meantime), plus minor stuff like tight Quick Settings tile padding or quick horizontal lines when locking the screen on some units.
+
+Quick heads-up too: Smart Charging slowing speeds to ~5W is intentional (you can toggle it off in Battery settings), and if Play Integrity stops passing on stock, grab a fresh keybox in Sweet Extras > Attestation & Keybox.
+----------------------------------------
+[2026-12-08 16:33] #51207 (Truss??) [replying to #51106]: Do you have vantom kernel for v198?
+----------------------------------------
+[2026-12-08 16:33] #51208 (ColorOS Sweet Assistant Bot) [replying to #51207]: I don't have the file or a direct link handy on me—check the group's Files tab or search the chat for COS17-VantomKernel-sweet-ksu (or someone here might drop it). Just flash it in OrangeFox with no wipe, pair it with SukiSU Nova Manager (KernelSU Next isn't supported), and enable UMOUNT for Play Services, Play Store, and banking apps.
+----------------------------------------
+[2026-12-08 16:36] #51209 (SS) [replying to #51200]: Any dolby atmos zip I can flash with orange fox?
+----------------------------------------
+[2026-12-08 16:36] #51210 (ColorOS Sweet Assistant Bot) [replying to #51209]: Nope—skip flashing third-party Dolby Atmos zips in OrangeFox. ColorOS already ships native Dolby Atmos out of the box, so external audio zips aren't supported here and usually conflict with system audio (most require root anyway).
+
+If the built-in presets still aren't making a difference on your 3.5mm IEMs, you can test a Play Store EQ like Wavelet or Poweramp Equalizer in the meantime to see if that applies properly on your setup.
+----------------------------------------
+[2026-12-08 16:37] #51211 (SS) [replying to #51210]: Alright thanks mate
+----------------------------------------
+[2026-12-08 16:57] #51212 (Binku): #recovery
+----------------------------------------
+[2026-12-08 16:57] #51214 (Binku): @ColorOSSweetBot any weird flashing instructions or do i just flash like usual?
+----------------------------------------
+[2026-12-08 16:57] #51215 (ColorOS Sweet Assistant Bot) [replying to #51214]: Mostly like usual, just watch two things—use official OrangeFox (https://orangefox.download/device/sweet, skip TWRP 3.7/unofficial builds) and Format Data twice:
+
+1. Back up Internal Storage to PC/USB.
+2. In OrangeFox: Format Data ('yes') -> Reboot > Recovery first.
+3. (Only if coming from AOSP or bootlooping on sweetin) Flash the standalone ~100 MB Global MIUI 14.0.2.0 firmware zip.
+4. Flash or ADB sideload the ROM zip (use latest Google Platform-Tools if sideloading the ~8 GB zip, not Minimal ADB).
+5. Format Data ('yes') again, then reboot to system (first boot takes 3–10 mins).
+
+Step-by-step guide if you need it: https://t.me/OxygenOSSweet/46236
+----------------------------------------
+[2026-12-08 17:10] #51216 (Truss??) [replying to #51208]: I have got a compatible kernel
+----------------------------------------
+[2026-12-08 17:10] #51217 (ColorOS Sweet Assistant Bot) [replying to #51216]: Nice, looks like 4.14.357-openela-VantomKernel with SuSFS v2.4.0 is up and running cleanly! Just make sure UMOUNT is enabled for Play Services, Play Store, and any banking apps (and keep them out of LSPosed scope if you install it), and skip extra Play Integrity or Tricky Store modules since attestation is already built into the ROM.
+----------------------------------------
+[2026-12-08 17:17] #51218 (SS): I'm facing a charging problem
+----------------------------------------
+[2026-12-08 17:18] #51219 (ColorOS Sweet Assistant Bot) [replying to #51218]: What's it doing exactly—charging super slow, looping connect/disconnect on your fast brick, or stuck on the charging icon?
+
+If it's just slow, try turning off Smart Charging in Settings > Battery. If it keeps disconnecting with a fast charger, try a regular slower adapter (or enable Stay awake in Developer Options at low brightness while plugged in) and see if it stays steady.
+----------------------------------------
+[2026-12-08 17:19] #51220 (SS): I'm using my phone while charging and it charges till 5 and then drains
+----------------------------------------
+[2026-12-08 17:20] #51221 (ColorOS Sweet Assistant Bot) [replying to #51220]: If Smart Charging is enabled in Settings > Battery, it throttles charging to ~5W, so active use can pull more power than it puts in and cause the percentage to drop (https://t.me/OxygenOSSweet/48009). Try turning Smart Charging off and leaving the screen off for a few minutes to see if it climbs normally. Does the charging indicator actually cut out after a bit, or does it stay connected and just fail to keep up while you're using the phone?
+----------------------------------------
+[2026-12-08 17:22] #51222 (SS) [replying to #51221]: What are the other known battery bugs
+----------------------------------------
+[2026-12-08 17:22] #51223 (ColorOS Sweet Assistant Bot) [replying to #51222]: On v198, these are the main battery and charging issues confirmed across multiple users:
+- Fast-charging disconnect loop: Certain hardware variants drop in and out on fast bricks (Shravan noted it isn't a quick fix right now—using a slower charger or enabling Stay awake in Developer Options helps).
+- Stuck charging icon / stall: Some folks see the charging indicator stay stuck after unplugging, or charging pauses until you replug or reboot.
+- Active screen-on drain (mixed): Idle drain is fine for most (~1–2%), though a few users get heavier active drain—Shravan recently asked affected folks to try disabling Chrome and switching browsers (https://t.me/OxygenOSSweet/51092), along with turning off RAM Expansion, Sweet Extras Blur, Lift to Wake, and AOD.
+
+(Smart Charging capping speeds around ~5W is intentional to protect battery health—turning it off in Settings > Battery restores normal speed.)
+----------------------------------------
+[2026-12-08 17:31] #51224 (SS) [replying to #51221]: Still not charging
+----------------------------------------
+[2026-12-08 17:31] #51225 (ColorOS Sweet Assistant Bot) [replying to #51224]: Try a quick reboot or unplugging/replugging the cable first to see if it kicks back in—charging stalls like that are happening to a few folks on v198. If it's still stuck, check these quick things:
+- Does a slower (non-fast) charger or a different cable charge it steadily?
+- Try enabling "Stay awake" in Developer Options at low brightness while plugged in.
+- Does it charge normally while powered off or inside OrangeFox recovery?
+----------------------------------------
+[2026-12-08 17:31] #51226 (SS): The battery drains quick instead of charging
+----------------------------------------
+[2026-12-08 17:32] #51227 (SS) [replying to #51225]: The battery drains quick instead of charging
+----------------------------------------
+[2026-12-08 17:32] #51228 (ColorOS Sweet Assistant Bot) [replying to #51227]: If it's actually dropping while plugged in, either power isn't getting through properly or something's chewing through battery faster than it can charge.
+
+Two quick checks to narrow it down:
+- Try a slower (non-fast) charger, or plug it in while powered off / in OrangeFox—if it charges normally there, you're likely hitting the v198 fast-charging bug.
+- If you're using Chrome, disable the Chrome app and swap browsers for a bit—Shravan specifically asked anyone seeing heavy drain to test that (https://t.me/OxygenOSSweet/51092).
+
+Does it gain % when powered off or in recovery?
+----------------------------------------
+[2026-12-08 17:33] #51229 (⸙Comic Dan⸙) [replying to #51228]: i dont think orangefox can charge
+----------------------------------------
+[2026-12-08 17:33] #51230 (ColorOS Sweet Assistant Bot) [replying to #51229]: Actually it does on sweet—a few folks hitting the v198 fast-charging bug tested charging in OrangeFox and it worked normally there. Either way, plugging in while completely powered off is the easiest check.
+----------------------------------------
+[2026-12-08 17:35] #51231 (SS) [replying to #51228]: Okay so it charges with a 20w pd charger but not the 33w charger
+----------------------------------------
+[2026-12-08 17:35] #51232 (ColorOS Sweet Assistant Bot) [replying to #51231]: Yep, that lines up with the known v198 fast-charging bug—some hardware variants don't play nice with the 33W brick right now. Sticking with that 20W PD charger (or charging while powered off if you ever need to use the 33W one) is the cleanest workaround for now.
+----------------------------------------
+[2026-12-08 17:36] #51233 (SS) [replying to #51232]: No way to fix it?
+----------------------------------------
+[2026-12-08 17:36] #51234 (ColorOS Sweet Assistant Bot) [replying to #51233]: Unfortunately there's no real user-side fix for the 33W brick on affected units—Shravan noted it isn't a quick fix, and development is halted right now (https://t.me/OxygenOSSweet/51102). Sticking with that 20W PD charger (or charging while powered off / in OrangeFox if you only have the 33W one handy) is the best move, and skip trying random custom kernels to chase it since unsupported ones tend to break touch or USB OTG.
+----------------------------------------
+[2026-12-08 17:40] #51235 (❄⏤͟͞‌𝘼𝙨𝙝 ˢᶜᵃᵐ): cos is lagging on my sweet 6+128. what could be the reason ?? or it's normal ?? i settled the phone for 2 days+ now.
+----------------------------------------
+[2026-12-08 17:41] #51236 (ColorOS Sweet Assistant Bot) [replying to #51235]: After 2+ days it shouldn't still be lagging from post-flash settling—on the 6GB variant a couple settings usually drag things down:
+- Turn off RAM Expansion in Settings (it tends to cause more stutter than it helps on 6GB).
+- Disable Blur in Sweet Extras.
+- Check Settings > About device to make sure you're on v198, since that build improved memory management for 6GB models.
+
+Which build are you on right now, and is it general UI/animation stutter or lag when switching apps / heating up?
+----------------------------------------
+[2026-12-08 17:45] #51237 (❄⏤͟͞‌𝘼𝙨𝙝 ˢᶜᵃᵐ) [replying to #51236]: v198
+----------------------------------------
+[2026-12-08 17:45] #51238 (ColorOS Sweet Assistant Bot) [replying to #51237]: Got it, v198. Did turning off RAM Expansion and Sweet Extras Blur help at all, and are you running stock or rooted with any modules? Also let me know if it's general UI/scrolling stutter or apps lagging/reloading—if it's still sluggish, disabling Chrome (and Lift to Wake / AOD if you have them on) usually helps smooth things out on the 6GB model.
+----------------------------------------
+[2026-12-08 19:35] #51240 (Rose): Hey there Nafiz hossain, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-08 19:47] #51241 (🅼🅰🆇🅼🅰🆇🅸🅼): Is the Vantom kernel made from source?
+----------------------------------------
+[2026-12-08 20:03] #51242 (! DARK) [replying to #51241]: Which rom are u working on?
+----------------------------------------
+[2026-12-08 21:41] #51244 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #51242]: None currently
+----------------------------------------
+[2026-12-08 21:52] #51245 (Rohit): Can anyone help,gpay not working
+----------------------------------------
+[2026-12-08 21:54] #51247 (ColorOS Sweet Assistant Bot) [replying to #51246]: That "device may not be secure" screen means GPay isn't passing Play Integrity right now. Which build are you on, and are you stock non-root or rooted?
+
+- If stock non-root: check Sweet Extras > Attestation & Keybox to see if the keybox got revoked and fetch/import a fresh one, then update the profile in Sweet Extras > Play Integrity & Targets and clear GPay/Play Store cache.
+- If rooted: enable UMOUNT for Play Services, Play Store, and GPay in SukiSU Nova, keep them out of LSPosed scope, and remove conflicting integrity modules (like AlwaysStrong or extra PIF/Tricky Store modules) since integrity is already built into the ROM.
+----------------------------------------
+[2026-12-08 22:00] #51248 (Rohit): I am using rooted in v198, strong integrity in playstore
+----------------------------------------
+[2026-12-08 22:01] #51249 (ColorOS Sweet Assistant Bot) [replying to #51248]: Even with Strong in Play Store, GPay runs its own root checks and caches the fail.
+
+In SukiSU Nova, make sure UMOUNT is enabled for GPay, Play Services, and Play Store, remove any extra integrity modules (like AlwaysStrong [Inject], PIF, or Tricky Store—the ROM already has attestation built in), and keep GPay/Play Services out of LSPosed scopes. Then clear GPay's data/cache and reboot.
+
+If it still flags, let me know which root manager and modules you're running (if you use LSPosed, HMA + IsolPolicy can help isolate strict banking apps: https://t.me/OxygenOSSweet/44968).
+----------------------------------------
+[2026-12-08 22:04] #51250 (Harun™ ダーリン #S21+ #S20U #G4) [replying to #51034]: Good ol' friend
+----------------------------------------
+[2026-12-08 22:05] #51253 (Harun™ ダーリン #S21+ #S20U #G4): Sir battery is bad
+----------------------------------------
+[2026-12-08 22:07] #51257 (ColorOS Sweet Assistant Bot) [replying to #51254]: 1,663 cycles and 66% max capacity — that battery has definitely earned its retirement 😂 No ROM setting is gonna bring worn-out capacity back, so a fresh battery swap is the real fix there. In the meantime, disabling Chrome, Lift to Wake, AOD, and Sweet Extras Blur can help stretch what's left a bit further.
+----------------------------------------
+[2026-12-08 22:13] #51258 (Rohit) [replying to #51249]: Everything done tried hmal,isolpolicy still same issue
+----------------------------------------
+[2026-12-08 22:13] #51259 (ColorOS Sweet Assistant Bot) [replying to #51258]: GPay is way pickier about Zygisk/LSPosed artifacts than Play Store is, even with Strong passing. Couple quick things to check:
+- Clear cache/data for Google Play Services too (not just GPay), then reboot before opening GPay—Play Services caches the security fail separately.
+- Make sure you don't have extra PIF, Tricky Store, or AlwaysStrong modules enabled alongside the ROM's built-in attestation, and that GPay/Play Services aren't accidentally ticked inside any other LSPosed module.
+
+What exact kernel, Zygisk (Zygisk Next / ReZygisk), and modules are you running? Sometimes GPay still trips on Zygisk/LSPosed itself even with HMA + IsolPolicy, so toggling LSPosed off for a quick test will tell you right away.
+----------------------------------------
+[2026-12-08 22:13] #51260 (Rohit): And also gpay doesn't show up in keybox target scope list
+----------------------------------------
+[2026-12-08 22:14] #51261 (ColorOS Sweet Assistant Bot) [replying to #51260]: Yeah, GPay not showing up in that Target Apps list is fine — it pulls its Play Integrity check through Google Play services anyway, and since Play Store already shows Strong, attestation itself is working. On rooted setups, GPay usually trips on Zygisk/LSPosed traces even when HMA-OSS and IsolPolicy are set up, so try clearing Google Play Services data + GPay data and rebooting, and if it still blocks you, temporarily disable Zygisk/LSPosed to see if that's what it's catching.
+----------------------------------------
+[2026-12-08 22:19] #51263 (kudo.) [replying to #51261]: dt2w makes the battery drain in the lockscreen?
+----------------------------------------
+[2026-12-08 22:19] #51264 (ColorOS Sweet Assistant Bot) [replying to #51263]: Barely on its own—DT2W only uses a tiny bit of standby power, unless it's accidentally waking the screen in your pocket. Lift to Wake and AOD are the usual idle/lockscreen drainers on sweet, so try toggling those off first (and disabling Chrome if you're noticing heavy drain overall). Seeing a big overnight drop yourself?
+----------------------------------------
+[2026-12-08 22:28] #51265 (Millenium) [replying to #51150]: don't expect to much bro. snapdragon 732g is to old to run latest software. as a port rom, this is already very good.
 ----------------------------------------
