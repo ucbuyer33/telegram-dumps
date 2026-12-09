@@ -18790,3 +18790,94 @@ What exact kernel, Zygisk (Zygisk Next / ReZygisk), and modules are you running?
 ----------------------------------------
 [2026-12-08 22:28] #51265 (Millenium) [replying to #51150]: don't expect to much bro. snapdragon 732g is to old to run latest software. as a port rom, this is already very good.
 ----------------------------------------
+[2026-12-08 23:37] #51266 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #51074]: How did you do that
+----------------------------------------
+[2026-12-09 01:21] #51267 (Dhruvv) [replying to #51265]: Some users get great battery backup even with hos 4 rom
+
+Need optimisation buddy
+----------------------------------------
+[2026-12-09 01:22] #51268 (Ronak): Has anyone tried Strix Interstellar kernel??
+----------------------------------------
+[2026-12-09 01:32] #51269 (Millenium) [replying to #51267]: coloros framework and hyperos framework is totally different. when miui firmware and coloros framework run side by side, its very difficult for them to perform optimally, unlike the hyperos framework, which is designed to run as an integrated system (given that hyperos is essentially an evolution of miui).
+
+this latest version is truly impressive. Perhaps in the future, the developers can optimize it even further. 
+but, as always, try not to have excessive expectations.
+----------------------------------------
+[2026-12-09 01:35] #51270 (Dhruvv) [replying to #51269]: That's what I want
+----------------------------------------
+[2026-12-09 02:10] #51272 (Rose): Hey there Arif Naufal, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-09 03:25] #51274 (Rose): Hey there Ben, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-09 03:30] #51275 (Ronak): Can Strix Interstellar kernel be used?
+----------------------------------------
+[2026-12-09 03:31] #51276 (ColorOS Sweet Assistant Bot) [replying to #51275]: Nope, skip Strix—general AOSP/MIUI custom kernels tend to break touch, USB OTG, or trigger Gboard's tablet layout on ColorOS. Stick to the stock kernel, or if you want root on v197+, use COS17-VantomKernel-sweet-ksu with SukiSU Nova Manager (and if you ever test any kernel anyway, back up boot/dtbo in OrangeFox first).
+----------------------------------------
+[2026-12-09 04:00] #51277 (SS): Anyone else facing dolby atmos nit working? Or is it just me
+----------------------------------------
+[2026-12-09 04:01] #51278 (ColorOS Sweet Assistant Bot) [replying to #51277]: Haven't seen anyone else run into that on v198 yet — yours is the only report so far. Does Dolby Atmos do nothing on Bluetooth or speakers too, or only on your 3.5mm IEMs? Also let us know if Wavelet worked on your end.
+----------------------------------------
+[2026-12-09 04:02] #51279 (SS) [replying to #51278]: Wavelet didn't work either
+----------------------------------------
+[2026-12-09 04:02] #51280 (ColorOS Sweet Assistant Bot) [replying to #51279]: If Wavelet didn't kick in either, try turning on Legacy mode in Wavelet's settings—some music apps need it for EQ to apply. Also, which player are you testing with, and does Dolby Atmos work over Bluetooth or speakers at all?
+----------------------------------------
+[2026-12-09 04:03] #51281 (SS) [replying to #51280]: I tried the legacy mode but it didn't work and I've tried with bluetooth and other speakers as well.
+The dolby atmos makes no difference
+----------------------------------------
+[2026-12-09 04:04] #51282 (Funny Bunny) [replying to #51261]: Please share pif.json file or share url to fetch that, my playstore isnt certified
+----------------------------------------
+[2026-12-09 04:04] #51283 (ColorOS Sweet Assistant Bot) [replying to #51281]: If neither Dolby nor Wavelet Legacy kicks in across wired, BT, or speakers, check which app you're playing audio in—players with Hi-Res or direct output enabled bypass system effects completely. Try testing in a standard app like YouTube or Spotify after a quick reboot, and push a couple of Dolby's custom EQ sliders all the way up or down mid-track to see if you hear any change at all.
+----------------------------------------
+[2026-12-09 04:04] #51284 (ColorOS Sweet Assistant Bot) [replying to #51282]: I don't have a standalone pif.json file or external URL to drop here, sorry! Play Integrity is built into the ROM, so try checking Sweet Extras first:
+- Sweet Extras > Attestation & Keybox: check revocation status and hit Fetch remote keybox if the built-in one got revoked.
+- Sweet Extras > Play Integrity & Targets: check the PIF profile there.
+- Clear data/cache for Google Play Store and Google Play Services, then reboot.
+
+If Play Store still shows uncertified after that, let me know which build you're on and whether you're stock non-root or rooted (plus any PIF/Tricky Store modules installed).
+----------------------------------------
+[2026-12-09 04:05] #51285 (SS) [replying to #51283]: I'm using metrolist and I've tried youtube as well
+----------------------------------------
+[2026-12-09 04:05] #51286 (ColorOS Sweet Assistant Bot) [replying to #51285]: If both built-in Dolby Atmos and Wavelet Legacy do nothing even on YouTube across speakers, wired, and BT, audio effects aren't applying at all. Did a reboot or maxing/dropping the custom EQ sliders mid-track change anything, and are you completely stock with no other EQ apps or audio mods? If you're stock and it's still flat after a reboot, toggle Dolby mid-song and drop a logcat (adb logcat -d > logcat.txt or LogFox/MatLog) here or via DM to @ColorOSSweetBot so we can see why it's failing.
+----------------------------------------
+[2026-12-09 04:05] #51287 (MD): Can I use pref neon PixelOS 17 ventom kernel in this ROM?
+----------------------------------------
+[2026-12-09 04:06] #51288 (Funny Bunny) [replying to #51284]: Ok in target scopes m I supposed leave every app on default or change to auto
+----------------------------------------
+[2026-12-09 04:06] #51289 (ColorOS Sweet Assistant Bot) [replying to #51288]: Leave them on Default — folks getting Strong/Certified keep Play Services and Play Store on Default too (not sure if flipping apps to Auto changes anything in practice, so no need to mess with every app).
+
+Check Sweet Extras > Attestation & Keybox to see if the current keybox is revoked and hit Fetch remote keybox, then clear data for both Google Play Store and Google Play Services and reboot. Also, which build are you on, and are you stock non-root or rooted with any integrity modules?
+----------------------------------------
+[2026-12-09 04:06] #51290 (ColorOS Sweet Assistant Bot) [replying to #51287]: Nope, skip any PixelOS/AOSP Neon kernel — general AOSP kernels tend to break touch, USB OTG, or trigger Gboard's tablet layout on ColorOS. If you're looking for Vantom to root on v198, only the ColorOS-specific COS17-VantomKernel-sweet-ksu build (with SukiSU Nova Manager) is supported; otherwise stick to the stock kernel, and always back up boot/dtbo in OrangeFox before testing anything.
+----------------------------------------
+[2026-12-09 04:07] #51291 (SS) [replying to #51286]: Alright changing the eq helps
+----------------------------------------
+[2026-12-09 04:07] #51292 (ColorOS Sweet Assistant Bot) [replying to #51291]: Nice, good to hear Dolby is actually kicking in then—the built-in presets can be pretty subtle compared to dialing in the custom EQ sliders yourself. You can just tune it there and skip Wavelet so they don't clash.
+----------------------------------------
+[2026-12-09 04:07] #51293 (SS) [replying to #51292]: Yeah thanks
+----------------------------------------
+[2026-12-09 04:07] #51294 (ColorOS Sweet Assistant Bot) [replying to #51293]: No worries, glad it's working for you!
+----------------------------------------
+[2026-12-09 04:07] #51295 (Funny Bunny) [replying to #51290]: Can I restore stock boot to fix scaling issue on custom kernel
+----------------------------------------
+[2026-12-09 04:07] #51296 (ColorOS Sweet Assistant Bot) [replying to #51295]: Yep—if you backed up boot (and dtbo) in OrangeFox before flashing the custom kernel, restoring that backup will revert it and fix the scaling issue. If you don't have a backup or restoring boot alone doesn't clear it, dirty-flash the full ROM zip (not a delta) in OrangeFox without wiping data.
+----------------------------------------
+[2026-12-09 04:08] #51297 (Funny Bunny): asking restore only boot.img not dtbo
+----------------------------------------
+[2026-12-09 04:09] #51298 (Funny Bunny) [replying to #51296]: asking restore only boot.img not dtbo
+----------------------------------------
+[2026-12-09 04:09] #51299 (ColorOS Sweet Assistant Bot) [replying to #51298]: Yeah, you can try restoring just boot.img first—if the custom kernel didn't touch dtbo, that'll revert it and fix the scaling issue right away. If the scaling glitch is still there after booting (meaning the kernel flashed its own dtbo too), just dirty-flash the full ROM zip in OrangeFox without wiping data to restore both back to stock.
+----------------------------------------
+[2026-12-09 04:52] #51300 (Razka): Use this fw?
+----------------------------------------
+[2026-12-09 04:53] #51301 (ColorOS Sweet Assistant Bot) [replying to #51300]: Yep, that's the right one—V14.0.2.0.TKFMIXM Global standalone firmware works for both sweet and sweetin. Use official OrangeFox, do Format Data (yes) -> Reboot Recovery first, then flash the firmware -> ROM zip -> Format Data (yes) again before rebooting. Coming from AOSP or MIUI?
+----------------------------------------
+[2026-12-09 05:03] #51303 (Rose): Hey there Ben, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-09 05:04] #51304 (Ben): Hey need Help. Is there a way to Install OnePlus Boot img and remove the Xiaomi one
+----------------------------------------
+[2026-12-09 05:05] #51305 (ColorOS Sweet Assistant Bot) [replying to #51304]: Whoa, definitely don't flash an actual OnePlus boot.img on sweet—that's for a completely different phone and will bootloop or brick yours. If you just mean replacing the initial Xiaomi/Redmi splash screen before the ColorOS animation, there's no built-in option for that in the ROM and we don't have a verified OnePlus splash mod for sweet here.
+----------------------------------------
+[2026-12-09 05:11] #51306 (Ben) [replying to #51305]: But you can flash a custom Splash screen in OrangeFox or Not?
+----------------------------------------
+[2026-12-09 05:11] #51307 (ColorOS Sweet Assistant Bot) [replying to #51306]: Yeah, technically you can flash a custom splash zip in OrangeFox (or a splash.img via fastboot), since it's separate from the ROM. Just make sure it's specifically made for Redmi Note 10 Pro (sweet) — never flash one from an actual OnePlus device — and back up your stock Splash partition in OrangeFox first so you can easily revert. We don't host a OnePlus splash mod for sweet here though, so you'd have to grab a sweet-compatible one from XDA or a sweet mods channel.
+----------------------------------------
