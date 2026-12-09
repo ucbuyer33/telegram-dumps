@@ -13557,15 +13557,15 @@ Outside of that, there's just an isolated report or two (like one user seeing a 
 ----------------------------------------
 [2026-12-01 16:45] #49090 (ColorOS Sweet Assistant Bot) [replying to #49088]: Gotcha, thanks for the reminder — yeah, it only affects certain hardware revisions rather than every unit, and Va1bhv confirmed the disconnect loop stopped on that test kernel (https://t.me/OxygenOSSweet/49059), aside from the charging icon staying stuck after unplugging (https://t.me/OxygenOSSweet/49064).
 ----------------------------------------
-[2026-12-01 16:48] #49091 (whoo): i want ask
+[2026-12-01 16:48] #49091 (clara): i want ask
 ----------------------------------------
 [2026-12-01 16:49] #49092 (Jax) [replying to #49088]: Which one ?
 ----------------------------------------
-[2026-12-01 16:49] #49093 (whoo): why i cant use WhatsApp in color os 17?
+[2026-12-01 16:49] #49093 (clara): why i cant use WhatsApp in color os 17?
 ----------------------------------------
-[2026-12-01 16:49] #49094 (whoo): must use the original version
+[2026-12-01 16:49] #49094 (clara): must use the original version
 ----------------------------------------
-[2026-12-01 16:50] #49095 (whoo): but i downloaded it from playstore
+[2026-12-01 16:50] #49095 (clara): but i downloaded it from playstore
 ----------------------------------------
 [2026-12-01 16:51] #49096 (ColorOS Sweet Assistant Bot) [replying to #49095]: That "must use the official version" warning on WhatsApp usually triggers when Play Integrity/attestation isn't passing or root is getting detected.
 
@@ -13577,21 +13577,21 @@ Which build version are you on, and are you on stock non-root or rooted (SukiSU/
 
 Keep in mind it's an experimental test build (with SukiSU root) and Va1bhv noticed the charging icon stays stuck after unplugging on it (https://t.me/OxygenOSSweet/49064). Since your volume keys are broken, definitely back up boot and dtbo in OrangeFox first and keep PC ADB or LADB ready before trying any test kernel.
 ----------------------------------------
-[2026-12-01 16:53] #49098 (whoo) [replying to #49096]: non root
+[2026-12-01 16:53] #49098 (clara) [replying to #49096]: non root
 ----------------------------------------
 [2026-12-01 16:53] #49099 (ColorOS Sweet Assistant Bot) [replying to #49098]: Gotcha. Which build version are you on (v198 or an older one)? On stock non-root, try this first:
 - Open Sweet Extras -> Attestation & Keybox to check if the keybox got revoked and fetch/import a fresh one, then refresh the PIF profile in Sweet Extras -> Play Integrity & Targets.
 - Check Play Store -> Settings -> About to see if "Device is certified" shows up — if not, clear data for Play Store, Google Play Services, and WhatsApp, reboot, and try logging in again.
 ----------------------------------------
-[2026-12-01 16:54] #49100 (whoo) [replying to #49099]: i use module always strong inject?
+[2026-12-01 16:54] #49100 (clara) [replying to #49099]: i use module always strong inject?
 ----------------------------------------
-[2026-12-01 16:54] #49101 (whoo): on root
+[2026-12-01 16:54] #49101 (clara): on root
 ----------------------------------------
 [2026-12-01 16:54] #49102 (ColorOS Sweet Assistant Bot) [replying to #49100]: On non-root you don't need any external modules—Play Integrity and attestation are built into the ROM already. Are you asking if you need to install a module, or are you seeing an option called that somewhere?
 
 Also let me know which build version you're on (v198 or older) and whether Play Store -> Settings -> About currently says 'Device is certified'.
 ----------------------------------------
-[2026-12-01 16:55] #49104 (whoo): i want root
+[2026-12-01 16:55] #49104 (clara): i want root
 ----------------------------------------
 [2026-12-01 16:55] #49105 (ColorOS Sweet Assistant Bot) [replying to #49103]: No need to root or flash any external modules—rooting actually makes WhatsApp trickier to pass unless it's hidden properly. On non-root, just open Sweet Extras -> Attestation & Keybox (fetch a fresh keybox if yours is revoked) and Sweet Extras -> Play Integrity & Targets (refresh PIF), then clear data for Play Store, Google Play Services, and WhatsApp. Also let me know which build version you're on (v198 or older) and whether Play Store -> Settings -> About shows 'Device is certified'.
 ----------------------------------------
@@ -18880,4 +18880,20 @@ Check Sweet Extras > Attestation & Keybox to see if the current keybox is revoke
 [2026-12-09 05:11] #51306 (Ben) [replying to #51305]: But you can flash a custom Splash screen in OrangeFox or Not?
 ----------------------------------------
 [2026-12-09 05:11] #51307 (ColorOS Sweet Assistant Bot) [replying to #51306]: Yeah, technically you can flash a custom splash zip in OrangeFox (or a splash.img via fastboot), since it's separate from the ROM. Just make sure it's specifically made for Redmi Note 10 Pro (sweet) — never flash one from an actual OnePlus device — and back up your stock Splash partition in OrangeFox first so you can easily revert. We don't host a OnePlus splash mod for sweet here though, so you'd have to grab a sweet-compatible one from XDA or a sweet mods channel.
+----------------------------------------
+[2026-12-09 06:59] #51309 (Rose): Hey there Taher, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-09 08:35] #51311 (Rose): Hey there Lorenzo, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-09 08:35] #51312 (Lorenzo): how to flash coloros
+----------------------------------------
+[2026-12-09 08:36] #51314 (ColorOS Sweet Assistant Bot) [replying to #51312]: Here's the clean-flash steps for sweet/sweetin (back up your important files first since formatting wipes internal storage):
+
+1. Grab official OrangeFox Recovery (https://orangefox.download/device/sweet — avoid TWRP 3.7) and the latest v198 full ROM zip from https://ota.serverhive.in.
+2. Boot into OrangeFox -> Wipe -> Format Data (type "yes"), then Reboot -> Recovery.
+3. If you're coming from AOSP (or on sweetin), flash the standalone ~100 MB Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip, not full MIUI).
+4. Flash the ROM zip (or ADB sideload via PC using latest Google Platform-Tools — never extract the zip).
+5. Format Data ("yes") again, then reboot to system (first boot takes 3–10 mins).
+
+Step-by-step reference: https://t.me/OxygenOSSweet/46236. Are you coming from MIUI or AOSP, and do you already have OrangeFox + a PC handy?
 ----------------------------------------
