@@ -831,11 +831,11 @@ It's clean
 ----------------------------------------
 [2026-08-29 12:27] [General] #7643 (Jesus): Jio Not working on HOS 4
 ----------------------------------------
-[2026-08-29 13:33] [General] #7646 (clara): sorry i wanna ask
+[2026-08-29 13:33] [General] #7646 (dappa): sorry i wanna ask
 ----------------------------------------
-[2026-08-29 13:33] [General] #7647 (clara): why i after install hyper os 4 on sweet he got stuck on logo?
+[2026-08-29 13:33] [General] #7647 (dappa): why i after install hyper os 4 on sweet he got stuck on logo?
 ----------------------------------------
-[2026-08-29 13:33] [General] #7648 (clara): thanks
+[2026-08-29 13:33] [General] #7648 (dappa): thanks
 ----------------------------------------
 [2026-08-29 13:45] [General] #7649 (˹ʀᴇɪsᴜᴋɪɪɪ˼ #Mi9TPro #Raphael) [replying to #7613]: status bar kinda look like AOSP A16 QPR2
 ----------------------------------------
@@ -847,7 +847,7 @@ It's clean
 ----------------------------------------
 [2026-08-29 13:52] [General] #7657 (˹ʀᴇɪsᴜᴋɪɪɪ˼ #Mi9TPro #Raphael) [replying to #7656]: Mi 9T Pro
 ----------------------------------------
-[2026-08-29 15:44] [General] #7659 (clara): Is there an admin still online? I'd like to ask a question.
+[2026-08-29 15:44] [General] #7659 (dappa): Is there an admin still online? I'd like to ask a question.
 ----------------------------------------
 [2026-08-30 07:47] [General] #7666 (Håsàn) [replying to #7632]: Name theme pls
 ----------------------------------------
@@ -14511,4 +14511,89 @@ More details: https://ota.serverhive.in
 [2026-12-10 01:00] [Topic #16710] #16727 (walking) [replying to #16713]: Can Use termux
 ----------------------------------------
 [2026-12-10 01:04] [Topic #16710] #16728 (maxDumpsSupport) [replying to #16727]: Yep or Terminal MT Manager
+----------------------------------------
+[2026-12-10 02:17] [General] #16729 (Rose): Hey there Tãøhîd ☠️, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-10 09:31] [General] #16730 (Rose): Hey there Хабибуллаев, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-10 09:32] [General] #16731 (Хабибуллаев) [replying to #16626]: Screenshots?
+----------------------------------------
+[2026-12-10 10:03] [General] #16732 (👨‍🏫) [replying to #16626]: whats change ?
+----------------------------------------
+[2026-12-10 10:04] [General] #16733 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16732]: Don't flash V2, just flash the final version
+----------------------------------------
+[2026-12-10 10:07] [Topic #16710] #16734 (👨‍🏫) [replying to #16712]: sorry 
+whats change ?
+----------------------------------------
+[2026-12-10 10:44] [General] #16735 (Ronak): Hi, currently I am on hyper os and now I want to go with #Resurrected.
+
+But the only problem is data like
+
+1. Call logs
+2. Contact
+3. Sms
+
+Is there any desktop software which can backup and restore to new os?
+
+Thanks
+----------------------------------------
+[2026-12-10 13:43] [Topic #16710] #16736 (Ŧàķàŧò) [replying to #16712]: Somebody tried this?
+Need review this rom
+----------------------------------------
+[2026-12-10 13:43] [Topic #16710] #16737 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16736]: I tried it but now I'm back on Max's HOS 4
+----------------------------------------
+[2026-12-10 13:44] [Topic #16710] #16739 (Ŧàķàŧò) [replying to #16737]: What's problem you faced?
+----------------------------------------
+[2026-12-10 13:45] [Topic #16710] #16740 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16739]: Just low brightness, some themes are not fully compatible(mainly icons and notifications), Broken AOD
+----------------------------------------
+[2026-12-10 13:46] [Topic #16710] #16741 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): Rom was good tho if you don't install any mods lol
+----------------------------------------
+[2026-12-10 13:47] [Topic #16710] #16742 (Ŧàķàŧò) [replying to #16741]: You tested gps and calls?
+----------------------------------------
+[2026-12-10 13:47] [Topic #16710] #16743 (Ŧàķàŧò) [replying to #16740]: What model your screen and touch
+----------------------------------------
+[2026-12-10 13:47] [Topic #16710] #16744 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16742]: Gps was working fine, don't know about the calls
+----------------------------------------
+[2026-12-10 13:47] [Topic #16710] #16745 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16743]: Note 10 pro with original screen
+----------------------------------------
+[2026-12-10 13:48] [Topic #16710] #16746 (Ŧàķàŧò) [replying to #16741]: You mean signature verification and lsposed and kashi mod launcher and other app mods?
+----------------------------------------
+[2026-12-10 13:50] [Topic #16710] #16747 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16746]: The launcher mod was working fine ig but the main issue was with theme manager mod, i guess those are not fully compatible with global version
+----------------------------------------
+[2026-12-10 13:51] [Topic #16710] #16748 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): Plus i guess brightness issue is not a kernel bug cuz I flashed the same kernel on Max's HOS 4 and brightness is normal
+----------------------------------------
+[2026-12-10 13:51] [Topic #16710] #16749 (Ŧàķàŧò) [replying to #16745]: This or no?
+----------------------------------------
+[2026-12-10 13:52] [Topic #16710] #16750 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16749]: How to check?
+----------------------------------------
+[2026-12-10 13:53] [Topic #16710] #16751 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): Right now I don't have my sweet with me cuz I'm not at home
+----------------------------------------
+[2026-12-10 13:53] [Topic #16710] #16752 (Ŧàķàŧò): Device hw info and give root i manager setting and in app settings
+----------------------------------------
+[2026-12-10 13:53] [Topic #16710] #16753 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16752]: Okay, gonna send you the ss once I reach home
+----------------------------------------
+[2026-12-10 14:49] [Topic #16710] #16754 (Ŧàķàŧò): Yes I can confirm low brightness
+----------------------------------------
+[2026-12-10 15:52] [General] #16755 (Rose): Hey there Majo, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-10 16:19] [General] #16756 (Rose): Hey there Brian, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-10 16:32] [General] #16757 (Rose): Hey there Carsicu, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-10 16:50] [General] #16758 (À): Hello, I downloaded and tried all three versions of the ROM on my Redmi Note 10 Pro (Sweet).
+I tested all three versions using the latest OrangeFox Recovery, both official and unofficial versions, but none of them boot successfully.
+The ROM flashes successfully, but after formatting data and rebooting the system, the phone keeps restarting at the Redmi logo and never boots into the system.
+Could you please help me identify the problem and find a solution?
+Thank you.
+----------------------------------------
+[2026-12-10 17:10] [General] #16759 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16758]: Try flashing a HOS 3 port first then flash HOS 4
+----------------------------------------
+[2026-12-10 18:40] [General] #16763 (À) [replying to #16759]: Will this method definitely work, or is it just a possible fix that may or may not work?
+Also, which HOS 3 port should I flash first? Can I use any HyperOS 3 port from any developer, or does it have to be a specific version?
+I have already started transferring my files and apps back to the official ROM, so I don't want to go through the whole process again unless this method is likely to work.
+I'd appreciate your advice. Thank you!
+----------------------------------------
+[2026-12-10 20:43] [General] #16764 (Rose): Hey there die, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-10 20:52] [General] #16765 (Rose): Hey there Mike, and welcome to MaxDumps Support! How are you?
 ----------------------------------------
