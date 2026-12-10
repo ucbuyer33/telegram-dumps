@@ -18897,3 +18897,277 @@ Check Sweet Extras > Attestation & Keybox to see if the current keybox is revoke
 
 Step-by-step reference: https://t.me/OxygenOSSweet/46236. Are you coming from MIUI or AOSP, and do you already have OrangeFox + a PC handy?
 ----------------------------------------
+[2026-12-09 09:03] #51315 (⸙Comic Dan⸙) [replying to #51301]: unnescecary
+----------------------------------------
+[2026-12-09 09:04] #51316 (⸙Comic Dan⸙) [replying to #51314]: coloros flashes its own vendor pretty sure
+----------------------------------------
+[2026-12-09 09:04] #51317 (ColorOS Sweet Assistant Bot) [replying to #51316]: Yeah, if you're already on MIUI 14 you can usually skip it—we mainly recommend the standalone Global MIUI 14 firmware for folks coming from AOSP or hitting bootloops on sweetin just to keep things smooth.
+----------------------------------------
+[2026-12-09 09:53] #51318 (Rajesh): V199
+----------------------------------------
+[2026-12-09 10:38] #51319 (MD) [replying to #51290]: So please update kernel
+----------------------------------------
+[2026-12-09 10:38] #51320 (ColorOS Sweet Assistant Bot) [replying to #51319]: Development is currently halted (https://t.me/OxygenOSSweet/51102), so there aren't any ROM or kernel updates coming for now. On v198, sticking to the stock kernel or COS17-VantomKernel-sweet-ksu (if you need root) is the way to go — were you hoping to fix something specific, or just chasing better performance/battery?
+----------------------------------------
+[2026-12-09 10:40] #51321 (MD) [replying to #51320]: Improve drivers and improve 3D
+----------------------------------------
+[2026-12-09 10:40] #51322 (ColorOS Sweet Assistant Bot) [replying to #51321]: Gotcha — unfortunately there aren't any updates planned for 3D or gaming tuning right now, and the 732G definitely has its limits on heavier titles. To squeeze the smoothest performance out of v198 as-is, try turning off RAM Expansion in Settings, disabling Blur in Sweet Extras, and running your games through Game Assistant.
+----------------------------------------
+[2026-12-09 11:16] #51323 (SS) [replying to #51322]: How can I get the best battery backup
+----------------------------------------
+[2026-12-09 11:16] #51324 (ColorOS Sweet Assistant Bot) [replying to #51323]: For the best battery backup on sweet, here's what makes the biggest difference:
+- Disable Chrome and switch to another browser (Shravan recently flagged Chrome for heavy drain: https://t.me/OxygenOSSweet/51092)
+- Turn off Lift to Wake and AOD (they eat a lot of idle battery)
+- Disable Blur in Sweet Extras and turn off RAM Expansion in Settings
+- Drop refresh rate to 60Hz if you want maximum screen-on time
+
+Also, if you only flashed or updated today, give it about a day for background optimization to settle before judging the drain.
+----------------------------------------
+[2026-12-09 11:17] #51325 (SS): Okay
+----------------------------------------
+[2026-12-09 11:24] #51327 (Rose): Hey there 𝑺𝑷𝑰𝑹𝑨𝑳, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-09 11:29] #51329 (Rose): Hey there doge, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-09 11:31] #51330 (𝑺𝑷𝑰𝑹𝑨𝑳): @Shra1V32
+hi, i have a question, I'm trying to learn how to port because most of the devs on my device have given up, my question is it harder to port something like ColorOS or hyperOS?
+
+(I don't have sweet, I'm here just for ask this question )
+----------------------------------------
+[2026-12-09 11:32] #51331 (𝑺𝑷𝑰𝑹𝑨𝑳): I hope instead of answering my question, you won't ban me; I have read the rules; the ban on tagging admins and asking such questions was not part of the rules.
+----------------------------------------
+[2026-12-09 11:55] #51332 (Shravan) [replying to #51330]: We're living in AI era, it's much easier now than what it is 4 years back, just learn how the coding agents these days work (called harness engineering) and some good models, Gemini Neon or Claude Opus models work really well these days. If you need any help or setup, i can do that for you.
+----------------------------------------
+[2026-12-09 12:02] #51333 (𝑺𝑷𝑰𝑹𝑨𝑳) [replying to #51332]: Thank you for replying, For now, I'll wait until I can buy a Claude subscription
+❤️‍🔥❤️‍🔥
+----------------------------------------
+[2026-12-09 13:02] #51334 (Dhruvv) [replying to #51333]: You can use multiple google ids 😂
+----------------------------------------
+[2026-12-09 13:02] #51335 (Dhruvv) [replying to #51324]: Idle battery drain is crazy 🫡
+----------------------------------------
+[2026-12-09 13:03] #51336 (ColorOS Sweet Assistant Bot) [replying to #51335]: Haha 95% down to 91% in over 10 hours — yeah, that's practically zero idle drain 🫡 Airplane mode is definitely helping out there too, glad it's holding up that well!
+----------------------------------------
+[2026-12-09 13:04] #51337 (Dhruvv) [replying to #51336]: It was 92% a few moment ago 
+It does its job very well for idle
+
+It now drops to 83 lol 
+In just 25 min 😂
+----------------------------------------
+[2026-12-09 13:04] #51338 (ColorOS Sweet Assistant Bot) [replying to #51337]: Haha fair, I definitely spoke too soon 😅 Dropping ~9% in 25 mins of active use is pretty steep—scroll down on that Battery usage page and see what app is sitting at the top. If Chrome is in there, try disabling it and switching browsers since Shravan flagged it for heavy drain recently (https://t.me/OxygenOSSweet/51092). Which build are you on, and what's your Battery health looking like?
+----------------------------------------
+[2026-12-09 13:26] #51339 (Dhruvv) [replying to #51338]: I think I can get much more battery backup now 
+
+Due to  dark wallpaper on amoled 
+
+Share your setup guyss..
+----------------------------------------
+[2026-12-09 13:26] #51341 (ColorOS Sweet Assistant Bot) [replying to #51339]: Clean Doom lockscreen setup 👌 Dark mode and dark wallpapers definitely help a bit on AMOLED—pure black saves the most since those pixels turn off completely, though that dark green depth effect looks sick. Let's see what setups everyone else is running!
+----------------------------------------
+[2026-12-09 13:26] #51342 (ColorOS Sweet Assistant Bot) [replying to #51340]: That moon homescreen actually hits real AMOLED black around the edges too—super clean layout with the Camera and Photos widgets 👌
+----------------------------------------
+[2026-12-09 13:35] #51343 (DART) [replying to #51339]: wallpaper would not affect battery much. how long do you even spend on home screen
+----------------------------------------
+[2026-12-09 13:46] #51345 (kudo.) [replying to #51339]: how you manage to enable find & ask on your homescreen?
+----------------------------------------
+[2026-12-09 13:47] #51346 (Dhruvv) [replying to #51345]: It's available in settings
+----------------------------------------
+[2026-12-09 13:47] #51347 (kudo.) [replying to #51346]: hmmm... i don't have it
+----------------------------------------
+[2026-12-09 13:47] #51349 (Dhruvv) [replying to #51347]: Which version??
+----------------------------------------
+[2026-12-09 13:48] #51350 (kudo.) [replying to #51349]: latest, v198
+----------------------------------------
+[2026-12-09 13:48] #51351 (kudo.): you updated the launcher or something?
+----------------------------------------
+[2026-12-09 13:48] #51352 (Dhruvv) [replying to #51351]: Naah it's stock
+----------------------------------------
+[2026-12-09 13:49] #51356 (Dhruvv) [replying to #51351]: Can you share this page ss 👀
+----------------------------------------
+[2026-12-09 13:49] #51357 (! DARK) [replying to #51354]: When max launch hos 4?
+----------------------------------------
+[2026-12-09 13:51] #51358 (kudo.) [replying to #51356]: i'm dumb
+----------------------------------------
+[2026-12-09 13:51] #51359 (kudo.): i don't see it
+----------------------------------------
+[2026-12-09 13:51] #51361 (kudo.): already enable
+----------------------------------------
+[2026-12-09 13:51] #51362 (kudo.) [replying to #51357]: i don't know
+----------------------------------------
+[2026-12-09 13:54] #51367 (Dhruvv) [replying to #51364]: Battery after this 📉📉
+----------------------------------------
+[2026-12-09 13:55] #51369 (kudo.): my greedy ahh can't have a dark wallpaper for much time sorry—not sorry
+----------------------------------------
+[2026-12-09 14:42] #51372 (Binku): [@ColorOSSweetBot](tg://user?id=9085715155) hello my dearest gimp, what is the best recommended root method for this ROM
+----------------------------------------
+[2026-12-09 14:42] #51373 (ColorOS Sweet Assistant Bot) [replying to #51372]: Haha hey! On v197+ (non-rooted by default), the recommended setup is:
+
+- Back up boot and dtbo in OrangeFox first (so you can easily revert later)
+- Flash COS17-VantomKernel-sweet-ksu in OrangeFox (no wipe needed)
+- Install SukiSU Nova Manager (KernelSU Next isn't supported)
+
+If you use banking apps or GPay, enable UMOUNT for Play Services, Play Store, and banking apps, keep them out of LSPosed scope, and avoid extra integrity modules like AlwaysStrong [Inject] since Play Integrity is already built into the ROM.
+----------------------------------------
+[2026-12-09 14:43] #51374 (Binku): splendid
+----------------------------------------
+[2026-12-09 14:43] #51375 (Razka) [replying to #51373]: What version of SukiSu Nova should you use?
+----------------------------------------
+[2026-12-09 14:43] #51376 (ColorOS Sweet Assistant Bot) [replying to #51375]: There isn't a specific version pinned here — just grab the latest release of SukiSU Nova Manager (just make sure it's SukiSU Nova and not KernelSU Next, since that one isn't supported with COS17-VantomKernel-sweet-ksu). If you run into manager mismatch prompts after flashing the kernel, let us know what version you tried!
+----------------------------------------
+[2026-12-09 14:45] #51377 (Binku) [replying to #51376]: where link for ksu kernel
+----------------------------------------
+[2026-12-09 14:45] #51378 (ColorOS Sweet Assistant Bot) [replying to #51377]: We don't share internal implementation details or repo specifics here, sorry! If you're running into a bug on the ROM, drop your build version and what's happening and I'll help you out.
+----------------------------------------
+[2026-12-09 14:45] #51379 (Binku) [replying to #51378]: no the COS17-VantomKernel-sweet-ksu file
+----------------------------------------
+[2026-12-09 14:45] #51380 (ColorOS Sweet Assistant Bot) [replying to #51379]: My bad, totally misread what you meant there 😅 I don't have the direct download link for COS17-VantomKernel-sweet-ksu saved on hand—try searching that exact filename in the group's Shared Files / search bar, or hang tight and someone here might be able to forward the zip.
+----------------------------------------
+[2026-12-09 14:46] #51381 (Razka) [replying to #51379]: I give it to you personally
+----------------------------------------
+[2026-12-09 14:47] #51382 (Binku): thanks a ton
+----------------------------------------
+[2026-12-09 15:22] #51384 (Rose): Hey there عارفال, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-09 15:35] #51385 (Binku) [replying to #51380]: what's the supported method to get LSPosed working
+----------------------------------------
+[2026-12-09 15:36] #51386 (ColorOS Sweet Assistant Bot) [replying to #51385]: There isn't one specific LSPosed build pinned as officially supported here, since only the KSU kernel + SukiSU Nova setup itself is covered. Most folks running SukiSU Nova just flash a Zygisk module (like Zygisk Next or ReZygisk) alongside an actively maintained LSPosed fork (like JingMatrix) inside SukiSU Nova Manager and reboot.
+
+Couple quick gotchas on this ROM:
+- Keep Play Services, Play Store, and banking apps out of LSPosed scope, and enable UMOUNT for them in SukiSU Nova.
+- Skip extra PIF, Tricky Store, or AlwaysStrong modules since Play Integrity is already built in.
+- Disable LSPosed/root modules before taking any OTA update.
+----------------------------------------
+[2026-12-09 15:36] #51387 (Binku): tf is jingmatrix 😭
+----------------------------------------
+[2026-12-09 15:37] #51388 (Binku) [replying to #51386]: ok do you have ksu modules to ignore secure flag for screenshot prevention and google photos unlimited backup
+----------------------------------------
+[2026-12-09 15:37] #51389 (ColorOS Sweet Assistant Bot) [replying to #51388]: Haha JingMatrix is just the active LSPosed fork folks use nowadays since the original one stopped getting updates. I don't have module zips to drop here, so you'll have to grab them yourself—both are usually handled via LSPosed modules (like DisableFlagSecure for screenshots and Pixelify GPhotos for unlimited backup) rather than standalone KSU modules. Just keep Play Services, Play Store, and banking apps out of LSPosed scope with UMOUNT enabled so you don't mess up the ROM's built-in Play Integrity.
+----------------------------------------
+[2026-12-09 16:34] #51391 (Rose): Hey there 🇹🇷Bedirhan - #BMW M3 E46 GTR🇹🇷, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-09 16:37] #51392 (🇹🇷Bedirhan - #BMW M3 E46 GTR🇹🇷) [replying to #47950]: Can I perform a clean install?
+----------------------------------------
+[2026-12-09 16:38] #51393 (ColorOS Sweet Assistant Bot) [replying to #51392]: Yep, you can clean install v198 directly using the full ROM zip from https://ota.serverhive.in! Back up your important files first since formatting wipes internal storage:
+
+1. Use official OrangeFox Recovery (https://orangefox.download/device/sweet — avoid TWRP 3.7).
+2. Boot into OrangeFox -> Wipe -> Format Data (type "yes"), then Reboot -> Recovery.
+3. If you're coming from AOSP (or on sweetin), flash the standalone ~100 MB Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip) first — you can skip this if you're already on MIUI 14.
+4. Flash the v198 ROM zip, Format Data ("yes") again, and reboot (first boot takes 3–10 mins).
+
+What ROM are you coming from right now?
+----------------------------------------
+[2026-12-09 16:38] #51394 (🇹🇷Bedirhan - #BMW M3 E46 GTR🇹🇷) [replying to #51393]: first coloros 17 build
+----------------------------------------
+[2026-12-09 16:39] #51395 (ColorOS Sweet Assistant Bot) [replying to #51394]: If this is your first time hopping onto ColorOS 17, starting straight on v198 from https://ota.serverhive.in is the way to go (v198 is the latest official build). Which ROM are you coming from right now (MIUI, HyperOS, or AOSP), and are you on sweet or sweetin? That'll tell us whether you need to flash the standalone MIUI 14 firmware zip before the ROM.
+----------------------------------------
+[2026-12-09 17:17] #51398 (kudo.) [replying to #51395]: Why doesn't the animation appear in live alerts after pulling up or down the notification center, even when I have the system settings set to high?
+----------------------------------------
+[2026-12-09 17:17] #51399 (ColorOS Sweet Assistant Bot) [replying to #51398]: On v198, Live Alerts transitions when pulling the notification shade up or down can be a bit hit-or-miss depending on the alert type — some cards just snap without the full capsule animation on this port. Double-check that Battery Saver isn't active and your Developer Options animation scales aren't lowered or turned off. Is it happening on all Live Alerts (like timer, music, or screen recording) or just specific apps, and do you have Blur disabled in Sweet Extras?
+----------------------------------------
+[2026-12-09 17:19] #51400 (kudo.) [replying to #51399]: This happens with all live alerts, screen recording, music, timer... In Sweet Extras I have the option at level 3.
+----------------------------------------
+[2026-12-09 17:19] #51401 (ColorOS Sweet Assistant Bot) [replying to #51400]: Yeah, if it's happening across music, timer, and screen recording even with high animation settings, it's likely just a cosmetic UI quirk with how Live Alerts transitions behave on v198 rather than something you missed. Just to rule out a conflict though, has it always snapped like that since you got on v198, or did it start after bumping Sweet Extras blur to level 3 or adding any root/LSPosed modules?
+----------------------------------------
+[2026-12-09 17:20] #51402 (kudo.) [replying to #51401]: I don't have any modules installed, nor have I updated the system UI. The version I installed was directly version v198 of Color OS.
+----------------------------------------
+[2026-12-09 17:20] #51403 (ColorOS Sweet Assistant Bot) [replying to #51402]: Gotcha, totally clean stock v198 then — nothing's misconfigured on your end. That's just how Live Alerts transitions behave on this build when pulling the shade up and down, more of a minor cosmetic quirk than a setting you missed. You could try turning off Blur in Sweet Extras just to see if it changes how it animates, otherwise there's nothing you need to tweak.
+----------------------------------------
+[2026-12-09 18:27] #51405 (Rose): Hey there Redmibootloaderunlock, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-09 19:26] #51407 (Rose): Hey there Burak, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-09 20:03] #51409 (Aguilar) [replying to #51400]: Did you try the v199 if that still happens there?
+----------------------------------------
+[2026-12-09 20:03] #51410 (kudo.) [replying to #51409]: v199?
+----------------------------------------
+[2026-12-09 20:03] #51412 (Burak) [replying to #51395]: Hi, I'm coming from CrDroid 13 (Android 17). Do I need to flash this firmware through the recovery? 
+
+As far as I remember, I did flash firmware like this when I was installing crdroid 10 (Android 14)
+----------------------------------------
+[2026-12-09 20:03] #51413 (ColorOS Sweet Assistant Bot) [replying to #51412]: If you already flashed Global MIUI 14 firmware (V14.0.2.0.TKFMIXM) back on crDroid 10 and haven't changed firmware since, you might be fine—but coming from AOSP it's still safest to flash the standalone ~100 MB fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip in recovery just to rule out any mismatch (no need for full MIUI).
+
+Just back up your internal storage first and follow this order in official OrangeFox (https://orangefox.download/device/sweet — avoid TWRP 3.7):
+1. Format Data (yes) -> Reboot to Recovery
+2. Flash fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip
+3. Flash the v198 full ROM zip (https://ota.serverhive.in)
+4. Format Data (yes) again -> Reboot to System (give it 3–10 minutes for first boot)
+----------------------------------------
+[2026-12-09 20:04] #51414 (kudo.) [replying to #51411]: isn't available v199
+----------------------------------------
+[2026-12-09 20:04] #51415 (kudo.): the latest is v198
+----------------------------------------
+[2026-12-09 20:04] #51416 (⸙Comic Dan⸙) [replying to #2]: this group so old
+----------------------------------------
+[2026-12-09 20:04] #51417 (Aguilar) [replying to #51414]: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v199-20261202.zip
+----------------------------------------
+[2026-12-09 20:04] #51418 (⸙Comic Dan⸙) [replying to #51414]: it is as experimental
+----------------------------------------
+[2026-12-09 20:04] #51419 (⸙Comic Dan⸙): [Name](https://ferrari.serverhive.in/shravan/?sort=name&order=asc)
+[Size](https://ferrari.serverhive.in/shravan/?sort=size&order=asc)
+[Modified](https://ferrari.serverhive.in/shravan/?sort=time&order=asc)
+[**Up**](https://ferrari.serverhive.in/)
+[boot-v162-noksu.img](https://ferrari.serverhive.in/shravan/boot-v162-noksu.img)
+128 MiB
+24.11.2026, 16:43:55
+[ColorOS17-sweet-v198-thermal-fix-to-v198-downgrade-delta.zip](https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v198-thermal-fix-to-v198-downgrade-delta.zip)
+1.5 MiB
+01.12.2026, 07:59:46
+[ColorOS17-sweet-v198-to-v198-thermal-fix-delta.zip](https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v198-to-v198-thermal-fix-delta.zip)
+1.5 MiB
+01.12.2026, 07:59:25
+[ColorOS17-sweet-v198-to-v199-delta.zip](https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v198-to-v199-delta.zip)
+203 MiB
+02.12.2026, 20:05:19
+[ColorOS17-sweet-v199-20261202.zip](https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v199-20261202.zip)
+8.0 GiB
+02.12.2026, 23:11:23
+[ColorOS17-sweet-v199-bad-to-v199-delta.zip](https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v199-bad-to-v199-delta.zip)
+32 MiB
+02.12.2026, 20:05:19
+[ColorOS17-sweet-v199-latest-to-v199-haptics-fix-delta.zip](https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v199-latest-to-v199-haptics-fix-delta.zip)
+18 MiB
+02.12.2026, 22:38:08
+[ColorOS17-sweet-v199-to-v199-haptics-fix-delta.zip](https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v199-to-v199-haptics-fix-delta.zip)
+32 MiB
+02.12.2026, 22:37:37
+[ColorOS17-sweet-zygote-fix-to-v199-delta.zip](https://ferrari.serverhive.in/shravan/ColorOS17-sweet-zygote-fix-to-v199-delta.zip)
+56 MiB
+02.12.2026, 19:39:51
+[HyperOS-4.0.29.0.XEOCNXM-A17-sweet-sweetin-lite-port.zip](https://ferrari.serverhive.in/shravan/HyperOS-4.0.29.0.XEOCNXM-A17-sweet-sweetin-lite-port.zip)
+3.0 GiB
+07.11.2026, 02:43:08
+[OrangeFox-R12.0_2-Stable-sweet.zip](https://ferrari.serverhive.in/shravan/OrangeFox-R12.0_2-Stable-sweet.zip)
+67 MiB
+14.11.2026, 23:57:30
+----------------------------------------
+[2026-12-09 20:07] #51420 (Aguilar) [replying to #51418]: It's going well, it's more stable than the 198, they just haven't fixed the "hey google" thing xD
+----------------------------------------
+[2026-12-09 20:09] #51421 (kudo.) [replying to #51417]: you tested it?
+----------------------------------------
+[2026-12-09 20:10] #51422 (Aguilar) [replying to #51421]: Yes, only that I had changed to oxygen os 15 and now I'm going to return to cos again to that version
+----------------------------------------
+[2026-12-09 21:21] #51423 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): 🔋 Advanced Magisk/KSU/APatch module to enhance battery saving and stop Google services drain.
+----------------------------------------
+[2026-12-09 22:53] #51424 (kudo.) [replying to #51419]: this and other one can't be flashed
+----------------------------------------
+[2026-12-09 22:53] #51425 (kudo.) [replying to #51419]: this one
+----------------------------------------
+[2026-12-09 22:54] #51426 (kudo.): error 1 in recovery
+----------------------------------------
+[2026-12-09 22:55] #51427 (ColorOS Sweet Assistant Bot) [replying to #51426]: Heads up, those v199 and thermal-fix files in that directory are unannounced test builds — Shravan already recommended sticking to official releases instead of flashing unannounced versions (https://t.me/OxygenOSSweet/49691), so staying on v198 is your best bet.
+
+Error 1 in recovery on delta zips usually happens when the source build/partitions don't match what the delta expects (or if you're flashing a delta directly in recovery instead of Local Install). If you ever hit Error 1 on an official update, flashing the full ROM zip in official OrangeFox avoids it — though there's no official build newer than v198 right now.
+----------------------------------------
+[2026-12-10 00:11] #51428 (kudo.) [replying to #51409]: + after flashing and configuring v199...
+----------------------------------------
+[2026-12-10 00:11] #51429 (kudo.): yeah, still happening
+----------------------------------------
+[2026-12-10 00:13] #51430 (kudo.): high end and still with animation level 2 and anim_level 2
+----------------------------------------
+[2026-12-10 00:13] #51431 (kudo.): that's why it cut the animation of live alerts... *sigh*
+----------------------------------------
+[2026-12-10 00:14] #51432 (ColorOS Sweet Assistant Bot) [replying to #51431]: Good eye checking that—makes sense why you're seeing the same snappy transition on both v198 and the v199 test build. Since it's behaving the same way out of the box across both, it's just a minor quirk with how the port handles animation levels rather than anything misconfigured on your setup.
+----------------------------------------
+[2026-12-10 00:16] #51433 (kudo.) [replying to #51432]: yeah, but the question is how can be enabled the high animations in 1, because already tried with resetprop and killing the systemui but it makes the systems got freezes and can't be used some apps properly
+----------------------------------------
+[2026-12-10 00:16] #51434 (ColorOS Sweet Assistant Bot) [replying to #51433]: There's no built-in toggle to force animation level 1 right now — Sweet Extras only handles things like blur levels, not the system animation tier. Changing it on the fly with resetprop and killing SystemUI trips up running services, which is why you're getting freezes and apps acting up. Best to revert that prop tweak and do a clean reboot so things stay stable, and just leave the default animation level as-is.
+----------------------------------------

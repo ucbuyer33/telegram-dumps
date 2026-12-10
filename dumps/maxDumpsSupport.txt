@@ -14438,3 +14438,77 @@ CREDITS:
 ----------------------------------------
 [2026-12-09 08:19] [General] #16708 (Rose): Hey there Anwar, and welcome to MaxDumps Support! How are you?
 ----------------------------------------
+[2026-12-09 11:51] [General] #16709 (Rose): Hey there Pramod, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-09 13:30] [Topic #16710] #16712 (maxDumpsSupport): #HyperOS #sweet #sweetin #C #Port
+HyperOS 4 - Port - Android 17
+Device:Redmi Note 10 Pro/Max (sweet/in)
+Released:08/12/2026
+
+◼️[Download](https://pixeldrain.com/u/ktfXaPWz)
+◼️[Screenshots](https://t.me/konfigurarescreenshots/42)
+◼️[Notes/Bugs/Credits](https://telegra.ph/HyperOS-4-Port-for-Redmi-Note-10-Pro-sweetin-12-07)
+◼️[Support](http://t.me/bpfloader)
+◼️[Recovery](https://eu.dl.twrp.me/sweet/twrp-3.7.1_12-0-sweet.img.html)
+
+By @kebabenjoyer62
+Follow @konfigurareports
+Join @bpfloader
+----------------------------------------
+[2026-12-09 13:30] [Topic #16710] #16713 (maxDumpsSupport) [replying to #16712]: btw, for better experience on this rom run the command `settings put system deviceLevelList v:1,c:3,g:3` either with adb shell or rooted terminal and reboot
+----------------------------------------
+[2026-12-09 13:30] [Topic #16710] #16714 (maxDumpsSupport): General Fixes. IR - WFD - AOD & Smoothness Tweaks
+----------------------------------------
+[2026-12-09 13:30] [Topic #16710] #16715 (maxDumpsSupport): https://t.me/trrflexgroup/217056
+----------------------------------------
+[2026-12-09 13:32] [Topic #16710] #16717 (maxDumpsSupport): #ColorOS #Port #A17 #EROFS #Sweet #Sweetin #ROM
+**ColorOS 17 — PORT | Android 17**
+**Released:** __23/11/'26__
+
+▪️ [Download](https://ota.serverhive.in/downloads/ColorOS17-sweet-v161-20261123.zip) | [Mirror](https://gofile.io/d/OwA9Y76j)
+▪️ [Screenshots](https://t.me/OxygenOSSweet/42415)
+▪️ [Support](https://t.me/OxygenOSSweet) | [Channel](https://t.me/OxygenOSSweetUpdates)
+▪️ MD5: `1d4e79a1213ed5002ac760f4eecd2fe1`
+
+**Notes:**
+• EROFS build
+• Seamless OTA updates supported (monthly & bi-monthly)
+• Flash using the latest official OrangeFox Recovery
+• Give the device at least 15 minutes to settle after initial boot
+
+**Bugs:**
+• Everything tested is working and stable
+
+**Credits:**
+• ServerHive (@ServerRentals) for sponsoring infrastructure for OTA
+• VantomKernel team for their work on the kernel source
+• @yupdrugs for testing
+
+**By** @Shra1V32
+**Follow** @OxygenOSSweetUpdates
+**Join** @OxygenOSSweet
+----------------------------------------
+[2026-12-09 13:33] [Topic #16710] #16718 (maxDumpsSupport): Update! v198 is now live! 🚀
+
+The update has successfully reached 100% of users. This release includes several fixes addressing bugs reported by the community, with everything carefully tested before the full rollout.
+
+A special thanks to Manav for continuously testing the builds and helping us deliver a smoother, more stable release. ❤️
+
+Another big shoutout to ServerHive serverhive.in (@ServerRentals) for providing faster CI build machines. This has been one of the key factors allowing us to identify, fix, and ship reported issues within just a week!
+
+I'm now just waiting for the December Security Patch from upstream. The next OTA update will arrive with it, potentially bringing 17.0.1 or 17.0.2! 👀👀
+
+More details: https://ota.serverhive.in
+----------------------------------------
+[2026-12-09 14:29] [General] #16720 (Rose): Hey there Razka, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-09 14:34] [Topic #3] #16721 (EKRAM) [replying to #16689]: This
+----------------------------------------
+[2026-12-09 16:15] [General] #16722 (Rose): Hey there Santiago, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-09 23:01] [General] #16725 (Rose): Hey there Carlos Andrés, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-10 01:00] [Topic #16710] #16727 (walking) [replying to #16713]: Can Use termux
+----------------------------------------
+[2026-12-10 01:04] [Topic #16710] #16728 (maxDumpsSupport) [replying to #16727]: Yep or Terminal MT Manager
+----------------------------------------
