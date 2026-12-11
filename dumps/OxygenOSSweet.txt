@@ -19639,3 +19639,273 @@ Where is the auto launch?
 ----------------------------------------
 [2026-12-10 20:42] #51651 (Rose): Hey there Alldis, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
+[2026-12-10 22:14] #51652 (Sinope [N9500/sweet]) [replying to #51633]: when v199
+----------------------------------------
+[2026-12-10 22:14] #51653 (ColorOS Sweet Assistant Bot) [replying to #51652]: v199 is already out as an open beta on https://ota.serverhive.in/ (see Shravan's post: https://t.me/OxygenOSSweet/51466) — it's manual install only for now and not pushed through the auto-updater yet. If you're waiting for the stable/OTA push, there's no ETA yet, so v198 is still the recommended daily driver.
+----------------------------------------
+[2026-12-10 22:19] #51655 (Abo moaz) [replying to #42446]: I downloaded this ROM, and when flashing it in recovery mode, I got a failure message and was surprised that it wiped the device even though I didn't use format. Where did I go wrong? And is there a proper way to flash it?
+----------------------------------------
+[2026-12-10 22:20] #51656 (ColorOS Sweet Assistant Bot) [replying to #51655]: Two common culprits there: using an unsupported recovery (like TWRP 3.7 or unofficial builds) instead of official OrangeFox, or flashing without doing Format Data -> Reboot Recovery first—which can error out or break access to your internal storage so it looks wiped. Also, you replied to an older release post, so make sure you grab the latest full v198 zip (not a delta) from https://ota.serverhive.in.
+
+Proper clean-flash steps (back up your files to a PC/USB first):
+1. Install official OrangeFox: https://orangefox.download/device/sweet
+2. Format Data (type 'yes'), then Reboot -> Recovery.
+3. If you're coming from AOSP or on sweetin, flash the standalone ~100 MB Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip).
+4. Flash the full v198 ROM zip (or ADB sideload it using Google Platform-Tools, see guide: https://t.me/OxygenOSSweet/46236).
+5. Format Data ('yes') again, then reboot to system and wait 3–10 minutes for first boot.
+
+Which recovery were you using, and what exact error message popped up?
+----------------------------------------
+[2026-12-10 22:39] #51657 (Abo moaz) [replying to #51656]: OrangeFox-R12.1_20240622-10-Unofficial-sweet
+Use this
+----------------------------------------
+[2026-12-10 22:39] #51658 (ColorOS Sweet Assistant Bot) [replying to #51657]: Aha, that explains it—that 2024 Unofficial OrangeFox build is outdated and doesn't handle newer EROFS/dynamic partitions properly, which is why flashing errored out.
+
+Grab the latest official OrangeFox for sweet here: https://orangefox.download/device/sweet
+
+Once you've got that installed, here's the clean way to flash:
+1. Boot into the new official OrangeFox -> Wipe -> Format Data (type 'yes') -> Reboot -> Recovery.
+2. If you're coming from an AOSP ROM or using the Indian variant (sweetin), flash the standalone Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip) first.
+3. Flash (or ADB sideload using latest Google Platform-Tools) the latest full v198 ROM zip from https://ota.serverhive.in/
+4. Format Data ('yes') one more time, then reboot to system and give it 3-10 minutes for the first boot.
+
+If you want a quick reference for the sideload/clean-flash flow, check this guide too: https://t.me/OxygenOSSweet/46236
+----------------------------------------
+[2026-12-10 22:40] #51659 (Abo moaz) [replying to #42446]: Use Hyoer 3
+----------------------------------------
+[2026-12-10 22:43] #51661 (Rose): Hey there Aehsaan, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-10 22:44] #51662 (Abo moaz) [replying to #51658]: One last question, sorry, brother. Do banking apps work well on it?
+----------------------------------------
+[2026-12-10 22:44] #51663 (ColorOS Sweet Assistant Bot) [replying to #51662]: No worries bro! Yes, v197+ is non-rooted by default and Play Integrity works out of the box, so most banking apps run fine without needing extra modules. If Google ever revokes the built-in keybox later on, you can update or import a fresh one in Sweet Extras -> Attestation & Keybox (and if you root with SukiSU Nova down the line, just enable UMOUNT for Play Services, Play Store, and your banking apps).
+----------------------------------------
+[2026-12-10 22:45] #51664 (Abo moaz) [replying to #42446]: Thank you very much
+----------------------------------------
+[2026-12-10 22:46] #51665 (Aehsaan): Is there any possibility you can port this ColorOS 17 for MI 11X codename allothin?
+----------------------------------------
+[2026-12-10 23:20] #51666 (kudo.): 1 charge by the way
+----------------------------------------
+[2026-12-11 01:26] #51668 (Rose) [replying to #51667]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-11 01:48] #51669 (🔥🅺🅴🅻🆅🅸🅽): #gcam
+----------------------------------------
+[2026-12-11 01:54] #51671 (! DARK) [replying to #51640]: Meeeee
+----------------------------------------
+[2026-12-11 01:54] #51672 (Jax) [replying to #51666]: How bro ?
+----------------------------------------
+[2026-12-11 01:54] #51674 (kudo.): is a secret~
+----------------------------------------
+[2026-12-11 02:01] #51677 (KamuJahat21): Anyone feel haptic feedback for notification weird on v199?
+----------------------------------------
+[2026-12-11 02:02] #51678 (ColorOS Sweet Assistant Bot) [replying to #51677]: What feels off about it—weak, delayed, or kind of double-buzzing? Also let us know if general system haptics (keyboard/gestures) feel normal on v199 or if it's just notifications, and whether you're running the stock kernel.
+----------------------------------------
+[2026-12-11 02:04] #51679 (Jax) [replying to #51678]: Why i didn't got updated through system updater ?
+----------------------------------------
+[2026-12-11 02:04] #51680 (ColorOS Sweet Assistant Bot) [replying to #51679]: v199 is only out as an open beta right now, so it hasn't been pushed to the auto-updater yet (Shravan's post: https://t.me/OxygenOSSweet/51466). If you want to try it from v198, grab the v198-to-v199 delta from https://ota.serverhive.in/ and install it via Local Install in Software Update or OrangeFox without wiping data (disable root/LSPosed first if you're rooted)—otherwise v198 is still the safer daily driver.
+----------------------------------------
+[2026-12-11 02:24] #51681 (KamuJahat21) [replying to #51678]: Double buzzing, normal on keyboard or gesture
+----------------------------------------
+[2026-12-11 02:24] #51682 (ColorOS Sweet Assistant Bot) [replying to #51681]: Gotcha—so system haptics are fine and it's just notifications doing that double-buzz. Does it happen for every app (even basic system alerts), or mostly messaging apps? Also let us know if you're running the stock kernel or KSU/custom, and we can see if anyone else on v199 is noticing the same thing.
+----------------------------------------
+[2026-12-11 02:25] #51683 (KamuJahat21) [replying to #51682]: For now i just can confirm for messaging app, didnt get notification for other
+----------------------------------------
+[2026-12-11 02:25] #51684 (ColorOS Sweet Assistant Bot) [replying to #51683]: Fair enough—messaging apps like WhatsApp and Telegram often use a two-pulse buzz by default, so it might just be the app's own vibration pattern rather than a ROM change. Try a quick timer or an SMS/system alert to see if non-messaging notifications double-buzz too, and let us know if you're on the stock kernel or a custom/KSU setup.
+----------------------------------------
+[2026-12-11 02:37] #51686 (Rose): Hey there Dhananjay, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-11 02:39] #51687 (KamuJahat21) [replying to #51684]: I use ksu kernel 20261129, cause that is the latest kernel support ksu
+----------------------------------------
+[2026-12-11 02:39] #51688 (ColorOS Sweet Assistant Bot) [replying to #51687]: Got it—since that 20261129 KSU kernel predates v199, it could be a mismatch with the newer build, or just the messaging app's own two-pulse pattern. Try a quick timer/SMS notification first to see if it happens outside messaging apps, and if it does, backing up boot/dtbo and checking on v199's stock kernel will confirm right away.
+----------------------------------------
+[2026-12-11 02:52] #51692 (Rose): Hey there Shawon, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-11 04:04] #51693 (Vivek): Payment app working in V198?
+----------------------------------------
+[2026-12-11 04:05] #51694 (ColorOS Sweet Assistant Bot) [replying to #51693]: Yep, payment apps work out of the box on stock non-root v198 (PhonePe compatibility was specifically fixed in v198 too). If Play Integrity ever trips later on, you can refresh or import a keybox in Sweet Extras -> Attestation & Keybox—and if you're rooted with SukiSU Nova, just enable UMOUNT for Play Services, Play Store, and your payment apps without extra spoofing modules.
+----------------------------------------
+[2026-12-11 04:17] #51695 (Dev) [replying to #51693]: Yes Working
+----------------------------------------
+[2026-12-11 04:26] #51697 (Rose): Hey there Mahmoud, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-11 05:10] #51698 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): Front camera freezing any solution
+----------------------------------------
+[2026-12-11 05:11] #51699 (ColorOS Sweet Assistant Bot) [replying to #51698]: Is the front cam freezing in the stock camera app, GCam, or video calls on v199? Try clearing the Camera app's cache and data first, and check if it only locks up in a specific mode (like Portrait, Video, or with Watermark turned on). Also let me know if you're on the stock kernel or using any root/LSPosed modules.
+----------------------------------------
+[2026-12-11 05:12] #51700 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): Yes I root and flash module Lsposed
+----------------------------------------
+[2026-12-11 05:13] #51701 (ColorOS Sweet Assistant Bot) [replying to #51700]: Gotcha—start by disabling your LSPosed modules (and making sure the Camera app isn't in any module scope), clearing Camera app cache/data, and rebooting to rule out module interference. Also, if you're using an older KSU kernel from before v199, that mismatch can cause camera issues too. Test again and let me know if it still freezes in the stock camera, GCam, or video calls.
+----------------------------------------
+[2026-12-11 05:15] #51702 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): Any other solution
+----------------------------------------
+[2026-12-11 05:16] #51703 (ColorOS Sweet Assistant Bot) [replying to #51702]: Quickest workaround to try right now is testing GCam—if the front cam works fine there, it's just the stock camera app acting up (turning off Watermark/Beauty and sticking to 30fps can also help). If GCam freezes too, there's really no bypass without isolating LSPosed or testing v199's stock kernel, since the older KSU kernel can mismatch on v199. Does GCam freeze as well, or haven't you tested with LSPosed disabled yet?
+----------------------------------------
+[2026-12-11 05:31] #51705 (Rose): Hey there Giorggio, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-11 05:32] #51706 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): Which gcam use?
+----------------------------------------
+[2026-12-11 05:33] #51707 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): And some flickering problem in some apps
+----------------------------------------
+[2026-12-11 05:33] #51708 (ColorOS Sweet Assistant Bot) [replying to #51706]: Type #gcam in the chat to pull the group's saved GCam note and XMLs. Otherwise, LMC 8.4, BSG MGC, or AGC with a Redmi Note 10 Pro (sweet) config are all solid options to test with.
+----------------------------------------
+[2026-12-11 05:33] #51709 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): #gcam
+----------------------------------------
+[2026-12-11 05:34] #51712 (ColorOS Sweet Assistant Bot) [replying to #51707]: Try toggling 'Disable HW overlays' in Developer Options and test switching between 60Hz and 120Hz to see if the flicker stops—another v199 user noticed app scrolling glitches cleared up on 120Hz. Which apps is it happening in, and does it occur while scrolling or playing video? Also keep in mind that if you're running an older KSU kernel with LSPosed on v199, that mismatch can cause display quirks too.
+----------------------------------------
+[2026-12-11 05:35] #51713 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): Telegram and instagram
+----------------------------------------
+[2026-12-11 05:36] #51714 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿) [replying to #51710]: Doesn't work
+----------------------------------------
+[2026-12-11 05:37] #51715 (ColorOS Sweet Assistant Bot) [replying to #51714]: Wait, what didn't work—did the GCam from that note freeze too, or did 120Hz + Disable HW overlays not fix the Telegram/Instagram flicker? Another v199 user saw Telegram scrolling glitches clear up mostly on 120Hz, and if GCam is still freezing the front cam as well, that strongly points to your LSPosed modules or a pre-v199 KSU kernel mismatch. Best check is disabling LSPosed and testing on v199's stock boot/kernel (back up boot/dtbo first) to see if both clear up.
+----------------------------------------
+[2026-12-11 05:38] #51716 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): Camera not working
+----------------------------------------
+[2026-12-11 05:39] #51717 (ColorOS Sweet Assistant Bot) [replying to #51716]: If GCam is crashing or freezing too, there's no app-side bypass—it's almost certainly a clash with LSPosed or a pre-v199 KSU kernel on v199. Try disabling your LSPosed modules and rebooting first; if the camera still won't work, restore your stock boot/dtbo backup (or dirty-flash the full v199 zip in OrangeFox) to test on the stock kernel.
+----------------------------------------
+[2026-12-11 05:42] #51718 (KamuJahat21) [replying to #51712]: Glitch issue on some apps when scrolling still exists even with blur on or off. 
+But on 120hz refresh rate its better, the glitches not very noticeable.
+I'll send u log again on dm
+----------------------------------------
+[2026-12-11 05:42] #51719 (ColorOS Sweet Assistant Bot) [replying to #51718]: Sounds good, drop the log in DM whenever you're ready! Good to know Blur on/off doesn't change it and 120Hz tones it down. Since you're on the older 20261129 KSU kernel on v199, if you get a chance to check whether it still happens on v199's stock kernel (after backing up boot/dtbo) or with 'Disable HW overlays' toggled in Developer Options, mention that alongside the log too.
+----------------------------------------
+[2026-12-11 06:04] #51721 (Rose): Hey there OrkO, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-11 07:18] #51723 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): Can I flashed any other kernel
+----------------------------------------
+[2026-12-11 07:19] #51724 (ColorOS Sweet Assistant Bot) [replying to #51723]: No, avoid general AOSP/MIUI custom kernels (like AGNi, Neon, Reforge, Strix, or Spiteful)—they aren't made for ColorOS and can break touch, USB OTG, or cause other glitches. For root, only COS17-VantomKernel-sweet-ksu (with SukiSU Nova) is supported, though the current build predates v199, so restoring your stock boot/dtbo backup (or dirty-flashing the full v199 zip in OrangeFox) is your best bet to sort out the camera and flicker.
+----------------------------------------
+[2026-12-11 08:06] #51725 (Binku) [replying to #51712]: well what's the new ksu kernel for 199
+----------------------------------------
+[2026-12-11 08:06] #51726 (ColorOS Sweet Assistant Bot) [replying to #51725]: There isn't a new v199-specific KSU kernel out yet—the latest supported COS17-VantomKernel-sweet-ksu build (from Nov 29) predates v199. Since v199 just dropped as an open beta, you'll need to wait for an updated KSU release, run v199 on its stock non-root kernel for now, or stay on v198 if you want root on a stable daily driver.
+----------------------------------------
+[2026-12-11 08:06] #51727 (Binku): could use google photos revanced instead of rooting it but hmm revanced is kinda iffy
+----------------------------------------
+[2026-12-11 08:07] #51728 (Binku): or could just use magisk instead since I'm not hiding root anyway
+----------------------------------------
+[2026-12-11 08:07] #51729 (Binku): @ColorOSSweetBot magisk is supported on this ROM right?
+----------------------------------------
+[2026-12-11 08:07] #51730 (ColorOS Sweet Assistant Bot) [replying to #51729]: Not officially—the only supported root setup on v197+ is COS17-VantomKernel-sweet-ksu with SukiSU Nova Manager. If you still want to try Magisk on your own just for basic root, back up your stock boot and dtbo in OrangeFox first so you can easily revert if anything acts up, and keep in mind modified partitions will block incremental OTAs until you restore stock boot.
+----------------------------------------
+[2026-12-11 08:08] #51731 (Binku): welp... i guess we wait
+----------------------------------------
+[2026-12-11 08:09] #51732 (Binku): 199 testers lmk if y'all see noticeable better battery backup on dirty flash
+----------------------------------------
+[2026-12-11 08:30] #51733 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): Charging problem connect and disconnect
+----------------------------------------
+[2026-12-11 08:31] #51734 (ColorOS Sweet Assistant Bot) [replying to #51733]: That sounds like the known 33W fast-charging disconnect loop on some units (LN8000 variants). For now, you can work around it by using a slower/20W PD charger or PC USB, turning on 'Stay awake' in Developer Options at low brightness, or charging powered off / in OrangeFox.
+
+Are you on the stock 33W adapter, and are you still running the pre-v199 KSU kernel or did you flash another kernel?
+----------------------------------------
+[2026-12-11 08:32] #51735 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): Not change kernel
+----------------------------------------
+[2026-12-11 08:33] #51736 (ColorOS Sweet Assistant Bot) [replying to #51735]: Gotcha, still on that same KSU kernel then. That 33W fast-charging disconnect loop is still a known issue on v199—are you using the stock 33W brick, and does a slower/20W charger or turning on Stay awake keep it stable for now?
+----------------------------------------
+[2026-12-11 08:34] #51737 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): 33w charger
+----------------------------------------
+[2026-12-11 08:35] #51738 (ColorOS Sweet Assistant Bot) [replying to #51737]: Yep, that lines up with the known 33W fast-charging disconnect loop—Shravan's already aware of it. Give 'Stay awake' in Developer Options (with low brightness), charging powered off/in OrangeFox, or a slower 20W charger a shot to keep it steady for now.
+----------------------------------------
+[2026-12-11 08:36] #51739 (PaSanBa): Fingerprint not reconigze in some cases
+----------------------------------------
+[2026-12-11 08:37] #51740 (Binku) [replying to #51734]: can you not suggest "stay awake at low brightness" for this, it's such horrible advice 😭
+----------------------------------------
+[2026-12-11 08:37] #51741 (ColorOS Sweet Assistant Bot) [replying to #51740]: Fair point tbh—keeping an OLED screen on while charging isn't great for heat or burn-in. Slower/20W charger, PC USB, or charging powered off / in OrangeFox are definitely the better options to stick with.
+----------------------------------------
+[2026-12-11 08:37] #51742 (ColorOS Sweet Assistant Bot) [replying to #51739]: Which build are you on, and are you running stock non-root or any kernel/modules? Also, does it act up at specific times—like after the screen's been off for a while, or inside apps—and have you tried removing and re-registering the fingerprint yet?
+----------------------------------------
+[2026-12-11 08:38] #51744 (ColorOS Sweet Assistant Bot) [replying to #51743]: Gotcha, v198. Try deleting and re-registering that finger (adding the same finger twice usually improves accuracy) and see if it still misses. Does it mostly happen after the screen's been off for a while, and are you on stock non-root?
+----------------------------------------
+[2026-12-11 08:38] #51745 (Shravan) [replying to #51739]: My device's fp is broken, so I can't test the fp properly
+----------------------------------------
+[2026-12-11 08:38] #51747 (Binku): works gud so far
+----------------------------------------
+[2026-12-11 08:38] #51748 (Razka): @Shra1V32 Do you have TikTok?
+----------------------------------------
+[2026-12-11 08:38] #51749 (Shravan) [replying to #51745]: But when it happens do report with logs
+----------------------------------------
+[2026-12-11 08:39] #51750 (Shravan) [replying to #51748]: No, tiktok is banned anyway
+----------------------------------------
+[2026-12-11 08:39] #51752 (PaSanBa) [replying to #51745]: Sorry for that... The fp fail some cases, not ever
+----------------------------------------
+[2026-12-11 08:40] #51753 (PaSanBa): The only way to unlock it is by pressing the power button
+----------------------------------------
+[2026-12-11 08:41] #51754 (ColorOS Sweet Assistant Bot) [replying to #51753]: Just to clarify—do you mean touching the sensor with the screen off does nothing until you physically press the power button, or that the fingerprint fails completely and you have to press the button to wake the screen and enter your PIN? Also check your fingerprint settings to make sure screen-off unlock isn't set to press-only, and let us know if you're on stock non-root v198.
+----------------------------------------
+[2026-12-11 08:42] #51755 (PaSanBa): I think the problem isn't with the fingerprint sensor, but with a deep sleep state that doesn't wake up with the fingerprint.
+----------------------------------------
+[2026-12-11 08:43] #51756 (ColorOS Sweet Assistant Bot) [replying to #51755]: That lines up—another v198 user ran into Double Tap to Wake stopping after deep sleep when AOD was off, and keeping AOD on worked around it. Does DT2W fail in that state too (and are you on stock non-root with AOD off)? Also, since Shravan's own fingerprint sensor is broken, if you catch it happening and can grab a quick logcat right after unlocking (drop the .txt/.log here or in DM to @ColorOSSweetBot), he'll actually have something to look at.
+----------------------------------------
+[2026-12-11 09:03] #51757 (GowthamJERRY) [replying to #51102]: Holy cow what happened
+----------------------------------------
+[2026-12-11 09:07] #51759 (KamuJahat21) [replying to #51755]: Yes, fingerprint sensor sometime not responses after phone idle. 
+You need to double tap to wake on lock screen then finger print sensor working again.
+----------------------------------------
+[2026-12-11 09:08] #51760 (ColorOS Sweet Assistant Bot) [replying to #51759]: Good catch—so DT2W still wakes the lock screen for you on v199, and once the screen is awake the sensor works fine, it's just not waking from idle on its own. Do you keep AOD on or off? Helpful to see this across both v198 and v199, though keep in mind the older KSU kernel could be a factor on v199 too.
+----------------------------------------
+[2026-12-11 09:13] #51761 (Jax) [replying to #51759]: Is there any option like unlock while phone is off maybe need to on
+----------------------------------------
+[2026-12-11 09:14] #51762 (ColorOS Sweet Assistant Bot) [replying to #51761]: If that toggle is exposed on this port, it'd be under Fingerprint settings (like touch vs. press to unlock while the screen is off)—though I'm not 100% sure whether sweet has that option visible. Either way, since it unlocks normally most of the time and only stops responding after sitting idle, it points more to a deep sleep quirk than a setting being turned off.
+----------------------------------------
+[2026-12-11 09:17] #51763 (KamuJahat21) [replying to #51761]: U need enabled dt2w for some time finger print not recognize
+----------------------------------------
+[2026-12-11 09:21] #51765 (Rose): Hey there BIG, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-11 09:58] #51766 (Ali): 14.0.2 firmware link not working for me someone share another lnk plz
+----------------------------------------
+[2026-12-11 09:59] #51767 (ColorOS Sweet Assistant Bot) [replying to #51766]: Which link isn't working—is it timing out or showing a 404? If it's an ISP block, a quick VPN toggle or different browser might let it through; otherwise look up the exact ~100 MB standalone fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip on Xiaomi Firmware Updater (avoid the full MIUI zip), or maybe someone here has a mirror handy. Also just checking, are you switching from AOSP or on a sweetin unit?
+----------------------------------------
+[2026-12-11 10:03] #51768 (Razka) [replying to #51766]: Download in Xiaomi Firmware Updater
+----------------------------------------
+[2026-12-11 10:13] #51769 (Ali) [replying to #51768]: Done thx
+----------------------------------------
+[2026-12-11 10:17] #51771 (Ali): I'm on lunaris a16 and latest OrangeFox so format data reboot recovery flush 14.0.2 then colorsOs format data again then reboot !
+----------------------------------------
+[2026-12-11 10:18] #51772 (ColorOS Sweet Assistant Bot) [replying to #51771]: Yep, spot on—just make sure you've backed up your internal storage off the phone first, and flash the full ROM zip (not a delta). Give the first boot a good 3–10 minutes after formatting data.
+----------------------------------------
+[2026-12-11 10:18] #51773 (Razka) [replying to #51771]: I'll chat to ask questions
+----------------------------------------
+[2026-12-11 10:19] #51774 (Razka) [replying to #51771]: Spill here if successful
+----------------------------------------
+[2026-12-11 10:22] #51776 (Ali): How to root colorOs KSU or magisk (for swift backup)
+----------------------------------------
+[2026-12-11 10:22] #51777 (Razka) [replying to #51776]: SukiSu
+----------------------------------------
+[2026-12-11 10:23] #51778 (ColorOS Sweet Assistant Bot) [replying to #51776]: Yep, SukiSU Nova is the supported route—flash COS17-VantomKernel-sweet-ksu in OrangeFox (no wipe) and install the SukiSU Nova Manager app (KernelSU Next isn't supported). Just back up your stock boot and dtbo in OrangeFox first, and if you need Play Integrity/banking apps working, enable UMOUNT for Play Services, Play Store, and your banking apps without adding extra integrity modules. Heads up though: the current KSU kernel build predates the v199 open beta, so if you want root right away without quirks, v198 is your safest bet.
+----------------------------------------
+[2026-12-11 11:00] #51780 (Rose): Hey there ehsan, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-11 11:42] #51782 (Rose): Hey there M.​M, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-11 12:05] #51784 (Rose): Hey there Redmingsu📱😼, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-11 12:10] #51785 (Shravan): Not bad ig
+----------------------------------------
+[2026-12-11 12:16] #51786 (ABNV): Anybody else gpay working on v199
+----------------------------------------
+[2026-12-11 12:17] #51787 (ColorOS Sweet Assistant Bot) [replying to #51786]: On stock non-root v199, GPay should work out of the box. If it's failing on stock, check Sweet Extras -> Attestation & Keybox to see if the keybox got revoked and grab a fresh one (or refresh the PIF profile under Sweet Extras -> Play Integrity & Targets). If you're rooted instead, make sure UMOUNT is enabled for Play Services, Play Store, and GPay without extra PIF/spoofing modules stacked—what error is GPay giving you, and are you stock or rooted?
+----------------------------------------
+[2026-12-11 12:36] #51789 (ColorOS Sweet Assistant Bot) [replying to #51788]: Makes sense since you're running KSU + LSPosed on v199—make sure UMOUNT is enabled in SukiSU Nova for Play Services, Play Store, and GPay, keep them out of LSPosed scope, and remove any extra PIF/integrity modules. If you just want GPay working without the root hassle, stock non-root v199 passes out of the box (and you can refresh the keybox/PIF in Sweet Extras if Google revokes one).
+----------------------------------------
+[2026-12-11 12:37] #51790 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): In any rom Google pay not working bro
+----------------------------------------
+[2026-12-11 12:39] #51791 (Vivek): I flashed COS V198
+Which setting I will do for maximum smoothness because it feels laggy
+----------------------------------------
+[2026-12-11 12:40] #51792 (ColorOS Sweet Assistant Bot) [replying to #51791]: If you just flashed v198, give it 15–30 minutes to settle first—initial lag right after flashing is normal while background optimization finishes.
+
+To keep things smooth:
+• Turn off RAM Expansion in Settings
+• Disable Blur in Sweet Extras (cuts down UI stutter)
+• Make sure refresh rate is set to 120Hz
+• Turn off Lift to Wake and AOD if you don't need them
+----------------------------------------
