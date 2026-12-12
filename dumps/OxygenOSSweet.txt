@@ -19909,3 +19909,234 @@ To keep things smooth:
 • Make sure refresh rate is set to 120Hz
 • Turn off Lift to Wake and AOD if you don't need them
 ----------------------------------------
+[2026-12-11 13:45] #51793 (PaSanBa) [replying to #51785]: Which version is?
+----------------------------------------
+[2026-12-11 13:49] #51795 (Rose): Hey there Ronald, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-11 13:53] #51796 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): People are sending a lot of drain issue but mine is the best
+----------------------------------------
+[2026-12-11 14:25] #51797 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): Slow charging problem
+----------------------------------------
+[2026-12-11 14:26] #51798 (ColorOS Sweet Assistant Bot) [replying to #51797]: Check Battery settings first and turn off Smart Charging if it's on—it throttles speed down to ~5W to protect battery health (https://t.me/OxygenOSSweet/48530).
+
+If it's already off, are you testing with a slower/20W charger for that 33W disconnect issue or still on the 33W brick? Heat or running that older pre-v199 KSU kernel on v199 can also throttle charging speeds.
+----------------------------------------
+[2026-12-11 14:56] #51800 (Abo moaz) [replying to #47950]: I installed the right recovery, yet this message still appeared
+----------------------------------------
+[2026-12-11 14:57] #51801 (Abo moaz) [replying to #47950]: Please help
+----------------------------------------
+[2026-12-11 14:57] #51802 (Amal) [replying to #51800]: Download again file corrupt
+----------------------------------------
+[2026-12-11 14:57] #51803 (Wael) [replying to #47950]: please if need root it use ksu which best kernel should use it??
+----------------------------------------
+[2026-12-11 14:58] #51804 (ColorOS Sweet Assistant Bot) [replying to #51800]: Yeah, like Amal mentioned, `ZIP file is corrupt!` means the package didn't download or copy cleanly. Re-download the full zip from https://ota.serverhive.in (don't extract it), and if the USB OTG drive keeps corrupting the transfer, run Format Data ('yes') -> Reboot Recovery first and either copy it to internal storage or use `adb sideload` with latest Google Platform-Tools. If you're coming from another ROM, remember to Format Data ('yes') again after flashing too.
+----------------------------------------
+[2026-12-11 14:58] #51805 (ColorOS Sweet Assistant Bot) [replying to #51803]: For v198, use `COS17-VantomKernel-sweet-ksu` paired with **SukiSU Nova Manager**—flash the kernel zip in OrangeFox without wiping (KernelSU Next isn't supported, and avoid general AOSP/MIUI kernels like AGNi, Neon, or Reforge as they break touch/USB OTG). Back up `boot` and `dtbo` in OrangeFox first, and if you need banking apps working, enable UMOUNT in SukiSU Nova for Play Services, Play Store, and your banking apps without adding extra integrity/PIF modules.
+----------------------------------------
+[2026-12-11 15:00] #51806 (Wael) [replying to #51805]: v199??
+----------------------------------------
+[2026-12-11 15:00] #51807 (ColorOS Sweet Assistant Bot) [replying to #51806]: Same route on v199—flash COS17-VantomKernel-sweet-ksu in OrangeFox (no wipe) and use SukiSU Nova Manager. Just a heads-up though: since v199 is an open beta and the current KSU kernel is from before v199, people have run into occasional quirks (charging/UI/camera hiccups) with it on v199, so definitely back up boot and dtbo in OrangeFox first in case you want to revert to stock non-root.
+----------------------------------------
+[2026-12-11 15:04] #51808 (Wael) [replying to #51807]: so which version now is stable one???
+----------------------------------------
+[2026-12-11 15:04] #51809 (ColorOS Sweet Assistant Bot) [replying to #51808]: v198 is the recommended stable daily driver right now (https://t.me/OxygenOSSweet/47950), while v199 is an open beta for testing (https://t.me/OxygenOSSweet/51466). If you want the most reliable setup—especially if you're planning to root with KSU—stick with v198 from https://ota.serverhive.in.
+----------------------------------------
+[2026-12-11 15:19] #51810 (Vivek): Sometimes fingerprint not working in V198
+----------------------------------------
+[2026-12-11 15:19] #51811 (KamuJahat21) [replying to #51810]: Know issue
+----------------------------------------
+[2026-12-11 15:20] #51812 (ColorOS Sweet Assistant Bot) [replying to #51810]: Yeah, like KJ said, it's a known deep-sleep quirk on v198—the sensor sometimes won't respond until you wake the screen first with Double Tap to Wake or the power button (keeping AOD on also helps). Shravan's own fingerprint sensor is broken so he can't test it himself, so if you ever catch it and can drop a quick logcat right after unlocking (here or via DM to @ColorOSSweetBot), he's looking for logs on this one: https://t.me/OxygenOSSweet/51749
+----------------------------------------
+[2026-12-11 15:32] #51815 (Jax) [replying to #51814]: This issue is in every apps
+----------------------------------------
+[2026-12-11 15:33] #51816 (Jax): Does anyone have this kind of issue??
+----------------------------------------
+[2026-12-11 15:33] #51817 (ColorOS Sweet Assistant Bot) [replying to #51816]: Can't view videos directly on my end—what's happening in the clip (flickering, scrolling glitch, lag, or touch)? Let us know if toggling Blur in Sweet Extras or switching between 60Hz/120Hz changes it on v198.
+----------------------------------------
+[2026-12-11 15:39] #51818 (KamuJahat21) [replying to #51816]: Yes, known issue. 
+Display glitch, but if u use 120hz refresh rate it will be better.
+----------------------------------------
+[2026-12-11 15:40] #51820 (Rose): Hey there Wael, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-11 15:56] #51821 (🔥🅺🅴🅻🆅🅸🅽) [replying to #51814]: No issue here
+----------------------------------------
+[2026-12-11 16:00] #51823 (kudo.) [replying to #51814]: zero issues here
+----------------------------------------
+[2026-12-11 16:02] #51824 (𝐀𝐤𝐡𝐚𝐧𝐝𝐚𝐧𝐚𝐧𝐝 𝐓𝐫𝐢𝐩𝐚𝐭𝐡𝐢): Can anyone check if this port has 
+com.android.incallui
+If yes then plz share
+----------------------------------------
+[2026-12-11 16:03] #51825 (KamuJahat21) [replying to #51821]: Play song and tap lyric, u will see display glitch on top player button. 
+But it will not noticeable if u use 120hz
+----------------------------------------
+[2026-12-11 16:04] #51826 (ColorOS Sweet Assistant Bot) [replying to #51825]: Nice catch on the exact YT Music repro—that lines up with the v199 60Hz UI/scrolling glitch. Curious what @Kelvin97 and @kudodpkg are running to compare—v198 stock, or v199 at 120Hz?
+----------------------------------------
+[2026-12-11 16:08] #51827 (Jax) [replying to #51818]: Ohh this kind of issue also happened in my WhatsApp keyboard and in telegram also and some times in other aaps
+----------------------------------------
+[2026-12-11 16:10] #51828 (ColorOS Sweet Assistant Bot) [replying to #51827]: Yeah, Telegram is one of the main apps where others noticed that display glitch too. On v198, does switching to 120Hz (like KJ mentioned) or toggling Blur in Sweet Extras clear it up on your WhatsApp keyboard and Telegram, or does it still flicker?
+----------------------------------------
+[2026-12-11 16:10] #51830 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #51814]: Yeah me too getting on different apps
+----------------------------------------
+[2026-12-11 16:11] #51831 (ColorOS Sweet Assistant Bot) [replying to #51830]: Which build are you on (v198 or v199) and are you running 60Hz right now? Curious if switching to 120Hz stops it on your end too.
+----------------------------------------
+[2026-12-11 16:15] #51832 (🔥🅺🅴🅻🆅🅸🅽): I have observed that the charging indicator does not disappear when disconnected
+----------------------------------------
+[2026-12-11 16:16] #51833 (ColorOS Sweet Assistant Bot) [replying to #51832]: A quick replug or reboot usually clears the stuck charging icon—we've seen a few reports of that on v198, especially with certain non-stock chargers or cables. Which build are you on (v198 or v199, stock or rooted), and what adapter/cable were you using?
+----------------------------------------
+[2026-12-11 16:17] #51835 (🔥🅺🅴🅻🆅🅸🅽) [replying to #51833]: V198 stock charger
+----------------------------------------
+[2026-12-11 16:17] #51836 (ColorOS Sweet Assistant Bot) [replying to #51835]: Gotcha, good to know it's happening on the stock charger too (especially with @Akhandanand_t seeing the same thing). Does a quick replug or reboot clear it on your end, and is it just the icon hanging or is it actually keeping the phone awake/draining? Also worth giving the USB-C port a quick check for lint just in case, though a few folks on v198 have bumped into this quirk.
+----------------------------------------
+[2026-12-11 16:18] #51837 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #51831]: On both 198 and 199
+----------------------------------------
+[2026-12-11 16:18] #51838 (ColorOS Sweet Assistant Bot) [replying to #51837]: Good to know it's showing up on both v198 and v199. Are you on 60Hz right now—does switching to 120Hz clear up the flickering on your end too?
+----------------------------------------
+[2026-12-11 16:19] #51839 (KamuJahat21) [replying to #51829]: Which youtube version u have? 
+Its different lyric tab with mine. 
+On mine lyrics tab are full screen and have button to translate and romantize lyric.
+----------------------------------------
+[2026-12-11 16:21] #51841 (Jax): At 120hz
+----------------------------------------
+[2026-12-11 16:21] #51842 (🔥🅺🅴🅻🆅🅸🅽) [replying to #51839]: Yt music 9.49.53
+----------------------------------------
+[2026-12-11 16:22] #51843 (🔥🅺🅴🅻🆅🅸🅽): I am using without any blur effect
+----------------------------------------
+[2026-12-11 16:23] #51844 (ColorOS Sweet Assistant Bot) [replying to #51841]: Gotcha, so 120Hz isn't stopping it on your end either (I can't watch video clips directly here, just seeing your note). @Kelvin97 mentioned having zero glitches on v198 with Blur turned off in Sweet Extras—try switching Blur off if you have it on and let us know if that clears it up, along with whether you're running stock kernel or any modules.
+----------------------------------------
+[2026-12-11 16:40] #51845 (Jax) [replying to #51840]: V198, not changing anything, just rom default, also with clean flash
+----------------------------------------
+[2026-12-11 16:41] #51846 (ColorOS Sweet Assistant Bot) [replying to #51845]: Gotcha, clean-flashed stock v198 with no mods helps rule out third-party tweaks. Since you're still on ROM defaults, try turning Blur off in Sweet Extras to see if that stops the glitching like it did for @Kelvin97—a few other folks are seeing this same display glitch on v198 and v199 even at 120Hz.
+----------------------------------------
+[2026-12-11 16:42] #51847 (Jax) [replying to #51840]: Its kind of extreme level
+----------------------------------------
+[2026-12-11 16:51] #51849 (🔥🅺🅴🅻🆅🅸🅽): Wew worth mentioning librepods app works natively
+----------------------------------------
+[2026-12-11 17:29] #51850 (kudo.): ñam~
+----------------------------------------
+[2026-12-11 17:36] #51853 (Rose): Hey there Mehedi Hasan, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-11 17:39] #51854 (Mehedi Hasan): Can i use the rom daily driver
+----------------------------------------
+[2026-12-11 17:40] #51855 (ColorOS Sweet Assistant Bot) [replying to #51854]: Yeah, v198 (https://t.me/OxygenOSSweet/47950) is solid as a daily driver—banking/Play Integrity, camera, and core stuff all work out of the box on stock non-root (hold off on v199 for now since it's open beta). Just a heads-up on a few minor quirks some folks hit on v198: fingerprint can occasionally need a quick screen wake after deep sleep, a few users see app scrolling flicker, and some units prefer a 20W/slower charger over the 33W brick. You can grab v198 from https://ota.serverhive.in.
+----------------------------------------
+[2026-12-11 18:22] #51857 (Mohammad): V198 or v199 which is best?
+----------------------------------------
+[2026-12-11 18:22] #51858 (Mohammad): I am already use v198
+----------------------------------------
+[2026-12-11 18:23] #51859 (ColorOS Sweet Assistant Bot) [replying to #51857]: Stick with v198 for daily use—it's the recommended stable build right now. v199 is an open beta for testing (https://t.me/OxygenOSSweet/51466), so no need to switch unless you want to test.
+----------------------------------------
+[2026-12-11 18:24] #51860 (Mohammad): Thank you 👍
+----------------------------------------
+[2026-12-11 18:56] #51861 (Mritunjay) [replying to #47950]: How to get themes for free ??
+----------------------------------------
+[2026-12-11 19:23] #51862 (Dipangkar) [replying to #45180]: Haven't found a single bug...but I tried everything could not fix integrity.. please help me
+----------------------------------------
+[2026-12-11 19:24] #51863 (ColorOS Sweet Assistant Bot) [replying to #51862]: Which build are you on right now (still on v181 or v198), and are you stock non-root or rooted?
+
+If you're still on v181, updating to v198 (https://ota.serverhive.in) is your best bet—Play Integrity passes out of the box on stock non-root. On v198 stock, open Sweet Extras -> Attestation & Keybox to check/fetch a fresh keybox and update the PIF profile in Sweet Extras -> Play Integrity & Targets. If you're rooted with SukiSU Nova, enable UMOUNT for Play Services, Play Store, and your banking apps, keep them out of LSPosed scope, and remove any conflicting PIF/integrity modules.
+----------------------------------------
+[2026-12-11 19:40] #51864 (bobobob) [replying to #51850]: How?
+----------------------------------------
+[2026-12-11 19:41] #51865 (kudo.) [replying to #51864]: with only two things:
+
+- kernel
+- module
+
+it's not about performance, but is great for both ways
+----------------------------------------
+[2026-12-11 19:42] #51866 (bobobob) [replying to #51865]: What kernel and module?
+----------------------------------------
+[2026-12-11 19:45] #51867 (kudo.) [replying to #51866]: is from @maxmaxim59, you could ask him about it...  is the principal developer of both things.
+----------------------------------------
+[2026-12-11 19:46] #51868 (kudo.): but don't be bothered about "pls send module and kernel" in dm
+----------------------------------------
+[2026-12-11 19:47] #51870 (bobobob) [replying to #51867]: Ohh okay
+----------------------------------------
+[2026-12-11 21:02] #51872 (Rose): Hey there Abo moaz, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-11 21:16] #51873 (Wael) [replying to #51805]: how make anmition speed and smooth??
+----------------------------------------
+[2026-12-11 21:16] #51874 (ColorOS Sweet Assistant Bot) [replying to #51873]: Try these to make animations snappier and smoother:
+- Switch your refresh rate to 120Hz in Display settings
+- Turn off RAM Expansion and disable Blur in Sweet Extras
+- Set Window, Transition, and Animator scales to 0.5x in Developer Options (and switch animation speed to Fast in Home screen settings)
+
+If you just flashed or updated, give it 15–30 minutes to settle while background app optimization finishes.
+----------------------------------------
+[2026-12-11 21:29] #51875 (Wael) [replying to #51874]: how fix device not certificate play store
+----------------------------------------
+[2026-12-11 21:29] #51876 (ColorOS Sweet Assistant Bot) [replying to #51875]: Play Integrity is built in out of the box, so fixing "Device is not certified" depends on whether you're stock or rooted:
+- If stock non-root: open Sweet Extras -> Attestation & Keybox to check/fetch a fresh keybox, and update the PIF profile under Sweet Extras -> Play Integrity & Targets.
+- If you rooted with SukiSU Nova: enable UMOUNT for Google Play Store and Google Play Services, keep them out of LSPosed scope, and remove any external PIF/spoofing or integrity modules (like AlwaysStrong).
+
+After that, clear Google Play Store data and reboot so it refreshes certification. Let me know whether you're rooted or stock if it still shows uncertified.
+----------------------------------------
+[2026-12-11 21:38] #51877 (Wael) [replying to #51876]: .where i get it unmount for google play store option??
+----------------------------------------
+[2026-12-11 21:38] #51878 (ColorOS Sweet Assistant Bot) [replying to #51877]: It's inside the SukiSU Nova Manager app (not Android Settings)—open the Superuser tab, enable showing system apps from the menu so Google Play Store and Google Play Services appear, then tap each one and turn on Umount (and keep both out of LSPosed scope if you use it). Once that's set, clear Google Play Store's data and reboot; if it still shows uncertified, check Sweet Extras -> Attestation & Keybox to grab a fresh keybox.
+----------------------------------------
+[2026-12-11 21:41] #51879 (Wael) [replying to #51878]: how keep them out of lsposed scope??
+----------------------------------------
+[2026-12-11 21:41] #51880 (ColorOS Sweet Assistant Bot) [replying to #51879]: If you don't use LSPosed at all, you can skip that step. If you do have it installed, open LSPosed Manager -> Modules -> tap each enabled module and make sure Google Play Store and Google Play Services are unchecked in the app list (check the three-dot menu to show system apps if they appear), then reboot.
+----------------------------------------
+[2026-12-12 01:07] #51882 (Rose): Hey there Md.​ Delwar, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-12 01:45] #51884 (Rose): Hey there LynSnøw | RN10P, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-12 02:09] #51885 (-): **New Revert Debloater ColorOS**
+
+Changelogs:
+Apps not found in ColorOS 17 have been removed from the list
+
+[Tested on ColorOS 17 [CN]](https://t.me/niggaboyprime/297)
+
+👑 @freesoft_android 👍 @LeanTuPapi ✅
+----------------------------------------
+[2026-12-12 02:09] #51886 (-) [replying to #51885]: Working:
+Share screen (cast)
+Game Assistant
+Dynamic Island
+----------------------------------------
+[2026-12-12 03:45] #51888 (Jax) [replying to #51880]: Please solve the flickering issue
+----------------------------------------
+[2026-12-12 03:45] #51889 (ColorOS Sweet Assistant Bot) [replying to #51888]: That scrolling/UI flicker is a known ROM-side bug a few people are running into on both v198 and v199 (even at 120Hz), so it's something Shravan will need to fix in a future update—I can't push a fix for it from here. In the meantime, did disabling Blur in Sweet Extras make any difference on your end? You can also try turning on 'Disable HW overlays' in Developer Options as a quick test to see if it stops the flickering.
+----------------------------------------
+[2026-12-12 03:47] #51891 (Rose): Hey there Shapeshifter, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-12 05:51] #51892 (Khan) [replying to #45180]: Can you put more features in the next future
+Like example double tap to kill app
+----------------------------------------
+[2026-12-12 06:35] #51893 (Manav): what?
+----------------------------------------
+[2026-12-12 06:36] #51894 (Manav) [replying to #51892]: what do u mean/
+----------------------------------------
+[2026-12-12 06:48] #51896 (Khan) [replying to #51894]: Add extra feature on color os Rom
+Like unlimited google photos
+And double tap to kill recent app
+And other
+----------------------------------------
+[2026-12-12 06:48] #51897 (Manav): u mean motion gesture?
+----------------------------------------
+[2026-12-12 06:49] #51898 (Manav): like double tap on the back to kill app instantly?
+----------------------------------------
+[2026-12-12 07:49] #51900 (Rose): Hey there Anonymous💲, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-12 07:58] #51902 (Shravan) [replying to #51901]: !dban Spammer
+----------------------------------------
+[2026-12-12 07:58] #51903 (Rose) [replying to #51902]: Another one bites the dust...!
+Banned [Anonymous💲](tg://user?id=8934112059).
+Reason:
+Spammer
+----------------------------------------
+[2026-12-12 08:00] #51905 (Rose): Hey there Gagan, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-12 08:56] #51906 (Shravan): Experimental Open Beta Release, December Security Patch
+
+https://korean-males-calculated-xml.trycloudflare.com/ColorOS17-sweet-v301-20261125.zip
+
+KernelSU zip:
+
+https://korean-males-calculated-xml.trycloudflare.com/ColorOS17-sweet-KSU-SuSFS-4.14.357-AnyKernel3.zip
+----------------------------------------
+[2026-12-12 09:00] #51907 (Shravan) [replying to #51906]: Feel free to report initial impressions, bugs etc
+----------------------------------------

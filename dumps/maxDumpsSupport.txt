@@ -12056,15 +12056,15 @@ Reason: Only English and Spanish allowed in the chat.
 ----------------------------------------
 [2026-10-26 09:03] [General] #15010 (Sweet _Destroyer): Stop please
 ----------------------------------------
-[2026-10-26 09:36] [General] #15012 (ㅤㅤㅤ𝑫 𝒆 𝒂 𝒅ㅤㅤ✶) [replying to #14978]: grand son
+[2026-10-26 09:36] [General] #15012 (ꓗɑᠻᠻꫀíภꫀ⚕🪽 ⌜𝜲⌟ !!!) [replying to #14978]: grand son
 ----------------------------------------
-[2026-10-26 09:37] [General] #15013 (ㅤㅤㅤ𝑫 𝒆 𝒂 𝒅ㅤㅤ✶) [replying to #14954]: when 🐆
+[2026-10-26 09:37] [General] #15013 (ꓗɑᠻᠻꫀíภꫀ⚕🪽 ⌜𝜲⌟ !!!) [replying to #14954]: when 🐆
 ----------------------------------------
 [2026-10-26 09:45] [General] #15014 (Sweet _Destroyer): Idk 😶
 ----------------------------------------
 [2026-10-26 10:21] [General] #15015 (! DARK) [replying to #14989]: Bro flash kernel
 ----------------------------------------
-[2026-10-26 10:27] [General] #15017 (ㅤㅤㅤ𝑫 𝒆 𝒂 𝒅ㅤㅤ✶) [replying to #15014]: okii
+[2026-10-26 10:27] [General] #15017 (ꓗɑᠻᠻꫀíภꫀ⚕🪽 ⌜𝜲⌟ !!!) [replying to #15014]: okii
 but any estimated time?
 ----------------------------------------
 [2026-10-26 10:44] [General] #15018 (𝙅𝙤𝙝𝙣) [replying to #15017]: NO ETA !
@@ -14618,4 +14618,191 @@ I'd appreciate your advice. Thank you!
 [2026-12-11 11:18] [Topic #16710] #16778 (walking) [replying to #16715]: this one for what?
 ----------------------------------------
 [2026-12-11 12:16] [Topic #16710] #16779 (Landoo) [replying to #16712]: How do I get the built-in camera to take live photos?
+----------------------------------------
+[2026-12-11 13:49] [Topic #14825] #16780 (Im): Sir, when will Coloros17 arrive?
+----------------------------------------
+[2026-12-11 13:50] [Topic #14825] #16782 (Im): Sir, your custom rom is very cool.
+----------------------------------------
+[2026-12-11 13:55] [General] #16784 (Rose): Hey there Mariak, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-11 14:02] [General] #16785 (Rose): Hey there Luis Rincon, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-11 14:04] [General] #16786 (ACCHA JI) [replying to #16763]: Flash an A17 AOSP ROM, boot into the operating system, and  return to recovery mode to perform a clean flash of HOS 4.
+
+Works for me everytime
+----------------------------------------
+[2026-12-11 15:05] [General] #16787 (À) [replying to #16786]: You mean I install it over the ROM without deleting anything, and then when the device boots up I reboot into recovery mode and then erase the data?
+----------------------------------------
+[2026-12-11 15:13] [General] #16788 (ACCHA JI) [replying to #16787]: 1. Flash any A17 AOSP ROM and format the data.
+2. Reboot the device into the system.
+3. Once the device has booted up completely, reboot into recovery mode.
+4. Flash the HOS4, format the data, and finally reboot into the system.
+----------------------------------------
+[2026-12-11 15:19] [General] #16789 (À) [replying to #16788]: Can you recommend an Android 17 AOSP ROM for Redmi Note 10 Pro (Sweet) to use before flashing HyperOS 4?
+----------------------------------------
+[2026-12-11 15:21] [General] #16790 (ACCHA JI): Pixelos
+----------------------------------------
+[2026-12-11 17:39] [General] #16795 (Rose): Hey there Amelia, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-12 00:49] [Topic #16710] #16797 (EKRAM): How to fix
+----------------------------------------
+[2026-12-12 00:50] [Topic #3] #16798 (EKRAM): Help
+----------------------------------------
+[2026-12-12 03:19] [General] #16799 (EKRAM): ⚠️ Major Bugs & Limitations:
+- Calls and SMS are not working properly — this is a major issue.
+- Play Integrity does not pass by default, so banking apps and other security-sensitive apps may not work.
+- AI features are either missing or not working in this build.
+- Video Toolbox's Style feature does not work.
+- Color Scheme customization is not working, so display colors cannot be adjusted as expected. Reading Mode is also not working.
+- VLOG mode and 4K 60 FPS may cause the Camera app to crash, so I don't recommend using them.
+- Extra features are limited in this build.
+
+How can I fix this help,🥲
+----------------------------------------
+[2026-12-12 03:20] [Topic #3] #16800 (EKRAM): ⚠️ Major Bugs & Limitations:
+- Calls and SMS are not working properly — this is a major issue.
+- Play Integrity does not pass by default, so banking apps and other security-sensitive apps may not work.
+- AI features are either missing or not working in this build.
+- Video Toolbox's Style feature does not work.
+- Color Scheme customization is not working, so display colors cannot be adjusted as expected. Reading Mode is also not working.
+- VLOG mode and 4K 60 FPS may cause the Camera app to crash, so I don't recommend using them.
+- Extra features are limited in this build.
+
+How can I fix this help,🥲
+----------------------------------------
+[2026-12-12 03:20] [Topic #16710] #16801 (EKRAM): ⚠️ Major Bugs & Limitations:
+- Calls and SMS are not working properly — this is a major issue.
+- Play Integrity does not pass by default, so banking apps and other security-sensitive apps may not work.
+- AI features are either missing or not working in this build.
+- Video Toolbox's Style feature does not work.
+- Color Scheme customization is not working, so display colors cannot be adjusted as expected. Reading Mode is also not working.
+- VLOG mode and 4K 60 FPS may cause the Camera app to crash, so I don't recommend using them.
+- Extra features are limited in this build.
+
+How can I fix this help,🥲
+----------------------------------------
+[2026-12-12 03:20] [Topic #14825] #16802 (EKRAM): ⚠️ Major Bugs & Limitations:
+- Calls and SMS are not working properly — this is a major issue.
+- Play Integrity does not pass by default, so banking apps and other security-sensitive apps may not work.
+- AI features are either missing or not working in this build.
+- Video Toolbox's Style feature does not work.
+- Color Scheme customization is not working, so display colors cannot be adjusted as expected. Reading Mode is also not working.
+- VLOG mode and 4K 60 FPS may cause the Camera app to crash, so I don't recommend using them.
+- Extra features are limited in this build.
+
+How can I fix this help,🥲
+----------------------------------------
+[2026-12-12 03:20] [Topic #5466] #16803 (EKRAM): ⚠️ Major Bugs & Limitations:
+- Calls and SMS are not working properly — this is a major issue.
+- Play Integrity does not pass by default, so banking apps and other security-sensitive apps may not work.
+- AI features are either missing or not working in this build.
+- Video Toolbox's Style feature does not work.
+- Color Scheme customization is not working, so display colors cannot be adjusted as expected. Reading Mode is also not working.
+- VLOG mode and 4K 60 FPS may cause the Camera app to crash, so I don't recommend using them.
+- Extra features are limited in this build.
+
+How can I fix this help,🥲
+----------------------------------------
+[2026-12-12 04:51] [General] #16804 (Rose): Hey there Pramod, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-12 04:56] [General] #16805 (EKRAM) [replying to #16804]: ⚠️ Major Bugs & Limitations:
+- Calls and SMS are not working properly — this is a major issue.
+- Play Integrity does not pass by default, so banking apps and other security-sensitive apps may not work.
+- AI features are either missing or not working in this build.
+- Video Toolbox's Style feature does not work.
+- Color Scheme customization is not working, so display colors cannot be adjusted as expected. Reading Mode is also not working.
+- VLOG mode and 4K 60 FPS may cause the Camera app to crash, so I don't recommend using them.
+- Extra features are limited in this build.
+
+How can I fix this help,🥲
+----------------------------------------
+[2026-12-12 05:34] [General] #16806 (Nino) [replying to #16805]: What rom
+----------------------------------------
+[2026-12-12 05:36] [General] #16807 (EKRAM) [replying to #16806]: Hyperos 4
+----------------------------------------
+[2026-12-12 05:36] [General] #16808 (Nino) [replying to #16807]: Which one
+----------------------------------------
+[2026-12-12 05:36] [General] #16809 (EKRAM): #HyperOS #Port #CN #Sweet #Sweetin #V2
+
+HyperOS 4 | Android 17
+4.0.0.9 CN
+Build: 04/09/2026
+By: @maxmaxim59
+
+- [DOWNLOAD](https://drive.google.com/file/d/1bAiruYWihR8wk8qQEhXaXYBg0bEGCT4y/view?usp=drivesdk)
+
+(MIRRORS ARE TEMPORARY)
+- [MIRROR 1](https://drive.google.com/uc?id=1pWrbLJhlgLsY0a6Bth4tJPmssJmI6Vh7&export=download)
+- [MIRROR 2](https://cloud.pika.web.id/0:findpath?id=1pWrbLJhlgLsY0a6Bth4tJPmssJmI6Vh7)
+
+- [SUPPORT](https://t.me/maxDumpsSupport)
+- [DONATE](http://paypal.me/maxmaxim59)
+
+NOTES:
+- Errors are expected, don't spam. Just mention what you find
+- Port without Play certification by default. Use modules or flash vía Recovery [Zip Addon with KaoriosToolbox](https://t.me/maxDumpsSupport/14/8011) included before first start
+- The boot may take a while
+- The initial configuration and after that you may feel some lag, don't worry, the system needs time to stabilize
+- Installation steps the same as always. Recovery OFOX > flash ROM > format data > reboot system
+- Installation steps with Zip Addon OFOX > flash ROM > format data > reboot recovery > flash adoon > reboot system
+- KSU by default. Usa is the [manager](https://t.me/maxDumpsSupport/14/7024)
+
+CREDITS:
+@ Kamilek655
+@ UnionPorters
+@ ModsCenter
+@ PeaceMods
+@ dulquersalmaan22
+@ MasMasBertelur
+----------------------------------------
+[2026-12-12 05:36] [General] #16810 (EKRAM): This
+----------------------------------------
+[2026-12-12 05:36] [General] #16811 (Nino) [replying to #16809]: Also 4k 60fps isn't supported by sweet so it's always going to be bugged
+----------------------------------------
+[2026-12-12 05:36] [General] #16812 (Nino): It's bugged on everyrom you see it on
+----------------------------------------
+[2026-12-12 05:37] [General] #16813 (EKRAM): Call
+----------------------------------------
+[2026-12-12 05:38] [General] #16814 (EKRAM): No call notification
+----------------------------------------
+[2026-12-12 05:38] [General] #16815 (Nino) [replying to #16814]: Did u flash the last update?
+----------------------------------------
+[2026-12-12 05:38] [General] #16816 (Nino): The latest available one
+----------------------------------------
+[2026-12-12 05:39] [General] #16817 (EKRAM): Wich
+----------------------------------------
+[2026-12-12 05:39] [General] #16819 (Nino) [replying to #16818]: https://drive.google.com/file/d/1FrAWgETuIoWrIvCQ7dCliyk1wAKizqks/view?usp=drivesdk
+----------------------------------------
+[2026-12-12 05:39] [General] #16820 (Nino) [replying to #16818]: https://t.me/maxDumpsSupport/14/12070
+Call hotfix
+----------------------------------------
+[2026-12-12 05:40] [General] #16821 (EKRAM): Flash this but not work and message notification problem also
+----------------------------------------
+[2026-12-12 05:40] [General] #16822 (EKRAM): I cannot get any type of OTP
+----------------------------------------
+[2026-12-12 05:40] [General] #16823 (Nino) [replying to #16805]: You need to fix that yourself
+No one is gonna add that by default lol
+----------------------------------------
+[2026-12-12 05:40] [General] #16824 (Nino) [replying to #16821]: Did u flash it over the latest update?
+----------------------------------------
+[2026-12-12 05:41] [General] #16825 (Nino) [replying to #16819]: This is the last available update
+----------------------------------------
+[2026-12-12 05:41] [General] #16827 (Nino) [replying to #16805]: Just flash modded apps for those
+----------------------------------------
+[2026-12-12 05:41] [General] #16828 (Nino) [replying to #16805]: Does anyone even use this?
+----------------------------------------
+[2026-12-12 05:41] [General] #16829 (Nino) [replying to #16805]: Reading mode is ik important but can't do shit about color scheme
+----------------------------------------
+[2026-12-12 05:42] [General] #16830 (EKRAM): My actual problem is phone call and message notification is not working properly
+----------------------------------------
+[2026-12-12 05:45] [General] #16831 (EKRAM) [replying to #16823]: How to fix
+----------------------------------------
+[2026-12-12 06:40] [Topic #3] #16832 (Omid) [replying to #16800]: What are you doing?
+----------------------------------------
+[2026-12-12 06:45] [Topic #3] #16834 (Omid): You once said that's enough; you've posted this same message everywhere—if someone wants to help, they will.
+----------------------------------------
+[2026-12-12 06:58] [General] #16835 (Nino) [replying to #16831]: Get root
+Zygisk next + always strong
+----------------------------------------
+[2026-12-12 08:37] [General] #16836 (À) [replying to #16790]: I don't want to rely on it because when I looked at a game like Solo Leveling, it told me This device or version is not supported on your device.
 ----------------------------------------
