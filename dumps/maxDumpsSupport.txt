@@ -14806,3 +14806,49 @@ Zygisk next + always strong
 ----------------------------------------
 [2026-12-12 08:37] [General] #16836 (À) [replying to #16790]: I don't want to rely on it because when I looked at a game like Solo Leveling, it told me This device or version is not supported on your device.
 ----------------------------------------
+[2026-12-12 10:41] [Topic #3] #16838 (Landoo) [replying to #16837]: Could you provide the link for the rom?
+----------------------------------------
+[2026-12-12 10:58] [Topic #3] #16839 (Landoo): @redd1s1
+----------------------------------------
+[2026-12-12 12:43] [Topic #16710] #16841 (Landoo) [replying to #16714]: When I flash this, how come it keeps going to recovery?
+----------------------------------------
+[2026-12-12 12:46] [Topic #16710] #16842 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16841]: It's not for CN build lmfao
+----------------------------------------
+[2026-12-12 12:46] [Topic #16710] #16843 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): Dirty flash your current rom again
+----------------------------------------
+[2026-12-12 12:46] [Topic #16710] #16845 (Landoo): Okay
+----------------------------------------
+[2026-12-12 13:28] [Topic #3] #16846 (ＡＡＴＨＩ) [replying to #16837]: Link please
+----------------------------------------
+[2026-12-12 14:41] [Topic #14825] #16847 (Хабибуллаев): Please share OrangeFox Recovery so I can install a Custom ROM on the Redmi Note 10 Pro.
+----------------------------------------
+[2026-12-12 14:42] [Topic #16710] #16849 (Хабибуллаев): **Please share OrangeFox Recovery so I can install a Custom ROM on the Redmi Note 10 Pro.**
+----------------------------------------
+[2026-12-12 14:59] [Topic #16710] #16852 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16849]: Yeah just keep spamming this same msg everywhere
+----------------------------------------
+[2026-12-12 16:17] [General] #16854 (Хабибуллаев) [replying to #16809]: **To install this ROM, do I need to install HyperOS 3 first, and then install HyperOS 4 from OrangeFox?**
+----------------------------------------
+[2026-12-12 16:39] [General] #16855 (Rose): Hey there YARGIÇ_TONY, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-12 16:40] [General] #16856 (YARGIÇ_TONY): Hello hyperos 4 Sweet rom Update charge Cable no charge Animation problem Device bug help plss
+----------------------------------------
+[2026-12-12 16:43] [General] #16857 (YARGIÇ_TONY): Charge animation magisk modüle ??
+----------------------------------------
+[2026-12-12 16:56] [General] #16858 (Хабибуллаев) [replying to #16809]: To install this ROM, do I need to install HyperOS 3 first, and then install HyperOS 4 from OrangeFox?
+----------------------------------------
+[2026-12-12 17:11] [Topic #16710] #16859 (Jonathan Ariel) [replying to #16712]: cn or global?
+----------------------------------------
+[2026-12-12 17:13] [Topic #16710] #16860 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16859]: Global
+----------------------------------------
+[2026-12-12 17:17] [General] #16861 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16858]: No, just flash the HOS 4 but if you get any bootloop then flash HOS 3 and boot it to the setup page then you can try flashing HOS 4 again
+----------------------------------------
+[2026-12-12 18:23] [General] #16862 (Rose): Hey there grdlsv, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-12 19:11] [Topic #14825] #16863 (ACCHA JI) [replying to #16847]: https://orangefox.download/device/61e6c2efeff912e9c6328516
+----------------------------------------
+[2026-12-12 20:33] [General] #16864 (MOHANED): What is the best ROM? Os3 android 16 Similar to the original It has no problems
+----------------------------------------
+[2026-12-13 00:53] [Topic #5466] #16865 (Landoo): How to fix the IR blaster?
+----------------------------------------
+[2026-12-13 03:10] [General] #16866 (Rose): Hey there Arif Naufal, and welcome to MaxDumps Support! How are you?
+----------------------------------------

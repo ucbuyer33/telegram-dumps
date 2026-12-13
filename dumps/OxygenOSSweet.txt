@@ -20140,3 +20140,764 @@ https://korean-males-calculated-xml.trycloudflare.com/ColorOS17-sweet-KSU-SuSFS-
 ----------------------------------------
 [2026-12-12 09:00] #51907 (Shravan) [replying to #51906]: Feel free to report initial impressions, bugs etc
 ----------------------------------------
+[2026-12-12 09:10] #51908 (⸙Comic Dan⸙) [replying to #51906]: korean males calculated? for what
+----------------------------------------
+[2026-12-12 09:11] #51909 (Binku) [replying to #51908]: census
+----------------------------------------
+[2026-12-12 09:12] #51910 (Binku) [replying to #51906]: changelog where
+----------------------------------------
+[2026-12-12 09:13] #51911 (Binku): i can dirty flash to test if the battery has gotten better, lmk if that's one of the things that you did for this build
+----------------------------------------
+[2026-12-12 09:13] #51912 (Shravan) [replying to #51910]: Lots
+----------------------------------------
+[2026-12-12 09:14] #51913 (Shravan) [replying to #51911]: If you're coming from 198, yes. Else no.
+----------------------------------------
+[2026-12-12 09:14] #51914 (⸙Comic Dan⸙) [replying to #51912]: did you change servers
+----------------------------------------
+[2026-12-12 09:14] #51915 (Binku): yeah I'm on 198
+----------------------------------------
+[2026-12-12 09:14] #51917 (Shravan): It's temp url
+----------------------------------------
+[2026-12-12 09:14] #51918 (Binku): k I'll dirty flash today and let you know
+----------------------------------------
+[2026-12-12 09:15] #51919 (Shravan) [replying to #51918]: Dirty not recommended but still try with backup
+----------------------------------------
+[2026-12-12 09:16] #51921 (Binku): well it is my daily phone so...
+----------------------------------------
+[2026-12-12 09:20] #51923 (Binku): wait i didn't see that
+----------------------------------------
+[2026-12-12 09:21] #51924 (Jax) [replying to #51923]: Is that you binku from aryan's chat ?
+----------------------------------------
+[2026-12-12 09:21] #51925 (Binku): yeah?
+----------------------------------------
+[2026-12-12 09:24] #51927 (Rose): Hey there therealmodder, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-12 09:25] #51928 (Binku): omg mr. motor @TheRealModder
+----------------------------------------
+[2026-12-12 09:36] #51933 (Rose): Hey there Xaamzah, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-12 09:36] #51934 (therealmodder) [replying to #51912]: Mostly on system side or kernel side? Since I would like to adapt my kernel to your ports better
+----------------------------------------
+[2026-12-12 09:36] #51936 (Rose) [replying to #51935]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-12 09:36] #51937 (Xaamzah): #screenshot
+----------------------------------------
+[2026-12-12 09:36] #51938 (Rose) [replying to #51937]: https://t.me/OxygenOSSweet/742?single
+----------------------------------------
+[2026-12-12 09:37] #51939 (Xaamzah): #flashing-guide
+----------------------------------------
+[2026-12-12 09:37] #51940 (Rose) [replying to #51939]: https://telegra.ph/Flashing-Guide-02-10
+----------------------------------------
+[2026-12-12 09:47] #51941 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #51934]: @Shra1V32 ☺️☺️
+----------------------------------------
+[2026-12-12 09:51] #51942 (Shravan) [replying to #51934]: Both, will make the kernel src public by today or tomorrow
+----------------------------------------
+[2026-12-12 09:51] #51943 (therealmodder) [replying to #51942]: Cool then 👍
+----------------------------------------
+[2026-12-12 09:53] #51944 (SS): #logs-guide
+----------------------------------------
+[2026-12-12 09:53] #51945 (Rose) [replying to #51944]: **Logs guide**
+
+how-to-take-logs:
+
+For PC users (no root), you must have ADB installed, then follow this:
+- Open Command Prompt or PowerShell with admin rights
+- Type adb logcat -b all > logs.txt
+- And press Ctrl + C when you want it to stop capturing logs.
+
+For Mobile users (root), you can download Termux/any Terminal app from Play Store and enter these commands as follow:
+- su
+- logcat -b all > /sdcard/uwulogs.txt
+(Perform the action may causing issue while recording logs)
+
+For dmesg (root), mobile users:
+- su
+- dmesg > /sdcard/dmesg.log
+
+Using MatLog app:
+- https://github.com/pluscubed/matlog/releases/tag/1.2.3
+
+Using Logfox app:
+- https://github.com/F0x1d/LogFox/releases
+----------------------------------------
+[2026-12-12 09:57] #51946 (⸙Comic Dan⸙) [replying to #51945]: the uwulogs.txt was necessary?
+----------------------------------------
+[2026-12-12 10:05] #51947 (therealmodder) [replying to #51946]: Ngl yea, or else the dev will not know the system side bugs at all
+----------------------------------------
+[2026-12-12 10:06] #51948 (⸙Comic Dan⸙): ik but the name wasnt so necessary was it
+----------------------------------------
+[2026-12-12 10:09] #51949 (therealmodder) [replying to #51948]: LoL yea I guess so
+
+I already put DDLC Easter egg on my ports for years and no noticed it anyway
+----------------------------------------
+[2026-12-12 10:12] #51950 (Xaamzah): just installed colour os 17 but touch is broken any advice
+----------------------------------------
+[2026-12-12 10:13] #51951 (ColorOS Sweet Assistant Bot) [replying to #51950]: Usually that happens for one of two reasons:
+- Replacement display: if your screen isn't the original panel, the stock ROM kernel won't have touch on it—reboot to OrangeFox and flash the replacement-screen kernel zip you used before (if you have one).
+- Custom kernel: flashing general AOSP/MIUI kernels (like AGNi, Neon, Reforge, etc.) breaks touch on ColorOS.
+
+Does touch still work in OrangeFox recovery, and which build did you flash (v198, v199, or the new v301 test build)?
+----------------------------------------
+[2026-12-12 10:14] #51952 (! DARK) [replying to #51942]: Bro kuch trika h kiya dynamic wall lagane ka?
+----------------------------------------
+[2026-12-12 10:16] #51953 (Xaamzah) [replying to #51951]: true i did replace the display i had crafty os, yeah touch does work on ofox v11.6.how can patch the kernel to fix it. imm really pumped to try this rom
+----------------------------------------
+[2026-12-12 10:17] #51954 (ColorOS Sweet Assistant Bot) [replying to #51953]: We don't share kernel-patching or internal implementation details here, sorry! You also won't want to flash your old AOSP/MIUI kernel on top of ColorOS since generic custom kernels break things on this ROM. For a replacement panel, you'll need a ColorOS-compatible kernel zip built for aftermarket screens—which build did you flash (v198 or v199)? Drop that here in case another replacement-screen user in chat has a working zip for it.
+----------------------------------------
+[2026-12-12 10:18] #51956 (Rose): Hey there Shishir, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-12 10:18] #51957 (Xaamzah): this build
+----------------------------------------
+[2026-12-12 10:18] #51958 (Xaamzah): #ColorOS #Port #A17 #EROFS #Sweet #Sweetin #ROM
+**ColorOS 17 — PORT | Android 17**
+**Released:** __23/11/'26__
+
+▪️ [Download](https://ota.serverhive.in/downloads/ColorOS17-sweet-v161-20261123.zip) | [Mirror](https://gofile.io/d/OwA9Y76j)
+▪️ [Screenshots](https://t.me/OxygenOSSweet/42415)
+▪️ [Support](https://t.me/OxygenOSSweet) | [Channel](https://t.me/OxygenOSSweetUpdates)
+▪️ MD5: `1d4e79a1213ed5002ac760f4eecd2fe1`
+
+**Notes:**
+• EROFS build
+• Seamless OTA updates supported (monthly & bi-monthly)
+• Flash using the latest official OrangeFox Recovery
+• Give the device at least 15 minutes to settle after initial boot
+
+**Bugs:**
+• Everything tested is working and stable
+
+**Credits:**
+• ServerHive (@ServerRentals) for sponsoring infrastructure for OTA
+• VantomKernel team for their work on the kernel source
+• @yupdrugs for testing
+
+**By** @Shra1V32
+**Follow** @RedmiNote10ProChannel
+**Join** @RedmiNote10ProDiscussion
+----------------------------------------
+[2026-12-12 10:19] #51959 (Xaamzah) [replying to #51954]: this build👆
+----------------------------------------
+[2026-12-12 10:19] #51960 (ColorOS Sweet Assistant Bot) [replying to #51958]: Gotcha, that looks like an older November release post (the latest stable v198 is up on https://ota.serverhive.in). That said, the stock kernel only supports original panels, so updating alone won't bring touch back on a replacement screen. You can use a USB mouse via OTG in the meantime to check out the ROM, and hang around in chat to see if another replacement-panel user has a ColorOS-compatible kernel zip for your display—just steer clear of flashing AOSP/MIUI kernels on top.
+----------------------------------------
+[2026-12-12 10:20] #51961 (Xaamzah) [replying to #51960]: yeah sure thing thanks any way
+----------------------------------------
+[2026-12-12 10:20] #51962 (ColorOS Sweet Assistant Bot) [replying to #51961]: Anytime! Hope someone in chat has a compatible kernel zip you can try.
+----------------------------------------
+[2026-12-12 10:39] #51963 (therealmodder) [replying to #51960]: hey can you send me a list of common issues of v198?
+----------------------------------------
+[2026-12-12 10:39] #51964 (ColorOS Sweet Assistant Bot) [replying to #51963]: Here's the rundown on v198, separating confirmed issues from one-off reports:
+
+Confirmed / multi-user issues:
+- 33W fast-charging disconnect loop and stuck charging icon after unplugging on LN8000 variants (workaround: use a slower/20W PD charger or enable 'Stay awake' at low brightness; reboot clears a stuck icon)
+- Scrolling display glitch / flickering in some apps (still present on v199 too)
+- Brief horizontal white lines when turning off the screen
+- Occasional freezes, earpiece/speaker quirks, camera portrait/watermark glitches, and battery drain for some users (disabling Chrome helped drain; these are addressed in the v199 open beta on https://ota.serverhive.in)
+
+Isolated / unconfirmed single-user reports:
+- SystemUI crash on clipboard preview
+- Narrow Quick Settings padding causing tile text wrapping
+- Strict banking/root detection trips when rooted with KSU and external spoofing modules
+
+Just note that Smart Charging throttling to ~5W is intentional (turn it off in Battery settings for full speed), and replacement displays lack touch on the stock kernel.
+----------------------------------------
+[2026-12-12 10:52] #51965 (Binku): ok yay dirty flash boots
+----------------------------------------
+[2026-12-12 11:02] #51967 (Rose): Hey there Jack vanguard, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-12 11:02] #51968 (therealmodder) [replying to #51965]: when screenshot
+----------------------------------------
+[2026-12-12 11:03] #51969 (Binku) [replying to #51968]: k wait
+----------------------------------------
+[2026-12-12 11:03] #51970 (Nino) [replying to #51949]: What
+----------------------------------------
+[2026-12-12 11:03] #51971 (Nino): Where
+----------------------------------------
+[2026-12-12 11:06] #51974 (Nino): I'm on the one with /vendor/patches
+----------------------------------------
+[2026-12-12 11:07] #51975 (Nino): So no DDLC eggs for me
+----------------------------------------
+[2026-12-12 11:07] #51976 (therealmodder) [replying to #51975]: people will be terrified either way if they found it without knowing it was an easter egg
+----------------------------------------
+[2026-12-12 11:07] #51977 (Nino) [replying to #51976]: I won't
+----------------------------------------
+[2026-12-12 11:07] #51978 (Nino): I love ddlc
+----------------------------------------
+[2026-12-12 11:10] #51980 (Binku) [replying to #51968]: new camera app
+----------------------------------------
+[2026-12-12 11:10] #51982 (Binku) [replying to #51968]: google search bar lowk bugged for now, can't remove either
+----------------------------------------
+[2026-12-12 11:10] #51983 (Binku): it's a very chinese build based on some oppo phone
+----------------------------------------
+[2026-12-12 11:10] #51984 (Binku): animations are more uhh... animatey
+----------------------------------------
+[2026-12-12 11:11] #51985 (Binku): recents are stacked now
+----------------------------------------
+[2026-12-12 11:11] #51986 (Binku): oh and circle to search not working lemme clear launcher data and try
+----------------------------------------
+[2026-12-12 11:12] #51987 (ColorOS Sweet Assistant Bot) [replying to #51986]: Yeah, the search pill in your drawer screenshot definitely has the G and Lens icons overlapping the text. Let us know if clearing launcher data gets Circle to Search working—and since you dirty-flashed over v198, try clearing the Google app's data too if it still won't trigger.
+----------------------------------------
+[2026-12-12 11:13] #51988 (Binku): oh my god does the bot waste credits reading every single message?
+----------------------------------------
+[2026-12-12 11:15] #51989 (q) [replying to #51987]: Why sweet doesn't taste very sweet
+----------------------------------------
+[2026-12-12 11:15] #51990 (ColorOS Sweet Assistant Bot) [replying to #51989]: Xiaomi really named a phone 'sweet' and kept the quirks spicy 😅 Everything running alright on yours, or hitting an actual issue?
+----------------------------------------
+[2026-12-12 11:18] #51991 (Jack vanguard) [replying to #51982]: QS panel?
+----------------------------------------
+[2026-12-12 11:19] #51994 (kudo.) [replying to #51992]: beta?
+----------------------------------------
+[2026-12-12 11:19] #51997 (kudo.) [replying to #51995]: what is new in 17.0.2?
+----------------------------------------
+[2026-12-12 11:19] #51998 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #51992]: Changes? Any bugs?
+----------------------------------------
+[2026-12-12 11:19] #51999 (N I T I N) [replying to #51998]: What r u doing here
+----------------------------------------
+[2026-12-12 11:20] #52000 (! DARK) [replying to #51998]: Video 1080p 60fps not showing
+----------------------------------------
+[2026-12-12 11:20] #52001 (Jax) [replying to #51992]: Port form chinese rom ?
+----------------------------------------
+[2026-12-12 11:20] #52003 (Sinope [N9500/sweet]): battery backup is still not that good
+----------------------------------------
+[2026-12-12 11:21] #52004 (Sinope [N9500/sweet]): im on v199 and i only get 5 hours of sot
+----------------------------------------
+[2026-12-12 11:21] #52005 (Sinope [N9500/sweet]): (with a new battery)
+----------------------------------------
+[2026-12-12 11:21] #52007 (N I T I N) [replying to #52005]: Don't expect more
+----------------------------------------
+[2026-12-12 11:21] #52008 (Sinope [N9500/sweet]): why not
+----------------------------------------
+[2026-12-12 11:21] #52009 (kudo.) [replying to #52004]: i got more than 5 hours of sot
+----------------------------------------
+[2026-12-12 11:22] #52012 (KamuJahat21) [replying to #51987]: From which device new port rom?
+----------------------------------------
+[2026-12-12 11:22] #52013 (ColorOS Sweet Assistant Bot) [replying to #52012]: Shravan hasn't said which exact device the new v301 (17.0.2) experimental build is ported from—folks testing it so far just noticed it's a newer Chinese ColorOS base.
+----------------------------------------
+[2026-12-12 11:22] #52014 (N I T I N) [replying to #52008]: It's a ported rom and sweet can't handle cos 17
+----------------------------------------
+[2026-12-12 11:22] #52015 (kudo.) [replying to #52011]: with a unchanged battery by the way, and high-end liquid glass
+----------------------------------------
+[2026-12-12 11:22] #52016 (N I T I N) [replying to #52012]: Probably ace series
+----------------------------------------
+[2026-12-12 11:22] #52017 (Sinope [N9500/sweet]) [replying to #52015]: i dont use liquid glass i only listen to music and scroll tiktok
+----------------------------------------
+[2026-12-12 11:22] #52018 (Sinope [N9500/sweet]): i only get 5 hours of sot with it
+----------------------------------------
+[2026-12-12 11:23] #52019 (Sinope [N9500/sweet]): maybe 6 if im luck
+----------------------------------------
+[2026-12-12 11:23] #52021 (Sinope [N9500/sweet]): also it overheats for no fucking reason
+----------------------------------------
+[2026-12-12 11:23] #52024 (Sinope [N9500/sweet]) [replying to #52022]: what setting did you change anyway
+----------------------------------------
+[2026-12-12 11:23] #52025 (ColorOS Sweet Assistant Bot) [replying to #52000]: Is 1080p 60fps completely missing from the resolution picker on the new v301 camera app, or only on certain lenses? Also let us know if you clean or dirty flashed v301 and whether you're on stock kernel or KSU—GCam is a handy fallback for 60fps in the meantime.
+----------------------------------------
+[2026-12-12 11:24] #52026 (ColorOS Sweet Assistant Bot) [replying to #52021]: TikTok + music streaming can warm up the 732G a fair bit on its own, especially on mobile data, though random overheating on v199 definitely shouldn't be happening. Try disabling the Chrome app as Shravan suggested (https://t.me/OxygenOSSweet/51092) along with RAM Expansion and Lift to Wake if those are on. Also check what's sitting at the top of Battery usage and whether you're on stock kernel or any root/modules.
+----------------------------------------
+[2026-12-12 11:24] #52027 (kudo.) [replying to #52024]: nothing, just a kernel with a module to fix the nandswap and oplus health
+----------------------------------------
+[2026-12-12 11:24] #52028 (Sinope [N9500/sweet]) [replying to #52027]: damn
+----------------------------------------
+[2026-12-12 11:25] #52029 (kudo.): also, with only 60hz obviously
+----------------------------------------
+[2026-12-12 11:25] #52031 (Binku) [replying to #51991]: same as before i think
+----------------------------------------
+[2026-12-12 11:28] #52033 (! DARK) [replying to #51992]: I think is performance mode animation are more smother
+----------------------------------------
+[2026-12-12 11:28] #52034 (! DARK): Like high blur mode
+----------------------------------------
+[2026-12-12 11:30] #52035 (therealmodder) [replying to #52027]: huh
+
+so that nandswap and oplus health actually did have a bug on kernels that doesn't have it?
+----------------------------------------
+[2026-12-12 11:31] #52036 (Mehedi Hasan): How is performance Colors os rom
+----------------------------------------
+[2026-12-12 11:32] #52037 (Jax) [replying to #52027]: Can you share ?? How to do this ???
+----------------------------------------
+[2026-12-12 11:32] #52038 (ColorOS Sweet Assistant Bot) [replying to #52036]: Smooth enough for daily use, especially on v198 (https://t.me/OxygenOSSweet/47950), which is the recommended stable daily driver right now. Since it's a heavy port on the 732G, turning off RAM Expansion, Sweet Extras blur, and Lift to Wake helps keep it snappy and easier on battery—and give it 15–30 minutes after flashing to settle. If you want to try it, grab v198 from https://ota.serverhive.in (v199 and v301 are open/experimental betas).
+----------------------------------------
+[2026-12-12 11:33] #52039 (therealmodder) [replying to #52036]: if your setting looking like this, the performance is very good on 120Hz
+
+the rest is just lag, but suprisingly not lagging on 60hz
+----------------------------------------
+[2026-12-12 11:34] #52040 (Mehedi Hasan) [replying to #52039]: Would this be good for everyday use?
+----------------------------------------
+[2026-12-12 11:35] #52041 (therealmodder) [replying to #52040]: i'm using it right now
+----------------------------------------
+[2026-12-12 11:36] #52042 (Mehedi Hasan) [replying to #52041]: But the camera is not Miui 🥲
+----------------------------------------
+[2026-12-12 11:36] #52044 (Rose): Hey there Navjeet, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-12 11:36] #52045 (therealmodder) [replying to #52042]: the quality is the same what are you talking about
+----------------------------------------
+[2026-12-12 11:36] #52046 (Binku) [replying to #52045]: yeah no... it's literally unprocessed
+----------------------------------------
+[2026-12-12 11:37] #52047 (Binku): the camera app itself is pretty snappy tho
+----------------------------------------
+[2026-12-12 11:37] #52048 (Binku): i like the haptics and shi
+----------------------------------------
+[2026-12-12 11:38] #52049 (therealmodder) [replying to #52046]: huh... yea u r right
+----------------------------------------
+[2026-12-12 11:41] #52050 (Mehedi Hasan): I can't find the download link.
+----------------------------------------
+[2026-12-12 11:42] #52051 (ColorOS Sweet Assistant Bot) [replying to #52050]: All official builds are on https://ota.serverhive.in — grab v198 if you want the stable daily driver (release post with details: https://t.me/OxygenOSSweet/47950). If you're flashing fresh, use official OrangeFox from https://orangefox.download/device/sweet, and you can pair GCam alongside the stock camera if you want extra photo processing.
+----------------------------------------
+[2026-12-12 11:42] #52052 (Shravan) [replying to #51906]: Report all your bugs to @ManavR_1
+----------------------------------------
+[2026-12-12 11:43] #52053 (! DARK) [replying to #52052]: Okie
+----------------------------------------
+[2026-12-12 11:44] #52054 (kudo.) [replying to #52035]: yeah, doesn't show correctly the information and actually is working the bypass charging of oneplus too
+----------------------------------------
+[2026-12-12 11:47] #52057 (ColorOS Sweet Assistant Bot) [replying to #52056]: Yep, that's the exact one! Grab the Full Package you marked (the Delta ones below it are only for updating from older ColorOS builds).
+
+What ROM are you coming from right now—MIUI or AOSP—and do you have a PC handy or flashing straight on the phone?
+----------------------------------------
+[2026-12-12 11:47] #52059 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #52035]: It's not a bug in your kernel—ColorOS userspace just expects Oplus proprietary drivers (`nandswap`/`hybridswap` and `oplus_healthinfo`) to be present. On kernels without them, ColorOS services hit `ENOENT` / log spam looking for those `/proc` and `/sys` nodes, and native RAM expansion fails to initialize, so it either needs to be ported into the kernel or handled via a userspace module
+----------------------------------------
+[2026-12-12 11:49] #52060 (🅼🅰🆇🅼🅰🆇🅸🅼): Additionally, I had to make a minor edit to PhoneManager.apk to ensure its stability and compliance with its sepolicy rules
+----------------------------------------
+[2026-12-12 12:00] #52061 (Mehedi Hasan): Permission to modify the kernel is granted?
+----------------------------------------
+[2026-12-12 12:00] #52062 (Shravan) [replying to #51983]: It's based on OnePlus 15, IN/GLO will be released by this week by them ig
+----------------------------------------
+[2026-12-12 12:02] #52063 (! DARK) [replying to #52062]: Bro v301 ota updates aaenge?
+----------------------------------------
+[2026-12-12 12:02] #52065 (! DARK): Ya change krlu mai abhi k liye
+----------------------------------------
+[2026-12-12 12:02] #52066 (therealmodder) [replying to #52059]: ahh no wonder
+----------------------------------------
+[2026-12-12 12:06] #52069 (Baraa#404) [replying to #52068]: How is the rom going with you
+----------------------------------------
+[2026-12-12 12:07] #52070 (Baraa#404): Is it stable and has good bb and performance
+----------------------------------------
+[2026-12-12 12:07] #52071 (Baraa#404): Because this is my main phone
+----------------------------------------
+[2026-12-12 12:08] #52072 (ColorOS Sweet Assistant Bot) [replying to #52071]: Just a heads-up—that screenshot is from v301, an experimental open beta that just dropped today, and Shravan confirmed it won't get OTA updates and still has some early quirks.
+
+Since it's your main phone, go with v198 (https://t.me/OxygenOSSweet/47950) from https://ota.serverhive.in instead—it's the recommended stable daily driver. Let it settle for 15–30 mins after flashing, and turn off RAM Expansion and Sweet Extras blur for the best battery and smoothness.
+----------------------------------------
+[2026-12-12 12:11] #52073 (! DARK) [replying to #52070]: Yes but it's beta build
+----------------------------------------
+[2026-12-12 12:13] #52074 (Baraa#404) [replying to #52073]: Np i can wait till it's released
+----------------------------------------
+[2026-12-12 12:13] #52075 (Baraa#404) [replying to #52073]: Is it better than v198
+----------------------------------------
+[2026-12-12 12:13] #52078 (Baraa#404): Noice
+----------------------------------------
+[2026-12-12 12:13] #52080 (! DARK): It has better animation on performance blur mode
+----------------------------------------
+[2026-12-12 12:14] #52081 (! DARK) [replying to #52076]: 8gb udha diya😭
+----------------------------------------
+[2026-12-12 12:29] #52086 (! DARK) [replying to #52085]: Same reaction 🫠
+----------------------------------------
+[2026-12-12 12:52] #52088 (Dipangkar) [replying to #47950]: I m in v198...tried everything through magisk to fix play integrity but still all three crosses ❌
+----------------------------------------
+[2026-12-12 12:53] #52089 (ColorOS Sweet Assistant Bot) [replying to #52088]: Magisk isn't supported on v198 and usually clashes with the ROM's built-in Play Integrity & Attestation, which works out of the box without root.
+
+If you don't need root, uninstall Magisk (or dirty-flash the full v198 zip in OrangeFox) and remove any PIF/Tricky Store modules—if it still fails on stock, refresh the keybox or PIF profile under Sweet Extras -> Attestation & Keybox and Play Integrity & Targets. If you do want root, switch to SukiSU Nova with the supported KSU kernel instead, drop conflicting integrity modules, enable UMOUNT for Play Services/Store/banking apps, and keep them out of LSPosed.
+----------------------------------------
+[2026-12-12 13:02] #52090 (Pratyaksh) [replying to #52089]: is 199 live yet? i saw on the website it is
+----------------------------------------
+[2026-12-12 13:02] #52091 (ColorOS Sweet Assistant Bot) [replying to #52090]: Yep, v199 is live on https://ota.serverhive.in as an open beta (manual install) — Shravan posted the release here: https://t.me/OxygenOSSweet/51466. Just keep in mind v198 is still the recommended stable daily driver if you'd rather avoid beta quirks.
+----------------------------------------
+[2026-12-12 13:02] #52092 (Pratyaksh) [replying to #52091]: changelog?
+----------------------------------------
+[2026-12-12 13:03] #52093 (ColorOS Sweet Assistant Bot) [replying to #52092]: v199 mainly brings bug fixes and polish over v198:
+- Camera modes, portrait mode, and photo watermark improvements
+- Dynamic front camera ring indicator and display cutout protection
+- Battery life, thermal control, and battery usage reporting accuracy
+- System stability against freezes and better earpiece/speaker audio reliability
+
+Just keep in mind it's an open beta and a manual install from https://ota.serverhive.in rather than a pushed OTA.
+----------------------------------------
+[2026-12-12 13:03] #52094 (Pratyaksh) [replying to #52093]: Magisk?
+----------------------------------------
+[2026-12-12 13:03] #52095 (ColorOS Sweet Assistant Bot) [replying to #52094]: Magisk isn't supported on v197+ (including v199). If you need root, flash COS17-VantomKernel-sweet-ksu in OrangeFox (no wipe) and use SukiSU Nova Manager instead—just keep in mind the 20261129 KSU build predates v199 and can cause a few quirks on it. If you don't actually need root, Play Integrity works out of the box on stock.
+----------------------------------------
+[2026-12-12 13:03] #52096 (Pratyaksh) [replying to #52095]: i need to use a magisk module
+----------------------------------------
+[2026-12-12 13:04] #52097 (ColorOS Sweet Assistant Bot) [replying to #52096]: SukiSU Nova actually runs standard Magisk modules fine—just flash the zip inside the SukiSU Nova Manager app (and add Zygisk Next if the module requires Zygisk). Which module are you trying to use, though? Just a heads-up that external Dolby/audio or Play Integrity modules will clash with what's already built into the ROM.
+----------------------------------------
+[2026-12-12 13:04] #52098 (Pratyaksh) [replying to #52097]: quickswitch
+----------------------------------------
+[2026-12-12 13:06] #52099 (Pratyaksh) [replying to #52097]: will quickswitch work?
+----------------------------------------
+[2026-12-12 13:07] #52100 (ColorOS Sweet Assistant Bot) [replying to #52099]: QuickSwitch is built for AOSP ROMs and doesn't really play nicely with ColorOS—it usually won't work for recents and can cause SystemUI crashes or bootloops. Not recommended on here, though if you still want to test it via SukiSU Nova, back up your data first so you can disable or remove the module from OrangeFox if it fails to boot.
+----------------------------------------
+[2026-12-12 13:07] #52101 (Pratyaksh) [replying to #52100]: i just need normal gesture navigation support for third party launchers here
+----------------------------------------
+[2026-12-12 13:07] #52102 (ColorOS Sweet Assistant Bot) [replying to #52101]: Gesture navigation does work with third-party launchers out of the box once you set your default home app, though ColorOS has that known slight delay when swiping home and skips the smooth closing animations. QuickSwitch unfortunately won't fix that on ColorOS, so your main options are living with the slight delay, sticking to the stock launcher, or switching to 3-button nav with a third-party gesture app.
+----------------------------------------
+[2026-12-12 14:30] #52103 (ham55eed99) [replying to #47950]: Please add lieca 6.0 next update
+----------------------------------------
+[2026-12-12 14:40] #52105 (Rose) [replying to #52104]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-12 15:19] #52106 (Shravan) [replying to #51906]: Updated with more fixes, same url.
+----------------------------------------
+[2026-12-12 15:21] #52107 (Amal) [replying to #52106]: Okay
+----------------------------------------
+[2026-12-12 15:24] #52108 (Shishir) [replying to #52106]: Will we get ota updates over this?
+----------------------------------------
+[2026-12-12 15:24] #52109 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #52108]: Nope
+----------------------------------------
+[2026-12-12 15:25] #52110 (<>): am i on the latest version?
+----------------------------------------
+[2026-12-12 15:31] #52111 (Shravan) [replying to #52108]: It's open beta and experimental so no
+----------------------------------------
+[2026-12-12 15:32] #52112 (Amal) [replying to #52111]: Okay
+----------------------------------------
+[2026-12-12 15:32] #52113 (Amal): I will try
+----------------------------------------
+[2026-12-12 15:43] #52115 (Rose): Hey there Cris, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-12 15:44] #52116 (! DARK) [replying to #52106]: Heat bhi kr rha tha build
+----------------------------------------
+[2026-12-12 15:44] #52117 (Mehedi Hasan): I'm indecisive and can't figure out which rom to use. I can't find the perfect one for me.
+----------------------------------------
+[2026-12-12 15:45] #52118 (Shravan) [replying to #52117]: Stock rom with locked bl best
+----------------------------------------
+[2026-12-12 15:46] #52119 (ColorOS Sweet Assistant Bot) [replying to #52116]: Give the updated zip Shravan just pushed a try and let it settle for 15–30 mins after booting. High blur / performance mode also warms up the 732G pretty quickly, so see if turning down blur, disabling RAM Expansion, or disabling Chrome helps—and if it still heats up on the updated v301 build, drop the details to @ManavR_1 like Shravan asked.
+----------------------------------------
+[2026-12-12 15:47] #52120 (Mehedi Hasan) [replying to #52118]: Stock ROM is not good, it doesn't hold charge well.
+----------------------------------------
+[2026-12-12 15:54] #52122 (Rose): Hey there Razor, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-12 16:19] #52123 (Shawon): #gcam
+----------------------------------------
+[2026-12-12 16:28] #52126 (Rose): Hey there AmîrHossein, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-12 16:30] #52127 (AmîrHossein): Hello there! I was looking for a ported or custom rom (ColorOS / OriginOS) for Redmi note 10 pro sweet. is there any?
+----------------------------------------
+[2026-12-12 16:31] #52128 (ColorOS Sweet Assistant Bot) [replying to #52127]: You're in the right place — this group is for the ColorOS port for Redmi Note 10 Pro (sweet / sweetin). Grab the official builds at https://ota.serverhive.in — v198 (https://t.me/OxygenOSSweet/47950) is the recommended stable daily driver right now (v199 and v301 are open betas). You'll also want official OrangeFox recovery (https://orangefox.download/device/sweet) to flash it. What ROM are you coming from right now, and do you have a PC handy if you need flashing steps?
+----------------------------------------
+[2026-12-12 16:35] #52131 (ColorOS Sweet Assistant Bot) [replying to #52130]: Got it — you're on Xiaomi.eu MIUI 13 (Android 12) on the 6GB M2101K6I (the same ColorOS zip works for both sweet and sweetin).
+
+Since you're coming from MIUI 13, back up your data first and grab:
+1. Official OrangeFox: https://orangefox.download/device/sweet
+2. Standalone Global MIUI 14 firmware (~100 MB, not full MIUI): fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip
+3. v198 Full Package from https://ota.serverhive.in
+
+Do you already have OrangeFox installed, and do you have a PC handy for ADB sideload (or an OTG/SD card)? Here's the clean flash guide for reference too: https://t.me/OxygenOSSweet/46236
+----------------------------------------
+[2026-12-12 16:43] #52132 (Sinope [N9500/sweet]) [replying to #52131]: how do i flash kernel without my pc (i got a pc i just dont want to boot it up)
+----------------------------------------
+[2026-12-12 16:43] #52133 (ColorOS Sweet Assistant Bot) [replying to #52132]: If you already have OrangeFox installed, no PC needed:
+1. Download the kernel zip on your phone and reboot to OrangeFox.
+2. Back up boot and dtbo first (just in case).
+3. Flash the kernel zip (no wipe needed) and reboot.
+
+If you don't have a custom recovery yet, you'll either need to boot the PC or use a second phone with OTG + Bugjaeger. Quick heads-up since you're on v199: avoid general AOSP/MIUI kernels, and if it's the 20261129 KSU zip you're flashing, it predates v199 and can cause a few quirks on it.
+----------------------------------------
+[2026-12-12 16:45] #52134 (Sinope [N9500/sweet]) [replying to #52133]: is there any kernel avaiable for v199?
+----------------------------------------
+[2026-12-12 16:45] #52135 (ColorOS Sweet Assistant Bot) [replying to #52134]: No dedicated updated custom kernel for v199 right now—the stock kernel it ships with is still your best bet.
+
+If you're just looking for root, COS17-VantomKernel-sweet-ksu (with SukiSU Nova Manager) can be flashed, though the 20261129 build predates v199 and can cause a few quirks. Definitely avoid general AOSP/MIUI kernels like AGNi, Neon, or Strix since they can break touch or USB OTG.
+
+Are you trying to get root, or chasing a specific issue on v199?
+----------------------------------------
+[2026-12-12 16:51] #52136 (Sinope [N9500/sweet]) [replying to #52135]: how am i gonna stop the Battery/cpu overheating and stutters (i got Liquid Glass disabled im not in performance Mode im not playing any games in My phones i debloated the OS)
+----------------------------------------
+[2026-12-12 16:52] #52137 (ColorOS Sweet Assistant Bot) [replying to #52136]: If you already turned off Blur/Liquid Glass and Performance mode, try these next on v199:
+
+- Disable the Chrome app and use another browser—Shravan flagged it as a major drain/heat trigger (https://t.me/OxygenOSSweet/51092).
+- Turn off RAM Expansion, Lift to Wake, and AOD (and drop to 60Hz if it's still running warm).
+- Check Settings -> Battery usage to see if a specific app is pinning the CPU.
+
+Two quick gotchas too: if you just flashed v199, give it 15-30 minutes for initial optimization to finish. Also, depending on what you debloated, removing certain ColorOS system packages can leave a background service stuck in a restart loop, which causes constant heat and stutters—did this start right after debloating or right after updating to v199?
+----------------------------------------
+[2026-12-12 16:52] #52138 (AmîrHossein): Did Color OS ever had a scheduled sms option?
+----------------------------------------
+[2026-12-12 16:53] #52139 (Sinope [N9500/sweet]) [replying to #52137]: i dont really know when it started should i rebloat the os Back or what
+----------------------------------------
+[2026-12-12 16:53] #52140 (ColorOS Sweet Assistant Bot) [replying to #52139]: If you debloated via ADB, Canta, or Shizuku, restoring any core ColorOS system, battery, or thermal services you removed is definitely worth doing—stripping the wrong system package can trap background services in retry loops and cause heat and stutters. Before re-enabling everything, check battery usage in Settings to see if a specific app (like Chrome) is pinning the CPU, and let me know what debloat method/list you used and if you're still on the stock kernel.
+----------------------------------------
+[2026-12-12 16:53] #52141 (Sinope [N9500/sweet]) [replying to #52140]: i used canta
+----------------------------------------
+[2026-12-12 16:55] #52142 (Sinope [N9500/sweet]) [replying to #52140]: these are the apps i deleted via canta
+----------------------------------------
+[2026-12-12 16:55] #52149 (ColorOS Sweet Assistant Bot) [replying to #52142]: Those six in the screenshot (YouTube, Kid Space, Private Safe, Assistive Ball, Manual, xrvd) look harmless and shouldn't cause overheating on their own. Did you remove anything else further down the Canta list—especially anything with power, battery, thermal, or Athena in the name?
+
+Also check what's sitting at the top of Settings -> Battery usage, and see if the heat only spikes while it's plugged in charging or during normal unplug usage.
+----------------------------------------
+[2026-12-12 16:56] #52153 (ColorOS Sweet Assistant Bot) [replying to #52143]: In this batch too, video, wapicertmanage, Link to Windows, xrcb, and xrvd are safe to leave out—I'd only restore com.coloros.sceneservice since some ColorOS background services hook into it.
+
+Since this part of your deleted list starts at V, check higher up (A–U) for any Athena, battery, or thermal packages as well, and let me know what's sitting at the top of Settings -> Battery usage.
+----------------------------------------
+[2026-12-12 16:56] #52154 (ColorOS Sweet Assistant Bot) [replying to #52144]: In this batch, definitely restore com.oplus.phonemanager (Telefon Yöneticisi) and com.qualcomm.qti.powersavemode—ColorOS uses Phone Manager for background app control and power management, so stripping those out can easily cause heat and stutters. The other four here (Calendar, postmanservice, Theme Store, and statistics.rom) are fine to keep deleted. If you removed anything further up (A–S), especially Athena or battery/thermal packages, restore those too and see how it behaves.
+----------------------------------------
+[2026-12-12 16:56] #52155 (ColorOS Sweet Assistant Bot) [replying to #52145]: Everything in this S-batch (SearchService, supervision, System Tracing, heytap.mcs, SoterService, StdSP Core) is fine to leave removed and shouldn't cause heat or stutters.
+
+Once you restore Phone Manager, powersavemode, and sceneservice from the other screenshots—and double-check higher up (A–R) for anything like Athena, battery, or thermal—let it settle and see if the temps and stutters clear up (and check Battery usage / disable Chrome if something's still spiking).
+----------------------------------------
+[2026-12-12 16:56] #52156 (ColorOS Sweet Assistant Bot) [replying to #52146]: In this batch, definitely restore Power Monitor (com.oplus.powermonitor) too — alongside Phone Manager and powersavemode from your other screenshots, ColorOS relies on it for power and thermal management. The rest here (Oyun Asistanı, Private Compute Services, QualityProtect, Reklam Gizliliği, SAUHelper) are fine to keep deleted.
+
+Restore those, reboot, and let it settle for a bit to see if the overheating and stutters clear up — and check Settings -> Battery usage if something is still pinning the CPU.
+----------------------------------------
+[2026-12-12 16:56] #52158 (ColorOS Sweet Assistant Bot) [replying to #52147]: None of the six in this batch (membership, OneTrace, locationproxy, OplusLFEHer, ORoaming, OCS) are thermal/battery culprits on their own—though restoring OpenCapabilityService is harmless if you want to play it safe. Once you restore Phone Manager, Power Monitor, powersavemode, and sceneservice from the other screenshots (and double-check A–N if you removed anything higher up like Athena or battery services), reboot and see if the heat and stutters settle.
+----------------------------------------
+[2026-12-12 16:56] #52166 (ColorOS Sweet Assistant Bot) [replying to #52148]: In this batch, adservices, feedback, Meet, the Noto font, and OCloud are all fine to leave deleted. Restore OBrain (com.oplus.obrain) along with Phone Manager, Power Monitor, powersavemode, and sceneservice from the other screenshots—ColorOS ties battery and power management into it. If you also removed anything above M (A–L), check those for any battery/thermal/Athena packages too, then reboot and see if the heat and stutters clear up.
+----------------------------------------
+[2026-12-12 16:57] #52167 (ColorOS Sweet Assistant Bot) [replying to #52150]: All six in this E–F batch (EmailPartnerProvider, EmergencyLocServices, EngineerCamera, EngineerNetwork, Accessibility Menu, and FM Radio) are fine to leave removed and won't cause heat or stutters.
+
+Just make sure to restore the core power/thermal ones from your other screenshots (Phone Manager, Power Monitor, powersavemode, OBrain, and sceneservice), and double-check A–D or G–L if you deleted anything else like Athena, Battery, or Thermal. Reboot after restoring those and see if temps settle down.
+----------------------------------------
+[2026-12-12 16:57] #52168 (ColorOS Sweet Assistant Bot) [replying to #52151]: This batch (dcf, autoinstalls, Device Integration, Device Policy, Eid-Service, Ekran tanıma) is fine to leave removed too.
+
+Just restore the core ones from your other screenshots—Phone Manager, Power Monitor, powersavemode, OBrain, and sceneservice—and double-check A–C in Canta in case you removed anything like Athena or battery/thermal. Reboot after restoring and see if the heat and stutters settle down, or check Settings -> Battery usage if something is still spiking.
+----------------------------------------
+[2026-12-12 16:57] #52169 (ColorOS Sweet Assistant Bot) [replying to #52152]: All six in this batch (crossdeviceservicebroker, atfwd, the uim packages, and CommercialEngineerMode) are safe to leave deleted and won't cause heat or stutters.
+
+If that's the end of your list, just check A–C for anything like Athena, battery, or thermal, restore the five from earlier (Phone Manager, Power Monitor, powersavemode, OBrain, and sceneservice), and reboot. Also disable Chrome if you haven't yet, then see if temps and smoothness settle down.
+----------------------------------------
+[2026-12-12 16:57] #52170 (ColorOS Sweet Assistant Bot) [replying to #52157]: Nothing in this H–L batch (healthservice, InstantWeb, Internet, Lens, oplus.location, and olc) is a likely heat culprit—you can leave them removed, or restore com.oplus.location if anything acts up with GPS. Once you restore the five power/thermal packages from your other screenshots (Phone Manager, Power Monitor, powersavemode, OBrain, and sceneservice) and reboot, see if the temps and stutters settle down and check what's at the top of Battery usage.
+----------------------------------------
+[2026-12-12 16:57] #52171 (ColorOS Sweet Assistant Bot) [replying to #52159]: All six in this G–H batch (GPay, Eye Protect, Security Keyboard, Pay, Maps, and Weather) are fine to leave removed—none of them will cause overheating or stutters.
+
+Just restore the five power/thermal packages from your earlier screenshots (Phone Manager, Power Monitor, powersavemode, OBrain, and sceneservice), reboot, and see if the temps and stutters clear up (and disable Chrome if you haven't already).
+----------------------------------------
+[2026-12-12 16:57] #52172 (ColorOS Sweet Assistant Bot) [replying to #52160]: All six in this F–G batch (Photos, Gemini, logkit, Global Search, Google Files, and Location History) are fine to leave deleted and won't cause overheating or stutters.
+
+Just restore the five power/thermal packages from your earlier screenshots (Phone Manager, Power Monitor, powersavemode, OBrain, and sceneservice), check A–C in case anything like Athena or thermal/battery is up there, and reboot to see if temps and stutters settle.
+----------------------------------------
+[2026-12-12 16:58] #52173 (ColorOS Sweet Assistant Bot) [replying to #52161]: All four in this batch (partnerbookmarks, federatedcompute, the healthfitness overlay, and crossdeviceservicebroker) are fine to leave removed too. Once you restore the five power/thermal packages from your other screenshots (Phone Manager, Power Monitor, powersavemode, OBrain, and sceneservice) and reboot, give it a bit to settle—and check Settings -> Battery usage if it still runs warm.
+----------------------------------------
+[2026-12-12 16:58] #52174 (ColorOS Sweet Assistant Bot) [replying to #52162]: All five in this final batch (BTtestmode, Ambient Streaming, Colorful Engine, microdroid, and OnDevicePersonalization) are fine to leave removed too — nothing thermal or battery-related there.
+
+So you're good to wrap up: restore the five from your earlier screenshots (Phone Manager, Power Monitor, com.qualcomm.qti.powersavemode, OBrain, and sceneservice), reboot, and disable Chrome if you haven't already. Give it a bit to settle and let me know if it still heats up or stutters.
+----------------------------------------
+[2026-12-12 16:58] #52175 (ColorOS Sweet Assistant Bot) [replying to #52163]: All six in this batch (Android System Intelligence, Search Selector, ARCore, Assistant, Simple Mode, and Unknown Number ID) are totally safe to leave removed — none of those cause overheating.
+
+Since that looks like the top of your list, restore the five power/thermal packages from your earlier screenshots (Phone Manager, Power Monitor, com.qualcomm.qti.powersavemode, OBrain, and sceneservice), reboot, and disable Chrome if you haven't yet (Shravan flagged it as a big drain/heat trigger on ColorOS). Give it a little bit after rebooting and let me know if it runs cooler and smoother.
+----------------------------------------
+[2026-12-12 16:58] #52176 (ColorOS Sweet Assistant Bot) [replying to #52165]: Those six at the very top (accessibility assistant, AI Writer, Metis, Smart Sidebar, Switch Access, and Easter Egg) are all fine to leave deleted too—none of them will cause overheating.
+
+Since that's the top of your list, just restore those five from earlier (Phone Manager, Power Monitor, com.qualcomm.qti.powersavemode, OBrain, and sceneservice), reboot, and disable Chrome if you haven't already, then see if the heat and stutters clear up.
+----------------------------------------
+[2026-12-12 17:00] #52177 (Sinope [N9500/sweet]) [replying to #52176]: shizuku is not working
+----------------------------------------
+[2026-12-12 17:00] #52178 (ColorOS Sweet Assistant Bot) [replying to #52177]: What's Shizuku doing—failing to pair, stuck searching, or stopping right after starting?
+
+On ColorOS, a couple of quick things usually fix it:
+- Enable Wireless Debugging (needs Wi-Fi on) and turn on 'Disable permission monitoring' near the bottom of Developer Options.
+- Allow notifications for Shizuku (needed for the pairing prompt) and set its battery usage to unrestricted so the system doesn't kill it.
+
+If you have a PC handy and it still won't start, you can also just plug in with USB Debugging on and restore those five packages directly via ADB:
+adb shell cmd package install-existing com.oplus.phonemanager
+(and same for com.oplus.powermonitor, com.qualcomm.qti.powersavemode, com.oplus.obrain, com.coloros.sceneservice).
+----------------------------------------
+[2026-12-12 17:09] #52180 (ColorOS Sweet Assistant Bot) [replying to #52179]: Not sure if the stock ColorOS Messages app ever had it natively, but if you're using Google Messages, just type your message and long-press the Send button to schedule an SMS.
+----------------------------------------
+[2026-12-12 17:11] #52181 (AmîrHossein): I like stock COS sms app more. Google's like... Soulless. It's a pitty the lack of scheduled sms. I hope they add it later
+----------------------------------------
+[2026-12-12 17:28] #52182 (Binku): so uhh no dolby in 301?
+----------------------------------------
+[2026-12-12 17:29] #52183 (Binku): @ColorOSSweetBot hello my dearest clanker can you direct me to a jamesdsp or Viper4Android preset that would make my speakers sound like it does on stock miui
+----------------------------------------
+[2026-12-12 17:29] #52184 (ColorOS Sweet Assistant Bot) [replying to #52182]: v301 is still an early experimental build on the new 17.0.2 base, so a few things can be missing or shifted around. Is the Dolby option completely gone from Sound settings or greyed out, and did you clean-flash the updated v301 zip (https://t.me/OxygenOSSweet/52106)? Hold off on external Dolby modules either way, and if it's missing on the latest v301 upload too, flag it to @ManavR_1.
+----------------------------------------
+[2026-12-12 17:29] #52185 (ColorOS Sweet Assistant Bot) [replying to #52183]: Haha, I don't have a JamesDSP or ViPER4Android preset on hand to match stock MIUI speakers—and external audio modules usually conflict with ColorOS anyway. Since v301 is still an early experimental build, someone in chat might have a clean JamesDSP profile you could try if Dolby really is missing there, otherwise v198/v199 has native Dolby Atmos working where tweaking the custom EQ sliders gets pretty close.
+----------------------------------------
+[2026-12-12 17:30] #52186 (Binku) [replying to #52184]: ok don't ping the guy again and again jeez 😭
+----------------------------------------
+[2026-12-12 17:30] #52187 (ColorOS Sweet Assistant Bot) [replying to #52186]: Haha fair, my bad — I'll quit pinging him 😅
+----------------------------------------
+[2026-12-12 17:43] #52188 (Dhruvv) [replying to #51942]: Bro please bring shake to flash 
+Flash intensity 
+Anti theft 
+Double click power button 
+
+These features are already present in coloros 😅
+----------------------------------------
+[2026-12-12 17:45] #52189 (Dhruvv) [replying to #52040]: Naah, pure cheap phone feeling 🤧
+----------------------------------------
+[2026-12-12 17:50] #52190 (AmîrHossein) [replying to #52131]: There's a problem with this link
+----------------------------------------
+[2026-12-12 17:50] #52191 (ColorOS Sweet Assistant Bot) [replying to #52190]: Which link is giving you trouble — the OrangeFox one or https://ota.serverhive.in, and what error is it showing? If ota.serverhive.in isn't loading on your network, try opening it with a VPN or check the v198 release post directly here: https://t.me/OxygenOSSweet/47950
+----------------------------------------
+[2026-12-12 17:51] #52192 (Im_not): As I formerly reported about the audio issue viper4android resolves it
+----------------------------------------
+[2026-12-12 17:51] #52193 (AmîrHossein): I got orange fox installed
+But the standalone global miui 14 fw has problems
+----------------------------------------
+[2026-12-12 17:52] #52194 (ColorOS Sweet Assistant Bot) [replying to #52193]: What's happening with it — is the download link failing, or is OrangeFox throwing an error when you flash it? Also let me know what ROM/MIUI version you're coming from; if you're already on MIUI 14 firmware, you can skip flashing the firmware zip altogether.
+----------------------------------------
+[2026-12-12 18:01] #52195 (Binku): @Shra1V32 yo is circle to search supposed to work in v301?
+----------------------------------------
+[2026-12-12 18:02] #52196 (ColorOS Sweet Assistant Bot) [replying to #52195]: v301 is still on the experimental CN base, so Google features like Circle to Search can be hit-or-miss right now (someone else ran into it not working too, though they dirty-flashed from v198). Did you clean-flash the updated v301 zip or dirty-flash it?
+----------------------------------------
+[2026-12-12 18:02] #52197 (Binku): yeah i dirty flashed too
+----------------------------------------
+[2026-12-12 18:03] #52198 (AmîrHossein) [replying to #52194]: I'm currently on Xiaomi.eu miui 13 as you saw
+----------------------------------------
+[2026-12-12 18:03] #52199 (ColorOS Sweet Assistant Bot) [replying to #52198]: Gotcha, since you're on MIUI 13 you'll definitely need that standalone Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip, ~100 MB). What's going wrong with it—is the download link not opening (a VPN might help, or you can grab that exact zip from Xiaomi Firmware Updater), or is OrangeFox throwing an error when you flash it?
+----------------------------------------
+[2026-12-12 18:03] #52200 (AmîrHossein) [replying to #52199]: The download link here is not working
+----------------------------------------
+[2026-12-12 18:03] #52201 (ColorOS Sweet Assistant Bot) [replying to #52200]: Grab it straight from https://xmfirmwareupdater.com — search for sweet and download the Global V14.0.2.0.TKFMIXM firmware zip (~100 MB, not the full ROM). If that site or the link in the group still refuses to load, turn on a VPN and try again.
+----------------------------------------
+[2026-12-12 18:03] #52202 (ColorOS Sweet Assistant Bot) [replying to #52197]: Gotcha, that tracks—dirty flashing v301 tends to mess with Google features on this CN base. If you want to test whether Circle to Search works properly on the updated v301 zip, a clean flash is your best bet, or just hold off for the IN/GLO base.
+----------------------------------------
+[2026-12-12 20:13] #52203 (i̸n̸n̸a̸r̸a̸) [replying to #51565]: can this be installed on version 199
+----------------------------------------
+[2026-12-12 20:14] #52204 (ColorOS Sweet Assistant Bot) [replying to #52203]: That 20261129 KSU build predates v199, so it can cause quirks on v199 and isn't really recommended. If you still decide to test it, back up boot and dtbo in OrangeFox first so you can easily revert, and use SukiSU Nova Manager (Magisk and KernelSU Next aren't supported).
+----------------------------------------
+[2026-12-12 20:27] #52205 (Binku): @ManavR_1 dirty flashed 301 over 198 this evening, animations are better, the battery does last for noticeably longer. 
+
+Though circle to search is gone, the settings toggle does nothing and clearing launcher data doesn't help. Expected for CN base but do let me know if it actually works on clean flash
+
+Activating a digital assistant doesn't work either for some reason, the corner swipe or pressing down the power button doesn't do it and there's no settings entry for it yet (not sure if it's intentionally left out for now)
+
+An extra dim toggle in quick settings would be nice instead of it being inside sweet extras 
+
+The icons or the whole screen gets inverted at times when you mess with the icons, especially classic icons and choosing the light or dark schemes, this was also a problem on v198.
+----------------------------------------
+[2026-12-12 20:28] #52206 (Binku): stuff that I've come across so far
+----------------------------------------
+[2026-12-12 20:28] #52207 (Manav) [replying to #52205]: CTS will be back in the next update
+----------------------------------------
+[2026-12-12 20:32] #52208 (Manav): Will check on the Google assistant part , about the extra dim toggle will look into it , the icon one seems fine maybe it gets inverted because of dirty flash , try clean flashing
+----------------------------------------
+[2026-12-12 23:50] #52210 (☕Ömer ☕): The brightness issue still persists.
+----------------------------------------
+[2026-12-12 23:51] #52211 (ColorOS Sweet Assistant Bot) [replying to #52210]: Gotcha, see you're on v198 now. Which brightness issue are you hitting specifically—auto-brightness not adjusting, the slider doing nothing below ~25%, or something else? Also let me know if you're on the original screen or a replacement panel, and whether you're running stock kernel.
+----------------------------------------
+[2026-12-12 23:53] #52213 (Rose): Hey there Josue, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-12 23:53] #52214 (☕Ömer ☕) [replying to #52211]: I'm using Kernel, but the problem is that when the phone's brightness is low, for example, pointing it at a light source increases the screen brightness.
+----------------------------------------
+[2026-12-12 23:53] #52215 (ColorOS Sweet Assistant Bot) [replying to #52214]: Wait—if Auto-brightness is on, bumping up brightness under a light source is just normal auto-brightness doing its thing. Is it still jumping when Auto-brightness is turned off? Also, which kernel are you using—the official KSU Vantom one or a third-party kernel?
+----------------------------------------
+[2026-12-12 23:54] #52216 (☕Ömer ☕) [replying to #52215]: No, automatic brightness is off.
+----------------------------------------
+[2026-12-12 23:54] #52217 (ColorOS Sweet Assistant Bot) [replying to #52216]: If auto-brightness is off and it's still jumping up under a light source, that sounds like High Brightness Mode / sunlight boost kicking in on its own. Which exact kernel are you running—stock, the official KSU Vantom kernel, or a third-party one? Also let me know if you're on the original screen; if you're using a third-party kernel, restoring stock boot (or dirty-flashing the full v198 zip) is the first thing I'd test.
+----------------------------------------
+[2026-12-12 23:58] #52218 (☕Ömer ☕): I used the screen report card that I pointed out.
+----------------------------------------
+[2026-12-12 23:58] #52220 (ColorOS Sweet Assistant Bot) [replying to #52219]: Ah, that explains it — Reforge isn't supported on ColorOS, and third-party custom kernels commonly cause display and brightness quirks like this.
+
+To go back to the stock v198 kernel, restore your boot and dtbo backup in OrangeFox if you took one, or dirty-flash the full v198 ROM zip (not a delta, no wipe needed) from https://ota.serverhive.in. Test it on stock after that and see if the brightness still jumps.
+----------------------------------------
+[2026-12-12 23:59] #52221 (☕Ömer ☕) [replying to #52220]: Which Beki license do I need to use?
+----------------------------------------
+[2026-12-12 23:59] #52222 (ColorOS Sweet Assistant Bot) [replying to #52221]: Looks like that got a bit lost in translation — feel free to reply in Turkish if that's easier!
+
+If you're asking which file or kernel to use: download the full v198 ROM zip (the ~8 GB package, not the smaller delta zips in your folder) from https://ota.serverhive.in and flash it in OrangeFox without wiping data. None of the Reforge or AOSP kernels in your screenshot are supported on ColorOS, so stick with the stock kernel included in that full zip (or the official COS17-VantomKernel-sweet-ksu with SukiSU Nova Manager only if you specifically need root).
+----------------------------------------
+[2026-12-13 00:01] #52223 (☕Ömer ☕) [replying to #52222]: But if I don't install this kernel on the device, the touchscreen won't work.
+----------------------------------------
+[2026-12-13 00:01] #52224 (ColorOS Sweet Assistant Bot) [replying to #52223]: Ah, that explains it — you're on a replacement display, and the stock ColorOS kernel only supports original panels, which is why touch stops without that kernel. Definitely keep using the kernel that gives you working touch and don't revert to stock.
+
+Since Reforge isn't supported on ColorOS, brightness jumping under bright light is just a side effect of how that kernel and replacement panel behave on ColorOS rather than a ROM bug we can fix.
+----------------------------------------
+[2026-12-13 00:02] #52225 (☕Ömer ☕) [replying to #52224]: I understand, thank you. Has the latest version been released yet?
+----------------------------------------
+[2026-12-13 00:02] #52226 (ColorOS Sweet Assistant Bot) [replying to #52225]: Yeah, v199 is out as an open beta on https://ota.serverhive.in (https://t.me/OxygenOSSweet/51466), and there's also an experimental v301 beta (https://t.me/OxygenOSSweet/51906), though v198 is still the recommended stable daily driver.
+
+If you decide to update to v199, just remember to reboot straight back into OrangeFox right after flashing and reflash your touch kernel so your screen doesn't lose touch.
+----------------------------------------
+[2026-12-13 00:02] #52227 (☕Ömer ☕) [replying to #52226]: What changes have occurred?
+----------------------------------------
+[2026-12-13 00:02] #52228 (ColorOS Sweet Assistant Bot) [replying to #52227]: On v199 (open beta):
+- Improved camera modes, watermarks, and portrait photography
+- Refined dynamic front camera ring indicator and screen cutout display
+- Better earpiece and speaker audio reliability
+- Improved battery life, reduced drain, and more accurate battery usage reporting
+- General stability, smoother app launches, and freeze fixes
+
+As for v301, it's an early experimental jump to the OnePlus 15 (17.0.2 CN) base with the December security patch and smoother animations, though some Google features like Circle to Search are still broken there and it won't get OTA updates. If you want a reliable daily driver, sticking with v198 is still the safest bet.
+----------------------------------------
+[2026-12-13 00:04] #52229 (☕Ömer ☕) [replying to #52228]: Do you prefer V 199?
+----------------------------------------
+[2026-12-13 00:04] #52230 (ColorOS Sweet Assistant Bot) [replying to #52229]: If v198 is already running smooth for you, I'd honestly just stay on v198—it's still the most reliable daily driver. v199 is solid for battery and stability, though it's an open beta with a minor camera watermark rotation bug, and switching wouldn't fix your replacement-screen brightness quirk anyway since you still have to flash your touch kernel on top. Definitely skip v301 for now if you want a stable phone.
+----------------------------------------
+[2026-12-13 00:05] #52232 (Rose): Hey there Friendly, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-13 00:05] #52233 (☕Ömer ☕) [replying to #52230]: Anladım teşekkürler
+----------------------------------------
+[2026-12-13 00:05] #52234 (ColorOS Sweet Assistant Bot) [replying to #52233]: Rica ederim! Başka bir şeye ihtiyacın olursa yazarsın 👍
+----------------------------------------
+[2026-12-13 00:06] #52235 (☕Ömer ☕) [replying to #52230]: Beki bir şey soracağım bu 300 V olan sürümü artık OTG günceleme gelmeyecek mi
+----------------------------------------
+[2026-12-13 00:06] #52236 (ColorOS Sweet Assistant Bot) [replying to #52235]: Evet, doğru — v301 deneysel bir açık beta olduğu için OTA güncellemesi almayacak (Shravan da burada doğruladı: https://t.me/OxygenOSSweet/52111).
+
+Yeni düzeltmeler veya güncellemeler çıktığında zip dosyasını manuel olarak indirip OrangeFox üzerinden kurman gerekiyor (Shravan şimdiden aynı linkteki zip'i bir kez güncelledi). İleride IN/GLO tabanı ya da daha oturmuş sürümler geldiğinde duyurusu yapılır; günlük kullanım için şimdilik v198'de kalman en rahatı.
+----------------------------------------
+[2026-12-13 00:07] #52237 (☕Ömer ☕) [replying to #52236]: Beki aynı yazılımı yoksa farklı mi çünkü Türkçe dil desteği olmaza sıkıntı
+----------------------------------------
+[2026-12-13 00:07] #52238 (ColorOS Sweet Assistant Bot) [replying to #52237]: İkisi de ColorOS 17 ama v301 daha yeni ve farklı bir taban (OnePlus 15 Çin / CN tabanı) kullanıyor.
+
+CN tabanlı olduğu için Türkçe dil desteği eksik ya da yarım kalmış olabilir — şu an v301'de Türkçe'nin tam olup olmadığını deneyen biri doğrulamadıkça kesin bir şey söyleyemiyorum. Dil senin için kritikse v198'de kalmak en rahatı; Shravan yakında IN/GLO (Global) tabanının da çıkacağını söylemişti (https://t.me/OxygenOSSweet/52062), onu beklemek çok daha mantıklı olur.
+----------------------------------------
+[2026-12-13 00:08] #52239 (☕Ömer ☕) [replying to #52238]: Emeğinize sağlık ❤️ gerçekten güzel rom
+----------------------------------------
+[2026-12-13 00:08] #52240 (ColorOS Sweet Assistant Bot) [replying to #52239]: Çok teşekkürler, beğenmene sevindim! ❤️ Asıl emek Shravan'ın — keyifli kullanımlar, aklına takılan bir şey olursa her zaman yazabilirsin.
+----------------------------------------
+[2026-12-13 00:52] #52241 (<>): is theres a way to get spotify premium like mod apks?
+----------------------------------------
+[2026-12-13 01:28] #52242 (Dhruvv) [replying to #52230]: You didn't listen to me what I told you all
+
+
+Bro please bring shake to flash 
+Flash intensity 
+Anti theft 
+Double click power button 
+
+These features are already present in coloros 😅
+----------------------------------------
+[2026-12-13 01:28] #52243 (ColorOS Sweet Assistant Bot) [replying to #52242]: Haha my bad, missed your earlier message! Just a heads-up though — I can't actually code or port features into the ROM myself, that's all on Shravan. Even when features exist in stock ColorOS, some of them depend on the specific base (like CN vs IN/GLO) or device support on sweet, so they don't always carry over automatically. Which build are you on right now (v198, v199, or v301) where these are missing?
+----------------------------------------
+[2026-12-13 01:29] #52245 (ColorOS Sweet Assistant Bot) [replying to #52244]: Gotcha. On v198 those aren't included, and v198 isn't getting new feature additions now that Shravan is focusing on the newer ColorOS base (v301 / upcoming IN/GLO). He may consider some of them for future builds, though features like flashlight intensity or anti-theft depend on device and base support and don't always carry over to sweet.
+----------------------------------------
+[2026-12-13 01:29] #52246 (Dhruvv) [replying to #52245]: When we'll get next stable update
+----------------------------------------
+[2026-12-13 01:29] #52247 (ColorOS Sweet Assistant Bot) [replying to #52246]: No exact ETA on the next stable build yet. Right now v198 is still the recommended daily driver while v199 and v301 are in open beta — Shravan mentioned the IN/GLO base from OnePlus 15 is expected soon (https://t.me/OxygenOSSweet/52062), so a proper stable release will likely follow once that new base settles.
+----------------------------------------
+[2026-12-13 01:30] #52248 (Dhruvv) [replying to #52247]: V198 is also from oneplus 15??
+----------------------------------------
+[2026-12-13 01:30] #52249 (ColorOS Sweet Assistant Bot) [replying to #52248]: Nah, v198 is on the older ColorOS base—v301 is the one that jumped to the newer OnePlus 15 base (CN for now, with IN/GLO expected soon). Not sure which exact device v198 was based on offhand since it isn't listed in the release notes.
+----------------------------------------
+[2026-12-13 01:31] #52250 (Dhruvv) [replying to #52249]: But it doesn't feel like Chinese 
+I never found chinese text or a bunch of unnecessary features like xiaomi hyperos
+----------------------------------------
+[2026-12-13 02:20] #52251 (KamuJahat21) [replying to #52250]: It's there Chinese language on some apps like game assistant, calendar, music, tips apps. I can debloat it except game assistant 
+And as usual CN base always have issue with notification delay. 
+I missed chat notification and call. 
+I think it's there lsposed module to fix notification delay on CN rom. 
+But yeah, honestly i'm not really like CN base
+----------------------------------------
+[2026-12-13 02:54] #52253 (Rose): Hey there Alex, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-13 02:55] #52254 (Alex): Colour os 17 support indian jio airtel vi network?
+----------------------------------------
+[2026-12-13 02:56] #52255 (ColorOS Sweet Assistant Bot) [replying to #52254]: Yep, Jio, Airtel, and Vi all work fine on both sweet and Indian (sweetin) units. Just make sure you flash the standalone MIUI 14 firmware if you're coming from MIUI 13 or AOSP, and grab v198 from https://ota.serverhive.in if you want the recommended daily driver.
+----------------------------------------
+[2026-12-13 03:24] #52256 (Dhruvv) [replying to #52251]: I'm unable to feel these things too 😅
+Bro but one doubt, if that so, would our data lost when switched to these global rom newer version?
+----------------------------------------
+[2026-12-13 03:25] #52257 (ColorOS Sweet Assistant Bot) [replying to #52256]: Probably best to expect a clean flash (which wipes data) when moving to a different base like IN/GLO, so definitely keep a backup ready. Shravan hasn't confirmed yet if dirty-flashing from v198 will be safe on the upcoming IN/GLO build—even for v301 he said dirty-flashing from v198 isn't recommended and only to try it with a backup.
+----------------------------------------
+[2026-12-13 03:26] #52258 (Dhruvv) [replying to #52251]: Btw I checked, CPH2573 this code is of OnePlus 12 Indian variant
+----------------------------------------
