@@ -659,18 +659,18 @@ After years of "clean flash" for every little fix this is very refreshing
 ----------------------------------------
 [2026-08-27 21:59] [General] #7488 (sd) [replying to #7296]: is this for sweet  HOS4?
 ----------------------------------------
-[2026-08-27 22:02] [General] #7489 (☕Ömer ☕): Message not sent
+[2026-08-27 22:02] [General] #7489 (☕ ☕): Message not sent
 ----------------------------------------
-[2026-08-27 22:02] [General] #7490 (☕Ömer ☕): HOS4?
+[2026-08-27 22:02] [General] #7490 (☕ ☕): HOS4?
 ----------------------------------------
 [2026-08-27 23:19] [General] #7492 (Dul@m@n) [replying to #7489]: Check if SMS centre number is correct. 
 Also, try resetting api
 ----------------------------------------
-[2026-08-28 00:36] [General] #7494 (☕Ömer ☕) [replying to #7492]: Thank you bro 😘
+[2026-08-28 00:36] [General] #7494 (☕ ☕) [replying to #7492]: Thank you bro 😘
 ----------------------------------------
-[2026-08-28 00:36] [General] #7495 (☕Ömer ☕): Successful
+[2026-08-28 00:36] [General] #7495 (☕ ☕): Successful
 ----------------------------------------
-[2026-08-28 00:39] [General] #7496 (☕Ömer ☕) [replying to #7492]: Dude, I found the problem. Messages are not coming when connected to wifi. I need a fix.
+[2026-08-28 00:39] [General] #7496 (☕ ☕) [replying to #7492]: Dude, I found the problem. Messages are not coming when connected to wifi. I need a fix.
 ----------------------------------------
 [2026-08-28 01:05] [General] #7499 (kudo.) [replying to #7498]: Are you using other modules like gaming stuff?
 ----------------------------------------
@@ -718,13 +718,13 @@ Also, try resetting api
 ----------------------------------------
 [2026-08-28 10:11] [General] #7549 (Funny Bunny): How did u fixed that ??
 ----------------------------------------
-[2026-08-28 10:14] [General] #7550 (☕Ömer ☕) [replying to #7492]: Dude, we will be turning off Wi-Fi and turning on mobile data while doing this.
+[2026-08-28 10:14] [General] #7550 (☕ ☕) [replying to #7492]: Dude, we will be turning off Wi-Fi and turning on mobile data while doing this.
 ----------------------------------------
-[2026-08-28 10:15] [General] #7551 (☕Ömer ☕) [replying to #7547]: Turn off wifi and try switching to mobile data
+[2026-08-28 10:15] [General] #7551 (☕ ☕) [replying to #7547]: Turn off wifi and try switching to mobile data
 ----------------------------------------
 [2026-08-28 10:33] [General] #7552 (Rnpromax) [replying to #7551]: I didn't connect to wifi I'm on mobile data still problem
 ----------------------------------------
-[2026-08-28 11:23] [General] #7553 (☕Ömer ☕) [replying to #7552]: It got better for me too
+[2026-08-28 11:23] [General] #7553 (☕ ☕) [replying to #7552]: It got better for me too
 ----------------------------------------
 [2026-08-28 12:21] [General] #7554 (Dul@m@n) [replying to #7550]: Did you check the SMS centre number? Sometimes there's no number and you have to manually add it
 ----------------------------------------
@@ -861,9 +861,9 @@ It's clean
 ----------------------------------------
 [2026-08-30 12:10] [General] #7676 (System.out.printf("%%%13s%-13s%%","Oth","man");) [replying to #7480]: Did you fixed adreno in last port rom?
 ----------------------------------------
-[2026-08-30 16:56] [General] #7678 (☕Ömer ☕): Hey guys, I'm currently using HOS 2 and when I try to access Google Play, it keeps redirecting me to the homepage. What could be the problem? 🙂
+[2026-08-30 16:56] [General] #7678 (☕ ☕): Hey guys, I'm currently using HOS 2 and when I try to access Google Play, it keeps redirecting me to the homepage. What could be the problem? 🙂
 ----------------------------------------
-[2026-08-30 16:58] [General] #7679 (☕Ömer ☕): What could the problem be?
+[2026-08-30 16:58] [General] #7679 (☕ ☕): What could the problem be?
 ----------------------------------------
 [2026-08-30 16:59] [General] #7681 (zutto) [replying to #7680]: Send a message to the rom support group.
 ----------------------------------------
@@ -907,7 +907,7 @@ But, maybe you can get one bug related to SMS/MMS (can't send messages or receiv
 ----------------------------------------
 [2026-08-31 15:42] [General] #7721 (kudo.): It has a fix for it, but makes the green lines on Instagram reels come back (but in less moments)
 ----------------------------------------
-[2026-08-31 16:00] [General] #7723 (☕Ömer ☕): HOS 4 is great, but since it's in beta, there might be bugs. I'm waiting for the global release, guys.
+[2026-08-31 16:00] [General] #7723 (☕ ☕): HOS 4 is great, but since it's in beta, there might be bugs. I'm waiting for the global release, guys.
 ----------------------------------------
 [2026-08-31 16:09] [General] #7724 (maxDumpsSupport): How to pass play integrity in hos4?
 ----------------------------------------
@@ -1022,31 +1022,31 @@ I had to flash hybrid mount and flash Koairos AGAIN before it worked. By then I 
 ----------------------------------------
 [2026-09-01 18:50] [General] #7797 (Dul@m@n): I'm hoping the SMS issue has a fix soon. I need to receive the text messages for work and bank stuff
 ----------------------------------------
-[2026-09-01 21:06] [General] #7798 (☕Ömer ☕): I installed this and the phone turns on and off.
+[2026-09-01 21:06] [General] #7798 (☕ ☕): I installed this and the phone turns on and off.
 ----------------------------------------
-[2026-09-01 21:06] [General] #7799 (☕Ömer ☕): Fix video playback on Telegram, X and Instagram (possibly). Flash via recovery
+[2026-09-01 21:06] [General] #7799 (☕ ☕): Fix video playback on Telegram, X and Instagram (possibly). Flash via recovery
 ----------------------------------------
-[2026-09-01 21:07] [General] #7800 (☕Ömer ☕): I flashed from recovery
+[2026-09-01 21:07] [General] #7800 (☕ ☕): I flashed from recovery
 ----------------------------------------
 [2026-09-01 21:30] [General] #7801 (Dul@m@n) [replying to #7800]: Did you wipe cache?
 ----------------------------------------
-[2026-09-01 21:31] [General] #7803 (☕Ömer ☕): Same
+[2026-09-01 21:31] [General] #7803 (☕ ☕): Same
 ----------------------------------------
 [2026-09-01 22:52] [General] #7804 (Dul@m@n) [replying to #7802]: Hopefully be build will come soon, maybe
 ----------------------------------------
 [2026-09-02 00:20] [General] #7808 (Astrid 💚) [replying to #7807]: @Omer72828w9 Flash this to fix the problem
 ----------------------------------------
-[2026-09-02 00:35] [General] #7809 (☕Ömer ☕) [replying to #7808]: Thank you, I will try 🙏
+[2026-09-02 00:35] [General] #7809 (☕ ☕) [replying to #7808]: Thank you, I will try 🙏
 ----------------------------------------
-[2026-09-02 00:41] [General] #7811 (☕Ömer ☕) [replying to #7810]: Isn't there a solution?
+[2026-09-02 00:41] [General] #7811 (☕ ☕) [replying to #7810]: Isn't there a solution?
 ----------------------------------------
 [2026-09-02 00:46] [General] #7814 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #7811]: I flashed all the fixes modules without bootloop, idk why it's causing bootloop for some people
 ----------------------------------------
 [2026-09-02 00:48] [General] #7817 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #7816]: Idk mine is sweetin with the original parts (never opened)
 ----------------------------------------
-[2026-09-02 00:56] [General] #7820 (☕Ömer ☕) [replying to #7514]: Mine only shows a green line on TikTok and Instagram
+[2026-09-02 00:56] [General] #7820 (☕ ☕) [replying to #7514]: Mine only shows a green line on TikTok and Instagram
 ----------------------------------------
-[2026-09-02 01:00] [General] #7824 (☕Ömer ☕): There is just one problem
+[2026-09-02 01:00] [General] #7824 (☕ ☕): There is just one problem
 ----------------------------------------
 [2026-09-02 01:04] [General] #7825 (maxDumpsSupport): Tomorrow build test with integrated fixes and some improvements. I will need a tester Indian region who has witnessed SMS/calls problems, has free time and network to download full zip
 ----------------------------------------
@@ -1711,7 +1711,7 @@ And with this, just restart, that's the steps that I do all time
 ----------------------------------------
 [2026-09-05 08:42] [General] #8182 (AwayFromOxygenOS) [replying to #8181]: Booting time is 2 min
 ----------------------------------------
-[2026-09-05 08:54] [General] #8184 (☕Ömer ☕): I want to download HOS 4 version 2, are there any problems?
+[2026-09-05 08:54] [General] #8184 (☕ ☕): I want to download HOS 4 version 2, are there any problems?
 ----------------------------------------
 [2026-09-05 08:55] [General] #8185 (AwayFromOxygenOS) [replying to #8184]: Till now I don't face any major problem
 ----------------------------------------
@@ -1723,19 +1723,19 @@ And with this, just restart, that's the steps that I do all time
 ----------------------------------------
 [2026-09-05 08:59] [General] #8190 (AwayFromOxygenOS) [replying to #8189]: But did u installed module?
 ----------------------------------------
-[2026-09-05 09:18] [General] #8192 (☕Ömer ☕): Has Kernel released Android 17?
+[2026-09-05 09:18] [General] #8192 (☕ ☕): Has Kernel released Android 17?
 ----------------------------------------
-[2026-09-05 09:18] [General] #8193 (☕Ömer ☕) [replying to #8185]: I'm downloading it.
+[2026-09-05 09:18] [General] #8193 (☕ ☕) [replying to #8185]: I'm downloading it.
 ----------------------------------------
 [2026-09-05 09:22] [General] #8194 (maxDumpsSupport) [replying to #8192]: Only Agni Kernel Support Hos 4
 ----------------------------------------
-[2026-09-05 09:23] [General] #8195 (☕Ömer ☕) [replying to #8194]: I need the file in fix format.
+[2026-09-05 09:23] [General] #8195 (☕ ☕) [replying to #8194]: I need the file in fix format.
 ----------------------------------------
 [2026-09-05 09:24] [General] #8196 (Sweet _Destroyer): Is there sms or call issues i. Hos4 ?
 ----------------------------------------
-[2026-09-05 09:25] [General] #8197 (☕Ömer ☕) [replying to #8196]: The other version worked for me too, it just had problems when Wi-Fi was on.
+[2026-09-05 09:25] [General] #8197 (☕ ☕) [replying to #8196]: The other version worked for me too, it just had problems when Wi-Fi was on.
 ----------------------------------------
-[2026-09-05 09:27] [General] #8198 (☕Ömer ☕): I've tried every ROM and kernel imaginable 😅
+[2026-09-05 09:27] [General] #8198 (☕ ☕): I've tried every ROM and kernel imaginable 😅
 ----------------------------------------
 [2026-09-05 09:27] [General] #8199 (AwayFromOxygenOS) [replying to #8198]: Same
 ----------------------------------------
@@ -1753,23 +1753,23 @@ And with this, just restart, that's the steps that I do all time
 ----------------------------------------
 [2026-09-05 09:29] [General] #8207 (Sweet _Destroyer) [replying to #8206]: How's it
 ----------------------------------------
-[2026-09-05 09:29] [General] #8208 (☕Ömer ☕) [replying to #8205]: I tried it, it's rooted, but the banking app is having problems and facial recognition doesn't work; it has many shortcomings.
+[2026-09-05 09:29] [General] #8208 (☕ ☕) [replying to #8205]: I tried it, it's rooted, but the banking app is having problems and facial recognition doesn't work; it has many shortcomings.
 ----------------------------------------
 [2026-09-05 09:30] [General] #8209 (Sweet _Destroyer): And if we do hos4 vs rui 7.1 then who win
 ----------------------------------------
 [2026-09-05 09:30] [General] #8210 (Sweet _Destroyer) [replying to #8208]: Yep for banking apps they providing krios tool box
 ----------------------------------------
-[2026-09-05 09:30] [General] #8211 (☕Ömer ☕): Hos4
+[2026-09-05 09:30] [General] #8211 (☕ ☕): Hos4
 ----------------------------------------
-[2026-09-05 09:31] [General] #8212 (☕Ömer ☕): Very nice and fluent HOS 4 AND USEFUL 😁
+[2026-09-05 09:31] [General] #8212 (☕ ☕): Very nice and fluent HOS 4 AND USEFUL 😁
 ----------------------------------------
-[2026-09-05 09:31] [General] #8214 (☕Ömer ☕): Something terrible in the game
+[2026-09-05 09:31] [General] #8214 (☕ ☕): Something terrible in the game
 ----------------------------------------
 [2026-09-05 09:31] [General] #8215 (Sweet _Destroyer): Someone said me hos4 is not fluid like rui
 ----------------------------------------
 [2026-09-05 09:32] [General] #8216 (Sweet _Destroyer): What if I use Indian sim card sms and calling will work?
 ----------------------------------------
-[2026-09-05 09:32] [General] #8217 (☕Ömer ☕) [replying to #8215]: I might have been wrong.
+[2026-09-05 09:32] [General] #8217 (☕ ☕) [replying to #8215]: I might have been wrong.
 ----------------------------------------
 [2026-09-05 09:32] [General] #8218 (ham55eed99) [replying to #8168]: Can you test ir blaster please?
 ----------------------------------------
@@ -1777,7 +1777,7 @@ And with this, just restart, that's the steps that I do all time
 ----------------------------------------
 [2026-09-05 09:33] [General] #8220 (AwayFromOxygenOS) [replying to #8207]: When open closing apps and recent there is jitters
 ----------------------------------------
-[2026-09-05 09:33] [General] #8221 (☕Ömer ☕) [replying to #8216]: I don't know, but you still need to back up the modem file; that's what I do.
+[2026-09-05 09:33] [General] #8221 (☕ ☕) [replying to #8216]: I don't know, but you still need to back up the modem file; that's what I do.
 ----------------------------------------
 [2026-09-05 09:33] [General] #8222 (AwayFromOxygenOS): Smooth but not like ultra smooth
 ----------------------------------------
@@ -1801,7 +1801,7 @@ And with this, just restart, that's the steps that I do all time
 ----------------------------------------
 [2026-09-05 09:35] [General] #8232 (AwayFromOxygenOS) [replying to #8228]: Before this rom i was always hated miui/hyperos
 ----------------------------------------
-[2026-09-05 09:35] [General] #8233 (☕Ömer ☕): I'm giving up on downloading it 😅😅
+[2026-09-05 09:35] [General] #8233 (☕ ☕): I'm giving up on downloading it 😅😅
 ----------------------------------------
 [2026-09-05 09:35] [General] #8234 (AwayFromOxygenOS): But this one is good
 ----------------------------------------
@@ -1829,7 +1829,7 @@ And with this, just restart, that's the steps that I do all time
 ----------------------------------------
 [2026-09-05 09:36] [General] #8248 (AwayFromOxygenOS) [replying to #8244]: Ye smooth hai
 ----------------------------------------
-[2026-09-05 09:36] [General] #8249 (☕Ömer ☕): Does anyone know when ColorOS 17 will be released?
+[2026-09-05 09:36] [General] #8249 (☕ ☕): Does anyone know when ColorOS 17 will be released?
 ----------------------------------------
 [2026-09-05 09:37] [General] #8250 (Sweet _Destroyer) [replying to #8248]: Wese screen recording tho
 ----------------------------------------
@@ -1839,7 +1839,7 @@ And with this, just restart, that's the steps that I do all time
 ----------------------------------------
 [2026-09-05 09:37] [General] #8253 (! DARK) [replying to #8248]: Screen record bhj kesa hai
 ----------------------------------------
-[2026-09-05 09:37] [General] #8254 (☕Ömer ☕) [replying to #8251]: Beautiful
+[2026-09-05 09:37] [General] #8254 (☕ ☕) [replying to #8251]: Beautiful
 ----------------------------------------
 [2026-09-05 09:37] [General] #8255 (Sweet _Destroyer): Muje ek baat bata do jis ne hos4 instal ki hai
 ----------------------------------------
@@ -1867,7 +1867,7 @@ And with this, just restart, that's the steps that I do all time
 ----------------------------------------
 [2026-09-05 09:39] [General] #8268 (Sweet _Destroyer): And modded launcher?
 ----------------------------------------
-[2026-09-05 09:39] [General] #8270 (☕Ömer ☕): Okay, I have a question. Which processor is better, Snapdragon or GT?
+[2026-09-05 09:39] [General] #8270 (☕ ☕): Okay, I have a question. Which processor is better, Snapdragon or GT?
 ----------------------------------------
 [2026-09-05 09:39] [General] #8271 (Sweet _Destroyer) [replying to #8267]: Noted
 ----------------------------------------
@@ -1881,11 +1881,11 @@ And with this, just restart, that's the steps that I do all time
 ----------------------------------------
 [2026-09-05 09:40] [General] #8276 (AwayFromOxygenOS): Let me see
 ----------------------------------------
-[2026-09-05 09:40] [General] #8277 (☕Ömer ☕): Why are Flyme OS ROMs not stable?
+[2026-09-05 09:40] [General] #8277 (☕ ☕): Why are Flyme OS ROMs not stable?
 ----------------------------------------
 [2026-09-05 09:41] [General] #8278 (Sweet _Destroyer): Media tech processor also good
 ----------------------------------------
-[2026-09-05 09:41] [General] #8279 (☕Ömer ☕): I tried to build one last time, it was a lot of work, and it was unsuccessful.
+[2026-09-05 09:41] [General] #8279 (☕ ☕): I tried to build one last time, it was a lot of work, and it was unsuccessful.
 ----------------------------------------
 [2026-09-05 09:41] [General] #8280 (Sweet _Destroyer): But no software development for them
 ----------------------------------------
@@ -1899,7 +1899,7 @@ And with this, just restart, that's the steps that I do all time
 ----------------------------------------
 [2026-09-05 09:43] [General] #8286 (AwayFromOxygenOS) [replying to #8283]: There is no theme manager
 ----------------------------------------
-[2026-09-05 09:43] [General] #8287 (☕Ömer ☕): Have a good chat! I'll try out a few ROMs, then we'll see each other again.
+[2026-09-05 09:43] [General] #8287 (☕ ☕): Have a good chat! I'll try out a few ROMs, then we'll see each other again.
 ----------------------------------------
 [2026-09-05 09:43] [General] #8288 (Sweet _Destroyer) [replying to #8286]: Download from group
 ----------------------------------------
@@ -2323,7 +2323,7 @@ Only maintainer can add this
 ----------------------------------------
 [2026-09-05 14:09] [General] #8562 (AwayFromOxygenOS): Ok I'll msg
 ----------------------------------------
-[2026-09-05 14:13] [General] #8563 (☕Ömer ☕): Are we installing this from recovery?
+[2026-09-05 14:13] [General] #8563 (☕ ☕): Are we installing this from recovery?
 ----------------------------------------
 [2026-09-05 14:17] [General] #8567 (𝙅𝙤𝙝𝙣) [replying to #8560]: We're with you buddy ✌🏻🙃
 ----------------------------------------
@@ -2333,7 +2333,7 @@ Only maintainer can add this
 ----------------------------------------
 [2026-09-05 14:19] [General] #8571 (𝙅𝙤𝙝𝙣) [replying to #8570]: To whome? Which maintainer you're talking?
 ----------------------------------------
-[2026-09-05 14:19] [General] #8572 (☕Ömer ☕): HOS4 is quite fluid.
+[2026-09-05 14:19] [General] #8572 (☕ ☕): HOS4 is quite fluid.
 ----------------------------------------
 [2026-09-05 14:19] [General] #8573 (𝙅𝙤𝙝𝙣): Maxmaxim ?
 ----------------------------------------
@@ -2345,11 +2345,11 @@ Only maintainer can add this
 ----------------------------------------
 [2026-09-05 14:26] [General] #8577 (AwayFromOxygenOS) [replying to #8575]: Nahi
 ----------------------------------------
-[2026-09-05 14:26] [General] #8578 (☕Ömer ☕) [replying to #8574]: Like what
+[2026-09-05 14:26] [General] #8578 (☕ ☕) [replying to #8574]: Like what
 ----------------------------------------
 [2026-09-05 14:26] [General] #8579 (AwayFromOxygenOS) [replying to #8578]: Vo lte calls not working
 ----------------------------------------
-[2026-09-05 14:26] [General] #8580 (☕Ömer ☕): In my opinion, HOS4 VERSION 2 is better than the other one.
+[2026-09-05 14:26] [General] #8580 (☕ ☕): In my opinion, HOS4 VERSION 2 is better than the other one.
 ----------------------------------------
 [2026-09-05 14:27] [General] #8581 (Funny Bunny) [replying to #8577]: Maine bhi dala, volte is broken not even icons appearing.
 ----------------------------------------
@@ -2359,7 +2359,7 @@ Only maintainer can add this
 ----------------------------------------
 [2026-09-05 14:28] [General] #8584 (Funny Bunny) [replying to #8582]: Yes because it is some issue which can't be fixed via module.
 ----------------------------------------
-[2026-09-05 14:28] [General] #8585 (☕Ömer ☕): It's normal since it's a beta version, but it turned out well anyway.
+[2026-09-05 14:28] [General] #8585 (☕ ☕): It's normal since it's a beta version, but it turned out well anyway.
 ----------------------------------------
 [2026-09-05 14:28] [General] #8586 (! DARK) [replying to #8584]: O thin this kernel issue and also camera zoom issue
 ----------------------------------------
@@ -2367,11 +2367,11 @@ Only maintainer can add this
 ----------------------------------------
 [2026-09-05 14:29] [General] #8589 (AwayFromOxygenOS): Only Maxx will fix it
 ----------------------------------------
-[2026-09-05 14:30] [General] #8590 (☕Ömer ☕): How is it for gaming? Has anyone tried it?
+[2026-09-05 14:30] [General] #8590 (☕ ☕): How is it for gaming? Has anyone tried it?
 ----------------------------------------
 [2026-09-05 14:30] [General] #8591 (AwayFromOxygenOS): We cant to anything
 ----------------------------------------
-[2026-09-05 14:31] [General] #8592 (☕Ömer ☕) [replying to #8587]: It could be
+[2026-09-05 14:31] [General] #8592 (☕ ☕) [replying to #8587]: It could be
 ----------------------------------------
 [2026-09-05 14:31] [General] #8593 (maxDumpsSupport): which zip addons we should install after installing this rom? i mean the neccesery ones?
 ----------------------------------------
@@ -2444,7 +2444,7 @@ Only maintainer can add this
 ----------------------------------------
 [2026-09-05 14:58] [General] #8639 (👨‍🏫): with ofox sweet 12.1
 ----------------------------------------
-[2026-09-05 15:23] [General] #8640 (☕Ömer ☕): Wow omgyt
+[2026-09-05 15:23] [General] #8640 (☕ ☕): Wow omgyt
 ----------------------------------------
 [2026-09-05 15:25] [General] #8641 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞) [replying to #8640]: Good music
 ----------------------------------------
@@ -2458,17 +2458,17 @@ Only maintainer can add this
 ----------------------------------------
 [2026-09-05 15:32] [General] #8653 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞) [replying to #8651]: Share bro
 ----------------------------------------
-[2026-09-05 15:32] [General] #8655 (☕Ömer ☕): YouTube Premium, my friend.😄
+[2026-09-05 15:32] [General] #8655 (☕ ☕): YouTube Premium, my friend.😄
 ----------------------------------------
 [2026-09-05 15:33] [General] #8656 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞) [replying to #8655]: I have too
 ----------------------------------------
 [2026-09-05 15:46] [General] #8659 (👨‍🏫) [replying to #8640]: Did you not bootloop after flashing ROM?
 ----------------------------------------
-[2026-09-05 15:47] [General] #8660 (☕Ömer ☕) [replying to #8659]: No, it's quite successful.
+[2026-09-05 15:47] [General] #8660 (☕ ☕) [replying to #8659]: No, it's quite successful.
 ----------------------------------------
-[2026-09-05 15:49] [General] #8662 (☕Ömer ☕) [replying to #8659]: After flashing the ROM, format data and reboot.
+[2026-09-05 15:49] [General] #8662 (☕ ☕) [replying to #8659]: After flashing the ROM, format data and reboot.
 ----------------------------------------
-[2026-09-05 15:50] [General] #8663 (☕Ömer ☕): Mi turbo charge 🤩
+[2026-09-05 15:50] [General] #8663 (☕ ☕): Mi turbo charge 🤩
 ----------------------------------------
 [2026-09-05 15:51] [General] #8665 (seif): i like the rom very much but messages issue will force me to switch.cant send or receive  messages .any fix ?
 ----------------------------------------
@@ -2476,7 +2476,7 @@ Only maintainer can add this
 ----------------------------------------
 [2026-09-05 15:51] [General] #8667 (Funny Bunny): Then it will download the zip
 ----------------------------------------
-[2026-09-05 15:51] [General] #8668 (☕Ömer ☕) [replying to #8564]: Recoovery bro
+[2026-09-05 15:51] [General] #8668 (☕ ☕) [replying to #8564]: Recoovery bro
 ----------------------------------------
 [2026-09-05 15:52] [General] #8670 (Funny Bunny) [replying to #8665]: Someone said changing kernel can fix this
 ----------------------------------------
@@ -2486,9 +2486,9 @@ Only maintainer can add this
 ----------------------------------------
 [2026-09-05 15:52] [General] #8674 (Funny Bunny): Or spitefull
 ----------------------------------------
-[2026-09-05 15:53] [General] #8675 (☕Ömer ☕): The core looks solid.
+[2026-09-05 15:53] [General] #8675 (☕ ☕): The core looks solid.
 ----------------------------------------
-[2026-09-05 15:56] [General] #8677 (☕Ömer ☕): It works for me.
+[2026-09-05 15:56] [General] #8677 (☕ ☕): It works for me.
 ----------------------------------------
 [2026-09-05 16:03] [General] #8678 (! DARK) [replying to #8672]: This kernel support a17?
 ----------------------------------------
@@ -2496,7 +2496,7 @@ Only maintainer can add this
 ----------------------------------------
 [2026-09-05 16:11] [General] #8680 (Funny Bunny) [replying to #8678]: Check the post of kernel.
 ----------------------------------------
-[2026-09-05 16:12] [General] #8681 (☕Ömer ☕): Turkey
+[2026-09-05 16:12] [General] #8681 (☕ ☕): Turkey
 ----------------------------------------
 [2026-09-05 16:14] [General] #8682 (Funny Bunny) [replying to #8681]: Yes only indian users are having issues.
 ----------------------------------------
@@ -2508,7 +2508,7 @@ Only maintainer can add this
 ----------------------------------------
 [2026-09-05 16:19] [General] #8687 (Bryan): the best ✨
 ----------------------------------------
-[2026-09-05 16:19] [General] #8689 (☕Ömer ☕) [replying to #8683]: Features offered by the developer's attack fix file
+[2026-09-05 16:19] [General] #8689 (☕ ☕) [replying to #8683]: Features offered by the developer's attack fix file
 ----------------------------------------
 [2026-09-05 16:20] [General] #8690 (maxDumpsSupport) [replying to #8687]: You passed play integrity?
 ----------------------------------------
@@ -2518,17 +2518,17 @@ Only maintainer can add this
 ----------------------------------------
 [2026-09-05 16:21] [General] #8695 (maxDumpsSupport): Banking apps working?
 ----------------------------------------
-[2026-09-05 16:22] [General] #8696 (☕Ömer ☕): Fingerprint problem solved. Reflash via Recovery (OFOX)
+[2026-09-05 16:22] [General] #8696 (☕ ☕): Fingerprint problem solved. Reflash via Recovery (OFOX)
 ----------------------------------------
-[2026-09-05 16:22] [General] #8697 (☕Ömer ☕): Vibrator fix. Flash via Recovery (OFOX)
+[2026-09-05 16:22] [General] #8697 (☕ ☕): Vibrator fix. Flash via Recovery (OFOX)
 ----------------------------------------
-[2026-09-05 16:22] [General] #8699 (☕Ömer ☕): Improvements in RAM management and resources. Before installing, make a backup of the most important things you have in the internal storage. Flash vía recovery
+[2026-09-05 16:22] [General] #8699 (☕ ☕): Improvements in RAM management and resources. Before installing, make a backup of the most important things you have in the internal storage. Flash vía recovery
 ----------------------------------------
 [2026-09-05 16:23] [General] #8701 (Funny Bunny) [replying to #8700]: Bro these modules don't fix that 😐
 ----------------------------------------
-[2026-09-05 16:24] [General] #8702 (☕Ömer ☕): It worked for me, but...
+[2026-09-05 16:24] [General] #8702 (☕ ☕): It worked for me, but...
 ----------------------------------------
-[2026-09-05 16:26] [General] #8704 (☕Ömer ☕): If you want, make the region Türkiye.
+[2026-09-05 16:26] [General] #8704 (☕ ☕): If you want, make the region Türkiye.
 ----------------------------------------
 [2026-09-05 16:32] [General] #8705 (Abhi) [replying to #8670]: changing kernel not gonna fix it, calling on jio totally depends on volte, but vi and airtel doesn't rely on volte, because they still have 2g/3g/4g service calling.that's why calling is not working on only jio
 ----------------------------------------
@@ -2538,17 +2538,17 @@ Only maintainer can add this
 ----------------------------------------
 [2026-09-05 16:38] [General] #8709 (👨‍🏫) [replying to #8668]: I flashed it in recovery, but it didn't flash
 ----------------------------------------
-[2026-09-05 16:40] [General] #8710 (☕Ömer ☕) [replying to #8709]: Which version did you download?
+[2026-09-05 16:40] [General] #8710 (☕ ☕) [replying to #8709]: Which version did you download?
 ----------------------------------------
-[2026-09-05 16:40] [General] #8711 (☕Ömer ☕): HOS 4
+[2026-09-05 16:40] [General] #8711 (☕ ☕): HOS 4
 ----------------------------------------
-[2026-09-05 16:40] [General] #8712 (☕Ömer ☕): 2 download
+[2026-09-05 16:40] [General] #8712 (☕ ☕): 2 download
 ----------------------------------------
 [2026-09-05 16:40] [General] #8715 (👨‍🏫) [replying to #8712]: It will bootloop
 ----------------------------------------
-[2026-09-05 16:42] [General] #8716 (☕Ömer ☕): Which recovery is being used?
+[2026-09-05 16:42] [General] #8716 (☕ ☕): Which recovery is being used?
 ----------------------------------------
-[2026-09-05 16:43] [General] #8718 (☕Ömer ☕) [replying to #8715]: Try this: install the ROM, reboot into recovery, perform a format (select "Yes"), and then restart the phone.
+[2026-09-05 16:43] [General] #8718 (☕ ☕) [replying to #8715]: Try this: install the ROM, reboot into recovery, perform a format (select "Yes"), and then restart the phone.
 ----------------------------------------
 [2026-09-05 16:44] [General] #8719 (👨‍🏫) [replying to #8717]: does this work
 ----------------------------------------
@@ -2668,9 +2668,9 @@ and set preferred network type to gsm only of both sims your call and sms will b
 ----------------------------------------
 [2026-09-06 10:56] [General] #8797 (Destaster) [replying to #8794]: Default kernel ?
 ----------------------------------------
-[2026-09-06 11:11] [General] #8799 (☕Ömer ☕): HOS 4 HEATS THE DEVICE VERY MUCH
+[2026-09-06 11:11] [General] #8799 (☕ ☕): HOS 4 HEATS THE DEVICE VERY MUCH
 ----------------------------------------
-[2026-09-06 11:12] [General] #8800 (☕Ömer ☕): Phone turns off and on due to heat
+[2026-09-06 11:12] [General] #8800 (☕ ☕): Phone turns off and on due to heat
 ----------------------------------------
 [2026-09-06 12:30] [General] #8805 (Destaster) [replying to #8800]: Is that after few days of use?
 ROM needs time to get stable, when first time install
@@ -2961,7 +2961,7 @@ Join : [Channel](https://t.me/inventoryofmahdii) & [Group](https://t.me/inventor
 ----------------------------------------
 [2026-09-07 06:45] [General] #8986 (AwayFromOxygenOS) [replying to #8982]: Jing matrixx lsposed is trash now
 ----------------------------------------
-[2026-09-07 07:33] [General] #8988 (☕Ömer ☕): This is beautiful and fluent, but I can't change the report card, why?
+[2026-09-07 07:33] [General] #8988 (☕ ☕): This is beautiful and fluent, but I can't change the report card, why?
 ----------------------------------------
 [2026-09-07 08:09] [General] #8989 (𝙅𝙤𝙝𝙣): Please Share your profile.txt [Kudo.](tg://user?id=5793222574) Sirrr
 ----------------------------------------
@@ -2969,13 +2969,13 @@ Join : [Channel](https://t.me/inventoryofmahdii) & [Group](https://t.me/inventor
 ----------------------------------------
 [2026-09-07 08:20] [General] #8991 (Sweet _Destroyer): Can u k how to fix cts
 ----------------------------------------
-[2026-09-07 09:29] [General] #8993 (☕Ömer ☕): Guys, is this uploaded via recovery?
+[2026-09-07 09:29] [General] #8993 (☕ ☕): Guys, is this uploaded via recovery?
 ----------------------------------------
-[2026-09-07 09:29] [General] #8994 (☕Ömer ☕): Is it flashing from the recovery?
+[2026-09-07 09:29] [General] #8994 (☕ ☕): Is it flashing from the recovery?
 ----------------------------------------
-[2026-09-07 09:41] [General] #8998 (☕Ömer ☕) [replying to #8997]: How do I install it?
+[2026-09-07 09:41] [General] #8998 (☕ ☕) [replying to #8997]: How do I install it?
 ----------------------------------------
-[2026-09-07 09:44] [General] #8999 (☕Ömer ☕) [replying to #8997]: Do you have any recommendations for a camera that takes good pictures?
+[2026-09-07 09:44] [General] #8999 (☕ ☕) [replying to #8997]: Do you have any recommendations for a camera that takes good pictures?
 ----------------------------------------
 [2026-09-07 09:44] [General] #9000 (maxDumpsSupport) [replying to #8998]: via ksu or magisk root
 ----------------------------------------
@@ -3114,7 +3114,7 @@ I don't have a laptop or PC```🙏
 ----------------------------------------
 [2026-09-07 16:40] [General] #9079 (Buxter) [replying to #9077]: are you indo?
 ----------------------------------------
-[2026-09-07 16:41] [General] #9080 (☕Ömer ☕) [replying to #9003]: Global?
+[2026-09-07 16:41] [General] #9080 (☕ ☕) [replying to #9003]: Global?
 ----------------------------------------
 [2026-09-07 16:54] [General] #9082 (𝙅𝙤𝙝𝙣) [replying to #9005]: So i think default is good for me , no need extra butter smooth Rom 🙃
 ----------------------------------------
@@ -3359,7 +3359,7 @@ still v1 is better as daily use
 ----------------------------------------
 [2026-09-08 16:35] [General] #9249 (ham55eed99) [replying to #8700]: Can I flash this on hos 3 or 2?
 ----------------------------------------
-[2026-09-08 16:44] [General] #9250 (☕Ömer ☕) [replying to #9249]: I don't know, this is HOS 4.
+[2026-09-08 16:44] [General] #9250 (☕ ☕) [replying to #9249]: I don't know, this is HOS 4.
 ----------------------------------------
 [2026-09-08 17:14] [General] #9253 (AwayFromOxygenOS) [replying to #9249]: There is available for hos 3 check
 ----------------------------------------
@@ -8870,9 +8870,9 @@ Just so i'm sure of everything
 ----------------------------------------
 [2026-09-26 21:53] [General] #12762 (Emil): Guys, is there any way to use banking apps on this ROM? Even after performing an integrity check, locking the bootloader, and hiding root access, some banking apps still don't work 😭😭
 ----------------------------------------
-[2026-09-26 21:56] [General] #12763 (☕Ömer ☕): This made me sad, I was waiting for coloros 17 🥲🥲
+[2026-09-26 21:56] [General] #12763 (☕ ☕): This made me sad, I was waiting for coloros 17 🥲🥲
 ----------------------------------------
-[2026-09-26 21:56] [General] #12764 (☕Ömer ☕): Unfortunately (perhaps) this will be my last HOS update. My Sweet is slowly dying and version 4.0.0.30 won't be released because my storage has been wiped. However, you can try and enjoy the latest patched version.
+[2026-09-26 21:56] [General] #12764 (☕ ☕): Unfortunately (perhaps) this will be my last HOS update. My Sweet is slowly dying and version 4.0.0.30 won't be released because my storage has been wiped. However, you can try and enjoy the latest patched version.
 
 [Versión FINAL 4.0.0.9](https://drive.google.com/file/d/1FrAWgETuIoWrIvCQ7dCliyk1wAKizqks/view?usp=drivesdk)
 
@@ -8890,15 +8890,15 @@ Recommended latest OFOX Recovery as usual
 ----------------------------------------
 [2026-09-26 22:03] [General] #12767 (sd): anyone please tell how i fix heating ishue
 ----------------------------------------
-[2026-09-26 22:08] [General] #12768 (☕Ömer ☕) [replying to #12765]: That happened to me too
+[2026-09-26 22:08] [General] #12768 (☕ ☕) [replying to #12765]: That happened to me too
 ----------------------------------------
-[2026-09-26 22:08] [General] #12769 (☕Ömer ☕): Best to wait for global ROM
+[2026-09-26 22:08] [General] #12769 (☕ ☕): Best to wait for global ROM
 ----------------------------------------
 [2026-09-26 22:09] [General] #12770 (sd) [replying to #12768]: which custom recovery you use for flashing?
 ----------------------------------------
 [2026-09-26 22:10] [Topic #5466] #12771 (Dul@m@n) [replying to #12519]: How do you hide unlocked bootloader status?
 ----------------------------------------
-[2026-09-26 22:10] [General] #12772 (☕Ömer ☕): Orange recovery
+[2026-09-26 22:10] [General] #12772 (☕ ☕): Orange recovery
 ----------------------------------------
 [2026-09-26 22:11] [General] #12773 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #12765]: Use latest reforge kernel
 ----------------------------------------
@@ -10509,7 +10509,7 @@ Ksu > superuser > yt (change app profile to custom and disable unmount modules)
 ----------------------------------------
 [2026-10-03 10:42] [Topic #5466] #13810 (G-Unit): By me is it the debug config File
 ----------------------------------------
-[2026-10-03 11:38] [Topic #3] #13811 (☕Ömer ☕): ColorOS 17 is coming.😁😁
+[2026-10-03 11:38] [Topic #3] #13811 (☕ ☕): ColorOS 17 is coming.😁😁
 ----------------------------------------
 [2026-10-03 11:43] [Topic #3] #13812 (! DARK) [replying to #13811]: When sir? And devloper name?
 ----------------------------------------
@@ -10748,9 +10748,9 @@ And delete the default.mtz (this will delete the default theme)
 ----------------------------------------
 [2026-10-07 10:18] [General] #14007 (Ŧàķàŧò): Now no updates for hos4?
 ----------------------------------------
-[2026-10-07 11:18] [General] #14008 (ᴹᴿ᭄S𝔥𝔞𝔪𝔦𝔪) [replying to #14005]: U use this rom
+[2026-10-07 11:18] [General] #14008 (чат) [replying to #14005]: U use this rom
 ----------------------------------------
-[2026-10-07 11:21] [General] #14009 (ᴹᴿ᭄S𝔥𝔞𝔪𝔦𝔪): Notification delay fix this rom
+[2026-10-07 11:21] [General] #14009 (чат): Notification delay fix this rom
 ----------------------------------------
 [2026-10-07 12:54] [General] #14012 (Riyon): I am already using v1.3 how to flash this directly flash or first remove old v1.3 then flash 1.4
 ----------------------------------------
@@ -10770,7 +10770,7 @@ And delete the default.mtz (this will delete the default theme)
 ----------------------------------------
 [2026-10-07 15:37] [General] #14021 (! DARK): Can anyone send m v1 kernel?
 ----------------------------------------
-[2026-10-07 15:47] [General] #14023 (ᴹᴿ᭄S𝔥𝔞𝔪𝔦𝔪) [replying to #14021]: Notification delay fix this cn rom sir
+[2026-10-07 15:47] [General] #14023 (чат) [replying to #14021]: Notification delay fix this cn rom sir
 ----------------------------------------
 [2026-10-07 16:11] [General] #14026 (Riyon) [replying to #14019]: Any one
 ----------------------------------------
@@ -10839,9 +10839,9 @@ Fix and integrity check tutorial for HOS ROM version 4.0.0.9
 ----------------------------------------
 [2026-10-10 05:42] [General] #14117 (Riyon): I tried so much after passing play integrity banking apps still not working
 ----------------------------------------
-[2026-10-10 06:56] [General] #14120 (☕Ömer ☕): When is this nice 4 global version coming out for Redmi Note 10 Pro?
+[2026-10-10 06:56] [General] #14120 (☕ ☕): When is this nice 4 global version coming out for Redmi Note 10 Pro?
 ----------------------------------------
-[2026-10-10 06:57] [General] #14121 (☕Ömer ☕): Hos 4
+[2026-10-10 06:57] [General] #14121 (☕ ☕): Hos 4
 ----------------------------------------
 [2026-10-10 07:26] [General] #14122 (maxDumpsSupport): 帮我唰礼物 一天2k @mwdg5
 ----------------------------------------
@@ -10861,31 +10861,31 @@ Fix and integrity check tutorial for HOS ROM version 4.0.0.9
 ----------------------------------------
 [2026-10-10 15:26] [General] #14138 (Sweet _Destroyer): Global
 ----------------------------------------
-[2026-10-10 17:57] [General] #14139 (☕Ömer ☕) [replying to #14125]: Meanwhile, the lock mechanism is not being password protected.
+[2026-10-10 17:57] [General] #14139 (☕ ☕) [replying to #14125]: Meanwhile, the lock mechanism is not being password protected.
 ----------------------------------------
 [2026-10-10 20:09] [General] #14140 (Emil) [replying to #14117]: After many attempts, I managed to pass the integrity check, but the two banking apps I use still wouldn’t open; I also spoofed the bootloader status, but the apps still wouldn’t open. In the end, I reinstalled the ROM and used a spoofed kernelSU manager, and managed to get one of the two banking apps to work. I think the problem isn’t with the integrity check or the bootloader, but with the ROM itself or its base. On other ROMs, using the appropriate kernel and manager without needing to pass the integrity check, my banking apps work normally.
 ----------------------------------------
-[2026-10-10 20:10] [General] #14141 (☕Ömer ☕): When will the Hos 4 global results be announced?
+[2026-10-10 20:10] [General] #14141 (☕ ☕): When will the Hos 4 global results be announced?
 ----------------------------------------
 [2026-10-10 20:11] [General] #14142 (Emil) [replying to #14141]: Espero que se pueda lanzar. Yo tambien lo estoy esperando.
 ----------------------------------------
-[2026-10-10 20:12] [General] #14143 (☕Ömer ☕): I downloaded Hos 4 and I don't understand the menus very well because it doesn't have Turkish language support.
+[2026-10-10 20:12] [General] #14143 (☕ ☕): I downloaded Hos 4 and I don't understand the menus very well because it doesn't have Turkish language support.
 ----------------------------------------
 [2026-10-10 20:15] [General] #14144 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #14143]: Use a multi language module
 ----------------------------------------
 [2026-10-10 20:15] [General] #14145 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): HOS 3 module works too
 ----------------------------------------
-[2026-10-10 20:15] [General] #14146 (☕Ömer ☕): How am I going to do it?
+[2026-10-10 20:15] [General] #14146 (☕ ☕): How am I going to do it?
 ----------------------------------------
-[2026-10-10 20:19] [General] #14147 (☕Ömer ☕) [replying to #14145]: Where can I download the module file, my friend?
+[2026-10-10 20:19] [General] #14147 (☕ ☕) [replying to #14145]: Where can I download the module file, my friend?
 ----------------------------------------
 [2026-10-10 20:22] [General] #14148 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #14147]: [Try this](https://t.me/maxDumpsSupport/1/12343)
 ----------------------------------------
-[2026-10-10 20:23] [General] #14149 (☕Ömer ☕) [replying to #14148]: Thanks
+[2026-10-10 20:23] [General] #14149 (☕ ☕) [replying to #14148]: Thanks
 ----------------------------------------
 [2026-10-10 20:23] [General] #14150 (Combot) [replying to #14149]: **☕Ömer ☕** (0)  has increased reputation of  **𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛** (1)
 ----------------------------------------
-[2026-10-10 20:23] [General] #14151 (☕Ömer ☕): I'll install this using Magisk.
+[2026-10-10 20:23] [General] #14151 (☕ ☕): I'll install this using Magisk.
 ----------------------------------------
 [2026-10-10 20:23] [General] #14152 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #14151]: Cool
 ----------------------------------------
@@ -11295,7 +11295,7 @@ PORT ALREADY INCLUDES FIRMWARE
 ----------------------------------------
 [2026-10-16 11:42] [Topic #5466] #14405 (kkk): anyone have hyper cool module can't find it
 ----------------------------------------
-[2026-10-16 19:28] [General] #14409 (☕Ömer ☕): How do I install Turkish language support for this, my friend?
+[2026-10-16 19:28] [General] #14409 (☕ ☕): How do I install Turkish language support for this, my friend?
 ----------------------------------------
 [2026-10-16 19:33] [General] #14410 (kudo.) [replying to #14409]: Ask in the ROM Port group, not here
 ----------------------------------------
@@ -11403,7 +11403,7 @@ By @Just_Syria
 ----------------------------------------
 [2026-10-17 19:16] [General] #14462 (Ŧàķàŧò) [replying to #14409]: Where you find this rom?
 ----------------------------------------
-[2026-10-17 19:18] [General] #14463 (☕Ömer ☕): **#Orig**inOS** ****#Crossport**** ****#Sweet****
+[2026-10-17 19:18] [General] #14463 (☕ ☕): **#Orig**inOS** ****#Crossport**** ****#Sweet****
 
 Origin OS 5 - A14 - ported from Mi9T pro
 For - Redmi Note 10 Pro (SWEET/IN)
@@ -11425,13 +11425,13 @@ Port By:  @apexxvv
 ----------------------------------------
 [2026-10-17 19:20] [General] #14465 (Ŧàķàŧò) [replying to #14464]: What bug you found?
 ----------------------------------------
-[2026-10-17 21:51] [General] #14466 (☕Ömer ☕) [replying to #14465]: Nice ROM, but it lacks a Turkish language pack. I wonder if a version with Turkish language support will be released?
+[2026-10-17 21:51] [General] #14466 (☕ ☕) [replying to #14465]: Nice ROM, but it lacks a Turkish language pack. I wonder if a version with Turkish language support will be released?
 ----------------------------------------
 [2026-10-18 13:39] [General] #14474 (Sann) [replying to #9578]: Sweet works?
 ----------------------------------------
 [2026-10-18 13:53] [General] #14475 (AwayFromOxygenOS) [replying to #14474]: It is for sweet
 ----------------------------------------
-[2026-10-18 21:22] [General] #14480 (☕Ömer ☕) [replying to #14475]: My touchscreen isn't working. Why? I installed a ROM, but the touchscreen still doesn't work.
+[2026-10-18 21:22] [General] #14480 (☕ ☕) [replying to #14475]: My touchscreen isn't working. Why? I installed a ROM, but the touchscreen still doesn't work.
 ----------------------------------------
 [2026-10-19 02:29] [General] #14482 (AwayFromOxygenOS) [replying to #14480]: This is not happened with me, 🙄
 ----------------------------------------
@@ -11665,9 +11665,9 @@ kernel: susfs (LKM): open_redirect: preserve full-width fdinfo ids
 ----------------------------------------
 [2026-10-20 14:00] [Topic #5466] #14637 (N I T I N) [replying to #14628]: Reboot to system
 ----------------------------------------
-[2026-10-20 15:02] [General] #14639 (☕Ömer ☕) [replying to #14636]: Note 10 pro ?
+[2026-10-20 15:02] [General] #14639 (☕ ☕) [replying to #14636]: Note 10 pro ?
 ----------------------------------------
-[2026-10-20 15:14] [Topic #3] #14640 (☕Ömer ☕) [replying to #9653]: Is it compatible with Oxygen 15?
+[2026-10-20 15:14] [Topic #3] #14640 (☕ ☕) [replying to #9653]: Is it compatible with Oxygen 15?
 ----------------------------------------
 [2026-10-20 15:19] [General] #14641 (Nino): Guys
 ----------------------------------------
@@ -11679,11 +11679,11 @@ kernel: susfs (LKM): open_redirect: preserve full-width fdinfo ids
 ----------------------------------------
 [2026-10-20 15:20] [General] #14646 (Nino) [replying to #14642]: @ig_darkstar do u know?
 ----------------------------------------
-[2026-10-20 15:21] [Topic #3] #14650 (☕Ömer ☕): Hey everyone, I installed the latest version of Orange Fox recovery and the touchscreen isn't working. Does anyone know what the problem is?
+[2026-10-20 15:21] [Topic #3] #14650 (☕ ☕): Hey everyone, I installed the latest version of Orange Fox recovery and the touchscreen isn't working. Does anyone know what the problem is?
 ----------------------------------------
-[2026-10-20 15:21] [Topic #3] #14651 (☕Ömer ☕) [replying to #14649]: Thanks, my friend.
+[2026-10-20 15:21] [Topic #3] #14651 (☕ ☕) [replying to #14649]: Thanks, my friend.
 ----------------------------------------
-[2026-10-20 15:23] [General] #14653 (☕Ömer ☕): When will Global HOS4 be released?
+[2026-10-20 15:23] [General] #14653 (☕ ☕): When will Global HOS4 be released?
 ----------------------------------------
 [2026-10-20 15:24] [Topic #5466] #14654 (THUNDER ⚡): Bootloop problem
 ----------------------------------------
@@ -11746,7 +11746,7 @@ Did you test this?
 ----------------------------------------
 [2026-10-21 09:58] [General] #14709 (Sweet _Destroyer): Kemie
 ----------------------------------------
-[2026-10-21 12:06] [Topic #3] #14712 (☕Ömer ☕) [replying to #14674]: I installed the latest version of Orange Fox recovery and the touchscreen isn't working for me. It worked in the old version. What could be the problem?
+[2026-10-21 12:06] [Topic #3] #14712 (☕ ☕) [replying to #14674]: I installed the latest version of Orange Fox recovery and the touchscreen isn't working for me. It worked in the old version. What could be the problem?
 ----------------------------------------
 [2026-10-21 14:21] [General] #14713 (Gramouur): Heyy can anyone help me to open m-banking on host 4 hotfix?
 ----------------------------------------
@@ -11758,23 +11758,23 @@ Did you test this?
 ----------------------------------------
 [2026-10-21 15:32] [General] #14717 (Sashvik): any fix?
 ----------------------------------------
-[2026-10-22 06:14] [General] #14731 (ᴹᴿ᭄S𝔥𝔞𝔪𝔦𝔪) [replying to #13081]: What rom
+[2026-10-22 06:14] [General] #14731 (чат) [replying to #13081]: What rom
 ----------------------------------------
 [2026-10-22 07:35] [General] #14732 (Sweet _Destroyer) [replying to #14731]: Hos 4
 ----------------------------------------
-[2026-10-22 07:36] [General] #14733 (ᴹᴿ᭄S𝔥𝔞𝔪𝔦𝔪) [replying to #14732]: Version
+[2026-10-22 07:36] [General] #14733 (чат) [replying to #14732]: Version
 ----------------------------------------
 [2026-10-22 07:36] [General] #14734 (Sweet _Destroyer) [replying to #14733]: Hot fix v2
 ----------------------------------------
-[2026-10-22 07:37] [General] #14736 (ᴹᴿ᭄S𝔥𝔞𝔪𝔦𝔪) [replying to #14734]: 4.0.0.9
+[2026-10-22 07:37] [General] #14736 (чат) [replying to #14734]: 4.0.0.9
 ----------------------------------------
 [2026-10-22 07:38] [General] #14737 (Sweet _Destroyer) [replying to #14736]: Yahh
 ----------------------------------------
-[2026-10-22 07:39] [General] #14738 (ᴹᴿ᭄S𝔥𝔞𝔪𝔦𝔪) [replying to #14737]: Which apps you use for signal icom modify
+[2026-10-22 07:39] [General] #14738 (чат) [replying to #14737]: Which apps you use for signal icom modify
 ----------------------------------------
 [2026-10-22 08:31] [General] #14739 (Sweet _Destroyer) [replying to #14738]: I don't use any
 ----------------------------------------
-[2026-10-22 08:34] [General] #14740 (ᴹᴿ᭄S𝔥𝔞𝔪𝔦𝔪) [replying to #14739]: This one
+[2026-10-22 08:34] [General] #14740 (чат) [replying to #14739]: This one
 ----------------------------------------
 [2026-10-22 10:07] [General] #14748 (𝙅𝙤𝙝𝙣) [replying to #14734]: Demn bro, you're still using V2 🤐,
 ----------------------------------------
@@ -11786,7 +11786,7 @@ Did you test this?
 ----------------------------------------
 [2026-10-22 11:19] [General] #14761 (Sweet _Destroyer) [replying to #14740]: It's mod keimi
 ----------------------------------------
-[2026-10-22 11:20] [General] #14762 (ᴹᴿ᭄S𝔥𝔞𝔪𝔦𝔪) [replying to #14761]: Don't understand
+[2026-10-22 11:20] [General] #14762 (чат) [replying to #14761]: Don't understand
 ----------------------------------------
 [2026-10-22 11:23] [General] #14763 (Sweet _Destroyer): #KeiMi #HyperOS4 #OS4
 基于 Xiaomi 17 Pro 4.0.0.32 + LSPosed 2.2.0-7872 适配，功能不保证 OS3 可用
@@ -11823,7 +11823,7 @@ Did you test this?
 ----------------------------------------
 [2026-10-22 14:36] [General] #14769 (Sweet _Destroyer): And I don't know when global stable release
 ----------------------------------------
-[2026-10-22 15:49] [General] #14771 (☕Ömer ☕): Hey guys, I want to create a port ROM, what should I pay attention to?
+[2026-10-22 15:49] [General] #14771 (☕ ☕): Hey guys, I want to create a port ROM, what should I pay attention to?
 ----------------------------------------
 [2026-10-22 17:26] [General] #14773 (Gramouur): Heyy can anyone tell me how to open m-banking and overcome the security cleaner?
 ----------------------------------------
@@ -11973,11 +11973,11 @@ Not sending and receiving messages anyone know fix
 ----------------------------------------
 [2026-10-24 11:51] [General] #14895 (N I T I N) [replying to #14893]: It's okay.
 ----------------------------------------
-[2026-10-24 12:03] [General] #14896 (☕Ömer ☕) [replying to #14784]: What is it used for?
+[2026-10-24 12:03] [General] #14896 (☕ ☕) [replying to #14784]: What is it used for?
 ----------------------------------------
 [2026-10-24 12:04] [General] #14897 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #14896]: It's a kernel man
 ----------------------------------------
-[2026-10-24 12:06] [General] #14899 (☕Ömer ☕) [replying to #14897]: Is this possible for HOS4, and how do we upload this file, this kernel?
+[2026-10-24 12:06] [General] #14899 (☕ ☕) [replying to #14897]: Is this possible for HOS4, and how do we upload this file, this kernel?
 ----------------------------------------
 [2026-10-24 12:10] [General] #14901 (𝙅𝙤𝙝𝙣) [replying to #14899]: You can flash through Recovery,
 ----------------------------------------
@@ -12147,11 +12147,11 @@ but any estimated time?
 ----------------------------------------
 [2026-10-26 16:23] [General] #15065 (⸙Comic Dan⸙) [replying to #15063]: Not all of them
 ----------------------------------------
-[2026-10-26 16:27] [General] #15066 (☕Ömer ☕): I'm making coloros 16 with my friends, how can I make them green?
+[2026-10-26 16:27] [General] #15066 (☕ ☕): I'm making coloros 16 with my friends, how can I make them green?
 ----------------------------------------
 [2026-10-26 16:38] [General] #15067 (N I T I N) [replying to #15066]: Where is your friend
 ----------------------------------------
-[2026-10-26 16:43] [General] #15068 (☕Ömer ☕) [replying to #15067]: No, I wrote it wrong, when I said friends, I said within the group 😅😅
+[2026-10-26 16:43] [General] #15068 (☕ ☕) [replying to #15067]: No, I wrote it wrong, when I said friends, I said within the group 😅😅
 ----------------------------------------
 [2026-10-26 16:49] [General] #15069 (Gramouur) [replying to #15064]: I've tried installing various modules and hiding root, but it still doesn't work.
 ----------------------------------------
@@ -12910,7 +12910,7 @@ Keybox Working  but device in not certified please help me
 ----------------------------------------
 [2026-11-05 18:01] [Topic #14825] #15595 (Дониёрр) [replying to #14916]: Bro pm please
 ----------------------------------------
-[2026-11-05 22:11] [General] #15597 (ᴹᴿ᭄S𝔥𝔞𝔪𝔦𝔪) [replying to #12954]: Display color scheme not working.any fix sir please
+[2026-11-05 22:11] [General] #15597 (чат) [replying to #12954]: Display color scheme not working.any fix sir please
 ----------------------------------------
 [2026-11-06 05:26] [General] #15604 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #15598]: is everything smooth? or bit laggy?
 ----------------------------------------
@@ -12928,7 +12928,7 @@ Keybox Working  but device in not certified please help me
 ----------------------------------------
 [2026-11-06 18:20] [General] #15615 (Buxter) [replying to #15151]: Does this work for hos 4?
 ----------------------------------------
-[2026-11-06 19:30] [General] #15616 (ᴹᴿ᭄S𝔥𝔞𝔪𝔦𝔪) [replying to #15605]: Display color scheme working
+[2026-11-06 19:30] [General] #15616 (чат) [replying to #15605]: Display color scheme working
 ----------------------------------------
 [2026-11-06 19:59] [General] #15617 (Buğra Yiğit) [replying to #15188]: Like NFC and everything work?
 ----------------------------------------
@@ -12988,7 +12988,7 @@ Keybox Working  but device in not certified please help me
 ----------------------------------------
 [2026-11-08 11:22] [Topic #5466] #15660 (Element) [replying to #15651]: CN bro beta
 ----------------------------------------
-[2026-11-08 11:23] [General] #15661 (ᴹᴿ᭄S𝔥𝔞𝔪𝔦𝔪) [replying to #15648]: Xiaomi better then all ui🥰🥰
+[2026-11-08 11:23] [General] #15661 (чат) [replying to #15648]: Xiaomi better then all ui🥰🥰
 ----------------------------------------
 [2026-11-08 11:54] [General] #15662 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #15661]: glashit😑
 ----------------------------------------
@@ -13705,7 +13705,7 @@ Can someone tell me procedure from installing orangefox recovery to flashing hyp
 ----------------------------------------
 [2026-11-25 23:50] [General] #16218 (Tin): yeah
 ----------------------------------------
-[2026-11-26 00:05] [Topic #5466] #16221 (ᴹᴿ᭄S𝔥𝔞𝔪𝔦𝔪) [replying to #16220]: HyperOS batter then any os😆😆
+[2026-11-26 00:05] [Topic #5466] #16221 (чат) [replying to #16220]: HyperOS batter then any os😆😆
 ----------------------------------------
 [2026-11-26 00:06] [Topic #5466] #16222 (Tin): nah bruh hyper os is slower on sweet
 ----------------------------------------
@@ -13759,9 +13759,9 @@ Can someone tell me procedure from installing orangefox recovery to flashing hyp
 ----------------------------------------
 [2026-11-27 01:05] [General] #16265 (walking): How to fix this in hos4 max
 ----------------------------------------
-[2026-11-27 09:32] [General] #16269 (☕Ömer ☕): Android I need a screen kernel for the 17-inch model, for the touchscreen.
+[2026-11-27 09:32] [General] #16269 (☕ ☕): Android I need a screen kernel for the 17-inch model, for the touchscreen.
 ----------------------------------------
-[2026-11-27 09:34] [General] #16271 (☕Ömer ☕): ColorOS 17 requires a display kernel.
+[2026-11-27 09:34] [General] #16271 (☕ ☕): ColorOS 17 requires a display kernel.
 ----------------------------------------
 [2026-11-28 09:03] [General] #16278 (Zahid) [replying to #12954]: What's this?
 ----------------------------------------
@@ -14191,15 +14191,15 @@ If you aosp it's ok you won't get bootloop
 ----------------------------------------
 [2026-12-05 19:12] [General] #16571 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16548]: Not possible
 ----------------------------------------
-[2026-12-06 16:19] [General] #16578 (☕Ömer ☕): ColorOS 17 😁🥰
+[2026-12-06 16:19] [General] #16578 (☕ ☕): ColorOS 17 😁🥰
 ----------------------------------------
 [2026-12-06 16:24] [General] #16579 (EKRAM) [replying to #16577]: I just shift from coloos17 because there is no camera features no stabilization and some works
 ----------------------------------------
 [2026-12-06 16:26] [General] #16580 (EKRAM): And every update I need to flash the charging module that give me some pain so I shift into hyperos4
 ----------------------------------------
-[2026-12-06 16:27] [General] #16581 (☕Ömer ☕) [replying to #16580]: Global HOS 4 is still not out.
+[2026-12-06 16:27] [General] #16581 (☕ ☕) [replying to #16580]: Global HOS 4 is still not out.
 ----------------------------------------
-[2026-12-06 16:28] [General] #16582 (☕Ömer ☕): It would be nice if it came out.
+[2026-12-06 16:28] [General] #16582 (☕ ☕): It would be nice if it came out.
 ----------------------------------------
 [2026-12-06 16:31] [General] #16583 (EKRAM): Not the global version the Chinese version
 ----------------------------------------
@@ -14207,7 +14207,7 @@ If you aosp it's ok you won't get bootloop
 ----------------------------------------
 [2026-12-06 17:54] [General] #16586 (Shivansh) [replying to #16584]: Is it smooth
 ----------------------------------------
-[2026-12-06 19:58] [General] #16588 (☕Ömer ☕) [replying to #16585]: I can't post a link here.
+[2026-12-06 19:58] [General] #16588 (☕ ☕) [replying to #16585]: I can't post a link here.
 ----------------------------------------
 [2026-12-06 20:35] [General] #16589 (AR) [replying to #16584]: Auto Reboot Problem Fixed...? 
 Any solution..?
@@ -14893,4 +14893,47 @@ Zygisk next + always strong
 [2026-12-13 17:47] [Topic #16710] #16888 (Amir) [replying to #16859]: Global
 ----------------------------------------
 [2026-12-13 17:48] [Topic #5466] #16889 (Ayyann) [replying to #16868]: Link brother
+----------------------------------------
+[2026-12-13 21:07] [Topic #5466] #16890 (Amir): @ig_darkstar
+Hey gng if i flash a diffrent kernel will my data be wiped ?
+----------------------------------------
+[2026-12-13 21:13] [Topic #5466] #16891 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16890]: Nope
+----------------------------------------
+[2026-12-13 21:14] [Topic #5466] #16892 (Amir) [replying to #16891]: Oh thanks
+----------------------------------------
+[2026-12-13 21:14] [Topic #5466] #16893 (Amir): Well what's the best one you tried
+----------------------------------------
+[2026-12-13 21:14] [Topic #5466] #16894 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16892]: Just take a backup of boot,dtbo before flashing any other kernel
+----------------------------------------
+[2026-12-13 21:15] [Topic #5466] #16895 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16893]: We only have 4 option 
+1. Reforge
+2. Vortex
+3. Vantom
+4. Spiteful
+----------------------------------------
+[2026-12-13 21:15] [Topic #5466] #16896 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): Nowadays I'm using spiteful, performance is great but BB is kinda low as compared to reforge
+----------------------------------------
+[2026-12-13 21:15] [Topic #5466] #16897 (Amir) [replying to #16894]: Hmm sure
+----------------------------------------
+[2026-12-13 21:16] [Topic #5466] #16899 (Amir): Thanks
+----------------------------------------
+[2026-12-13 21:19] [Topic #5466] #16901 (Jonathan Ariel) [replying to #16630]: Which version?
+----------------------------------------
+[2026-12-13 23:19] [Topic #5466] #16902 (ax3l_0x_x) [replying to #16901]: 4.0.0.9
+----------------------------------------
+[2026-12-13 23:22] [Topic #5466] #16903 (Jonathan Ariel) [replying to #16803]: which version?
+----------------------------------------
+[2026-12-13 23:22] [Topic #5466] #16904 (Jonathan Ariel) [replying to #16902]: when charging?
+----------------------------------------
+[2026-12-13 23:24] [General] #16905 (Rose): Hey there WOLF, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-14 01:40] [General] #16906 (Landoo): Can't the IR blaster be fixed?
+----------------------------------------
+[2026-12-14 03:53] [General] #16907 (Rose): Hey there -, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-14 06:01] [General] #16908 (Хабибуллаев) [replying to #16809]: Which version of OrangeFox should I use to flash this ROM?
+----------------------------------------
+[2026-12-14 07:11] [General] #16910 (Попугайчик 🇷🇺 #Kunzite) [replying to #16908]: you can flash this with any orangefox
+----------------------------------------
+[2026-12-14 07:23] [General] #16911 (⸙Comic Dan⸙): theres still better hyperos 4 out now
 ----------------------------------------
