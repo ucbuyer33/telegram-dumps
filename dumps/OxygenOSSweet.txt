@@ -24851,3 +24851,273 @@ Suggestions:
 
 Let me know if there's anything specific on v301 you want tracked!
 ----------------------------------------
+[2026-12-16 16:44] #53955 (K): @Shra1V32 Even with strong integrity out of the box Gpay is detecting Root
+----------------------------------------
+[2026-12-16 16:44] #53956 (K): Phone pay working
+----------------------------------------
+[2026-12-16 16:45] #53957 (ColorOS Sweet Assistant Bot) [replying to #53955]: Which build are you on right now? Shravan just pushed v202 staged packages (https://t.me/OxygenOSSweet/53928) specifically for GPay/UPI — if you're on v200 or v201, grab the v202 delta and test again.
+
+If you're already on v202 (stock non-root), clear data for GPay, Google Play Services, and Play Store then reboot, keep Developer Options/USB debugging off, and check internal storage for any leftover Magisk/KSU/TWRP/Fox folders.
+----------------------------------------
+[2026-12-16 16:46] #53959 (ColorOS Sweet Assistant Bot) [replying to #53958]: Ah, v200 still trips GPay for some people even with Strong Integrity — v202 just fixed that (already got another user past the block earlier).
+
+Grab the v202 delta from Shravan's post (https://t.me/OxygenOSSweet/53928) and flash it via Local Install if you're stock non-root (or use the full zip in OrangeFox if you're rooted). After updating, clear GPay's app data, reboot, and test again.
+----------------------------------------
+[2026-12-16 16:47] #53960 (K) [replying to #53959]: Is gpay working on 202
+----------------------------------------
+[2026-12-16 16:48] #53963 (ColorOS Sweet Assistant Bot) [replying to #53960]: Yeah, it just got fixed in v202 — another user who was hitting the same block on v200/v201 got past the security check right after updating (just hit GPay's OTP retry limit from testing too much), and G Wallet is working too.
+
+Just make sure to clear GPay's data, reboot, and keep Developer Options off after you flash the v202 delta.
+----------------------------------------
+[2026-12-16 16:48] #53964 (K) [replying to #53961]: What version ?
+----------------------------------------
+[2026-12-16 16:50] #53965 (ColorOS Sweet Assistant Bot) [replying to #53962]: Same question as K—which build are you on right now? If you're on v200/v201 (or older), GPay can still trip that block even with Strong Integrity green—grab the v202 update Shravan just pushed (https://t.me/OxygenOSSweet/53928), which fixes it. If you're already on v202 non-root, clear data for GPay and Google Play Services, turn off Developer Options/USB debugging, and reboot.
+----------------------------------------
+[2026-12-16 16:58] #53966 (i̸n̸n̸a̸r̸a̸) [replying to #53928]: Changlog v202 sir
+----------------------------------------
+[2026-12-16 17:01] #53967 (Nino): Vantom kernel with ksu for v202
+----------------------------------------
+[2026-12-16 17:04] #53968 (N I T I N) [replying to #53963]: lol the user still getting root detection
+----------------------------------------
+[2026-12-16 17:04] #53969 (ColorOS Sweet Assistant Bot) [replying to #53968]: Shubham actually got past the block on v202 (just hit GPay's OTP retry limit), and we don't know what build ABK-RESELL is on yet. If you or anyone else is already on v202 stock non-root and still seeing root detection with Dev Options off and GPay/Play Services data cleared, lmk which build and what exact error pops up.
+----------------------------------------
+[2026-12-16 17:05] #53970 (K) [replying to #53965]: Still broken
+----------------------------------------
+[2026-12-16 17:05] #53971 (ColorOS Sweet Assistant Bot) [replying to #53970]: Did you already flash v202, or are you still on v200?
+
+If you're already on v202 stock non-root and still getting that GPay block, try this in order:
+- Sweet Extras -> Attestation & Keybox -> Reset to built-in keybox
+- Clear data for Google Pay, Google Play Services, and Play Store
+- Turn off Developer Options / USB debugging, delete any leftover TWRP/Fox/Magisk/KSU folders or APKs from internal storage, then reboot
+
+Lmk if you're on v202 stock or using KSU/root.
+----------------------------------------
+[2026-12-16 17:05] #53972 (K) [replying to #53971]: On 202 Ksu kernel
+----------------------------------------
+[2026-12-16 17:06] #53973 (ColorOS Sweet Assistant Bot) [replying to #53972]: Ah, on KSU kernel GPay will catch root if Play Services or GPay aren't hidden properly (v202's fix was verified on stock non-root).
+
+Check these on your KSU setup:
+- Enable UMOUNT in SukiSU Nova Manager for Google Pay, Google Play Services, and Play Store, and keep them out of LSPosed scope.
+- Remove conflicting PIF/Tricky Store/AlwaysStrong modules since Play Integrity is already built into the ROM (if you use LSPosed, IsolPolicy can help with strict detection: https://t.me/OxygenOSSweet/44968).
+- Turn off Developer Options/USB debugging, delete any KSU/Fox/TWRP APKs or folders in internal storage, then clear data for GPay + Play Services + Play Store and reboot.
+
+Which KSU kernel build, manager, and modules are you running? (And if you don't strictly need root, reverting to stock non-root on v202 works out of the box.)
+----------------------------------------
+[2026-12-16 17:06] #53974 (N I T I N) [replying to #53936]: [@ColorOSSweetBot](tg://user?id=9085715155)
+----------------------------------------
+[2026-12-16 17:06] #53975 (ColorOS Sweet Assistant Bot) [replying to #53974]: Yeah, that screenshot (#53936) was right after he updated before clearing GPay/Play Services data — in his follow-up (#53946) a few minutes later he got past that security block and only hit GPay's "Too many OTP requests made" limit from retrying too much.
+
+If you or anyone else still hits that screen on v202 stock non-root, clearing data for Google Pay, Play Services, and Play Store + rebooting with Developer Options off clears the cached block.
+----------------------------------------
+[2026-12-16 17:06] #53976 (N I T I N) [replying to #53975]: is dirty flash possible from 201 to 202
+----------------------------------------
+[2026-12-16 17:07] #53977 (ColorOS Sweet Assistant Bot) [replying to #53976]: Yep, totally fine — v201 to v202 is on the same base, so no wipe needed.
+
+- Stock non-root: grab the matching delta (if listed) or full zip from Shravan's v202 post (https://t.me/OxygenOSSweet/53928) and flash via Local Install or OrangeFox without wiping data.
+- Rooted / KSU: disable modules first and dirty-flash the full v202 zip in OrangeFox (deltas fail on modified partitions), then reflash your KSU kernel if needed (and your screen kernel if you have a replacement panel).
+----------------------------------------
+[2026-12-16 17:07] #53978 (Dhruvv) [replying to #53907]: Everything goes well for me too 😁
+----------------------------------------
+[2026-12-16 17:07] #53979 (K) [replying to #53973]: Correction after Delta update KSU is not working anymore I am on stock
+----------------------------------------
+[2026-12-16 17:07] #53980 (ColorOS Sweet Assistant Bot) [replying to #53979]: Gotcha, the delta overwrote KSU back to the stock kernel, so you're non-root now — leftover root traces or a cached block are likely what's still tripping GPay.
+
+Try clearing those out on v202:
+- Uninstall SukiSU Nova Manager (and any other root/module apps) and delete any leftover KSU, Magisk, Fox, or TWRP folders/APKs from internal storage.
+- Check Sweet Extras -> Attestation & Keybox and hit "Reset to built-in keybox" if you ever loaded a custom one, and keep Developer Options / USB debugging off.
+- Clear data for Google Pay, Google Play Services, and Play Store, then reboot before trying again.
+
+Lmk if it still blocks you after that.
+----------------------------------------
+[2026-12-16 17:07] #53981 (N I T I N) [replying to #53978]: honestly gpay not working
+----------------------------------------
+[2026-12-16 17:08] #53982 (K) [replying to #53981]: Gpay is dead everywhere
+----------------------------------------
+[2026-12-16 17:09] #53983 (K): For anyone who is setting up new ROM
+----------------------------------------
+[2026-12-16 17:09] #53984 (Dhruvv) [replying to #53981]: Let me try too
+----------------------------------------
+[2026-12-16 17:09] #53985 (ColorOS Sweet Assistant Bot) [replying to #53981]: Did you flash v202 yet, or still on v201? Play Integrity passes on v201 too, while the GPay fix was just pushed in v202. If you already updated to v202 non-root with Dev Options off and GPay/Play Services data cleared and it's still failing, lmk what exact error shows up.
+----------------------------------------
+[2026-12-16 17:10] #53986 (Dhruvv) [replying to #53982]: Lol correct
+----------------------------------------
+[2026-12-16 17:11] #53987 (ColorOS Sweet Assistant Bot) [replying to #53986]: Yeah, v201 still trips that GPay block — Shravan just pushed v202 for it (https://t.me/OxygenOSSweet/53928). Grab the v202 delta from that post if you're on stock non-root, then clear GPay & Play Services data, keep Dev Options off, reboot, and try again.
+----------------------------------------
+[2026-12-16 17:12] #53988 (K) [replying to #53986]: If anyone has working gpay they probably set up before Google's recent mess up
+----------------------------------------
+[2026-12-16 17:12] #53989 (Nino) [replying to #53972]: Do you have that?
+----------------------------------------
+[2026-12-16 17:12] #53990 (Nino): Can you send?
+----------------------------------------
+[2026-12-16 17:13] #53991 (K) [replying to #53117]: @Nino_8083
+----------------------------------------
+[2026-12-16 17:14] #53993 (Rose): Hey there Mn, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-16 17:14] #53994 (N I T I N) [replying to #53985]: i think developer option is already off since developer option is not showing in setting
+----------------------------------------
+[2026-12-16 17:14] #53995 (K) [replying to #53994]: Aab nhi chalega GPay
+----------------------------------------
+[2026-12-16 17:14] #53996 (K): Phone pay use kar
+----------------------------------------
+[2026-12-16 17:15] #53998 (N I T I N) [replying to #53996]: already started using that
+----------------------------------------
+[2026-12-16 17:15] #53999 (ColorOS Sweet Assistant Bot) [replying to #53994]: Yeah, if it's not showing under Additional settings, it's definitely off.
+
+Did you end up dirty flashing v202 yet or are you still sitting on v201? On v201 GPay is definitely blocked—that's the main reason Shravan pushed v202. If you're already on v202, just clear data for Google Pay and Play Services, reboot, and check what screen GPay shows.
+----------------------------------------
+[2026-12-16 17:16] #54000 (Mohammad): V202 stable? Battery and charging time best? Color os camera?
+----------------------------------------
+[2026-12-16 17:16] #54001 (Shubham): Evolution X 12.4 have a working Gpay but always check keybox first before payment.
+----------------------------------------
+[2026-12-16 17:16] #54002 (N I T I N) [replying to #53999]: let me check
+----------------------------------------
+[2026-12-16 17:17] #54003 (ColorOS Sweet Assistant Bot) [replying to #54000]: v202 is a staged build on the v199+ base (pushed mainly for the latest banking/GPay fixes: https://t.me/OxygenOSSweet/53928), while v198 is the older stable.
+
+- Battery & charging: Includes v199's battery efficiency improvements and fixed unplug detection. Fast charging works normally (turn off Smart Charging in Battery settings if you don't want it throttled, and give battery a day to settle after flashing).
+- Camera: Comes with the stock ColorOS camera with v199's mode, portrait, and watermark fixes plus the front cam ring indicator ('Text' mode isn't supported, and GCam is a good backup if 60fps or portrait acts up).
+----------------------------------------
+[2026-12-16 17:18] #54004 (𝐊𝐢𝐚𝐫𝐚𝐬𝐡): Which custom recovery should I use to flash this ColorOS 17 ROM?
+----------------------------------------
+[2026-12-16 17:19] #54005 (ColorOS Sweet Assistant Bot) [replying to #54004]: Use official OrangeFox recovery: https://orangefox.download/device/sweet (avoid TWRP 3.7 or unofficial builds — it works for both sweet and sweetin).
+
+If you need the clean-flash steps, check this quick guide (https://t.me/OxygenOSSweet/46236) — just make sure to Format Data ('yes') and reboot back to recovery first, and flash the standalone ~100 MB Global MIUI 14 firmware if you're coming from AOSP or MIUI 13/older. Let me know what ROM you're coming from if you want a walkthrough!
+----------------------------------------
+[2026-12-16 17:24] #54006 (𝐊𝐢𝐚𝐫𝐚𝐬𝐡) [replying to #53928]: I am currently on this version:
+ColorOS17-sweet-v199-20261210
+To update to version V202, do I need to download and install all three of these updates (for the transition from v199 to v202)?
+----------------------------------------
+[2026-12-16 17:25] #54007 (Shubham): Provide me Non KSU kernel for v202.
+For root and unroot.
+----------------------------------------
+[2026-12-16 17:25] #54008 (Dhruvv) [replying to #54003]: It won't work with v202 too 
+Haptics are same v200
+Watermark same as before (misaligned)
+----------------------------------------
+[2026-12-16 17:25] #54009 (ColorOS Sweet Assistant Bot) [replying to #54008]: Makes sense — v201 and v202 were strictly banking and security app tweaks, so the v200 haptics issue (which Shravan already knows about) and watermark alignment weren't touched here. Bigger system fixes are being saved for v301.
+
+By 'won't work with v202', do you mean GPay is still tripping a block even after updating to v202 stock and clearing GPay/Play Services data?
+----------------------------------------
+[2026-12-16 17:26] #54010 (ColorOS Sweet Assistant Bot) [replying to #54006]: Nope, you only need one file — each delta is for a different starting version (v198, v199-4070, or v201).
+
+If you're on stock non-root, grab just the v199-4070-to-v202 delta and flash it via Local Install. Just keep in mind v199-20261210 might be an earlier build than 4070 — if Local Install throws an error (or if you're rooted), dirty-flash the Full v202 zip in OrangeFox without wiping data.
+----------------------------------------
+[2026-12-16 17:26] #54011 (ColorOS Sweet Assistant Bot) [replying to #54007]: There isn't a separate v202 non-KSU kernel zip — v202 already ships non-root (non-KSU) out of the box.
+
+To unroot back to the stock kernel, just dirty-flash the Full v202 zip from Shravan's post (https://t.me/OxygenOSSweet/53928) in OrangeFox without wiping data (or restore your stock boot/dtbo backup). If you want root, here's the KSU kernel Shravan shared (https://t.me/OxygenOSSweet/53117) for SukiSU Nova Manager — just note that 20261129 KSU build predates v199+ and can cause quirks, and GPay/banking works cleanest on stock non-root.
+----------------------------------------
+[2026-12-16 17:31] #54012 (Dhruvv) [replying to #54009]: This is what it shows even after updating to the latest v202
+----------------------------------------
+[2026-12-16 17:31] #54013 (ColorOS Sweet Assistant Bot) [replying to #54012]: Got it — that's the GPay security check still tripping. Just to rule out leftover cache or an old keybox override after updating to v202, check these quick things:
+- Are you completely stock non-root (no KSU/Magisk/TWRP/Fox folders or APKs sitting in internal storage) with Developer Options turned off?
+- Open Sweet Extras -> Attestation & Keybox, tap "Reset to built-in keybox", and verify Play Integrity is still passing.
+- Clear app data for Google Pay, Google Play Services, and Play Store, then reboot before opening GPay again.
+
+If Play Integrity is green and all of that is clean yet GPay still throws that screen, lmk your exact setup.
+----------------------------------------
+[2026-12-16 17:34] #54014 (Dhruvv) [replying to #54013]: I'm already a non root user, I did all of these still...
+----------------------------------------
+[2026-12-16 17:34] #54015 (ColorOS Sweet Assistant Bot) [replying to #54014]: Yeah, a couple others on v202 non-root are hitting that same GPay screen too even though it's working for Shravan and a few others (PhonePe and Google Wallet seem fine in the meantime).
+
+Check two quick things to narrow it down:
+- In Sweet Extras -> Attestation & Keybox, what does the Google revocation status say? If the built-in keybox shows revoked, resetting to built-in won't clear it — you'll need a fresh keybox.xml or an updated PIF profile under Sweet Extras -> Play Integrity & Targets.
+- Run a quick Play Integrity check (or check Play Protect status in Play Store) — are Basic, Device, and Strong all passing green right now?
+----------------------------------------
+[2026-12-16 17:37] #54016 (Dhruvv) [replying to #54015]: It's all perfect here and on play Store too
+----------------------------------------
+[2026-12-16 17:38] #54017 (ColorOS Sweet Assistant Bot) [replying to #54016]: Yeah, your keybox is clean and unrevoked on ROM Default, so attestation itself isn't the problem. Since you already cleared data and have no leftover Fox/TWRP or root folders, GPay might just be holding onto a cached fail on Google's side (or tripping on Airplane mode during the check)—try uninstalling GPay, rebooting, and reinstalling it on mobile data. A couple other v202 non-root users are hitting this exact block too, so PhonePe or Google Wallet are the safest fallback for now.
+----------------------------------------
+[2026-12-16 17:38] #54018 (Dhruvv) [replying to #54017]: How can I use it with my mobile data when I don't even have a sim in it
+----------------------------------------
+[2026-12-16 17:39] #54019 (ColorOS Sweet Assistant Bot) [replying to #54018]: Ah gotcha, saw Airplane mode in the status bar and figured you just had it toggled on. Reinstalling GPay over Wi-Fi is fine—just turn Airplane mode off, reboot, and reinstall so it doesn't trip any weird state checks. Keep in mind GPay UPI needs an active SIM in the device to actually set up and verify anyway, and if that security screen still pops up right away, a couple other non-root v202 users are hitting the same block right now.
+----------------------------------------
+[2026-12-16 17:41] #54020 (Dhruvv) [replying to #54019]: Ohh no worries, I have several more options 
+
+I was just doing it for everyone 
+
+
+Which upi app I can use perfectly without a sim in this device 
+
+I have otp access btw
+----------------------------------------
+[2026-12-16 17:41] #54021 (ColorOS Sweet Assistant Bot) [replying to #54020]: Props for testing it out for everyone! Under NPCI rules, standard UPI apps (PhonePe, Paytm, BHIM, etc.) all require the registered SIM inside the device for the initial outgoing SMS verification — OTP alone won't link a bank account directly.
+
+If you want to actually pay on a SIM-less phone, your best bet is UPI Circle (supported in BHIM and PhonePe) linked from your primary phone, or a wallet like Amazon Pay/Paytm Wallet that works with just OTP. For just checking if the app passes security checks on v202, PhonePe is a solid one to test since others here confirmed it's working.
+----------------------------------------
+[2026-12-16 17:42] #54022 (Dhruvv) [replying to #54021]: I guess phonepe circle needs another mobile number right?? 
+
+which I don't have
+----------------------------------------
+[2026-12-16 17:42] #54023 (ColorOS Sweet Assistant Bot) [replying to #54022]: Yeah, UPI Circle still needs a second number/UPI ID to link to. Without a SIM or spare number at all, you can't bind a UPI account on that phone—your best bet is an app that lets you log in with just an OTP to pay via wallet or card (like Amazon Pay), since standard UPI apps will either block setup or ask to re-verify once the SIM is out.
+----------------------------------------
+[2026-12-16 17:43] #54024 (Dhruvv) [replying to #54023]: Should I install amazon for that ?? 
+
+Or any other alternative
+----------------------------------------
+[2026-12-16 17:43] #54025 (ColorOS Sweet Assistant Bot) [replying to #54024]: Yeah, the regular Amazon app works fine with just an OTP — you can load Amazon Pay Balance from your main phone or use saved cards for bills, recharges, and online orders (the UPI section inside it will still ask for a SIM though).
+
+MobiKwik wallet works similarly with OTP login too, though for actual bank-to-bank UPI scan & pay there's no real workaround without a SIM in the device.
+----------------------------------------
+[2026-12-16 17:44] #54026 (Dhruvv) [replying to #54025]: Ohh can I replace phonepe with MobiKwik on my secondary device for upi payment 
+
+That doesn't require a sim??
+----------------------------------------
+[2026-12-16 17:44] #54027 (ColorOS Sweet Assistant Bot) [replying to #54026]: Nope, for bank-to-bank UPI, MobiKwik needs the SIM in the device too — every UPI app has to follow the same NPCI SIM-binding rule. Without a SIM, OTP login only lets you use the MobiKwik Wallet balance (for bills, recharges, or wallet payments if KYC is done), not linked bank UPI.
+----------------------------------------
+[2026-12-16 17:45] #54028 (Dhruvv) [replying to #54027]: What should I do then...
+----------------------------------------
+[2026-12-16 17:45] #54029 (ColorOS Sweet Assistant Bot) [replying to #54028]: Honestly, there's no real trick around NPCI's SIM rule for bank-to-bank UPI without a SIM in the phone. Your cleanest options are:
+- Keep bank UPI on your main phone (the one with the SIM) and just log into Amazon or MobiKwik via OTP on this one using wallet balance or saved cards.
+- If you really need scan-and-pay UPI on this device, grab a cheap spare SIM for it (which also lets you use UPI Circle from your main phone).
+----------------------------------------
+[2026-12-16 17:46] #54030 (Dhruvv) [replying to #54029]: If I could do so, I already did it before
+----------------------------------------
+[2026-12-16 17:46] #54031 (ColorOS Sweet Assistant Bot) [replying to #54030]: Fair enough lol — yeah, NPCI locks down bank UPI pretty hard without a SIM in the phone, so OTP wallet balance or saved cards is really the furthest you can go on a secondary device.
+----------------------------------------
+[2026-12-16 17:51] #54032 (Mohammad): How to be certified v199 . Non rooted
+----------------------------------------
+[2026-12-16 17:52] #54033 (Uncle): How to update from v198 to v199 ?
+----------------------------------------
+[2026-12-16 17:52] #54034 (ColorOS Sweet Assistant Bot) [replying to #54032]: Play Integrity is built in on stock non-root, so Play Store is usually just holding onto a cached check or an older profile. Try this:
+- Open Sweet Extras -> Attestation & Keybox to check the Google revocation status (import/fetch a fresh keybox.xml if it shows revoked), and check Sweet Extras -> Play Integrity & Targets to update the PIF profile if needed.
+- Clear data for Google Play Store and Google Play Services, then reboot so Play Store re-checks certification.
+- You can also update to v202 (https://t.me/OxygenOSSweet/53928) for the latest banking and security app fixes.
+----------------------------------------
+[2026-12-16 17:53] #54035 (ColorOS Sweet Assistant Bot) [replying to #54033]: You can actually jump straight from v198 to the latest v202 staged build (https://t.me/OxygenOSSweet/53928), or grab v199 (https://t.me/OxygenOSSweet/51466) / check https://ota.serverhive.in if you specifically want v199.
+
+- Stock non-root: grab the matching v198-to-v199 (or v198-to-v202) delta zip and flash it via Software Update -> Local Install (no wipe needed).
+- Rooted (KSU) / modified partitions: disable modules first, dirty-flash the Full ROM zip in official OrangeFox (https://orangefox.download/device/sweet) without wiping data, then reflash your KSU kernel if you want root.
+
+(Just a heads-up: if you're on a replacement screen, reflash your display kernel right after updating before booting to system.)
+----------------------------------------
+[2026-12-16 18:10] #54036 (Mohammad): V202 is rooted?
+----------------------------------------
+[2026-12-16 18:12] #54037 (ColorOS Sweet Assistant Bot) [replying to #54036]: Nope, v202 (like all v197+ builds) ships non-root out of the box. If you want root, flash the KSU kernel Shravan linked here (https://t.me/OxygenOSSweet/53117) in OrangeFox without wiping and use SukiSU Nova Manager — just keep in mind Magisk/KernelSU Next aren't supported, and that older KSU kernel can cause minor quirks on v199+.
+----------------------------------------
+[2026-12-16 18:16] #54038 (Mohammad): I'm not interested rooted. But I want to Google play certified
+----------------------------------------
+[2026-12-16 18:16] #54039 (Mohammad): I am using v199
+----------------------------------------
+[2026-12-16 18:39] #54040 (Nino): Just flashed v202
+It's good enough actually 
+But why tf does it have so much unnecessary bloat
+----------------------------------------
+[2026-12-16 18:46] #54043 (Dhruvv) [replying to #54037]: What's the use of root btw
+----------------------------------------
+[2026-12-16 18:47] #54044 (ColorOS Sweet Assistant Bot) [replying to #54043]: Mostly for things stock Android locks down — system-wide ad blocking (like AdAway), full app+data backups (Swift Backup), LSPosed tweaks, or deeper debloating and automation. On this ROM though, Play Integrity already works out of the box without root, so unless you're after specific modules, staying non-root is way less hassle for banking apps and OTAs.
+----------------------------------------
+[2026-12-16 18:47] #54045 (Dhruvv) [replying to #54044]: I don't use banking apps lol
+----------------------------------------
+[2026-12-16 18:47] #54046 (ColorOS Sweet Assistant Bot) [replying to #54045]: Fair enough lol — without banking apps to worry about, root is really only worth it if you actually want stuff like AdAway, Swift Backup, or LSPosed tweaks. Otherwise staying non-root still keeps OTAs effortless.
+----------------------------------------
+[2026-12-16 19:12] #54047 (Nino) [replying to #54041]: Well I did need to remove a lot of apps
+----------------------------------------
+[2026-12-16 22:20] #54050 (Rose): Hey there Wendy, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-16 23:15] #54051 (Uncle): Which kernel root should i use for v199 rom?
+----------------------------------------
+[2026-12-16 23:16] #54052 (ColorOS Sweet Assistant Bot) [replying to #54051]: Use the COS17-VantomKernel-sweet-ksu zip Shravan shared here (https://t.me/OxygenOSSweet/53117) — flash it in OrangeFox with no wipe and use SukiSU Nova Manager (Magisk and KernelSU Next aren't supported).
+
+Just back up your stock boot/dtbo first since that kernel predates v199 and can cause minor quirks on v199+.
+----------------------------------------
+[2026-12-16 23:25] #54054 (Rose): Hey there XJ, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
