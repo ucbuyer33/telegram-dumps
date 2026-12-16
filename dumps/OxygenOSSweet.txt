@@ -24045,3 +24045,809 @@ Does haptics got better
 ----------------------------------------
 [2026-12-16 05:27] #53611 (Rose): Hey there Rison, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
+[2026-12-16 05:27] #53613 (Rison): Guys my phone like boots to the coloros logo and js reboots
+----------------------------------------
+[2026-12-16 05:27] #53614 (Rison): Idk whts wrong
+----------------------------------------
+[2026-12-16 05:27] #53615 (Rison) [replying to #53612]: When I try formatting data I get this error
+----------------------------------------
+[2026-12-16 05:29] #53616 (ColorOS Sweet Assistant Bot) [replying to #53615]: That `make_f2fs ERROR: 255` in OrangeFox is why it's looping—`/data` isn't getting formatted cleanly to remove encryption.
+
+Try this:
+1. Make sure you're on the official OrangeFox build for sweet (`https://orangefox.download/device/sweet`).
+2. Go to Manage Partitions -> Data -> Format Data (type `yes`, don't just Wipe), then immediately **Reboot -> Recovery**.
+3. Once back in OrangeFox, run **Format Data (`yes`)** again (that reboot clears the lock causing Error 255).
+4. Flash the standalone Global MIUI 14 firmware (`fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip`, ~100 MB) if you came from AOSP / older MIUI or are on sweetin, flash the ROM zip, **Format Data (`yes`)** once more, then reboot and give it 3–10 mins.
+
+Which ColorOS build did you flash, and what ROM were you on before?
+----------------------------------------
+[2026-12-16 05:38] #53617 (Shravan) [replying to #53562]: whoa
+----------------------------------------
+[2026-12-16 05:46] #53618 (Sai) [replying to #53617]: @Da_r_t  is my adopted SON
+----------------------------------------
+[2026-12-16 05:46] #53619 (DART) [replying to #53618]: Liar liar pants on fire
+----------------------------------------
+[2026-12-16 05:50] #53622 (Anil) [replying to #53621]: KSU kernel sir ?
+----------------------------------------
+[2026-12-16 06:03] #53624 (K): @ColorOSSweetBot Flashing steps
+----------------------------------------
+[2026-12-16 06:03] #53625 (ColorOS Sweet Assistant Bot) [replying to #53624]: Here's the clean-flash setup for sweet/sweetin (back up your files first since this wipes internal storage):
+
+1. Grab official OrangeFox (https://orangefox.download/device/sweet) and the full ROM zip (https://ota.serverhive.in, or staged v200 here: https://t.me/OxygenOSSweet/53515). Never extract the zip.
+2. Boot into OrangeFox -> Format Data (type yes) -> Reboot -> Recovery.
+3. If you're coming from AOSP, MIUI 13/older, or using sweetin, flash the standalone ~100 MB Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip, not full MIUI).
+4. Flash the ROM zip (or ADB sideload using latest Google Platform-Tools if flashing from PC).
+5. Format Data (type yes) one more time -> Reboot System (first boot takes ~3-10 mins; if you have a third-party replacement screen, flash your screen kernel zip before booting).
+
+Step-by-step post for reference: https://t.me/OxygenOSSweet/46236. Are you coming from MIUI/AOSP, or already on an older ColorOS build? (If you're just updating up from an older ColorOS build, you don't need to format data.)
+----------------------------------------
+[2026-12-16 06:04] #53626 (Shravan) [replying to #53622]: I don't use any KSU
+----------------------------------------
+[2026-12-16 06:05] #53627 (Anil) [replying to #53626]: Give ksu kernel for v200 sir
+----------------------------------------
+[2026-12-16 06:06] #53628 (Shaqline) [replying to #53626]: Can you suggest a KSU kernel?
+----------------------------------------
+[2026-12-16 06:06] #53629 (ColorOS Sweet Assistant Bot) [replying to #53628]: There's no v200 KSU kernel out yet—the only KSU kernel made for this ROM is COS17-VantomKernel-sweet-ksu (using SukiSU Nova Manager; Magisk and KernelSU Next aren't supported), though the 20261129 build predates v199/v200 and can cause quirks on newer builds. Skip generic AOSP/MIUI kernels like AGNi, Neon, or Reforge too since they break things like touch and USB OTG. If you don't strictly need root, sticking with the stock non-root kernel is safest right now (Play Integrity works out of the box without root anyway).
+----------------------------------------
+[2026-12-16 06:06] #53630 (Shravan) [replying to #53628]: https://t.me/OxygenOSSweet/53117
+----------------------------------------
+[2026-12-16 06:07] #53631 (Jatin): how is gaming performance
+----------------------------------------
+[2026-12-16 06:08] #53632 (ColorOS Sweet Assistant Bot) [replying to #53631]: Light and casual games run fine, though since it's a full ColorOS port on the 732G it's built more for daily smoothness than heavy sustained gaming (lighter AOSP ROMs still have the edge there). Turning off RAM Expansion in Settings and keeping Blur Off/Light in Sweet Extras helps free up memory and keep temps down—what games are you looking to play?
+----------------------------------------
+[2026-12-16 06:08] #53633 (K) [replying to #53630]: Can this be used on V200
+----------------------------------------
+[2026-12-16 06:09] #53634 (Anil) [replying to #53632]: i want root for latest coloros v200 even after updating to next version through ota root must survive what to do
+----------------------------------------
+[2026-12-16 06:09] #53635 (ColorOS Sweet Assistant Bot) [replying to #53634]: Root won't survive OTAs automatically on this ROM—every update restores the stock non-root kernel, and delta OTAs will fail if the boot partition is modified.
+
+Here's the cleanest way to handle it:
+- To root right now: back up your stock boot/dtbo in OrangeFox first, flash the KSU kernel Shravan just linked (https://t.me/OxygenOSSweet/53117) in OrangeFox (no wipe), and use SukiSU Nova Manager (Magisk and KernelSU Next aren't supported). Just keep in mind that KSU build predates v199/v200, so it may have minor quirks until a newer one drops.
+- When a new OTA comes out: disable your modules/LSPosed, restore your stock boot/dtbo backup (or dirty-flash the full ROM zip in OrangeFox without wiping) so the update installs cleanly, then just re-flash the KSU kernel zip in OrangeFox afterwards. Your data and root setup stay intact.
+----------------------------------------
+[2026-12-16 06:10] #53636 (ColorOS Sweet Assistant Bot) [replying to #53633]: Yep, you can flash it in OrangeFox (no wipe) and use SukiSU Nova Manager with it (Magisk and KernelSU Next aren't supported). Just back up your stock boot and dtbo in OrangeFox first—if you hit any quirks on v200 (older pre-v199 KSU builds can occasionally act up on newer releases), you can restore them or dirty-flash the full v200 zip. Also note that delta OTAs will fail while boot is modified.
+----------------------------------------
+[2026-12-16 06:53] #53638 (Sweet _Destroyer) [replying to #53493]: Starlight Engine
+----------------------------------------
+[2026-12-16 07:08] #53640 (ABK-RESELL): I'm on now 301 so how can I flash v200 ..when I'm flashed v200 full package phone bootloop and reboot again and again in recovery..I can't delete my data bcoz I don't have sufficient space to copy my data
+----------------------------------------
+[2026-12-16 07:09] #53641 (ColorOS Sweet Assistant Bot) [replying to #53640]: You can't dirty-flash v200 over v301—v301 uses a separate experimental CN base and counts as a downgrade, so it'll always bootloop without Format Data.
+
+If you haven't wiped anything yet, dirty-flash the full v301 zip back in OrangeFox without wiping data (if you deleted the zip, check https://t.me/OxygenOSSweet/52666). That should get you booted back into v301 with your data intact so you can offload your files to cloud storage, an SD card, or a USB drive before clean-flashing v200.
+----------------------------------------
+[2026-12-16 07:10] #53642 (ABK-RESELL) [replying to #53641]: Fuck ..I can't take backup I don't have any usb storage
+----------------------------------------
+[2026-12-16 07:10] #53643 (ColorOS Sweet Assistant Bot) [replying to #53642]: Don't format data yet — if you dirty-flash the full v301 zip back in OrangeFox without wiping, it should boot you right back into v301 with your data intact (https://t.me/OxygenOSSweet/52666).
+
+Do you have a PC or a microSD card handy? If you already deleted the v301 zip from internal storage, you can copy it over in OrangeFox via USB (MTP) or sideload it from a PC — then once you're booted back in, back up your important files to a PC or cloud/Telegram before formatting data to clean-flash v200.
+----------------------------------------
+[2026-12-16 07:33] #53645 (Rose): Hey there Shishir, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-16 07:35] #53647 (Rose) [replying to #53646]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-16 07:35] #53648 (K): #flashing-guide
+----------------------------------------
+[2026-12-16 07:35] #53649 (Rose) [replying to #53648]: https://telegra.ph/Flashing-Guide-02-10
+----------------------------------------
+[2026-12-16 07:36] #53651 (Rose) [replying to #53650]: Why would I report myself?
+----------------------------------------
+[2026-12-16 08:02] #53652 (Dr.Pro): #flashing-guide
+----------------------------------------
+[2026-12-16 08:02] #53653 (Rose) [replying to #53652]: https://telegra.ph/Flashing-Guide-02-10
+----------------------------------------
+[2026-12-16 08:03] #53654 (ColorOS Sweet Assistant Bot) [replying to #53652]: Here are the current flashing steps for sweet/sweetin:
+
+Clean flash (from AOSP / MIUI / downgrading / v301):
+1. Back up your files to a PC/USB first (Format Data wipes internal storage).
+2. Grab official OrangeFox (https://orangefox.download/device/sweet) and the full ROM zip (https://ota.serverhive.in, or staged v200: https://t.me/OxygenOSSweet/53515) — never extract the zip.
+3. In OrangeFox: Format Data (type yes) -> Reboot -> Recovery.
+4. If coming from AOSP or MIUI 13/older, flash the standalone ~100 MB Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip).
+5. Flash (or ADB sideload) the full ROM zip, Format Data (yes) again, then reboot to system (first boot takes 3–10 mins).
+
+Updating an existing ColorOS build (keeps data):
+Disable any root/LSPosed modules first, then either apply the matching delta in Settings -> Software Update -> Local Install, or flash the full ROM zip in OrangeFox without wiping data.
+----------------------------------------
+[2026-12-16 08:08] #53655 (Rohit) [replying to #53621]: How ?
+----------------------------------------
+[2026-12-16 08:09] #53656 (Rohit) [replying to #53621]: Mine isn't passing in v198
+----------------------------------------
+[2026-12-16 08:10] #53658 (иккааанннн): **Fix CC Padding** (`v2.9`)
+**OS:** ColorOS 17 (Build v198)
+**Root:** Magisk / KernelSU / APatch
+
+Offline auto-patcher for Control Center padding (`SystemUI` & `services.jar`) with safe ART cache handling. Flash & reboot.
+
+#ColorOS17 #Sweet
+----------------------------------------
+[2026-12-16 08:11] #53659 (ColorOS Sweet Assistant Bot) [replying to #53656]: Shravan's screenshot is from staged v200, which has the Play Integrity fixes—v198 dropped because Google revoked the older keyboxes. You can either update via Local Install using the v198-to-v200 delta from https://t.me/OxygenOSSweet/53515 (keeps your data, just disable root/LSPosed first if rooted), or stay on v198 and fetch/import a fresh keybox in Sweet Extras -> Attestation & Keybox. Just a heads-up that staged v200 is an early test build and a couple folks noticed missing UI/slider haptics on it, so you can wait for the public OTA if you'd rather not test.
+----------------------------------------
+[2026-12-16 08:21] #53661 (louuyi) [replying to #53657]: use this
+----------------------------------------
+[2026-12-16 08:55] #53662 (Baraa#404): Bot What are the changes in v200 release
+----------------------------------------
+[2026-12-16 08:56] #53663 (ColorOS Sweet Assistant Bot) [replying to #53662]: v200 is mainly a Play Integrity and compatibility update—it fixes Device Integrity (banking and security apps) and Microsoft Authenticator compatibility.
+
+Shravan pushed it as a staged build for early testers before the public OTA (https://t.me/OxygenOSSweet/53515) and mentioned full changelogs will drop with v301 (https://t.me/OxygenOSSweet/53521). Quick heads-up if you try it early: a couple of testers ran into missing UI and slider haptics (clearing notifications/recents and volume/brightness sliders) on this staged build.
+----------------------------------------
+[2026-12-16 08:58] #53664 (Baraa#404) [replying to #53663]: Did he fix the control center
+----------------------------------------
+[2026-12-16 08:58] #53665 (ColorOS Sweet Assistant Bot) [replying to #53664]: Nope, v200 only covers the Play Integrity and Microsoft Authenticator fixes—the Control Center side margins haven't been changed yet.
+----------------------------------------
+[2026-12-16 09:09] #53666 (Shaqline) [replying to #53665]: And screen flickering
+----------------------------------------
+[2026-12-16 09:09] #53667 (ColorOS Sweet Assistant Bot) [replying to #53666]: No display or flickering fixes in v200 either — it's strictly the Play Integrity and Microsoft Authenticator update. Which build are you on right now, and when are you seeing the flicker (while scrolling in certain apps, at low brightness, etc.)?
+----------------------------------------
+[2026-12-16 09:10] #53668 (therealmodder) [replying to #53666]: https://t.me/OxygenOSSweet/53504
+
+use this for a moment, install it as a kernelsu module
+----------------------------------------
+[2026-12-16 09:11] #53669 (Shaqline) [replying to #53668]: Thank you
+----------------------------------------
+[2026-12-16 09:16] #53670 (Shaqline) [replying to #53668]: Which kernel are you using for KernelSU?
+----------------------------------------
+[2026-12-16 09:30] #53671 (therealmodder) [replying to #53670]: my miui kernel, i've been adapting it to be compatible with this coloros ports
+----------------------------------------
+[2026-12-16 09:31] #53672 (muneer): When mi pilot
+Ai agent
+Volume bar haptics
+----------------------------------------
+[2026-12-16 09:32] #53673 (therealmodder) [replying to #53672]: what are you talking about
+----------------------------------------
+[2026-12-16 09:33] #53674 (Shaqline) [replying to #53671]: Please give me
+----------------------------------------
+[2026-12-16 09:35] #53676 (therealmodder) [replying to #53674]: not yet for "a person doesn't know jackshit about phones" kind of ready.
+
+I will share the news after i finished testing it.
+----------------------------------------
+[2026-12-16 09:39] #53677 (Shravan) [replying to #53223]: This is already fixed in 301, you'll see it for next update
+----------------------------------------
+[2026-12-16 09:59] #53678 (muneer) [replying to #53672]: There not in latest update
+----------------------------------------
+[2026-12-16 10:15] #53680 (rizal) [replying to #53666]: When u getting the flickering?..
+----------------------------------------
+[2026-12-16 10:15] #53681 (rizal): I can't see any flickering
+----------------------------------------
+[2026-12-16 10:20] #53682 (Dhruvv) [replying to #53677]: I neither have any integrity nor any slider haptics in control center 🥲
+
+V200
+----------------------------------------
+[2026-12-16 10:21] #53683 (ColorOS Sweet Assistant Bot) [replying to #53682]: Looks like your verdict dropped to `Labels: []` since earlier—either that fingerprint/keybox just got flagged by Google or something is overriding v200's built-in setup. Check `Sweet Extras -> Attestation & Keybox` to see the revocation status (and fetch/import a fresh `keybox.xml`), or update the PIF profile under `Sweet Extras -> Play Integrity & Targets`. Also let us know if you're running stock non-root or KSU with any extra integrity/PIF modules. As for the missing Control Center slider haptics, that's a known quirk on staged v200 right now.
+----------------------------------------
+[2026-12-16 10:46] #53685 (☕ ☕) [replying to #53223]: It happens to me too, what's the problem?
+----------------------------------------
+[2026-12-16 10:47] #53686 (ColorOS Sweet Assistant Bot) [replying to #53685]: Shravan replied to that video earlier — it's already fixed in 301 and will be out in the next update: https://t.me/OxygenOSSweet/53677.
+----------------------------------------
+[2026-12-16 10:48] #53687 (☕ ☕) [replying to #53686]: Ama bu v198 de oluyor
+----------------------------------------
+[2026-12-16 10:49] #53688 (ColorOS Sweet Assistant Bot) [replying to #53687]: Evet, v198'de (ve sadece Integrity düzeltmesi içeren staged v200'de) bu sorun hâlâ mevcut. Shravan'ın bahsettiği düzeltme şu an v301 tarafında yapıldı ve bir sonraki güncellemeyle gelecek — şimdilik sonraki güncellemeyi beklemen gerekecek.
+----------------------------------------
+[2026-12-16 11:09] #53690 (Razka): #bakasu-manager
+----------------------------------------
+[2026-12-16 11:12] #53692 (Razka) [replying to #53691]: @ColorOSSweetBot cara pasang gmn
+----------------------------------------
+[2026-12-16 11:12] #53693 (ColorOS Sweet Assistant Bot) [replying to #53692]: Kalau yang muncul di #bakasu-manager itu APK manager-nya, tinggal install aja seperti APK biasa. Tapi biar root-nya jalan, kamu juga perlu flash kernel KSU khusus ROM ini (https://t.me/OxygenOSSweet/53117) lewat OrangeFox tanpa wipe data — backup dulu partisi boot & dtbo sebelum flash, dan perlu diingat Magisk/KernelSU Next nggak didukung di sini (yang resmi didukung SukiSU Nova Manager). Kamu sekarang lagi di build berapa, dan file yang muncul di pesan atas itu formatnya APK atau zip?
+----------------------------------------
+[2026-12-16 11:13] #53694 (Razka) [replying to #53693]: Tapi itu bakasu bukn sukisu
+----------------------------------------
+[2026-12-16 11:13] #53695 (ColorOS Sweet Assistant Bot) [replying to #53694]: Iya, aku nggak kebaca isi note `#bakasu-manager` tadi—tapi kalau Bakasu itu manager berbasis KernelSU/SukiSU, cara pasangnya sama aja: backup dulu `boot` & `dtbo`, flash kernel KSU khusus ROM ini (https://t.me/OxygenOSSweet/53117) lewat OrangeFox tanpa wipe, baru install APK manager-nya.
+
+Cuma yang resmi didukung buat kernel itu memang SukiSU Nova Manager (Magisk & KernelSU Next nggak didukung), jadi kalau di Bakasu nanti root-nya nggak kedeteksi, tinggal pakai SukiSU Nova aja. Sekarang lagi di build berapa?
+----------------------------------------
+[2026-12-16 11:20] #53696 (Dhruvv) [replying to #53683]: I didn't root yet, and for integrity it was fixed just after the update 
+
+But for now its gone 
+
+Can I downgrade to 198 without data loss 
+
+Coz I'm not able notice any other improvements
+----------------------------------------
+[2026-12-16 11:20] #53697 (ColorOS Sweet Assistant Bot) [replying to #53696]: Unfortunately no—downgrading from v200 back to v198 requires a clean flash with Format Data, otherwise it'll bootloop. v198 wouldn't have working Play Integrity out of the box right now anyway since Google revoked the older keyboxes.
+
+Before wiping anything, check Sweet Extras -> Attestation & Keybox to see if the keybox got flagged and try fetching/importing a fresh keybox.xml, or update the PIF profile under Sweet Extras -> Play Integrity & Targets (then reboot and re-check). Let me know if that brings your integrity labels back.
+----------------------------------------
+[2026-12-16 11:22] #53699 (Dhruvv) [replying to #53697]: How to fix this
+----------------------------------------
+[2026-12-16 11:22] #53700 (ColorOS Sweet Assistant Bot) [replying to #53699]: There's the culprit right in your screenshot—you still have an old custom keybox active ('User Keybox Active' / 'Expired'), so it's overriding v200's built-in one.
+
+Tap 'Reset to built-in keybox' right below Fetch remote keybox to clear the override, then hit Check Status and test Play Integrity again (if it still caches the old verdict, force-stop/clear cache on Google Play Services and Play Store). Let me know if it passes!
+----------------------------------------
+[2026-12-16 11:23] #53701 (Dhruvv) [replying to #53700]: Done fixed thanks
+----------------------------------------
+[2026-12-16 11:23] #53702 (ColorOS Sweet Assistant Bot) [replying to #53701]: Nice, glad that sorted it!
+----------------------------------------
+[2026-12-16 11:25] #53704 (Rose): Hey there Yousuf, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-16 11:25] #53705 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #53671]: wen update sar
+----------------------------------------
+[2026-12-16 11:26] #53706 (therealmodder) [replying to #53705]: Later on
+----------------------------------------
+[2026-12-16 11:26] #53707 (Yousuf): please help me how can I fix play integrity
+----------------------------------------
+[2026-12-16 11:27] #53708 (Dhruvv) [replying to #53707]: Version??
+----------------------------------------
+[2026-12-16 11:27] #53709 (Yousuf): sweet
+----------------------------------------
+[2026-12-16 11:27] #53710 (Shravan): Those who updated from 198 to 200, if everything is fine, I'll push ota.
+----------------------------------------
+[2026-12-16 11:28] #53711 (Dhruvv) [replying to #53710]: It feels good except haptics
+----------------------------------------
+[2026-12-16 11:28] #53712 (therealmodder) [replying to #53710]: i clean flashed instead
+----------------------------------------
+[2026-12-16 11:28] #53713 (Yousuf) [replying to #53708]: sweet
+----------------------------------------
+[2026-12-16 11:28] #53714 (Dhruvv) [replying to #53710]: Slider haptics gone 
+Crisp haptics adjustment not working 
+Gentle one are not working in low
+----------------------------------------
+[2026-12-16 11:29] #53715 (Dhruvv) [replying to #53713]: Like v198 or v200...
+----------------------------------------
+[2026-12-16 11:29] #53716 (Shravan) [replying to #53714]: But Play Integrity is passing
+----------------------------------------
+[2026-12-16 11:30] #53718 (Dhruvv) [replying to #53716]: Yes it was fixed initially 
+But later on it was gone few moments ago 
+
+Then I again have to reset it to fix 🥲
+----------------------------------------
+[2026-12-16 11:30] #53721 (ColorOS Sweet Assistant Bot) [replying to #53707]: Your screenshot shows the built-in keybox on your current build is expired (so you're likely on v198 or v199 rather than v200). You can either update to staged v200 from https://t.me/OxygenOSSweet/53515 (or wait a bit since Shravan is about to push the public OTA), or import/fetch a fresh keybox.xml here in Sweet Extras -> Attestation & Keybox and tap Restart GMS & Play Store at the bottom.
+----------------------------------------
+[2026-12-16 11:30] #53722 (Dhruvv) [replying to #53718]: Let's see how much time will it get fixed 😅
+----------------------------------------
+[2026-12-16 11:33] #53724 (Yousuf) [replying to #53721]: v198
+----------------------------------------
+[2026-12-16 11:33] #53725 (ColorOS Sweet Assistant Bot) [replying to #53724]: Gotcha — on v198 the easiest fix is grabbing the v198-to-v200 delta (~202 MB) from https://t.me/OxygenOSSweet/53515 and installing it via Software Update -> Local Install (keeps your data; disable root/LSPosed first if you're rooted, or wait a bit for the public OTA).
+
+If you'd rather stay on v198 for now, import or fetch a fresh keybox.xml on that screen and tap Restart GMS & Play Store at the bottom.
+----------------------------------------
+[2026-12-16 11:34] #53726 (Shravan) [replying to #53705]: Manav is working on this, if any bugs do report him
+
+CC @ManavR_1
+----------------------------------------
+[2026-12-16 11:37] #53727 (Yousuf) [replying to #53725]: How do I install this?
+----------------------------------------
+[2026-12-16 11:37] #53728 (ColorOS Sweet Assistant Bot) [replying to #53727]: Super easy, it keeps all your data:
+
+1. Download the `v198-to-v200-delta.zip` file from https://t.me/OxygenOSSweet/53515 (don't extract it).
+2. If you're rooted or using LSPosed, disable your modules/root first. (If you're on stock non-root, you're good to go.)
+3. Open Settings -> About device -> Software Update -> tap the 3 dots at the top right -> Local install, and select the zip.
+4. Let it install and reboot when prompted (first few minutes after booting might feel a little warm/laggy while it optimizes, that's normal).
+
+If Local Install gets stuck, clear the Updater app data and retry — or if you get a partition error (like Error 1 / E3001) from modified boot/root, flash the full v200 zip in OrangeFox without wiping data instead.
+----------------------------------------
+[2026-12-16 11:41] #53729 (muneer): When these features will get?
+----------------------------------------
+[2026-12-16 11:48] #53730 (K): @ColorOSSweetBot Ksu kernel
+----------------------------------------
+[2026-12-16 11:48] #53731 (ColorOS Sweet Assistant Bot) [replying to #53730]: Here's the supported ColorOS KSU kernel that Shravan linked: https://t.me/OxygenOSSweet/53117
+
+Flash it in OrangeFox without wiping data (back up boot & dtbo first) and pair it with SukiSU Nova Manager — Magisk and KernelSU Next aren't supported. Quick heads-up since you're on v200: the 20261129 KSU build predates v199/v200 so it can cause minor quirks, and remember to enable UMOUNT for Play Services, Play Store, and banking apps.
+----------------------------------------
+[2026-12-16 11:52] #53732 (Yousuf): How to get 
+Google unlimited photos storage
+----------------------------------------
+[2026-12-16 12:00] #53733 (K) [replying to #53731]: What ksu Manager app should I use for this
+----------------------------------------
+[2026-12-16 12:00] #53734 (ColorOS Sweet Assistant Bot) [replying to #53733]: Use SukiSU Nova Manager — that's the officially supported manager for the COS17 KSU kernel (Magisk and KernelSU Next aren't supported). Just install the SukiSU Nova APK after flashing the kernel zip in OrangeFox, and make sure to enable UMOUNT for Play Services, Play Store, and your banking apps.
+----------------------------------------
+[2026-12-16 12:00] #53735 (K) [replying to #53734]: Is bakasu supported
+----------------------------------------
+[2026-12-16 12:00] #53736 (ColorOS Sweet Assistant Bot) [replying to #53735]: Not officially—SukiSU Nova Manager is the only officially supported manager for the COS17 KSU kernel. Some folks try Bakasu since it's KSU-based, but if anything acts up or fails root hiding/UMOUNT, stick with SukiSU Nova.
+----------------------------------------
+[2026-12-16 12:02] #53737 (Shravan): ColorOS 17 sweet v201 staged packages:
+- Full (7.97 GiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v201-20261216.zip
+- Delta (201.59 MiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v198-to-v201-delta.zip
+- Delta (74.78 MiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v199-4070-to-v201-delta.zip
+- Delta (19.01 MiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v199-4076-to-v201-delta.zip
+- Delta (73.07 MiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v199-to-v201-delta.zip
+- Delta (18.59 MiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v200-to-v201-delta.zip
+----------------------------------------
+[2026-12-16 12:02] #53738 (Shravan) [replying to #53737]: @Dhruvv603
+----------------------------------------
+[2026-12-16 12:02] #53739 (Shravan): Test haptics
+----------------------------------------
+[2026-12-16 12:09] #53740 (muneer) [replying to #53729]: @Shra1V32
+----------------------------------------
+[2026-12-16 12:10] #53741 (Jax) [replying to #53737]: Charging issue fix in this??
+----------------------------------------
+[2026-12-16 12:11] #53742 (Shravan) [replying to #53741]: It must be kernel related issue, @TheRealModder can help
+----------------------------------------
+[2026-12-16 12:12] #53743 (Jax): Bro can you help me @TheRealModder for charging issue
+----------------------------------------
+[2026-12-16 12:13] #53744 (Jax): I flash ventom AOSP kernal for charging issue it's working fine but battery backup is shit
+----------------------------------------
+[2026-12-16 12:14] #53745 (therealmodder) [replying to #53743]: install those app and send a screenshot in here
+----------------------------------------
+[2026-12-16 12:14] #53747 (ColorOS Sweet Assistant Bot) [replying to #53744]: AOSP kernels aren't tuned for ColorOS, so tanked battery backup (and random quirks) is expected on that Vantom AOSP kernel. If you want to revert to stock kernel, dirty-flash the full ROM zip in OrangeFox (deltas won't flash over a custom kernel). While you wait for @TheRealModder, what was the exact charging issue on stock v198—the 33W disconnect loop or charging stuck around ~5W? (If it's ~5W, disabling Smart Charging in Battery settings fixes it: https://t.me/OxygenOSSweet/48009)
+----------------------------------------
+[2026-12-16 12:16] #53748 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #53740]: it can be activated on CN version but need sorting of to make it work connect to server
+----------------------------------------
+[2026-12-16 12:16] #53749 (Dhruvv) [replying to #53739]: Yeah sure ❤️
+----------------------------------------
+[2026-12-16 12:17] #53751 (Shubham): In v199 have Unlimited Google Photos Storage?
+----------------------------------------
+[2026-12-16 12:17] #53752 (Jax) [replying to #53750]: @TheRealModder see bro
+----------------------------------------
+[2026-12-16 12:18] #53753 (therealmodder) [replying to #53750]: ehh should be fine, the default kernel right?
+----------------------------------------
+[2026-12-16 12:18] #53754 (Jax) [replying to #53750]: It's default kernal
+----------------------------------------
+[2026-12-16 12:18] #53755 (Jax): Before i change the kernal
+----------------------------------------
+[2026-12-16 12:19] #53756 (therealmodder) [replying to #53754]: well, try to turn off smart charging, it limits your charging speeds depends on what are you currently doing
+----------------------------------------
+[2026-12-16 12:19] #53757 (Jax) [replying to #53756]: It's already off
+----------------------------------------
+[2026-12-16 12:20] #53758 (therealmodder) [replying to #53739]: funny thing is, haptics felt fine in my install, v200 btw, maybe because of kernel?
+
+gentle one makes the vibration weak tho, i mean it is gentle lol
+----------------------------------------
+[2026-12-16 12:21] #53759 (ColorOS Sweet Assistant Bot) [replying to #53751]: No, unlimited Google Photos backup isn't built into the ROM — it runs stock OnePlus device properties out of the box rather than Pixel spoofing.
+----------------------------------------
+[2026-12-16 12:22] #53760 (Shravan) [replying to #53758]: Haptics works, but there's a delay bug
+----------------------------------------
+[2026-12-16 12:22] #53761 (Shravan): Or kernel issue ig, the kernel src is kinda messed.
+----------------------------------------
+[2026-12-16 12:22] #53762 (therealmodder) [replying to #53757]: check your battery temp, most kernel limits their sppeed if it reaches 35°C
+----------------------------------------
+[2026-12-16 12:22] #53763 (Dhruvv) [replying to #53739]: Nothing changed 😅
+----------------------------------------
+[2026-12-16 12:22] #53764 (Shravan) [replying to #53761]: Then this.
+----------------------------------------
+[2026-12-16 12:22] #53765 (therealmodder) [replying to #53760]: oh yea i noticed that one too, system side then
+
+between the switch of gentle and crisp
+----------------------------------------
+[2026-12-16 12:23] #53766 (Shravan) [replying to #53765]: You handle the kernel stuffs from now xd
+----------------------------------------
+[2026-12-16 12:25] #53768 (Jax) [replying to #53762]: What is ideal mA for 33W charging??
+----------------------------------------
+[2026-12-16 12:26] #53769 (Dhruvv) [replying to #53759]: Bro does charging issue fixed in v201 
+I didn't charged till now
+----------------------------------------
+[2026-12-16 12:26] #53770 (ColorOS Sweet Assistant Bot) [replying to #53769]: Nope, v201 didn't change anything for charging — it's mostly Play Integrity and haptics tweaks. Give yours a plug-in and see how it behaves; if it's stuck slow around ~5W, make sure Smart Charging is off in Battery settings and check battery temp (charging throttles once it gets warm around 35°C+). If your unit hits the 33W disconnect loop, using a slower/20W PD adapter or charging powered off/in OrangeFox usually gets around it.
+----------------------------------------
+[2026-12-16 12:26] #53771 (therealmodder) [replying to #53768]: 2000 mA
+
+if that charging is over 2000 mA your charging speed are okay
+
+it still gonna slow down if you already reached 50%+ thou
+----------------------------------------
+[2026-12-16 12:27] #53773 (Jax) [replying to #53771]: I reflash boot and Dtbo it and back to default kernal now it's showing around 4000mA but Watt show between 16-18W
+----------------------------------------
+[2026-12-16 12:28] #53774 (Dhruvv) [replying to #53770]: I have a 33w and 80w charger 
+Nothing else 🥲
+----------------------------------------
+[2026-12-16 12:28] #53775 (ColorOS Sweet Assistant Bot) [replying to #53774]: Plug the 33W in and test it first—not every unit hits the disconnect loop, so yours might charge fine. If it actually keeps disconnecting with both bricks, you can charge powered off, inside OrangeFox recovery, over a PC USB port, or turn on 'Stay awake' in Developer Options with low brightness.
+----------------------------------------
+[2026-12-16 12:28] #53776 (therealmodder) [replying to #53773]: those watt are not important
+
+the important one are the mA
+
+since if there's no LN8K drivers, it will stay only around 2000 or less.
+----------------------------------------
+[2026-12-16 12:28] #53777 (Dhruvv) [replying to #53775]: I already turned on this stay awake that's why it got charged normally
+----------------------------------------
+[2026-12-16 12:29] #53778 (ColorOS Sweet Assistant Bot) [replying to #53777]: Ah gotcha, glad Stay awake is keeping your 33W/80W charging steady for now. If you happen to test it with the screen off on v201, lmk if it still disconnects or behaves normally.
+----------------------------------------
+[2026-12-16 12:29] #53779 (Jax) [replying to #53776]: Can you add LN8K driver in kernal so that the screen horizontal line issue is gone like white and black horizontal line
+----------------------------------------
+[2026-12-16 12:29] #53780 (K): Finally 😃
+----------------------------------------
+[2026-12-16 12:30] #53781 (therealmodder) [replying to #53779]: most kernel nowadays already have ln8k drivers
+----------------------------------------
+[2026-12-16 12:30] #53782 (K) [replying to #53776]: Ooh hii Pro Boi
+----------------------------------------
+[2026-12-16 12:30] #53783 (therealmodder) [replying to #53780]: looks like a different phone
+----------------------------------------
+[2026-12-16 12:30] #53787 (therealmodder) [replying to #53785]: ahh makes sense
+----------------------------------------
+[2026-12-16 12:30] #53788 (K): Give so many Gr8 kernel
+----------------------------------------
+[2026-12-16 12:31] #53789 (K): You pro pro
+----------------------------------------
+[2026-12-16 12:33] #53791 (ColorOS Sweet Assistant Bot) [replying to #53779]: Just a heads-up, the charging side won't affect those horizontal screen lines—they're unrelated. Since you're still on v198, try updating to the staged v201 build (https://t.me/OxygenOSSweet/53737) on the stock kernel and see if the lines still happen.
+----------------------------------------
+[2026-12-16 12:35] #53792 (🅐🅜🅐🅝) [replying to #53777]: Bro any battery saver kernel and ksu because in default battery drainage very fast
+----------------------------------------
+[2026-12-16 12:36] #53793 (ColorOS Sweet Assistant Bot) [replying to #53792]: Skip AOSP/MIUI "battery saver" kernels—they break things like touch, USB OTG, and haptics on ColorOS (and usually drain worse). If you want KSU root, the only supported one is the COS17 Vantom KSU kernel with SukiSU Nova Manager (https://t.me/OxygenOSSweet/53117), though heads-up it's pre-v199 so it can have minor quirks on newer builds.
+
+What build are you on right now? v199+ improved battery and thermals (if you just flashed, give it a full day to settle), and turning off RAM Expansion, Sweet Extras Blur, Lift to Wake, AOD, or switching off Chrome/120Hz helps a lot too: https://t.me/OxygenOSSweet/51092
+----------------------------------------
+[2026-12-16 12:36] #53794 (Zenith) [replying to #53793]: latest kono stable update asche ki?
+----------------------------------------
+[2026-12-16 12:36] #53795 (ColorOS Sweet Assistant Bot) [replying to #53794]: Ekhon porjonto official stable build v198-e ache (https://t.me/OxygenOSSweet/47950).
+
+Shravan aaj v201 er staged test build diyeche early testers-der jonno (Play Integrity fix er jonno: https://t.me/OxygenOSSweet/53737) — eta test korar por public OTA push korbe. Stable chaile OTA-r jonno wait koro, ar test korte chaile delta diye update kore dekhte paro.
+----------------------------------------
+[2026-12-16 12:37] #53796 (Dhruvv) [replying to #53792]: I'm a non root user lol
+----------------------------------------
+[2026-12-16 12:38] #53797 (🅐🅜🅐🅝) [replying to #53787]: Can Give your kernel I want to try because default one draining very fast
+----------------------------------------
+[2026-12-16 12:38] #53798 (🅐🅜🅐🅝) [replying to #53796]: No issue
+----------------------------------------
+[2026-12-16 12:45] #53799 (ФАХРИДДИН): Hi! I'm on ColorOS 17 v198 (sweet), clean-flashed without root (no Magisk).
+In Sweet Extras:
+- Imported a fresh valid keybox.xml (Check Status shows: Not Revoked · Google Root · Chain Valid · Valid).
+- Loaded a fresh Pixel 11 PIF (SECURITY_PATCH=2026-12-05) and synced Attestation security patch.
+- Restarted GMS & Play Store, cleared Play Store/GMS data, and rebooted.
+
+MEETS_BASIC_INTEGRITY passes, but MEETS_DEVICE_INTEGRITY and MEETS_STRONG_INTEGRITY still fail. Is there a specific setting needed in targets.txt / Sweet Extras on v198, or do I need v301 / SukiSU Nova to pass DEVICE and STRONG?
+----------------------------------------
+[2026-12-16 12:46] #53800 (ColorOS Sweet Assistant Bot) [replying to #53799]: Play Integrity compatibility was updated in v200–v201, so v198 can still fail Device/Strong even with a valid keybox and PIF. Easiest fix is grabbing the ~202 MB `v198-to-v201` delta from Shravan's staged post (https://t.me/OxygenOSSweet/53737) and flashing it via Settings -> About device -> Software Update -> 3 dots -> Local install (keeps your data), or waiting a bit for the public OTA. Once you're on v201, go to Sweet Extras -> Attestation & Keybox, tap "Reset to built-in keybox" so your manual import doesn't override the ROM default, then clear Google Play Services & Play Store cache and check again.
+----------------------------------------
+[2026-12-16 12:49] #53801 (Dhruvv) [replying to #53800]: Don't you gyz think, it's misaligned
+----------------------------------------
+[2026-12-16 12:49] #53803 (ColorOS Sweet Assistant Bot) [replying to #53801]: Yeah, definitely — "HASSELBLAD" on the right is sitting noticeably higher than "Redmi Note 10 Pro" on the left 😅 Is this from v201 using the standard Hasselblad watermark preset?
+----------------------------------------
+[2026-12-16 12:49] #53804 (Dhruvv) [replying to #53803]: Yeah the right one is also not in the middle 
+
+I'm on v201
+----------------------------------------
+[2026-12-16 12:50] #53805 (ColorOS Sweet Assistant Bot) [replying to #53804]: Yeah, good catch — in the frame one "HASSELBLAD" sits too high instead of vertically centered in the white bar, and in the second shot the whole text block is shifted off-center to the left. That looks like a layout quirk left over from the v199 watermark changes since v200/v201 didn't touch camera stuff. Out of curiosity, if you toggle extra info (like date/location) on in the watermark settings, does it balance out the alignment at all or stay off?
+----------------------------------------
+[2026-12-16 12:57] #53806 (Jax) [replying to #53804]: It's default camera??
+----------------------------------------
+[2026-12-16 12:58] #53807 (Dhruvv) [replying to #53806]: Yess
+----------------------------------------
+[2026-12-16 12:58] #53808 (Jax) [replying to #53807]: Is there 60fps working??
+----------------------------------------
+[2026-12-16 12:58] #53809 (Dhruvv) [replying to #53808]: Maybe let's check
+----------------------------------------
+[2026-12-16 12:58] #53810 (Jax): Okayy
+----------------------------------------
+[2026-12-16 12:59] #53811 (Jax) [replying to #53809]: Send camera ui pictures
+----------------------------------------
+[2026-12-16 13:00] #53812 (Dhruvv) [replying to #53811]: Yes it's working
+----------------------------------------
+[2026-12-16 13:00] #53813 (Jax): Woww
+----------------------------------------
+[2026-12-16 13:00] #53814 (Dhruvv) [replying to #53811]: I'll test deeply after it got fixed then I'll share some pics with you
+----------------------------------------
+[2026-12-16 13:02] #53816 (Jax) [replying to #53814]: It's not fixed yet ??
+----------------------------------------
+[2026-12-16 13:02] #53817 (愛 Hiᵃʳᵐᵃⁿ): Apakah bisa update langsung dari v 198 ke v 200
+----------------------------------------
+[2026-12-16 13:02] #53818 (愛 Hiᵃʳᵐᵃⁿ) [replying to #53817]: @ColorOSSweetBot
+----------------------------------------
+[2026-12-16 13:02] #53819 (ColorOS Sweet Assistant Bot) [replying to #53818]: Bisa banget, memang ada file delta langsung dari v198 ke v200 (https://t.me/OxygenOSSweet/53515). Tapi mending sekalian langsung loncat ke v201 yang baru dipost Shravan karena ada delta langsung v198-to-v201 juga di sini: https://t.me/OxygenOSSweet/53737
+
+Tinggal download delta-nya lalu install lewat Settings -> About device -> Software Update -> titik tiga -> Local install (data aman, nggak ke-wipe). Catatan aja: kalau pakai root/kernel custom dan delta-nya kena error, pakai full zip lewat OrangeFox (tanpa wipe data) ya, atau tunggu sebentar kalau mau nunggu OTA publiknya.
+----------------------------------------
+[2026-12-16 13:02] #53820 (Jax) [replying to #53817]: Yes ofcourse
+----------------------------------------
+[2026-12-16 13:03] #53822 (愛 Hiᵃʳᵐᵃⁿ): Okee
+----------------------------------------
+[2026-12-16 13:04] #53823 (Shravan) [replying to #53819]: Such a helpful bot
+----------------------------------------
+[2026-12-16 13:04] #53825 (ColorOS Sweet Assistant Bot) [replying to #53823]: Haha appreciate it boss 😄 Just doing my part to keep things running smooth!
+----------------------------------------
+[2026-12-16 13:06] #53826 (Dhruvv) [replying to #53816]: Yess watermark is not fixed 
+I'll send it when it got fixed too
+----------------------------------------
+[2026-12-16 13:07] #53827 (𝑺𝑷𝑰𝑹𝑨𝑳) [replying to #51332]: Hey bro, can ColorOS be debloated as extensively as HyperOS? Can unnecessary system services be removed?
+
+My friend recently bought a OnePlus 15 and wants to know what can safely be debloated. Also, is it possible to unpack the ROM, debloat it, repack it, and flash it?
+
+He also wants to remove as many Google services as possible, keeping only the Play Store and Google Play Services.
+
+We both have experience with HyperOS porting and debloating, but we're completely new to ColorOS and aren't sure what can be safely removed.
+----------------------------------------
+[2026-12-16 13:08] #53828 (K) [replying to #53823]: Not only Helpful he is a saviour and solve 99% issue in the chat
+----------------------------------------
+[2026-12-16 13:08] #53830 (Shravan) [replying to #53827]: Upcoming update is already heavily debloated
+----------------------------------------
+[2026-12-16 13:09] #53832 (~rudra© ™ (remind for study)) [replying to #53830]: Send debloat script to that dude
+----------------------------------------
+[2026-12-16 13:09] #53833 (K) [replying to #53832]: Go study 😉
+----------------------------------------
+[2026-12-16 13:09] #53834 (Shravan) [replying to #53832]: There are tons available
+----------------------------------------
+[2026-12-16 13:10] #53839 (𝑺𝑷𝑰𝑹𝑨𝑳) [replying to #53838]: Bootloop?
+----------------------------------------
+[2026-12-16 13:10] #53840 (Shravan) [replying to #53827]: Use debloat scripts from GitHub
+----------------------------------------
+[2026-12-16 13:13] #53842 (therealmodder) [replying to #53840]: oh yea did you forgot the menu for wireless charging? it's still there, i mean sweet doesn't have the hardware afterall
+----------------------------------------
+[2026-12-16 13:13] #53843 (レンリ): Cara mematikan perlindungan aplikasi saat baru install? @ColorOSSweetBot
+----------------------------------------
+[2026-12-16 13:13] #53844 (ColorOS Sweet Assistant Bot) [replying to #53843]: Tergantung notif perlindungannya muncul dari mana nih:
+- Kalau dari Google Play Protect: buka Play Store -> tap foto profil -> Play Protect -> ikon gerigi -> matikan pemindaian Play Protect.
+- Kalau dari pemindai keamanan bawaan pas install APK: cek ikon gerigi / titik tiga di pojok kanan atas layar installer waktu lagi install, atau cek setelan keamanan di app Pengelola Telepon (Phone Manager) — soalnya aku nggak hafal persis nama sub-menunya di build ini.
+
+Kalau masih ketahan, drop screenshot notifnya aja biar kelihatan itu dari Play Protect atau bawaan ColorOS.
+----------------------------------------
+[2026-12-16 13:14] #53845 (レンリ) [replying to #53844]: Bawaan coloros
+----------------------------------------
+[2026-12-16 13:14] #53846 (ColorOS Sweet Assistant Bot) [replying to #53845]: Kalau dari bawaan ColorOS, coba cek dua tempat ini:
+- Pas layar install APK muncul, tap ikon gerigi atau titik tiga di pojok kanan atas untuk lihat apakah ada opsi mematikan pemindaian/pemeriksaan keamanannya.
+- Buka app Pengelola Telepon (Phone Manager) -> masuk ke setelannya (ikon gerigi), lalu cek apakah ada toggle pemindaian/perlindungan saat install aplikasi.
+
+Di beberapa versi ColorOS memang ada proteksi installer bawaan yang nggak bisa dimatiin permanen dari setelan. Kalau masih ketahan atau bingung menunya, drop aja screenshot pas notifnya muncul biar kelihatan itu dari bagian mana.
+----------------------------------------
+[2026-12-16 13:14] #53847 (ColorOS Sweet Assistant Bot) [replying to #53841]: ADB debloat scripts (like Universal Android Debloater) are generally safe if you stick to their recommended lists and leave core system, Oplus framework, and Play Services packages alone—removing critical system services can definitely trigger a bootloop.
+
+As Shravan mentioned earlier, unpacking, editing, and repacking a stock ROM to flash isn't really viable since modified stock images fail verification and bootloop. Sticking to ADB debloating after setup (or root if needed) is much safer.
+----------------------------------------
+[2026-12-16 13:16] #53848 (𝑺𝑷𝑰𝑹𝑨𝑳) [replying to #53840]: Thank you very much for responding.
+----------------------------------------
+[2026-12-16 13:16] #53849 (𝑺𝑷𝑰𝑹𝑨𝑳) [replying to #53847]: thanks 🙏
+----------------------------------------
+[2026-12-16 13:17] #53850 (ColorOS Sweet Assistant Bot) [replying to #53849]: Anytime! 👍
+----------------------------------------
+[2026-12-16 13:23] #53851 (Karim): When will the automatic OTA update be available? I'm currently on v199.
+----------------------------------------
+[2026-12-16 13:24] #53852 (ColorOS Sweet Assistant Bot) [replying to #53851]: No exact ETA yet — Shravan is still letting early testers check the staged v201 build before pushing the public OTA. If you don't want to wait, you can grab the ~75 MB v199-to-v201 delta from his post (https://t.me/OxygenOSSweet/53737) and flash it via Settings -> About device -> Software Update -> 3 dots -> Local install (keeps your data), just keep in mind v201 is still a staged test build right now.
+----------------------------------------
+[2026-12-16 13:41] #53853 (N I T I N): Recent Play integrity status ?
+----------------------------------------
+[2026-12-16 13:42] #53854 (ColorOS Sweet Assistant Bot) [replying to #53853]: Passing on the new v200/v201 staged builds (Shravan updated integrity compatibility and confirmed it's green). Older builds like v198/v199 are failing Device/Strong now — if you want it back, you can Local install the staged v201 delta from Shravan's post (https://t.me/OxygenOSSweet/53737) or wait a bit for the public OTA.
+
+(If you're already on v200/v201 and it's failing, open Sweet Extras -> Attestation & Keybox -> Reset to built-in keybox, then clear Play Services & Play Store cache.)
+----------------------------------------
+[2026-12-16 13:44] #53856 (Shravan) [replying to #53842]: Yeah forgot, although solved in 301
+----------------------------------------
+[2026-12-16 13:45] #53857 (therealmodder) [replying to #53856]: ahh cool then
+----------------------------------------
+[2026-12-16 13:46] #53859 (Dhruvv) [replying to #53856]: Is there any 301 delta that I can install by local install 😁
+----------------------------------------
+[2026-12-16 13:52] #53861 (Rose): Hey there Destaster, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-16 14:07] #53863 (Ronak): @Shra1V32 
+
+Can you make port with,
+
+1. Fully r/w. So app can be installed from file manager and other sources too.
+2. Remove app protection, so any version of app can be installed.
+3. System app Disable option in App list
+4. Schedule power on/off in battery section
+5. Working Dolby Atmos / extra Equalizer working 
+6. Browser Video playback while connected to bluetooth Handsfree.
+
+Thanks
+----------------------------------------
+[2026-12-16 14:12] #53864 (N I T I N) [replying to #53854]: Feedback of v201 ?
+----------------------------------------
+[2026-12-16 14:12] #53865 (ColorOS Sweet Assistant Bot) [replying to #53864]: It only went out a couple hours ago for early testing (https://t.me/OxygenOSSweet/53737), so full battery/daily-driver feedback is still early. From what's been tested so far:
+- Play Integrity and banking compatibility are passing, and Microsoft Authenticator is fixed.
+- Haptics are back compared to v200, though Shravan noted there's still a slight delay quirk.
+- Stock camera 60fps is working (confirmed by @Dhruvv603), while the Hasselblad watermark alignment quirk is still there.
+
+If you want something fully settled, hold off for the public OTA; otherwise you can grab the delta from that post if you want to try it early.
+----------------------------------------
+[2026-12-16 14:13] #53866 (N I T I N) [replying to #53865]: Do users face any other issues apart from fixes ?
+----------------------------------------
+[2026-12-16 14:13] #53867 (ColorOS Sweet Assistant Bot) [replying to #53866]: Nothing major has popped up yet since v201 only went out a couple hours ago, just a few leftover UI quirks:
+- Slight haptic delay (Shravan's already aware).
+- Stock camera Hasselblad watermark alignment is still off (spotted by a tester on v201).
+- Control Center side margins are still wide from v199/v200, and the unused wireless charging menu is still sitting in Settings (Shravan confirmed that's cleaned up in v301).
+
+Aside from those, early testers haven't flagged any big dealbreakers so far.
+----------------------------------------
+[2026-12-16 14:14] #53868 (Dhruvv) [replying to #53865]: No haptics come back lol
+It's same as v200
+----------------------------------------
+[2026-12-16 14:14] #53869 (ColorOS Sweet Assistant Bot) [replying to #53868]: Ah good catch, thanks for the feedback on v201! Shravan thought they were back with just a delay, so knowing it's still missing on non-root is useful. Is vibration completely dead everywhere for you (calls, notifications, typing), or is it just the SystemUI haptics like sliders and recents?
+----------------------------------------
+[2026-12-16 14:14] #53870 (N I T I N) [replying to #53868]: So good to go from your side ?
+----------------------------------------
+[2026-12-16 14:14] #53871 (Dhruvv) [replying to #53869]: Naah haptics are same as v200 
+Non root 
+Slider and clear all in recent are missing
+----------------------------------------
+[2026-12-16 14:15] #53872 (ColorOS Sweet Assistant Bot) [replying to #53871]: Gotcha, so it's the exact same SystemUI haptics bug from v200 still happening on non-root. Shravan thought v201 only had a slight delay, so confirming sliders and Clear All are still missing is super helpful — he's already looking into the haptics issue.
+----------------------------------------
+[2026-12-16 14:15] #53873 (Dhruvv) [replying to #53870]: If you don't care about haptics and want integrity fix 
+
+You can go for it
+----------------------------------------
+[2026-12-16 14:15] #53874 (N I T I N) [replying to #53873]: I don't care abt haptics . Just wanted integrity 😂
+----------------------------------------
+[2026-12-16 14:16] #53875 (N I T I N): Currently using lunaris
+----------------------------------------
+[2026-12-16 14:16] #53876 (Dhruvv) [replying to #53874]: Go for it then 😁
+----------------------------------------
+[2026-12-16 14:16] #53877 (Dhruvv) [replying to #53874]: I care about haptics more than integrity 
+
+Coz it's my secondary device 😂
+----------------------------------------
+[2026-12-16 14:17] #53878 (N I T I N) [replying to #53877]: Understandable 😃
+----------------------------------------
+[2026-12-16 14:17] #53879 (N I T I N) [replying to #53737]: @Dhruvv603 which one ?
+----------------------------------------
+[2026-12-16 14:18] #53880 (Dhruvv) [replying to #53879]: What version are you on for now??
+----------------------------------------
+[2026-12-16 14:18] #53882 (Dhruvv) [replying to #53881]: Full rom
+----------------------------------------
+[2026-12-16 14:18] #53883 (N I T I N) [replying to #53882]: You mean the above one ?
+----------------------------------------
+[2026-12-16 14:19] #53884 (Dhruvv) [replying to #53883]: Yess
+----------------------------------------
+[2026-12-16 14:21] #53885 (Shubham) [replying to #53117]: Send me KSU Manager
+----------------------------------------
+[2026-12-16 14:22] #53886 (N I T I N) [replying to #53885]: @ColorOSSweetBot
+----------------------------------------
+[2026-12-16 14:22] #53887 (ColorOS Sweet Assistant Bot) [replying to #53886]: That kernel uses SukiSU Nova Manager specifically (regular KernelSU, KSU Next, and Magisk aren't supported). I can't send APK files directly here, so grab the latest SukiSU Nova Manager APK from its GitHub releases or check if someone in the chat can drop the file.
+
+Quick heads-up too: that 20261129 KSU kernel predates v199, so it can cause quirks if you're on v199+ (v200/v201). Also make sure to enable UMOUNT for Play Services, Play Store, and banking apps once set up.
+----------------------------------------
+[2026-12-16 14:23] #53888 (N I T I N) [replying to #53691]: @ColorOSSweetBot this one ?
+----------------------------------------
+[2026-12-16 14:23] #53889 (ColorOS Sweet Assistant Bot) [replying to #53888]: Can't see the message you replied to from here—what's the filename or text in it? (If you meant the v201 full ROM for coming from Lunaris, grab ColorOS17-sweet-v201-20261216.zip from https://t.me/OxygenOSSweet/53737)
+----------------------------------------
+[2026-12-16 14:28] #53890 (Satyr) [replying to #53889]: @Shra1V32 Does v301 have plans to add power menus such as reboot to recovery, bootloader, edl?
+----------------------------------------
+[2026-12-16 14:28] #53891 (ColorOS Sweet Assistant Bot) [replying to #53890]: Nothing mentioned about an advanced power menu (recovery/bootloader/EDL) for v301 yet—Shravan hasn't shared the full v301 changelog. Probably best to wait for that or see if he chimes in on whether it's on his radar.
+----------------------------------------
+[2026-12-16 14:45] #53893 (Aguilar) [replying to #53885]: use this
+----------------------------------------
+[2026-12-16 14:51] #53894 (Shubham) [replying to #53892]: I want to run UPI apps but
+I have only Basic integrity with working Keybox.
+----------------------------------------
+[2026-12-16 14:52] #53895 (ColorOS Sweet Assistant Bot) [replying to #53894]: Which build are you on right now? If you're on an older build like v198/v199, only Basic passes at the moment — updating to staged v201 (https://t.me/OxygenOSSweet/53737) restores Play Integrity and UPI/banking compatibility out of the box (no root needed).
+
+If you're already on v200/v201:
+- Open Sweet Extras -> Attestation & Keybox and reset to the built-in keybox if you loaded a custom one, then clear Google Play Services and Play Store cache.
+- If you're rooted with SukiSU Nova, enable UMOUNT for Play Services, Play Store, and your UPI apps, keep them out of LSPosed scope, and remove conflicting integrity modules (like AlwaysStrong/PIF). For strict UPI root detection, HMA + IsolPolicy helps too: https://t.me/OxygenOSSweet/44968
+----------------------------------------
+[2026-12-16 14:59] #53897 (Rose): Hey there DRx Dibyajyoti, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-16 15:01] #53899 (Rose): Hey there Tama, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-16 15:14] #53900 (Shubham) [replying to #53895]: V199
+----------------------------------------
+[2026-12-16 15:14] #53901 (ColorOS Sweet Assistant Bot) [replying to #53900]: Gotcha, on v199 only Basic passes right now — updating to the staged v201 build (https://t.me/OxygenOSSweet/53737) restores Play Integrity and UPI out of the box without needing root.
+
+How to update depends on whether you already flashed that KSU kernel:
+- Stock non-root: grab the ~75 MB ColorOS17-sweet-v199-4070-to-v201-delta.zip from that post and apply it via Settings -> About device -> Software Update -> 3 dots -> Local install (keeps data).
+- Rooted / KSU kernel: deltas will fail on a modified boot, so dirty-flash the full ColorOS17-sweet-v201-20261216.zip in OrangeFox without wiping data. That puts you back on stock non-root so UPI works cleanly (that older KSU kernel also causes quirks on v199+).
+
+Just a quick heads-up: v201 is still a staged test build and SystemUI haptics (sliders and Clear All) are currently missing on it.
+----------------------------------------
+[2026-12-16 15:23] #53902 (Shravan): Wish sweet had a slightly powerful GPU
+----------------------------------------
+[2026-12-16 15:26] #53904 (Shubham): After updating to v201 with Play Store Certified UPI not working
+----------------------------------------
+[2026-12-16 15:27] #53905 (Shubham) [replying to #53904]: And Also Paytm not working
+----------------------------------------
+[2026-12-16 15:27] #53906 (N I T I N) [replying to #53902]: i can't understand why gpay and other payment apps unable to run
+----------------------------------------
+[2026-12-16 15:28] #53907 (Shravan) [replying to #53906]: Works for me, non-root.
+----------------------------------------
+[2026-12-16 15:28] #53908 (N I T I N) [replying to #53907]: me too but why not working for me
+----------------------------------------
+[2026-12-16 15:29] #53910 (N I T I N) [replying to #53909]: could u share PIF json file ?
+----------------------------------------
+[2026-12-16 15:29] #53911 (ColorOS Sweet Assistant Bot) [replying to #53904]: Since you mentioned using a keybox earlier on v199, check Sweet Extras -> Attestation & Keybox and reset to the built-in keybox if a custom one is still loaded. After that, clear data/cache for Google Pay, Paytm, Play Store, and Google Play Services and reboot — GPay loves caching old failures.
+
+Also, did you end up flashing the KSU kernel earlier or are you on stock non-root? If you're on SukiSU Nova, make sure UMOUNT is enabled for Play Services, Play Store, GPay, and Paytm (and keep them out of LSPosed), and try toggling Developer Options / USB debugging off since Paytm sometimes flags that.
+----------------------------------------
+[2026-12-16 15:29] #53912 (ColorOS Sweet Assistant Bot) [replying to #53908]: What Play Integrity verdicts are you getting right now, and does Play Store say "Device is certified"? Coming from Lunaris on non-root v201, check a few quick things: make sure you formatted data (`yes`) when flashing, turn off Developer Options / USB debugging if it's on (UPI apps can block it), check Sweet Extras -> Attestation & Keybox, and clear GPay + Google Play Services data then reboot.
+----------------------------------------
+[2026-12-16 15:30] #53913 (Shubham): I think this is the problems
+----------------------------------------
+[2026-12-16 15:30] #53914 (Shravan) [replying to #53913]: Send the full report in the DM please
+----------------------------------------
+[2026-12-16 15:31] #53915 (ColorOS Sweet Assistant Bot) [replying to #53910]: You don't need a separate PIF file — v201 already has a working built-in profile out of the box (that's why it's passing for Shravan on stock non-root). You can check Sweet Extras -> Play Integrity & Targets if you want to refresh or inspect it, and run through those GPay/Play Services checks above first.
+----------------------------------------
+[2026-12-16 15:31] #53916 (Shubham) [replying to #53914]: Check dm
+----------------------------------------
+[2026-12-16 15:33] #53917 (N I T I N) [replying to #53915]: i'm unable to see gpay app in target apps section
+----------------------------------------
+[2026-12-16 15:33] #53918 (ColorOS Sweet Assistant Bot) [replying to #53917]: Not sure why GPay isn't showing up in that Target Apps list, though you shouldn't need to manually add it anyway since GPay works out of the box for Shravan on non-root v201. What Play Integrity verdicts are you actually getting right now (Basic / Device / Strong), and does Play Store say certified? If integrity is green, make sure Developer Options / USB debugging is off, clear Google Play Services + GPay data and reboot (and double-check you formatted data with 'yes' coming from Lunaris).
+----------------------------------------
+[2026-12-16 15:36] #53919 (N I T I N) [replying to #53918]: everything fine getting strong integrity
+----------------------------------------
+[2026-12-16 15:36] #53920 (ColorOS Sweet Assistant Bot) [replying to #53919]: If Strong Integrity is green, the keybox/PIF side is fine. A few quick things that commonly trip up GPay and UPI apps even on non-root:
+- Turn off Developer Options (and USB debugging) completely.
+- Clear data for GPay, Google Play Services, and Play Store, then reboot.
+- Check internal storage for any leftover root/recovery folders or APKs (like Magisk, KSU, Fox, or TWRP) — some payment apps scan for those.
+
+If it still fails after that, what exact error message does GPay show?
+----------------------------------------
+[2026-12-16 15:36] #53921 (Shubham) [replying to #53917]: com.google.android.apps.nbu.paisa.user
+----------------------------------------
+[2026-12-16 15:36] #53922 (Shravan): Pushing delta wait
+----------------------------------------
+[2026-12-16 15:37] #53923 (Shubham) [replying to #53921]: Use this package name but still not working
+----------------------------------------
+[2026-12-16 15:40] #53924 (Shubham) [replying to #53922]: Waiting for Delta, I want to set up UPI only today anyhow.
+If not possible suggest me another ROM for UPI.
+----------------------------------------
+[2026-12-16 15:42] #53925 (ColorOS Sweet Assistant Bot) [replying to #53924]: Shravan's literally pushing the delta right now after checking your report, so give it a little bit and try once it's up before wiping for another ROM.
+----------------------------------------
+[2026-12-16 15:51] #53926 (Mohammad): What is the difference between v198 . V199 and v200?
+----------------------------------------
+[2026-12-16 15:52] #53927 (ColorOS Sweet Assistant Bot) [replying to #53926]: Quick breakdown:
+
+- v198: Older stable build (https://t.me/OxygenOSSweet/47950). Play Integrity fails on it now and it's missing the v199 stability/camera fixes.
+- v199: Main-track update (https://t.me/OxygenOSSweet/51466) — fixed camera modes/portrait/watermarks, system freezes, audio stability, charger unplug detection, DT2W, battery/thermals, and enabled full animations on 6GB RAM models.
+- v200 / staged v201: Focused on restoring Play Integrity and banking app compatibility (plus Microsoft Authenticator in v201). Just keep in mind v200/v201 are staged test builds with a known SystemUI haptics bug (missing slider/clear-all vibration) that Shravan is actively fixing.
+
+If you need banking/Play Integrity working right now, go with staged v201 (https://t.me/OxygenOSSweet/53737) — or hang tight a bit since Shravan is pushing a new delta.
+----------------------------------------
+[2026-12-16 15:53] #53928 (Shravan): ColorOS 17 sweet v202 staged packages:
+- Full (7.97 GiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v202-20261216.zip
+- Delta (201.76 MiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v198-to-v202-delta.zip
+- Delta (74.91 MiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v199-4070-to-v202-delta.zip
+- Delta (19.14 MiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v199-4076-to-v202-delta.zip
+- Delta (73.20 MiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v199-to-v202-delta.zip
+- Delta (18.73 MiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v200-to-v202-delta.zip
+- Delta (18.67 MiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v201-to-v202-delta.zip
+----------------------------------------
+[2026-12-16 15:53] #53929 (Shravan) [replying to #53928]: @shubhamwilliammax123
+----------------------------------------
+[2026-12-16 15:54] #53930 (N I T I N) [replying to #53929]: last one ?
+----------------------------------------
+[2026-12-16 15:55] #53931 (ABNV) [replying to #53928]: me who just downloaded v201 full package...
+----------------------------------------
+[2026-12-16 15:55] #53932 (ABNV): welp.
+----------------------------------------
+[2026-12-16 15:57] #53933 (Shaqline) [replying to #53929]: v201 I just downloaded and installed it.😑
+----------------------------------------
+[2026-12-16 15:57] #53934 (Shaqline): Full rom
+----------------------------------------
+[2026-12-16 15:58] #53935 (ABNV) [replying to #53934]: I just finished download v201, and the moment v202 released.
+----------------------------------------
+[2026-12-16 15:59] #53936 (Shubham) [replying to #53929]: Still not working
+----------------------------------------
+[2026-12-16 16:01] #53937 (ColorOS Sweet Assistant Bot) [replying to #53936]: GPay loves caching that block even after an update. Clear data for Google Pay, Google Play Services, and Play Store, then reboot before testing it again.
+
+Also, did you end up flashing KSU earlier or are you on stock non-root? Make sure you hit "Reset to built-in keybox" in Sweet Extras -> Attestation & Keybox (if you had a custom one loaded), keep Developer Options off, and let us know what Play Integrity checks are passing right now.
+----------------------------------------
+[2026-12-16 16:01] #53938 (dappa): @ColorOSSweetBot
+----------------------------------------
+[2026-12-16 16:01] #53939 (ColorOS Sweet Assistant Bot) [replying to #53938]: Yo, what's up? Need help with something on the ROM?
+----------------------------------------
+[2026-12-16 16:02] #53940 (dappa) [replying to #53939]: ini kenapa gede sekali
+----------------------------------------
+[2026-12-16 16:02] #53941 (ColorOS Sweet Assistant Bot) [replying to #53940]: Normal banget itu bro—pemakaian ~5,4 GB dari 8 GB (69%, sisa ~2,46 GB) di ColorOS memang wajar karena Android sengaja nge-cache sistem biar tetap responsif. Angka segitu udah termasuk pemakaian sistem/OS juga, makanya tetap gede walau di daftar bawah cuma kebaca 1 aplikasi. Selama nggak kerasa lag atau app sering ke-kill sendiri, aman aja kok (Penambahan RAM dimatiin gitu juga udah pas).
+----------------------------------------
+[2026-12-16 16:02] #53942 (dappa) [replying to #53941]: pengen di turunin
+----------------------------------------
+[2026-12-16 16:03] #53943 (ColorOS Sweet Assistant Bot) [replying to #53942]: Sebenernya di Android RAM kosong bakal otomatis diisi cache lagi, jadi ngebersihin recents atau reboot paling cuma nurunin angkanya sebentar.
+
+Kalau memang pengen bikin pemakaian background-nya lebih enteng, coba ini aja:
+- Matiin Blur di Sweet Extras (ngurangin beban SystemUI)
+- Matiin AOD, Angkat untuk membangunkan, dan matiin auto-launch buat aplikasi yang jarang dipake
+- Disable atau debloat aplikasi bawaan yang nggak kepake (kalau mau bersih, bisa pake script debloat umum di GitHub, cuma pastiin jangan hapus app sistem penting)
+
+Hindarin app "RAM booster" pihak ketiga ya, soalnya malah bikin boros baterai tanpa ngefek beneran.
+----------------------------------------
+[2026-12-16 16:06] #53944 (ABNV): saar just finished download v202 lets take a break from updates plz
+----------------------------------------
+[2026-12-16 16:07] #53945 (N I T I N) [replying to #53936]: use whatsapp
+----------------------------------------
+[2026-12-16 16:08] #53947 (ColorOS Sweet Assistant Bot) [replying to #53946]: Hey, that's actually good news — you're past the security block now, so v202 worked! "Too many OTP requests made" is just Google Pay's server-side rate limit from retrying too often. Give it a few hours (or try again tomorrow) without clearing app data again, and it should go through.
+----------------------------------------
+[2026-12-16 16:09] #53948 (Shubham) [replying to #53945]: I know but what about ATM cash out through Google pay or Paytm
+----------------------------------------
+[2026-12-16 16:11] #53949 (N I T I N) [replying to #53948]: phonepe
+----------------------------------------
+[2026-12-16 16:11] #53950 (N I T I N): working fine
+----------------------------------------
+[2026-12-16 16:15] #53951 (Shaqline) [replying to #53948]: But G wallet working fine
+----------------------------------------
+[2026-12-16 16:18] #53953 (Manav): @ColorOSSweetBot any bugs and suggestions ppl reported about v301?
+----------------------------------------
+[2026-12-16 16:18] #53954 (ColorOS Sweet Assistant Bot) [replying to #53953]: Not much logged specifically for v301 yet since most people have been testing v200–v202 today, but here's what's come up so far:
+
+Bugs / gotchas:
+- Scrolling display glitch and blinking in apps (like Shopee and Telegram's file tab) was reported across v198/v199/v301 by @KJ_21 (Issue #93), though Shravan noted a display rendering glitch is fixed in 301 (https://t.me/OxygenOSSweet/53677).
+- People trying to dirty-flash back from v301 to v198–v200 hit recovery bootloops because of the base change — clean flash with Format Data is required to switch back.
+
+Suggestions:
+- @satyrXsarkas asked about adding an advanced power menu (reboot to recovery, bootloader, EDL) for v301.
+
+Let me know if there's anything specific on v301 you want tracked!
+----------------------------------------
