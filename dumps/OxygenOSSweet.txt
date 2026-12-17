@@ -25121,3 +25121,111 @@ Just back up your stock boot/dtbo first since that kernel predates v199 and can 
 ----------------------------------------
 [2026-12-16 23:25] #54054 (Rose): Hey there XJ, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
+[2026-12-17 01:07] #54055 (Shubham): Gpay still not working in v202
+----------------------------------------
+[2026-12-17 01:08] #54056 (ColorOS Sweet Assistant Bot) [replying to #54055]: Are you currently on stock non-root or still running the KSU kernel, and what exact screen/error is GPay throwing?
+
+A couple quick things to verify on v202 non-root:
+- In Sweet Extras -> Attestation & Keybox, make sure it's reset to the built-in keybox and shows unrevoked.
+- Turn off Developer Options, remove any leftover TWRP/Fox/KSU/Magisk folders or APKs from internal storage, then clear data for GPay and Google Play Services and reboot.
+----------------------------------------
+[2026-12-17 01:14] #54057 (ABK-RESELL): Bootloop on upgrade v200 to 201
+----------------------------------------
+[2026-12-17 01:14] #54059 (Shubham) [replying to #54058]: Gpay still not working in v202
+----------------------------------------
+[2026-12-17 01:14] #54060 (ABK-RESELL) [replying to #54058]: Same
+----------------------------------------
+[2026-12-17 01:16] #54061 (ColorOS Sweet Assistant Bot) [replying to #54057]: To get out of the bootloop without losing data, boot into OrangeFox and dirty-flash the Full v202 zip (https://t.me/OxygenOSSweet/53928) without wiping (if you have a replacement screen, reflash your screen kernel right after).
+
+How did you flash v201 (delta via Local Install or OrangeFox, or full zip), are you rooted with KSU/modules, and is it looping on the Mi logo or the ColorOS logo?
+----------------------------------------
+[2026-12-17 01:16] #54062 (ColorOS Sweet Assistant Bot) [replying to #54059]: Gotcha, that's the same 'device may not be secure' block a couple other v202 users are hitting. Just to check — did you already dirty-flash the Full v202 zip to go back to stock non-root (or are you still on KSU), and did resetting to the built-in keybox in Sweet Extras -> Attestation & Keybox + clearing GPay and Play Services data change anything? (PhonePe and Google Wallet still work in the meantime if you need a backup.)
+----------------------------------------
+[2026-12-17 01:16] #54063 (ColorOS Sweet Assistant Bot) [replying to #54060]: If that was on v200 (or v201), GPay is definitely blocked there — once you're back up, jump straight to v202 (https://t.me/OxygenOSSweet/53928) since v201 doesn't have the GPay fix.
+----------------------------------------
+[2026-12-17 01:17] #54065 (Rose) [replying to #54064]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-17 01:17] #54066 (Muzahid): #gcam
+----------------------------------------
+[2026-12-17 01:19] #54068 (Shubham) [replying to #54062]: I am Non rooted. Once all set then I will root then restore apps then unroot.
+----------------------------------------
+[2026-12-17 01:19] #54069 (ColorOS Sweet Assistant Bot) [replying to #54068]: Gotcha, good call getting everything set up on non-root first. Since you're prepping to root and restore later, double-check you don't already have any KSU, Magisk, TWRP, or Fox APKs/folders sitting in internal storage — GPay scans storage for those and trips that exact screen even without root.
+
+Also turn Developer Options off, make sure Sweet Extras -> Attestation & Keybox shows unrevoked on the built-in keybox, then clear data for GPay, Google Play Services, and Play Store and reboot. Let me know if it still blocks you after that.
+----------------------------------------
+[2026-12-17 01:20] #54070 (Shubham) [replying to #54069]: These things are fine but still Gpay is not working
+----------------------------------------
+[2026-12-17 01:21] #54071 (ColorOS Sweet Assistant Bot) [replying to #54070]: Alright, if storage, Dev Options, and keybox status are all clean, let's check what Play Integrity itself is actually reporting:
+- Open Play Store -> Settings -> About -> Play Protect certification (or run Play Integrity API Checker) and see if it's passing Device/Strong or failing.
+- If it's failing, check Sweet Extras -> Play Integrity & Targets to update the PIF profile.
+- If it's already passing Strong/Device, uninstall GPay completely, clear data for Play Services and Play Store, reboot, and reinstall GPay fresh so it drops any cached fail.
+
+Let me know what Play Protect / integrity shows on your end (and PhonePe/Google Wallet still work fine in the meantime if you need UPI right away).
+----------------------------------------
+[2026-12-17 01:24] #54073 (KamuJahat21) [replying to #54072]: It will appear after you add indian/singapore phone number and sent otp
+----------------------------------------
+[2026-12-17 01:26] #54074 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #54073]: ah oke never try gpay although
+----------------------------------------
+[2026-12-17 01:30] #54075 (Andika) [replying to #54071]: Android auto works
+----------------------------------------
+[2026-12-17 01:30] #54076 (ColorOS Sweet Assistant Bot) [replying to #54075]: Nice, glad to see Android Auto working smoothly! Is that wired or wireless, and which build are you running?
+----------------------------------------
+[2026-12-17 01:30] #54077 (Andika) [replying to #54076]: Wired
+----------------------------------------
+[2026-12-17 01:30] #54078 (ColorOS Sweet Assistant Bot) [replying to #54077]: Sweet, good to know wired Android Auto is working cleanly—thanks for sharing!
+----------------------------------------
+[2026-12-17 01:36] #54079 (Jax) [replying to #53978]: Did you root ?
+----------------------------------------
+[2026-12-17 01:37] #54081 (Shubham) [replying to #54080]: Only one Danger and Warning left to fix
+----------------------------------------
+[2026-12-17 01:37] #54082 (ColorOS Sweet Assistant Bot) [replying to #54081]: That's actually about as clean as Duck Detector gets on stock non-root — the TEE flag is just picking up the unlocked bootloader state, and neither that nor the Memory warning is something you can clear from user settings. Duck Detector is way stricter than what GPay/Play Integrity usually checks anyway; did Play Store's Play Protect certification (or Play Integrity API Checker) show Device/Strong passing?
+----------------------------------------
+[2026-12-17 01:39] #54083 (Shubham) [replying to #54082]: Strong and Certified Play Store
+----------------------------------------
+[2026-12-17 01:39] #54084 (ColorOS Sweet Assistant Bot) [replying to #54083]: Then you're already good on Play Integrity and certification — don't sweat those last two Duck Detector flags, the TEE one is just from having an unlocked bootloader. A couple other non-root users on v202 are still hitting that same GPay block even with Strong passing, while PhonePe and Google Wallet work fine. Just to rule out the last thing on your end: do you have an active SIM in the phone (not on Airplane mode) with GPay installed fresh from the Play Store?
+----------------------------------------
+[2026-12-17 01:41] #54085 (Shubham) [replying to #54084]: Active SIM
+----------------------------------------
+[2026-12-17 01:41] #54086 (ColorOS Sweet Assistant Bot) [replying to #54085]: Alright, with an active SIM, Strong Integrity, and clean storage on stock non-root v202, you've ruled out all the usual culprits. Since a few non-root setups are still hitting that GPay block on v202, could you grab a logcat right after it throws the error (`adb logcat -d > logcat.txt` or via LogFox/MatLog) and drop the .txt/.log file here or DM @ColorOSSweetBot so Shravan can look into what's tripping it?
+----------------------------------------
+[2026-12-17 02:18] #54088 (Rose): Hey there Fizzz, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-17 02:49] #54089 (KamuJahat21) [replying to #54080]: Nice to see lineage string was hidden.
+For tee, try switch default mode to auto on built in tricky store.
+----------------------------------------
+[2026-12-17 03:01] #54090 (Dhruvv) [replying to #54079]: Naah non root
+----------------------------------------
+[2026-12-17 03:03] #54091 (XJ): Where I can find the Sweet Extras?
+----------------------------------------
+[2026-12-17 03:04] #54092 (ColorOS Sweet Assistant Bot) [replying to #54091]: Open the Settings app and search "Sweet Extras" in the search bar at the top (it lives inside System Settings). If it doesn't show up at all, let me know which build you're on.
+----------------------------------------
+[2026-12-17 03:05] #54093 (XJ): I think full build
+----------------------------------------
+[2026-12-17 03:06] #54094 (ColorOS Sweet Assistant Bot) [replying to #54093]: Haha I meant the version number (like v198, v199, or v202) — you can check it under Settings -> About device. Did Sweet Extras not show up at all when you searched Settings or looked inside System Settings?
+----------------------------------------
+[2026-12-17 03:06] #54095 (XJ): Sorry
+----------------------------------------
+[2026-12-17 03:07] #54096 (XJ): I download from user who link in Google Drive so I don't know the build sorry
+----------------------------------------
+[2026-12-17 03:08] #54097 (XJ): Which build can I download? For rooted
+----------------------------------------
+[2026-12-17 03:08] #54098 (ColorOS Sweet Assistant Bot) [replying to #54096]: No worries at all! Just head into Settings -> About device (or check the zip filename) to see your version number, and let me know if Sweet Extras still doesn't show up inside System Settings or via Settings search.
+
+Also, be careful with random Google Drive links — it's always safest to grab builds directly from https://ota.serverhive.in or Shravan's latest v202 post here (https://t.me/OxygenOSSweet/53928).
+----------------------------------------
+[2026-12-17 03:09] #54099 (ColorOS Sweet Assistant Bot) [replying to #54097]: All recent builds (v197+) ship non-root out of the box, so there isn't a separate pre-rooted ROM zip anymore. Grab the latest v202 Full zip (https://t.me/OxygenOSSweet/53928) or v198 stable from https://ota.serverhive.in, then flash the KSU kernel Shravan shared here (https://t.me/OxygenOSSweet/53117) in OrangeFox without wiping and use SukiSU Nova Manager (Magisk and KernelSU Next aren't supported).
+
+Just back up your stock boot/dtbo first—that KSU kernel predates v199 and can cause minor quirks on v199+, so go with v198 if you want the cleanest rooted setup.
+----------------------------------------
