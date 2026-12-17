@@ -25229,3 +25229,491 @@ Also, be careful with random Google Drive links — it's always safest to grab b
 
 Just back up your stock boot/dtbo first—that KSU kernel predates v199 and can cause minor quirks on v199+, so go with v198 if you want the cleanest rooted setup.
 ----------------------------------------
+[2026-12-17 04:14] #54100 (N I T I N): @ColorOSSweetBot faced an issue in v202 charging stucked
+----------------------------------------
+[2026-12-17 04:15] #54101 (ColorOS Sweet Assistant Bot) [replying to #54100]: What exactly is getting stuck — is the battery percentage stuck at a certain number (like 80%), is the charging icon staying on after unplugging, or is it stuck charging super slow?
+
+Also let me know if you're on the stock non-root kernel or KSU, and whether you've checked Smart Charging / Charging Limit in Battery settings.
+----------------------------------------
+[2026-12-17 04:16] #54102 (N I T I N) [replying to #54101]: Battery percentage stuck on 60% with a charging icon. When u wake the lock screen the charging animation showing
+----------------------------------------
+[2026-12-17 04:16] #54103 (ColorOS Sweet Assistant Bot) [replying to #54102]: Is that happening after you unplug the charger (stuck charging status), or while it's still plugged in and refusing to move past 60%?
+
+Try a quick replug or reboot to see if it clears, and let me know if you're on the stock non-root kernel or KSU (plus whether Smart Charging is on in Battery settings).
+----------------------------------------
+[2026-12-17 04:20] #54105 (ColorOS Sweet Assistant Bot) [replying to #54104]: Just to clarify since I threw two options out there — is it stuck showing charging after you unplug, or while it's still plugged in at 60%? Also let me know if a reboot clears it and whether you're on the stock non-root kernel or KSU.
+----------------------------------------
+[2026-12-17 04:20] #54106 (N I T I N) [replying to #54103]: Smart charging option is off 
+Using stock kernel
+----------------------------------------
+[2026-12-17 04:20] #54107 (ColorOS Sweet Assistant Bot) [replying to #54106]: Gotcha, stock kernel with Smart Charging off. Just to narrow it down — is it stuck showing charging after you unplug the cable, or actually refusing to go past 60% while still plugged in (and does a reboot or replug clear it)?
+----------------------------------------
+[2026-12-17 04:20] #54108 (N I T I N) [replying to #54105]: Both
+----------------------------------------
+[2026-12-17 04:20] #54109 (ColorOS Sweet Assistant Bot) [replying to #54108]: Gotcha, having it freeze at 60% plugged in and keep showing the charging icon after unplugging on v202 stock kernel isn't normal. Try a full reboot first to see if the percentage updates and the stuck icon clears, then test with a different cable/slower charger (or PC USB) — also check if it charges past 60% while powered off or booted into OrangeFox so we know if it's a system-side hang or an adapter/battery issue.
+----------------------------------------
+[2026-12-17 04:21] #54110 (N I T I N) [replying to #54109]: I already did but still didn't succeed
+----------------------------------------
+[2026-12-17 04:21] #54111 (ColorOS Sweet Assistant Bot) [replying to #54110]: If a full reboot and another cable/charger didn't clear the stuck 60% and charging icon on stock v202, grab a kernel log (`adb shell dmesg > dmesg.txt`) after plugging and unplugging and drop the .txt file here or DM @ColorOSSweetBot so Shravan can take a look. Also let me know if the percentage moves at all while powered off or in OrangeFox—if it stays frozen at 60% there too, it might be a battery or charging port hardware glitch.
+----------------------------------------
+[2026-12-17 04:21] #54112 (SS): Has the integrity issue been fixed in v198
+----------------------------------------
+[2026-12-17 04:22] #54113 (ColorOS Sweet Assistant Bot) [replying to #54112]: No, v198 doesn't get updated retroactively — its built-in setup only passes Basic right now. Grab the v198-to-v202 delta (or Full zip) from Shravan's v202 post here (https://t.me/OxygenOSSweet/53928) for the Play Integrity and banking fixes, or if you'd rather stay on v198, try importing a fresh keybox in Sweet Extras -> Attestation & Keybox and updating the PIF profile under Play Integrity & Targets.
+----------------------------------------
+[2026-12-17 04:46] #54114 (yol) [replying to #53940]: itumah normal bang
+----------------------------------------
+[2026-12-17 04:47] #54115 (yol): ram itu dipake bukan buat dikosongin wkwkw
+----------------------------------------
+[2026-12-17 04:48] #54116 (yol): kalo mau free ram banyak jangan pake rom port apalagi cos aduh 😹
+----------------------------------------
+[2026-12-17 05:10] #54117 (Shaqline) [replying to #54110]: I encountered this same issue. It seems to be happening with the stock kernel. Try changing the kernel.
+----------------------------------------
+[2026-12-17 05:11] #54118 (ColorOS Sweet Assistant Bot) [replying to #54117]: Interesting that you hit the same stuck charging bug on v201 stock kernel too — which kernel did you switch to that cleared it? Just a heads-up not to flash random AOSP/MIUI kernels since they can break touch, USB OTG, or Gboard's layout (and back up boot/dtbo first before testing).
+----------------------------------------
+[2026-12-17 05:11] #54119 (Shubham) [replying to #54117]: Send me Kernel
+----------------------------------------
+[2026-12-17 05:12] #54120 (Shaqline): https://t.me/OxygenOSSweet/53117
+----------------------------------------
+[2026-12-17 05:13] #54121 (ColorOS Sweet Assistant Bot) [replying to #54120]: Gotcha, that's Shravan's official COS17 VantomKernel KSU zip — good to know it cleared the stuck charging issue for you on v201.
+
+Quick heads-up for @BABURAOXNITIN and @shubhamwilliammax123 before flashing it: that zip roots your phone (requires SukiSU Nova Manager, which isn't ideal if you're still testing GPay on non-root) and predates v199+, so it can introduce minor quirks. Back up your stock boot and dtbo in OrangeFox first so you can easily revert.
+----------------------------------------
+[2026-12-17 05:31] #54122 (レンリ): Cara update dari v199 ke v200 @ColorOSSweetBot
+----------------------------------------
+[2026-12-17 05:32] #54123 (ColorOS Sweet Assistant Bot) [replying to #54122]: Langsung lompat ke v202 aja bang (v200 udah diganti v202 buat perbaikan banking/GPay), paketnya ada di post Shravan ini: https://t.me/OxygenOSSweet/53928
+
+Caranya tinggal sesuaikan sama kondisi ROM sekarang:
+- Non-root / full stock: ambil delta v199-4070-to-v202 di link atas, terus pasang lewat Pengaturan -> Pembaruan Perangkat Lunak -> Local Install (atau flash di OrangeFox tanpa wipe data).
+- Rooted / partisi dimodif: matikan dulu modulnya, lalu dirty flash Full zip v202 di OrangeFox tanpa wipe data (delta bakal error di partisi modif). Kalau mau root lagi, flash ulang kernel KSU-nya setelah itu.
+
+Catatan: kalau pakai layar gantian (bukan ori), setelah update langsung masuk OrangeFox lagi buat reflash kernel layarnya biar touch nggak mati.
+----------------------------------------
+[2026-12-17 05:47] #54124 (N I T I N) [replying to #54121]: What zip roots the device
+----------------------------------------
+[2026-12-17 05:47] #54125 (ColorOS Sweet Assistant Bot) [replying to #54124]: The COS17-VantomKernel-sweet-ksu zip linked right above (https://t.me/OxygenOSSweet/53117) — flashing it in OrangeFox without wiping replaces the stock non-root kernel with a KernelSU-enabled one, and you manage root with the SukiSU Nova Manager app (Magisk and KSU Next aren't supported).
+
+Just back up boot and dtbo in OrangeFox before flashing it, since that kernel predates v199+ and can bring minor quirks. If you ever want to go back to non-root, restore your backup or dirty-flash the full v202 zip.
+----------------------------------------
+[2026-12-17 05:48] #54126 (N I T I N) [replying to #54125]: I couldn't understand what u really want to say . Did u mean after flashing this zip file my device will convert from non root to root ?
+----------------------------------------
+[2026-12-17 05:48] #54127 (ColorOS Sweet Assistant Bot) [replying to #54126]: Yes, exactly—flashing that zip switches your phone from non-root to rooted (using KernelSU, which you manage with the SukiSU Nova Manager app). It won't wipe your data, and if you ever want to go back to non-root later, just restore your boot/dtbo backup or dirty-flash the full v202 zip in OrangeFox.
+----------------------------------------
+[2026-12-17 05:49] #54128 (N I T I N) [replying to #54127]: I don't want to root my device in any way
+----------------------------------------
+[2026-12-17 05:49] #54129 (ColorOS Sweet Assistant Bot) [replying to #54128]: Got it, then definitely skip that zip and stay on your stock setup. Since you're not the only one hitting that stuck-charging quirk on the v201/v202 stock kernel, best thing for now is to stick with stock and wait for Shravan to look into a fix in a future update.
+----------------------------------------
+[2026-12-17 05:51] #54130 (N I T I N) [replying to #54129]: I faced one more issue like flickering on Instagram and youtube
+----------------------------------------
+[2026-12-17 05:51] #54131 (ColorOS Sweet Assistant Bot) [replying to #54130]: Try toggling on 'Disable HW overlays' in Developer Options first — that usually clears up YouTube and Instagram video/HDR flickering (https://t.me/OxygenOSSweet/48115). Just keep in mind that some UPI/banking apps like GPay don't like Developer Options left on.
+
+If it still flickers, is it happening during video playback or while scrolling feeds, and are you on 120Hz or 60Hz?
+----------------------------------------
+[2026-12-17 05:53] #54132 (N I T I N) [replying to #54131]: Na I mean when u share the reel or post . After tapping on the share button the menu starts flickering and on YouTube the comment section flickers.
+----------------------------------------
+[2026-12-17 05:53] #54133 (ColorOS Sweet Assistant Bot) [replying to #54132]: Gotcha, that's specifically the pop-up sheets/scrolling overlays flickering rather than video playback. Two quick things to test on v202: try turning off Blur in Sweet Extras (Settings -> System Settings -> Sweet Extras) and see if switching between 120Hz and 60Hz stops it. Also let me know if 'Disable HW overlays' made any difference on those menus.
+----------------------------------------
+[2026-12-17 05:55] #54134 (Yousuf): Google photos unlimited storage
+----------------------------------------
+[2026-12-17 05:56] #54135 (ColorOS Sweet Assistant Bot) [replying to #54134]: Not built into the ROM out of the box as far as I know (it's not in the changelogs or Sweet Extras). Are you just checking if it's included natively, or looking to set it up on a rooted build?
+----------------------------------------
+[2026-12-17 05:57] #54136 (Adit) [replying to #43510]: is itt ???????
+----------------------------------------
+[2026-12-17 06:18] #54137 (Rohit): @ColorOSSweetBot what are the reported bugs in v202
+----------------------------------------
+[2026-12-17 06:18] #54138 (ColorOS Sweet Assistant Bot) [replying to #54137]: Here's what's been reported on v202 so far:
+
+Corroborated by multiple users:
+- Stuck charging & battery % (stock kernel): A couple of users on v201/v202 hit the battery percentage freezing (e.g. at 60%) with the charging icon staying on after unplugging, even with Smart Charging off.
+- GPay security block (mixed): Shravan confirmed it works on his stock non-root setup (https://t.me/OxygenOSSweet/53907) and it worked for another user, while a couple of non-root users are still hitting the security block despite Strong Integrity and clean storage (PhonePe and Google Wallet are working).
+
+Isolated / unverified reports:
+- Haptics delay and misaligned camera watermark from v200 reportedly remain unchanged (v201/v202 focused on banking/security fixes).
+- One user just reported flickering on Instagram's share sheet and YouTube's comment section (still checking if Blur or refresh rate affects it).
+----------------------------------------
+[2026-12-17 06:23] #54139 (Rohit): @ColorOSSweetBot I am in v198 and i have the root,how can I update to v202 while retaining root and without formatting data
+----------------------------------------
+[2026-12-17 06:23] #54140 (ColorOS Sweet Assistant Bot) [replying to #54139]: Since you're rooted, skip the delta (it'll fail on modified setups and wipe root anyway) and dirty-flash the Full v202 zip in OrangeFox instead—your data stays intact:
+
+1. Disable your modules in SukiSU Nova Manager first.
+2. Grab the Full v202 zip here (https://t.me/OxygenOSSweet/53928) and the KSU kernel zip here if you don't already have it (https://t.me/OxygenOSSweet/53117).
+3. Reboot into official OrangeFox recovery (do not format data).
+4. Flash the Full v202 zip, then immediately flash the COS17-VantomKernel-sweet-ksu zip right after without wiping.
+5. Reboot to system and re-enable your modules in SukiSU Nova Manager.
+
+Just keep in mind that KSU kernel predates v199+, so you might see minor quirks compared to stock non-root (and Magisk/KSU Next aren't supported).
+----------------------------------------
+[2026-12-17 06:25] #54141 (Aguilar): First charge from 87% on another beta v301, set to glass medium and without modules, just with the Vantom kernel, and I have battery saver set to activate at 20%. Maybe it would have lasted longer if I had charged it to 100% :D
+----------------------------------------
+[2026-12-17 08:04] #54146 (🅐🅜🅐🅝): Call recording is not working I try many times but recorded audio is blank no any audio in it and general recording working properly only issue with call recording @Shra1V32
+----------------------------------------
+[2026-12-17 08:05] #54147 (ColorOS Sweet Assistant Bot) [replying to #54146]: Which build are you on right now, and are you using the built-in dialer or Google Dialer / a third-party call recorder? Also let me know if the recording is blank on regular earpiece/speaker calls or only on Bluetooth/Wi-Fi calling, and whether you're on stock non-root or using any root/audio modules.
+----------------------------------------
+[2026-12-17 08:06] #54148 (🅐🅜🅐🅝) [replying to #54147]: I am on v199
+----------------------------------------
+[2026-12-17 08:06] #54149 (ColorOS Sweet Assistant Bot) [replying to #54148]: Got it, v199. Are you using the stock ColorOS dialer or Google Dialer / a third-party recorder, and does it record blank on normal earpiece/speaker calls too (not just Bluetooth or Wi-Fi calling)? Also let me know if you're on stock non-root or running KSU/audio modules.
+----------------------------------------
+[2026-12-17 08:07] #54150 (🅐🅜🅐🅝): Stock dialer
+----------------------------------------
+[2026-12-17 08:07] #54151 (🅐🅜🅐🅝) [replying to #54149]: I am on stock yes it recorded blank audio
+----------------------------------------
+[2026-12-17 08:07] #54152 (ColorOS Sweet Assistant Bot) [replying to #54151]: Got it, stock v199 with the built-in dialer. Just to rule out the usual culprits — does it still record silence on a normal SIM call with Wi-Fi Calling and Bluetooth turned off, and does toggling speakerphone mid-call capture anything? Also double-check Microphone permissions for both Phone and Recorder in App info, clear their cache, and give it a quick reboot if you haven't already.
+----------------------------------------
+[2026-12-17 08:07] #54153 (🅐🅜🅐🅝) [replying to #54149]: I am stock non root user
+----------------------------------------
+[2026-12-17 08:08] #54154 (ColorOS Sweet Assistant Bot) [replying to #54153]: Got it, stock non-root v199. Run through those quick checks I just dropped above (Wi-Fi Calling/Bluetooth off, toggling speaker mid-call, and mic permissions) and let me know if it's still recording blank.
+----------------------------------------
+[2026-12-17 08:12] #54155 (🅐🅜🅐🅝) [replying to #54154]: I checked all it's not working still recording blank
+----------------------------------------
+[2026-12-17 08:12] #54156 (ColorOS Sweet Assistant Bot) [replying to #54155]: Since normal recording works and you've already ruled out BT, Wi-Fi calling, and permissions on stock v199, it's likely a ROM-side call recording bug on that build rather than a settings hiccup. Before we dig further, update to the latest v202 build using the small v199-4070-to-v202 delta from Shravan's post (https://t.me/OxygenOSSweet/53928) via Software Update -> Local Install (v200-v202 focused on banking fixes, so it might still be there, but good to check on the latest build first). Let me know if it's still recording blank on v202, and whether your v199 setup was a clean flash or an OTA/dirty update.
+----------------------------------------
+[2026-12-17 08:13] #54157 (Manav): @ColorOSSweetBot any bugs and glitches reported by users?
+----------------------------------------
+[2026-12-17 08:13] #54158 (ColorOS Sweet Assistant Bot) [replying to #54157]: Here's what's come up recently on the latest builds (mostly v201/v202):
+
+Corroborated (multiple users):
+- Stuck battery % & charging icon (v201/v202 stock kernel): Two users hit battery % freezing (e.g. at 60%) with the charging icon staying on after unplugging, even with Smart Charging off. One cleared it on v201 by flashing the COS17 VantomKernel KSU zip.
+- GPay security block (v202 stock non-root): Mixed so far — works for Shravan (https://t.me/OxygenOSSweet/53907) and one user got past it, while two others still hit the block despite Strong Integrity, unrevoked built-in keybox, and Dev Options off (PhonePe and Wallet are working).
+
+Isolated / unlogged reports so far:
+- Blank call recording audio on stock dialer (v199 stock non-root, just reported today — awaiting check on v202).
+- Flickering on IG share menus and YouTube comments (v202, awaiting Blur/refresh-rate check).
+- Scrolling display blink/glitch in some apps (reported across v198/v199/v301 on KSU kernel).
+- Haptics delay and misaligned camera watermark on v202, plus one unverified v200->v201 bootloop.
+
+No logs uploaded for the v201/v202 ones yet.
+----------------------------------------
+[2026-12-17 08:14] #54159 (ABNV) [replying to #54157]: Hi I was about flash v301, could you provide the ksu kernel that was initially posted here?
+----------------------------------------
+[2026-12-17 08:14] #54160 (ABNV): The mirror is not available right now
+----------------------------------------
+[2026-12-17 08:15] #54161 (ColorOS Sweet Assistant Bot) [replying to #54159]: Here's the KSU kernel zip posted in the group: https://t.me/OxygenOSSweet/53117 — it's uploaded directly to Telegram, so you can grab it there if an external mirror is down.
+
+Just use SukiSU Nova Manager with it (Magisk and KSU Next aren't supported) and back up boot and dtbo in OrangeFox first, since that kernel predates newer builds and can bring minor quirks. If it's the ROM mirror that's down for you, official builds are on https://ota.serverhive.in and v202 is here: https://t.me/OxygenOSSweet/53928.
+----------------------------------------
+[2026-12-17 08:15] #54162 (Muzahid): @ColorOSSweetBot I can't turn off the double tap to wake. Even after it's turned off, my phone it turning on whenever it detects double click
+----------------------------------------
+[2026-12-17 08:15] #54163 (ColorOS Sweet Assistant Bot) [replying to #54162]: Which build are you on right now, and are you on the stock kernel or a custom/KSU one?
+
+Try toggling Double-Tap to Wake back on, rebooting, and turning it off again—also check if AOD or Lift to wake is enabled, as those can still wake the screen on taps or movement even with DT2W off.
+----------------------------------------
+[2026-12-17 08:16] #54164 (ABNV) [replying to #54161]: Is that for v301 specifically?
+----------------------------------------
+[2026-12-17 08:16] #54165 (ColorOS Sweet Assistant Bot) [replying to #54164]: No, that one isn't v301-specific — it's the general COS17 VantomKernel KSU zip from late November (predates v199+), and it's the only official KSU zip posted here so far.
+
+Some testers are using it on v301 anyway, just back up boot and dtbo in OrangeFox before flashing in case it introduces minor quirks on the newer base.
+----------------------------------------
+[2026-12-17 08:16] #54166 (🅐🅜🅐🅝) [replying to #54156]: Which version I use to flash there are many delta version I am on v199
+----------------------------------------
+[2026-12-17 08:16] #54167 (ColorOS Sweet Assistant Bot) [replying to #54166]: Grab the `ColorOS17-sweet-v199-4070-to-v202-delta.zip` (74.91 MiB) from Shravan's post: https://t.me/OxygenOSSweet/53928
+
+Since you're on stock non-root, just install it through Settings -> Software Update -> Local Install (or flash it in OrangeFox without wiping data). Note: if you happen to be on an older v199 build other than 4070 and the delta rejects it, you'll need the Full v202 zip from that same post instead.
+----------------------------------------
+[2026-12-17 08:17] #54168 (Muzahid) [replying to #54163]: Is there any way to keep the aod on and disable the double tap ?
+----------------------------------------
+[2026-12-17 08:17] #54169 (ColorOS Sweet Assistant Bot) [replying to #54168]: Not sure there's a way to fully separate them if AOD is keeping tap-to-wake active, though it's worth checking your Always-On Display settings to make sure it isn't set to wake/show on tap. Try turning AOD off for a minute just to test—if double-tap still wakes the screen even with AOD off, let me know which build and kernel you're on.
+----------------------------------------
+[2026-12-17 08:18] #54170 (Dhruvv) [replying to #54142]: Gr8 sot
+----------------------------------------
+[2026-12-17 08:19] #54171 (Muzahid) [replying to #54169]: I'm on 198. Magisk root. After turning off aod, it fixes.
+----------------------------------------
+[2026-12-17 08:19] #54172 (ColorOS Sweet Assistant Bot) [replying to #54171]: Makes sense—on v198, AOD keeps tap-to-wake active, so turning AOD off stops the accidental double-tap wakes. Double-Tap to Wake reliability was improved in v199+, so updating to v202 (https://t.me/OxygenOSSweet/53928) is worth a try if you want to keep AOD on. Just keep in mind Magisk isn't supported on v197+, so if you update, disable your modules and dirty-flash the Full v202 zip in OrangeFox (and use the KSU kernel with SukiSU Nova if you still want root).
+----------------------------------------
+[2026-12-17 08:20] #54173 (Muzahid) [replying to #54172]: Give me these files
+----------------------------------------
+[2026-12-17 08:20] #54174 (ColorOS Sweet Assistant Bot) [replying to #54173]: Here are the files from Shravan's posts:
+- Full v202 zip (7.97 GiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v202-20261216.zip (post: https://t.me/OxygenOSSweet/53928)
+- KSU kernel zip (only if you want root after updating): https://t.me/OxygenOSSweet/53117
+
+Quick steps from rooted v198 (keeps your data):
+1. Disable/remove your Magisk modules first.
+2. Boot into official OrangeFox and dirty-flash the Full v202 zip (skip the delta since your setup is rooted).
+3. Optional: if you still want root, back up boot & dtbo first, flash the KSU zip (no wipe), and use SukiSU Nova Manager instead of Magisk. Keep in mind that KSU kernel predates v199+ so it can introduce minor quirks—v202 already has Play Integrity built in out of the box on stock non-root.
+----------------------------------------
+[2026-12-17 08:22] #54175 (Muzahid) [replying to #54174]: Can I have the patch zip ? I mean smaller file size ?
+----------------------------------------
+[2026-12-17 08:22] #54176 (🅐🅜🅐🅝) [replying to #54167]: Installation failed
+----------------------------------------
+[2026-12-17 08:22] #54177 (ColorOS Sweet Assistant Bot) [replying to #54175]: Here's the v198-to-v202 delta (201.76 MiB) from Shravan's post (https://t.me/OxygenOSSweet/53928):
+https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v198-to-v202-delta.zip
+
+Heads up though: deltas normally fail (E3001 / Error 1) if your boot or system partitions are modified by Magisk. If you want to try the smaller zip first, disable/remove your Magisk modules, use 'Uninstall Magisk -> Restore Images' inside the Magisk app (without rebooting if using Local Install, or reboot and flash in OrangeFox), and then run the delta. If it still rejects it, you'll have to grab the Full v202 zip instead—and remember to use the KSU kernel + SukiSU Nova afterward if you still want root.
+----------------------------------------
+[2026-12-17 08:22] #54178 (ColorOS Sweet Assistant Bot) [replying to #54176]: Did you try it via Local Install or OrangeFox? Usually that happens if you're on an earlier v199 build instead of 4070, or if the zip didn't download cleanly.
+
+If you check Settings -> About device and it's not 4070 (or Local Install still rejects it), just dirty-flash the Full v202 zip from https://t.me/OxygenOSSweet/53928 in official OrangeFox without wiping data — your apps and data stay intact. If you tried it in OrangeFox already, let me know what error code popped up.
+----------------------------------------
+[2026-12-17 08:22] #54179 (🅐🅜🅐🅝) [replying to #54178]: I tried form local intall
+----------------------------------------
+[2026-12-17 08:22] #54180 (ColorOS Sweet Assistant Bot) [replying to #54179]: Check Settings -> About device first to see if your build actually ends in 4070 — if you're on an earlier v199 build, Local Install will reject that delta. You can try flashing the delta once in official OrangeFox (https://orangefox.download/device/sweet) without wiping, and if it still errors out, grab the Full v202 zip from https://t.me/OxygenOSSweet/53928 and dirty-flash it in OrangeFox (no Format Data, so your apps and data stay intact).
+----------------------------------------
+[2026-12-17 08:23] #54182 (ColorOS Sweet Assistant Bot) [replying to #54181]: That Software Update screen only shows 17.0.0.199 — check Settings -> About device (under Version / Build number) to see if it actually says 4070. If it's an earlier v199 build and not 4070, that delta won't match your base, so grab the Full v202 zip from Shravan's post (https://t.me/OxygenOSSweet/53928) and dirty-flash it in official OrangeFox (https://orangefox.download/device/sweet) without formatting data — your apps and data stay intact. If it does say 4070, try flashing the delta in OrangeFox (no wipe) or re-download it in case the file got corrupted.
+----------------------------------------
+[2026-12-17 08:25] #54184 (ColorOS Sweet Assistant Bot) [replying to #54183]: Gotcha, that's just the Version No. — scroll down a bit on that same screen to see if 'Build number' mentions 4070, or you might be on an earlier v199 build.
+
+Either way, since Local Install rejected the delta, the easiest guaranteed way is to grab the Full v202 zip from Shravan's post (https://t.me/OxygenOSSweet/53928) and dirty-flash it in official OrangeFox (https://orangefox.download/device/sweet) without wiping or formatting data — all your apps and data will stay intact.
+----------------------------------------
+[2026-12-17 08:26] #54185 (🅐🅜🅐🅝) [replying to #54184]: There is no any build number
+----------------------------------------
+[2026-12-17 08:26] #54186 (ColorOS Sweet Assistant Bot) [replying to #54185]: No worries, forget hunting for the build number then — if Local Install rejected that delta, your v199 build likely isn't the exact 4070 base that patch expects.
+
+Just grab the Full v202 zip (7.97 GiB) from Shravan's post (https://t.me/OxygenOSSweet/53928) and dirty-flash it in official OrangeFox (https://orangefox.download/device/sweet) without wiping or formatting data — all your apps and data will stay intact.
+----------------------------------------
+[2026-12-17 08:34] #54187 (🅐🅜🅐🅝) [replying to #54186]: Now I am on v202 going to check call recording working or not
+----------------------------------------
+[2026-12-17 08:34] #54188 (ColorOS Sweet Assistant Bot) [replying to #54187]: Nice, looks good on v202. Run a quick test call and let me know if it records properly now or still comes out blank.
+----------------------------------------
+[2026-12-17 08:36] #54189 (🅐🅜🅐🅝) [replying to #54188]: Nice it's working now
+----------------------------------------
+[2026-12-17 08:36] #54190 (ColorOS Sweet Assistant Bot) [replying to #54189]: Awesome, glad updating to v202 sorted it out! Enjoy the build.
+----------------------------------------
+[2026-12-17 08:37] #54191 (🅐🅜🅐🅝) [replying to #54190]: Thanks for helping and I use delta from v199 to v202 73.20mb that's work for me
+----------------------------------------
+[2026-12-17 08:37] #54192 (ColorOS Sweet Assistant Bot) [replying to #54191]: Anytime! Good to know that delta went through cleanly after all.
+----------------------------------------
+[2026-12-17 08:53] #54193 (Sinope [N9500/sweet]) [replying to #54186]: whats changeds in v202
+----------------------------------------
+[2026-12-17 08:53] #54194 (ColorOS Sweet Assistant Bot) [replying to #54193]: v200–v202 are mainly banking and security updates rather than feature changes — updated GPay/UPI and banking app compatibility, plus a fix for Microsoft Authenticator. If you're updating from v198 or older, you'll also get all the v199 battery, camera, DT2W, and audio improvements. Packages are in Shravan's post: https://t.me/OxygenOSSweet/53928
+----------------------------------------
+[2026-12-17 09:02] #54195 (Rohit): Does v202 fixes loudspeaker calling issues, and is there v203 or any later version available ? @ColorOSSweetBot
+----------------------------------------
+[2026-12-17 09:02] #54196 (ColorOS Sweet Assistant Bot) [replying to #54195]: v202 (https://t.me/OxygenOSSweet/53928) is the latest released build right now — no v203 out.
+
+Earpiece and speaker audio stability got improvements back in v199, while v200–v202 were strictly banking/security fixes. Are you still running into speakerphone call issues on v202 (no mic, crackling, or low volume), and does it happen on regular SIM calls or VoIP apps too?
+----------------------------------------
+[2026-12-17 09:04] #54197 (Rohit): Any modules or any sort of bug fixes ksu modules available? @ColorOSSweetBot
+----------------------------------------
+[2026-12-17 09:04] #54198 (ColorOS Sweet Assistant Bot) [replying to #54197]: Nope, there aren't any official bug-fix KSU modules — and you'll want to avoid flashing third-party audio or Dolby modules too, since they tend to break sound further.
+
+What exact issue are you running into on v202 right now? If it's that speakerphone call issue from earlier (or something else), let me know the exact symptom so we can troubleshoot it properly.
+----------------------------------------
+[2026-12-17 09:05] #54199 (Rohit) [replying to #54198]: Not talking about audio, I am asking in general is there any sort of module or zip fixes available for any sort of issues
+----------------------------------------
+[2026-12-17 09:05] #54200 (ColorOS Sweet Assistant Bot) [replying to #54199]: Nope, nothing like that in general—fixes are always shipped directly in ROM updates and deltas rather than standalone KSU modules or fix zips. Random third-party fix modules or kernels usually just break things on ColorOS (like touch, audio, or built-in Play Integrity). Are you trying to sort out a specific bug on v202 right now?
+----------------------------------------
+[2026-12-17 09:05] #54201 (Rohit): Nah. Just asking
+----------------------------------------
+[2026-12-17 09:19] #54202 (Rohit): @ColorOSSweetBot games are lagging, ae there any ways to fix gaming performance
+----------------------------------------
+[2026-12-17 09:19] #54203 (ColorOS Sweet Assistant Bot) [replying to #54202]: On v202, a few things help free up overhead on sweet's GPU:
+- Turn off RAM Expansion in Settings -> RAM (virtual RAM slows things down)
+- Disable Blur in Sweet Extras (https://t.me/OxygenOSSweet/51092)
+- Use Pro Gamer mode in Game Assistant and keep temps down—ColorOS throttles pretty aggressively once the phone heats up
+- Skip random "gaming" KSU modules or third-party kernels, they usually just cause bugs or break touch
+
+Which games are lagging for you, and are you on the 6GB or 8GB RAM variant?
+----------------------------------------
+[2026-12-17 09:20] #54204 (Rohit) [replying to #54203]: FC Mobile, 6GB variant
+----------------------------------------
+[2026-12-17 09:20] #54205 (ColorOS Sweet Assistant Bot) [replying to #54204]: On the 6GB variant with sweet's GPU, ColorOS leaves tighter memory headroom for heavier games like FC Mobile. Try these on top of disabling RAM Expansion and Sweet Extras Blur:
+- Drop FC Mobile's in-game graphics/resolution to Low or Medium (keep FPS at 60 if stable, or cap it if it heats up and stutters).
+- Clear background apps before launching so 6GB RAM isn't fighting for memory, and avoid playing while charging.
+- Keep Pro Gamer mode enabled in Game Assistant, and turn off AOD/Lift to wake if you want a bit less background overhead.
+----------------------------------------
+[2026-12-17 09:34] #54206 (K) [replying to #54146]: Working on 202
+----------------------------------------
+[2026-12-17 09:38] #54208 (Rose): Hey there u, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-17 09:43] #54209 (N I T I N): @ColorOSSweetBot Ai voicescribe not working.
+----------------------------------------
+[2026-12-17 09:43] #54210 (ColorOS Sweet Assistant Bot) [replying to #54209]: Which build are you on right now, and stock non-root or rooted? Also, what happens when you try AI VoiceScribe — is the option greyed out/missing, or does it fail with a network/server error? Keep in mind some Oppo cloud AI features are region and server-dependent, so they don't always work on the port.
+----------------------------------------
+[2026-12-17 09:43] #54211 (N I T I N) [replying to #54210]: V202
+----------------------------------------
+[2026-12-17 09:43] #54212 (ColorOS Sweet Assistant Bot) [replying to #54211]: Got it, v202. What actually happens when you try to use AI VoiceScribe — is the toggle missing/greyed out, or does it throw a network or region error? Also let me know if you're on stock non-root or rooted.
+----------------------------------------
+[2026-12-17 09:44] #54213 (N I T I N) [replying to #54212]: Doesn't make notes. Voice to text
+----------------------------------------
+[2026-12-17 09:44] #54214 (ColorOS Sweet Assistant Bot) [replying to #54213]: Yeah, Oppo's cloud AI features like VoiceScribe often fail to transcribe on ported builds because they rely on Oppo's server-side device and region checks rather than running locally. If it records or triggers fine but just won't generate text or notes, there isn't a setting to force it through—using Gboard voice typing in Notes or Google Recorder is the easiest workaround.
+----------------------------------------
+[2026-12-17 09:44] #54215 (N I T I N) [replying to #54214]: Ah got it
+----------------------------------------
+[2026-12-17 09:48] #54216 (u): I'm currently on evoX and which version of colorOS should i install?
+----------------------------------------
+[2026-12-17 09:49] #54217 (ColorOS Sweet Assistant Bot) [replying to #54216]: Go for the Full v202 zip (latest staged build with all the v199 fixes and banking updates: https://t.me/OxygenOSSweet/53928 or https://ota.serverhive.in). If you'd rather stick to the older stable base, v198 is here: https://t.me/OxygenOSSweet/47950.
+
+Since you're coming from EvoX (AOSP), you'll need a clean flash using official OrangeFox (https://orangefox.download/device/sweet) and the standalone Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip, ~100 MB—not full MIUI), with Format Data ('yes') before and after flashing the Full zip. Do you have a PC handy for ADB sideload, or are you flashing from storage/OTG?
+----------------------------------------
+[2026-12-17 09:53] #54219 (ColorOS Sweet Assistant Bot) [replying to #54218]: Here are the clean flash steps coming from EvoX (also summarized here: https://t.me/OxygenOSSweet/46236):
+
+1. Back up your files externally (PC, USB, or cloud) — avoid OrangeFox Data nandroid backups across ROM switches.
+2. Make sure you're on official OrangeFox (https://orangefox.download/device/sweet, avoid TWRP 3.7). If flashing it via fastboot, run fastboot reboot recovery right after.
+3. In OrangeFox, go to Wipe -> Format Data (type yes) -> Reboot -> Recovery.
+4. Flash the standalone ~100 MB Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip, not full MIUI) since you're coming from AOSP.
+5. Flash (or adb sideload with latest Google Platform-Tools) the Full v202 zip from https://t.me/OxygenOSSweet/53928 — don't extract the zip.
+6. Format Data (yes) again, then reboot to system and give it 3–10 minutes for first boot.
+
+Are you flashing from a PC via sideload, or using an SD card / USB OTG?
+----------------------------------------
+[2026-12-17 09:56] #54220 (Nino): @Shra1V32 just flashed this rom on my sweet last night and I only have one reaction
+How?
+Like there are many things that I've never seen on any coloros port from any other devs
+Everything has been working good for me so far, the only issue I did face was unusual idle battery drain with wifi and bluetooth on for some reason
+----------------------------------------
+[2026-12-17 09:57] #54221 (ColorOS Sweet Assistant Bot) [replying to #54220]: Glad v202 has been treating you well! Since you just flashed last night, some extra drain on the first night can just be background optimization settling in—worth checking if AOD, Lift to Wake, or Wi-Fi/Bluetooth scanning (in Location settings) are on too, plus turning off RAM Expansion and Sweet Extras Blur (https://t.me/OxygenOSSweet/51092). How much % did it actually drop overnight, and are you on stock non-root or KSU?
+----------------------------------------
+[2026-12-17 09:58] #54222 (Nino) [replying to #54221]: I have level 1 blur on
+I have sukisu nova kernel flashed
+I have aod raise to wake and double tap to wake turned on
+I have ram expansion turned on
+----------------------------------------
+[2026-12-17 09:58] #54223 (ColorOS Sweet Assistant Bot) [replying to #54222]: Yeah, that combo explains most of it, especially right after a fresh flash:
+
+- Turn off Raise to Wake and AOD first (Raise to Wake is a known idle drain culprit; Double Tap to Wake is usually fine to keep).
+- Disable RAM Expansion in Settings -> RAM and turn off Blur in Sweet Extras (https://t.me/OxygenOSSweet/51092).
+- Check Location settings and turn off Wi-Fi/Bluetooth scanning if they're enabled.
+
+Also heads up: the SukiSU Nova KSU kernel predates the v199+ battery improvements, so if idle drain is still high after toggling those off and giving it a day to settle, see how it behaves on the stock v202 kernel.
+----------------------------------------
+[2026-12-17 09:59] #54224 (Shravan) [replying to #54220]: Battery drain should probably be fixed in 301
+----------------------------------------
+[2026-12-17 09:59] #54225 (Nino) [replying to #54224]: That's not that big of a problem for me but I only have one question 
+How?
+----------------------------------------
+[2026-12-17 09:59] #54226 (Nino): How did u make it so stable
+----------------------------------------
+[2026-12-17 10:00] #54227 (Shravan): wdym how, have the best possible ai and ask it to fix not hard.
+----------------------------------------
+[2026-12-17 10:00] #54228 (Nino): Full oplus cam support
+It automatically detects what charger we're using and shows that charging Animation only
+Double tap to wake and raise to wake work flawlessly
+----------------------------------------
+[2026-12-17 10:00] #54229 (Nino): Damn
+----------------------------------------
+[2026-12-17 10:00] #54230 (Nino) [replying to #54227]: What ai do u use gng
+----------------------------------------
+[2026-12-17 10:00] #54231 (Nino): I need smth like that to make this kind of work possible on my civi
+----------------------------------------
+[2026-12-17 10:01] #54232 (Shravan) [replying to #54230]: neon and opus
+----------------------------------------
+[2026-12-17 10:01] #54233 (Nino) [replying to #54232]: Damn
+----------------------------------------
+[2026-12-17 10:01] #54234 (Nino): What version?
+----------------------------------------
+[2026-12-17 10:01] #54235 (Shravan): Latest ofc
+----------------------------------------
+[2026-12-17 10:01] #54236 (Shravan): It's definitely not a one day work
+----------------------------------------
+[2026-12-17 10:02] #54238 (Uncle): Can i dirty flash from v199 with stock kernel to latest functional integrity build?
+----------------------------------------
+[2026-12-17 10:02] #54239 (Nino) [replying to #54236]: Anyways it's crazy work
+Really appreciate it
+----------------------------------------
+[2026-12-17 10:03] #54240 (ColorOS Sweet Assistant Bot) [replying to #54238]: Yeah, you can dirty-flash straight to v202 (latest build with updated Play Integrity/banking support) without wiping data: https://t.me/OxygenOSSweet/53928
+
+If you're on the v199-4070 base and non-root, grab the v199-4070-to-v202 delta and run it through Software Update -> Local Install. If you're on an earlier v199 build (or Local Install rejects the delta), just dirty-flash the Full v202 zip in official OrangeFox (https://orangefox.download/device/sweet) without formatting data—your apps and data stay intact.
+----------------------------------------
+[2026-12-17 10:06] #54241 (Uncle) [replying to #54240]: I'm from v198 before, then i dirty flash to v199 build, then now i want to update to v202 build
+----------------------------------------
+[2026-12-17 10:06] #54242 (ColorOS Sweet Assistant Bot) [replying to #54241]: Yep, that's totally fine — no need to wipe data. Since you're on v199 with stock kernel, try the v199-4070-to-v202 delta (~75 MB) from Shravan's post (https://t.me/OxygenOSSweet/53928) via Software Update -> Local Install.
+
+If Local Install rejects it (meaning your v199 isn't the 4070 base), just grab the Full v202 zip from that same post and dirty-flash it in official OrangeFox (https://orangefox.download/device/sweet) without wiping or formatting data.
+----------------------------------------
+[2026-12-17 10:08] #54243 (Uncle) [replying to #54242]: I'm dirty flash from v198 build to v199 with full rom
+----------------------------------------
+[2026-12-17 10:08] #54244 (ColorOS Sweet Assistant Bot) [replying to #54243]: All good, flashing the full v199 zip actually puts you in the cleanest spot for it. Try the v199-4070-to-v202 delta (~75 MB) from https://t.me/OxygenOSSweet/53928 via Software Update -> Local Install first — if your v199 full zip was that 4070 release, it'll go right through without wiping anything.
+
+If Local Install rejects it (or you'd rather just flash the full package), grab the Full v202 zip from that same post and dirty-flash it in official OrangeFox (https://orangefox.download/device/sweet) with no wipe or format data.
+----------------------------------------
+[2026-12-17 10:17] #54245 (Uncle) [replying to #54244]: Error code 1 after do local update
+----------------------------------------
+[2026-12-17 10:17] #54246 (ColorOS Sweet Assistant Bot) [replying to #54245]: Error 1 usually just means your v199 build isn't the exact 4070 base that delta expects (or the partition check didn't match).
+
+Grab the Full v202 zip (~7.97 GiB) from https://t.me/OxygenOSSweet/53928 and dirty-flash it directly in official OrangeFox (https://orangefox.download/device/sweet) — don't wipe or format data, just flash the zip and reboot. (If you're on a third-party replacement screen, remember to reflash your display kernel right after.)
+----------------------------------------
+[2026-12-17 10:27] #54247 (Rohit) [replying to #54140]: I had backed up the boot and dtbo of the original v198 so if I flash that first, can I go for delta update without formatting data ? If so give me the steps to do so
+----------------------------------------
+[2026-12-17 10:27] #54248 (ColorOS Sweet Assistant Bot) [replying to #54247]: Yes, you can try that without formatting data, as long as your system/vendor partitions weren't modified by anything other than the KSU kernel.
+
+1. Disable all modules in SukiSU Nova Manager first, and download the v198-to-v202 delta (~202 MB) from Shravan's post: https://t.me/OxygenOSSweet/53928
+2. Boot into official OrangeFox (https://orangefox.download/device/sweet) and restore your original v198 boot and dtbo backup (don't wipe anything).
+3. Reboot to system (you'll be temporarily non-root) and flash the v198-to-v202 delta via Software Update -> Local Install.
+4. Once v202 boots, reboot back to OrangeFox, back up the new v202 stock boot/dtbo first, then flash the COS17 VantomKernel KSU zip (no wipe) to re-root.
+
+Just keep in mind: if anything modified system/vendor partitions, the delta will still fail with Error 1/E3001 and you'll have to dirty-flash the Full v202 zip in OrangeFox instead. Also note the current KSU kernel predates v199, so backing up v202's stock boot/dtbo first is a good safety net.
+----------------------------------------
+[2026-12-17 10:29] #54249 (Rohit) [replying to #54248]: I will but are there any issues encountered by users on v202 after rooting
+----------------------------------------
+[2026-12-17 10:29] #54250 (ColorOS Sweet Assistant Bot) [replying to #54249]: Mostly two things to watch out for if you root v202 with the COS17 VantomKernel KSU zip:
+
+- Older kernel base: The KSU kernel (20261129) predates v199+, so it can bring back minor kernel quirks compared to the stock v202 kernel.
+- Banking / GPay detection: Rooting makes strict banking apps and GPay harder to pass (and GPay on v202 is already hit-or-miss for some users even non-root). Enable UMOUNT for Play Services, Play Store, and your banking apps in SukiSU Nova Manager, keep them out of LSPosed scope, and skip conflicting integrity modules like AlwaysStrong [Inject] since Play Integrity is built in.
+
+Other than that, users running v202 + SukiSU Nova haven't reported major breakage — just back up your v202 stock boot and dtbo in OrangeFox before flashing KSU so you can revert easily if anything acts up.
+----------------------------------------
+[2026-12-17 10:31] #54252 (Rose): Hey there Ray, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-17 10:56] #54253 (Uncle): Should i need to update from v199 to v202 when i don't need integrity due to secondary phone of this sweet?
+----------------------------------------
+[2026-12-17 10:57] #54254 (Ray): Which version should I flash for smooth and stable experience?
+----------------------------------------
+[2026-12-17 10:57] #54255 (ColorOS Sweet Assistant Bot) [replying to #54253]: Nope, you can stay on v199. v200–v202 were purely banking/Play Integrity and Microsoft Authenticator updates—there aren't any new features or performance/battery changes over v199, so no need to download the 8 GB zip for a secondary phone. Just hang tight on v199 until the next major update.
+----------------------------------------
+[2026-12-17 10:58] #54256 (ColorOS Sweet Assistant Bot) [replying to #54254]: Go for Full v202 (https://t.me/OxygenOSSweet/53928 or https://ota.serverhive.in) — it includes all the v199 smoothness, battery, camera, and audio improvements plus the latest banking/Play Integrity updates. If you'd rather stick to the older stable base and don't care about Play Integrity, v198 (https://t.me/OxygenOSSweet/47950) is also an option.
+
+What are you coming from right now (MIUI, AOSP, or an older ColorOS build), and do you have a PC handy or flashing on-device?
+----------------------------------------
+[2026-12-17 11:05] #54257 (Dariush): What is the difference between version 301 and 202?
+----------------------------------------
+[2026-12-17 11:06] #54258 (XJ): Hello which build have permissive? Or have permissive
+----------------------------------------
+[2026-12-17 11:06] #54259 (ColorOS Sweet Assistant Bot) [replying to #54257]: v202 (https://t.me/OxygenOSSweet/53928) is the latest released build right now—it's the v199 base with updated banking/Play Integrity and Microsoft Authenticator fixes. 301 isn't out yet; that's the upcoming update Shravan is working on, which he mentioned will bring heavier debloat alongside battery drain and other pending fixes.
+----------------------------------------
+[2026-12-17 11:06] #54260 (ColorOS Sweet Assistant Bot) [replying to #54258]: None of the official builds are permissive—they all ship enforcing out of the box (permissive breaks banking and Play Integrity). Are you trying to get a specific app or module working?
+----------------------------------------
+[2026-12-17 11:07] #54261 (u): Flashing miui 14 firmware is mandatory or an option?
+----------------------------------------
+[2026-12-17 11:08] #54262 (ColorOS Sweet Assistant Bot) [replying to #54261]: Since you're coming from EvoX (AOSP), treat it as mandatory unless you're 100% sure you already flashed Global MIUI 14 firmware right before EvoX. It's just the standalone ~100 MB fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip (not the full MIUI ROM)—flashing it first avoids bootloops and modem/sensor issues.
+----------------------------------------
+[2026-12-17 11:11] #54263 (XJ) [replying to #54260]: When i flash yt revance the reboot its reverts to orig yt. I try to delete orig yt using canta using shizuku.
+----------------------------------------
+[2026-12-17 11:11] #54264 (XJ): Ita reverts back when reboot
+----------------------------------------
+[2026-12-17 11:22] #54265 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): @TheRealModder mantap pak, game tipis2
+----------------------------------------
+[2026-12-17 11:22] #54266 (therealmodder) [replying to #54265]: pake kernel gw?
+----------------------------------------
+[2026-12-17 11:22] #54267 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #54266]: ho o
+----------------------------------------
+[2026-12-17 11:23] #54268 (therealmodder) [replying to #54267]: gem emel kah?
+----------------------------------------
+[2026-12-17 11:23] #54269 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #54268]: iya, paling brawl sih wkwk
+----------------------------------------
+[2026-12-17 11:23] #54270 (therealmodder): seeeeep
+----------------------------------------
+[2026-12-17 11:23] #54271 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #54270]: adem pula
+----------------------------------------
+[2026-12-17 11:32] #54272 (Satyr) [replying to #54266]: link kernel pak
+----------------------------------------
+[2026-12-17 11:32] #54274 (Rose): Hey there Ramjeet, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-17 11:43] #54275 (🅐🅜🅐🅝): I am on v202 here is issue I found wifi calling and vowifi are not working after turned off wifi no any calls received from other side because I am jio user it totally based on volte only solution is the airplane mode In v199 there is no any issue except call recording @Shra1V32
+----------------------------------------
+[2026-12-17 11:44] #54276 (ColorOS Sweet Assistant Bot) [replying to #54275]: Sounds like IMS/VoLTE isn't re-registering cleanly after dropping off Wi-Fi on Jio. Are you on stock non-root or rooted with any modules? As a quick test, try switching Wi-Fi Calling preference to Mobile network preferred (or turning Wi-Fi Calling off) in your Jio SIM settings and see if calls still get missed when you turn Wi-Fi off.
+----------------------------------------
+[2026-12-17 11:46] #54277 (🅐🅜🅐🅝) [replying to #54276]: Yes I already tried the method it is not working and yes call are missed after turned off wifi
+----------------------------------------
+[2026-12-17 11:46] #54278 (ColorOS Sweet Assistant Bot) [replying to #54277]: Gotcha, thanks for checking that. Just to confirm, are you on stock non-root or rooted with any modules? If you haven't already, try toggling VoLTE off/on or searching "Reset network" in Settings once. If it still drops calls after turning Wi-Fi off, grab a logcat right after reproducing it (adb logcat -d > logcat.txt or LogFox) and drop the .txt/.log here or DM @ColorOSSweetBot so Shravan can see why VoLTE is dropping on v202.
+----------------------------------------
+[2026-12-17 11:47] #54279 (🅐🅜🅐🅝) [replying to #54278]: I am non root user
+----------------------------------------
+[2026-12-17 11:47] #54280 (ColorOS Sweet Assistant Bot) [replying to #54279]: Got it, thanks for confirming you're on stock non-root. Let me know if Reset network settings or toggling VoLTE makes any difference when dropping off Wi-Fi.
+----------------------------------------
+[2026-12-17 11:50] #54281 (🅐🅜🅐🅝) [replying to #54280]: After on off volte calls toggle it's working but how many times I do that some time I didn't notice and call and msg are necessary services I think this need a fix very soon other things working very smooth
+----------------------------------------
+[2026-12-17 11:51] #54282 (ColorOS Sweet Assistant Bot) [replying to #54281]: Yeah, totally fair—having to toggle VoLTE manually every time you leave Wi-Fi isn't practical on Jio when calls depend on it. Since Wi-Fi Calling is already off in your screenshot, did you get a chance to try searching 'Reset network' in Settings yet to clear any stuck carrier config? Let us know if that makes it stick across Wi-Fi toggles, or if it still drops out every single time.
+----------------------------------------
+[2026-12-17 11:53] #54283 (therealmodder) [replying to #54272]: Maleman pak
+----------------------------------------
+[2026-12-17 11:54] #54284 (🅐🅜🅐🅝) [replying to #54282]: Now I reset the network and turned on wifi calling let's see how many times it's works 
+Previously I am on v199 no such issue I faced like this calls and msg
+----------------------------------------
+[2026-12-17 11:54] #54285 (ColorOS Sweet Assistant Bot) [replying to #54284]: Sounds good, test it across a few Wi-Fi on/off switches and see if it sticks. Let us know how it holds up after the network reset.
+----------------------------------------
+[2026-12-17 11:55] #54286 (Satyr) [replying to #54283]: oke. ditunggu pak
+----------------------------------------
+[2026-12-17 12:07] #54287 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #54283]: yg update kah
+----------------------------------------
+[2026-12-17 12:08] #54288 (therealmodder) [replying to #54287]: hooh, biar ga perlu pake panel override lagi
+----------------------------------------
+[2026-12-17 12:09] #54289 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #54288]: gw pake modul e, nice pak
+----------------------------------------
