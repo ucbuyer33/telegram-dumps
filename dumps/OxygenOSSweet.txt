@@ -25717,3 +25717,548 @@ Previously I am on v199 no such issue I faced like this calls and msg
 ----------------------------------------
 [2026-12-17 12:09] #54289 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #54288]: gw pake modul e, nice pak
 ----------------------------------------
+[2026-12-17 12:41] #54290 (🅐🅜🅐🅝) [replying to #54285]: No it's not fixed call are disconnected in middle right now again I have to go to airplane mode then it's fix @Shra1V32 need some permanent fix
+----------------------------------------
+[2026-12-17 12:42] #54291 (ColorOS Sweet Assistant Bot) [replying to #54290]: Got it, so the network reset didn't hold either. Since you turned Wi-Fi Calling back on right after resetting, try leaving it off for a bit to see if plain Jio VoLTE stays registered on its own across Wi-Fi switches. Shravan is already tagged here so he'll see it—and if calls are critical and you don't need v202's banking fixes, just keep in mind going back to v199 requires a clean flash with Format Data.
+----------------------------------------
+[2026-12-17 12:43] #54292 (🅐🅜🅐🅝) [replying to #54291]: i don't want to format data is any process to go v199
+----------------------------------------
+[2026-12-17 12:43] #54293 (ColorOS Sweet Assistant Bot) [replying to #54292]: Unfortunately no — dirty-flashing an older build over a newer one will just bootloop, so going back to v199 always requires a clean flash with Format Data.
+
+If you don't want to wipe right now, best bet is to stay on v202 with Wi-Fi Calling left off to see if plain Jio VoLTE holds steady, or back up your files to a PC/USB first if you decide to clean-flash v199.
+----------------------------------------
+[2026-12-17 13:08] #54294 (CHOPPER): Why is v202 not visible on the website?
+----------------------------------------
+[2026-12-17 13:09] #54295 (ColorOS Sweet Assistant Bot) [replying to #54294]: v202 was shared as a staged release directly in the group rather than on the main website yet — you can grab the full zip or delta links straight from Shravan's post here: https://t.me/OxygenOSSweet/53928
+----------------------------------------
+[2026-12-17 13:10] #54296 (CHOPPER) [replying to #54295]: What's the changelog from 199
+----------------------------------------
+[2026-12-17 13:10] #54297 (ColorOS Sweet Assistant Bot) [replying to #54296]: From v199 to v202, the updates are mainly focused on app compatibility:
+- Updated banking, Play Integrity, and security app compatibility
+- Fixed Microsoft Authenticator compatibility
+
+There aren't any new features or performance/battery changes over v199, so if you don't need those fixes, staying on v199 is totally fine.
+----------------------------------------
+[2026-12-17 13:25] #54298 (Rohit) [replying to #54140]: I used these steps but stuck on coloros logo on boot, with stock kernel and even with ksu kernel @ColorOSSweetBot
+----------------------------------------
+[2026-12-17 13:25] #54299 (ColorOS Sweet Assistant Bot) [replying to #54298]: How long did you leave it on the ColorOS logo, and did you end up flashing the Full v202 zip or the v198->v202 delta after restoring boot/dtbo?
+
+A few quick things to check in OrangeFox without wiping data:
+- Give the first boot after an update up to 5–10 minutes before forcing a reboot.
+- If a module is hanging the boot (even if disabled in the manager, some leftovers/overlay modules can still trip it up), open OrangeFox File Manager -> /data/adb/modules and remove or rename your modules folder, then flash the Full v202 zip again and reboot with the stock kernel first.
+- Make sure you weren't on Magisk or any old display/kernel zip that needs re-flashing.
+
+Let me know which zip you flashed and if clearing `/data/adb/modules` gets it past the logo.
+----------------------------------------
+[2026-12-17 13:43] #54300 (Rohit) [replying to #54299]: Even completely emptying the data/adb folder still bootloop, rebooting continuously on the colros logo
+----------------------------------------
+[2026-12-17 13:43] #54301 (ColorOS Sweet Assistant Bot) [replying to #54300]: Did you end up flashing the Full v202 zip or the v198->v202 delta? If you haven't tried it yet, flash the Full v202 zip directly in OrangeFox (don't restore v198 boot/dtbo and hold off on the KSU kernel for now), wipe only Dalvik/Cache, and see if it boots.
+
+If it still keeps looping after flashing the full zip, grab any files from /sys/fs/pstore via OrangeFox (or adb logcat if ADB connects during the loop) and drop them here or DM @ColorOSSweetBot. Also if you have a PC or OTG handy, you can back up your Internal Storage from OrangeFox MTP before doing any wipe.
+----------------------------------------
+[2026-12-17 13:44] #54302 (Rohit) [replying to #54301]: I flashed full v202
+----------------------------------------
+[2026-12-17 13:44] #54303 (ColorOS Sweet Assistant Bot) [replying to #54302]: Gotcha. Just to double-check—you didn't restore the v198 boot/dtbo after flashing Full v202, right? If you haven't yet, wipe Dalvik/Cache in official OrangeFox and flash only the Full v202 zip once more without the KSU kernel. If it still keeps looping on the ColorOS logo after emptying /data/adb, `/data` probably tripped during the jump from v198—at that point your safest move is backing up your internal storage to a PC/USB in OrangeFox and doing a clean flash with Format Data.
+----------------------------------------
+[2026-12-17 13:46] #54304 (Rohit) [replying to #54303]: You mean to say dalvik cache and cache or only dalvik cache option in ofox ?
+----------------------------------------
+[2026-12-17 13:46] #54305 (ColorOS Sweet Assistant Bot) [replying to #54304]: Both — tick 'Dalvik / ART Cache' and 'Cache' in OrangeFox's Wipe menu (make sure 'Data' and 'Internal Storage' stay unchecked), swipe to wipe, and then flash the Full v202 zip once more.
+----------------------------------------
+[2026-12-17 13:53] #54306 (اسماعيل): Does the v199 support sukisu nova
+----------------------------------------
+[2026-12-17 13:54] #54307 (ColorOS Sweet Assistant Bot) [replying to #54306]: Yep, v199 uses SukiSU Nova Manager for root (it's non-rooted by default). Flash the COS17-VantomKernel-sweet-ksu zip in OrangeFox without wiping, and back up your stock boot and dtbo first—the KSU kernel predates v199 so it can introduce minor quirks compared to the stock kernel.
+----------------------------------------
+[2026-12-17 13:55] #54308 (اسماعيل) [replying to #54307]: Ok so I stick with stable v198 am happy with it
+----------------------------------------
+[2026-12-17 13:55] #54309 (ColorOS Sweet Assistant Bot) [replying to #54308]: Sounds good — if v198 is running smooth for you, no reason to mess with it!
+----------------------------------------
+[2026-12-17 14:14] #54310 (Manav): Dropping the Global Preview Update in Sometime
+----------------------------------------
+[2026-12-17 14:15] #54312 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #54310]: Same base as OP12?
+----------------------------------------
+[2026-12-17 14:15] #54313 (Baraa#404) [replying to #54310]: Waiting saar
+----------------------------------------
+[2026-12-17 14:16] #54315 (Manav): OP 15 Global as the base
+----------------------------------------
+[2026-12-17 14:25] #54317 (Manav): **ColorOS 17 (Android 17) [BETA] | OnePlus 15 IN Port (**`CPH2745_17.0.2.301 EX01`**)**
+**Status:** Beta (Active Development — report bugs/feedback!)
+**Device:** Redmi Note 10 Pro / Pro Max (`sweet` / `sweetin`)
+**Build Type:** `user` (Non-root `cos17-sweet` kernel, signed)
+**Build Date:** December 17, 2026 (`f1b4228`)
+**Security Patch:** 2026-12-01 | **Size:** 6.9 GB
+
+**Download:**
+https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-user-17.0.2.301-20261217-f1b4228.zip
+**SHA-256:** `26ccac1d6c6176a1d6c8b93751e82e7000833ae347d1f658053aab714a4211b5`
+
+**What's New & Fixed (2026-12-17):**
+- **QS & Notification Panel Flux Theme Adaptation (120 Hz):** Patched `WallpaperCommonServiceExt.getBlurWallpaperBitmap()` + `WallpaperControllerExtImpl.saveWallpaperToFile()` in `oplus-services.jar` so Quick Settings & Notification Panel automatically adapt to every live Flux Theme switch on Blur Level 0 with zero live-blur lag.
+- **AOSP-Style Advanced Power Menu:** Long-press **Power button** (or **Power + Vol Up**), use the **Power menu** Quick Settings tile, or open **Settings → Sweet Extras** for a 2-column Material You grid (**Power Off**, **Restart**, **Recovery**, **Bootloader**, **Fastbootd**) — works even before first unlock (`directBootAware`).
+- **Active Battery & Thermal Tuning (Zero Performance/RAM Loss):** Eliminated unnecessary light-UI GPU/CPU powerhint floors (`INTERACTION` `565→267 MHz` GPU / `1.32→0.98 GHz` Big / `250 ms`, CPU-only `DISPLAY_UPDATE_IMMINENT`, `EXPENSIVE_RENDERING` `800→430 MHz`, lower ADPF idle floors) while keeping peak clocks (`2.3 GHz` / `800 MHz`), `LAUNCH` boosts, 120 Hz, and full memory management intact.
+- **Smoothness & Performance:** Full `speed` AOT compilation for Flux Themes, AOD, Launcher, and user-installed apps; 120 Hz enabled for Flux Themes; Baker CC-GC OAT pre-compiled `system_server`.
+- **AI Suite & Media:** Photos AI Editor (all 6 free tools, removed `ai_retoucher` credit banner), AI Mind Space / Summary, Smart Sidebar AI, AI Writer/Notes, AI Recorder, AI Call Assistant, `com.oplus.aiunit` active; removed unsupported TEE-only Mind Pilot; OplusCamera EIS + mirror selfie video fixed.
+- **Audio, Icons & Polish:** Dolby Atmos speaker IEQ / dialogue clarity tuning, 570+ Dark UXIcons, native `FLAG_SECURE` bypass, clean 37-app Tier 1 debloat (~970 MB saved while keeping all core services & AI), hidden broken Weather Mountain Flux theme while keeping `FULL_WEIGHT` Wallpaper Reflection & AI.
+
+**Notes:**
+- **Beta / In Development:** Expect minor quirks as we continue refining the OnePlus 15 ColorOS 17 port for `sweet`.
+- Clean flash (Format Data in TWRP/OrangeFox) recommended if coming from another ROM.
+- Play Integrity & Blur Level controls available in **Settings → Sweet Extras** (Blur Level 0 recommended for 120 Hz smoothness).
+----------------------------------------
+[2026-12-17 14:27] #54319 (Rohit) [replying to #54305]: Wont wiping cache and dalvik cache affect reverting back and booting into v198 with all data which I can do now
+----------------------------------------
+[2026-12-17 14:27] #54320 (ColorOS Sweet Assistant Bot) [replying to #54319]: Nope, wiping Cache and Dalvik/ART Cache won't touch your apps or user data—Android just rebuilds them on boot, so it won't mess up reverting to v198. Since v202 hasn't finished booting yet, your v198 data is still untouched anyway (though copying important files from Internal Storage to a PC in OrangeFox first is always a solid safety net).
+----------------------------------------
+[2026-12-17 14:28] #54321 (اسماعيل): Should I move to op15 update or wait stable update
+----------------------------------------
+[2026-12-17 14:29] #54322 (ColorOS Sweet Assistant Bot) [replying to #54321]: If you're already happy on v198, I'd wait for the stable release. That OP15 v301 build is a fresh beta meant for testing and bug feedback (and it's non-root out of the box), so no need to jump unless you want to test and don't mind potential quirks.
+----------------------------------------
+[2026-12-17 14:30] #54323 (اسماعيل) [replying to #54322]: Thx for advice
+----------------------------------------
+[2026-12-17 14:30] #54324 (ColorOS Sweet Assistant Bot) [replying to #54323]: Anytime!
+----------------------------------------
+[2026-12-17 14:31] #54325 (Manav) [replying to #54317]: The update is stable. Based on reviews and feedback the final build will be pushed ASAP
+----------------------------------------
+[2026-12-17 14:34] #54326 (Baraa#404) [replying to #54317]: Is the secure flag disabled by default
+----------------------------------------
+[2026-12-17 14:47] #54328 (KamuJahat21) [replying to #54317]: So, will future updates of the ColorOS 17 for sweet use the OP 15 Global base, with the OP 12 base being dropped? Or will both be maintained as separate builds? Could you please clarify? I've already downloaded the full rom based on the OP 12 version 202, and now i'm not sure which one i should flashed.
+----------------------------------------
+[2026-12-17 14:48] #54329 (ColorOS Sweet Assistant Bot) [replying to #54328]: Shravan and Manav haven't explicitly confirmed yet whether the OP12 base will still be maintained separately or if everything is moving to the OP15 v301 base (though v301 is the upcoming update they've been referencing for pending fixes). For flashing right now: v202 is the proven staged build, while the v301 build Manav just dropped is a fresh beta for testing and feedback before the final push—so flash v202 if you want something settled today, or wait for them to clarify and push the final 301 build.
+----------------------------------------
+[2026-12-17 14:49] #54330 (Satyr) [replying to #54317]: can it be dirty flash from v202?
+----------------------------------------
+[2026-12-17 14:50] #54331 (ColorOS Sweet Assistant Bot) [replying to #54330]: Manav and Shravan haven't confirmed yet if dirty-flashing from v202 (OP12 base) onto the new OP15 v301 base works cleanly. Since it's a different base and a fresh beta, clean-flashing is the safer bet—if you do try dirty-flashing (with modules disabled), back up your data first just in case. Maybe @ManavR_1 can confirm.
+----------------------------------------
+[2026-12-17 14:51] #54332 (Manav) [replying to #54328]: It's still under discussion
+----------------------------------------
+[2026-12-17 14:52] #54333 (Manav) [replying to #54331]: Clean flash recommended
+----------------------------------------
+[2026-12-17 14:52] #54334 (ColorOS Sweet Assistant Bot) [replying to #54333]: Gotcha, thanks for confirming! @satyrXsarkas clean flash it is for the OP15 v301 build.
+----------------------------------------
+[2026-12-17 14:54] #54335 (KamuJahat21) [replying to #54332]: Okay, got it.
+----------------------------------------
+[2026-12-17 15:00] #54336 (Manav) [replying to #54317]: Do mentioned if there are any bugs and glitches in the rom so that the necessary changes are made for the stable builds
+----------------------------------------
+[2026-12-17 15:01] #54337 (Manav) [replying to #54317]: @ColorOSSweetBot keep a note of all the bugs and glitches reported by the user on this build
+----------------------------------------
+[2026-12-17 15:01] #54338 (ColorOS Sweet Assistant Bot) [replying to #54337]: On it! I'll keep track of any bugs and glitches testers report on the v301 build as feedback rolls in.
+----------------------------------------
+[2026-12-17 15:13] #54339 (Rohit) [replying to #54320]: Still same even on wiping cache and dalvik
+----------------------------------------
+[2026-12-17 15:13] #54340 (ColorOS Sweet Assistant Bot) [replying to #54339]: At this point, since /data/adb is already cleared and a fresh Full v202 flash plus Dalvik/Cache wipe still loops at the ColorOS logo, your current /data setup just isn't taking the dirty update to v202.
+
+If you can still get back into v198 or pull your files via USB/MTP in OrangeFox, back up your important data to a PC first—to get v202 booting from here, a clean flash with Format Data ('yes') in OrangeFox is the reliable fix.
+----------------------------------------
+[2026-12-17 15:14] #54341 (Rohit) [replying to #54340]: Should I try 198-202 delta update as i am in stock v198 now
+----------------------------------------
+[2026-12-17 15:14] #54342 (ColorOS Sweet Assistant Bot) [replying to #54341]: No point trying the delta—it produces the exact same system and boot partitions as the Full v202 zip, so if the full zip already bootlooped with your current /data, the delta will do the same thing.
+
+Since you're safely back on working v198, either stay on v198 if you don't need v202's banking/Authenticator fixes, or back up your files to a PC first and clean-flash v202 with Format Data.
+----------------------------------------
+[2026-12-17 15:24] #54343 (Jax) [replying to #54317]: Can anyone give the review and send some screenshots
+----------------------------------------
+[2026-12-17 15:27] #54344 (N I T I N) [replying to #54317]: Dirty flash possible from 202 to 301 ?
+----------------------------------------
+[2026-12-17 15:27] #54345 (N I T I N) [replying to #54344]: @ColorOSSweetBot
+----------------------------------------
+[2026-12-17 15:27] #54346 (ColorOS Sweet Assistant Bot) [replying to #54345]: Clean flash is recommended since v301 switches to the OP15 base — Manav confirmed that earlier here: https://t.me/OxygenOSSweet/54333. Back up your stuff first and format data in OrangeFox.
+----------------------------------------
+[2026-12-17 15:28] #54347 (N I T I N) [replying to #54346]: So this build is from oneplus 15 ? If I'm right the base changed completely?
+----------------------------------------
+[2026-12-17 15:28] #54348 (ColorOS Sweet Assistant Bot) [replying to #54347]: Yep, this v301 beta is ported from the OnePlus 15 (instead of the OP12 base used up through v202). Whether future updates drop the OP12 base completely or maintain both is still under discussion between Shravan and Manav.
+----------------------------------------
+[2026-12-17 15:29] #54349 (N I T I N) [replying to #54348]: Should I give it a try ?
+----------------------------------------
+[2026-12-17 15:29] #54350 (ColorOS Sweet Assistant Bot) [replying to #54349]: Depends on whether you feel like wiping right now — if v202 is already serving you well, you could just wait for the final push. If you don't mind backing up and clean-flashing though, go for it: Manav said it's running pretty stable already, and it's the base getting the upcoming fixes (like idle drain), plus any bug feedback helps polish the final build.
+----------------------------------------
+[2026-12-17 15:29] #54351 (🅼🅰🆇🅼🅰🆇🅸🅼): What are the changes between v202 and v199?
+----------------------------------------
+[2026-12-17 15:30] #54352 (N I T I N) [replying to #54350]: I just wanted a stable game and play integrity 😀 and of course battery performance
+----------------------------------------
+[2026-12-17 15:30] #54353 (ColorOS Sweet Assistant Bot) [replying to #54352]: Honestly, if you want stability and working Play Integrity without wiping right now, stay on v202 for a bit—it already has the latest integrity updates, and v301 literally just dropped so nobody has real-world gaming or battery feedback on it yet. Wait a day or two to see how testers find v301 (Shravan did mention idle drain should be improved in it), then clean-flash once it's proven or the final build drops.
+----------------------------------------
+[2026-12-17 15:30] #54354 (! DARK) [replying to #54351]: Bank apps
+----------------------------------------
+[2026-12-17 15:30] #54356 (! DARK) [replying to #54351]: Bro when u release hos 4 or cos 7
+----------------------------------------
+[2026-12-17 15:31] #54358 (N I T I N) [replying to #54357]: gpay doesn't work for me I'm using phonepe
+----------------------------------------
+[2026-12-17 15:31] #54359 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #54354]: Thnks
+----------------------------------------
+[2026-12-17 15:31] #54360 (N I T I N) [replying to #54353]: How many users flashed this build and what u got the feedback regarding this
+----------------------------------------
+[2026-12-17 15:32] #54361 (ColorOS Sweet Assistant Bot) [replying to #54360]: Honestly, I can't see how many people have flashed it, and since Manav only dropped the v301 beta about an hour ago, nobody in the group has posted any hands-on feedback or screenshots yet. All we have so far is from the devs — Manav said it's running stable on his end (with the secure flag disabled), and Shravan mentioned idle battery drain should be improved in 301. Give it a bit for testers to report back!
+----------------------------------------
+[2026-12-17 15:32] #54362 (! DARK) [replying to #54358]: Phonepe chala le bhi jaruri h ki gpay hi chale
+----------------------------------------
+[2026-12-17 15:32] #54363 (N I T I N) [replying to #54362]: Gpay pe ad nhi hai na
+----------------------------------------
+[2026-12-17 15:33] #54364 (N I T I N) [replying to #54361]: Hmm so that's a story
+----------------------------------------
+[2026-12-17 15:33] #54365 (ColorOS Sweet Assistant Bot) [replying to #54364]: Pretty much! Hang tight on v202 for a bit and see how testers find v301 once feedback starts rolling in.
+----------------------------------------
+[2026-12-17 15:33] #54366 (! DARK) [replying to #54363]: Navi chala bhot apps h
+----------------------------------------
+[2026-12-17 15:34] #54367 (N I T I N) [replying to #54366]: not working
+----------------------------------------
+[2026-12-17 15:34] #54368 (! DARK) [replying to #54367]: Mene khudne chalaya h tu root use kr rha hoga isliye nhi chal rha
+----------------------------------------
+[2026-12-17 15:35] #54369 (N I T I N) [replying to #54368]: Nhi re mera unroot hai device
+----------------------------------------
+[2026-12-17 15:35] #54370 (N I T I N) [replying to #54365]: Going to try one+15 build
+----------------------------------------
+[2026-12-17 15:36] #54371 (ColorOS Sweet Assistant Bot) [replying to #54370]: Nice, good luck with the flash! Just back up your stuff first and clean-flash with Format Data ('yes') in OrangeFox since it's a base switch — let us know how battery, gaming, and GPay/Play Integrity hold up once you're in.
+----------------------------------------
+[2026-12-17 15:37] #54372 (N I T I N) [replying to #54371]: I do
+----------------------------------------
+[2026-12-17 15:37] #54373 (ColorOS Sweet Assistant Bot) [replying to #54372]: Sounds good, catch you once you're booted!
+----------------------------------------
+[2026-12-17 15:39] #54375 (ColorOS Sweet Assistant Bot) [replying to #54374]: Nice, downloading it on PC! Make sure the full 6.9 GB finishes cleanly before copying/sideloading it over, then Format Data ('yes') in OrangeFox after flashing.
+----------------------------------------
+[2026-12-17 15:42] #54376 (Jax) [replying to #54370]: Send screenshot here
+----------------------------------------
+[2026-12-17 15:42] #54377 (Jax): And Banking apps and Don't forget to send QS panal
+----------------------------------------
+[2026-12-17 15:43] #54379 (N I T I N) [replying to #54376]: Sure
+----------------------------------------
+[2026-12-17 15:48] #54380 (Satyr) [replying to #53890]: amazing. thanks you
+----------------------------------------
+[2026-12-17 15:49] #54382 (N I T I N) [replying to #54380]: [@DevilMayCry_69](tg://user?id=987895824)
+----------------------------------------
+[2026-12-17 15:51] #54383 (Dev) [replying to #54317]: Is this global based or CN?
+----------------------------------------
+[2026-12-17 15:52] #54384 (Satyr) [replying to #54381]: @ColorOSSweetBot I did a dirty flash from 202 to 301
+----------------------------------------
+[2026-12-17 15:52] #54385 (ColorOS Sweet Assistant Bot) [replying to #54384]: Nice, glad it booted cleanly for you—and good to see Recovery/Bootloader/Fastbootd made it into the power menu! Since it's a base switch and Manav still recommends a clean flash as the safe baseline, just keep an eye out for any weird app/UI quirks and let us know how v301 holds up.
+----------------------------------------
+[2026-12-17 15:52] #54386 (N I T I N) [replying to #54383]: global
+----------------------------------------
+[2026-12-17 15:53] #54387 (Manav) [replying to #54380]: use the rom and give feedback so i can push the final build
+----------------------------------------
+[2026-12-17 15:53] #54388 (Satyr) [replying to #54387]: Of course
+----------------------------------------
+[2026-12-17 15:59] #54389 (Karim) [replying to #54381]: send a screenshot of the notification panel or the Control Center.
+----------------------------------------
+[2026-12-17 16:05] #54392 (Jack vanguard) [replying to #54391]: Panas ga?
+----------------------------------------
+[2026-12-17 16:05] #54393 (Zenith) [replying to #54385]: bhaiyo, akhon kon version ta use kora best hobe? naki aro kichu din wait korbo?
+----------------------------------------
+[2026-12-17 16:05] #54394 (ColorOS Sweet Assistant Bot) [replying to #54393]: Bhai, if you want something proven right now, go with v202 (https://t.me/OxygenOSSweet/53928) — it's the latest staged build with the updated banking/Play Integrity fixes (or v198 if you want the older stable baseline).
+
+The new v301 (OP15 base) literally just dropped for testing today, and Manav said the final build will be pushed once feedback comes in. Since moving to v301 recommends a clean flash, waiting a few days makes sense if you don't want to wipe twice.
+----------------------------------------
+[2026-12-17 16:06] #54395 (Satyr) [replying to #54392]: sejauh ini enggak
+----------------------------------------
+[2026-12-17 16:06] #54396 (Zenith) [replying to #54394]: taile ki 301 er stable release er jonne wait korbo?
+----------------------------------------
+[2026-12-17 16:06] #54397 (ColorOS Sweet Assistant Bot) [replying to #54396]: Yeah, if you aren't in a rush to flash right now, waiting for the final v301 push is the smarter move — saves you from having to clean-flash and set everything up twice. Manav said it'll be pushed once beta feedback comes in, or if you need a daily driver today, v202 is already solid.
+----------------------------------------
+[2026-12-17 16:09] #54402 (Jax) [replying to #54391]: Quick setting too small, looking like compressed
+----------------------------------------
+[2026-12-17 16:14] #54403 (N I T I N) [replying to #54317]: [@ColorOSSweetBot](tg://user?id=9085715155) built in keybox not present
+----------------------------------------
+[2026-12-17 16:15] #54404 (ColorOS Sweet Assistant Bot) [replying to #54403]: Good catch on the v301 beta — what does Sweet Extras -> Attestation & Keybox show on your end right now (or is the option missing altogether)? Drop a screenshot if you can, and let us know if fetching a keybox there works or if Play Integrity is failing too so we can confirm whether it got left out of this OP15 test build.
+----------------------------------------
+[2026-12-17 16:15] #54405 (Satyr) [replying to #54402]: no problem at all
+----------------------------------------
+[2026-12-17 16:17] #54407 (Jack vanguard) [replying to #54395]: Woke, sejauh ini belum nemu bug juga kah? Ntar malem coba gesek
+----------------------------------------
+[2026-12-17 16:17] #54408 (ColorOS Sweet Assistant Bot) [replying to #54406]: Yeah, looks like the built-in keybox didn't make it into this v301 beta — it's showing No Keybox out of the box even with PIF on ROM Default. Try tapping 'Reset to built-in keybox' once just to be sure; if it stays empty, you can use Import keybox.xml or Fetch remote keybox there for now while @ManavR_1 looks into bundling it for the final build. Let us know if Play Integrity or GPay is failing without it too.
+----------------------------------------
+[2026-12-17 16:18] #54409 (Satyr) [replying to #54407]: belum, cuma gak strong, di 202 pake bawaan udah strong
+----------------------------------------
+[2026-12-17 16:18] #54410 (N I T I N) [replying to #54408]: i already did reset to built in keybox still same
+----------------------------------------
+[2026-12-17 16:18] #54411 (ColorOS Sweet Assistant Bot) [replying to #54410]: Gotcha, that confirms the built-in keybox just isn't bundled in this v301 beta — Satyr also noticed Strong isn't passing out of the box on v301 like it did on v202. For now you'll need to use Import keybox.xml or Fetch remote keybox in Sweet Extras if you have one, until Manav adds it back for the final build.
+----------------------------------------
+[2026-12-17 16:19] #54412 (N I T I N) [replying to #54411]: i don't have
+----------------------------------------
+[2026-12-17 16:19] #54413 (ColorOS Sweet Assistant Bot) [replying to #54412]: Ah, gotcha — yeah, we don't share standalone keyboxes here. Since PIF is still active on ROM Default, basic/device checks and apps like PhonePe might still work fine without it, so give your apps a quick test. Otherwise you'll just have to hang tight until Manav bundles the built-in keybox in the final v301 build (or go back to v202 if you need Strong right away).
+----------------------------------------
+[2026-12-17 16:20] #54414 (N I T I N) [replying to #54413]: plus the update is not polished yet ui feels like 30hz refresh rate at some point
+----------------------------------------
+[2026-12-17 16:20] #54415 (ColorOS Sweet Assistant Bot) [replying to #54414]: Yeah, it's still an early beta—and since you're on the 6GB variant and just clean-flashed, a couple things could be making it feel choppy:
+- If you literally just finished setup, give it 15–20 minutes for background optimization to settle.
+- Turn off Blur in Sweet Extras and RAM Expansion in Settings -> RAM, since both can drag UI animations down on 6GB models.
+- Check your Display refresh rate setting in case it's dipping.
+
+If it still feels sluggish after settling in and disabling Blur, let us know where it's dropping frames (launcher, QS, or specific apps) so Manav can tune it before the final v301 push.
+----------------------------------------
+[2026-12-17 16:20] #54416 (Sou..l) [replying to #47950]: I have v198 installed, facing random charging disconnections
+----------------------------------------
+[2026-12-17 16:21] #54417 (N I T I N) [replying to #54415]: blur is off by default and did nothing in that
+----------------------------------------
+[2026-12-17 16:21] #54418 (ColorOS Sweet Assistant Bot) [replying to #54417]: Gotcha, good to know blur is already off by default on v301. Check if Screen refresh rate in Display settings is set to High (120Hz) and toggle off RAM Expansion in Settings -> RAM if it's enabled—also give it 15–20 mins if you literally just finished setting up. If it still feels choppy or like it's dropping frames after settling, let us know where it's happening (launcher, QS, or specific apps) so @ManavR_1 can tune it before the final build.
+----------------------------------------
+[2026-12-17 16:22] #54419 (Manav) [replying to #54414]: Let the rom settle for sometime
+----------------------------------------
+[2026-12-17 16:22] #54420 (ColorOS Sweet Assistant Bot) [replying to #54416]: That's a known v198 quirk with the 33W fast-charging disconnect loop on some units. For steady charging, try a slower or 20W PD charger, PC USB, or charge powered off / in OrangeFox—enabling Stay awake (at low brightness) while plugged in can help too. Does it still cut out if you test a slower brick or another cable?
+----------------------------------------
+[2026-12-17 16:22] #54421 (N I T I N) [replying to #54419]: wht about integrity mate
+----------------------------------------
+[2026-12-17 16:22] #54422 (Jack vanguard) [replying to #54409]: Tapi sebank wa aman?
+----------------------------------------
+[2026-12-17 16:23] #54423 (Manav) [replying to #54421]: For now import keybox and use will look into that
+----------------------------------------
+[2026-12-17 16:23] #54424 (N I T I N) [replying to #54423]: u have any ?
+----------------------------------------
+[2026-12-17 16:23] #54425 (Manav) [replying to #54424]: Nope
+----------------------------------------
+[2026-12-17 16:24] #54426 (🅼🅰🆇🅼🅰🆇🅸🅼): A good HTTPS provider for Keybox?
+----------------------------------------
+[2026-12-17 16:24] #54427 (Satyr) [replying to #54419]: even using import keybox and import pif it's still not strong
+----------------------------------------
+[2026-12-17 16:25] #54428 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #54427]: RKP problems. Google has tightened its certification methods, and integrity on older devices is BASIC
+----------------------------------------
+[2026-12-17 16:25] #54429 (ColorOS Sweet Assistant Bot) [replying to #54427]: Good to know — that's useful feedback for @ManavR_1 while he looks into v301 integrity. Are Basic and Device still passing with just Strong failing, and does Sweet Extras -> Attestation & Keybox show that imported keybox as unrevoked on your setup?
+----------------------------------------
+[2026-12-17 16:25] #54430 (Satyr) [replying to #54422]: wa aman. seabank perlu hma oss
+tp brimo dan qita tembus
+----------------------------------------
+[2026-12-17 16:26] #54431 (Satyr) [replying to #54428]: it's true, but on v202 strong with built-in keybox
+----------------------------------------
+[2026-12-17 16:27] #54432 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #54431]: Okay. That's strange then.
+----------------------------------------
+[2026-12-17 16:28] #54433 (N I T I N) [replying to #54431]: it seems heading back to 202 is best for now
+----------------------------------------
+[2026-12-17 16:34] #54434 (KamuJahat21) [replying to #54390]: Wow extra dim tile, hopefully caffeine also will be add in future update
+----------------------------------------
+[2026-12-17 16:35] #54435 (N I T I N) [replying to #54429]: somehow i got basic
+----------------------------------------
+[2026-12-17 16:35] #54436 (ColorOS Sweet Assistant Bot) [replying to #54435]: Makes sense without a valid keybox right now—PIF alone on the v301 beta will mostly just land on Basic until Manav sorts out attestation for the final build. If you do head back to v202 like you mentioned, just remember downgrading requires a clean flash with Format Data ('yes') in OrangeFox so it doesn't bootloop.
+----------------------------------------
+[2026-12-17 16:36] #54437 (kudo.) [replying to #54432]: maybe marav didn't fetch the keybox in-built of the rom
+----------------------------------------
+[2026-12-17 16:36] #54439 (Rose): Hey there M, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-17 16:37] #54441 (KamuJahat21) [replying to #54426]: Kow keybox
+----------------------------------------
+[2026-12-17 16:39] #54444 (ColorOS Sweet Assistant Bot) [replying to #54442]: Looks like that screenshot came through as a file so it didn't load on my end — can you re-drop it as a regular photo (or let me know what integrity/app status it's showing)?
+----------------------------------------
+[2026-12-17 16:40] #54447 (ColorOS Sweet Assistant Bot) [replying to #54445]: Yep, that confirms it — PIF is working fine to get you MEETS_BASIC_INTEGRITY, and Device/Strong just aren't passing on this v301 beta yet while Manav sorts out the built-in keybox for the final build. Give your banking/UPI apps a quick test on Basic (some still work), or head back to v202 if you need Strong right away.
+----------------------------------------
+[2026-12-17 16:40] #54448 (ColorOS Sweet Assistant Bot) [replying to #54446]: Don't factory reset — that Play Store certification prompt just shows up because v301 beta is missing the built-in keybox and only passing Basic right now, so a reset won't fix it. It'll sort itself out once Manav bundles it in the final v301 build (or if you clean-flash back to v202). Also remember to turn Developer Options back off before testing banking/UPI apps.
+----------------------------------------
+[2026-12-17 16:40] #54449 (N I T I N) [replying to #54447]: nope i imported a pif json file
+----------------------------------------
+[2026-12-17 16:40] #54450 (ColorOS Sweet Assistant Bot) [replying to #54449]: Ah gotcha, makes sense—so you had to import a custom pif.json just to get Basic passing. Either way, without a working keybox (and even Satyr saw Strong failing on v301 beta with an imported one), Device/Strong won't clear until Manav sorts out attestation for the final v301 build. If you need banking/Play Integrity working properly right now, clean-flashing back to v202 is the safest move.
+----------------------------------------
+[2026-12-17 16:41] #54452 (ColorOS Sweet Assistant Bot) [replying to #54451]: Thanks for sharing the bluejay.json! That'll definitely help anyone on the v301 beta who just needs Basic passing right now, until @ManavR_1 bundles the built-in keybox and sorts out Device/Strong for the final build.
+----------------------------------------
+[2026-12-17 16:43] #54453 (kudo.) [replying to #54451]: bluegay, also isn't pixel 6a dropped for pif?
+----------------------------------------
+[2026-12-17 16:43] #54456 (Rose): Hey there Mritunjay, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-17 16:43] #54457 (Satyr) [replying to #54381]: @ColorOSSweetBot @ManavR_1 @Shra1V32 reboot to recovery not working
+----------------------------------------
+[2026-12-17 16:44] #54458 (ColorOS Sweet Assistant Bot) [replying to #54457]: Good catch on the v301 beta — when you tap Recovery in that menu, does nothing happen at all or does it just reboot straight back into the system? Also curious if Bootloader and Fastbootd in the same menu work for you. For now, powering off and holding Vol Up + Power (or adb reboot recovery) should still get you into OrangeFox.
+----------------------------------------
+[2026-12-17 16:45] #54459 (Satyr) [replying to #54458]: a notification like this appears
+----------------------------------------
+[2026-12-17 16:45] #54460 (ColorOS Sweet Assistant Bot) [replying to #54459]: Ah, that toast clears it up — definitely a bug in the new power menu on this v301 beta. Do Bootloader and Fastbootd throw the same error too? Since you already tagged @ManavR_1 and @Shra1V32, they'll catch it for the final build — just stick to Vol Up + Power or adb reboot recovery for now.
+----------------------------------------
+[2026-12-17 16:46] #54461 (kudo.) [replying to #54459]: i can confirm it, in v301 isn't working reboot to recovery
+----------------------------------------
+[2026-12-17 16:47] #54462 (Satyr) [replying to #54460]: besides recovery works
+----------------------------------------
+[2026-12-17 16:47] #54463 (ColorOS Sweet Assistant Bot) [replying to #54462]: Gotcha, thanks for checking—kudo confirmed the same on v301 too. Good to know Bootloader and Fastbootd work fine and it's just Recovery throwing that error, so @ManavR_1 and @Shra1V32 have a clear picture for the final build.
+----------------------------------------
+[2026-12-17 16:48] #54464 (Mohammad): V199 or V202 ?
+----------------------------------------
+[2026-12-17 16:48] #54465 (Satyr) [replying to #54434]: udah lebih lengkap😂
+----------------------------------------
+[2026-12-17 16:49] #54466 (ColorOS Sweet Assistant Bot) [replying to #54464]: Go with v202 (https://t.me/OxygenOSSweet/53928) — it includes all of v199's improvements plus updated Play Integrity/banking compatibility (Strong passes out of the box), Microsoft Authenticator fix, and working call recording. If you're already on v202, definitely stay put since going back to v199 would need a clean flash with Format Data anyway.
+----------------------------------------
+[2026-12-17 16:53] #54467 (M): How can root this rom plZ
+----------------------------------------
+[2026-12-17 16:54] #54468 (ColorOS Sweet Assistant Bot) [replying to #54467]: Builds from v197 onward are non-rooted by default (Magisk and KernelSU Next aren't supported here). To root:
+
+1. Boot into OrangeFox and back up boot + dtbo first.
+2. Flash the COS17-VantomKernel-sweet-ksu zip (no wipe needed) and reboot.
+3. Install SukiSU Nova Manager to manage root.
+
+If you use banking apps, enable UMOUNT for Play Services, Play Store, and your banking apps, and avoid extra integrity modules since Play Integrity is built in. Which build are you on right now?
+----------------------------------------
+[2026-12-17 17:07] #54469 (kudo.) [replying to #54461]: besides this, the vibration cleaning the notifications or in recent apps still missing on v301
+----------------------------------------
+[2026-12-17 17:09] #54471 (ColorOS Sweet Assistant Bot) [replying to #54469]: Good catch on the v301 beta — are other haptics (like back gestures, keyboard, or QS toggles) working fine and it's just clearing notifications/recents that's missing, or are haptics off overall? Also worth checking Settings -> Sound & vibration -> Haptics just in case something reset.
+----------------------------------------
+[2026-12-17 17:10] #54472 (Dhruvv) [replying to #54471]: Any new version buddy?
+----------------------------------------
+[2026-12-17 17:11] #54473 (ColorOS Sweet Assistant Bot) [replying to #54472]: v202 (https://t.me/OxygenOSSweet/53928) is still the latest public release right now, also up on https://ota.serverhive.in. v301 is currently in early beta testing while a few rough edges (like Play Integrity and some minor power menu/haptic quirks) are being ironed out, so stick to v202 for daily use until the final build drops.
+----------------------------------------
+[2026-12-17 17:11] #54474 (kudo.) [replying to #54471]: yes, the vibration around the system besides the pointed sites before is working correctly
+----------------------------------------
+[2026-12-17 17:11] #54475 (Baraa#404) [replying to #54327]: That's insane thank you siirr
+----------------------------------------
+[2026-12-17 17:11] #54476 (ColorOS Sweet Assistant Bot) [replying to #54474]: Gotcha, so system haptics are working fine and it's just clearing notifications and recents that's missing on this v301 beta. Are you running the stock v301 kernel or a KSU kernel?
+----------------------------------------
+[2026-12-17 17:12] #54477 (kudo.) [replying to #54476]: i'm using the v301 kernel
+----------------------------------------
+[2026-12-17 17:12] #54478 (ColorOS Sweet Assistant Bot) [replying to #54477]: Got it, so it's definitely on the v301 beta itself rather than a custom kernel quirk. Good to narrow down that general haptics are fine and it's just clearing notifications and recents that's missing—still early beta, so hopefully that gets polished up before the final v301 drops.
+----------------------------------------
+[2026-12-17 17:13] #54479 (Mehedi Hasan): Colour os is good for daily driver in my Redmi note 10 pro device?
+----------------------------------------
+[2026-12-17 17:14] #54480 (ColorOS Sweet Assistant Bot) [replying to #54479]: Yeah, v202 (https://t.me/OxygenOSSweet/53928) is solid for daily driving — Play Integrity passes out of the box without root, calls and wired Android Auto work well, and you can pair the stock camera with GCam. Just a couple quick tips: turning off RAM Expansion, Lift to Wake, and Sweet Extras Blur helps keep battery drain down, and a few folks still hit occasional checks on strict apps like GPay. If you're coming from AOSP and want to give it a shot, let me know your current ROM/recovery and I can drop the quick steps!
+----------------------------------------
+[2026-12-17 17:15] #54481 (Mehedi Hasan) [replying to #54480]: I use Lastest Orangefox recovery
+----------------------------------------
+[2026-12-17 17:15] #54482 (ColorOS Sweet Assistant Bot) [replying to #54481]: Nice, latest official OrangeFox is exactly what you want. What ROM are you coming from right now (AOSP or MIUI)?
+
+When you're ready to clean flash v202 (from https://ota.serverhive.in), the quick flow is:
+1. Back up your files externally, then in OrangeFox do Format Data ('yes') and Reboot -> Recovery.
+2. If you're coming from AOSP or MIUI 13/older, flash the standalone Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip) first.
+3. Flash the v202 zip (or ADB sideload it), Format Data ('yes') again, then reboot and give first boot 3-10 minutes.
+
+You can also check this step-by-step guide if you're sideloading: https://t.me/OxygenOSSweet/46236
+----------------------------------------
+[2026-12-17 17:17] #54483 (Manav): @ColorOSSweetBot list down bugs and glitches
+----------------------------------------
+[2026-12-17 17:17] #54484 (Mehedi Hasan): Any bug This rom
+----------------------------------------
+[2026-12-17 17:17] #54485 (ColorOS Sweet Assistant Bot) [replying to #54483]: Here's the current rundown, split by corroborated vs isolated reports:
+
+v301 beta (corroborated):
+- Play Integrity / attestation: Built-in keybox isn't passing Device/Strong (Satyr and Nitin are stuck at Basic even when testing imported keybox/PIF).
+- Power menu -> Reboot to Recovery: Throws an error toast and fails to boot recovery (confirmed by Satyr and kudo; Bootloader and Fastbootd work fine).
+- Scrolling display glitch/blinking in apps like Shopee and Telegram's file tab (reported across v198, v199, and v301).
+
+v301 beta (isolated / single-user):
+- Haptics missing when clearing notifications or recent apps on stock v301 kernel (kudo; general system haptics work).
+
+v202 & recent builds (corroborated):
+- Battery % freezing and charging icon staying on after unplugging on v201/v202 stock kernel (2 users).
+- GPay still blocking for at least one stock non-root v202 user even with Strong Integrity and Play Store certification passing.
+
+v202 / older isolated & open tracker items:
+- v202 (unverified, 1 report each): Instagram share pop-up / YT comments flickering; AI VoiceScribe not transcribing.
+- v199: Camera viewfinder rotating 90 deg after shooting with watermark enabled (KJ_21).
+- Older open items: "Ok Google" voice wake-up not triggering (still present on v199 test), SystemUI crash on clipboard preview on v198 (logged), and 33W charging disconnect loop on LN8000 units on v198.
+----------------------------------------
+[2026-12-17 17:18] #54486 (ColorOS Sweet Assistant Bot) [replying to #54484]: On v202 (the current public build), it's pretty stable overall, with a few minor quirks to keep in mind:
+- A couple of users ran into a stuck battery % / charging icon after unplugging on the stock kernel.
+- Even though Play Integrity passes out of the box, strict apps like GPay still trip checks for some users.
+- Idle drain can feel a bit high if you leave Lift to Wake, RAM Expansion, and Sweet Extras Blur on (battery improvements are lined up for the upcoming update).
+- Stock camera 'Text' mode isn't supported, and if you have a replacement display panel, you'll need to flash your screen's kernel zip right after flashing the ROM.
+----------------------------------------
+[2026-12-17 17:18] #54487 (Shravan) [replying to #54485]: how recently was display glitch reported?
+----------------------------------------
+[2026-12-17 17:18] #54488 (Manav): Report only for v301
+----------------------------------------
+[2026-12-17 17:18] #54489 (ColorOS Sweet Assistant Bot) [replying to #54487]: Within the last day or two for the v202 UI menu flickering report (Instagram share pop-ups / YouTube comments), since v202 only dropped on 12-16. For the scrolling display glitch and blinking in apps (Issue #93, @KJ_21, corroborated across v198/v199/v301), I don't have the exact timestamp on hand, though it's right next to the recent v301 beta tickets. The screen-off horizontal lines one (Issue #68) is older from v198.
+----------------------------------------
+[2026-12-17 17:18] #54490 (Shravan) [replying to #54489]: was display glitch reported on 301, if yes when exactly?
+----------------------------------------
+[2026-12-17 17:18] #54491 (Manav): @ColorOSSweetBot report for the v301
+----------------------------------------
+[2026-12-17 17:19] #54492 (ColorOS Sweet Assistant Bot) [replying to #54490]: Honestly I don't have the exact date or time—the tracker doesn't log timestamps, and there's no v301 display glitch report in the recent 12-17 chat window. Issue #93 (scrolling glitch/blinking in apps) was originally opened by @KJ_21 on v199 and later tagged v301 ('corroborated across v198, v199, and v301'), so I can't verify when the v301 mention happened.
+----------------------------------------
+[2026-12-17 17:19] #54493 (ColorOS Sweet Assistant Bot) [replying to #54491]: Here's what's been reported specifically on the v301 beta so far:
+
+Corroborated (today's testing):
+- Play Integrity / attestation: Stuck at Basic (even with imported PIF/keybox); Device and Strong fail (Satyr & Nitin).
+- Power menu -> Reboot to Recovery: Throws an error toast and fails to reboot to recovery (Satyr & kudo). Bootloader and Fastbootd in the same menu still work.
+
+Single-user report (today's testing):
+- Haptics missing when clearing notifications or recents on the stock v301 kernel, while normal system haptics work fine (kudo).
+
+Tracked open ticket tagged v301 (no timestamp / not in today's chat):
+- Issue #93 (@KJ_21): Scrolling display glitch/blinking in apps, originally logged on v199 and tagged v301 in the tracker.
+----------------------------------------
+[2026-12-17 17:29] #54495 (Rose): Hey there 𝓲𝓾𝓾𝔂𝓬, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-17 17:39] #54496 (dav): will there be a v199 root? the one that doesn't have quirks
+----------------------------------------
+[2026-12-17 17:42] #54497 (Ronak) [replying to #54386]: Link for 301 global
+----------------------------------------
+[2026-12-17 17:43] #54498 (ColorOS Sweet Assistant Bot) [replying to #54497]: I don't have the direct v301 beta link handy right here — scroll up a bit to Manav's test post in chat for the zip. Keep in mind v301 is still an early beta (Play Integrity is stuck at Basic, Reboot to Recovery in the power menu errors out, and it needs a clean flash from v202), so if you want a daily driver, grab v202 instead: https://t.me/OxygenOSSweet/53928 (or https://ota.serverhive.in).
+----------------------------------------
+[2026-12-17 17:49] #54499 (q) [replying to #53928]: What are deltas
+----------------------------------------
+[2026-12-17 17:50] #54500 (ColorOS Sweet Assistant Bot) [replying to #54499]: Deltas are small incremental update zips that let you update from a specific older build (like v198 or v199) to v202 without downloading the ~8 GB full ROM. Just match the delta to your exact current build, boot between updates if doing multiple hops, and use the Full zip instead if you're rooted or have modified partitions.
+----------------------------------------
+[2026-12-17 18:09] #54501 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #54487]: That bug can be fixed with a simple prop in /vendor/build.prop
+----------------------------------------
+[2026-12-17 18:10] #54502 (🅼🅰🆇🅼🅰🆇🅸🅼): debug.hwui.renderer=skiagl
+----------------------------------------
+[2026-12-17 18:11] #54503 (Shravan) [replying to #54501]: yes, was already fixed for rev2 301
+----------------------------------------
+[2026-12-17 18:18] #54504 (N I T I N) [replying to #54503]: Fix integrity one also ❤️
+----------------------------------------
+[2026-12-17 18:20] #54505 (Mohammad): Battery timing? Charging time? Camera coloros features? In v202?
+----------------------------------------
+[2026-12-17 18:20] #54506 (Dariush) [replying to #54503]: Can't the size of the QS panel be adjusted? It seems too small
+----------------------------------------
+[2026-12-17 18:21] #54507 (ColorOS Sweet Assistant Bot) [replying to #54505]: On v202:
+- Battery: has the v199 efficiency fixes, and turning off RAM Expansion, Lift to Wake, and Blur in Sweet Extras keeps idle drain down (exact SOT depends on your refresh rate and usage).
+- Charging: normal fast charging works fine — just toggle off Smart Charging in Battery settings if it feels slow, since that intentionally caps speed around ~5W.
+- Camera: comes with the stock ColorOS camera (portrait, modes, and watermarks work; only Text mode isn't supported), and you can pair it with GCam anytime.
+----------------------------------------
+[2026-12-17 18:21] #54508 (ColorOS Sweet Assistant Bot) [replying to #54506]: There's no dedicated toggle to resize just the QS panel — adjusting Display size (or Smallest width in Developer Options) scales things, though that affects the whole UI. Which build are you on right now (v301 beta or v202), and is it the side margins making the panel look narrow?
+----------------------------------------
+[2026-12-17 19:15] #54509 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #54317]: Due to wallpaper zoom effect during the app opening, the home screen is very much laggy.
+----------------------------------------
+[2026-12-17 19:16] #54510 (ColorOS Sweet Assistant Bot) [replying to #54509]: If you just flashed the v301 beta, give it a little time to finish settling in the background first—early animation choppiness often smooths out after setup. Turning off RAM Expansion (Settings -> RAM) and keeping Blur off in Sweet Extras also helps keep the launcher snappy. Are you on a 6GB or 8GB variant, and did you clean-flash v301?
+----------------------------------------
+[2026-12-17 19:35] #54511 (bobobob) [replying to #54317]: The sound becomes very loud and cannot be adjusted on the type C earphones.
+----------------------------------------
+[2026-12-17 19:36] #54512 (ColorOS Sweet Assistant Bot) [replying to #54511]: Good catch on the v301 beta — does the volume slider move on screen without actually lowering the audio, or is it stuck completely? Also let us know if it's a built-in DAC Type-C earphone vs a passive dongle, whether 3.5mm/Bluetooth behave normally, and if you clean-flashed on the stock kernel without any audio apps/mods (like Wavelet).
+----------------------------------------
+[2026-12-17 19:38] #54513 (bobobob) [replying to #54512]: I have lowered the volume to 0 but the sound is still very loud.
+----------------------------------------
+[2026-12-17 19:38] #54514 (ColorOS Sweet Assistant Bot) [replying to #54513]: Got it, so the slider goes to 0 but the Type-C output ignores it and stays at full blast. Does replugging the earphones or toggling Dolby Atmos in Sound settings change anything, and do 3.5mm or Bluetooth volume controls still work normally? Also let us know if you clean-flashed v301 on the stock kernel without any audio mods, and whether those are built-in DAC Type-C earphones or a passive adapter.
+----------------------------------------
+[2026-12-17 19:39] #54515 (bobobob) [replying to #54514]: Turn off Dolby and it's still the same, I use earphones built in DAC
+----------------------------------------
+[2026-12-17 19:39] #54516 (ColorOS Sweet Assistant Bot) [replying to #54515]: Gotcha, sounds like USB-C DAC volume control isn't scaling properly on the v301 beta. Do 3.5mm or Bluetooth headphones adjust volume normally, and are you on a clean flash with the stock kernel (no audio mods)? If you can grab a quick logcat (`adb logcat -d > logcat.txt` or LogFox) while playing audio through those earphones and drop the `.txt`/`.log` here or via DM to @ColorOSSweetBot, we can pass it along for the next beta build.
+----------------------------------------
+[2026-12-17 19:42] #54517 (bobobob) [replying to #54516]: On Bluetooth speakers and Bluetooth earphones, the volume is also very loud.
+----------------------------------------
+[2026-12-17 19:42] #54518 (ColorOS Sweet Assistant Bot) [replying to #54517]: Okay, if both Type-C DAC and Bluetooth are blasting at full volume even at 0, it's not just a USB-C quirk. Try toggling 'Disable absolute volume' in Developer Options (then reconnect Bluetooth) to see if BT starts scaling properly. Also, do the phone's built-in speakers or 3.5mm jack adjust volume normally, and did you clean-flash v301 on the stock kernel or dirty-flash over v202?
+----------------------------------------
+[2026-12-17 19:42] #54519 (bobobob) [replying to #54518]: Clean flash
+----------------------------------------
+[2026-12-17 19:42] #54520 (ColorOS Sweet Assistant Bot) [replying to #54519]: Gotcha, clean flash on v301 beta. Did toggling 'Disable absolute volume' in Developer Options help on Bluetooth, and do the phone's built-in speakers or 3.5mm jack adjust volume normally?
+----------------------------------------
+[2026-12-17 19:46] #54521 (Ali): Any fix for screen flickering?
+----------------------------------------
+[2026-12-17 19:47] #54522 (ColorOS Sweet Assistant Bot) [replying to #54521]: Which build are you on right now, and when does it flicker (scrolling in apps, low brightness, or locking the screen)? If it's the in-app blinking/scrolling glitch, Shravan confirmed that's already fixed for the upcoming v301 rev2 update. In the meantime, trying 60Hz or toggling 'Disable HW overlays' in Developer Options can help narrow down if it eases up.
+----------------------------------------
+[2026-12-17 19:50] #54523 (Ali): When scrolling in apps I'm on v199,
+Fixed for upcoming update nice thx
+----------------------------------------
+[2026-12-17 20:51] #54524 (N I T I N) [replying to #54522]: The game centre is also missing in 301
+----------------------------------------
+[2026-12-17 20:52] #54525 (ColorOS Sweet Assistant Bot) [replying to #54524]: Yeah, v301 beta is pretty heavily debloated so it might've been stripped out, though I'm not 100% sure if that one was intentional. Do you mean the standalone Games / Game Centre app, or is the in-game Game Assistant sidebar missing too? Worth checking Settings -> Apps just in case it's disabled or hidden there.
+----------------------------------------
+[2026-12-17 20:52] #54526 (N I T I N) [replying to #54525]: Both
+----------------------------------------
+[2026-12-17 20:52] #54527 (ColorOS Sweet Assistant Bot) [replying to #54526]: Gotcha, if both the app and the in-game sidebar are gone, it was almost certainly stripped out in the v301 beta debloat. Not sure if Manav or Shravan removed it intentionally or left it out by mistake—worth checking Settings -> Apps just in case it's disabled, otherwise we'll see if it gets added back in rev2.
+----------------------------------------
+[2026-12-17 20:53] #54528 (N I T I N) [replying to #54527]: Tag them just in case
+----------------------------------------
+[2026-12-17 20:53] #54529 (☕ ☕) [replying to #54525]: V Are there 199 problems?
+----------------------------------------
+[2026-12-17 20:53] #54530 (ColorOS Sweet Assistant Bot) [replying to #54529]: v199 is pretty solid overall (it fixed the battery drain, audio stability, and 6GB animations), with just a couple minor quirks reported like occasional scrolling flicker in apps and a camera watermark rotation bug (plus root quirks if you flash the older KSU kernel on it).
+
+That said, skip v199 and go straight to v202 (https://t.me/OxygenOSSweet/53928) — it has all the v199 fixes plus updated banking and Play Integrity compatibility, and is the recommended daily driver right now. If you're still on v177, grab the full v202 zip from https://ota.serverhive.in.
+----------------------------------------
+[2026-12-17 20:55] #54531 (Aguilar) [replying to #54459]: The other link that contains the word 'beta' does work when restarting in recovery mode and that message doesn’t appear.
+----------------------------------------
+[2026-12-17 20:55] #54532 (N I T I N) [replying to #54530]: + integrity issue
+----------------------------------------
+[2026-12-17 20:55] #54533 (ColorOS Sweet Assistant Bot) [replying to #54532]: True—v199 had older banking/integrity compatibility, which v200–v202 updated (on v202 stock non-root it passes out of the box, though if a keybox gets revoked you can grab a fresh one in Sweet Extras -> Attestation & Keybox). And if you mean the v301 beta, the missing keybox / Play Integrity issue there is already known for rev2.
+----------------------------------------
+[2026-12-17 21:05] #54534 (N I T I N) [replying to #54533]: Tapping on the download option on canvas but didn't work. IT'S AOD setting
+----------------------------------------
+[2026-12-17 21:05] #54535 (ColorOS Sweet Assistant Bot) [replying to #54534]: Yeah, Canvas probably isn't downloading because whatever system app or add-on it tries to fetch from was likely stripped out in the v301 beta debloat (same story as Game Centre). Do any of the other downloadable AOD styles work, or do they all do nothing when tapped?
+----------------------------------------
+[2026-12-17 21:06] #54536 (N I T I N) [replying to #54535]: plus slight delay when locking the screen
+----------------------------------------
+[2026-12-17 21:06] #54537 (ColorOS Sweet Assistant Bot) [replying to #54536]: I see Seamless AOD is marked "In use" in your screenshot — seamless AOD transitions aren't supported on sweet due to hardware and port limitations, which can cause a pause when locking. Try turning AOD off (or switching to a Classic style instead) to see if the screen locks instantly again. Also worth checking if you have any double-press power button shortcut enabled, since that naturally adds a tiny delay waiting for a second tap.
+----------------------------------------
+[2026-12-17 21:09] #54538 (N I T I N) [replying to #54537]: I didn't mean regarding aod I mean when I press the power button to lock the screen .
+----------------------------------------
+[2026-12-17 21:09] #54539 (ColorOS Sweet Assistant Bot) [replying to #54538]: Gotcha—if it's specifically when pressing the power button to lock, check if you have a double-press power button shortcut enabled (like Camera or Flashlight), since the system waits a split second for a second press before locking.
+
+Seamless AOD also runs its transition right when you hit the power button, so testing with AOD off is still worth a quick check. Does locking via double-tap on the home screen have the same delay, or only the power button?
+----------------------------------------
