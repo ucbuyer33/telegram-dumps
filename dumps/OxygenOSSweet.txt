@@ -26262,3 +26262,172 @@ That said, skip v199 and go straight to v202 (https://t.me/OxygenOSSweet/53928) 
 
 Seamless AOD also runs its transition right when you hit the power button, so testing with AOD off is still worth a quick check. Does locking via double-tap on the home screen have the same delay, or only the power button?
 ----------------------------------------
+[2026-12-17 22:03] #54541 (Rose): Hey there adii.​, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-18 00:26] #54542 (-): **OnePlus Launcher Liquid Dock** **module**
+
+__Works on ColorOs17__
+
+[Screenshot](https://t.me/TenseiMods/459?single)
+
+• Added Liquid Glass Dock
+• There is more modifications but it will be enabled in future.
+@Shivv_69 Thanks Nigru for testing.
+
+Join: 
+[Channel](https://t.me/TenseiMods) || [Group](https://t.me/Tenseidiscussion)
+
+By: @getthefckoutofheree
+----------------------------------------
+[2026-12-18 00:43] #54543 (Dhruvv) [replying to #54485]: Charging issue & haptics issues are in v202 too
+
+Scrolling issue is not confirmed but I guess it's present too maybe 
+
+Gpay blocks for me too
+----------------------------------------
+[2026-12-18 00:43] #54544 (ColorOS Sweet Assistant Bot) [replying to #54543]: Got it, thanks for checking those on v202. A few quick checks and fixes:
+
+- Charging: Is it just charging slow (~5W), or disconnecting randomly on a 33W charger? If it's slow, turn off Smart Charging in Battery settings (https://t.me/OxygenOSSweet/48530).
+- Haptics: Are they missing completely or just delayed? Let me know if you're on the stock non-root kernel or using KSU too.
+- Scrolling flicker: Already fixed by Shravan for the upcoming v301 rev2 update.
+- GPay: Are you stock non-root or rooted? On stock, check Sweet Extras -> Attestation & Keybox (reset to built-in and confirm it isn't revoked), disable Developer Options/USB debugging, delete any leftover Magisk/KSU/TWRP/OrangeFox folders or APKs from internal storage, clear data for GPay/Play Services/Play Store, and reboot.
+----------------------------------------
+[2026-12-18 00:47] #54545 (Dhruvv) [replying to #54544]: - Disconnecting randomly, even with smart charging off.
+- Haptics not working in the recent menu (Clear All) and notification (Clear All), and slider haptics overall.
+  (Volume haptics have never worked for me since v198.)
+- GPay: all integrity issues fixed, yet only that app still doesn't work. It's fine for me, though.
+----------------------------------------
+[2026-12-18 00:47] #54546 (ColorOS Sweet Assistant Bot) [replying to #54545]: - Charging: That 33W random disconnect loop is a known quirk on some units. Using a slower/20W PD charger, charging powered off or in OrangeFox, or turning on 'Stay awake' at low brightness usually avoids it.
+- Haptics: Missing Clear All / slider haptics is already on the radar too — are you on the stock non-root kernel or KSU?
+- GPay: Even with Play Integrity passing, GPay checks extra flags on stock non-root. If you ever want it working, make sure Developer Options & USB debugging are off, remove any leftover TWRP/OrangeFox/root folders or APKs from internal storage, reset to the built-in keybox in Sweet Extras -> Attestation & Keybox, then clear data for GPay, Play Services, and Play Store and reboot.
+----------------------------------------
+[2026-12-18 00:48] #54547 (Dhruvv) [replying to #54546]: Non root user
+----------------------------------------
+[2026-12-18 00:48] #54548 (ColorOS Sweet Assistant Bot) [replying to #54547]: Gotcha, that rules out KSU—good to know the missing Clear All and slider haptics happen on stock non-root v202 as well, not just v301. For the 33W disconnect loop on v202, sticking with a slower/20W charger or the Stay awake workaround is the best bet for now.
+----------------------------------------
+[2026-12-18 01:02] #54549 (KamuJahat21) [replying to #54487]: I report it on first release 301. 
+Didnt test on rev2, cause i lost my network signal after dirty flash to that build.
+----------------------------------------
+[2026-12-18 01:03] #54550 (ColorOS Sweet Assistant Bot) [replying to #54549]: Shravan already confirmed the scrolling display glitch is fixed for the upcoming v301 rev2 build (https://t.me/OxygenOSSweet/54503). As for losing network signal, v301 switched base so dirty flashing onto it can break things like RIL/signal—it requires a clean flash with Format Data from v202 or older builds. Are you still stuck without signal on v301, or did you roll back?
+----------------------------------------
+[2026-12-18 01:06] #54551 (KamuJahat21) [replying to #54550]: I'm back to stock rom after that, i plan to flash this rom again tonight
+----------------------------------------
+[2026-12-18 01:07] #54552 (ColorOS Sweet Assistant Bot) [replying to #54551]: Nice! If you want a stable daily driver, go with v202 (https://t.me/OxygenOSSweet/53928) since v301 is still in beta (and rev2 isn't out yet). Either way, do a clean flash in official OrangeFox (https://orangefox.download/device/sweet) with Format Data ('yes') before and after flashing so signal behaves properly—and flash the standalone MIUI 14 firmware first if your stock MIUI is older than MIUI 14.
+----------------------------------------
+[2026-12-18 01:18] #54553 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #54552]: @ManavR_1 why my location always back to this point🥲
+----------------------------------------
+[2026-12-18 01:18] #54554 (ColorOS Sweet Assistant Bot) [replying to #54553]: Maps is showing "Low accuracy" there, which usually means GPS isn't getting a lock and it's falling back to your Wi-Fi/IP or cell location (or a VPN/mock location if you use one).
+
+Quick things to check:
+- Make sure Maps has Precise location enabled in app permissions, and Google Location Accuracy is turned on in Location settings.
+- Check if you're on a VPN or have a mock location app set in Developer Options.
+
+Which build are you on (v202 or v301 beta), and does it still snap back to that spot outdoors on mobile data?
+----------------------------------------
+[2026-12-18 01:18] #54555 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #54554]: v301 latest
+----------------------------------------
+[2026-12-18 01:18] #54556 (ColorOS Sweet Assistant Bot) [replying to #54555]: Gotcha, v301 is still in beta so it could be a GPS quirk if it's happening everywhere. Did you clean-flash v301 on the stock kernel, and did checking Precise location + Google Location Accuracy make any difference?
+
+Try testing outdoors with an app like GPSTest too — if it sees zero satellites or still won't lock outside, let us know so we can narrow down if GPS itself is acting up on v301.
+----------------------------------------
+[2026-12-18 01:19] #54557 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #54554]: sometimes right place but sometimes bak to that point
+----------------------------------------
+[2026-12-18 01:19] #54558 (ColorOS Sweet Assistant Bot) [replying to #54557]: That jumping back and forth is classic GPS losing lock and falling back to Wi-Fi/cell location—whenever satellites drop out, Maps snaps back to your router or cell tower's spot.
+
+Does it still jump around outdoors with a clear sky, or mostly indoors? Also let us know if you clean-flashed v301 on the stock kernel and whether GPSTest holds a steady satellite lock outside.
+----------------------------------------
+[2026-12-18 01:19] #54559 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #54558]: clear sky and hot
+----------------------------------------
+[2026-12-18 01:19] #54560 (ColorOS Sweet Assistant Bot) [replying to #54559]: Gotcha, if it's dropping lock outdoors under a clear sky too, something's definitely up with GPS. Let me know if you clean-flashed v301 on the stock kernel and whether Precise location (in Maps permissions) and Google Location Accuracy are both on. If you can, check GPSTest outside for 20-30 seconds (you can also try clearing/updating A-GPS in its menu) and see if it's picking up satellites at all or just failing to hold a fix.
+----------------------------------------
+[2026-12-18 01:20] #54561 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #54560]: clean flash and still fresh from recov
+----------------------------------------
+[2026-12-18 01:20] #54562 (ColorOS Sweet Assistant Bot) [replying to #54561]: Gotcha—if it's still fresh off a clean flash, the first cold GPS lock can take a couple of minutes to grab A-GPS data while things finish settling. Give it a bit outdoors and double-check that Maps has Precise location enabled; if it keeps snapping back after settling, check GPSTest outside to see if it's actually holding a satellite lock or dropping to 0.
+----------------------------------------
+[2026-12-18 01:21] #54563 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #54562]: I'm in Indonesia now but gps got US state🤨
+----------------------------------------
+[2026-12-18 01:21] #54564 (ColorOS Sweet Assistant Bot) [replying to #54563]: That usually means GPS itself isn't holding a lock, so Maps falls back to Wi-Fi/IP location (or a VPN/proxy/mock location) and snaps you there whenever satellites drop.
+
+Try turning off any VPN/proxy and Wi-Fi for a minute, then test outdoors on mobile data with the GPSTest app to see if it actually locks onto satellites or keeps dropping to 0 on v301.
+----------------------------------------
+[2026-12-18 01:21] #54565 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #54564]: it's still fresh from flash
+----------------------------------------
+[2026-12-18 01:21] #54566 (ColorOS Sweet Assistant Bot) [replying to #54565]: Fair enough, so no VPN or anything extra in the way. Give the phone a bit to finish settling after the flash, then leave Maps open outdoors on mobile data for a couple minutes so A-GPS can grab a solid first lock. If it still keeps snapping you back to the US after that, let us know whether an app like GPSTest is seeing satellites at all—might be a v301 beta GPS quirk.
+----------------------------------------
+[2026-12-18 01:27] #54568 (Baraa#404): Hey bot what are the bugs of latest beta of v301
+----------------------------------------
+[2026-12-18 01:28] #54569 (ColorOS Sweet Assistant Bot) [replying to #54568]: On the v301 beta so far, here's where things stand:
+
+Confirmed / seen by multiple users:
+- Missing built-in keybox: Play Integrity fails Device and Strong out of the box (Manav is looking into it; importing a keybox manually works as a workaround).
+- Power menu Reboot to Recovery: Throws an error on the main zip (Vol Up + Power or adb reboot recovery still works, and one user noted the alternate 'beta'-named zip didn't have it).
+- In-app scrolling flicker: Shravan already confirmed this is fixed for the upcoming v301 rev2 build (https://t.me/OxygenOSSweet/54503).
+
+Isolated / unconfirmed reports (single user each so far):
+- Game Centre & Game Assistant missing, plus AOD Canvas download not working (likely stripped in the beta debloat).
+- Missing Clear All haptics, max-volume audio on USB-C DAC / Bluetooth, slight power-button lock delay, and a fresh-flash GPS lock quirk.
+
+If you try v301, clean flash it since the base changed—otherwise v202 (https://t.me/OxygenOSSweet/53928) is still the safer daily driver until rev2 drops.
+----------------------------------------
+[2026-12-18 01:34] #54570 (Ronak): Is Weather app is like this hd??
+----------------------------------------
+[2026-12-18 01:35] #54571 (ColorOS Sweet Assistant Bot) [replying to #54570]: Yep, that's the normal stock ColorOS Weather app UI—looks clean! Were you just checking if that's how it's supposed to look, or is something looking blurry on your end?
+----------------------------------------
+[2026-12-18 01:40] #54573 (愛 Hiᵃʳᵐᵃⁿ) [replying to #54317]: @ColorOSSweetBot apakah bisa dirty flash dari versi 200 ?
+----------------------------------------
+[2026-12-18 01:40] #54574 (ColorOS Sweet Assistant Bot) [replying to #54573]: Tidak disarankan, karena v301 sudah ganti base ke OnePlus 15 (sedangkan v200 masih base OnePlus 12)—dirty flash berisiko bikin bug seperti sinyal/RIL hilang.
+
+Kalau mau ke v301, wajib clean flash pakai Format Data ('yes') di OrangeFox resmi (https://orangefox.download/device/sweet). Tapi kalau mau update tanpa hapus data dan cari yang stabil buat harian (v301 juga masih beta), mending langsung dirty flash ke v202 saja: https://t.me/OxygenOSSweet/53928
+----------------------------------------
+[2026-12-18 01:40] #54575 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #54573]: jgn saran gw
+----------------------------------------
+[2026-12-18 02:01] #54576 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #54574]: photo agent not showing on v301 latest
+----------------------------------------
+[2026-12-18 02:01] #54577 (ColorOS Sweet Assistant Bot) [replying to #54576]: I see AI Eraser is showing up fine there, so it's just Photo Agent that's missing. Since v301 is still a debloated beta port, some of those extra Photos/AI features might be stripped out or region/cloud-gated for now. Was it showing up for you on v202, or were you expecting it as part of the new v301 base?
+----------------------------------------
+[2026-12-18 02:13] #54578 (🅐🅜🅐🅝) [replying to #54545]: I am also using v202 i didn't faced any charging issue and about haptics I just didn't use it and  for payment I use phonepay from v199 build
+----------------------------------------
+[2026-12-18 02:18] #54579 (🅐🅜🅐🅝) [replying to #54578]: I think you should try dirty flash  full version over same v202 build because I do same dirty flash many issues apper like wifi calling dead after flashing full version some issue fixed and battery drop whole night only 1% but call recording dead again that the only issue
+----------------------------------------
+[2026-12-18 02:19] #54580 (ColorOS Sweet Assistant Bot) [replying to #54579]: Just a heads-up—if someone's already on stock non-root v202 from a completed OTA, dirty-flashing the ~8 GB full zip won't fix things like charging or haptics since the system partitions end up identical (that's really only needed to recover modified/rooted partitions or fix OTA E3001).
+
+For call recording breaking on your v202 setup though, are you using the stock dialer or Google Dialer, and are you on stock non-root or KSU?
+----------------------------------------
+[2026-12-18 02:25] #54581 (Millenium) [replying to #53928]: @ColorOSSweetBot which update should I choose? v199-4070 to v202 or v199-4076 to v202 or v199 to v202
+----------------------------------------
+[2026-12-18 02:26] #54582 (ColorOS Sweet Assistant Bot) [replying to #54581]: That main screen only shows 17.0.0.199(EX01) without the sub-build, so check the filename of the v199 zip you originally flashed (or tap into the version details / Software Update to see if it auto-detects the right OTA).
+
+If you're non-root and unsure which one you're on, picking the wrong delta won't hurt anything—it'll just fail the verification check safely. And if you're rooted or would rather not guess, just dirty-flash the Full v202 zip from https://t.me/OxygenOSSweet/53928 in OrangeFox without wiping data (and re-flash your KSU kernel afterward if rooted).
+----------------------------------------
+[2026-12-18 02:32] #54583 (therealmodder) [replying to #54582]: Remind me, laat stable update is 199 and 301 is not yet pushed through OTA correct?
+----------------------------------------
+[2026-12-18 02:32] #54584 (ColorOS Sweet Assistant Bot) [replying to #54583]: Close — the latest OP12-base daily driver is actually v202 (Shravan posted the staged full and delta zips here: https://t.me/OxygenOSSweet/53928, with v198 as the older stable).
+
+And yeah, v301 is still an OP15-base test beta and isn't pushed via OTA — it requires a clean flash from v202 anyway due to the base switch, and v301 rev2 is still upcoming.
+----------------------------------------
+[2026-12-18 02:57] #54585 (Dhruvv) [replying to #54578]: I don't use payment at all 😂
+----------------------------------------
+[2026-12-18 03:13] #54586 (Jax) [replying to #54584]: Known bug in v202
+----------------------------------------
+[2026-12-18 03:13] #54587 (ColorOS Sweet Assistant Bot) [replying to #54586]: v202 is still the solid daily driver, with just a few minor quirks reported:
+
+Confirmed / seen across multiple units:
+- 33W fast-charging random disconnect loop on some LN8000 devices (a slower/20W charger, charging powered off or in OrangeFox, or enabling 'Stay awake' at low brightness works around it).
+- Missing haptics on 'Clear All' in Recents/Notifications and some sliders.
+
+Isolated / setup-dependent reports:
+- GPay still flagging some setups even with Play Integrity passing (turning off Developer Options/USB debugging, clearing GPay/Play Services/Store data, and removing leftover root folders usually sorts it).
+- Occasional reports of in-app scrolling flicker (already fixed for the upcoming v301 rev2) and one report of call recording breaking after a dirty flash.
+
+Hitting one of those on your end, or seeing something different?
+----------------------------------------
+[2026-12-18 03:14] #54588 (Jax) [replying to #54317]: Should I dirty flash this ??
+----------------------------------------
+[2026-12-18 03:15] #54589 (ColorOS Sweet Assistant Bot) [replying to #54588]: Nope, don't dirty flash v301 over v202 — it switches base from OP12 to OP15, and dirty flashing it can break things like network signal. If you want to test it, do a clean flash with Format Data ('yes') in official OrangeFox (https://orangefox.download/device/sweet); otherwise stay on v202 for daily use since v301 is still a beta with rev2 on the way.
+----------------------------------------
+[2026-12-18 03:16] #54590 (Jax) [replying to #54589]: I am on v198
+----------------------------------------
+[2026-12-18 03:16] #54591 (ColorOS Sweet Assistant Bot) [replying to #54590]: Same deal for v198 — it's also on the OP12 base, so going to v301 still needs a clean flash with Format Data.
+
+If you want to update without wiping data, you can dirty-flash or OTA straight from v198 to v202 instead using the staged v198-to-v202 delta (or full zip if you're rooted/modified) here: https://t.me/OxygenOSSweet/53928
+----------------------------------------
