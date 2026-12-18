@@ -4192,13 +4192,13 @@ I think this happens on sweetin devices. I always perform the procedures using t
 ----------------------------------------
 [2026-09-10 07:09] [General] #9690 (grdlsv): https://web.telegram.org/k/#@Tobrut_Eksotis
 ----------------------------------------
-[2026-09-10 10:58] [General] #9693 (Abo moaz) [replying to #9692]: good morning
+[2026-09-10 10:58] [General] #9693 (Esmat shokri) [replying to #9692]: good morning
 ----------------------------------------
 [2026-09-10 11:16] [General] #9694 (Met): I flashed all the modules and reco.zip but still sms not working. I change the network type it's also not working I think i m gonna switch rom and waiting for new build with no issues. Thanks to dev for this great roms🙏
 ----------------------------------------
 [2026-09-10 12:39] [General] #9696 (kudo.) [replying to #9694]: The latest ROM doesn't need flashing the modules, is only for the V1
 ----------------------------------------
-[2026-09-10 13:18] [General] #9698 (Abo moaz) [replying to #8013]: Bank apps are not working. Is there a solution?
+[2026-09-10 13:18] [General] #9698 (Esmat shokri) [replying to #8013]: Bank apps are not working. Is there a solution?
 ----------------------------------------
 [2026-09-10 13:34] [General] #9700 (Ragesh) [replying to #9699]: don't use these words.... we already know that. He's only asking for a solution... If you know the solution, you can respond otherwise don't.
 ----------------------------------------
@@ -4256,9 +4256,9 @@ Notes:
 ----------------------------------------
 [2026-09-10 14:12] [General] #9727 (! DARK): This is good battery backup
 ----------------------------------------
-[2026-09-10 14:12] [General] #9728 (Abo moaz): This unit won't open and I can't activate the programs. Is there a solution?
+[2026-09-10 14:12] [General] #9728 (Esmat shokri): This unit won't open and I can't activate the programs. Is there a solution?
 ----------------------------------------
-[2026-09-10 14:16] [General] #9729 (Abo moaz): Is there a working alternative to this unit?
+[2026-09-10 14:16] [General] #9729 (Esmat shokri): Is there a working alternative to this unit?
 ----------------------------------------
 [2026-09-10 14:20] [General] #9731 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #9728]: Try updating the module bruh, I'm using this one and it's working fine for me
 ----------------------------------------
@@ -5247,7 +5247,7 @@ This rom?
 ----------------------------------------
 [2026-09-11 15:52] [General] #10298 (Sweet _Destroyer): Let me kick myself
 ----------------------------------------
-[2026-09-11 15:53] [General] #10299 (Abo moaz) [replying to #10221]: Unfortunately, I used it and the bank's app isn't working either. Is there another solution?
+[2026-09-11 15:53] [General] #10299 (Esmat shokri) [replying to #10221]: Unfortunately, I used it and the bank's app isn't working either. Is there another solution?
 ----------------------------------------
 [2026-09-12 13:41] [General] #10305 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #10304]: Seriously?
 ----------------------------------------
@@ -5495,7 +5495,7 @@ Status
 Home screen
 and more
 ----------------------------------------
-[2026-09-13 09:07] [General] #10495 (Abo moaz): Can the kernel be changed to hyper 4?
+[2026-09-13 09:07] [General] #10495 (Esmat shokri): Can the kernel be changed to hyper 4?
 ----------------------------------------
 [2026-09-13 09:09] [General] #10498 (👨‍🏫): nothing 😂
 ----------------------------------------
@@ -13296,7 +13296,7 @@ How is your experience with the battery and the smoothness and he bugs bro ?
 ----------------------------------------
 [2026-11-17 19:52] [Topic #5466] #15855 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #15651]: Bro deleted his account omfg bruh
 ----------------------------------------
-[2026-11-17 20:50] [General] #15858 (Abo moaz): Could you recommend a good Hyper 3 or 4 ROM that can run banking apps on my Redmi Note 10 Pro?
+[2026-11-17 20:50] [General] #15858 (Esmat shokri): Could you recommend a good Hyper 3 or 4 ROM that can run banking apps on my Redmi Note 10 Pro?
 ----------------------------------------
 [2026-11-18 01:30] [General] #15860 (MD): Need OxygenOS 16
 ----------------------------------------
@@ -13484,7 +13484,7 @@ right ?
 ----------------------------------------
 [2026-11-21 09:39] [General] #15996 (Nafish): origin OS for sweetin
 ----------------------------------------
-[2026-11-22 17:32] [General] #16044 (Abo moaz) [replying to #15757]: Is it good for daily use and smooth? I want to install it but I'm afraid there might be problems.
+[2026-11-22 17:32] [General] #16044 (Esmat shokri) [replying to #15757]: Is it good for daily use and smooth? I want to install it but I'm afraid there might be problems.
 ----------------------------------------
 [2026-11-22 18:16] [General] #16045 (___): I need a rom for Redmi note 10 pro SWEETIN
 ----------------------------------------
@@ -15073,4 +15073,8 @@ https://t.me/BakaSU_Grp/4/353319
 [2026-12-18 05:30] [General] #17006 (Rose): Hey there Tubagus Rizkia, and welcome to MaxDumps Support! How are you?
 ----------------------------------------
 [2026-12-18 09:30] [General] #17007 (Rose): Hey there Shakir, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-18 12:20] [General] #17008 (Rose): Hey there Gramouur, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-18 16:01] [General] #17009 (Rose): Hey there Samrat Samaddar, and welcome to MaxDumps Support! How are you?
 ----------------------------------------
