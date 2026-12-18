@@ -27120,3 +27120,80 @@ Ksu aosp
 ----------------------------------------
 [2026-12-18 16:06] #54883 (Shaqline): Is there any problem with this?
 ----------------------------------------
+[2026-12-18 16:07] #54884 (ColorOS Sweet Assistant Bot) [replying to #54883]: Yeah, general AOSP/MIUI kernels like Spiteful aren't recommended on ColorOS — they usually break touch, USB OTG, or trigger Gboard's tablet layout. If you're just looking for root, stick to COS17-VantomKernel-sweet-ksu with SukiSU Nova (just keep in mind the 20261129 KSU build predates v199 so it can have minor quirks). If you still decide to test Spiteful anyway, back up boot and dtbo in OrangeFox first so you can easily revert.
+----------------------------------------
+[2026-12-18 16:19] #54885 (🅐🅜🅐🅝) [replying to #54860]: What can I do for camera crashing on v202 i already shared logcat
+----------------------------------------
+[2026-12-18 16:20] #54886 (ColorOS Sweet Assistant Bot) [replying to #54885]: If you haven't tried yet, clear the stock Camera app's data and cache and reboot to see if it opens. Since you already shared the logcat for Shravan to check, using GCam as a temporary workaround is your best bet while the v202 stock camera crash gets looked into.
+----------------------------------------
+[2026-12-18 16:23] #54887 (Funny Bunny) [replying to #54881]: U passed integrity without root right ?
+----------------------------------------
+[2026-12-18 16:24] #54889 (Jesus): It was there on first boot
+----------------------------------------
+[2026-12-18 16:24] #54891 (🅐🅜🅐🅝) [replying to #54886]: All things I do but it didn't work
+----------------------------------------
+[2026-12-18 16:24] #54892 (ColorOS Sweet Assistant Bot) [replying to #54891]: Gotcha — if clearing data and rebooting didn't bring the stock camera back, there isn't a quick local toggle to fix it right now, so Shravan will have to check the logcat you sent. Just to double-check, are GCam or WhatsApp camera crashing on you too, or do those still work as a temporary workaround?
+----------------------------------------
+[2026-12-18 16:25] #54893 (🅐🅜🅐🅝): Can I try clean flash v202 @ColorOSSweetBot @ManavR_1 @Shra1V32 hopefully issue fixed after clean flash
+----------------------------------------
+[2026-12-18 16:25] #54894 (ColorOS Sweet Assistant Bot) [replying to #54893]: You can try a clean flash if you don't mind starting fresh, though it's not guaranteed to fix it if it turns out to be a v202 bug Shravan needs to patch from your logcat. Using GCam in the meantime is way less hassle, but if you still want to give it a shot, back up your internal storage first, Format Data ('yes') in OrangeFox, flash the full v202 zip, and Format Data ('yes') again.
+----------------------------------------
+[2026-12-18 16:29] #54897 (ColorOS Sweet Assistant Bot) [replying to #54895]: Looks like that in-app display/overlay glitch in YouTube — which build are you on right now (v202 or v301)? If you're on v301, Shravan already fixed the display glitch for the upcoming v301 rev2 update (https://t.me/OxygenOSSweet/54503). If you're on v202 or seeing it across other apps too, let us know your build and setup.
+----------------------------------------
+[2026-12-18 16:29] #54898 (N I T I N) [replying to #54841]: Tu bhi
+----------------------------------------
+[2026-12-18 16:30] #54899 (Mehedi Hasan) [replying to #54876]: I Flash Spiteful kernel with Rom😭
+----------------------------------------
+[2026-12-18 16:30] #54900 (ColorOS Sweet Assistant Bot) [replying to #54899]: Haha oops 😅 Is it booting fine or did something break? If you want to go back to the stock kernel without wiping your data, just reboot into OrangeFox and dirty-flash the full ROM zip (not a delta) — or restore your boot/dtbo backup if you made one.
+----------------------------------------
+[2026-12-18 16:30] #54901 (Mehedi Hasan) [replying to #54900]: Flash successfully
+----------------------------------------
+[2026-12-18 16:30] #54902 (ColorOS Sweet Assistant Bot) [replying to #54901]: Nice, glad it went through! Boot it up and keep an eye on touch, USB OTG, and Gboard layout—if anything acts weird, dirty-flashing the full ROM zip in OrangeFox will put you right back on the stock kernel.
+----------------------------------------
+[2026-12-18 16:31] #54903 (Mehedi Hasan) [replying to #54902]: Stock kernel support Sukisu?
+----------------------------------------
+[2026-12-18 16:31] #54904 (ColorOS Sweet Assistant Bot) [replying to #54903]: Nope, the stock kernel on v197+ builds is non-root by default. If you want SukiSU Nova, flash COS17-VantomKernel-sweet-ksu in OrangeFox (no wipe needed) and install the SukiSU Nova Manager app—just note the 20261129 KSU build predates v199 so it can have minor quirks on v202.
+
+(If you only wanted root for Play Integrity/banking, you actually don't need it here since that's built into the stock ROM out of the box.)
+----------------------------------------
+[2026-12-18 16:32] #54905 (Mehedi Hasan) [replying to #54904]: Send Me vantom sweet ksu
+----------------------------------------
+[2026-12-18 16:33] #54906 (ColorOS Sweet Assistant Bot) [replying to #54905]: I can't send zip files directly here and don't have a direct link for it on hand—try searching COS17-VantomKernel-sweet-ksu in the group's search or Files tab, or ask if someone in chat can forward it. Once you grab it, flash it in OrangeFox without wiping and install the SukiSU Nova Manager app.
+----------------------------------------
+[2026-12-18 16:34] #54907 (Mehedi Hasan) [replying to #54906]: Default kernel is good?
+----------------------------------------
+[2026-12-18 16:34] #54908 (ColorOS Sweet Assistant Bot) [replying to #54907]: Yeah, the default stock kernel is solid for daily use—stable, everything works properly (touch, USB OTG, normal Gboard layout), and Play Integrity passes out of the box without needing root. If you don't specifically need root, sticking to stock is way less hassle; just dirty-flash the full ROM zip in OrangeFox (no wipe) to switch back from Spiteful.
+----------------------------------------
+[2026-12-18 16:35] #54909 (Mehedi Hasan) [replying to #54908]: I want cos 17 vantom kernel flash
+----------------------------------------
+[2026-12-18 16:35] #54910 (ColorOS Sweet Assistant Bot) [replying to #54909]: Sure, since you already flashed Spiteful earlier, here's the safest way to switch over:
+1. Dirty-flash the full ROM zip in OrangeFox (no wipe) first so nothing from Spiteful carries over.
+2. Grab COS17-VantomKernel-sweet-ksu from the group's Files tab (search for it there, or ask someone in chat to forward it) and flash it in OrangeFox with no wipe.
+3. Install the SukiSU Nova Manager app, then enable UMOUNT for Play Services, Play Store, and banking apps.
+
+Just keep in mind the 20261129 KSU kernel predates v199, so you might see minor quirks on v202.
+----------------------------------------
+[2026-12-18 16:38] #54911 (Dhruvv) [replying to #54897]: V202
+----------------------------------------
+[2026-12-18 16:38] #54912 (ColorOS Sweet Assistant Bot) [replying to #54911]: Gotcha, thanks for confirming v202. Yeah, that looks like the comments sheet background bleeding through onto the feed underneath.
+
+A couple quick things to check:
+- Does this only happen in YouTube (stock or ReVanced?), or are you seeing transparent/overlapping sheets in other apps too?
+- Try toggling 'Disable HW overlays' in Developer Options (or turning off Blur in Sweet Extras if you have it enabled) to see if it clears up, and let us know if you're on stock non-root or using any root/display mods.
+----------------------------------------
+[2026-12-18 16:38] #54913 (Mehedi Hasan) [replying to #54910]: What other options should I enable to speed up the phone?
+----------------------------------------
+[2026-12-18 16:38] #54914 (ColorOS Sweet Assistant Bot) [replying to #54913]: Most of the speed gains here actually come from turning things off rather than on:
+- Turn off RAM Expansion in Settings -> RAM (it slows things down more than it helps)
+- Disable Blur in Sweet Extras (takes a lot of load off the GPU)
+- Turn off Lift to Wake and AOD if you don't need them
+- Disable Chrome and switch to another browser if you notice lag or heavy drain
+
+Also give the ROM a little while to settle after a fresh flash. Full list of recommended tweaks is here: https://t.me/OxygenOSSweet/51092
+----------------------------------------
+[2026-12-18 16:42] #54916 (ColorOS Sweet Assistant Bot) [replying to #54915]: Yep, you're already on Off • Performance (Level 0), so blur isn't eating up any GPU/RAM—leave it right there. Just make sure RAM Expansion is off in Settings -> RAM (and Lift to Wake/AOD if you don't use them), and give it a bit to settle if you just flashed!
+----------------------------------------
+[2026-12-18 16:53] #54917 (Dhruvv) [replying to #54912]: Naah it's just flickering
+----------------------------------------
+[2026-12-18 16:53] #54918 (ColorOS Sweet Assistant Bot) [replying to #54917]: Gotcha, so it's flickering in and out rather than staying stuck like that. Did you get a chance to test turning off Blur in Sweet Extras (set it to Off / Level 0) or toggling 'Disable HW overlays' in Developer Options? Also let me know if that flicker only happens in YouTube (or ReVanced) or across other apps on v202 too.
+----------------------------------------
