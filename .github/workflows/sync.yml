@@ -26,6 +26,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add dumps/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update channel dumps" && git push)
-          
+          git add dumps/OxygenOSSweetUpdates.txt dumps/OxygenOSSweet.txt dumps/maxDumpsSupport.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "Update channel dumps"
+            git pull --rebase origin main
+            git push
+          fi
