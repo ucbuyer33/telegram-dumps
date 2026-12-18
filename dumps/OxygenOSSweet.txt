@@ -27197,3 +27197,469 @@ Also give the ROM a little while to settle after a fresh flash. Full list of rec
 ----------------------------------------
 [2026-12-18 16:53] #54918 (ColorOS Sweet Assistant Bot) [replying to #54917]: Gotcha, so it's flickering in and out rather than staying stuck like that. Did you get a chance to test turning off Blur in Sweet Extras (set it to Off / Level 0) or toggling 'Disable HW overlays' in Developer Options? Also let me know if that flicker only happens in YouTube (or ReVanced) or across other apps on v202 too.
 ----------------------------------------
+[2026-12-18 17:42] #54919 (SS): I'm on v198 so should I update to get my play integrity fixed?
+----------------------------------------
+[2026-12-18 17:43] #54920 (ColorOS Sweet Assistant Bot) [replying to #54919]: Updating to v202 (https://t.me/OxygenOSSweet/53928) is definitely worth doing since it updates banking and security app compatibility—if you're on stock non-root, there's a direct v198-to-v202 delta right in that post (or via Local Install).
+
+If Play Integrity broke because Google revoked the keybox, updating alone won't fix a revoked keybox—check Sweet Extras -> Attestation & Keybox to see revocation status or fetch/import a fresh keybox.xml, and Sweet Extras -> Play Integrity & Targets for the PIF profile. Are you on stock non-root right now, or rooted with KSU/modules?
+----------------------------------------
+[2026-12-18 17:44] #54921 (Mohammad): I'm on v199. Can you advise me to stay on v199 or v202 for better user experience
+----------------------------------------
+[2026-12-18 17:45] #54922 (ColorOS Sweet Assistant Bot) [replying to #54921]: Go ahead and update to v202 (https://t.me/OxygenOSSweet/53928) — it's the recommended daily driver right now and brings updated banking/security app compatibility (including the Microsoft Authenticator fix) on top of v199.
+
+If you're on stock non-root, you can just use Local Install or the small v199-to-v202 delta in that post. If you're rooted or modified, disable modules and dirty-flash the full v202 zip in OrangeFox instead (then re-flash your KSU kernel if needed).
+----------------------------------------
+[2026-12-18 17:46] #54923 (SS) [replying to #54920]: How do I update? Clean flash?
+----------------------------------------
+[2026-12-18 17:46] #54924 (ColorOS Sweet Assistant Bot) [replying to #54923]: No clean flash needed for v198 -> v202, you can keep your data. The exact steps depend on whether you're rooted or stock:
+
+- Stock non-root: Grab the v198-to-v202 delta from https://t.me/OxygenOSSweet/53928 and install it via Local Install in Software Update (or flash it in OrangeFox without wiping).
+- Rooted / modified: Disable your modules first and dirty-flash the full v202 zip in OrangeFox (deltas fail on modified partitions), then re-flash your KSU kernel afterward.
+
+If you have a third-party replacement screen, reboot straight back into OrangeFox after updating to re-flash your display kernel zip so touch still works.
+----------------------------------------
+[2026-12-18 17:46] #54925 (Jesus) [replying to #54924]: Did you find any fix for Google pay not working
+----------------------------------------
+[2026-12-18 17:46] #54926 (ColorOS Sweet Assistant Bot) [replying to #54925]: Since you're on stock non-root v202 and already passing integrity, try this GPay/UPI checklist:
+- Make sure your registered SIM is active in the phone
+- Open Sweet Extras -> Attestation & Keybox, confirm the built-in keybox isn't revoked (reset to built-in or fetch a fresh one if needed)
+- Turn off Developer Options and USB debugging
+- Delete any leftover Magisk/KSU/TWRP/OrangeFox folders or APKs from internal storage
+- Clear data for GPay, Google Play Services, and Play Store, then reboot
+
+If it still fails after that, let me know the exact error GPay throws (e.g., security check vs SMS/UPI verification).
+----------------------------------------
+[2026-12-18 17:47] #54927 (Jesus) [replying to #54926]: Did this 2-3 times
+----------------------------------------
+[2026-12-18 17:47] #54928 (ColorOS Sweet Assistant Bot) [replying to #54927]: Gotcha, if that whole checklist didn't clear it, what exact error is GPay giving you—is it blocking you on security/integrity, failing UPI/SMS bank verification, or failing NFC tap-to-pay? Also check what Play Integrity verdicts you're passing right now (Basic/Device/Strong), and double-check Sweet Extras -> Play Integrity & Targets to make sure GPay is in target apps or try updating the PIF profile there.
+----------------------------------------
+[2026-12-18 17:47] #54929 (Jesus) [replying to #54928]: Device not secure
+----------------------------------------
+[2026-12-18 17:47] #54930 (ColorOS Sweet Assistant Bot) [replying to #54929]: "Device not secure" means GPay is still failing an integrity/attestation check or detecting something on the device, even if it passed on first boot (Google revokes keyboxes over time).
+
+Which build are you on (v202 or v301), and what verdicts are you getting right now in Play Integrity API Checker (Basic / Device / Strong)? Also double-check these three things:
+- In Sweet Extras -> Attestation & Keybox, check if the current keybox shows as revoked—if it does, fetch or import a fresh keybox.xml.
+- In Sweet Extras -> Play Integrity & Targets, update the PIF profile and make sure Google Pay is selected in target apps.
+- Check Play Store -> Settings -> About to confirm it says "Device is certified" (if not, clear data for Play Store, Play Services, and GPay, then reboot).
+----------------------------------------
+[2026-12-18 17:47] #54931 (Shravan) [replying to #54925]: im on 202, gpay works :/
+----------------------------------------
+[2026-12-18 17:48] #54932 (Jesus) [replying to #54931]: Yes bcz you must have done Setup before 14 dec when Google did some new fuckUps
+----------------------------------------
+[2026-12-18 17:48] #54933 (☕ ☕) [replying to #54930]: 199 V şarj sorunu var mı
+----------------------------------------
+[2026-12-18 17:48] #54935 (ColorOS Sweet Assistant Bot) [replying to #54933]: v199'da şarjı çektikten sonra şarj simgesinin takılı kalma sorunu düzeltildi ve pil verimliliği iyileştirildi. Ancak bazı cihazlarda 33W hızlı şarjda kesilip tekrar bağlanma sorunu v198/v202 dahil devam edebiliyor (böyle bir durum olursa daha düşük watt'lı/20W PD adaptör kullanmak veya kapalıyken/OrangeFox üzerinden şarj etmek geçici çözüm oluyor). Ayrıca Pil ayarlarında Akıllı Şarj açıksa pil sağlığı için hızı ~5W civarına düşürür, tam hız için kapatabilirsin.
+
+Hazır güncelleyeceksen v199 yerine şu an önerilen stabil sürüm olan v202'ye (https://t.me/OxygenOSSweet/53928) geçmen daha iyi olur.
+----------------------------------------
+[2026-12-18 17:48] #54936 (Jesus) [replying to #54934]: Any new setup or login is not working anymore
+----------------------------------------
+[2026-12-18 17:48] #54937 (Mohammad) [replying to #54922]: 74 mb file or full 8gb file flash?
+----------------------------------------
+[2026-12-18 17:48] #54938 (ColorOS Sweet Assistant Bot) [replying to #54937]: Depends on your setup:
+- Stock non-root (unmodified): Use the 74 MB v199-to-v202 delta via Local Install or OrangeFox (no wipe needed).
+- Rooted or modified partitions (or if the delta fails): Disable your modules and dirty-flash the full ~8 GB zip in OrangeFox, then re-flash your KSU kernel afterward if you want root.
+----------------------------------------
+[2026-12-18 17:49] #54939 (Shravan) [replying to #54936]: integrity is passing?
+----------------------------------------
+[2026-12-18 17:49] #54940 (Jesus) [replying to #54939]: Yes strong integrity
+----------------------------------------
+[2026-12-18 17:49] #54941 (SS) [replying to #54940]: In v202?
+----------------------------------------
+[2026-12-18 17:49] #54942 (☕ ☕): V202 de ne gıbı değişikler oldu
+----------------------------------------
+[2026-12-18 17:49] #54943 (Shravan): @ManavR_1 might wanna see this
+----------------------------------------
+[2026-12-18 17:49] #54944 (☕ ☕) [replying to #54935]: 202 de ne gıbı değişikler oldu
+----------------------------------------
+[2026-12-18 17:49] #54945 (Jesus) [replying to #54943]: Strong integrity Still google pay refused to work on any ROM including COS
+----------------------------------------
+[2026-12-18 17:50] #54946 (ColorOS Sweet Assistant Bot) [replying to #54944]: v200–v202 sürümlerinde bankacılık ve güvenlik uygulamalarının uyumluluğu güncellendi ve Microsoft Authenticator sorunu düzeltildi. Günlük kullanım için şu an önerilen stabil sürüm de v202 (https://t.me/OxygenOSSweet/53928).
+----------------------------------------
+[2026-12-18 17:50] #54947 (Shravan) [replying to #54945]: interesting
+----------------------------------------
+[2026-12-18 17:50] #54948 (☕ ☕) [replying to #54946]: Beki oyunlarda herhangi sorun varmı
+----------------------------------------
+[2026-12-18 17:50] #54949 (ColorOS Sweet Assistant Bot) [replying to #54948]: v202 oyunlarda genel olarak gayet akıcı ve günlük kullanım için önerilen stabil sürüm, bilinen yaygın bir oyun sorunu yok. Ağır oyunlarda daha iyi performans ve daha az ısınma için Ayarlar -> RAM kısmından RAM Genişletme'yi kapatmanı ve Sweet Extras içinden Bulanıklık (Blur) ayarını kapalı (Seviye 0) yapmanı öneririm.
+----------------------------------------
+[2026-12-18 17:53] #54950 (Mohammad): Me not any changed v199 . So its non rooted?
+----------------------------------------
+[2026-12-18 17:53] #54951 (SS) [replying to #54924]: Is it stable?
+----------------------------------------
+[2026-12-18 17:53] #54952 (ColorOS Sweet Assistant Bot) [replying to #54951]: Yeah, v202 is the recommended daily driver right now—solid overall and a nice step up from v198 with better battery, camera fixes, and updated banking/security compatibility. Only minor things to keep in mind are the 33W fast-charging disconnect loop on LN8000 units (easily avoided with a 20W/slower charger) and occasional overlay flicker in apps like YouTube or Instagram.
+----------------------------------------
+[2026-12-18 17:54] #54953 (SS) [replying to #54952]: Alright thanks
+----------------------------------------
+[2026-12-18 17:54] #54954 (ColorOS Sweet Assistant Bot) [replying to #54950]: Yep, v197+ builds are non-rooted out of the box—so if you didn't flash a KSU kernel or modify anything, you're on stock non-root. Grab the 74 MB v199-to-v202 delta from https://t.me/OxygenOSSweet/53928 and install it via Local Install in Software Update (or flash it in OrangeFox without wiping).
+----------------------------------------
+[2026-12-18 17:57] #54955 (☕ ☕) [replying to #54949]: Sarj sorunu varmı
+----------------------------------------
+[2026-12-18 17:57] #54956 (ColorOS Sweet Assistant Bot) [replying to #54955]: v202'de genel pil tüketimi gayet iyi ve şarjı çektikten sonra simgenin takılı kalma sorunu v199'dan beri çözülmüş durumda. Sadece bazı cihazlarda 33W hızlı şarjda kesilip tekrar bağlanma sorunu v202'de de devam edebiliyor — denk gelirsen 20W veya daha düşük watt'lı bir adaptörle ya da cihaz kapalıyken/OrangeFox üzerinden şarj edebilirsin (şarj yavaş görünüyorsa Pil ayarlarından Akıllı Şarj'ı da kapatmayı unutma).
+----------------------------------------
+[2026-12-18 17:59] #54957 (Manav): Anyone ready to test & report bugs in Global version dm me
+----------------------------------------
+[2026-12-18 18:16] #54959 (Rose): Hey there Megha, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-18 18:29] #54960 (Megha): im facing charging issue with original adapter \
+----------------------------------------
+[2026-12-18 18:30] #54961 (ColorOS Sweet Assistant Bot) [replying to #54960]: What build are you on, and what's it doing exactly — constantly connecting/disconnecting, or just charging super slow?
+
+- If it's stuck charging slow (~5W): turn off Smart Charging in Battery settings (https://t.me/OxygenOSSweet/48530).
+- If it's rapidly connecting/disconnecting with the 33W brick: that's a known quirk on some units (v198/v202) — using a slower/20W PD charger, charging while powered off / in OrangeFox, or turning on 'Stay awake' in Developer Options at low brightness works around it.
+----------------------------------------
+[2026-12-18 18:37] #54963 (Rose): Hey there Manufaktur, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-18 18:45] #54964 (SS) [replying to #54952]: In v202 my play integrity problem is fixed
+----------------------------------------
+[2026-12-18 18:45] #54965 (ColorOS Sweet Assistant Bot) [replying to #54964]: Nice, glad the update to v202 sorted it out! Enjoy the build.
+----------------------------------------
+[2026-12-18 18:46] #54966 (Megha): Hi, I'm facing a fast-charging issue on ColorOS 17 v199.
+
+Device: Redmi Note 10 Pro Max (sweetin)
+Kernel: 4.14.357-openela #8
+Recovery: OrangeFox R12.0_2
+
+Using the original Xiaomi 33W adapter, charging continuously switches between fast charging, normal charging and disconnected states.
+
+Findings:
+- Laptop USB charging works normally.
+- Charging while powered off works.
+- Stay Awake workaround did not resolve the issue.
+- ADB confirms LN8000 is bound at I2C address 2-0051.
+- Logs show repeated charger disconnection and reconnection.
+- LN8000, SMB5 and USB-PD kernel configurations are enabled.
+
+Is there a recommended firmware, compatible kernel patch, or ColorOS build that resolves this issue?
+----------------------------------------
+[2026-12-18 18:47] #54967 (ColorOS Sweet Assistant Bot) [replying to #54966]: Yeah, that 33W connect/disconnect loop is a known issue on some units and it's already on the radar (it still shows up on v202 too). Since Stay Awake didn't hold it for you, your best bet for now is a slower/20W PD brick, PC USB, or charging powered off / in OrangeFox. Still worth grabbing the 74 MB v199-to-v202 delta from https://t.me/OxygenOSSweet/53928 via Local Install if you're on stock non-root so you're on the latest daily driver.
+----------------------------------------
+[2026-12-18 18:59] #54968 (Megha): I've updated from v199 to v202, but the original Xiaomi 33W charger still repeatedly connects and disconnects.
+
+Device: Redmi Note 10 Pro Max (sweetin)
+Charging IC: LN8000
+Stay Awake workaround: Not working
+Offline charging and laptop USB charging: Working
+
+1. Is there a permanent fix or compatible charging-driver/kernel patch?
+2. Is any specific Xiaomi firmware version required?
+3. Which ColorOS 17 build has confirmed stable 33W charging on LN8000 devices — v177, v181, v196 or another version?
+4. Can I safely downgrade from v202 using OrangeFox and a clean flash?
+5. Can you share the kernel source and commit used in v202 so we can investigate and potentially fix the LN8000 driver ourselves?
+
+I'm comfortable with reflashing, clean installations and testing compatible kernel patches.
+----------------------------------------
+[2026-12-18 19:00] #54969 (ColorOS Sweet Assistant Bot) [replying to #54968]: 1. There's no permanent fix out for it yet—the 33W loop on LN8000 units is still a known issue on v202, and we don't share internal driver/kernel patch details or recommend custom kernels here (third-party kernels can break touch or USB OTG). For now, sticking to a 20W/slower PD charger, laptop USB, or powered-off/OrangeFox charging is the safest workaround.
+2. No specific firmware fixes this—the standard Global MIUI 14 firmware (V14.0.2.0.TKFMIXM) is all sweet/sweetin needs.
+3. Your third question got cut off, but if you're asking which build to use: v202 is still the recommended daily driver right now (v301 is an early test beta).
+----------------------------------------
+[2026-12-18 19:02] #54970 (Megha): Has any previous ColorOS 17 build, particularly v177 or v181, been confirmed to support stable 33W charging on LN8000 devices? I'm willing to downgrade and clean flash if there is a known working version.
+----------------------------------------
+[2026-12-18 19:03] #54971 (ColorOS Sweet Assistant Bot) [replying to #54970]: Neither v177 nor v181 is confirmed to have stable 33W charging on LN8000 units—older builds had their own charging quirks too, plus you'd lose the battery, camera, and banking/Play Integrity fixes from v199–v202. Sticking to v202 with a 20W/slower charger or powered-off/OrangeFox charging is your best bet for now, though if you ever do downgrade to any older build, make sure to clean flash with Format Data ('yes') in OrangeFox so you don't bootloop.
+----------------------------------------
+[2026-12-18 19:04] #54972 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #54971]: Suggest a stable version for daily usage
+----------------------------------------
+[2026-12-18 19:04] #54973 (ColorOS Sweet Assistant Bot) [replying to #54972]: Go with v202 — it's the recommended daily driver right now with the latest battery, camera, and banking/Play Integrity fixes (skip v301 for daily use since that's an early test beta).
+
+You can grab the full zip or deltas from https://t.me/OxygenOSSweet/53928 (or https://ota.serverhive.in).
+----------------------------------------
+[2026-12-18 19:11] #54975 (Megha): Is there a way to continue using the original Xiaomi 33W adapter but force normal 5W, 10W or 18W charging to prevent the repeated connect/disconnect loop on LN8000 devices?
+Can fast charging or Quick Charge negotiation be disabled through ColorOS settings, ADB commands, Sweet Extras, or any compatible software patch?
+I don't mind slower charging. I just want stable charging with my existing adapter while the phone is switched on. The Stay Awake workaround did not work.
+----------------------------------------
+[2026-12-18 19:12] #54976 (Manav): **ColorOS 17 — OnePlus 15 IN (**`CPH2745_17.0.2.301 EX01`**) Beta 2** (`2026-12-18`)
+**Device:** Redmi Note 10 Pro / Pro Max (`sweet` / `sweetin`)
+
+**Downloads:**
+- **ROM (**`user`**, non-root, enforcing, **`6.6 GB`**):**
+  https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-user-17.0.2.301-Beta2-20261218-dd5414e.zip
+  **SHA-256:** `5477de37dcdf6c55a1a2ef6a677ce8dc3f7bbabc3e81f8c0e2e9fd79ea49b47c`
+- **Root Kernel (**`KSU-Next`** **`boot.img`**, **`128 MB`** — flash to **`boot`** partition if you want root):**
+  https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta2-KSU-boot-20261218-dd5414e.img
+  **SHA-256:** `7f5798be3531003f9a3b470a5b0d04a0e324f4c76aa02a664de73d9e69403a6d`
+
+**What's New & Improved:**
+- **Smoother 120 Hz & Better Battery Life:** Eliminated micro-stutters and frame dips while scrolling, improved screen-on battery life, and cut overnight standby drain without affecting notifications or everyday apps.
+- **Cleaner, Lighter ROM:** Removed 17 preloaded Play Store apps (Facebook, Instagram, YouTube, Photos, Drive, Meet, Wallet, GPay, Clone Phone, etc. — all easily installable from Play Store if needed) and leftover App Picks bloat (~588 MB smaller).
+- **Advanced Power Menu:** Added a Material You power menu with quick options for Reboot, Recovery, Bootloader, Fastbootd, and Power Off (accessible from holding the Power button or the Quick Settings tile).
+- **OnePlus Vibration Presets:** Added distinct vibration patterns for OnePlus presets (Waltz, Syncopation, Heartbeat, Long, and Volley).
+- **Brighter Classic AOD:** Raised Always-On Display brightness for much better readability.
+- **Game Centre & Game Assistant:** Restored OnePlus Games with Game Assistant overlay.
+- **Faster GPS Lock:** Fixed GPS configuration so location locks quickly right after a fresh flash.
+- **Type-C & Bluetooth Volume Fix:** Fixed USB-C earphones and Bluetooth A2DP being stuck at max volume so volume steps adjust smoothly.
+- **Display & UI Fixes:**
+  - Fixed transparent cutout glitches when scrolling comments in YouTube and other apps.
+  - Fixed Smart Sidebar edit screen background when blur is turned off.
+  - Fixed Quick Settings not auto-refreshing properly after switching Flux Themes.
+
+**Flashing Note:** Clean flash (Format Data) is recommended when coming from the OnePlus 12 (`v202`) base; dirty flash is fine from `v301` Beta 1. To use root, flash the KSU `boot.img` to `boot` (TWRP → Install Image → Boot, or `fastboot flash boot`).
+----------------------------------------
+[2026-12-18 19:13] #54977 (ColorOS Sweet Assistant Bot) [replying to #54975]: There's no toggle in Sweet Extras, ColorOS settings, or a stock ADB command to turn off fast-charge negotiation, and we don't have a standalone software patch for it. You can try enabling Smart Charging in Battery settings (https://t.me/OxygenOSSweet/48530) to see if throttling helps, though on LN8000 units it usually doesn't stop the 33W disconnect loop on its own.
+
+If you want to keep using that same 33W brick, the easiest trick is swapping the original orange-tipped Xiaomi cable for a standard generic USB-A to USB-C cable—that usually drops it back to normal 10W–15W charging without triggering Mi Turbo negotiation. Otherwise, charging powered off or in OrangeFox stays stable.
+----------------------------------------
+[2026-12-18 19:14] #54979 (Manav): The New beta version Is released check and report bugs and glitches
+----------------------------------------
+[2026-12-18 19:24] #54982 (Megha): When I switch off my Redmi Note 10 Pro Max (LN8000) and connect the original Xiaomi 33W adapter, charging works without any disconnection loop.
+Does powered-off charging on ColorOS v202 support the full 33W fast charging, or does it fall back to normal 5W, 10W or 18W charging?
+Does charging inside OrangeFox also support full 33W charging? Is there any way to verify the actual charging wattage in either mode?
+----------------------------------------
+[2026-12-18 19:25] #54983 (M) [replying to #54979]: What about integrity
+----------------------------------------
+[2026-12-18 19:25] #54984 (Manav) [replying to #54983]: Still working on it
+----------------------------------------
+[2026-12-18 19:25] #54985 (ColorOS Sweet Assistant Bot) [replying to #54982]: Both powered-off mode and OrangeFox usually settle at a slower/standard charging rate rather than hitting the full 33W peak, which is why it stays stable without looping. Since ColorOS isn't booted, there's no built-in way to read live wattage in either mode—you'd need an inline USB power meter (or a display cable) to check the exact draw, or just time how much % you gain over 15 minutes.
+----------------------------------------
+[2026-12-18 19:27] #54986 (M) [replying to #54984]: If i sit keybox manual can i get strong integrity
+----------------------------------------
+[2026-12-18 19:27] #54987 (Manav) [replying to #54986]: Yes hopefully
+----------------------------------------
+[2026-12-18 19:28] #54988 (Megha) [replying to #54979]: Does v301 Beta 2 fix the 33W charging connect/disconnect loop on LN8000 devices? I'm currently facing this issue on v202.
+----------------------------------------
+[2026-12-18 19:29] #54989 (ColorOS Sweet Assistant Bot) [replying to #54988]: No confirmation yet on whether v301 Beta 2 fixes the LN8000 33W loop — it hasn't been mentioned for this beta and nobody with an LN8000 unit has tested it yet.
+
+Keep in mind v301 Beta 2 is still an early test build (Play Integrity is still being worked on, and moving from v202 requires a clean flash with Format Data), so unless you don't mind wiping to test it out, it's probably best to hold off on v202 until someone confirms.
+----------------------------------------
+[2026-12-18 19:58] #54990 (Megha): Can you share the latest Play Integrity Fix file compatible with the built-in Sweet Extras option on ColorOS 17 v202 (non-root),
+----------------------------------------
+[2026-12-18 20:00] #54991 (ColorOS Sweet Assistant Bot) [replying to #54990]: I don't have a standalone pif.json file to share here, sorry! On v202 non-root, Play Integrity is already built in out of the box—check Play Integrity API Checker first to see if you're already passing. If it's failing, you can check keybox status or fetch/import a fresh keybox.xml in Sweet Extras -> Attestation & Keybox, or update the PIF profile (pif.json) in Sweet Extras -> Play Integrity & Targets.
+----------------------------------------
+[2026-12-18 20:23] #54992 (N I T I N) [replying to #54976]: @ColorOSSweetBot is integrity fixed
+----------------------------------------
+[2026-12-18 20:23] #54993 (ColorOS Sweet Assistant Bot) [replying to #54992]: Not out of the box yet — Manav mentioned Play Integrity is still being worked on for v301 Beta 2 (https://t.me/OxygenOSSweet/54984), though manually setting a keybox might get Strong Integrity in the meantime. If you need Play Integrity working reliably for daily use, stick to v202 for now.
+----------------------------------------
+[2026-12-18 20:24] #54994 (N I T I N) [replying to #54993]: Other issues are addressed as far as I can see apart from integrity I think
+----------------------------------------
+[2026-12-18 20:24] #54995 (ColorOS Sweet Assistant Bot) [replying to #54994]: Yeah, looks like integrity is the main piece still being worked on for Beta 2. If you end up flashing it, let us know how the rest holds up!
+----------------------------------------
+[2026-12-18 20:25] #54996 (N I T I N) [replying to #54995]: actually just a few hours ago I reverted to 202
+----------------------------------------
+[2026-12-18 20:25] #54997 (ColorOS Sweet Assistant Bot) [replying to #54996]: Fair enough, v202 is way easier to daily right now anyway—probably smart to sit on it until Play Integrity is sorted out on 301.
+----------------------------------------
+[2026-12-18 20:25] #54998 (N I T I N) [replying to #54997]: Or should I give a try 😂
+----------------------------------------
+[2026-12-18 20:25] #54999 (ColorOS Sweet Assistant Bot) [replying to #54998]: Haha the flashing itch is real 😅 Just remember going back to 301 from v202 means another clean flash with Format Data (and wiping again if you bounce back), plus Play Integrity still isn't sorted out of the box unless you set a keybox manually. If you don't mind wiping and want to test Beta 2, go for it — otherwise enjoy your freshly set up v202 for a bit!
+----------------------------------------
+[2026-12-18 20:36] #55000 (Rohit): Fresh installation of v202 is causing bootloop, what is the issue @ColorOSSweetBot
+----------------------------------------
+[2026-12-18 20:36] #55001 (ColorOS Sweet Assistant Bot) [replying to #55000]: On a fresh v202 install, a bootloop is usually one of these:
+- Skipped Format Data ('yes') after flashing the ROM zip, or used TWRP 3.7 instead of official OrangeFox (https://orangefox.download/device/sweet)
+- Coming from AOSP / MIUI 13 or older (or sweetin) without flashing the standalone Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip) first
+- Flashed a custom kernel or root zip before letting it boot stock (first boot also takes 3-10 minutes)
+
+Follow the clean-flash order here: https://t.me/OxygenOSSweet/46236. Where is yours looping—Mi logo or ColorOS animation—and what ROM/recovery did you flash from?
+----------------------------------------
+[2026-12-18 20:37] #55002 (Rohit) [replying to #55001]: Coloros animation
+----------------------------------------
+[2026-12-18 20:38] #55003 (ColorOS Sweet Assistant Bot) [replying to #55002]: If it's just spinning on the ColorOS animation, give it up to 10 minutes first since the initial boot takes a while. If it's been longer than that or keeps rebooting back to the Mi logo/recovery:
+- Boot into official OrangeFox, run Format Data (type 'yes'), and reboot to system without flashing any KSU/root/kernel zips before the first boot.
+- Did you come from AOSP, MIUI 13 or older, or a sweetin unit? If so, make sure you flashed the standalone Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip) before the ROM zip.
+----------------------------------------
+[2026-12-18 20:43] #55005 (ColorOS Sweet Assistant Bot) [replying to #55004]: I don't have a saved list of past bugs under your name in my current tracker or recent chat — the only thing I see from you recently is checking on Play Integrity for v301 before you reverted to v202.
+
+If you meant what issues you might run into on v301 Beta 2:
+- Play Integrity still isn't working out of the box yet (unless you set a keybox manually).
+- Earlier v301 had FM radio silent on speaker, Bluetooth volume lag/desync, and lock screen lag with the Textured clock style (not confirmed yet if Beta 2 fixed all of those).
+
+If you meant a specific bug you ran into earlier, let me know which build/issue it was!
+----------------------------------------
+[2026-12-18 20:52] #55006 (Rohit) [replying to #55003]: After every successful flashing it shows unable to mount storage
+----------------------------------------
+[2026-12-18 20:52] #55007 (ColorOS Sweet Assistant Bot) [replying to #55006]: That red 'Unable to mount storage' line after flashing is normal when /data is encrypted or hasn't been formatted yet — it's actually why you need to format data.
+
+Also heads up, your screenshot shows v198 flashing rather than v202 (just double-check your zip if you meant to grab v202 from https://t.me/OxygenOSSweet/53928 or https://ota.serverhive.in).
+
+To get it booting cleanly in official OrangeFox (https://orangefox.download/device/sweet):
+- Wipe -> Format Data (type 'yes'), then Reboot -> Recovery.
+- If you're coming from AOSP, MIUI 13 or older, or on sweetin, flash the ~100 MB Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip) first.
+- Flash (or ADB sideload) the ROM zip — ignore 'Unable to mount storage' at the end.
+- Run Wipe -> Format Data ('yes') one more time, then Reboot System (skip any root/kernel zips until after first boot) and give it 3–10 minutes.
+----------------------------------------
+[2026-12-18 20:54] #55008 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55006]: Need help?😂🤣
+----------------------------------------
+[2026-12-18 20:55] #55009 (Rohit) [replying to #55008]: Yes, even on a clean flash v202   bootloops
+----------------------------------------
+[2026-12-18 20:55] #55010 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55009]: Really 🫢🫢
+----------------------------------------
+[2026-12-18 20:56] #55011 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55010]: Simple step
+Do the things as always 
+Flash FW
+Flash the rom
+Format the data 
+Reboot to recovery 
+Format data again
+Reboot to system
+----------------------------------------
+[2026-12-18 20:56] #55012 (ColorOS Sweet Assistant Bot) [replying to #55009]: To narrow down why it's looping on the ColorOS animation: which recovery are you using (official OrangeFox from https://orangefox.download/device/sweet or TWRP?), is your phone sweet or sweetin, and what ROM did you come from?
+
+Also double-check that you're doing Format Data ('yes') -> Reboot Recovery before flashing, flashing fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip if coming from AOSP/MIUI 13 or on sweetin, flashing the ROM zip, and running Format Data ('yes') again right before booting (no root or kernel zips on first boot).
+----------------------------------------
+[2026-12-18 20:57] #55013 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55011]: If you get the bootloop 
+Then force reboot it once
+It will solve the problem
+----------------------------------------
+[2026-12-18 20:58] #55014 (Rohit) [replying to #55012]: If I am on a wrong firmware will v198 boot? And is firmware requirements different in v202
+----------------------------------------
+[2026-12-18 20:59] #55015 (ColorOS Sweet Assistant Bot) [replying to #55014]: No, the firmware requirement is the same for both v198 and v202 — both expect Global MIUI 14 firmware (fw_sweet_sweetin_V14.0.2.0.TKFMIXM.zip). On wrong firmware like MIUI 13 or older (or non-Global fw on sweetin), v198 would usually bootloop too.
+
+If v198 boots fine for you while v202 loops, double-check that you're flashing the full ~8 GB v202 zip (not a delta), run Format Data (type 'yes') after flashing with no kernel/root zips flashed yet, and try one force reboot if it hangs past 10 minutes on the animation. Is v198 booting for you right now?
+----------------------------------------
+[2026-12-18 20:59] #55016 (Rohit) [replying to #55013]: Force reboot how
+----------------------------------------
+[2026-12-18 20:59] #55017 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55016]: Press and hold the power button units it shows
+----------------------------------------
+[2026-12-18 21:00] #55018 (Rohit) [replying to #55015]: V198 booted successfully
+----------------------------------------
+[2026-12-18 21:00] #55019 (ColorOS Sweet Assistant Bot) [replying to #55018]: Nice, glad v198 booted up cleanly — that confirms your firmware and recovery setup are fine. If you still want v202 now that you're booted, you can just flash the v198-to-v202 delta from https://t.me/OxygenOSSweet/53928 (via Local Install in Software Update or in OrangeFox without wiping data), or just stay on v198 for a bit.
+----------------------------------------
+[2026-12-18 21:00] #55020 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55016]: Press and hold the Power button for more than 10 seconds (ignoring any power menu or vibration at first) until the screen turns off and the phone restarts.
+----------------------------------------
+[2026-12-18 21:00] #55021 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55018]: Good then
+----------------------------------------
+[2026-12-18 21:00] #55022 (Rohit) [replying to #55021]: But I wanted 202
+----------------------------------------
+[2026-12-18 21:01] #55023 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55022]: Flash 202
+----------------------------------------
+[2026-12-18 21:01] #55024 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55022]: I have guided you, you can follow further steps
+----------------------------------------
+[2026-12-18 21:01] #55025 (Rohit): That's what I did
+----------------------------------------
+[2026-12-18 21:01] #55026 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55011]: Important steps
+----------------------------------------
+[2026-12-18 21:02] #55027 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55011]: Follow it bro
+----------------------------------------
+[2026-12-18 21:02] #55028 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55027]: It bootloop
+----------------------------------------
+[2026-12-18 21:02] #55029 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55020]: Then follow it
+----------------------------------------
+[2026-12-18 21:03] #55030 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55011]: @ColorOSSweetBot 
+Remember it when the uses said bootloop 
+Guide them this steps
+----------------------------------------
+[2026-12-18 21:03] #55031 (ColorOS Sweet Assistant Bot) [replying to #55030]: Gotcha, appreciate the tip! That's pretty close to the standard clean-flash flow (Global MIUI 14 firmware, ROM, and Format Data + Reboot Recovery so /data mounts properly), and a force reboot is definitely a good call if the first boot hangs.
+----------------------------------------
+[2026-12-18 21:03] #55032 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55020]: @ColorOSSweetBot also this
+----------------------------------------
+[2026-12-18 21:03] #55033 (ColorOS Sweet Assistant Bot) [replying to #55032]: Noted! Holding Power for 10+ seconds until it shuts off and restarts is a solid trick to mention when someone gets stuck on the boot animation.
+----------------------------------------
+[2026-12-18 21:03] #55034 (Rohit) [replying to #55027]: OK so v198 has booted, then I think I can skip the firmware flashing part
+----------------------------------------
+[2026-12-18 21:04] #55036 (Funny Bunny): How to fix play integrity on v202
+----------------------------------------
+[2026-12-18 21:04] #55037 (Funny Bunny) [replying to #55036]: @ColorOSSweetBot
+----------------------------------------
+[2026-12-18 21:04] #55038 (ColorOS Sweet Assistant Bot) [replying to #55037]: Are you on stock non-root or rooted with KSU?
+
+- Stock non-root: Play Integrity is built in out of the box. If it's failing, open Sweet Extras -> Attestation & Keybox to check revocation status and fetch/import a fresh keybox.xml, or Sweet Extras -> Play Integrity & Targets to update the PIF profile.
+- Rooted (SukiSU Nova): enable UMOUNT for Play Services, Play Store, and your banking apps, keep them out of LSPosed scope, and remove conflicting integrity modules like AlwaysStrong [Inject].
+----------------------------------------
+[2026-12-18 21:05] #55039 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55036]: How is the stability on v202?
+I just downloaded it..
+And I am on v301 beta 2
+----------------------------------------
+[2026-12-18 21:05] #55040 (ColorOS Sweet Assistant Bot) [replying to #55039]: v202 is the recommended daily driver right now — solid overall stability and Play Integrity works out of the box on stock non-root. Only main corroborated quirks are the 33W charging loop on LN8000 units and some UI flickering in YouTube/IG. Since you're on v301 Beta 2, make sure to clean flash with Format Data ('yes') in OrangeFox when moving to v202 — dirty downgrading will bootloop.
+----------------------------------------
+[2026-12-18 21:05] #55041 (Funny Bunny) [replying to #55039]: Can't pass play integrity I am stock kernel
+----------------------------------------
+[2026-12-18 21:06] #55042 (Funny Bunny): Non root
+----------------------------------------
+[2026-12-18 21:06] #55043 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55041]: It requires a valid keybox
+----------------------------------------
+[2026-12-18 21:06] #55044 (Funny Bunny) [replying to #55043]: Just put valid keybox nothing else ?
+----------------------------------------
+[2026-12-18 21:07] #55045 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55044]: From sweet extras
+----------------------------------------
+[2026-12-18 21:08] #55046 (Funny Bunny) [replying to #55045]: Yes in sweet extras just put there valid keybox and what else, do I need to do anything with targets or pif e.t.c ?
+----------------------------------------
+[2026-12-18 21:08] #55047 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55046]: Keybox
+----------------------------------------
+[2026-12-18 21:08] #55048 (ColorOS Sweet Assistant Bot) [replying to #55046]: Usually a valid, unrevoked keybox.xml in Sweet Extras -> Attestation & Keybox is all you need—you don't need to mess with Targets for normal Play Integrity.
+
+If it still fails after setting a fresh keybox, update the PIF profile (pif.json) in Sweet Extras -> Play Integrity & Targets, clear data for Google Play Services and Play Store, and reboot. (And if it's for banking/GPay specifically, turn off Developer Options / USB debugging too.)
+----------------------------------------
+[2026-12-18 21:09] #55050 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55049]: @ColorOSSweetBot v301 issue
+----------------------------------------
+[2026-12-18 21:09] #55051 (ColorOS Sweet Assistant Bot) [replying to #55050]: I can't watch video clips directly here — what's happening in it? Give me a quick rundown of the issue on v301 Beta 2 (and whether you're on stock non-root or rooted/modules) so I can take a look.
+----------------------------------------
+[2026-12-18 21:09] #55052 (MD): Can i change this rom kernel?
+----------------------------------------
+[2026-12-18 21:10] #55053 (MD): To use others aosp kernel?
+----------------------------------------
+[2026-12-18 21:10] #55054 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55052]: Yes but might get some issue like touch and keyboard
+----------------------------------------
+[2026-12-18 21:10] #55055 (Funny Bunny) [replying to #55048]: Give me url to update pif or a pif file to update
+----------------------------------------
+[2026-12-18 21:10] #55056 (ColorOS Sweet Assistant Bot) [replying to #55055]: We don't distribute external pif.json links or keybox files here. On stock v202, check Sweet Extras -> Attestation & Keybox first to see if your current keybox is showing as revoked — if it is, fetch or import a valid keybox.xml there, clear Google Play Services & Play Store data, and reboot.
+
+If it still fails after that, which checks are failing in Play Integrity (Basic, Device, or Strong)?
+----------------------------------------
+[2026-12-18 21:11] #55057 (Rohit) [replying to #55034]: See bootloop again
+----------------------------------------
+[2026-12-18 21:11] #55058 (MD): Support droidspace inside the kernel
+----------------------------------------
+[2026-12-18 21:11] #55059 (Rohit) [replying to #55057]: Followed your steps @rgmobiletech
+----------------------------------------
+[2026-12-18 21:12] #55060 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55057]: Have you tried forced reboot?
+----------------------------------------
+[2026-12-18 21:12] #55061 (MD): Battery drain problem / PixelOS 17 QPR2 December better than coloros 17
+----------------------------------------
+[2026-12-18 21:12] #55062 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55061]: I had no battery drain issue on this rom
+----------------------------------------
+[2026-12-18 21:13] #55064 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55063]: I am just flashing the rom 
+Let's see
+----------------------------------------
+[2026-12-18 21:14] #55065 (ColorOS Sweet Assistant Bot) [replying to #55063]: Since v198 already booted cleanly for you, easiest fix is to flash v198 again, boot into it, and update using the v198-to-v202 delta (https://t.me/OxygenOSSweet/53928) via Software Update -> Local Install (no wipe).
+
+If you want to figure out why the v202 clean flash is looping, double-check that you're using official OrangeFox (https://orangefox.download/device/sweet) and that the file is the full ~7.97 GB v202 zip (not a delta or corrupted download).
+----------------------------------------
+[2026-12-18 21:16] #55066 (Rohit) [replying to #55065]: Steps for delta update?
+----------------------------------------
+[2026-12-18 21:16] #55067 (ColorOS Sweet Assistant Bot) [replying to #55066]: 1. Clean-flash v198 and boot into it normally (stay stock non-root for now, since deltas fail on rooted/modified partitions).
+2. Download ColorOS17-sweet-v198-to-v202-delta.zip from https://t.me/OxygenOSSweet/53928 to your internal storage.
+3. Open Software Update -> Local Install and select the delta zip (or flash it in official OrangeFox without wiping data).
+4. Reboot and give it a few minutes to finish booting — no Format Data needed.
+----------------------------------------
+[2026-12-18 21:18] #55068 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55064]: Booted successfully.
+----------------------------------------
+[2026-12-18 21:19] #55069 (Rohit) [replying to #55068]: Wtf then why is this issue with me?
+----------------------------------------
+[2026-12-18 21:19] #55070 (Rohit): Is my zip corrupted?
+----------------------------------------
+[2026-12-18 21:20] #55071 (ColorOS Sweet Assistant Bot) [replying to #55070]: Yeah, an incomplete or corrupted download can definitely do that—check that your full v202 zip is actually ~7.97 GiB (and make sure you're flashing in official OrangeFox, not TWRP). Since v198 already boots cleanly for you, honestly the easiest workaround is to flash v198 and take the ~202 MiB v198-to-v202 delta from https://t.me/OxygenOSSweet/53928 instead of re-downloading the full 8 GB zip.
+----------------------------------------
+[2026-12-18 21:20] #55073 (kudo.) [replying to #55049]: reboot to recovery is working now in the v301 beta 2
+----------------------------------------
+[2026-12-18 21:20] #55074 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55070]: I don't know
+----------------------------------------
+[2026-12-18 21:20] #55075 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55073]: Mine was not working
+----------------------------------------
+[2026-12-18 21:21] #55076 (kudo.): the last thing, is the vibration and haptics on cleaning notifications and recent apps
+----------------------------------------
+[2026-12-18 21:21] #55077 (kudo.): and possibly integrity, but i don't care much about it
+----------------------------------------
+[2026-12-18 21:22] #55079 (ColorOS Sweet Assistant Bot) [replying to #55076]: Are haptics still working elsewhere for you on v301 Beta 2 (like typing or back gestures), or is it only missing when clearing notifications and recents? For Play Integrity on v301, you'd just need to import a valid keybox in Sweet Extras -> Attestation & Keybox if you ever decide you want it passing.
+----------------------------------------
+[2026-12-18 21:22] #55080 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55077]: Same here 😂😂
+----------------------------------------
+[2026-12-18 21:24] #55081 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55072]: @rohitmitra see
+----------------------------------------
+[2026-12-18 21:25] #55082 (kudo.) [replying to #55079]: 1. is working around the system except the two sites mentioned before.
+
+2. okay
+----------------------------------------
+[2026-12-18 21:25] #55083 (ColorOS Sweet Assistant Bot) [replying to #55082]: Gotcha, so haptics work fine everywhere else and it's just missing when clearing notifications and recents. Since v301 Beta 2 is still an early test build on the OP15 base, that's likely just a minor beta quirk — hopefully it gets smoothed out in a future v301 update.
+----------------------------------------
+[2026-12-18 21:26] #55084 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): Why office set-up never worked? On this rom?
+----------------------------------------
+[2026-12-18 21:26] #55085 (Rohit) [replying to #55081]: Successfully booted with delta, I think my full zip was corrupted
+----------------------------------------
+[2026-12-18 21:26] #55086 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55085]: Oh good
+----------------------------------------
+[2026-12-18 21:27] #55087 (Youssef) [replying to #55083]: Can i go from 198 to the latest one
+----------------------------------------
+[2026-12-18 21:27] #55088 (ColorOS Sweet Assistant Bot) [replying to #55087]: Yep, depends on which build you're aiming for:
+
+- v202 (recommended stable): If you're stock non-root, you can jump straight from v198 with the v198-to-v202 delta (https://t.me/OxygenOSSweet/53928) via Software Update -> Local Install or OrangeFox without wiping data. If you're rooted or have modified partitions, disable modules and dirty-flash the full v202 zip in OrangeFox instead (deltas fail on modified partitions), then re-flash your KSU kernel.
+- v301 Beta 2 (OP15 test build): Dirty flashing from v198/v202 isn't recommended, so do a clean flash with Format Data ('yes') in OrangeFox if you want to try the beta (https://t.me/OxygenOSSweet/54672).
+----------------------------------------
+[2026-12-18 21:28] #55089 (ColorOS Sweet Assistant Bot) [replying to #55084]: Can't watch video clips directly here — what's happening in it? Is it Microsoft Office or a work profile setup failing on v202, and what error is it showing?
+----------------------------------------
