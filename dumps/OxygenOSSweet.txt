@@ -1982,11 +1982,11 @@ YouTube module
 ----------------------------------------
 [2026-11-24 16:39] #43806 (OxygenOSSweet): Was just surfing insta
 ----------------------------------------
-[2026-11-24 16:42] #43808 (c.doss): Should I install?
+[2026-11-24 16:42] #43808 (shi yu qi): Should I install?
 ----------------------------------------
-[2026-11-24 16:50] #43810 (c.doss): Already done sir
+[2026-11-24 16:50] #43810 (shi yu qi): Already done sir
 ----------------------------------------
-[2026-11-24 16:55] #43811 (c.doss): Guys idk how to root with kernel for this rom I've never tried it before. Plzz help!!😢
+[2026-11-24 16:55] #43811 (shi yu qi): Guys idk how to root with kernel for this rom I've never tried it before. Plzz help!!😢
 ----------------------------------------
 [2026-11-24 17:12] #43812 (Dev): By Default Banking Apps Working?
 ----------------------------------------
@@ -5770,7 +5770,7 @@ If you're looking for a solid alternative camera, standard GCam ports (like BSG 
  - `screenshot`
 You can retrieve these notes by using `/get notename`, or `#notename`
 ----------------------------------------
-[2026-11-27 11:27] #45567 (Wx🅴zd): #flashing-guide
+[2026-11-27 11:27] #45567 (⁠⁢⁠⁡⁡⁤⁤⁡⁡⁢⁡⁡⁢⁡⁢): #flashing-guide
 ----------------------------------------
 [2026-11-27 11:27] #45568 (Rose) [replying to #45567]: https://telegra.ph/Flashing-Guide-02-10
 ----------------------------------------
@@ -6296,13 +6296,13 @@ If it still runs uncomfortable, v177 remains the coolest and most battery-friend
 ----------------------------------------
 [2026-11-27 14:30] #45791 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #45785]: Dang
 ----------------------------------------
-[2026-11-27 14:40] #45792 (Wx🅴zd) [replying to #42446]: If anyone has flashed this, can you share your experience?
+[2026-11-27 14:40] #45792 (⁠⁢⁠⁡⁡⁤⁤⁡⁡⁢⁡⁡⁢⁡⁢) [replying to #42446]: If anyone has flashed this, can you share your experience?
 ----------------------------------------
 [2026-11-27 14:43] #45793 (Shiven) [replying to #45792]: Daily basis not preferred use aosp for daily use if what to try then flash
 ----------------------------------------
 [2026-11-27 14:46] #45794 (PaSanBa) [replying to #45663]: Link?
 ----------------------------------------
-[2026-11-27 14:47] #45795 (Wx🅴zd) [replying to #45793]: What bugs are there?
+[2026-11-27 14:47] #45795 (⁠⁢⁠⁡⁡⁤⁤⁡⁡⁢⁡⁡⁢⁡⁢) [replying to #45793]: What bugs are there?
 ----------------------------------------
 [2026-11-27 14:47] #45796 (Anwar) [replying to #45794]: Now removed
 ----------------------------------------
@@ -26430,4 +26430,245 @@ Hitting one of those on your end, or seeing something different?
 [2026-12-18 03:16] #54591 (ColorOS Sweet Assistant Bot) [replying to #54590]: Same deal for v198 — it's also on the OP12 base, so going to v301 still needs a clean flash with Format Data.
 
 If you want to update without wiping data, you can dirty-flash or OTA straight from v198 to v202 instead using the staged v198-to-v202 delta (or full zip if you're rooted/modified) here: https://t.me/OxygenOSSweet/53928
+----------------------------------------
+[2026-12-18 03:33] #54592 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉): Give me some advice please
+
+Which is best for gaming or stable 
+Because i'm on op12, v198
+
+New op15, v301 is best for gaming and stablity.....
+----------------------------------------
+[2026-12-18 03:34] #54593 (ColorOS Sweet Assistant Bot) [replying to #54592]: For stability and daily gaming, stick to the OP12 base for now. v301 is still a test beta with early quirks (like Play Integrity/keybox issues and reports of missing Game Assistant), rev2 isn't out yet, and switching to it requires a clean flash.
+
+You can either stay on v198 if it's solid for you, or update straight to v202 (the current daily driver with better battery/efficiency and system smoothness) without wiping data using the v198-to-v202 delta or full zip here: https://t.me/OxygenOSSweet/53928
+----------------------------------------
+[2026-12-18 03:37] #54594 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉): This file has to be selected in the local install in setting and then OK
+----------------------------------------
+[2026-12-18 03:38] #54595 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉): or do I have to flash it in recovery
+----------------------------------------
+[2026-12-18 03:38] #54597 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉) [replying to #54595]: ....
+----------------------------------------
+[2026-12-18 03:39] #54598 (ColorOS Sweet Assistant Bot) [replying to #54595]: If you're non-root with stock unmodified partitions, either works—Local Install in Software Update with the v198-to-v202 delta (https://t.me/OxygenOSSweet/53928) is easiest, or you can flash it in OrangeFox without wiping data.
+
+If you're rooted (KSU) or have modified partitions, skip Local Install/deltas (they'll throw E3001)—disable modules and dirty-flash the full v202 zip in official OrangeFox (https://orangefox.download/device/sweet), then re-flash your KSU kernel afterward. (And if you have a replacement screen, re-flash your display kernel in OrangeFox right after updating.)
+----------------------------------------
+[2026-12-18 03:41] #54599 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #54589]: I've been tried dirty flash from v301 cn to v301 IN not boot at all, only mi logo, idk with other
+----------------------------------------
+[2026-12-18 03:41] #54600 (ColorOS Sweet Assistant Bot) [replying to #54599]: Good heads-up — switching regions/bases like v301 CN to IN won't dirty-flash cleanly either and just hangs at the Mi logo. Definitely needs a clean flash with Format Data ('yes') when jumping between those.
+----------------------------------------
+[2026-12-18 03:42] #54601 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #54600]: yes i do clean flash🤣
+----------------------------------------
+[2026-12-18 03:47] #54602 (Ronak) [replying to #54571]: Thanks for
+----------------------------------------
+[2026-12-18 03:47] #54603 (ColorOS Sweet Assistant Bot) [replying to #54602]: Anytime! Looks like your message got cut off — let me know if you need help with anything else.
+----------------------------------------
+[2026-12-18 04:27] #54604 (N I T I N) [replying to #54603]: Did u reported all the bugs users faced in v301
+----------------------------------------
+[2026-12-18 04:27] #54605 (ColorOS Sweet Assistant Bot) [replying to #54604]: Honest answer: formal triage reports only get filed here when someone drops a log file, and nobody has attached logs for v301 yet. That said, Manav and Shravan have been following the chat directly—Manav is already looking into the missing keybox issue, and Shravan confirmed the display glitch is fixed for upcoming v301 rev2 (https://t.me/OxygenOSSweet/54503). If there's a specific v301 bug you're hitting (like the power menu recovery error, audio/volume issue, or anything else) and can grab a logcat/dmesg for it, drop it here or DM @ColorOSSweetBot so it gets filed properly.
+----------------------------------------
+[2026-12-18 04:28] #54606 (N I T I N) [replying to #54605]: I have already quoted the issues I have faced
+----------------------------------------
+[2026-12-18 04:29] #54607 (ColorOS Sweet Assistant Bot) [replying to #54606]: Ah, my bad—your earlier messages are outside what I can see right now. If you reply directly to your bug list and ping me on it, I can let you know which ones are already tracked or fixed for v301 rev2—and Manav and Shravan are reading through the v301 feedback in chat too.
+----------------------------------------
+[2026-12-18 04:44] #54608 (N I T I N) [replying to #54607]: This bug too
+----------------------------------------
+[2026-12-18 04:44] #54609 (ColorOS Sweet Assistant Bot) [replying to #54608]: Yeah, I see it — the Smart Sidebar edit screen is missing its dimmed backdrop, so the white labels and "Edit" header clash right over whatever app is open underneath. Nobody else has flagged that one on v301 yet; is it doing that straight out of the box on a clean flash?
+----------------------------------------
+[2026-12-18 04:45] #54611 (N I T I N) [replying to #54609]: Game centre and game assistant is also missing alongside from rom
+----------------------------------------
+[2026-12-18 04:46] #54612 (ColorOS Sweet Assistant Bot) [replying to #54611]: Yeah, that's been spotted on v301 too—since it's a heavily debloated early beta, some of those stock extras look like they got stripped out. Good to know the Smart Sidebar backdrop is missing straight off a clean flash as well, definitely useful feedback for Manav and Shravan ahead of rev2.
+----------------------------------------
+[2026-12-18 04:48] #54613 (N I T I N) [replying to #54612]: Delay in screen off too
+----------------------------------------
+[2026-12-18 04:48] #54614 (ColorOS Sweet Assistant Bot) [replying to #54613]: Yeah, someone else on v301 mentioned a slight power-button lock delay too. Does it happen only with the power button, or with double-tap to sleep as well? If you've got a double-press power shortcut (like camera) enabled, turning that off can reduce the pause—otherwise it looks like another early v301 beta quirk for Manav and Shravan to iron out.
+----------------------------------------
+[2026-12-18 04:48] #54615 (N I T I N) [replying to #54614]: Power button
+----------------------------------------
+[2026-12-18 04:48] #54616 (ColorOS Sweet Assistant Bot) [replying to #54615]: Gotcha, that lines up with what someone else noticed on v301 too. Check if you have a double-press power button shortcut enabled (like Camera or Assistant)—turning that off usually cuts out the pause since it won't wait for a second tap, and double-tap to sleep works right away as a workaround for now.
+----------------------------------------
+[2026-12-18 04:49] #54617 (N I T I N): I haven't tried with a double tap yet but I think the same
+----------------------------------------
+[2026-12-18 05:53] #54618 (M): How can fix integrity
+----------------------------------------
+[2026-12-18 05:54] #54619 (ColorOS Sweet Assistant Bot) [replying to #54618]: Which build are you on (v202, v301 beta, or older), and are you stock non-root or rooted?
+
+- Stock non-root (v202): Check Sweet Extras -> Attestation & Keybox to see if the keybox got revoked (or fetch/import a fresh keybox.xml), and update the PIF profile in Sweet Extras -> Play Integrity & Targets.
+- v301 beta: Play Integrity is a known issue right now (Manav is looking into it) — importing a custom pif.json gets Basic passing, though Device/Strong still fail on the beta.
+- Rooted (SukiSU Nova): Make sure UMOUNT is enabled for Play Services and Play Store, keep them out of LSPosed scope, and remove conflicting modules like AlwaysStrong.
+----------------------------------------
+[2026-12-18 05:54] #54620 (N I T I N) [replying to #54616]: One more issue faced I don't know if it's my charger issue . When I connect the charger it starts charging but the percentage is not not increasing its decreasing
+----------------------------------------
+[2026-12-18 05:54] #54621 (ColorOS Sweet Assistant Bot) [replying to #54620]: That usually happens if it's only pulling trickle power (less than the phone is using) or the cable/adapter is acting up. A couple quick checks to narrow it down:
+- Turn off Smart Charging in Battery settings if it's enabled (it throttles charging down to ~5W, so % can drop if the phone is active or warm).
+- Try charging powered off or in OrangeFox for 10-15 minutes, or test another cable/brick.
+
+If it charges normally while powered off, let me know what charger you're using (like the stock 33W) and whether it stays connected steadily or keeps disconnecting.
+----------------------------------------
+[2026-12-18 06:17] #54622 (N I T I N) [replying to #54621]: Sorry, it's my charger issue
+----------------------------------------
+[2026-12-18 06:17] #54623 (ColorOS Sweet Assistant Bot) [replying to #54622]: No worries at all! Glad it turned out to be an easy catch — let us know if anything else pops up.
+----------------------------------------
+[2026-12-18 06:57] #54624 (M) [replying to #54619]: I'm on v199
+----------------------------------------
+[2026-12-18 06:57] #54625 (ColorOS Sweet Assistant Bot) [replying to #54624]: Gotcha, v199 is a bit behind now—v202 updated banking and security compatibility, so updating to v202 is your best bet (staged v199-to-v202 deltas and the full zip are here: https://t.me/OxygenOSSweet/53928).
+
+Are you stock non-root or rooted?
+- Stock non-root: you can OTA/Local Install the matching v199-to-v202 delta, or first check Sweet Extras -> Attestation & Keybox to see if the keybox is revoked (fetch/import a fresh keybox.xml) and update the PIF profile under Sweet Extras -> Play Integrity & Targets.
+- Rooted (KSU): disable modules and dirty-flash the full v202 zip in OrangeFox (not a delta), make sure Play Services and Play Store are in UMOUNT (and out of LSPosed scope), and remove any conflicting integrity modules.
+----------------------------------------
+[2026-12-18 07:11] #54626 (M): How can I do core patch
+----------------------------------------
+[2026-12-18 07:12] #54627 (ColorOS Sweet Assistant Bot) [replying to #54626]: Just a heads-up—Core Patch only bypasses app signature checks (for downgrading/modded APKs) and won't fix Play Integrity. If you're still trying to fix integrity, updating to v202 (https://t.me/OxygenOSSweet/53928) and checking Sweet Extras -> Attestation & Keybox / Play Integrity & Targets works without root.
+
+If you actually need Core Patch, since v199 is non-rooted by default you'll need to root first (back up boot/dtbo, flash COS17-VantomKernel-sweet-ksu in OrangeFox, and use SukiSU Nova Manager—Magisk isn't supported), then set up Zygisk + LSPosed and enable Core Patch there (keep Play Services, Play Store, and banking apps out of LSPosed scope with UMOUNT enabled).
+----------------------------------------
+[2026-12-18 07:14] #54628 (M): Can I delete or replace the system app
+----------------------------------------
+[2026-12-18 07:15] #54629 (ColorOS Sweet Assistant Bot) [replying to #54628]: Not directly—system partitions are read-only, and tampering with them directly can break future delta OTAs (E3001) or cause boot issues. If you just want to get rid of an app, disabling/uninstalling it for your user via ADB (`pm uninstall -k --user 0 <package>`) is safe; if you're rooted with KSU, use a systemless module instead of touching `/system` directly. Which app are you trying to delete or replace?
+----------------------------------------
+[2026-12-18 07:33] #54630 (yol) [replying to #54629]: versi apa yg stabil skrg
+----------------------------------------
+[2026-12-18 07:33] #54631 (ColorOS Sweet Assistant Bot) [replying to #54630]: Yang paling stabil untuk daily sekarang v202 (base OP12), link full & delta zip-nya ada di sini: https://t.me/OxygenOSSweet/53928 (atau portal https://ota.serverhive.in).
+
+Kalau lihat ada v301 (base OP15), itu masih early test beta dan butuh clean flash kalau mau coba — jadi untuk pemakaian harian mending pakai v202 dulu.
+----------------------------------------
+[2026-12-18 07:34] #54632 (yol) [replying to #54631]: emg ga panas?
+----------------------------------------
+[2026-12-18 07:34] #54633 (ColorOS Sweet Assistant Bot) [replying to #54632]: Untuk pemakaian harian di v202 aman kok, efisiensi dayanya juga sudah membaik sejak v199. Hangat wajar paling kerasa pas gaming berat, ngecas, atau beberapa jam awal setelah baru flash/update.
+
+Kalau mau lebih adem dan irit baterai, bisa matikan RAM Expansion, Lift to Wake, sama Blur di Sweet Extras (https://t.me/OxygenOSSweet/51092). Sekarang lagi pakai versi berapa?
+----------------------------------------
+[2026-12-18 07:34] #54634 (yol) [replying to #54633]: emg ngaruh klo dimatiin ram expansion? bukannya guna ya
+----------------------------------------
+[2026-12-18 07:34] #54635 (ColorOS Sweet Assistant Bot) [replying to #54634]: Ngaruh justru—RAM Expansion itu pakai storage internal sebagai RAM virtual, yang kecepatannya jauh di bawah RAM asli. Di sweet malah bikin beban storage lebih berat, nambah panas/boros baterai, kadang agak stutter, dan di beberapa kasus bisa picu soft reboot.
+
+Manajemen RAM di v202 (termasuk varian 6GB) udah cukup oke tanpa fitur itu, jadi dimatiin biasanya bikin HP terasa lebih enteng dan adem.
+----------------------------------------
+[2026-12-18 07:34] #54636 (yol) [replying to #54635]: ram expansion ama zram beda kan ya
+----------------------------------------
+[2026-12-18 07:35] #54637 (ColorOS Sweet Assistant Bot) [replying to #54636]: Iya, beda cara kerjanya.
+
+- ZRAM itu kompresi data langsung di dalam RAM fisik, jadi tetap cepat, otomatis diatur sistem, dan nggak ngebebanin storage.
+- RAM Expansion pakai sebagian storage internal (UFS) sebagai swap/RAM virtual yang jauh lebih lambat dari RAM asli—itu yang di sweet sering bikin lebih hangat, boros, atau agak stutter.
+
+Jadi walaupun RAM Expansion dimatiin, manajemen RAM & ZRAM bawaan sistem tetap jalan normal kok.
+----------------------------------------
+[2026-12-18 07:35] #54638 (yol) [replying to #54637]: oohh oke oke
+----------------------------------------
+[2026-12-18 07:35] #54639 (ColorOS Sweet Assistant Bot) [replying to #54638]: Siap, kabari aja kalau ada yang bingung pas mau flash atau nemu kendala lain!
+----------------------------------------
+[2026-12-18 07:35] #54640 (yol) [replying to #54639]: msih plin plan sih soalnya blm bnyk kernel yg support cos a17
+----------------------------------------
+[2026-12-18 07:35] #54641 (ColorOS Sweet Assistant Bot) [replying to #54640]: Wajar sih, kernel AOSP/MIUI biasa (kayak AGNi, Neon, Reforge, dll.) memang nggak disarankan di COS 17 karena bisa bikin touch bermasalah, USB OTG mati, atau Gboard berubah ke layout tablet.
+
+Untuk harian sebenarnya kernel bawaan v202 udah cukup stabil dan Play Integrity juga udah jalan tanpa root. Kalau memang butuh root, paling cuma pakai VantomKernel KSU khusus COS17 (+ SukiSU Nova), dan jangan lupa backup boot sama dtbo dulu kalau mau coba-coba.
+----------------------------------------
+[2026-12-18 07:36] #54642 (yol) [replying to #54641]: ane ga cocok pake kernel vantom soalnya
+----------------------------------------
+[2026-12-18 07:36] #54643 (ColorOS Sweet Assistant Bot) [replying to #54642]: Paham sih, memang selera atau kondisi tiap device beda-beda. Emang kurang cocoknya di Vantom kemarin kenapa—panas, charging, atau karena cari karakter kernel lain? Jujur aja untuk COS 17 sekarang belum ada custom kernel lain yang aman selain bawaan ROM-nya (kernel AOSP/MIUI lain masih sering bikin touch atau OTG error), jadi kalau nggak pakai Vantom paling aman stay di stock non-root dulu.
+----------------------------------------
+[2026-12-18 07:36] #54644 (yol) [replying to #54643]: emg kernel bawaan nya apa?
+----------------------------------------
+[2026-12-18 07:36] #54645 (ColorOS Sweet Assistant Bot) [replying to #54644]: Jujur gue nggak megang detail nama kernel pastinya yang kebaca di About Phone v202, cuma bawaannya emang pakai kernel non-root khusus COS 17. Memang kemarin pas pakai Vantom kerasa kurang cocoknya di bagian apa—panas, baterai, atau performa?
+----------------------------------------
+[2026-12-18 07:39] #54647 (ColorOS Sweet Assistant Bot) [replying to #54646]: Error E3001 (base image mismatch) itu berarti build v199 yang sekarang kepasang beda sub-build sama yang diminta file delta-nya (atau partisinya sempat dimodif/root). Tenang, partisinya aman kok nggak keubah.
+
+Solusinya langsung download Full ZIP v202 (7.97 GiB) di post ini: https://t.me/OxygenOSSweet/53928, lalu dirty-flash aja lewat OrangeFox tanpa Format Data. Kalau lagi pakai root/KSU, matikan dulu modulnya sebelum flash dan flash ulang kernel KSU setelah selesai.
+----------------------------------------
+[2026-12-18 07:40] #54648 (レンリ) [replying to #54647]: Sudah di matikan modulenya tapi seperti itu,apakah harus Makai full?
+----------------------------------------
+[2026-12-18 07:40] #54649 (ColorOS Sweet Assistant Bot) [replying to #54648]: Iya bang, wajib pakai Full ZIP v202 (7.97 GiB) dari post ini: https://t.me/OxygenOSSweet/53928.
+
+Soalnya file delta ngecek hash partisi secara ketat—kalau terpasang kernel KSU/partisi sempat berubah (atau sub-build v199-nya beda dari 20261202), meski module dimatikan tetap bakal kena E3001.
+
+Langsung dirty-flash Full ZIP-nya aja di OrangeFox tanpa Format Data. Nanti setelah selesai dan boot normal, kalau mau root lagi tinggal flash ulang kernel KSU-nya di OrangeFox (karena flash Full ZIP bakal balikin ke kernel stock non-root).
+----------------------------------------
+[2026-12-18 07:44] #54650 (レンリ) [replying to #54649]: Delta 199 ke 202 kan ada 2 ,tadi aku Makai yg ada "199-4070" kalau yang satunya kira kira bisa? "199-to-202" ?
+----------------------------------------
+[2026-12-18 07:44] #54651 (ColorOS Sweet Assistant Bot) [replying to #54650]: Boleh dicoba dulu bang—aman kok, kalaupun nggak cocok cuma berhenti di E3001 tanpa ngubah partisi. Memang `v199` sempat ada 2 sub-build (`v199-4070` yang tadi dipakai itu buat base `20261202`, sedangkan `v199-to-v202` yang ~19 MB buat sub-build `v199` satunya).
+
+Kalau yang `v199-to-v202` nanti masih kena E3001 juga, baru wajib dirty-flash Full ZIP v202 (7.97 GiB) dari https://t.me/OxygenOSSweet/53928 lewat OrangeFox tanpa Format Data. Catatan aja karena tadi pakai root/module: setelah update kernel bakal balik ke stock non-root, jadi tinggal flash ulang kernel KSU kalau masih butuh root.
+----------------------------------------
+[2026-12-18 08:21] #54652 (Satyr) [replying to #54640]: pake perf neon aja
+----------------------------------------
+[2026-12-18 08:57] #54653 (N I T I N) [replying to #54651]: Discharging while gaming even plugged in charger
+----------------------------------------
+[2026-12-18 08:58] #54654 (ColorOS Sweet Assistant Bot) [replying to #54653]: That happens whenever the game pulls more power than the charger is putting in—especially if you're still on that acting-up charger from earlier, or if Smart Charging is on in Battery settings (it caps speed around ~5W). Even with a good 33W brick, gaming heats the battery up and triggers thermal throttling, which cuts charging current down to protect the battery so % can still dip. Try disabling Smart Charging and testing a known-good cable/adapter, though for heavy games it's usually better to let it charge a bit before playing.
+----------------------------------------
+[2026-12-18 08:58] #54655 (🅐🅜🅐🅝): Camera is crashing i am on v202 @Shra1V32 @
+----------------------------------------
+[2026-12-18 09:00] #54656 (ColorOS Sweet Assistant Bot) [replying to #54655]: Does it crash right on launch, or when switching to a specific mode (like 60fps, Portrait, or 0.6x)? Try clearing the Camera app's data and rebooting first, and let me know if you're on stock non-root or using any root modules or custom kernel.
+----------------------------------------
+[2026-12-18 09:03] #54657 (🅐🅜🅐🅝) [replying to #54656]: Right on launch
+----------------------------------------
+[2026-12-18 09:03] #54658 (ColorOS Sweet Assistant Bot) [replying to #54657]: Gotcha. Did clearing the Camera app's data and rebooting make any difference? Also let me know if you're on stock non-root or running any custom kernel/root modules (like a Leica/MIUI camera mod), and whether another app like GCam or WhatsApp camera opens fine.
+----------------------------------------
+[2026-12-18 09:03] #54659 (🅐🅜🅐🅝) [replying to #54656]: I am non root user default kernel
+----------------------------------------
+[2026-12-18 09:03] #54660 (ColorOS Sweet Assistant Bot) [replying to #54659]: Gotcha, stock non-root on v202. Let me know if clearing Camera app data + rebooting makes any difference, and whether GCam or WhatsApp camera opens fine.
+----------------------------------------
+[2026-12-18 09:05] #54661 (🅐🅜🅐🅝) [replying to #54660]: All telegram camera whatsapp camera working fine but stock crash after clearing data no effect on camera still crashing
+----------------------------------------
+[2026-12-18 09:06] #54662 (ColorOS Sweet Assistant Bot) [replying to #54661]: Alright, if Telegram and WhatsApp cameras work fine and clearing data + rebooting didn't help on stock non-root v202, something in the stock camera app itself is crashing. Did this start right after updating to v202 or randomly out of nowhere? Grab a logcat right after triggering the crash (`adb logcat -d > logcat.txt` or via LogFox/MatLog) and drop the `.txt`/`.log` here or DM it to @ColorOSSweetBot so Shravan can see what's crashing—in the meantime you can use GCam as a backup.
+----------------------------------------
+[2026-12-18 09:07] #54663 (🅐🅜🅐🅝) [replying to #54662]: Start after updating to v202 i think suddenly I need to record some things i checked and camera crashing
+----------------------------------------
+[2026-12-18 09:07] #54664 (ColorOS Sweet Assistant Bot) [replying to #54663]: Got it—since you need to record right now and third-party camera apps are working fine, grab GCam (or Open Camera) so you're not stuck in the meantime. Just to rule out anything simple, did you happen to debloat any system apps or install a newer Camera APK around the update?
+----------------------------------------
+[2026-12-18 09:12] #54665 (🅐🅜🅐🅝) [replying to #54664]: No i didn't do anything
+----------------------------------------
+[2026-12-18 09:12] #54666 (ColorOS Sweet Assistant Bot) [replying to #54665]: Gotcha, that rules out any debloat or APK mod. Use GCam or Open Camera for your recording right now so you're not stuck, and let us know if anything else acts up on v202.
+----------------------------------------
+[2026-12-18 09:13] #54667 (N I T I N): @ManavR_1 any new builds for 301 ? ?
+----------------------------------------
+[2026-12-18 09:26] #54668 (Shravan) [replying to #54655]: Send logs
+----------------------------------------
+[2026-12-18 09:27] #54669 (Shravan) [replying to #54655]: @ColorOSSweetBot send him instructions on how to get logs.
+----------------------------------------
+[2026-12-18 09:27] #54670 (ColorOS Sweet Assistant Bot) [replying to #54669]: @Aman9462 here's how to grab the camera crash log on non-root:
+
+With a PC (easiest):
+1. Enable USB debugging in Developer Options and connect your phone.
+2. Run `adb logcat -c` to clear old logs.
+3. Open the Camera app to trigger the crash, then immediately run `adb logcat -d > logcat.txt`.
+
+Without a PC (Shizuku + LogFox):
+1. Install Shizuku and LogFox, then start Shizuku using Wireless debugging in Developer Options.
+2. Grant LogFox permission through Shizuku, start recording, open Camera so it crashes, then stop and export the log.
+
+Drop the `.txt` or `.log` file here (or DM it to @ColorOSSweetBot) once you've got it.
+----------------------------------------
+[2026-12-18 09:27] #54671 (Nino) [replying to #54317]: Will dirty flash work from v202?
+----------------------------------------
+[2026-12-18 09:27] #54672 (Shravan) [replying to #54671]: Might work, but not recommended
+----------------------------------------
+[2026-12-18 09:28] #54673 (Nino) [replying to #54672]: I just flashed v202 on wednesday.....
+----------------------------------------
+[2026-12-18 09:29] #54674 (Nino) [replying to #54672]: Is there any kernel available for v301 rn to get root?
+----------------------------------------
+[2026-12-18 09:29] #54675 (Nino): Like will the last available vantom kernel with sukisu nova work on it or not?
+----------------------------------------
+[2026-12-18 09:30] #54676 (ColorOS Sweet Assistant Bot) [replying to #54675]: No v301-specific KSU kernel has been posted yet, and that older Vantom KSU zip (20261129) already predates v199 and can cause quirks even there—so I wouldn't count on it working cleanly on v301.
+
+If you still want to test it, back up boot and dtbo in OrangeFox first so you can easily revert if anything acts up. Since you just flashed v202 on Wednesday, keep in mind v301 is still an early test beta (Play Integrity isn't passing on it yet, and moving from v202 should be a clean flash), so staying on v202 is the safer call for daily use.
+----------------------------------------
+[2026-12-18 10:25] #54678 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): Send me link v202
+----------------------------------------
+[2026-12-18 10:26] #54680 (Rose): Hey there 160, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-18 10:26] #54681 (ColorOS Sweet Assistant Bot) [replying to #54678]: Here's Shravan's post with the v202 full zip and delta links: https://t.me/OxygenOSSweet/53928 (you can also grab it on https://ota.serverhive.in).
+----------------------------------------
+[2026-12-18 10:47] #54682 (yol) [replying to #54652]: ga selera mas
+----------------------------------------
+[2026-12-18 10:55] #54683 (Ŧàķàŧò): What better this or latest cos17 v202?
+----------------------------------------
+[2026-12-18 11:05] #54685 (Rose): Hey there Shishir, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-18 11:30] #54687 (Rose): Hey there Abo moaz, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-18 11:45] #54688 (🅐🅜🅐🅝) [replying to #54668]: Ok i am outside I send log when I reached home
+----------------------------------------
+[2026-12-18 11:49] #54689 (PaSanBa): V301 FM radio does not work in speaker mode, only with headphones
+----------------------------------------
+[2026-12-18 11:50] #54690 (ColorOS Sweet Assistant Bot) [replying to #54689]: Just to check—do you mean toggling speaker output while wired headphones are still plugged in (since FM needs them as an antenna), and it either stays silent or keeps playing through the earphones? Also let me know if you clean-flashed v301 or dirty-flashed from v202, and whether you're on stock non-root.
 ----------------------------------------
