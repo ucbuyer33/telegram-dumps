@@ -60502,7 +60502,7 @@ Muted [Ivan](tg://user?id=7323713488) for 1 minute.
 Reason:
 Automated blocklist action, due to a match on: `🚀`
 ----------------------------------------
-[2025-02-11 12:00] #2487755 (Rkt.): Compatibility - Hyperos and MIUI
+[2025-02-11 12:00] #2487755 (R.): Compatibility - Hyperos and MIUI
 ----------------------------------------
 [2025-02-11 12:01] #2487756 (M): In cn roms Who can i change region because the default is Chinese I wanna to hide all Chinese feature
 ----------------------------------------
@@ -67496,7 +67496,7 @@ These steps should be followed accordingly otherwise your problem may not be fix
 ----------------------------------------
 [2025-02-17 10:50] #2491714 (Rose) [replying to #2491713]: @PUBGLagFixx @pubge690fps
 ----------------------------------------
-[2025-02-17 10:54] #2491715 (Rkt.): Compatibility - HyperOS and MIUI
+[2025-02-17 10:54] #2491715 (R.): Compatibility - HyperOS and MIUI
 ----------------------------------------
 [2025-02-17 10:57] #2491716 (Roshan) [replying to #2491715]: is it an ad lol??
 ----------------------------------------
@@ -68657,7 +68657,7 @@ Ask @harmlessdebt
 ----------------------------------------
 [2025-02-18 13:22] #2492344 (Mr.Ajay) [replying to #2492332]: yes but the app drawer makes everything laggu
 ----------------------------------------
-[2025-02-18 13:29] #2492346 (Rkt.): Ios widgets 💀💀
+[2025-02-18 13:29] #2492346 (R.): Ios widgets 💀💀
 ----------------------------------------
 [2025-02-18 13:29] #2492347 (Abhay): hey guys does anyone know how to fix android system webview disabled in certain roms, actually i want to try voltage os
 ----------------------------------------
@@ -69354,7 +69354,7 @@ Has it customizion ??
 ----------------------------------------
 [2025-02-19 06:02] #2492716 (rama...): send me modules perfomance
 ----------------------------------------
-[2025-02-19 06:15] #2492718 (Rkt.): Compatibility - HyperOS and MIUI 
+[2025-02-19 06:15] #2492718 (R.): Compatibility - HyperOS and MIUI 
 * Beautiful 😍 Dark icons
 ----------------------------------------
 [2025-02-19 06:24] #2492719 (𓂀⃤ MoonLight) [replying to #2492689]: remove tricky
@@ -70117,7 +70117,7 @@ You can retrieve these notes by using `/get notename`, or `#notename`
 Best rom doesn't exist, people's preference varies according to what they like to use.Someone's best preference could be worst for others
 Try out roms on your own and find out best suitable rom for yourself
 ----------------------------------------
-[2025-02-20 05:16] #2493127 (Rkt.): Compatibility - HyperOS and MIUI 
+[2025-02-20 05:16] #2493127 (R.): Compatibility - HyperOS and MIUI 
 *Darkmode
 ----------------------------------------
 [2025-02-20 05:19] #2493128 (RedmiNote10ProDiscussion): Updates
@@ -70335,7 +70335,7 @@ https://emoji.imypo.online/#/home?page=1&id=6
 ----------------------------------------
 [2025-02-20 11:06] #2493243 (Moonait): You're welcome
 ----------------------------------------
-[2025-02-20 11:16] #2493244 (Rkt.): Mtz theme only
+[2025-02-20 11:16] #2493244 (R.): Mtz theme only
 ----------------------------------------
 [2025-02-20 11:16] #2493245 (Ronak): Need extended power menu file which can install by recovery
 ----------------------------------------
@@ -70392,7 +70392,7 @@ Banned [Facuu778](tg://user?id=7668154884).
 Reason:
 scam
 ----------------------------------------
-[2025-02-20 12:27] #2493298 (Rkt.): Mtz theme only
+[2025-02-20 12:27] #2493298 (R.): Mtz theme only
 ----------------------------------------
 [2025-02-20 12:30] #2493300 (RedmiNote10ProDiscussion) [replying to #2479466]: Where is the sourceforge link
 ----------------------------------------
@@ -298444,7 +298444,7 @@ Automated blocklist action, due to a match on: `trx`
 ----------------------------------------
 [2025-08-04 14:13] #2621635 (LyNx): It's has a 4g chipset
 ----------------------------------------
-[2025-08-04 14:14] #2621636 (exe) [replying to #2621622]: How?
+[2025-08-04 14:14] #2621636 (Nyxtle) [replying to #2621622]: How?
 ----------------------------------------
 [2025-08-04 14:15] #2621637 (LyNx) [replying to #2621636]: That's what I am saying rn 10 pro has 4g chipset
 ----------------------------------------
@@ -531169,7 +531169,7 @@ C:\Windows\System32>adb reboot
 ----------------------------------------
 [2026-01-14 05:57] #2761249 (ysndr.) [replying to #2761244]: Nope, but you might try this https://github.com/KieronQuinn/AmbientMusicMod
 ----------------------------------------
-[2026-01-14 05:58] #2761250 (heartache) [replying to #2761244]: pixel exclusive hardware supported feature
+[2026-01-14 05:58] #2761250 (enemy within) [replying to #2761244]: pixel exclusive hardware supported feature
 ----------------------------------------
 [2026-01-14 06:37] #2761253 (DocKelwin): Hey, i use zygisk to hide the magisk from my banking apps but they still dont work, what to do?
 ----------------------------------------
@@ -533123,9 +533123,9 @@ How to solve this issue ?
 ----------------------------------------
 [2026-01-17 09:46] #2762430 (Rose) [replying to #2762429]: **Check-out the best ROMs and kernels below!**
 ----------------------------------------
-[2026-01-17 09:46] #2762431 (heartache) [replying to #2762427]: try fastboot erase frp
+[2026-01-17 09:46] #2762431 (enemy within) [replying to #2762427]: try fastboot erase frp
 ----------------------------------------
-[2026-01-17 09:46] #2762432 (heartache): I guess
+[2026-01-17 09:46] #2762432 (enemy within): I guess
 ----------------------------------------
 [2026-01-17 09:46] #2762433 (Itachi Uciha) [replying to #2762428]: First backup current boot and dtbo then flash the compatible kernel zip from recovery
 ----------------------------------------
@@ -533141,21 +533141,21 @@ How to solve this issue ?
 ----------------------------------------
 [2026-01-17 09:47] #2762440 (Md) [replying to #2762438]: Can I share the process?
 ----------------------------------------
-[2026-01-17 09:47] #2762441 (heartache) [replying to #2762440]: uhh wdym share the process
+[2026-01-17 09:47] #2762441 (enemy within) [replying to #2762440]: uhh wdym share the process
 ----------------------------------------
-[2026-01-17 09:48] #2762442 (heartache): just boot into bootloader
+[2026-01-17 09:48] #2762442 (enemy within): just boot into bootloader
 ----------------------------------------
-[2026-01-17 09:48] #2762443 (heartache): open adb
+[2026-01-17 09:48] #2762443 (enemy within): open adb
 ----------------------------------------
-[2026-01-17 09:48] #2762444 (heartache): and type fastboot erase frp
+[2026-01-17 09:48] #2762444 (enemy within): and type fastboot erase frp
 ----------------------------------------
 [2026-01-17 09:49] #2762445 (Md) [replying to #2762444]: Is it possible with Bugjaigear app?
 ----------------------------------------
 [2026-01-17 09:49] #2762446 (Md): With another device
 ----------------------------------------
-[2026-01-17 09:50] #2762448 (heartache): I've never used bugjaeger
+[2026-01-17 09:50] #2762448 (enemy within): I've never used bugjaeger
 ----------------------------------------
-[2026-01-17 09:50] #2762449 (heartache): so I dont really know
+[2026-01-17 09:50] #2762449 (enemy within): so I dont really know
 ----------------------------------------
 [2026-01-17 09:50] #2762450 (Itachi Uciha) [replying to #2762446]: Los recovery has built in option to fix this, but that's for aosp
 ----------------------------------------
@@ -533167,13 +533167,13 @@ Recovery flashed by Bugjaigear
 ----------------------------------------
 [2026-01-17 09:52] #2762453 (Md) [replying to #2762444]: You sure that is frp issue?
 ----------------------------------------
-[2026-01-17 09:52] #2762454 (heartache) [replying to #2762453]: uhhh yes
+[2026-01-17 09:52] #2762454 (enemy within) [replying to #2762453]: uhhh yes
 ----------------------------------------
-[2026-01-17 09:52] #2762455 (heartache) [replying to #2762452]: try this
+[2026-01-17 09:52] #2762455 (enemy within) [replying to #2762452]: try this
 ----------------------------------------
-[2026-01-17 09:52] #2762456 (heartache): this will most probably work
+[2026-01-17 09:52] #2762456 (enemy within): this will most probably work
 ----------------------------------------
-[2026-01-17 09:53] #2762457 (heartache) [replying to #2762453]: frp means factory reset protection
+[2026-01-17 09:53] #2762457 (enemy within) [replying to #2762453]: frp means factory reset protection
 ----------------------------------------
 [2026-01-17 10:01] #2762459 (Md) [replying to #2762452]: Enable ADB means ADB sideload??
 ----------------------------------------
@@ -539507,11 +539507,11 @@ This phone lit ngl
 ----------------------------------------
 [2026-01-27 15:01] #2766040 (Eito): Samsung better
 ----------------------------------------
-[2026-01-27 15:02] #2766041 (heartache) [replying to #2766040]: fuck no
+[2026-01-27 15:02] #2766041 (enemy within) [replying to #2766040]: fuck no
 ----------------------------------------
 [2026-01-27 15:05] #2766042 (Eito) [replying to #2766041]: Maybe not for u
 ----------------------------------------
-[2026-01-27 15:05] #2766044 (heartache) [replying to #2766042]: scamsung
+[2026-01-27 15:05] #2766044 (enemy within) [replying to #2766042]: scamsung
 ----------------------------------------
 [2026-01-27 15:05] #2766046 (Rose) [replying to #2766045]: Shhh... quiet now.
 Muted [nyxalune](tg://user?id=7688833021) for 1 hour.
@@ -558752,27 +558752,27 @@ Your effort brings stability and joy to the community, and I truly appreciate yo
 ----------------------------------------
 [2026-02-27 06:24] #2776780 (Taruna) [replying to #2776772]: my gopay is fine
 ----------------------------------------
-[2026-02-27 06:25] #2776783 (heartache) [replying to #2776773]: flash stock rom
+[2026-02-27 06:25] #2776783 (enemy within) [replying to #2776773]: flash stock rom
 ----------------------------------------
 [2026-02-27 06:25] #2776787 (Rose) [replying to #2776786]: User [tahakeles ⚚](tg://user?id=7661165024) has 1/2 warnings; be careful!
 **Reason:**
 Be respectful
 ----------------------------------------
-[2026-02-27 06:26] #2776788 (heartache) [replying to #2776786]: he ma friend
+[2026-02-27 06:26] #2776788 (enemy within) [replying to #2776786]: he ma friend
 ----------------------------------------
-[2026-02-27 06:26] #2776789 (heartache): but yeah nword isnt safe
+[2026-02-27 06:26] #2776789 (enemy within): but yeah nword isnt safe
 ----------------------------------------
-[2026-02-27 06:26] #2776790 (heartache): for public chats
+[2026-02-27 06:26] #2776790 (enemy within): for public chats
 ----------------------------------------
 [2026-02-27 06:26] #2776793 (! taha) [replying to #2776787]: i didnt even say anythimg
 ----------------------------------------
 [2026-02-27 06:26] #2776794 (Aeron) [replying to #2776793]: https://t.me/RedmiNote10ProDiscussion/2776789
 ----------------------------------------
-[2026-02-27 06:27] #2776795 (heartache) [replying to #2776793]: you know what you exactly said
+[2026-02-27 06:27] #2776795 (enemy within) [replying to #2776793]: you know what you exactly said
 ----------------------------------------
 [2026-02-27 06:27] #2776796 (! taha): i said nword spotted
 ----------------------------------------
-[2026-02-27 06:27] #2776797 (heartache) [replying to #2776796]: absolutely
+[2026-02-27 06:27] #2776797 (enemy within) [replying to #2776796]: absolutely
 ----------------------------------------
 [2026-02-27 06:43] #2776798 (Elahi) [replying to #2776783]: Yeah I'm trying let's see
 ----------------------------------------
@@ -558879,9 +558879,9 @@ Did all the things in KSU webui but it isn't passing
 ----------------------------------------
 [2026-02-27 12:17] #2776865 (Elahi) [replying to #2776783]: It shows this error again and again
 ----------------------------------------
-[2026-02-27 12:20] #2776866 (heartache) [replying to #2776865]: its done
+[2026-02-27 12:20] #2776866 (enemy within) [replying to #2776865]: its done
 ----------------------------------------
-[2026-02-27 12:20] #2776867 (heartache): dude
+[2026-02-27 12:20] #2776867 (enemy within): dude
 ----------------------------------------
 [2026-02-27 12:37] #2776868 (Cultura): Hello, I need help with KernelSU Next on my device sweet (Redmi Note 10 Pro).
 I am running Android 16 with kernel Linux 4.14.356 (Spiteful/9b4e5e73).
@@ -558945,17 +558945,17 @@ Thank you very much for your support.
 ----------------------------------------
 [2026-02-27 13:44] #2776897 (Elahi) [replying to #2776866]: Bro but the phone is not booting up it's restarting again and again
 ----------------------------------------
-[2026-02-27 13:44] #2776898 (heartache) [replying to #2776897]: hw issue then
+[2026-02-27 13:44] #2776898 (enemy within) [replying to #2776897]: hw issue then
 ----------------------------------------
 [2026-02-27 13:44] #2776899 (Elahi): How can we fix it
 ----------------------------------------
-[2026-02-27 13:44] #2776900 (heartache) [replying to #2776899]: go to a repair shop
+[2026-02-27 13:44] #2776900 (enemy within) [replying to #2776899]: go to a repair shop
 ----------------------------------------
 [2026-02-27 13:44] #2776901 (Elahi): Oh yeah how much will it cost do you have any idea
 ----------------------------------------
-[2026-02-27 13:45] #2776902 (heartache) [replying to #2776901]: nope
+[2026-02-27 13:45] #2776902 (enemy within) [replying to #2776901]: nope
 ----------------------------------------
-[2026-02-27 13:45] #2776903 (heartache): most probably the mobo needs to be changed
+[2026-02-27 13:45] #2776903 (enemy within): most probably the mobo needs to be changed
 ----------------------------------------
 [2026-02-27 13:45] #2776904 (Elahi): Damn
 That means I'll have to change the mobile instead
@@ -667246,7 +667246,7 @@ It has the unlock code on it
 ----------------------------------------
 [2026-07-02 11:24] #2842639 (Ｓ𝑢𝑏𝑟𝑎𝑡𝑎) [replying to #2842637]: Okay thanks for confirmation
 ----------------------------------------
-[2026-07-02 11:24] #2842641 (NullVoidPerception) [replying to #2842449]: stock rom
+[2026-07-02 11:24] #2842641 (NVP) [replying to #2842449]: stock rom
 ----------------------------------------
 [2026-07-02 11:24] #2842642 (Попугайчик 🇷🇺 #Kunzite): I FIXED INTERNET
 ----------------------------------------
@@ -698516,7 +698516,7 @@ For Xiaomi Redmi Note 10 Pro / Max
 ----------------------------------------
 [2026-08-15 14:22] #2862870 (INSANE S) [replying to #2862867]: Your hardware just can't handle and modules are not magic they just clear ram and background process again and again to boost temporary performance which will obviously make things worse with battery backup and more jittery
 ----------------------------------------
-[2026-08-15 14:23] #2862872 (NullVoidPerception) [replying to #2862869]: go to a doctor
+[2026-08-15 14:23] #2862872 (NVP) [replying to #2862869]: go to a doctor
 ----------------------------------------
 [2026-08-15 14:24] #2862875 (sama) [replying to #2862870]: ohh.. sir thanks for your suggestion and help
 ----------------------------------------
@@ -718131,9 +718131,9 @@ I didn't on sunlight mode or auto brightness
 ----------------------------------------
 [2026-09-02 14:51] #2874325 (Jj) [replying to #2839073]: Please help why my banking apps is not working?
 ----------------------------------------
-[2026-09-02 14:59] #2874326 (NullVoidPerception) [replying to #2874325]: Share proper screenshot
+[2026-09-02 14:59] #2874326 (NVP) [replying to #2874325]: Share proper screenshot
 ----------------------------------------
-[2026-09-02 15:00] #2874327 (NullVoidPerception): What error ur facing
+[2026-09-02 15:00] #2874327 (NVP): What error ur facing
 ----------------------------------------
 [2026-09-02 15:03] #2874328 (Jj): This
 ----------------------------------------
@@ -810527,7 +810527,7 @@ crypto
  - `windows_driver`
 You can retrieve these notes by using `/get notename`, or `#notename`
 ----------------------------------------
-[2026-12-16 05:15] #2926098 (exe): #custom_dns
+[2026-12-16 05:15] #2926098 (Nyxtle): #custom_dns
 ----------------------------------------
 [2026-12-16 05:15] #2926099 (Rose) [replying to #2926098]: Custom DNS list 
 
@@ -810579,7 +810579,7 @@ Hos4
 ----------------------------------------
 [2026-12-16 10:09] #2926118 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2926117]: ROM ? Axion ?
 ----------------------------------------
-[2026-12-16 10:11] #2926119 (exe) [replying to #2926118]: Lol he said Hos4
+[2026-12-16 10:11] #2926119 (Nyxtle) [replying to #2926118]: Lol he said Hos4
 ----------------------------------------
 [2026-12-16 10:11] #2926120 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2926119]: Ohh shittt
 My brain rekt
@@ -811977,7 +811977,7 @@ You can retrieve these notes by using `/get notename`, or `#notename`
 ----------------------------------------
 [2026-12-17 13:43] #2926805 (uvergigi): Maybe you using different kernel?
 ----------------------------------------
-[2026-12-17 13:44] #2926807 (exe) [replying to #2926806]: Flex
+[2026-12-17 13:44] #2926807 (Nyxtle) [replying to #2926806]: Flex
 ----------------------------------------
 [2026-12-17 13:44] #2926808 (uvergigi) [replying to #2926807]: Heheboi
 ----------------------------------------
@@ -813060,4 +813060,522 @@ You will find lock_bl file there, run it and done
 That's too heavy for sweet
 ----------------------------------------
 [2026-12-19 11:31] #2927409 (⫷⊰♛ ＡＣＥ ♛⊱⫸): Forget it ever gonna be smooth on sweet
+----------------------------------------
+[2026-12-19 11:59] #2927410 (ABNV) [replying to #2927404]: Which?
+----------------------------------------
+[2026-12-19 12:00] #2927411 (Максим): crDroid best rom
+----------------------------------------
+[2026-12-19 12:23] #2927412 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2927410]: Assume it's Neo or Arcv
+----------------------------------------
+[2026-12-19 12:23] #2927413 (⫷⊰♛ ＡＣＥ ♛⊱⫸): Whichever boots first
+----------------------------------------
+[2026-12-19 12:24] #2927414 (ABNV): Sure
+----------------------------------------
+[2026-12-19 12:24] #2927415 (ABNV): I can try
+----------------------------------------
+[2026-12-19 12:27] #2927416 (ABNV) [replying to #2927413]: when?
+----------------------------------------
+[2026-12-19 12:39] #2927417 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2927416]: Just 1-2 days
+----------------------------------------
+[2026-12-19 12:39] #2927418 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2927415]: I'll ping you when ready
+----------------------------------------
+[2026-12-19 12:41] #2927419 (ABNV) [replying to #2927418]: okayyy
+----------------------------------------
+[2026-12-19 12:42] #2927421 (uvergigi) [replying to #2927411]: Not in sweet
+----------------------------------------
+[2026-12-19 12:45] #2927422 (kikguy) [replying to #2927421]: I'm using crdroid any specific reason to unlike?
+----------------------------------------
+[2026-12-19 12:46] #2927423 (uvergigi) [replying to #2927422]: Ui not smooth it feels laggish even on 120hz
+----------------------------------------
+[2026-12-19 12:47] #2927424 (kikguy) [replying to #2927423]: 90% of time its smooth
+----------------------------------------
+[2026-12-19 12:48] #2927425 (uvergigi) [replying to #2927424]: And no customization
+----------------------------------------
+[2026-12-19 13:07] #2927426 (Максим) [replying to #2927421]: Which one do you use?
+----------------------------------------
+[2026-12-19 13:08] #2927428 (Максим) [replying to #2927427]: Well, what kind of system is it?
+----------------------------------------
+[2026-12-19 13:08] #2927429 (uvergigi) [replying to #2927428]: Android 17 bro
+----------------------------------------
+[2026-12-19 13:10] #2927430 (Максим) [replying to #2927429]: rom axion crdroid ?
+----------------------------------------
+[2026-12-19 13:10] #2927431 (Максим): alpha ?
+----------------------------------------
+[2026-12-19 13:10] #2927432 (uvergigi) [replying to #2927430]: Bro axion is better than crdroid
+----------------------------------------
+[2026-12-19 13:11] #2927434 (Максим): Guys, who has this firmware installed?
+Can you tell me if it’s fully translated into Russian or partially?
+
+#Resurrected #Official #ROM  #Sweet
+Resurrected 17 **- OFFICIAL | Android 17
+Updated:** 21/11/2026
+
+[▪️](https://sourceforge.net/projects/alphadroid-project/files/davinci/AlphaDroid-14.0-20241113-davinci-gapps-v2.6.zip/download)[Gapps Variant](https://dl.resurrectedremix.com/sweet/ResurrectedRemix-20261121-OFFICIAL-sweet/ResurrectedRemix-20261121-OFFICIAL-sweet.zip)
+▪️[Changelog](https://raw.githubusercontent.com/6150-lab/OTA/8384555eb859287b35c5d2ea8e815af6a014bea0/changelog/sweet.txt)
+[▪️](https://t.me/alphadroid_davinci)[Support](https://t.me/RedmiNote10ProCHAT)
+----------------------------------------
+[2026-12-19 13:12] #2927435 (Максим) [replying to #2927433]: But it’s not fully translated into my language, so I don’t use it.
+----------------------------------------
+[2026-12-19 13:12] #2927436 (Sarthak) [replying to #2927434]: I'm using this
+----------------------------------------
+[2026-12-19 13:12] #2927437 (uvergigi): Try it
+----------------------------------------
+[2026-12-19 13:12] #2927438 (uvergigi): Its good but fast charging is non existent
+----------------------------------------
+[2026-12-19 13:13] #2927439 (Максим) [replying to #2927436]: Can you set the language to Russian and send a screenshot?
+----------------------------------------
+[2026-12-19 13:13] #2927440 (Максим) [replying to #2927436]: please
+----------------------------------------
+[2026-12-19 13:14] #2927443 (uvergigi) [replying to #2927441]: You're using different kernel?
+----------------------------------------
+[2026-12-19 13:14] #2927444 (Sarthak) [replying to #2927443]: Spiteful that I sent
+----------------------------------------
+[2026-12-19 13:14] #2927445 (Максим) [replying to #2927442]: screenshots of the settings menu
+----------------------------------------
+[2026-12-19 13:15] #2927446 (uvergigi) [replying to #2927444]: I tried it same thing and on top of that face unlock doesn't work
+----------------------------------------
+[2026-12-19 13:15] #2927447 (uvergigi) [replying to #2927445]: Use translator bro
+----------------------------------------
+[2026-12-19 13:15] #2927448 (uvergigi): I dont think it has russian
+----------------------------------------
+[2026-12-19 13:16] #2927449 (kikguy) [replying to #2927425]: its comes with necessary customization
+----------------------------------------
+[2026-12-19 13:16] #2927450 (kikguy): which u referring?
+----------------------------------------
+[2026-12-19 13:17] #2927451 (Максим) [replying to #2927447]: thanks
+----------------------------------------
+[2026-12-19 13:17] #2927452 (uvergigi) [replying to #2927449]: Does it have spoofing? And screenshot restrictions?
+----------------------------------------
+[2026-12-19 13:17] #2927453 (Sarthak) [replying to #2927445]: I tried changing but for that I'll need to change the region too
+----------------------------------------
+[2026-12-19 13:17] #2927454 (Sarthak): If I'll do that my banking apps may stop work
+----------------------------------------
+[2026-12-19 13:18] #2927455 (kikguy) [replying to #2927452]: yes both
+----------------------------------------
+[2026-12-19 13:19] #2927456 (Максим) [replying to #2927453]: Thank you
+----------------------------------------
+[2026-12-19 13:20] #2927457 (kikguy) [replying to #2927452]: my bad screenshot i check it dont have have but spoofing yes
+----------------------------------------
+[2026-12-19 13:20] #2927458 (Sarthak) [replying to #2927457]: In Which one ? Axion?
+----------------------------------------
+[2026-12-19 13:20] #2927459 (kikguy) [replying to #2927458]: crdroid
+----------------------------------------
+[2026-12-19 13:22] #2927460 (uvergigi) [replying to #2927457]: Crdroid nerfed so much
+----------------------------------------
+[2026-12-19 13:22] #2927461 (uvergigi): It was the best back in the day
+----------------------------------------
+[2026-12-19 13:23] #2927462 (kikguy) [replying to #2927461]: well I dont blame the maintainer as they trying best to keep the old features with new updates
+----------------------------------------
+[2026-12-19 13:24] #2927463 (uvergigi) [replying to #2927462]: Try resurrected remix
+----------------------------------------
+[2026-12-19 13:24] #2927464 (uvergigi): I think its the king of roms
+----------------------------------------
+[2026-12-19 13:24] #2927465 (uvergigi): It has everything
+----------------------------------------
+[2026-12-19 13:24] #2927466 (uvergigi): And ui very smooth
+----------------------------------------
+[2026-12-19 13:24] #2927468 (Максим): crDroid
+----------------------------------------
+[2026-12-19 13:25] #2927470 (uvergigi): Resurrection
+----------------------------------------
+[2026-12-19 13:28] #2927471 (Максим) [replying to #2927470]: not bad
+----------------------------------------
+[2026-12-19 13:29] #2927473 (uvergigi) [replying to #2927471]: Settings ui
+----------------------------------------
+[2026-12-19 13:31] #2927474 (🇮🇳): it is possible to flash stock miui13 rom with orangfox recovery
+----------------------------------------
+[2026-12-19 13:31] #2927476 (Rose) [replying to #2927475]: List of notes in Redmi Note 10 Pro | Discussion:
+ - `about_erofs_or_ext4_and_recoveries`
+ - `battery_health`
+ - `best_rom`
+ - `camera_tint_fix`
+ - `codename_confusion`
+ - `custom_dns`
+ - `faq`
+ - `fix_cant_install_apps`
+ - `fix_storage_corrupted_miui`
+ - `fix_this_device_is_locked_message`
+ - `flashing`
+ - `gapps`
+ - `improve_audio_aosp`
+ - `integrity_fix`
+ - `magisk`
+ - `playstore_for_cn_roms`
+ - `recoveries`
+ - `region_groups`
+ - `rn10pro_extras`
+ - `windows_driver`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-19 13:32] #2927479 (🇮🇳): #flashing
+----------------------------------------
+[2026-12-19 13:32] #2927480 (Rose) [replying to #2927479]: Here's a guide on how to unlock your bootloader, flashing Custom ROMs, Magisk, and GSIs
+----------------------------------------
+[2026-12-19 13:32] #2927481 (kudo.): clean as fuh
+----------------------------------------
+[2026-12-19 13:32] #2927484 (Sarthak) [replying to #2927474]: Using mi flash tool
+----------------------------------------
+[2026-12-19 13:34] #2927488 (🇮🇳): is this remix rom is stable ?
+----------------------------------------
+[2026-12-19 13:34] #2927489 (🇮🇳): use daily
+----------------------------------------
+[2026-12-19 13:37] #2927491 (🇮🇳): #about_erofs_or_ext4_and_recoveries
+----------------------------------------
+[2026-12-19 13:37] #2927492 (Rose) [replying to #2927491]: "EROFS (Enhanced Read-Only File System) is a modern immutable (read-only) file system for the Linux kernel."
+
+"ext4 (fourth extended filesystem) is a journaling file system for Linux."
+
+As they're both different types of file system, you shouldn't install wrong types of recoveries if the rom requires a certain one.
+For A16/17, most roms requires the new OrangeFox 12.X official recovery, while A15 or older may require OrangeFox 11.7 (By aryan) or TWRP (A13 or lower, or if the rom specifies it).
+NOTE: Roms made by stahed requires OrangeFox 11.7
+
+Now, keep in mind that you can't modify system partitions with EROFS, while you can do it freely with ext4. If you're going to use OrangeFox 11.7, you will see there's two versions, EROFS COMPRESSION and NON EROFS. If the roms specifies it's EROFS. install the EROFS COMPRESSION one, if the rom specifies it's NON EROFS, or EXT4, install the NON EROFS one so you don't have weird bugs like "There's no enough space to install this app." "App not installed" "You can't download this video" etc. You can use OrangeFox with Android 16 and even 17, but if you want to use TWRP, make sure to use it on A13 or A14 at max, or you can brick your phone.
+----------------------------------------
+[2026-12-19 13:45] #2927493 (Sarthak) [replying to #2927488]: Can say yes
+----------------------------------------
+[2026-12-19 13:53] #2927494 (Hj.Kipli): Can I flash this rom via ofox, from crdroid Android 16?
+----------------------------------------
+[2026-12-19 14:10] #2927495 (kikguy) [replying to #2927463]: I appreciate the smoothness but I prefer long term commitment as this device I'm using as daily driver
+----------------------------------------
+[2026-12-19 14:10] #2927496 (Ale) [replying to #2927315]: Yeah u can do bubbles too. I'm on the same rom as rudra
+----------------------------------------
+[2026-12-19 14:11] #2927497 (kikguy) [replying to #2927496]: can u share a quick video on same?
+----------------------------------------
+[2026-12-19 14:11] #2927498 (Ale): But I think u have to enable a dev setting to be able to force all apps on bubble mode
+----------------------------------------
+[2026-12-19 14:11] #2927499 (Ale) [replying to #2927497]: Lemme see
+----------------------------------------
+[2026-12-19 14:11] #2927500 (kikguy) [replying to #2927499]: also I wanna see how we can adjust sidebar apps as well from corners. Thanks mate
+----------------------------------------
+[2026-12-19 14:15] #2927502 (Ale) [replying to #2927501]: Don't mind the lag, my sweet is broken so scrcpy may do some weird things
+----------------------------------------
+[2026-12-19 14:15] #2927503 (Yo) [replying to #2927494]: ofox official, yes
+----------------------------------------
+[2026-12-19 14:16] #2927504 (kikguy) [replying to #2927502]: there is sidebar option need to be enabled first
+----------------------------------------
+[2026-12-19 14:17] #2927505 (Ale) [replying to #2927504]: No need to
+----------------------------------------
+[2026-12-19 14:17] #2927507 (kikguy) [replying to #2927505]: sidebar
+----------------------------------------
+[2026-12-19 14:19] #2927508 (Ale): Won't give a video for this one but
+----------------------------------------
+[2026-12-19 14:19] #2927510 (🇮🇳): #magisk
+----------------------------------------
+[2026-12-19 14:19] #2927511 (Rose) [replying to #2927510]: Read Carefully Before asking, Thanks.
+----------------------------------------
+[2026-12-19 14:19] #2927512 (Ale): Idk what u requesting to sidebar
+----------------------------------------
+[2026-12-19 14:21] #2927513 (Suraj) [replying to #2927472]: Upi apps working or not
+----------------------------------------
+[2026-12-19 14:24] #2927514 (Sarthak) [replying to #2927495]: I'm a daily driver user too
+----------------------------------------
+[2026-12-19 14:24] #2927515 (Sarthak): I'm using it since it's release
+----------------------------------------
+[2026-12-19 14:25] #2927516 (Ale): goat
+----------------------------------------
+[2026-12-19 14:26] #2927517 (Sarthak) [replying to #2927513]: Amazon pay, gpay working
+----------------------------------------
+[2026-12-19 14:31] #2927518 (Jesus) [replying to #2927517]: Must have Completed Gpay setup Before 14 December
+----------------------------------------
+[2026-12-19 14:31] #2927519 (Jesus): After 14 December if you try to setup .
+it's not working almost anywhere
+----------------------------------------
+[2026-12-19 14:47] #2927520 (Remove Deleted Accounts): No deleted account found from `9418` scanned users from this group 🚫👻
+----------------------------------------
+[2026-12-19 15:10] #2927521 (Xyzzy) [replying to #2927372]: Noob
+----------------------------------------
+[2026-12-19 15:16] #2927523 (uvergigi) [replying to #2927488]: Its more stable than stock
+----------------------------------------
+[2026-12-19 15:17] #2927525 (uvergigi): Heheboi
+----------------------------------------
+[2026-12-19 15:23] #2927526 (uvergigi) [replying to #2927501]: Bro that is the fastest ui ever whats the rom 🫪
+----------------------------------------
+[2026-12-19 15:26] #2927527 (uvergigi) [replying to #2927517]: Bro can you help me with fast charging pls 😭
+----------------------------------------
+[2026-12-19 15:27] #2927528 (uvergigi): Maybe I didn't flash firmware?
+----------------------------------------
+[2026-12-19 15:27] #2927529 (Rose): Yeah, I don't like your flooding. [uvergigi](tg://user?id=5095612831) has been temporarily muted for 12 hours.
+----------------------------------------
+[2026-12-19 15:40] #2927531 (Rose) [replying to #2927530]: Fine, [uvergigi](tg://user?id=5095612831) can speak again.
+----------------------------------------
+[2026-12-19 15:41] #2927532 (Ale) [replying to #2927526]: Atp idk if it's my cpu that is almost dying or if it's the lag for using scrcpy + recorder
+----------------------------------------
+[2026-12-19 15:41] #2927533 (Ale): But anyway the rom is axion
+----------------------------------------
+[2026-12-19 15:42] #2927534 (Ale): Vanilla, with microg
+----------------------------------------
+[2026-12-19 15:43] #2927537 (Rose) [replying to #2927536]: List of notes in Redmi Note 10 Pro | Discussion:
+ - `about_erofs_or_ext4_and_recoveries`
+ - `battery_health`
+ - `best_rom`
+ - `camera_tint_fix`
+ - `codename_confusion`
+ - `custom_dns`
+ - `faq`
+ - `fix_cant_install_apps`
+ - `fix_storage_corrupted_miui`
+ - `fix_this_device_is_locked_message`
+ - `flashing`
+ - `gapps`
+ - `improve_audio_aosp`
+ - `integrity_fix`
+ - `magisk`
+ - `playstore_for_cn_roms`
+ - `recoveries`
+ - `region_groups`
+ - `rn10pro_extras`
+ - `windows_driver`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-19 15:43] #2927538 (Mina): #fix_storage_corrupted_miui
+----------------------------------------
+[2026-12-19 15:43] #2927539 (Rose) [replying to #2927538]: Fix "**find device storage is corrupted, your device is unsafe now**" Issue
+
+Note: 
+**This problem usually occurs because of changing recovery variants frequently (Erofs or Miui variants)
+To fix this you can follow this process:-**
+=========================
+1) Flash OrangeFox Miui variant
+2) Format data and reboot to recovery 
+3) Flash any Aosp ROM (Don't format data again)
+4) Boot till setup page
+5) Come back to recovery and flash again the Miui/HyperOS you wanted to use
+6) Reboot to recovery again and then format data
+
+These steps should be followed accordingly otherwise your problem may not be fixed.
+----------------------------------------
+[2026-12-19 15:43] #2927540 (uvergigi) [replying to #2927532]: Maybe your cpu is throttling
+----------------------------------------
+[2026-12-19 15:43] #2927541 (uvergigi): Because of too much animation going + record
+----------------------------------------
+[2026-12-19 15:44] #2927543 (uvergigi): Did u check the temps
+----------------------------------------
+[2026-12-19 15:44] #2927544 (Ale): Trust me it was smooth in my side
+----------------------------------------
+[2026-12-19 15:44] #2927545 (uvergigi) [replying to #2927534]: That is the best combo
+----------------------------------------
+[2026-12-19 15:44] #2927546 (Ale) [replying to #2927544]: Plus I used axion at 120hz and it runned very well, no stutters
+----------------------------------------
+[2026-12-19 15:44] #2927547 (Ale): Not a single slight of lag, that's why I love axion
+----------------------------------------
+[2026-12-19 15:44] #2927548 (Ale): But as you can read on my tag, my sweet is ded
+----------------------------------------
+[2026-12-19 15:45] #2927549 (Ale): Has no screen so I'm using scrcpy
+----------------------------------------
+[2026-12-19 15:45] #2927550 (uvergigi) [replying to #2927547]: Axion is very good im waiting for a17
+----------------------------------------
+[2026-12-19 15:45] #2927551 (Ale): Hopefully I autorized adb in my laptop before it happened so I'm fine
+----------------------------------------
+[2026-12-19 15:45] #2927552 (uvergigi) [replying to #2927548]: Its time to say farewell then
+----------------------------------------
+[2026-12-19 15:46] #2927553 (Ale) [replying to #2927550]: The current maintainer is in a difficult situation so idk
+----------------------------------------
+[2026-12-19 15:46] #2927554 (uvergigi) [replying to #2927551]: You gave it more life before it completely die
+----------------------------------------
+[2026-12-19 15:46] #2927555 (Ale) [replying to #2927554]: Yeah, the pc mode of axion is kinda comfy
+----------------------------------------
+[2026-12-19 15:47] #2927556 (Sarthak) [replying to #2927528]: Download device info hw app and send ss of home page
+----------------------------------------
+[2026-12-19 15:47] #2927557 (Ale) [replying to #2927552]: Who said? Am gonna use it as server or external.. drive XD
+----------------------------------------
+[2026-12-19 15:47] #2927558 (Ale): Till either my cpu or ufs dies
+----------------------------------------
+[2026-12-19 15:56] #2927559 (RedmiNote10ProDiscussion): #Neon #Kernel #MIUI #AOSP #ColorOS
+**Perf Neon Kernel | Android 13 - 17.**
+Updated: __19/12/26__
+
+▪️[Download](https://github.com/riarumoda/perf_neon-builder/releases/tag/kernel-release-1797686134)
+▪️[Featuresets](https://github.com/riarumoda/perf_neon-builder#features)
+▪️[Compatibility lists](https://github.com/riarumoda/perf_neon-builder#compatibility)
+
+**Notes**
+• Please read the [installation steps](https://github.com/riarumoda/perf_neon-builder#installation) before proceeding.
+• The builder repository can be seen in [here](https://github.com/riarumoda/perf_neon-builder).
+**•** You can find the KernelSU Manager in [here](https://github.com/Baka-SU/BakaSU) or [here](https://t.me/BakaSU_Grp).
+**•** You can find the recommended metamodule in [here](https://github.com/maxsteeel/nomount/releases/tag/v2.4.0) or in [here](https://t.me/nomount/4).
+**•** Built-in NoMount drivers is currently in sync with `dev` branch.
+**•** Guide when picking the kernel can be seen in [here](https://t.me/trrflexgroup/204615/218321).**
+
+Credits**
+• Additional credits can be read in [here](https://github.com/riarumoda/perf_neon-builder#credits).
+
+**By** @TheRealModder
+**Follow** @RedmiNote10ProChannel
+**Join** @RedmiNote10ProDiscussion
+----------------------------------------
+[2026-12-19 15:57] #2927560 (Youssef) [replying to #2927559]: wen adrod 18 kernel
+----------------------------------------
+[2026-12-19 15:57] #2927561 (حسين) [replying to #2927560]: Man it's just a beta
+----------------------------------------
+[2026-12-19 15:57] #2927562 (Ale) [replying to #2927560]: A19 will come up before than official LineageOS A17
+----------------------------------------
+[2026-12-19 15:58] #2927563 (حسين) [replying to #2927562]: So lazy
+----------------------------------------
+[2026-12-19 15:59] #2927565 (Ale) [replying to #2927564]: gib root if u want?
+----------------------------------------
+[2026-12-19 15:59] #2927566 (Ale): Optional
+----------------------------------------
+[2026-12-19 15:59] #2927567 (uvergigi) [replying to #2927557]: So you ain't letting it rest 😭
+----------------------------------------
+[2026-12-19 15:59] #2927568 (uvergigi) [replying to #2927565]: I don't have root
+----------------------------------------
+[2026-12-19 16:00] #2927569 (uvergigi) [replying to #2927564]: @Sarthak2772 so?
+----------------------------------------
+[2026-12-19 16:00] #2927570 (uvergigi) [replying to #2927565]: If i enable root
+----------------------------------------
+[2026-12-19 16:00] #2927571 (uvergigi): I will lose my safety net pass
+----------------------------------------
+[2026-12-19 16:02] #2927572 (MIKEY) [replying to #2927559]: Is It's performance better than super ryzens?
+----------------------------------------
+[2026-12-19 16:03] #2927573 (kudo.) [replying to #2927559]: @TheRealModder sorry for tag, but what vendor is based the coloros of shravan's
+----------------------------------------
+[2026-12-19 16:03] #2927576 (Ale) [replying to #2927567]: Never xd
+----------------------------------------
+[2026-12-19 16:03] #2927577 (Ale): Till the mobo dies
+----------------------------------------
+[2026-12-19 16:04] #2927580 (Rose) [replying to #2927579]: User [Tama](tg://user?id=600450180) has 1/2 warnings; be careful!
+**Reason:**
+English only
+----------------------------------------
+[2026-12-19 16:04] #2927581 (therealmodder) [replying to #2927573]: i've put a guide when picking the kernel on the notes
+----------------------------------------
+[2026-12-19 16:05] #2927582 (kudo.) [replying to #2927581]: okay
+----------------------------------------
+[2026-12-19 16:05] #2927584 (uvergigi) [replying to #2927577]: Legends never die
+----------------------------------------
+[2026-12-19 16:05] #2927586 (therealmodder) [replying to #2927572]: absolutely subjective on that one
+
+but based on me being back on forth between roms, it should match the performance of the prebuilt kernel
+----------------------------------------
+[2026-12-19 16:08] #2927587 (Suraj) [replying to #2927517]: Ok then how to flash RR rom in Redmi note 10 pro
+----------------------------------------
+[2026-12-19 16:09] #2927588 (Ale) [replying to #2927584]: Mine is
+----------------------------------------
+[2026-12-19 16:10] #2927589 (uvergigi) [replying to #2927587]: Do you have bootloader unlocked
+----------------------------------------
+[2026-12-19 16:10] #2927590 (uvergigi) [replying to #2927588]: Its still kicking
+----------------------------------------
+[2026-12-19 16:11] #2927591 (MIKEY) [replying to #2927586]: I only play games so that's why i need something that's only for pure perf
+----------------------------------------
+[2026-12-19 16:16] #2927595 (Ale) [replying to #2927591]: That's bs
+----------------------------------------
+[2026-12-19 16:17] #2927596 (Ale): U want perf? disable thermals
+----------------------------------------
+[2026-12-19 16:17] #2927597 (Ale) [replying to #2927596]: Do I recommend it? No, u will completely cook ur battery
+----------------------------------------
+[2026-12-19 16:18] #2927598 (Sarthak) [replying to #2927575]: Your one is bq
+----------------------------------------
+[2026-12-19 16:19] #2927599 (Sarthak) [replying to #2927587]: Same as others
+----------------------------------------
+[2026-12-19 16:19] #2927600 (Sarthak) [replying to #2927598]: Mine is ln8000
+----------------------------------------
+[2026-12-19 16:19] #2927601 (Sarthak): Different charging driver
+----------------------------------------
+[2026-12-19 16:20] #2927602 (Sarthak): Flash the one which has your charging driver
+----------------------------------------
+[2026-12-19 16:20] #2927603 (uvergigi) [replying to #2927598]: What is bq
+----------------------------------------
+[2026-12-19 16:20] #2927604 (uvergigi) [replying to #2927597]: Mine is cooked without perf 😭
+----------------------------------------
+[2026-12-19 16:20] #2927605 (uvergigi) [replying to #2927602]: Where to get bro
+----------------------------------------
+[2026-12-19 16:20] #2927606 (Sarthak) [replying to #2927605]: Let me check
+----------------------------------------
+[2026-12-19 16:21] #2927607 (uvergigi) [replying to #2927606]: Thank you for your time
+----------------------------------------
+[2026-12-19 16:23] #2927609 (uvergigi): Mind you i recently had it replaced
+----------------------------------------
+[2026-12-19 16:24] #2927610 (Ale) [replying to #2927608]: 1% below me hehehe
+----------------------------------------
+[2026-12-19 16:24] #2927611 (uvergigi) [replying to #2927610]: At first it was 99%
+----------------------------------------
+[2026-12-19 16:24] #2927612 (Ale) [replying to #2927609]: When?
+----------------------------------------
+[2026-12-19 16:24] #2927613 (Sarthak) [replying to #2927607]: You can try agni kernel
+----------------------------------------
+[2026-12-19 16:24] #2927614 (uvergigi): After 20 days its 73% today is 71% lol
+----------------------------------------
+[2026-12-19 16:24] #2927615 (uvergigi) [replying to #2927612]: 20 days ago
+----------------------------------------
+[2026-12-19 16:24] #2927616 (Ale): Maybe ur battery is uncalibrated
+----------------------------------------
+[2026-12-19 16:24] #2927617 (uvergigi) [replying to #2927613]: Agni kernel support android 17?
+----------------------------------------
+[2026-12-19 16:24] #2927618 (Ale): Or you got scammed hard af
+----------------------------------------
+[2026-12-19 16:25] #2927619 (Sarthak) [replying to #2927615]: Supper fast battery 🔋
+----------------------------------------
+[2026-12-19 16:27] #2927621 (Sarthak) [replying to #2927617]: Did you tried neon kernel?
+----------------------------------------
+[2026-12-19 16:27] #2927623 (uvergigi) [replying to #2927618]: I think that yes
+----------------------------------------
+[2026-12-19 16:27] #2927624 (uvergigi): Its not original
+----------------------------------------
+[2026-12-19 16:27] #2927625 (uvergigi) [replying to #2927621]: Awaken?
+----------------------------------------
+[2026-12-19 16:27] #2927626 (uvergigi) [replying to #2927622]: Thanks bro
+----------------------------------------
+[2026-12-19 16:28] #2927628 (Sarthak): This
+----------------------------------------
+[2026-12-19 16:29] #2927629 (uvergigi) [replying to #2927559]: Oh yes neon awaken one right?
+----------------------------------------
+[2026-12-19 16:29] #2927630 (MIKEY) [replying to #2927597]: Already done😂
+----------------------------------------
+[2026-12-19 16:29] #2927631 (uvergigi): Cause I didn't find the corresponding rom
+----------------------------------------
+[2026-12-19 16:30] #2927632 (Nino) [replying to #2927608]: Mine was 93 with 55 cycles when I got it
+It dropped to 89 in a few days
+And then again rose to 90 for some reason
+----------------------------------------
+[2026-12-19 16:30] #2927633 (Nino): And now it's on 90
+----------------------------------------
+[2026-12-19 16:30] #2927634 (uvergigi) [replying to #2927632]: Is it original
+----------------------------------------
+[2026-12-19 16:30] #2927635 (Nino): It's been like 2 months since I got the phone
+----------------------------------------
+[2026-12-19 16:30] #2927636 (uvergigi): Or copy
+----------------------------------------
+[2026-12-19 16:30] #2927637 (Nino) [replying to #2927634]: Seems like it was never repaired
+----------------------------------------
+[2026-12-19 16:30] #2927638 (uvergigi) [replying to #2927635]: I think it's reasonable
+----------------------------------------
+[2026-12-19 16:30] #2927639 (Nino): I bought the phone second hand
+----------------------------------------
+[2026-12-19 16:30] #2927640 (Sarthak) [replying to #2927629]: Ig Yes have you tried it? When I tried neon it didn't used to come in so many varients
+----------------------------------------
+[2026-12-19 16:30] #2927641 (uvergigi) [replying to #2927637]: Never changed before? Wow
+----------------------------------------
+[2026-12-19 16:30] #2927642 (Nino) [replying to #2927641]: Yeah
+----------------------------------------
+[2026-12-19 16:31] #2927643 (Nino): Thing is practically brand new
+----------------------------------------
+[2026-12-19 16:31] #2927644 (uvergigi) [replying to #2927640]: No I didn't try it so I don't know which to try
+----------------------------------------
+[2026-12-19 16:31] #2927645 (uvergigi) [replying to #2927643]: You're lucky
+----------------------------------------
+[2026-12-19 16:31] #2927646 (Sarthak) [replying to #2927637]: Maybe just tricked something with power ic to show 100%
+----------------------------------------
+[2026-12-19 16:31] #2927647 (uvergigi): Which rom you using
+----------------------------------------
+[2026-12-19 16:31] #2927649 (Nino): The phone is literally not opened
+----------------------------------------
+[2026-12-19 16:31] #2927650 (Nino): I didn't find any signs or repair
+----------------------------------------
+[2026-12-19 16:31] #2927651 (Nino): It even had the imei sticker on the back
+----------------------------------------
+[2026-12-19 16:31] #2927652 (Nino): The only signs of usage I found were some cover marks on frame
+----------------------------------------
+[2026-12-19 16:32] #2927653 (uvergigi) [replying to #2927651]: Fingerprint works?
+----------------------------------------
+[2026-12-19 16:32] #2927654 (Nino): And a little bit on back which is literally not noticeable unless you look really hard
+----------------------------------------
+[2026-12-19 16:33] #2927656 (Nino): Practically brand new atp
+----------------------------------------
+[2026-12-19 16:34] #2927657 (uvergigi) [replying to #2927656]: Yes this looks like it was never used too
+----------------------------------------
+[2026-12-19 16:38] #2927658 (Ale) [replying to #2927630]: Enjoy
+----------------------------------------
+[2026-12-19 16:45] #2927659 (🍉 minicapy 🍉) [replying to #2927559]: What version of Linux kernel does it use?
+----------------------------------------
+[2026-12-19 16:50] #2927660 (Ale) [replying to #2927659]: 4.14
 ----------------------------------------

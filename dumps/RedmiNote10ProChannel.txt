@@ -9558,3 +9558,26 @@ By @MasMasBertelur || [Donate](https://sociabuzz.com/manipulator/tribe)
 Follow @RedmiNote10ProChannel
 Join @RedmiNote10ProDiscussion
 ----------------------------------------
+[2026-12-19 15:56] #2791 (RedmiNote10ProChannel): #Neon #Kernel #MIUI #AOSP #ColorOS
+**Perf Neon Kernel | Android 13 - 17.**
+Updated: __19/12/26__
+
+▪️[Download](https://github.com/riarumoda/perf_neon-builder/releases/tag/kernel-release-1797686134)
+▪️[Featuresets](https://github.com/riarumoda/perf_neon-builder#features)
+▪️[Compatibility lists](https://github.com/riarumoda/perf_neon-builder#compatibility)
+
+**Notes**
+• Please read the [installation steps](https://github.com/riarumoda/perf_neon-builder#installation) before proceeding.
+• The builder repository can be seen in [here](https://github.com/riarumoda/perf_neon-builder).
+**•** You can find the KernelSU Manager in [here](https://github.com/Baka-SU/BakaSU) or [here](https://t.me/BakaSU_Grp).
+**•** You can find the recommended metamodule in [here](https://github.com/maxsteeel/nomount/releases/tag/v2.4.0) or in [here](https://t.me/nomount/4).
+**•** Built-in NoMount drivers is currently in sync with `dev` branch.
+**•** Guide when picking the kernel can be seen in [here](https://t.me/trrflexgroup/204615/218321).**
+
+Credits**
+• Additional credits can be read in [here](https://github.com/riarumoda/perf_neon-builder#credits).
+
+**By** @TheRealModder
+**Follow** @RedmiNote10ProChannel
+**Join** @RedmiNote10ProDiscussion
+----------------------------------------
