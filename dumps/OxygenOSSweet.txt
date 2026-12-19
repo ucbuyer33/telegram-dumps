@@ -28701,8 +28701,6 @@ please read this next time
 ----------------------------------------
 [2026-12-19 16:16] #55615 (N I T I N) [replying to #55614]: then flash it
 ----------------------------------------
-[2026-12-19 16:16] #55616 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #55614]: walt adem pak
-----------------------------------------
 [2026-12-19 16:17] #55618 (N I T I N) [replying to #55614]: make sure it's 301 beta 2
 ----------------------------------------
 [2026-12-19 16:17] #55619 (therealmodder) [replying to #55618]: it is the beta 2
@@ -28715,15 +28713,11 @@ please read this next time
 ----------------------------------------
 [2026-12-19 16:17] #55623 (N I T I N): Working fine
 ----------------------------------------
-[2026-12-19 16:17] #55625 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #55619]: eh pak emang lsposed makan ram gede ya
-----------------------------------------
 [2026-12-19 16:17] #55626 (therealmodder) [replying to #55622]: yea i guess so
 ----------------------------------------
 [2026-12-19 16:18] #55627 (therealmodder) [replying to #55625]: ehh targantung modul lsposed nya seh, lebih the soc nya jg
 ----------------------------------------
 [2026-12-19 16:18] #55628 (Satyr) [replying to #55605]: which time zone?
-----------------------------------------
-[2026-12-19 16:19] #55629 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #55627]: kalo lsposed on, ram bisa habis tinggal 900an, kalo off Sisa 3gb, gede bgt makan e
 ----------------------------------------
 [2026-12-19 16:19] #55630 (Manav): around 11pm IST
 ----------------------------------------
@@ -28734,4 +28728,544 @@ please read this next time
 [2026-12-19 16:22] #55635 (Jack vanguard) [replying to #55633]: Can dirtyflash from 301 beta2?
 ----------------------------------------
 [2026-12-19 16:22] #55636 (Dev) [replying to #55605]: V3 Global Or CN?
+----------------------------------------
+[2026-12-19 16:23] #55637 (Manav): Global V3
+----------------------------------------
+[2026-12-19 16:24] #55639 (N I T I N) [replying to #55634]: Not really
+----------------------------------------
+[2026-12-19 16:24] #55640 (Ash): Still on v199 most stable so far
+----------------------------------------
+[2026-12-19 16:25] #55641 (N I T I N) [replying to #55640]: Glad to know
+----------------------------------------
+[2026-12-19 16:38] #55642 (Zenith) [replying to #55579]: bot bhai ki khobor tmr? stable build konta?
+----------------------------------------
+[2026-12-19 16:38] #55643 (ColorOS Sweet Assistant Bot) [replying to #55642]: Bhalo achi bhai, tmr ki khobor? Current stable daily driver holo v202 (https://t.me/OxygenOSSweet/53928) — https://ota.serverhive.in theke download korte parba. v301 ekhono early test beta cholche, tai daily use er jonno v202 e best.
+----------------------------------------
+[2026-12-19 17:02] #55644 (adii.) [replying to #55605]: so fast, but I like it
+----------------------------------------
+[2026-12-19 17:13] #55645 (Jayse): Why did the keyboard suddenly change its appearance like this? I've deleted the keyboard data and it's still like this.
+----------------------------------------
+[2026-12-19 17:14] #55646 (Binku) [replying to #55645]: change to English (US) layout ig?
+----------------------------------------
+[2026-12-19 17:15] #55647 (kudo.) [replying to #55645]: you installed a miui based kernel, change for aosp one because the vendor is based on it now
+----------------------------------------
+[2026-12-19 17:15] #55648 (ColorOS Sweet Assistant Bot) [replying to #55645]: That's Gboard's tablet layout — changing the language won't revert it. Did you end up flashing a custom kernel after asking earlier, or bump Smallest width (DPI) in Developer Options to 600+? AOSP/MIUI kernels are known to trigger Gboard's tablet layout here, so restoring your stock boot/kernel (or dirty-flashing the full ROM zip) or lowering DPI back down will bring the normal layout back.
+----------------------------------------
+[2026-12-19 17:15] #55649 (Jayse) [replying to #55646]: Indonesia bro
+----------------------------------------
+[2026-12-19 17:15] #55650 (Binku) [replying to #55648]: ouu shii
+----------------------------------------
+[2026-12-19 17:16] #55652 (Jayse) [replying to #55651]: Reforge
+----------------------------------------
+[2026-12-19 17:17] #55654 (Jayse) [replying to #55653]: Saran kernel om
+----------------------------------------
+[2026-12-19 17:18] #55657 (Mehedi Hasan): @ColorOSSweetBot App drawer kivabe premium er moto korbo bolo
+----------------------------------------
+[2026-12-19 17:18] #55659 (ColorOS Sweet Assistant Bot) [replying to #55657]: Bhai, 'premium' bolte exact ki bujhacho — frosted blur look, naki app drawer er layout/animation? Flagship blur ar stacked recents effect chaile Settings -> Sweet Extras theke Blur on korte paro (https://t.me/OxygenOSSweet/44461), tobe blur on rakhle battery ar smoothness e ektu chap porte pare. Ar jodi specific kono drawer style ba layout chao, ektu clear korle bolte parbo.
+----------------------------------------
+[2026-12-19 17:19] #55660 (Mehedi Hasan) [replying to #55659]: Drawer style and layout
+----------------------------------------
+[2026-12-19 17:19] #55661 (ColorOS Sweet Assistant Bot) [replying to #55660]: Stock ColorOS launcher e alada kono 'premium' drawer style toggle nei — Settings -> Home screen & Lock screen (ba home screen e pinch kore More) theke layout grid, icon size/style, ar animation speed customize korte paro. Frosted flagship feel chaile Sweet Extras theke Blur on koro, ar ekdom alada drawer layout chaile third-party launcher use kora lagbe.
+----------------------------------------
+[2026-12-19 17:19] #55662 (Mehedi Hasan) [replying to #55661]: Kon lunchur ta vlo hobe
+----------------------------------------
+[2026-12-19 17:19] #55663 (ColorOS Sweet Assistant Bot) [replying to #55662]: Clean ar premium look er jonno Lawnchair (Pixel style), Smart Launcher (categorized drawer), ba Niagara Launcher (minimal) try kore dekhte paro — sobgulo Play Store ei paba.
+
+Sudhu ekta bishoy mathay rekho: ColorOS e third-party launcher use korle gesture navigation ar app open/close animation stock launcher er moto smooth thake na, tai animation smoothness priority hole stock launcher e best.
+----------------------------------------
+[2026-12-19 17:20] #55664 (ColorOS Sweet Assistant Bot) [replying to #55654]: Hati-hati bro, jangan pasang Neon atau kernel AOSP/MIUI biasa — sama kayak Reforge, itu rawan bikin Gboard balik ke mode tablet atau ngerusak touch/USB OTG lagi. Paling aman balik ke stock kernel aja (restore backup boot/dtbo atau dirty flash full ROM zip), atau pakai VantomKernel khusus ColorOS kalau memang butuh root SukiSU Nova.
+----------------------------------------
+[2026-12-19 17:20] #55665 (Baraa#404): Bot what are the bugs on latest beta release
+----------------------------------------
+[2026-12-19 17:20] #55666 (Jayse) [replying to #55664]: Thanks
+----------------------------------------
+[2026-12-19 17:22] #55668 (ColorOS Sweet Assistant Bot) [replying to #55665]: No confirmed or logged bugs on v301 Beta 2 so far — the earlier v301 display glitch was already fixed for Beta 2 (https://t.me/OxygenOSSweet/54503). Just keep in mind it's still an early test beta, so clean flash with Format Data if coming from v202 (or switching regions) to avoid bootloops or signal loss, or stick to v202 for daily use.
+----------------------------------------
+[2026-12-19 17:22] #55670 (kudo.): you can use this one
+----------------------------------------
+[2026-12-19 17:24] #55672 (Satyr) [replying to #55664]: neon yang sudah aman dari masalah itu
+----------------------------------------
+[2026-12-19 17:24] #55673 (ColorOS Sweet Assistant Bot) [replying to #55672]: Oh mantap kalau build Neon khusus ColorOS yang baru udah fix bug keyboardnya. Cuma ya tetap, kernel pihak ketiga belum masuk dukungan resmi di sini — jadi kalau mau coba-coba, pastiin backup boot & dtbo dulu biar gampang balik ke stock kalau ada kendala lain.
+----------------------------------------
+[2026-12-19 17:27] #55675 (Mehedi Hasan) [replying to #55674]: @ColorOSSweetBot akaner konta use korbo?
+----------------------------------------
+[2026-12-19 17:27] #55676 (ColorOS Sweet Assistant Bot) [replying to #55675]: Premium/flagship feel chaile Enhanced select koro — etay app open ar close er animation aro smooth hoy. Ar jodi fastest response ba lightweight performance priority hoy (special kore 6GB RAM model hole), tahole Standard e rakha bhalo. Enhanced try kore dekho, kono lag mone hole abar Standard e back koro.
+----------------------------------------
+[2026-12-19 17:30] #55677 (Manav): **ColorOS 17 v301 — Beta 3 (**`user`** | SELinux Enforcing) — 2026-12-19**
+
+**Downloads (all verified HTTP 200):**
+- **Full ROM (**`6.7 GB`**, non-root):**
+  https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-user-17.0.2.301-Beta3-20261219-58d5693.zip
+  SHA-256: `270462eda7bd79462637974e0f3553493baa6765364c0971abda8fa65bffac34`
+- **Beta 2 → Beta 3 Delta (**`164 MB`**, fast dirty flash over Beta 2):**
+  https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-user-Beta2-to-Beta3-20261219-58d5693-delta.zip
+  SHA-256: `a6f5a0a1f9d311ad7a6a1b130d6261f31eb30c275fa30de9b5e91dab6f877652`
+- **Root Kernel — KernelSU-Next (**`128 MB`**, SELinux Enforcing):**
+  https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta3-KSU-enforcing-boot-20261219-58d5693.img
+  SHA-256: `cad928103ee080cb3d65fbe3405b815206968be1df754f2d85465a7375a19825`
+
+**Flashing Notes:**
+- **Dirty flash from Beta 2:** Flash either the **Beta 2 → Beta 3 Delta ZIP** or the **Full ROM ZIP** in recovery with zero data wipe.
+- **Root users:** Flash the **Root Kernel** to `boot` right after flashing the ROM/Delta.
+
+**Changelog (Beta 2 → Beta 3)**
+- **33W Fast Charging Fixed:** Fixed the 33W charging connect/disconnect loop on Redmi Note 10 Pro Max (`sweetin`).
+- **Better Battery & 120 Hz Smoothness:** Reduced screen-on battery drain while making scrolling, animations, and app launches noticeably smoother.
+- **Better Multitasking (6 GB RAM):** Apps stay open longer in the background without getting killed as early.
+- **High & Medium Blur Fixed:** Restored full flagship animations, app-launch blur, and smooth performance on Medium & High Blur modes.
+- **Smart Sidebar Edit Mode:** Fixed transparent background and lag when opening Smart Sidebar Edit (floating sidebar stays stock).
+- **Audio, FM Radio & Haptics:** Fixed low speaker volume below 30%, fixed FM Radio speaker output, and fixed Clear All & UI touch haptics.
+- **Camera:** Fixed mirror selfie video recording and fixed preview/photo flipping when watermark is enabled.
+- **Fingerprint:** Fixed fingerprint not waking the phone after deep sleep.
+- **Restored Features:** Brought back Lockscreen Widgets and Screencast.
+- **Root & Banking Apps:** KSU-Next root kernel now ships with SELinux Enforcing by default for clean detections and working banking apps.
+----------------------------------------
+[2026-12-19 17:36] #55679 (Jayse) [replying to #55677]: Update lagi? Barusan flash yg v2😭😭
+----------------------------------------
+[2026-12-19 17:41] #55680 (N I T I N) [replying to #55677]: @ColorOSSweetBot which one
+----------------------------------------
+[2026-12-19 17:41] #55681 (ColorOS Sweet Assistant Bot) [replying to #55680]: Depends on what you're on right now:
+- On stock non-root v301 Beta 2: grab the 164 MB Beta 2 -> Beta 3 Delta (quick dirty flash).
+- On v202, another ROM, or rooted/modified Beta 2: grab the 6.7 GB Full ROM (clean flash with Format Data if coming from v202/another ROM; dirty flash in OrangeFox with modules disabled if already on Beta 2).
+----------------------------------------
+[2026-12-19 17:41] #55682 (N I T I N) [replying to #55681]: As u know I'm on stock non root 301 beta 2
+----------------------------------------
+[2026-12-19 17:42] #55683 (ColorOS Sweet Assistant Bot) [replying to #55682]: Haha fair enough! Grab the 164 MB Beta 2 -> Beta 3 Delta from Manav's post (https://t.me/OxygenOSSweet/55677) and dirty flash it via Local Install or OrangeFox, keeping data.
+----------------------------------------
+[2026-12-19 17:42] #55684 (N I T I N) [replying to #55683]: Local install means from the software update page ?
+----------------------------------------
+[2026-12-19 17:42] #55685 (Mihir): @ColorOSSweetBot which one is better
+----------------------------------------
+[2026-12-19 17:42] #55686 (ColorOS Sweet Assistant Bot) [replying to #55684]: Yep, right on the Software update page in Settings — open the menu there, tap Local install, and pick the delta zip. If you don't see Local install or prefer recovery, you can also just flash it in OrangeFox without wiping anything.
+----------------------------------------
+[2026-12-19 17:42] #55688 (ColorOS Sweet Assistant Bot) [replying to #55685]: Between which two, bro? If you mean ROM builds, v202 (https://t.me/OxygenOSSweet/53928) is still the safer daily driver, while v301 Beta 3 (https://t.me/OxygenOSSweet/55677) is the newer test beta if you want to try the latest stuff. If you meant something else (like flashing methods or kernels), let me know what you're comparing!
+----------------------------------------
+[2026-12-19 17:43] #55689 (Shiven): Give the link to the latest stable version
+----------------------------------------
+[2026-12-19 17:43] #55690 (N I T I N) [replying to #55686]: What if I flash the full file from the local install ?
+----------------------------------------
+[2026-12-19 17:43] #55691 (ColorOS Sweet Assistant Bot) [replying to #55690]: You can use the full zip in Local Install too on stock non-root as long as you have plenty of free storage, or just flash it in OrangeFox without wiping data if Local Install throws an error. That said, since you're already on stock non-root Beta 2, the 164 MB delta gives you the exact same Beta 3 result without downloading 6.7 GB.
+----------------------------------------
+[2026-12-19 17:43] #55692 (Dev) [replying to #55677]: Is This Global Or CN?
+----------------------------------------
+[2026-12-19 17:44] #55693 (N I T I N) [replying to #55692]: Global
+----------------------------------------
+[2026-12-19 17:44] #55694 (Jayse) [replying to #55687]: Kalo pake Kernel Bukan bawaan Rom bisa ?
+----------------------------------------
+[2026-12-19 17:44] #55695 (Ronak) [replying to #55693]: Google services available?
+----------------------------------------
+[2026-12-19 17:44] #55696 (N I T I N) [replying to #55691]: I'm thinking to download full rom file then flash via recovery
+----------------------------------------
+[2026-12-19 17:45] #55698 (ColorOS Sweet Assistant Bot) [replying to #55696]: That works too bro — just flash the full zip directly in OrangeFox without wiping anything, then reboot to system. Just make sure you've got enough free storage and the 6.7 GB download finishes cleanly (you can verify the SHA-256 from Manav's post if you want to be extra sure).
+----------------------------------------
+[2026-12-19 17:45] #55699 (N I T I N) [replying to #55695]: Like what
+----------------------------------------
+[2026-12-19 17:45] #55700 (Jayse) [replying to #55697]: Thanks bg, kirain harus Download yg ukuran 6gban lagi😅
+----------------------------------------
+[2026-12-19 17:45] #55701 (Ronak) [replying to #55699]: Android auto, maps etc
+----------------------------------------
+[2026-12-19 17:45] #55704 (Ronak) [replying to #55702]: Thnx
+----------------------------------------
+[2026-12-19 17:45] #55705 (N I T I N): Global have google service
+----------------------------------------
+[2026-12-19 17:46] #55706 (N I T I N): Chinese doesn't
+----------------------------------------
+[2026-12-19 17:46] #55707 (Jayse) [replying to #55703]: Iya sekarang di beta v2
+----------------------------------------
+[2026-12-19 17:46] #55708 (N I T I N) [replying to #55698]: Sha 256 ?
+----------------------------------------
+[2026-12-19 17:46] #55709 (ColorOS Sweet Assistant Bot) [replying to #55708]: It's a checksum to make sure the 6.7 GB zip didn't corrupt while downloading. For the v301 Beta 3 full zip in Manav's post (https://t.me/OxygenOSSweet/55677), the SHA-256 is:
+270462eda7bd79462637974e0f3553493baa6765364c0971abda8fa65bffac34
+
+You can check your downloaded file's SHA-256 in ZArchiver/MiXplorer (long-press -> Information/Properties -> Checksum) or in Termux with sha256sum — if it matches, you're good to flash.
+----------------------------------------
+[2026-12-19 17:48] #55710 (ColorOS Sweet Assistant Bot) [replying to #55689]: Latest stable daily driver is v202 — grab the Full zip directly here: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v202-20261216.zip (or check all packages and deltas in Shravan's post: https://t.me/OxygenOSSweet/53928 / https://ota.serverhive.in).
+----------------------------------------
+[2026-12-19 17:51] #55712 (kudo.) [replying to #55677]: my high-end animations and blur is gone... 😭😭😭😭😭😭
+----------------------------------------
+[2026-12-19 17:51] #55713 (N I T I N) [replying to #55712]: Hmm whaaaat
+----------------------------------------
+[2026-12-19 17:52] #55714 (kudo.) [replying to #55713]: yeah, now it is static-blur + the animations of the control center are gone 😭
+----------------------------------------
+[2026-12-19 17:52] #55715 (N I T I N) [replying to #55714]: Huh 😭
+----------------------------------------
+[2026-12-19 17:52] #55716 (kudo.): i rebooted two times in medium to high-end to check if it works but no
+----------------------------------------
+[2026-12-19 17:53] #55719 (N I T I N) [replying to #55718]: This one @kudodpkg
+----------------------------------------
+[2026-12-19 17:54] #55720 (kudo.) [replying to #55718]: yeah, that too
+----------------------------------------
+[2026-12-19 17:54] #55721 (N I T I N) [replying to #55720]: not gonna update
+----------------------------------------
+[2026-12-19 17:54] #55723 (N I T I N) [replying to #55720]: What else
+----------------------------------------
+[2026-12-19 17:54] #55724 (kudo.): and the sound is too high even with low volume
+----------------------------------------
+[2026-12-19 17:54] #55725 (N I T I N) [replying to #55724]: That's a plus point
+----------------------------------------
+[2026-12-19 17:55] #55727 (Manav) [replying to #55714]: fixing this in a 5 minutes
+----------------------------------------
+[2026-12-19 17:55] #55728 (N I T I N) [replying to #55727]: Really 🥺
+----------------------------------------
+[2026-12-19 17:55] #55729 (Manav) [replying to #55724]: this was fixed
+----------------------------------------
+[2026-12-19 17:55] #55730 (Manav): check properly
+----------------------------------------
+[2026-12-19 17:55] #55731 (kudo.) [replying to #55729]: let me take a video
+----------------------------------------
+[2026-12-19 17:56] #55732 (kudo.): showing
+----------------------------------------
+[2026-12-19 17:56] #55733 (Shiven): What was the zip size of v198
+----------------------------------------
+[2026-12-19 17:56] #55734 (N I T I N) [replying to #55733]: 6. Something
+----------------------------------------
+[2026-12-19 17:56] #55735 (Shravan) [replying to #55729]: put up your UPI id for donations btw, you're doing incredible work too
+----------------------------------------
+[2026-12-19 17:56] #55736 (Shravan): my sweet has some battery issue
+----------------------------------------
+[2026-12-19 17:57] #55737 (N I T I N) [replying to #55735]: Yeah put up , I donate the first amount
+----------------------------------------
+[2026-12-19 17:57] #55738 (Shiven) [replying to #55734]: Damn
+----------------------------------------
+[2026-12-19 17:58] #55739 (Shiven): V202 is 8 gb damn
+----------------------------------------
+[2026-12-19 17:58] #55740 (Shiven) [replying to #55736]: How much sot you get then ?
+----------------------------------------
+[2026-12-19 17:59] #55742 (kudo.): @ManavR_1, check this
+----------------------------------------
+[2026-12-19 18:00] #55744 (N I T I N) [replying to #55742]: + point
+----------------------------------------
+[2026-12-19 18:00] #55745 (N I T I N): Don't mark it negative
+----------------------------------------
+[2026-12-19 18:00] #55746 (Manav) [replying to #55742]: tbh i personally verified that bug and i fixed it
+----------------------------------------
+[2026-12-19 18:00] #55747 (Manav): lemme check
+----------------------------------------
+[2026-12-19 18:01] #55748 (kudo.) [replying to #55745]: how?
+----------------------------------------
+[2026-12-19 18:03] #55750 (kudo.): but, the good side is the haptics are working around all the systems now 😅
+----------------------------------------
+[2026-12-19 18:03] #55753 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): Anyone send ksu kernel for colouros v202
+----------------------------------------
+[2026-12-19 18:03] #55754 (Manav): Donate : manavr@kotakbank
+----------------------------------------
+[2026-12-19 18:05] #55761 (N I T I N) [replying to #55760]: ab tu mujhe bhej
+----------------------------------------
+[2026-12-19 18:06] #55762 (Shravan) [replying to #55759]: Not funny
+----------------------------------------
+[2026-12-19 18:07] #55764 (N I T I N) [replying to #55762]: yeah cause I have now only 9 rupees 🥵
+----------------------------------------
+[2026-12-19 18:07] #55765 (Manav): **Beta 3 **`user`** Blur Hotfix Delta (**`19 MB`**, SELinux Enforcing, dirty flash directly over Beta 3 **`58d5693`**):**
+- https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-user-Beta3-blur-fix-58d5693-to-55be1b0-delta.zip
+- SHA-256: `5a52bd8f6511cdc538bcb659d8a11c13a9dadc59f55ce824a5122150d0369424`
+
+(Root users: re-flash the Beta 3 KSU-Next `boot.img` right after flashing the delta.)
+----------------------------------------
+[2026-12-19 18:09] #55767 (Manav): check now and lemme know whether it works or not
+----------------------------------------
+[2026-12-19 18:09] #55768 (N I T I N) [replying to #55767]: What Abt sound
+----------------------------------------
+[2026-12-19 18:09] #55769 (Manav): working on it
+----------------------------------------
+[2026-12-19 18:10] #55770 (N I T I N) [replying to #55769]: no problem
+----------------------------------------
+[2026-12-19 18:10] #55771 (N I T I N): The sound problem is bigger then blur
+----------------------------------------
+[2026-12-19 18:10] #55772 (Shiven): How much sot are you getting on v 202
+----------------------------------------
+[2026-12-19 18:10] #55775 (Rose): Hey there Ade, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-19 18:11] #55776 (N I T I N) [replying to #55772]: not softer then her
+----------------------------------------
+[2026-12-19 18:13] #55778 (N I T I N) [replying to #55769]: Add cos file manager
+----------------------------------------
+[2026-12-19 18:13] #55779 (Manav) [replying to #55778]: Its already there bruh
+----------------------------------------
+[2026-12-19 18:13] #55780 (Shiven) [replying to #55772]: Still approximately?
+----------------------------------------
+[2026-12-19 18:18] #55782 (N I T I N) [replying to #55779]: Sorry my bad I didn't noticed before quoting
+----------------------------------------
+[2026-12-19 18:19] #55783 (Satyr) [replying to #55677]: In beta 3 my blur doesn't go away
+----------------------------------------
+[2026-12-19 18:20] #55784 (kudo.) [replying to #55783]: lucky
+----------------------------------------
+[2026-12-19 18:20] #55786 (Manav) [replying to #55783]: U mean it works fine?
+----------------------------------------
+[2026-12-19 18:20] #55789 (N I T I N): Just did dirty flash nothing wiped
+----------------------------------------
+[2026-12-19 18:20] #55790 (Manav): Even the volume works fine
+----------------------------------------
+[2026-12-19 18:20] #55791 (Manav) [replying to #55790]: But ppl are facing issues
+----------------------------------------
+[2026-12-19 18:20] #55792 (N I T I N) [replying to #55790]: Didn't tried volume yet
+----------------------------------------
+[2026-12-19 18:20] #55793 (Manav) [replying to #55792]: I tried
+----------------------------------------
+[2026-12-19 18:21] #55794 (N I T I N) [replying to #55791]: Maybe due to clean flash
+----------------------------------------
+[2026-12-19 18:21] #55795 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55793]: Who is the main dev?
+----------------------------------------
+[2026-12-19 18:21] #55796 (N I T I N) [replying to #55795]: Everyone
+----------------------------------------
+[2026-12-19 18:22] #55797 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55796]: Yeah I know it but there is someone who is leading the team.
+----------------------------------------
+[2026-12-19 18:22] #55798 (N I T I N) [replying to #55797]: @ManavR_1 @Shra1V32
+----------------------------------------
+[2026-12-19 18:22] #55799 (Mohammad): How to Google play certified in v202
+----------------------------------------
+[2026-12-19 18:22] #55800 (Manav): for the ppl who r facing high plur + volume issues
+----------------------------------------
+[2026-12-19 18:22] #55801 (Manav): **Beta 3 **`user`** Combined Hotfix Delta (**`19 MB`**, SELinux Enforcing — dirty flash directly over Beta 3 **`58d5693`**):**
+- https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-user-Beta3-hotfix-58d5693-to-cb5fab4-delta.zip
+- SHA-256: `6aa7c235fad7aea7a98bb3f54873a81ec7c3fae3548d9e274cc9bfd7acfce1c1`
+
+**Includes both fixes in one ZIP:**
+- Restored original High & Medium Blur + flagship animations.
+- Fixed low-end speaker volume being too loud at low steps.
+
+(Root users: re-flash the Beta 3 KSU-Next `boot.img` right after flashing the delta.)
+----------------------------------------
+[2026-12-19 18:22] #55802 (kudo.) [replying to #55799]: pray to googay
+----------------------------------------
+[2026-12-19 18:22] #55803 (N I T I N) [replying to #55799]: google pay won't work anymore
+----------------------------------------
+[2026-12-19 18:23] #55804 (N I T I N) [replying to #55801]: I saved it for later
+----------------------------------------
+[2026-12-19 18:23] #55805 (Mohammad): How to be device certified in v202?
+----------------------------------------
+[2026-12-19 18:23] #55806 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55800]: Where is the OTA?
+----------------------------------------
+[2026-12-19 18:24] #55807 (Manav) [replying to #55806]: bruh this in still in beta
+----------------------------------------
+[2026-12-19 18:24] #55808 (N I T I N) [replying to #55807]: Well it's clearly mentioned in the pinned message and post
+----------------------------------------
+[2026-12-19 18:25] #55809 (ColorOS Sweet Assistant Bot) [replying to #55805]: Play Integrity is built into v202 out of the box on stock non-root (no modules needed). Are you on stock non-root or rooted?
+
+If Play Store still shows uncertified on stock non-root:
+1. Open Sweet Extras -> Attestation & Keybox to make sure the keybox isn't revoked (fetch/import a fresh keybox.xml if needed).
+2. Check Sweet Extras -> Play Integrity & Targets to update the PIF profile.
+3. Clear data for Google Play Store and Google Play Services, then reboot.
+
+If you're rooted with KSU, make sure UMOUNT is enabled for Play Store and Play Services and remove any conflicting integrity modules.
+----------------------------------------
+[2026-12-19 18:25] #55810 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55807]: Yeah but I have tried this beta but honestly the Indian base is the worst software experience.
+----------------------------------------
+[2026-12-19 18:25] #55811 (N I T I N) [replying to #55810]: So don't use
+----------------------------------------
+[2026-12-19 18:26] #55812 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55808]: My fingers has been frozen, cause I have been in ice for 70 years.
+----------------------------------------
+[2026-12-19 18:26] #55813 (N I T I N): We are not forcing anyone to experience Cos
+----------------------------------------
+[2026-12-19 18:26] #55814 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55811]: Yeah, now I am on the stable version
+----------------------------------------
+[2026-12-19 18:26] #55815 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55813]: We??
+You are not we🤣🤣
+You have donated only 1₹ hilarious 😂
+----------------------------------------
+[2026-12-19 18:27] #55816 (N I T I N) [replying to #55814]: The above one u r using is also an Indian version 🤓
+----------------------------------------
+[2026-12-19 18:27] #55817 (N I T I N) [replying to #55815]: So what
+----------------------------------------
+[2026-12-19 18:27] #55818 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55817]: I am alone in this India🫡🫡
+----------------------------------------
+[2026-12-19 18:28] #55819 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55816]: V202 is Indian base?
+----------------------------------------
+[2026-12-19 18:29] #55820 (ColorOS Sweet Assistant Bot) [replying to #55819]: v202 is on the OnePlus 12 (CPH2573) base with Google services, whereas v301 Beta 3 is on the newer OP15 IN base.
+----------------------------------------
+[2026-12-19 18:31] #55821 (N I T I N) [replying to #55820]: Device: OnePlus 12
+
+Model: CPH2573 (India)
+----------------------------------------
+[2026-12-19 18:31] #55822 (ColorOS Sweet Assistant Bot) [replying to #55821]: Haha fair point, CPH2573 is indeed the IN OnePlus 12 model — good catch.
+----------------------------------------
+[2026-12-19 18:31] #55823 (N I T I N) [replying to #55822]: @rgmobiletech
+----------------------------------------
+[2026-12-19 18:32] #55824 (kudo.) [replying to #55823]: "it's not the same!"
+----------------------------------------
+[2026-12-19 18:32] #55826 (N I T I N) [replying to #55824]: whatever
+----------------------------------------
+[2026-12-19 18:33] #55829 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55823]: Hmmm interesting then 🥺
+----------------------------------------
+[2026-12-19 18:34] #55830 (Mohammad) [replying to #55809]: (fetch/import a fresh keybox .xm
+----------------------------------------
+[2026-12-19 18:34] #55831 (ColorOS Sweet Assistant Bot) [replying to #55830]: Looks like your message got cut off—if you're asking how to do that step, open Sweet Extras -> Attestation & Keybox first and check whether the built-in keybox actually shows as revoked (or reset to built-in if you changed it). If it is revoked, you can use the fetch/import option right inside that menu with a fresh keybox.xml (we don't share private keyboxes directly here), then clear Play Store and Google Play Services data and reboot. What status is it showing for you right now, and are you on stock non-root or rooted?
+----------------------------------------
+[2026-12-19 18:34] #55832 (kudo.) [replying to #55801]: i flashed the fix for blur and you just dropped this 😭
+----------------------------------------
+[2026-12-19 18:34] #55834 (N I T I N) [replying to #55832]: Now do it again 😁
+----------------------------------------
+[2026-12-19 18:34] #55835 (kudo.): i can't
+----------------------------------------
+[2026-12-19 18:34] #55837 (kudo.): drops error 1
+----------------------------------------
+[2026-12-19 18:35] #55839 (kudo.): because mismatch on the image
+----------------------------------------
+[2026-12-19 18:35] #55841 (N I T I N) [replying to #55839]: like waaaaaaaat
+----------------------------------------
+[2026-12-19 18:35] #55842 (Mohammad) [replying to #55831]: Not revoked
+----------------------------------------
+[2026-12-19 18:35] #55843 (ColorOS Sweet Assistant Bot) [replying to #55842]: Nice, that means the built-in keybox is fine so you don't need to import a new one.
+
+Are you on stock non-root or rooted? If you're on stock non-root, try these next:
+- Open Sweet Extras -> Play Integrity & Targets and update the PIF profile
+- Turn off Developer Options / USB debugging, and delete any leftover Magisk/KSU/TWRP/OrangeFox folders or APKs from internal storage
+- Clear data for Google Play Store and Google Play Services, then reboot and check Play Store again
+----------------------------------------
+[2026-12-19 18:35] #55844 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): @ColorOSSweetBot 
+CPH2573 which device varient is this?
+----------------------------------------
+[2026-12-19 18:35] #55845 (ColorOS Sweet Assistant Bot) [replying to #55844]: CPH2573 is the Indian (IN) variant of the OnePlus 12.
+----------------------------------------
+[2026-12-19 18:36] #55846 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55845]: Ohh good 🥺🥺
+----------------------------------------
+[2026-12-19 18:36] #55847 (ColorOS Sweet Assistant Bot) [replying to #55846]: Haha yeah, v202's been solid for daily use regardless 👍
+----------------------------------------
+[2026-12-19 18:37] #55848 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55847]: What's the flashing steps which I told you earlier?
+----------------------------------------
+[2026-12-19 18:37] #55849 (ColorOS Sweet Assistant Bot) [replying to #55848]: I don't have your earlier message in my recent scrollback, bro — are you looking for the clean flash steps (or switching to/from v301 beta)?
+
+If it's the standard clean flash in OrangeFox (https://orangefox.download/device/sweet):
+1. Back up your files to a PC/USB.
+2. Boot into OrangeFox -> Format Data (type 'yes') -> Reboot -> Recovery.
+3. Flash Global MIUI 14 firmware (V14.0.2.0.TKFMIXM) if coming from AOSP or an older base.
+4. Flash or ADB sideload the full ROM zip (https://ota.serverhive.in).
+5. Format Data ('yes') again -> Reboot to System (first boot takes 3-10 mins).
+
+Step-by-step guide here too: https://t.me/OxygenOSSweet/46236. If you meant a different setup you mentioned earlier, let me know!
+----------------------------------------
+[2026-12-19 18:38] #55850 (Mohammad) [replying to #55843]: Stock non rooted
+----------------------------------------
+[2026-12-19 18:38] #55851 (ColorOS Sweet Assistant Bot) [replying to #55850]: Gotcha, stick with those steps right above—update the PIF profile in Sweet Extras -> Play Integrity & Targets, turn off Developer Options/USB debugging (and delete any leftover TWRP/OrangeFox/root folders or APKs from internal storage), clear Play Store & Play Services data, then reboot. Let me know if Play Store still shows uncertified after that!
+----------------------------------------
+[2026-12-19 18:38] #55852 (Sweet _Destroyer): Then stock installer is bad and other what mods useful for cos ??
+----------------------------------------
+[2026-12-19 18:38] #55853 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55849]: That is not said by me. I have given you a guidance and told you to remember it.
+----------------------------------------
+[2026-12-19 18:38] #55854 (ColorOS Sweet Assistant Bot) [replying to #55853]: My bad bro, I don't keep permanent memory of older chat threads unless something gets saved to the group guides, so I can't see what you shared earlier. Feel free to reply to that old message or drop it here again if it's a tip worth keeping around!
+----------------------------------------
+[2026-12-19 18:38] #55855 (N I T I N) [replying to #55852]: @ColorOSSweetBot
+----------------------------------------
+[2026-12-19 18:39] #55856 (ColorOS Sweet Assistant Bot) [replying to #55855]: Honestly, you don't need many mods on ColorOS — Play Integrity, Dolby Atmos, and Sweet Extras tweaks are already built in, and stock non-root gives the best battery and stability.
+
+A few things folks actually find useful though:
+- GCam alongside the stock camera (MIUI/Leica cam ports aren't supported)
+- Debloat scripts from GitHub if you want to trim extra system apps
+- If you're rooted on SukiSU Nova and hit strict banking detection, HMA + IsolPolicy (https://t.me/OxygenOSSweet/44968) — just skip external audio/Dolby mods, extra integrity modules, and custom kernels
+
+By 'stock installer', do you mean the ColorOS APK package installer being picky with sideloads?
+----------------------------------------
+[2026-12-19 18:39] #55857 (Sweet _Destroyer) [replying to #55851]: What mods actually ppls trying in ported cos in sweet
+----------------------------------------
+[2026-12-19 18:39] #55858 (ColorOS Sweet Assistant Bot) [replying to #55857]: Just answered your other message right above too, haha — honestly most folks here stick to stock non-root since Play Integrity, Dolby Atmos, and Sweet Extras tweaks are already built in.
+
+The main extras people actually run are:
+- GCam alongside the stock camera (MIUI/Leica cam ports aren't supported)
+- Debloat scripts from GitHub if you want to trim extra system apps
+- If rooted with SukiSU Nova: LSPosed + HMA and IsolPolicy for strict banking apps (https://t.me/OxygenOSSweet/44968)
+
+Just steer clear of external Dolby/audio modules, Wavelet, and general AOSP/MIUI custom kernels since those usually break stuff on ColorOS.
+----------------------------------------
+[2026-12-19 18:39] #55859 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55852]: Yes that's scanning things is really bad 😕😕
+----------------------------------------
+[2026-12-19 18:39] #55860 (Sweet _Destroyer) [replying to #55859]: I have removed it
+----------------------------------------
+[2026-12-19 18:39] #55861 (Sweet _Destroyer): Recived x is best
+----------------------------------------
+[2026-12-19 18:39] #55862 (Sweet _Destroyer): I think
+----------------------------------------
+[2026-12-19 18:39] #55863 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55860]: Which one I have to remove?
+----------------------------------------
+[2026-12-19 18:39] #55864 (N I T I N) [replying to #55860]: Ruk ja re
+----------------------------------------
+[2026-12-19 18:40] #55865 (N I T I N) [replying to #55863]: For that u need to use his rom
+----------------------------------------
+[2026-12-19 18:40] #55866 (Sweet _Destroyer) [replying to #55858]: System app debloater in sweet extras nice
+----------------------------------------
+[2026-12-19 18:40] #55867 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55864]: Bolne do bruh unko
+----------------------------------------
+[2026-12-19 18:40] #55868 (ColorOS Sweet Assistant Bot) [replying to #55866]: Haha yeah, having one built right into Sweet Extras would definitely be convenient. For now there isn't a debloater in there—Shravan mentioned using debloat scripts from GitHub if you want to trim things down, and the newer v301 beta is already pretty heavily debloated out of the box.
+----------------------------------------
+[2026-12-19 18:40] #55869 (N I T I N) [replying to #55867]: Ye mera chela hai
+----------------------------------------
+[2026-12-19 18:40] #55870 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55866]: Wait what? In which build?
+----------------------------------------
+[2026-12-19 18:40] #55871 (kudo.) [replying to #55841]: i do a manual flash from the .dlt files, share me luck to no fuck the rom 🦆
+----------------------------------------
+[2026-12-19 18:41] #55872 (N I T I N) [replying to #55871]: Best of luck do u r worst
+----------------------------------------
+[2026-12-19 18:41] #55873 (kudo.): yeah
+----------------------------------------
+[2026-12-19 18:41] #55874 (kudo.): time to clean flash
+----------------------------------------
+[2026-12-19 18:41] #55875 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55865]: I have tried this ROM, and it was not stable enough but it was smooth even on full glass experience.
+----------------------------------------
+[2026-12-19 18:41] #55877 (N I T I N) [replying to #55874]: hail to nitin
+----------------------------------------
+[2026-12-19 18:42] #55878 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55869]: Hehe noice then guruji
+----------------------------------------
+[2026-12-19 18:42] #55879 (N I T I N) [replying to #55876]: U want harder 😈
+----------------------------------------
+[2026-12-19 18:42] #55880 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55879]: Hardest ☺️☺️
+----------------------------------------
+[2026-12-19 18:43] #55882 (Nino): Matlab kya kr rhe ho tumlog ye
+----------------------------------------
+[2026-12-19 18:43] #55883 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55882]: Timepass ☺️☺️
+----------------------------------------
+[2026-12-19 18:44] #55885 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55884]: When you are going to send this brother 😭😭
+----------------------------------------
+[2026-12-19 18:45] #55886 (Sweet _Destroyer) [replying to #55885]: I got inspired by otg things it's building bro
+----------------------------------------
+[2026-12-19 18:45] #55887 (Sweet _Destroyer): I am using v198 op15 port and donar op15 payload and modifying it
+----------------------------------------
+[2026-12-19 18:45] #55888 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55886]: Waiting for it to test 🥰🥰
+----------------------------------------
+[2026-12-19 18:46] #55889 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55887]: I hope everything will go smoothly
+----------------------------------------
+[2026-12-19 18:46] #55890 (Sweet _Destroyer) [replying to #55889]: Yahh cuz ppls using working op15 rom already so
+----------------------------------------
+[2026-12-19 18:46] #55891 (Mohammad) [replying to #55851]: How to update PIFi profile in sweet extra?
+----------------------------------------
+[2026-12-19 18:47] #55892 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55890]: Yeah
+----------------------------------------
+[2026-12-19 18:47] #55893 (ColorOS Sweet Assistant Bot) [replying to #55891]: Open Sweet Extras -> Play Integrity & Targets — that's where the PIF profile (pif.json) and security patch override live. I don't have the exact button layout of that screen in front of me, so check if there's a fetch or import option for pif.json in there (feel free to drop a screenshot of that menu if you're not sure what to pick).
+
+Also, if you haven't already tried turning off Developer Options / USB debugging, clearing Play Store & Play Services data, and rebooting first, do that before loading a custom pif.json — Play Store often just caches the uncertified status even when the built-in setup is already passing.
+----------------------------------------
+[2026-12-19 18:48] #55894 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55890]: Do you have anything to debloted the OP12 rom( latest stable rom) 
+I I am using Prune and Canta...
+If you anything better than this please share
+----------------------------------------
+[2026-12-19 18:48] #55895 (Sweet _Destroyer) [replying to #55894]: Nope
+----------------------------------------
+[2026-12-19 18:48] #55896 (Sweet _Destroyer): I am adding debloating list to starlight extras
+----------------------------------------
+[2026-12-19 18:49] #55897 (Sweet _Destroyer): Anything we can add more ?
+----------------------------------------
+[2026-12-19 18:49] #55898 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55896]: Okay
+----------------------------------------
+[2026-12-19 18:51] #55899 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55896]: Make the rom lightest 😎😎
+----------------------------------------
+[2026-12-19 18:53] #55900 (Sweet _Destroyer) [replying to #55899]: Flux theme I think
+----------------------------------------
+[2026-12-19 18:53] #55901 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55900]: Umm it might be
+----------------------------------------
+[2026-12-19 19:09] #55902 (Jack vanguard) [replying to #55801]: I am facing error 1
+----------------------------------------
+[2026-12-19 19:39] #55904 (Rose): Hey there iulian___, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-19 19:51] #55906 (Rose): Hey there Sanaullah, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-19 20:26] #55907 (q): How to get root on v202
+----------------------------------------
+[2026-12-19 20:27] #55908 (ColorOS Sweet Assistant Bot) [replying to #55907]: v202 is non-rooted out of the box (and stock kernel gives the best battery life, stability, and built-in Play Integrity). If you still want root:
+
+1. Back up boot/dtbo in OrangeFox just in case, then flash COS17-VantomKernel-sweet-ksu (no wipe needed).
+2. Install SukiSU Nova Manager (Magisk and KernelSU Next aren't supported).
+3. In SukiSU Nova, enable UMOUNT for Google Play Services, Play Store, and banking apps, keep them out of LSPosed scope, and don't install conflicting integrity modules (like AlwaysStrong [Inject]).
+
+Heads-up: the 20261129 KSU kernel predates the v199+ power fixes, so battery life won't be as good as the stock non-root kernel on v202.
+----------------------------------------
+[2026-12-19 20:31] #55909 (q) [replying to #55908]: Where to find the kernel
+----------------------------------------
+[2026-12-19 20:31] #55910 (ColorOS Sweet Assistant Bot) [replying to #55909]: We don't share internal implementation details or repo specifics here, sorry! If you're running into a bug on the ROM, drop your build version and what's happening and I'll help you out.
 ----------------------------------------
