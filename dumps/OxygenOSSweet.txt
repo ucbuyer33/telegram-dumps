@@ -11348,7 +11348,7 @@ Quick heads-up too: v198 isn't rooted by default, so if you need root, grab the 
 ----------------------------------------
 [2026-11-30 04:45] #48066 (Sweet _Destroyer) [replying to #48064]: Latest kernel bro
 ----------------------------------------
-[2026-11-30 04:45] #48067 (Persik #Sweet): Sorry
+[2026-11-30 04:45] #48067 (Persik): Sorry
 ----------------------------------------
 [2026-11-30 04:45] #48068 (ColorOS Sweet Assistant Bot) [replying to #48066]: If you're looking for the latest kernel zips shared in the group:
 - Non-root: https://t.me/OxygenOSSweet/47810
@@ -27648,7 +27648,7 @@ If you want to figure out why the v202 clean flash is looping, double-check that
 ----------------------------------------
 [2026-12-18 21:25] #55083 (ColorOS Sweet Assistant Bot) [replying to #55082]: Gotcha, so haptics work fine everywhere else and it's just missing when clearing notifications and recents. Since v301 Beta 2 is still an early test build on the OP15 base, that's likely just a minor beta quirk — hopefully it gets smoothed out in a future v301 update.
 ----------------------------------------
-[2026-12-18 21:26] #55084 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): Why office set-up never worked? On this rom?
+[2026-12-18 21:26] #55084 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): Why offline set-up never worked? On this rom?
 ----------------------------------------
 [2026-12-18 21:26] #55085 (Rohit) [replying to #55081]: Successfully booted with delta, I think my full zip was corrupted
 ----------------------------------------
@@ -27662,4 +27662,226 @@ If you want to figure out why the v202 clean flash is looping, double-check that
 - v301 Beta 2 (OP15 test build): Dirty flashing from v198/v202 isn't recommended, so do a clean flash with Format Data ('yes') in OrangeFox if you want to try the beta (https://t.me/OxygenOSSweet/54672).
 ----------------------------------------
 [2026-12-18 21:28] #55089 (ColorOS Sweet Assistant Bot) [replying to #55084]: Can't watch video clips directly here — what's happening in it? Is it Microsoft Office or a work profile setup failing on v202, and what error is it showing?
+----------------------------------------
+[2026-12-18 21:30] #55090 (Youssef) [replying to #55088]: Is 202 stable and what did it fix
+----------------------------------------
+[2026-12-18 21:30] #55091 (ColorOS Sweet Assistant Bot) [replying to #55090]: Yep, v202 is the recommended daily driver right now. Coming from v198, you get all the v199–v202 fixes and upgrades:
+
+- Updated banking and security app compatibility (including Microsoft Authenticator)
+- Fixed charging status detection when unplugging + better battery life and power efficiency
+- Improved Double-Tap to Wake, smoother animations on 6GB models, and refined vibration behavior
+- Camera mode, portrait, and watermark fixes + a dynamic front camera ring indicator
+- Better earpiece/speaker audio and overall stability
+
+Main known quirks on v202 are the 33W fast-charging disconnect loop on LN8000 units (slower/20W PD charger or Stay awake works around it) and occasional UI flickering in YouTube/Instagram.
+----------------------------------------
+[2026-12-18 21:36] #55092 (Rohit): @ColorOSSweetBot what is happening now? I am signing up with the previous mail I used still saying couldn't verify
+----------------------------------------
+[2026-12-18 21:36] #55093 (ColorOS Sweet Assistant Bot) [replying to #55092]: Where are you seeing that — in the initial Setup Wizard after booting v202, or inside an app/Settings?
+
+If you're still in Setup Wizard and have the option to skip, complete setup offline first and sign into your Google account from Settings or the Play Store once you hit the home screen. If it's an FRP or Google security check rejecting the old email, make sure your network connection and date/time are fine (try switching between Wi-Fi and mobile data) and check if Google is asking for 2FA on another device — let me know the exact screen if it's still stuck.
+----------------------------------------
+[2026-12-18 21:37] #55095 (ColorOS Sweet Assistant Bot) [replying to #55094]: That's Android's Factory Reset Protection (FRP) kicking in because data was formatted in recovery without signing out of Google first — so it wants whatever primary Google account was last on the phone (even from your previous ROM before flashing ColorOS). Double-check you're using that exact main account and haven't changed its password in the last 24–72 hours, or go back a step to see if it lets you verify with your old PIN/pattern instead. If none of your accounts go through, let me know if you have a PC handy.
+----------------------------------------
+[2026-12-18 21:38] #55096 (Rohit) [replying to #55093]: I think frp issue, u see the lock sign top left @ColorOSSweetBot
+----------------------------------------
+[2026-12-18 21:39] #55097 (ColorOS Sweet Assistant Bot) [replying to #55096]: Yep, that padlock at the top left confirms it's FRP.
+
+If it's rejecting that email:
+- Check if a different Google account was the primary one on your previous ROM before flashing ColorOS (or if you changed that account's password in the last 24–72 hours, which triggers a cooldown).
+- Make sure you're entering the exact email it was originally synced with, not an alias.
+
+If none of your accounts work and there's no option to skip offline, do you have a PC handy?
+----------------------------------------
+[2026-12-18 21:39] #55098 (Rohit) [replying to #55097]: Yes I have pc
+----------------------------------------
+[2026-12-18 21:40] #55099 (ColorOS Sweet Assistant Bot) [replying to #55098]: Cool, clearing FRP from PC is pretty quick:
+
+1. Boot into Fastboot (hold Power + Volume Down), connect to PC, and run:
+fastboot erase frp
+fastboot reboot
+
+2. If fastboot rejects erasing frp, boot into OrangeFox Recovery instead, connect to PC, and run:
+adb shell "ls /dev/block/bootdevice/by-name/frp && dd if=/dev/zero of=/dev/block/bootdevice/by-name/frp bs=4096 count=128"
+
+3. Reboot to system — the FRP lock will be gone and you can set up normally.
+----------------------------------------
+[2026-12-18 21:42] #55100 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55096]: Why don't you turn off the screen lock during rom installation?
+----------------------------------------
+[2026-12-18 21:43] #55101 (Rohit) [replying to #55099]: Won't this remove frp in ofox work ?
+----------------------------------------
+[2026-12-18 21:43] #55102 (Youssef) [replying to #55088]: Where is the ksu kernel for 202
+----------------------------------------
+[2026-12-18 21:43] #55103 (ColorOS Sweet Assistant Bot) [replying to #55101]: Yep, that built-in Remove FRP option right there in Fox Addons works — it clears the same FRP partition without needing a PC. Tap it, let it finish, and reboot to system (if it somehow still asks on setup, then fall back to `fastboot erase frp` from PC).
+----------------------------------------
+[2026-12-18 21:43] #55104 (ColorOS Sweet Assistant Bot) [replying to #55102]: There isn't a v202-specific KSU kernel linked in the v202 release post (https://t.me/OxygenOSSweet/53928) or pinned notes right now—you can search the group files for COS17-VantomKernel-sweet-ksu or check https://ota.serverhive.in, though heads up that the older 20261129 KSU kernel predates v199 and can cause quirks on v199+ builds. Remember only VantomKernel KSU with SukiSU Nova Manager is supported (Magisk and KernelSU Next aren't), and if you mainly want Play Integrity/banking, v202 handles that out of the box on stock non-root. If you specifically need root on v202, @Shra1V32 would have to confirm whether an updated KSU kernel zip is available.
+----------------------------------------
+[2026-12-18 21:54] #55105 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55104]: How to enable ram info in recent app views?
+----------------------------------------
+[2026-12-18 21:54] #55106 (ColorOS Sweet Assistant Bot) [replying to #55105]: Not 100% sure of the exact toggle path on ColorOS 17 offhand — try searching "RAM" or "recent" in Settings search to see if the recent-tasks memory toggle is exposed there, or wait for someone on v202/v301 to confirm where it sits.
+----------------------------------------
+[2026-12-18 22:45] #55109 (Rose): Hey there Revel, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-18 22:48] #55110 (Jack vanguard) [replying to #55107]: How?
+----------------------------------------
+[2026-12-18 22:50] #55111 (Aguilar) [replying to #55110]: Fixed in v301 beta v2
+----------------------------------------
+[2026-12-18 22:51] #55112 (Aguilar): **Strong keybox 🟢🟢🟢 (OnePlus RKP) is live in the channel now.
+⏳ Expires in 11 days
+Thanks for the support ❤️
+You can use it until it breaks
+
+No manual config?
+Use **[**AlwaysStrong**](https://gitlab.com/Evokerr/AlwaysStrong/-/releases)**
+Contact 👉 ****@evokerr****
+Group 👉 ****@evokeroot****
+Channel 👉 ****@keyboxstrong****
+
+****#keybox**** ****#pif**** ****#magisk**** ****#kernelsu**** ****#google**
+----------------------------------------
+[2026-12-18 23:12] #55114 (Rose): Hey there Jayse, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-19 00:25] #55116 (Rose): Hey there Víctor Hugo Méndez, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-19 00:28] #55117 (adii.) [replying to #55111]: with stock kernel?
+----------------------------------------
+[2026-12-19 00:59] #55119 (kudo.): latest beta from v301, i'm impressed
+----------------------------------------
+[2026-12-19 01:44] #55121 (Rose): Hey there Alexander, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-19 01:45] #55122 (Amal) [replying to #55119]: Stable?
+----------------------------------------
+[2026-12-19 01:46] #55123 (kudo.) [replying to #55122]: for me is very stable
+----------------------------------------
+[2026-12-19 01:46] #55124 (Amal) [replying to #55123]: Display bugs fixed youtube and apps?
+----------------------------------------
+[2026-12-19 01:46] #55125 (kudo.) [replying to #55124]: i don't use youtube now, but i will check
+----------------------------------------
+[2026-12-19 01:47] #55126 (Amal) [replying to #55125]: Can u once check phonepe
+----------------------------------------
+[2026-12-19 01:47] #55127 (Amal): I will chare keybox and pif
+----------------------------------------
+[2026-12-19 01:47] #55128 (Amal): Just check
+----------------------------------------
+[2026-12-19 01:47] #55129 (kudo.) [replying to #55126]: i don't use phonepe
+----------------------------------------
+[2026-12-19 01:47] #55130 (Amal): I know
+----------------------------------------
+[2026-12-19 01:47] #55131 (Amal): Right now on another rom
+----------------------------------------
+[2026-12-19 01:48] #55132 (Amal) [replying to #55129]: Where r u from?
+----------------------------------------
+[2026-12-19 01:48] #55133 (kudo.) [replying to #55132]: venezuela
+----------------------------------------
+[2026-12-19 01:48] #55134 (Amal): Any banking app work for u
+----------------------------------------
+[2026-12-19 01:48] #55135 (Amal): Okay then only check yotube
+----------------------------------------
+[2026-12-19 01:48] #55136 (Amal): Share an screenrecord if possible
+----------------------------------------
+[2026-12-19 01:49] #55137 (kudo.) [replying to #55134]: yeah, it's working all my banks even with basic integrity
+----------------------------------------
+[2026-12-19 01:49] #55138 (kudo.): also apps like paypal too
+----------------------------------------
+[2026-12-19 01:49] #55139 (Amal): Nice
+----------------------------------------
+[2026-12-19 01:49] #55140 (kudo.): the only one that requires strong is gpay, but i don't have a card to try it
+----------------------------------------
+[2026-12-19 01:49] #55141 (Amal): How is the overover scrolling smoothness in apps
+----------------------------------------
+[2026-12-19 01:49] #55142 (Amal): Is it lag?
+----------------------------------------
+[2026-12-19 01:50] #55143 (kudo.) [replying to #55142]: i don't know, i'm in 60hz
+----------------------------------------
+[2026-12-19 01:50] #55144 (Amal) [replying to #55143]: Ok now I understand
+----------------------------------------
+[2026-12-19 01:50] #55145 (kudo.): and youtube comments show fine, without issues after scrolling
+----------------------------------------
+[2026-12-19 01:50] #55146 (Amal): You are only using 60hz
+----------------------------------------
+[2026-12-19 01:50] #55147 (kudo.) [replying to #55146]: yeah
+----------------------------------------
+[2026-12-19 01:50] #55148 (Amal) [replying to #55147]: This is really great news
+----------------------------------------
+[2026-12-19 01:51] #55149 (Shawon): When will get next stable OTA update in B198?
+----------------------------------------
+[2026-12-19 01:52] #55150 (Amal) [replying to #55149]: Beta 2 tried?
+----------------------------------------
+[2026-12-19 01:52] #55152 (Rose): Hey there El pana wiz, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-19 01:52] #55153 (kudo.) [replying to #55149]: v199 is stable enough to update, but the v202 fixes the integrity issue
+----------------------------------------
+[2026-12-19 01:52] #55154 (Amal): Hi kudo one more thing sound quality is it good?
+----------------------------------------
+[2026-12-19 01:53] #55155 (kudo.) [replying to #55154]: yeah, for me it is good, i don't try bluetooth earphones cuz the quality of what i have is nearly to crap
+----------------------------------------
+[2026-12-19 01:54] #55156 (Amal) [replying to #55155]: Hi kudo have u used aosp earlier
+----------------------------------------
+[2026-12-19 01:54] #55157 (Amal): Do you feel color is heavy
+----------------------------------------
+[2026-12-19 01:54] #55158 (kudo.) [replying to #55156]: yeah, pixelos, evolution x, and halcyon unofficial
+----------------------------------------
+[2026-12-19 01:55] #55159 (Amal): Means sweet struggling
+----------------------------------------
+[2026-12-19 01:55] #55160 (kudo.) [replying to #55157]: is a little heavy, but the battery life is decent
+----------------------------------------
+[2026-12-19 01:55] #55161 (Amal): I don't want to see my sweet struggle to breath
+----------------------------------------
+[2026-12-19 01:55] #55162 (kudo.) [replying to #55159]: yeah, i use it with high-end blur and animations obviously will struggle
+----------------------------------------
+[2026-12-19 01:55] #55163 (kudo.): the sweet-point is medium but i don't like having static blur and no good animations
+----------------------------------------
+[2026-12-19 01:56] #55165 (Amal) [replying to #55162]: My sweet 5 year old he can't handle this pressure
+----------------------------------------
+[2026-12-19 01:57] #55166 (Amal): Anyway better to see new porta coming
+----------------------------------------
+[2026-12-19 01:57] #55168 (Rose): Hey there Jan, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-19 02:17] #55169 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #55154]: nope, worst especially with tws and headphone
+----------------------------------------
+[2026-12-19 02:18] #55170 (Amal) [replying to #55169]: Really?
+----------------------------------------
+[2026-12-19 02:18] #55171 (Amal): This is really sad
+----------------------------------------
+[2026-12-19 02:18] #55172 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #55170]: yeah v301 fisrt and second better
+----------------------------------------
+[2026-12-19 02:19] #55174 (Amal): I use pixel now
+----------------------------------------
+[2026-12-19 02:19] #55175 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): dev change sound effect, it's louder but some part make it to much crispy
+----------------------------------------
+[2026-12-19 02:19] #55176 (Amal): Should I try this
+----------------------------------------
+[2026-12-19 02:20] #55177 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #55176]: try with viper, may be
+----------------------------------------
+[2026-12-19 02:20] #55178 (Amal) [replying to #55177]: I like cobra more
+----------------------------------------
+[2026-12-19 02:20] #55179 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #55178]: i hse original sound always, I don't like cos dolby🙄
+----------------------------------------
+[2026-12-19 02:21] #55180 (Amal) [replying to #55179]: Yeah
+----------------------------------------
+[2026-12-19 02:21] #55181 (Amal): Too much loud means ear damage before 50
+----------------------------------------
+[2026-12-19 02:24] #55183 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #55181]: yeah r8, has to set under 18 % it's still loud
+----------------------------------------
+[2026-12-19 02:26] #55184 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #55181]: but the rom actually very good, try it
+----------------------------------------
+[2026-12-19 02:29] #55185 (Beck): link for beta 301
+----------------------------------------
+[2026-12-19 02:30] #55186 (Beck) [replying to #55172]: link for beta 301
+----------------------------------------
+[2026-12-19 02:31] #55187 (ColorOS Sweet Assistant Bot) [replying to #55186]: Don't have the direct post link handy here — search the group for "301" or "Beta 2" (shared by Manav R) or check https://ota.serverhive.in. Heads up that v301 Beta 2 is still a test-only build (Play Integrity isn't working out of the box yet), and if you're coming from v202 you'll need to clean flash with Format Data (yes).
+----------------------------------------
+[2026-12-19 02:35] #55188 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #55186]: which?
+----------------------------------------
+[2026-12-19 03:14] #55189 (Aguilar) [replying to #55169]: It's not that I'm defending it, but it sounds good on headphones. I guess it depends on which headphones you use. The sound is better than it was before, and yes, the sound is better in beta v2.
+----------------------------------------
+[2026-12-19 03:16] #55190 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #55189]: i use hos 1 till 4 same tws same headphone, on cos the wild not good
+----------------------------------------
+[2026-12-19 03:17] #55191 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): use dolby, not other mod sound m, and original one
+----------------------------------------
+[2026-12-19 03:17] #55192 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): and i use cos v 198 199 v301, same tws same headphone, have different results
+----------------------------------------
+[2026-12-19 03:22] #55193 (Aguilar) [replying to #55192]: Yes, but it depends on what type of headphones you use. I use over-ear ones, but before, the sound in the 198 version, etc., was good with Dolby. But in the 301 beta, it works better for me, especially with noise cancellation.
+----------------------------------------
+[2026-12-19 03:25] #55194 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #55193]: too crispy i think, I can't 😂
 ----------------------------------------
