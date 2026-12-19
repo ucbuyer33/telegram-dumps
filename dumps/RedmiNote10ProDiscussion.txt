@@ -124497,7 +124497,7 @@ Open Termux, and grant root access by typing `su.` Now to find the
 ----------------------------------------
 [2025-04-01 21:14] #2522451 (RedmiNote10ProDiscussion) [replying to #2522448]: Battery backup not good but performance has significant change also I am using strix kernel so more performance 🔥
 ----------------------------------------
-[2025-04-01 21:17] #2522453 (Giannis): how to dowload ,i press the link dowload and i fly is one site who doesnt have the rom for dowload.Thangs
+[2025-04-01 21:17] #2522453 (Физикл | Эфир): how to dowload ,i press the link dowload and i fly is one site who doesnt have the rom for dowload.Thangs
 ----------------------------------------
 [2025-04-01 21:21] #2522458 (Xiaomi Geeks Bot) [replying to #2522457]: Open this message in PM
 ----------------------------------------
@@ -182354,7 +182354,7 @@ Yes, it's possible to achieve bypass charging in a custom kernel. Bypass chargi
 ----------------------------------------
 [2025-05-23 07:06] #2552747 (Xiaomi Geeks Bot) [replying to #2552746]: **Latest Redmi Note 10 Pro/Redmi Note 12 Pro 4G** (`sweet`) **MIUI Official Recovery ROMs**
 ----------------------------------------
-[2025-05-23 07:07] #2552751 (KANHA): #recovery
+[2025-05-23 07:07] #2552751 (Kanha): #recovery
 ----------------------------------------
 [2025-05-23 07:09] #2552753 (Combot): Total messages: 2552752
 ----------------------------------------
@@ -271469,7 +271469,7 @@ https://t.me/gamingzone013
  - `windows_driver`
 You can retrieve these notes by using `/get notename`, or `#notename`
 ----------------------------------------
-[2025-07-14 15:17] #2605492 (Giannis): Why the lineageOS Android 16 download apk in chrome and I don't enough space
+[2025-07-14 15:17] #2605492 (Физикл | Эфир): Why the lineageOS Android 16 download apk in chrome and I don't enough space
 ----------------------------------------
 [2025-07-14 15:22] #2605493 (Paiii π | GARUDA FLASHER 🇮🇩) [replying to #2605492]: Looks like wrong recovery
 ----------------------------------------
@@ -272445,15 +272445,15 @@ https://t.me/ksunext_ci/2991
 ----------------------------------------
 [2025-07-15 13:17] #2606027 (Prelly): Any recommendations pixelage 2.5 or 2.8 ?
 ----------------------------------------
-[2025-07-15 13:18] #2606028 (Giannis): Bcr don't work in lineageOS Android 16 why
+[2025-07-15 13:18] #2606028 (Физикл | Эфир): Bcr don't work in lineageOS Android 16 why
 ----------------------------------------
-[2025-07-15 13:18] #2606029 (Giannis): With the kernel interstellar
+[2025-07-15 13:18] #2606029 (Физикл | Эфир): With the kernel interstellar
 ----------------------------------------
 [2025-07-15 13:20] #2606031 (Rose) [replying to #2606030]: Reported to admins.[​](tg://user?id=1330655850)[​](tg://user?id=365114655)[​](tg://user?id=1241204669)[​](tg://user?id=849181580)[​](tg://user?id=5490795650)[​](tg://user?id=1974377507)[​](tg://user?id=1716830782)[​](tg://user?id=1935644151)[​](tg://user?id=780388933)[​](tg://user?id=5409996314)[​](tg://user?id=5282106860)[​](tg://user?id=1376801140)[​](tg://user?id=1150559161)[​](tg://user?id=317629221)[​](tg://user?id=970304316)[​](tg://user?id=1204999789)[​](tg://user?id=956525773)[​](tg://user?id=324460662)[​](tg://user?id=518433145)[​](tg://user?id=771065537)[​](tg://user?id=616663265)[​](tg://user?id=458260026)[​](tg://user?id=518856783)[​](tg://user?id=390868073)
 ----------------------------------------
 [2025-07-15 13:47] #2606034 (RedmiNote10ProDiscussion): Check out my pr0file for some cool stuff!
 ----------------------------------------
-[2025-07-15 13:51] #2606035 (Giannis): Give me the link
+[2025-07-15 13:51] #2606035 (Физикл | Эфир): Give me the link
 ----------------------------------------
 [2025-07-15 14:07] #2606036 (RedmiNote10ProDiscussion): Click on my pr0file and have fun!
 ----------------------------------------
@@ -289150,11 +289150,11 @@ https://youtube.com/watch?v=XdThsNhoP8Y
 ----------------------------------------
 [2025-07-29 10:23] #2615957 (Rose) [replying to #2615956]: **The rules for **`Redmi Note 10 Pro | Discussion`** are:**
 ----------------------------------------
-[2025-07-29 10:26] #2615958 (Giannis): Why the bcr don't work in Android 16
+[2025-07-29 10:26] #2615958 (Физикл | Эфир): Why the bcr don't work in Android 16
 ----------------------------------------
 [2025-07-29 10:42] #2615963 (Mikołaj) [replying to #2615958]: it works
 ----------------------------------------
-[2025-07-29 10:45] #2615964 (Giannis): The project infinity x 3.0 don't work
+[2025-07-29 10:45] #2615964 (Физикл | Эфир): The project infinity x 3.0 don't work
 ----------------------------------------
 [2025-07-29 11:02] #2615966 (Rose) [replying to #2615965]: List of notes in Redmi Note 10 Pro | Discussion:
  - `battery_health`
@@ -399101,7 +399101,7 @@ uncapped max brightness for torch
 ----------------------------------------
 [2025-10-05 08:17] #2684459 (Kamilek🇵🇱): On supported rom
 ----------------------------------------
-[2025-10-05 08:21] #2684460 (Giannis): in axion android 16 bcr dont work why?
+[2025-10-05 08:21] #2684460 (Физикл | Эфир): in axion android 16 bcr dont work why?
 ----------------------------------------
 [2025-10-05 08:32] #2684463 (Rudransh) [replying to #2683390]: default kernel give poor battery backup bro ?
 is it becoming hot also or not bro ?
@@ -399152,19 +399152,19 @@ i will flash tonight miui TRM 1.0 Refresh. some guys said it's one of the best r
 ----------------------------------------
 [2025-10-05 10:44] #2684503 (Sarthak) [replying to #2684502]: LOS better
 ----------------------------------------
-[2025-10-05 10:45] #2684504 (Giannis): the best kernel for android 16
+[2025-10-05 10:45] #2684504 (Физикл | Эфир): the best kernel for android 16
 ----------------------------------------
 [2025-10-05 10:45] #2684505 (Rose) [replying to #2684504]: **Check-out the best ROMs and kernels below!**
 ----------------------------------------
-[2025-10-05 10:46] #2684506 (Giannis): xaxaxa
+[2025-10-05 10:46] #2684506 (Физикл | Эфир): xaxaxa
 ----------------------------------------
-[2025-10-05 10:47] #2684507 (Giannis): instal axion os and interstellar kernel and i didnt work kernelsu next
+[2025-10-05 10:47] #2684507 (Физикл | Эфир): instal axion os and interstellar kernel and i didnt work kernelsu next
 ----------------------------------------
 [2025-10-05 11:01] #2684508 (ASB) [replying to #2684507]: use the legacy ksu manager
 ----------------------------------------
 [2025-10-05 11:02] #2684509 (ASB): It will work With ksu next
 ----------------------------------------
-[2025-10-05 11:02] #2684510 (Giannis): who find this
+[2025-10-05 11:02] #2684510 (Физикл | Эфир): who find this
 ----------------------------------------
 [2025-10-05 11:05] #2684511 (ASB) [replying to #2684510]: In changelog normally
 ----------------------------------------
@@ -559103,7 +559103,7 @@ You can retrieve these notes by using `/get notename`, or `#notename`
 ----------------------------------------
 [2026-02-27 19:30] #2777017 (Luffy): hlo is anyone can help me with flash miui oss vendor roms
 ----------------------------------------
-[2026-02-27 19:30] #2777018 (Gerald): let's talk before morning comes
+[2026-02-27 19:30] #2777018 (RedmiNote10ProDiscussion): let's talk before morning comes
 ----------------------------------------
 [2026-02-27 19:31] #2777020 (Luffy): am using stock rom sweetin should i need to flash any firmware to flash that rom
 ----------------------------------------
@@ -559177,7 +559177,7 @@ You can retrieve these notes by using `/get notename`, or `#notename`
 ----------------------------------------
 [2026-02-27 22:17] #2777072 (RedmiNote10ProDiscussion): This
 ----------------------------------------
-[2026-02-27 22:20] #2777074 (Gerald): Are you available for tomorrow? pairs are also suitable)
+[2026-02-27 22:20] #2777074 (RedmiNote10ProDiscussion): Are you available for tomorrow? pairs are also suitable)
 ----------------------------------------
 [2026-02-27 23:15] #2777075 (RedmiNote10ProDiscussion): #battery_health
 ----------------------------------------
@@ -604504,7 +604504,7 @@ How-to: Go Settings>Network & Internet > Private DNS and change.
 ----------------------------------------
 [2026-04-27 17:09] #2803346 (⁠⁢⁠⁡⁡⁤⁤⁡⁡⁢⁡⁡⁢⁡⁢): Does anyone know how to fix this? All widgets have disappeared.
 ----------------------------------------
-[2026-04-27 17:10] #2803347 (Mati): #flashing
+[2026-04-27 17:10] #2803347 (Nature): #flashing
 ----------------------------------------
 [2026-04-27 17:10] #2803348 (Rose) [replying to #2803347]: Here's a guide on how to unlock your bootloader, flashing Custom ROMs, Magisk, and GSIs
 ----------------------------------------
@@ -812641,7 +812641,7 @@ Bl lock
 ----------------------------------------
 [2026-12-18 16:43] #2927167 (~rudra© ™ (remind for study)): @NawlePapu dude I'm using 90hz using spiteful kernel and device feels like new midrange device honestly very rarely it stutters and even blur is smooth af but not launcher blur, launcher blur still lags
 ----------------------------------------
-[2026-12-18 17:33] #2927168 (Abdelrahman): KernelSU Module For Fix issues in WhatsApp Video Recording and Whatsapp Messages and other applications that experience similar problems with video or audio capture
+[2026-12-18 17:33] #2927168 (Abdelrahman): KernelSU Module For Fix issues in WhatsApp Video Recording and Whatsapp Video Messages and other applications that experience similar problems with video or audio capture
 Tested on : HyperOS 3 port.
 ----------------------------------------
 [2026-12-18 17:38] #2927170 (SS) [replying to #2927075]: Mine works and I'm on Cos v198
@@ -812910,4 +812910,154 @@ no wonder most kernel devs ditched it @Stolen_mido
 [2026-12-19 04:39] #2927305 (uvergigi) [replying to #2927303]: Im waiting for a17
 ----------------------------------------
 [2026-12-19 04:39] #2927307 (~rudra© ™ (remind for study)) [replying to #2927297]: Vjabs is pro af
+----------------------------------------
+[2026-12-19 05:55] #2927310 (kikguy): Anyone using voltage os rom?
+----------------------------------------
+[2026-12-19 05:56] #2927311 (kikguy) [replying to #2927305]: Axion os?
+----------------------------------------
+[2026-12-19 05:57] #2927312 (kikguy) [replying to #2927307]: U using axion as daily driver?
+----------------------------------------
+[2026-12-19 06:10] #2927314 (kikguy) [replying to #2927313]: Is there bubble conversation feature? Can you check if you use this on this app? 
+
+https://play.google.com/store/apps/details?id=keepass2android.keepass2android
+----------------------------------------
+[2026-12-19 06:10] #2927315 (kikguy) [replying to #2927314]: I believe we can do sidebar thing, but just wanna confirm with bubble as well
+----------------------------------------
+[2026-12-19 06:11] #2927316 (~rudra© ™ (remind for study)) [replying to #2927315]: Yes there is sidebar
+----------------------------------------
+[2026-12-19 06:11] #2927317 (~rudra© ™ (remind for study)) [replying to #2927315]: Ok wait
+----------------------------------------
+[2026-12-19 06:44] #2927320 (kikguy) [replying to #2927319]: Thanks for sharing this images
+----------------------------------------
+[2026-12-19 06:44] #2927321 (kikguy) [replying to #2927318]: First img of telegram can u share a quick video how it works?
+----------------------------------------
+[2026-12-19 06:44] #2927322 (kikguy): Telegram icon on right I'm not sure what is it? Is it a bubble?
+----------------------------------------
+[2026-12-19 07:01] #2927325 (kikguy) [replying to #2927324]: Perfect thanks
+----------------------------------------
+[2026-12-19 07:08] #2927329 (~rudra© ™ (remind for study)) [replying to #2927325]: Are you downloading axion?
+----------------------------------------
+[2026-12-19 07:08] #2927330 (~rudra© ™ (remind for study)): If yes dm me
+----------------------------------------
+[2026-12-19 07:08] #2927331 (kikguy) [replying to #2927324]: After oct no update so far
+----------------------------------------
+[2026-12-19 07:08] #2927332 (kikguy) [replying to #2927330]: Yes I'm thinking to switch
+----------------------------------------
+[2026-12-19 07:08] #2927333 (~rudra© ™ (remind for study)) [replying to #2927331]: Yes because they are preparing a17
+----------------------------------------
+[2026-12-19 07:09] #2927334 (~rudra© ™ (remind for study)) [replying to #2927332]: Download from website
+----------------------------------------
+[2026-12-19 07:30] #2927335 (kikguy) [replying to #2909527]: @Stolen_mido
+----------------------------------------
+[2026-12-19 07:40] #2927339 (Aarif): Any way to google certified without root only inbuilt keybox import settings 
+
+I am on coloros 17 without root i have import keybox after import keybox phonepe, whatsapp and some banking apps working but some not work its detected root and device not certified 
+
+
+So please give me solution without root
+----------------------------------------
+[2026-12-19 07:46] #2927341 (~rudra© ™ (remind for study)) [replying to #2927335]: No such issue for me
+----------------------------------------
+[2026-12-19 07:56] #2927342 (Legend) [replying to #2927341]: Henlo son how are you
+----------------------------------------
+[2026-12-19 08:01] #2927343 (kikguy) [replying to #2927341]: Device certified in play store?
+----------------------------------------
+[2026-12-19 08:16] #2927344 (Jesus) [replying to #2927330]: Can I dm ?
+----------------------------------------
+[2026-12-19 08:17] #2927345 (Jesus) [replying to #2927339]: What version
+----------------------------------------
+[2026-12-19 08:18] #2927346 (kikguy) [replying to #2927339]: Key box can u import?
+----------------------------------------
+[2026-12-19 08:22] #2927347 (Aarif) [replying to #2927346]: Ye keybox is import
+----------------------------------------
+[2026-12-19 08:24] #2927351 (Jesus) [replying to #2927350]: Update to 202
+----------------------------------------
+[2026-12-19 08:24] #2927352 (Aarif) [replying to #2927351]: It is possible to update without data loss?
+----------------------------------------
+[2026-12-19 08:26] #2927353 (Jesus) [replying to #2927352]: Yes check update
+----------------------------------------
+[2026-12-19 08:27] #2927354 (Jesus): System and Update -> Software Update
+----------------------------------------
+[2026-12-19 08:28] #2927356 (kikguy) [replying to #2927347]: https://crdroid.net/blog/2026-11-07-keybox-and-pif-with-crDroid
+----------------------------------------
+[2026-12-19 08:28] #2927358 (Jesus) [replying to #2927355]: Go to support Group and Ask the COS assistant bot for Delta to update
+----------------------------------------
+[2026-12-19 08:35] #2927359 (Aarif) [replying to #2927356]: Where to find pif.json
+----------------------------------------
+[2026-12-19 09:39] #2927361 (Xiaomi Geeks Bot) [replying to #2927360]: **Latest Redmi Note 10 Pro** (`sweet`) **MIUI Official Fastboot ROMs**
+----------------------------------------
+[2026-12-19 09:43] #2927363 (Suraj): redmi note 10 pro miui 14 global Fastboot rom send link pls
+----------------------------------------
+[2026-12-19 10:12] #2927365 (Mxndro): I just replied to some spam shit msg, instead I got muted 😭😭🤣🤣
+----------------------------------------
+[2026-12-19 10:12] #2927369 (Kamilek🇵🇱): Wait
+----------------------------------------
+[2026-12-19 10:13] #2927370 (Mxndro) [replying to #2927369]: Thankzzxxx
+----------------------------------------
+[2026-12-19 10:13] #2927371 (Mxndro): But why did it happen tho?
+----------------------------------------
+[2026-12-19 10:14] #2927372 (Kamilek🇵🇱): I don't really know
+----------------------------------------
+[2026-12-19 10:23] #2927374 (Legend) [replying to #2913521]: Booted into fastboot
+----------------------------------------
+[2026-12-19 10:27] #2927376 (Suraj): Can anyone send me the link of fastboot rom miui 14 for redmi note 10 pro I am not able to find it anywhere
+----------------------------------------
+[2026-12-19 10:27] #2927377 (Suraj): Indian or global
+----------------------------------------
+[2026-12-19 10:52] #2927378 (Suraj): Is this the fastboot ROM for Redmi Note 10 Pro?
+----------------------------------------
+[2026-12-19 10:54] #2927380 (حسين): Unzip it
+----------------------------------------
+[2026-12-19 10:56] #2927382 (Suraj) [replying to #2927380]: Bro do u know how to lock bootloader of redmi note 10 pro pls guide me actually I don't know how to do
+----------------------------------------
+[2026-12-19 10:58] #2927383 (حسين) [replying to #2927382]: Lock it?
+----------------------------------------
+[2026-12-19 10:58] #2927384 (حسين): Or unlock it
+----------------------------------------
+[2026-12-19 10:58] #2927385 (Suraj) [replying to #2927383]: Loct it
+----------------------------------------
+[2026-12-19 10:59] #2927386 (Suraj): Lock
+----------------------------------------
+[2026-12-19 10:59] #2927387 (حسين) [replying to #2927385]: Use miflash
+----------------------------------------
+[2026-12-19 10:59] #2927388 (حسين): And flash the rom
+----------------------------------------
+[2026-12-19 10:59] #2927389 (حسين): It will lock it
+----------------------------------------
+[2026-12-19 10:59] #2927390 (Suraj) [replying to #2927388]: Tap clean all and lock option
+----------------------------------------
+[2026-12-19 11:00] #2927392 (حسين) [replying to #2927390]: https://youtu.be/EeAb9w7DwfQ?si=Kv422qZg8imHfOfQ
+----------------------------------------
+[2026-12-19 11:01] #2927393 (حسين) [replying to #2927390]: Not recommended to lock it
+----------------------------------------
+[2026-12-19 11:05] #2927394 (Suraj) [replying to #2927393]: Why ??
+----------------------------------------
+[2026-12-19 11:06] #2927395 (حسين) [replying to #2927394]: Will make some problems
+----------------------------------------
+[2026-12-19 11:08] #2927396 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2927382]: Someone earlier said that 
+Unzip that fastboot file
+You will find lock_bl file there, run it and done
+----------------------------------------
+[2026-12-19 11:12] #2927397 (Suraj) [replying to #2927395]: Bro, do you know how to make upi apps work even after the bootloader is unlocked?
+----------------------------------------
+[2026-12-19 11:17] #2927398 (kikguy) [replying to #2927359]: Which rom u use?
+----------------------------------------
+[2026-12-19 11:18] #2927399 (حسين) [replying to #2927397]: Idk cuz it's banned in my country
+----------------------------------------
+[2026-12-19 11:22] #2927400 (Suraj) [replying to #2927399]: Where are u from
+----------------------------------------
+[2026-12-19 11:23] #2927401 (حسين) [replying to #2927400]: Iraq
+----------------------------------------
+[2026-12-19 11:25] #2927402 (Reijii_546): #camera_tint_fix
+----------------------------------------
+[2026-12-19 11:25] #2927403 (Rose) [replying to #2927402]: If you are facing greenish tint in camera (usually happens when you flash sweet based vendor rom in sweetin) then you can flash this module in Magisk or KSU
+----------------------------------------
+[2026-12-19 11:29] #2927404 (⫷⊰♛ ＡＣＥ ♛⊱⫸): Any tester available to test CLO ROM for sweet ??
+----------------------------------------
+[2026-12-19 11:30] #2927407 (YUREI): PenguinOS?
+----------------------------------------
+[2026-12-19 11:30] #2927408 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2927407]: Nope
+That's too heavy for sweet
+----------------------------------------
+[2026-12-19 11:31] #2927409 (⫷⊰♛ ＡＣＥ ♛⊱⫸): Forget it ever gonna be smooth on sweet
 ----------------------------------------
