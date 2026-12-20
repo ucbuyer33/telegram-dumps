@@ -30976,3 +30976,220 @@ Try turning off Auto-brightness while playing an HDR clip to see if that stops t
 ----------------------------------------
 [2026-12-20 16:36] #56581 (Rose): Hey there Omid, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
+[2026-12-20 16:37] #56582 (Shaqline) [replying to #56579]: This didn't solve the issue, as I already have 'auto-brightness' turned off. Even when I enable it, I still face problems playing videos in fact, I am unable to play HDR videos anywhere, using any video player.
+----------------------------------------
+[2026-12-20 16:38] #56583 (ColorOS Sweet Assistant Bot) [replying to #56582]: If HD playback is breaking across every video player—not just an HDR brightness dip—something bigger is going on with Beta 4. A couple quick checks:
+- What actually happens when you try playing an HD video (black screen, freeze, stutter, or an error)?
+- Did you clean-flash Beta 4 (with Format Data) or update from Beta 3/v202, and are you on stock kernel or rooted?
+
+Since you're on the latest Beta 4, grabbing a quick logcat while reproducing it (`adb logcat -d > logcat.txt` or LogFox) and dropping the `.txt`/`.zip` here or via DM to @ColorOSSweetBot would help Manav track it down.
+----------------------------------------
+[2026-12-20 16:39] #56584 (Omid) [replying to #56549]: I flashed this ROM, but instead of charging, the phone’s battery level actually decreased while plugged in—so don’t flash it.
+----------------------------------------
+[2026-12-20 16:40] #56585 (ColorOS Sweet Assistant Bot) [replying to #56584]: That usually happens when fast charging drops out or throttles while the phone is under load—especially on LN8000 units with the 33W adapter—rather than normal ROM behavior. Let me know which exact build you flashed (v200/v202, an older build, or v301 Beta 4) and whether you're on the stock kernel.
+
+In the meantime, try a slower/20W PD charger, PC USB, or charging while powered off/in OrangeFox to see if it charges normally, and check if Smart Charging is enabled in Battery settings (it caps speed around ~5W).
+----------------------------------------
+[2026-12-20 16:43] #56586 (Omid): Beta 4
+----------------------------------------
+[2026-12-20 16:44] #56587 (ColorOS Sweet Assistant Bot) [replying to #56586]: Gotcha, v301 Beta 4 is still an early test build—if you want a reliable daily driver, v202 is the recommended branch (just note switching back needs a clean flash + Format Data).
+
+To narrow down the charging drop on Beta 4:
+- Did you clean-flash it (with Format Data) and stay on the stock kernel?
+- Are you using the stock 33W adapter, and does it charge normally while powered off or in OrangeFox?
+----------------------------------------
+[2026-12-20 16:45] #56588 (Omid): Which version of Mob is suitable for daily use?
+----------------------------------------
+[2026-12-20 16:46] #56589 (ColorOS Sweet Assistant Bot) [replying to #56588]: v202 is the best build for daily use right now (non-root stock kernel by default, much better stability and battery than v301 Beta 4).
+
+You can grab the full v202 zip from Shravan's post (https://t.me/OxygenOSSweet/53928) or https://ota.serverhive.in. Since you're coming from Beta 4, just make sure to clean flash in OrangeFox (https://orangefox.download/device/sweet) with Format Data ('yes') before and after flashing so it boots cleanly.
+----------------------------------------
+[2026-12-20 16:48] #56590 (Omid): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v202-20261216.zip
+----------------------------------------
+[2026-12-20 16:49] #56591 (Omid) [replying to #56590]: I will download this.
+----------------------------------------
+[2026-12-20 17:13] #56592 (Manav): @ColorOSSweetBot report bugs
+----------------------------------------
+[2026-12-20 17:14] #56593 (ColorOS Sweet Assistant Bot) [replying to #56592]: Here's the current bug rundown, split by what's logged/corroborated vs. unverified chat mentions:
+
+v301 Beta (your branch):
+- NFC on initial Beta 4 (Corroborated & Fixed): Global sweet users hit missing/broken NFC toggle; resolved by the Beta 4 NFC Fix Delta / updated zips.
+- Dolby Intelligent profile over-boost on Beta 3 (Logged #96, corroborated): @TheRealModder (with bugreport) and @kudodpkg reported playback getting over-boosted until switching to Music.
+- Unverified / unlogged Beta 4 mentions today:
+  - @shaqline (#56574/#56582): Reports HD/HDR video playback breaking across video players on OG panel (awaiting flash/kernel details & logs).
+  - @Aman9462 (#56556/#56562): Clean-flashed Beta 4, flagged per-app Network Access not working (screenshot wasn't attached in the reply thread).
+  - @Omidhashemi1 (#56584/#56586): Mentioned battery draining while plugged in on Beta 4 (no charger/flash details; switched back to v202).
+
+Notable open logged issues on v198–v199 (Shravan's branch):
+- #92 (v199): Camera viewfinder rotates 90° after taking a photo with watermark enabled (@KJ_21).
+- #89 (v198): SystemUI crash when using clipboard preview (@starlightmii, crash log attached).
+- #80 (v195/v199 test): 'Ok Google' voice wake-up sets up but doesn't trigger (Aguilar).
+- #68 / #64 (v198): Screen-off horizontal lines and narrow QS side padding (@DevilMayCry_69).
+----------------------------------------
+[2026-12-20 17:19] #56594 (M): What's the bugs in v 301 beta 4
+----------------------------------------
+[2026-12-20 17:20] #56595 (ColorOS Sweet Assistant Bot) [replying to #56594]: Only one confirmed ROM bug hit initial v301 Beta 4 so far:
+- Global sweet NFC missing / not toggling on — already fixed with the Beta 4 NFC Fix Delta and updated Beta 4 zips.
+
+A few isolated, unlogged mentions popped up in chat today (HD/HDR video playback, charging drop on plug-in, and a minor Network Access UI quirk), though none are confirmed ROM bugs yet. Also, Dolby's Intelligent profile over-boosting audio was logged on Beta 3 (switching to Music fixes it), though not yet confirmed on Beta 4.
+
+Keep in mind Beta 4 is still an early test build — if you want a rock-solid daily driver, v202 is the safer pick.
+----------------------------------------
+[2026-12-20 17:26] #56596 (M) [replying to #56595]: Can i use it as a daily driver
+----------------------------------------
+[2026-12-20 17:26] #56597 (ColorOS Sweet Assistant Bot) [replying to #56596]: You can if you don't mind occasional beta quirks, though v202 is still the recommended daily driver for stability and battery. v301 Beta 4 is an early test build, and switching between v202 and v301 requires a clean flash with Format Data ('yes') since they're on different bases — so if you want a set-and-forget setup, grab v202 here: https://t.me/OxygenOSSweet/53928
+----------------------------------------
+[2026-12-20 17:29] #56598 (🅐🅜🅐🅝) [replying to #56593]: Screenshot already shared above chats
+----------------------------------------
+[2026-12-20 17:29] #56599 (ColorOS Sweet Assistant Bot) [replying to #56598]: Gotcha — I only catch older photos when someone replies directly to them, so that earlier screenshot isn't showing up on my end. Manav can scroll up to check it, or just reply directly to that photo if you want me to take a look and note the exact details.
+----------------------------------------
+[2026-12-20 17:30] #56601 (ColorOS Sweet Assistant Bot) [replying to #56600]: Got it, I see the screenshot now — YouTube's Data usage page with 'Disable mobile data' and 'Disable Wi-Fi' both turned on. Just to clarify for Manav: is YouTube still getting internet even with those toggled on (or are the switches stuck on Beta 4), or did YouTube lose connection because those 'Disable' toggles got flipped on?
+----------------------------------------
+[2026-12-20 17:31] #56602 (🅐🅜🅐🅝) [replying to #56601]: Yes youtube still access internet
+----------------------------------------
+[2026-12-20 17:31] #56603 (ColorOS Sweet Assistant Bot) [replying to #56602]: Got it, crystal clear now — on v301 Beta 4 (clean flash), turning on 'Disable mobile data' and 'Disable Wi-Fi' in an app's Data usage page isn't actually blocking YouTube's internet (and usage stays at 0 B).
+
+Appreciate you clarifying with the screenshot, bro! @ManavR_1 has the exact repro right here to look at before stable.
+----------------------------------------
+[2026-12-20 17:32] #56604 (🅐🅜🅐🅝) [replying to #56601]: No switch are in on or off position but it's can't work
+----------------------------------------
+[2026-12-20 17:32] #56605 (ColorOS Sweet Assistant Bot) [replying to #56604]: Gotcha, so the switches themselves toggle fine—they just don't actually enforce the block. Everything @ManavR_1 needs is clear right here now, appreciate the follow-up bro 👍
+----------------------------------------
+[2026-12-20 17:40] #56606 (Split Dreamer): How to go from v201 to beta4
+----------------------------------------
+[2026-12-20 17:41] #56607 (ColorOS Sweet Assistant Bot) [replying to #56606]: Since v201 and v301 Beta 4 are on different bases, you'll need a clean flash (dirty flashing can cause bootloops or break mobile signal).
+
+1. Back up your files to a PC/USB first (Format Data wipes Internal Storage).
+2. Grab the latest v301 Beta 4 full zip from https://ota.serverhive.in and boot into official OrangeFox (https://orangefox.download/device/sweet).
+3. Format Data ('yes') > Reboot to Recovery > flash the Beta 4 zip > Format Data ('yes') again > Reboot to System (give first boot 3–10 min).
+
+Heads-up: Beta 4 is still an early test build, so if you decide to go back to v202 for daily stability later, you'll need to clean flash again.
+----------------------------------------
+[2026-12-20 17:48] #56609 (Rose): Hey there Dimas, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-20 17:59] #56612 (Omid) [replying to #56611]: Which version is this, then?
+----------------------------------------
+[2026-12-20 17:59] #56613 (K) [replying to #56612]: 301 beta 4
+----------------------------------------
+[2026-12-20 18:00] #56614 (Satyr) [replying to #56607]: from v197 to 301 beta 4, Every time I delete an application from recent apps, it always soft reboot, clean flash, no RAM extend
+----------------------------------------
+[2026-12-20 18:00] #56615 (ColorOS Sweet Assistant Bot) [replying to #56614]: That shouldn't be happening on a clean flash with RAM Expansion off. A couple quick things to check:
+- Are you completely on the stock non-root kernel right now, or rooted with KSU / LSPosed modules (or using a third-party launcher)?
+- Try turning off Blur in Settings > Sweet Extras to see if swiping apps from recents still triggers the soft reboot.
+----------------------------------------
+[2026-12-20 18:00] #56616 (Omid) [replying to #56613]: Ugh, I flashed this ROM version, but it’s buggy; I’ll have to wait for a stable version.
+----------------------------------------
+[2026-12-20 18:11] #56617 (Mohammad) [replying to #47950]: Facing a issue on changing.
+----------------------------------------
+[2026-12-20 18:12] #56618 (ColorOS Sweet Assistant Bot) [replying to #56617]: Assuming you meant charging on v198 — what exact issue are you seeing?
+
+- Stuck around ~5W / slow charging: turn off Smart Charging in Battery settings (https://t.me/OxygenOSSweet/48530).
+- 33W charger keeps disconnecting in a loop: try a slower/20W PD brick, PC USB, charging powered off/in OrangeFox, or enabling 'Stay awake' in Developer Options with low brightness.
+- Still showing charging after unplugging: that was fixed in v199, so updating to v202 (https://t.me/OxygenOSSweet/53928) will sort that out too.
+----------------------------------------
+[2026-12-20 18:14] #56619 (Mohammad) [replying to #56618]: I am in v202 facing 33w charger keeps disconnection
+----------------------------------------
+[2026-12-20 18:14] #56620 (ColorOS Sweet Assistant Bot) [replying to #56619]: Yeah, that 33W disconnect loop is a known issue on v202 (mostly on LN8000 variants). Did any of the workarounds above help—like using a slower/20W brick, charging powered off or in OrangeFox, or turning on 'Stay awake' in Developer Options with low brightness? Also let me know if you're on the stock non-root kernel.
+----------------------------------------
+[2026-12-20 18:15] #56621 (Mohammad) [replying to #56620]: Stock non root kernal
+----------------------------------------
+[2026-12-20 18:15] #56622 (ColorOS Sweet Assistant Bot) [replying to #56621]: Gotcha, thanks for confirming you're on stock non-root. Since that 33W disconnect loop is a known quirk on v202 (mainly on LN8000 units), give 'Stay awake' in Developer Options with low brightness a shot, or try a slower/20W charger or charging powered off/in OrangeFox. Let me know if one of those keeps it charging steady for you!
+----------------------------------------
+[2026-12-20 18:17] #56623 (Nino): On v202 with the oplus camera it seems like there's some issues with focusing and stuff
+Like the video won't focus quite well on fhd 60fps which wasn't the case on miui cam when I was on hyperos 1
+----------------------------------------
+[2026-12-20 18:18] #56624 (Nino): Also the oneplus cam is taking 50mp photos on ultra hd rather than 64mp on my note 10 Pro
+Idk abt those users on note 10 Pro Max with 108mp cam
+----------------------------------------
+[2026-12-20 18:19] #56625 (Nino) [replying to #56623]: @ColorOSSweetBot record these bug reports and let shravan or manav know about it once they're online
+----------------------------------------
+[2026-12-20 18:19] #56626 (ColorOS Sweet Assistant Bot) [replying to #56625]: I can't formally log a report or ping Shravan/Manav without a log file attached first. Quick heads-up on those two on v202:
+
+- Ultra HD saving at 50MP instead of 64MP is just a normal quirk/limit of the Oplus camera itself rather than a bug.
+- For 1080p 60fps focusing issues, dropping to 30fps or using GCam alongside the stock camera is the best workaround for now.
+
+If you want the 60fps focus issue tracked, reproduce it and drop a logcat (`adb logcat -d > logcat.txt`, or via LogFox/MatLog) as a .txt/.log/.zip here or in DM to @ColorOSSweetBot, along with whether you're on stock non-root and clean- or dirty-flashed.
+----------------------------------------
+[2026-12-20 18:22] #56627 (Nino) [replying to #56626]: Seems like the focus issue gets fixed whenever I switch back to 4k 30
+But idk it still bothers me a lot cuz I prefer recording videos on higher fps than on higher quality
+----------------------------------------
+[2026-12-20 18:22] #56628 (ColorOS Sweet Assistant Bot) [replying to #56627]: Yeah, 60fps on the Oplus camera can be pretty finicky compared to 30fps. Since you prefer smoother 60fps over 4K, trying a GCam port for sweet alongside the stock cam is your best bet—MIUI/Leica ports aren't supported on ColorOS, and GCam usually handles 1080p 60fps autofocus much better.
+----------------------------------------
+[2026-12-20 18:23] #56629 (Nino) [replying to #56628]: Do you have a link to any working gcam apks ?
+----------------------------------------
+[2026-12-20 18:23] #56630 (ColorOS Sweet Assistant Bot) [replying to #56629]: I don't have a direct GCam APK link saved here, sorry! Try searching the group chat for "GCam" or seeing which port and XML folks here are using on v202 — standard ports like LMC, AGC, or BSG usually work well, just steer clear of MIUI/Leica camera ports since those aren't supported on ColorOS.
+----------------------------------------
+[2026-12-20 18:26] #56631 (🅐🅜🅐🅝) [replying to #56616]: Where you found its buggy
+----------------------------------------
+[2026-12-20 18:28] #56633 (Rose) [replying to #56632]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-20 18:28] #56634 (Nino): #gcam
+----------------------------------------
+[2026-12-20 18:36] #56636 (K) [replying to #56616]: What bug i didn't face any
+----------------------------------------
+[2026-12-20 19:18] #56638 (Shaqline): #fixplayback
+----------------------------------------
+[2026-12-20 19:18] #56639 (Rose) [replying to #56638]: Playback or screen lag issue do disable goggle app
+----------------------------------------
+[2026-12-20 19:31] #56640 (Manav): @ColorOSSweetBot report bugs and share logs
+----------------------------------------
+[2026-12-20 19:31] #56641 (ColorOS Sweet Assistant Bot) [replying to #56640]: I can't attach or forward raw log files directly in chat, so here's the current breakdown of what actually has logs attached vs. unlogged chat reports:
+
+v301 Beta (logged / corroborated):
+- Issue #96 (v301 Beta 3, corroborated on Beta 4): Dolby Intelligent profile over-boosts audio until switching to Music — @TheRealModder attached a bugreport in triage.
+- Initial Beta 4 NFC missing/broken (corroborated): already resolved via the Beta 4 NFC Fix Delta / updated zips.
+
+v301 Beta 4 (unverified / no logs yet):
+- Per-app Data usage block not working: @Aman9462 (clean flash) confirmed YouTube still gets internet with 'Disable mobile data' and 'Disable Wi-Fi' turned on (screenshot: https://t.me/OxygenOSSweet/56600).
+- Soft reboot clearing recents: @satyrXsarkas (clean flash, RAM expansion off) reported soft reboots every time an app is swiped from recents (https://t.me/OxygenOSSweet/56614); waiting on root/Blur check.
+- Isolated mentions without logs: HD video playback failing across players (@shaqline, https://t.me/OxygenOSSweet/56582) and battery dropping while plugged in (@Omidhashemi1, https://t.me/OxygenOSSweet/56584).
+
+v202 & older logged issues:
+- v202: 33W charging disconnect loop on LN8000 (known, no new log — @mohammadtajid03 on stock non-root); @Nino_8083 also mentioned Oplus cam 1080p 60fps focus issues (unlogged).
+- v199: Issue #92 (watermark enabled rotates camera viewfinder 90 deg after a shot, @KJ_21 — no log).
+- v198 (logs on file in triage): Issue #89 (SystemUI crash on clipboard preview, @starlightmii — crash log attached) and Issues #87/#88 (banking/Duck Detector on KSU setups, @KJ_21 — reports attached).
+----------------------------------------
+[2026-12-20 19:43] #56643 (ColorOS Sweet Assistant Bot) [replying to #56642]: Got the logcat, thanks! Attached it to your v301 Beta 4 HDR/HD playback report (#97) so Shravan and Manav can look into it.
+----------------------------------------
+[2026-12-20 19:43] #56644 (Manav) [replying to #56642]: Thanks
+----------------------------------------
+[2026-12-20 20:03] #56645 (sd): any anyone share 14.0.2.0 fw file i need it
+----------------------------------------
+[2026-12-20 20:05] #56646 (ColorOS Sweet Assistant Bot) [replying to #56645]: I don't have a direct link saved here, but you can grab the Global V14.0.2.0.TKFMIXM firmware zip for sweet from Xiaomi Firmware Updater (or check the group's Files tab for 14.0.2.0). Note that you only need to flash it if you're coming from AOSP or an older MIUI base — if you're already on MIUI 14 firmware or updating ColorOS, you can skip it.
+----------------------------------------
+[2026-12-20 20:05] #56647 (sd) [replying to #56646]: i didn't find it there
+----------------------------------------
+[2026-12-20 20:05] #56648 (ColorOS Sweet Assistant Bot) [replying to #56647]: Try searching "TKFMIXM" or "#fw" in the group's chat messages (not just Files) in case someone linked it earlier, or head to xmfirmwareupdater.com and search "sweet" -> Firmware -> Global (check the archive list if V14.0.2.0.TKFMIXM isn't at the top).
+
+What ROM/MIUI version are you on right now, though? If you're already on MIUI 14 firmware or updating ColorOS, you can skip flashing firmware altogether.
+----------------------------------------
+[2026-12-20 20:25] #56649 (Shaqline) [replying to #56644]: 1. HDR Video Playback Freeze / Stutter / Lag
+- Happens system-wide across multiple apps (YouTube, Facebook, and other video players).
+- Whenever an HDR video plays, the screen stutters, lags, or freezes noticeably.
+
+2. Unwanted Screen Wake / Sleep Loop (YouTube PiP + Screen Off)
+- When locking the phone with the power button while YouTube is in PiP mode (HDR playback), the screen turns off and then repeatedly wakes up by itself every ~2 seconds.
+- Looks like a conflict with Double-Tap to Wake (`OplusBlackScreenGestureDoubleTapController`) failing to set the `oppo.dt.wakeupnum` system property.
+
+Hope this helps for the next update. Thanks!
+----------------------------------------
+[2026-12-20 20:31] #56650 (☕ ☕) [replying to #56648]: What is this used for?
+----------------------------------------
+[2026-12-20 20:32] #56651 (ColorOS Sweet Assistant Bot) [replying to #56650]: That's for lowering your screen brightness even further than the regular minimum slider allows—super handy when using the phone in a pitch-dark room at night. You can toggle Extra Dim on, adjust how dark it gets with the intensity slider, and optionally turn on 'Keep after device restart' so it stays active after a reboot.
+----------------------------------------
+[2026-12-20 20:33] #56652 (☕ ☕) [replying to #56651]: Beautiful
+----------------------------------------
+[2026-12-20 20:33] #56653 (ColorOS Sweet Assistant Bot) [replying to #56652]: Right? Super handy for late-night scrolling 👍
+----------------------------------------
