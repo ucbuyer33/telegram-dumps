@@ -1499,7 +1499,7 @@ Should I change?
 ----------------------------------------
 [2026-11-24 10:20] #43499 (Rose): Hey there Hx4zh, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
-[2026-11-24 10:24] #43501 (odwa #ColorOs17) [replying to #43206]: do the AI work?
+[2026-11-24 10:24] #43501 (2rkizz #ColorOs17) [replying to #43206]: do the AI work?
 ----------------------------------------
 [2026-11-24 10:26] #43503 (Rose): Hey there R, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
@@ -1521,17 +1521,17 @@ Should I change?
 ----------------------------------------
 [2026-11-24 10:56] #43512 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #43488]: Which ksunext bro?
 ----------------------------------------
-[2026-11-24 10:57] #43514 (odwa #ColorOs17) [replying to #43206]: one more thing, after I installed that update - my fingerprint stop working
+[2026-11-24 10:57] #43514 (2rkizz #ColorOs17) [replying to #43206]: one more thing, after I installed that update - my fingerprint stop working
 ----------------------------------------
 [2026-11-24 10:57] #43515 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #43514]: Use latest one
 ----------------------------------------
-[2026-11-24 10:57] #43516 (odwa #ColorOs17) [replying to #43206]: when I try to create new one it leaves back to menu where fingerprint and face id controls
+[2026-11-24 10:57] #43516 (2rkizz #ColorOs17) [replying to #43206]: when I try to create new one it leaves back to menu where fingerprint and face id controls
 ----------------------------------------
-[2026-11-24 10:58] #43517 (odwa #ColorOs17) [replying to #43515]: latest what? update?
+[2026-11-24 10:58] #43517 (2rkizz #ColorOs17) [replying to #43515]: latest what? update?
 ----------------------------------------
 [2026-11-24 10:58] #43518 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #43517]: From system updater
 ----------------------------------------
-[2026-11-24 10:58] #43519 (odwa #ColorOs17) [replying to #43206]: i already use it
+[2026-11-24 10:58] #43519 (2rkizz #ColorOs17) [replying to #43206]: i already use it
 ----------------------------------------
 [2026-11-24 10:58] #43520 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #43519]: Show me your version
 ----------------------------------------
@@ -1582,11 +1582,11 @@ Should I change?
 ** Important notes**
  - If you previously enrolled fingerprints on an earlier build and experience unlock issues after updating, re-enroll your fingerprints in Settings.
 ----------------------------------------
-[2026-11-24 11:01] #43525 (odwa #ColorOs17) [replying to #43520]: here
+[2026-11-24 11:01] #43525 (2rkizz #ColorOs17) [replying to #43520]: here
 ----------------------------------------
 [2026-11-24 11:01] #43527 (OxygenOSSweet): We'll release the OTA update once everything is confirmed stable by the users.
 ----------------------------------------
-[2026-11-24 11:06] #43528 (odwa #ColorOs17) [replying to #43524]: it blocks my ip
+[2026-11-24 11:06] #43528 (2rkizz #ColorOs17) [replying to #43524]: it blocks my ip
 ----------------------------------------
 [2026-11-24 11:08] #43529 (OxygenOSSweet) [replying to #43528]: lmk now
 ----------------------------------------
@@ -1594,7 +1594,7 @@ Should I change?
 ----------------------------------------
 [2026-11-24 11:08] #43531 (macchiato): thanks for the quick update tho
 ----------------------------------------
-[2026-11-24 11:09] #43532 (odwa #ColorOs17) [replying to #43529]: now its better
+[2026-11-24 11:09] #43532 (2rkizz #ColorOs17) [replying to #43529]: now its better
 ----------------------------------------
 [2026-11-24 11:09] #43533 (macchiato): why not push it via OTA?
 ----------------------------------------
@@ -1604,11 +1604,11 @@ Should I change?
 And face unlock is fixed 
 Ksu is working
 ----------------------------------------
-[2026-11-24 11:15] #43537 (odwa #ColorOs17) [replying to #43531]: if its an update, can I install it without full wipe of system?
+[2026-11-24 11:15] #43537 (2rkizz #ColorOs17) [replying to #43531]: if its an update, can I install it without full wipe of system?
 ----------------------------------------
 [2026-11-24 11:15] #43538 (OxygenOSSweet) [replying to #43537]: You mean if you can dirty flash? Yes
 ----------------------------------------
-[2026-11-24 11:16] #43539 (odwa #ColorOs17) [replying to #43538]: yes, just push it through adb sideload on the already existing os on phone
+[2026-11-24 11:16] #43539 (2rkizz #ColorOs17) [replying to #43538]: yes, just push it through adb sideload on the already existing os on phone
 ----------------------------------------
 [2026-11-24 11:16] #43540 (OxygenOSSweet): Lmk if any more bugs by tonight, will release OTA update to everyone
 ----------------------------------------
@@ -1630,7 +1630,7 @@ Ksu is working
 ----------------------------------------
 [2026-11-24 11:29] #43552 (Yo) [replying to #43527]: ota ready?
 ----------------------------------------
-[2026-11-24 11:29] #43553 (odwa #ColorOs17) [replying to #43547]: Will there be any modifications or custom features in future releases?
+[2026-11-24 11:29] #43553 (2rkizz #ColorOs17) [replying to #43547]: Will there be any modifications or custom features in future releases?
 ----------------------------------------
 [2026-11-24 11:31] #43554 (OxygenOSSweet) [replying to #43553]: Use modules for that, currently have no plans to ship them.
 ----------------------------------------
@@ -1968,7 +1968,7 @@ YouTube module
 ----------------------------------------
 [2026-11-24 16:30] #43794 (Aguilar): NFC works well, but not in Quick Access
 ----------------------------------------
-[2026-11-24 16:32] #43795 (odwa #ColorOs17): best OS ever I think
+[2026-11-24 16:32] #43795 (2rkizz #ColorOs17): best OS ever I think
 ----------------------------------------
 [2026-11-24 16:38] #43798 (! DARK) [replying to #43797]: Clear data bro
 ----------------------------------------
@@ -16913,11 +16913,11 @@ It might be a reason because I watched a video in which some OnePlus flagship do
 ----------------------------------------
 [2026-12-05 15:44] #50446 (ColorOS Sweet Assistant Bot) [replying to #50445]: Open Settings, type "Lift to wake" (or "Raise to wake") into the search bar at the top, and toggle it off from there.
 ----------------------------------------
-[2026-12-05 16:00] #50447 (odwa #ColorOs17): i cant find stabilization in camera, does os have it?
+[2026-12-05 16:00] #50447 (2rkizz #ColorOs17): i cant find stabilization in camera, does os have it?
 ----------------------------------------
 [2026-12-05 16:01] #50448 (ColorOS Sweet Assistant Bot) [replying to #50447]: If you don't see a steady/stabilization icon in Video mode, the built-in ColorOS camera port likely doesn't expose it on sweet (sweet doesn't have OIS either, and a few stock camera modes aren't supported here). Your best bet for stabilized video is pairing it with GCam — it works well alongside the stock camera.
 ----------------------------------------
-[2026-12-05 16:03] #50449 (odwa #ColorOs17) [replying to #50448]: i installed gcam, lmc 8.2 something like this, but it doesnt work, or i got wrong version
+[2026-12-05 16:03] #50449 (2rkizz #ColorOs17) [replying to #50448]: i installed gcam, lmc 8.2 something like this, but it doesnt work, or i got wrong version
 ----------------------------------------
 [2026-12-05 16:03] #50450 (ColorOS Sweet Assistant Bot) [replying to #50449]: LMC 8.2 is pretty old and tends to crash or act up on newer ColorOS builds. Try a newer GCam like LMC 8.4 (R18) or AGC/BigKaka with a sweet config — and if the default APK crashes or can't see all lenses, try an `aweme` or `snapcam` package variant.
 
@@ -30760,4 +30760,219 @@ request through a new supercall. On a kernel with a...
 [Workflow run](https://github.com/KernelSU-Next/KernelSU-Next/actions/runs/47655699097)
 ----------------------------------------
 [2026-12-20 11:27] #56497 (KamuJahat21) [replying to #56488]: Use sukisu 35102-6
+----------------------------------------
+[2026-12-20 11:41] #56499 (Mehedi Hasan) [replying to #56498]: Ata ?
+----------------------------------------
+[2026-12-20 11:41] #56500 (ColorOS Sweet Assistant Bot) [replying to #56498]: Na bro, screenshot-er oita 'Raise to wake' (phone haate nile screen on hoy) — oita charging disconnect-er jonno kaaj korbe na, borong off rakhai bhalo (battery bachay).
+
+Amader dorkar 'Stay awake' toggle-ta, jeta Developer Options-er vitore thake:
+1. Agey Settings > About device > Version-e giye Build number 7 bar tap kore Developer Options on korun (jodi agey theke on na thake).
+2. Tarpor Settings-er search bar-e "Stay awake" likhe search din, ba Additional settings > Developer options-e giye ekdom shurur dike paben.
+
+Oita on korle charge deyar somoy screen off hobe na — brightness-ta ekdom komiye charge diben.
+----------------------------------------
+[2026-12-20 11:42] #56501 (Mehedi Hasan) [replying to #56500]: Developer option a to khujlam pailam na to
+----------------------------------------
+[2026-12-20 11:42] #56502 (ColorOS Sweet Assistant Bot) [replying to #56501]: Onek somoy main Settings search-e Developer Options-er vitore thaka option show kore na, ba ColorOS-e naam ektu alada thakte pare. Developer Options-er ekdom uporer diker ekta screenshot dile dekhe bolte parbo oikhane 'Stay awake' ache kina.
+
+Ar oita khuje na pele jhamela charai Settings > Display & brightness > Auto screen off 10 ba 30 minute kore brightness komiye charge dite paren — charge shesh hole abar aager moto kore niyen.
+----------------------------------------
+[2026-12-20 11:43] #56504 (Mehedi Hasan) [replying to #56503]: Ata?
+----------------------------------------
+[2026-12-20 11:43] #56505 (ColorOS Sweet Assistant Bot) [replying to #56503]: Haa bro, ekdom oitai! ColorOS-e 'Stay awake'-er naam 'Keep screen on while charging' deya thake. Green mark kora oi toggle-ta ON kore, screen brightness komiye charge diye dekho.
+
+Charge shesh hole ba kono banking/GPay app problem korle Developer Options-ta abar off kore rakhlei hobe.
+----------------------------------------
+[2026-12-20 11:46] #56506 (Jayse): Min. Padahal udah full integrity tapi dana masih kedetek root
+----------------------------------------
+[2026-12-20 11:47] #56507 (ColorOS Sweet Assistant Bot) [replying to #56506]: Play Integrity lolos aja kadang belum cukup buat DANA bro, soalnya DANA juga ngecek hal lain di luar integritas (kayak mount root, aplikasi manager, atau Developer Options).
+
+Coba cek beberapa hal ini di setup KSU-Next kamu:
+1. Di KernelSU Next Manager, pastiin opsi Umount modules udah ON buat aplikasi DANA (akses root tetap mati), dan aktifin juga Umount modules by default di Settings KSU-Next.
+2. Matiin Developer Options & USB Debugging, terus hapus folder/APK sisa root atau recovery (kayak TWRP, OrangeFox, Magisk, atau APK manager di Download) dari penyimpanan internal.
+3. Kalau pakai modul integritas tambahan di KSU-Next (PIF/Tricky Store), hapus aja karena bawaan ROM udah ada. Kalau pakai LSPosed, pastiin DANA nggak dicentang di scope dan pakai Hide My Applist (HMA) buat nyembunyiin aplikasi root manager dari DANA.
+4. Cek Sweet Extras > Play Integrity & Targets > Target Apps, set mode target DANA ke Auto kalau perlu, terus Clear Data DANA dan reboot.
+
+Kalau masih kedetek juga, sekarang modul apa aja yang terpasang di KSU-Next?
+----------------------------------------
+[2026-12-20 11:51] #56508 (adii.) [replying to #56506]: bisa ini pak
+----------------------------------------
+[2026-12-20 11:52] #56509 (Jayse) [replying to #56508]: Tutor om
+----------------------------------------
+[2026-12-20 11:53] #56510 (adii.) [replying to #56509]: pake keybox yurikey77 doang, ada di files grup
+----------------------------------------
+[2026-12-20 11:54] #56511 (Jayse) [replying to #56510]: Flash dimana?
+----------------------------------------
+[2026-12-20 11:54] #56512 (adii.) [replying to #56511]: tinggal import
+
+System & update > Sweet Extras
+----------------------------------------
+[2026-12-20 11:57] #56513 (Ufone): how to root v 202
+----------------------------------------
+[2026-12-20 11:57] #56514 (Jayse) [replying to #56512]: 😢Masih
+----------------------------------------
+[2026-12-20 11:58] #56515 (ColorOS Sweet Assistant Bot) [replying to #56513]: v202 ships non-rooted by default (and Magisk isn't supported). To root v202:
+1. Back up your stock boot/dtbo in OrangeFox first.
+2. Flash the `COS17-VantomKernel-sweet-ksu` zip in OrangeFox (avoid the `20261129` KSU zip on v202 as it has battery drain regressions, and don't use KernelSU Next on v202).
+3. Reboot and install SukiSU Nova Manager.
+
+If you use banking apps or Play Integrity, enable UMOUNT for Play Services, Play Store, and your banking apps, and skip external integrity modules since Play Integrity is already built in.
+----------------------------------------
+[2026-12-20 11:58] #56516 (ColorOS Sweet Assistant Bot) [replying to #56514]: Kalau setelah import keybox DANA masih kedetek root, coba cek beberapa hal ini bro (DANA lumayan sensitif):
+1. Di `Sweet Extras > Play Integrity & Targets`, coba set Target Apps ke mode `Auto`, tap `Restart GMS`, lalu reboot dan tunggu beberapa menit dalam kondisi online.
+2. Pastiin Developer Options & USB debugging dalam keadaan mati.
+3. Hapus folder `TWRP` / `OrangeFox` atau file APK manager (KSU/Magisk) yang masih nyangkut di Internal Storage.
+4. Pastiin `Umount modules` di manager KSU aktif buat DANA, Play Services, dan Play Store (dan pastikan tadi Manager-nya sudah update biar nggak mentok API mismatch), lalu clear data aplikasi DANA dan reboot.
+
+Kalau masih kena juga, kasih tau pesan error DANA-nya atau modul apa aja yang lagi kepasang.
+----------------------------------------
+[2026-12-20 12:05] #56520 (ColorOS Sweet Assistant Bot) [replying to #56518]: Kelihatan penyebabnya dari screenshot kamu bro:
+
+1. Di profil DANA (SS #2), `Profil Aplikasi` masih `Default` dan `Umount modul` masih **OFF**. Tap `Khusus` lalu nyalain `Umount modul` buat DANA (pastikan juga aktif buat Play Services & Play Store, atau nyalain `Umount modules by default` di Settings KSU-Next).
+2. Di tab Modul (SS #3), kamu aktifin `Zygisk Next` + `Vector` (Xposed). Pastikan DANA nggak masuk scope `Vector`, atau kalau masih ke-detect coba matiin dulu `Vector` & `Zygisk Next` karena DANA sensitif banget sama jejak Zygisk/Xposed.
+3. Di Target Apps (SS #1) DANA udah `Auto` — tinggal tap `Save` > `Restart GMS`, pastiin Developer Options & USB debugging mati, hapus folder `TWRP`/`OrangeFox` atau file APK manager di internal storage, clear data DANA, lalu reboot.
+----------------------------------------
+[2026-12-20 12:15] #56521 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #56519]: disable/ hapus vector/lsposed kalo mau ijo 3, ga usah pake modul2 lsposed
+----------------------------------------
+[2026-12-20 12:16] #56523 (Rose): Hey there Montoya, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-20 12:16] #56524 (Jayse) [replying to #56521]: Udah ku hapus semua modul dana ttp kedetek
+----------------------------------------
+[2026-12-20 12:17] #56525 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #56524]: kernel siapa
+----------------------------------------
+[2026-12-20 12:17] #56526 (Jayse) [replying to #56335]: Kernel ini
+----------------------------------------
+[2026-12-20 12:17] #56527 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): ge kendala di lsposed doank, gada lsposed semua bisa
+----------------------------------------
+[2026-12-20 12:18] #56530 (Manav): @ColorOSSweetBot any bugs reported on beta v4?
+----------------------------------------
+[2026-12-20 12:18] #56531 (ColorOS Sweet Assistant Bot) [replying to #56530]: Nothing new logged or corroborated on Beta 4 besides the initial Global sweet NFC bug (missing / wouldn't toggle on), which is already covered by the NFC fix delta and updated Beta 4 zips.
+
+Only other Beta 4 chatter recently was KSU-Next Manager API mismatch and DANA root-detection troubleshooting on a rooted setup, not a ROM bug. (Issue #96 for Dolby Intelligent profile over-boosting audio is still open from Beta 3, with no Beta 4 reports on it yet.)
+----------------------------------------
+[2026-12-20 12:19] #56532 (Manav): Okay cool
+----------------------------------------
+[2026-12-20 12:20] #56533 (yol) [replying to #56531]: apakah base cos versi 202 sama cos beta 3 beda?
+----------------------------------------
+[2026-12-20 12:20] #56534 (ColorOS Sweet Assistant Bot) [replying to #56533]: Iya bro, beda base:
+- v202 (Shravan): pakai base OP12 (recommended buat daily driver).
+- v301 Beta 3 / Beta 4 (Manav): pakai base OP15 (masih early test beta).
+
+Karena beda base, kalau mau pindah dari v202 ke v301 wajib clean flash + Format Data ('yes') di OrangeFox biar nggak bootloop atau hilang sinyal (https://t.me/OxygenOSSweet/54672).
+----------------------------------------
+[2026-12-20 12:22] #56535 (Jayse) [replying to #56529]: Pusing ga bisa bisa
+----------------------------------------
+[2026-12-20 12:23] #56536 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #56535]: di cos bawaan smua dah bisa, root atau pun enggak, brati ada yg lu rubah, klo di gua cuman lsposed doank bikin masalah
+----------------------------------------
+[2026-12-20 12:24] #56537 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #56535]: coba clean install, import keybox trus certified ps, cek ijo 3, pasang dana langsung
+----------------------------------------
+[2026-12-20 12:28] #56539 (ColorOS Sweet Assistant Bot) [replying to #56538]: Play Integrity-nya udah aman itu bro, udah tembus Strong (ijo 3). Kalau DANA masih kedetek meski modul udah dihapus semua, pastiin aja 3 hal ini beneran beres:
+1. Di KSU-Next Manager, profil DANA udah diubah ke Khusus dan **Umount modul** udah ON (di SS sebelumnya masih OFF), lalu **Clear data** DANA.
+2. **Opsi Developer** (Settings HP) dimatiin.
+3. Folder `TWRP` / `OrangeFox` dan file `.apk` manager di Internal Storage udah dihapus.
+
+Kalau masih tembus deteksi juga, kemungkinan DANA nge-detect environment root-nya — di boot stock non-root bawaan ROM harusnya langsung aman tanpa ribet.
+----------------------------------------
+[2026-12-20 13:29] #56541 (Amal): How is beta 4 friends
+----------------------------------------
+[2026-12-20 13:41] #56542 (muneer): @ColorOSSweetBot hey it shows charging even after disconnect the charger
+----------------------------------------
+[2026-12-20 13:41] #56543 (ColorOS Sweet Assistant Bot) [replying to #56542]: Try replugging the charger briefly or giving the phone a quick reboot — that usually clears the stuck charging icon.
+
+If you're still on v198 or an older build, that charging status bug was fixed in v199+, so updating to v202 should sort it out permanently. Which build and kernel are you running right now?
+----------------------------------------
+[2026-12-20 13:41] #56544 (KamuJahat21) [replying to #56535]: Gampang banget padahal dana, nggak diapa-apain juga bisa.
+----------------------------------------
+[2026-12-20 13:42] #56545 (yol) [replying to #56544]: di gw kedetek root
+----------------------------------------
+[2026-12-20 13:42] #56546 (yol): udh pke hma msih aja
+----------------------------------------
+[2026-12-20 13:43] #56547 (ColorOS Sweet Assistant Bot) [replying to #56546]: Kalau di v202 udah pakai HMA tapi DANA masih kedetek root, biasanya yang kebaca itu mount/LSPosed-nya bro. Coba cek berurutan:
+
+1. Di SukiSU Nova Manager, pastiin **Umount modules** aktif buat DANA, Play Services, dan Play Store — lalu pastiin DANA nggak masuk scope LSPosed. (LSPosed/Zygisk sering bikin DANA nyangkut, atau kalau mau tetap pakai bisa coba tambah modul IsolPolicy: https://t.me/OxygenOSSweet/44968)
+2. Matiin **Developer Options & USB debugging**, hapus folder `TWRP` / `OrangeFox` atau file APK manager di internal storage, terus **Clear data** DANA.
+3. Cek `Sweet Extras > Play Integrity & Targets` — pastiin Play Integrity tembus (kalau Labels kosong, set Target Apps ke `Auto`, tap `Restart GMS`, lalu reboot).
+
+Kalau masih kedetek, infoin aja setup kernel/root & modul apa aja yang kepasang sekarang.
+----------------------------------------
+[2026-12-20 13:47] #56548 (KamuJahat21) [replying to #56545]: Ini modul yang selalu saya pake, dana nggak pernah saya masukin ke tee simulator atau hma. 
+Di built in tricky store juga tetep di mode default
+----------------------------------------
+[2026-12-20 13:48] #56549 (ABK-RESELL): It's ok ..or I need to flash beta 4 for daily use
+----------------------------------------
+[2026-12-20 13:49] #56550 (ColorOS Sweet Assistant Bot) [replying to #56549]: Stick with the v202 branch for daily use — v202 is the recommended stable daily driver, while v301 Beta 4 is still an early test beta.
+
+If you move from v200/v202 to v301, you'd also need to clean flash with Format Data ('yes') since it's on a different base (https://t.me/OxygenOSSweet/54672). You're better off just updating from v200 to v202 via https://t.me/OxygenOSSweet/53928 or https://ota.serverhive.in.
+----------------------------------------
+[2026-12-20 14:13] #56551 (kuraiblade09): @ColorOSSweetBot  changlog for v202
+----------------------------------------
+[2026-12-20 14:14] #56552 (ColorOS Sweet Assistant Bot) [replying to #56551]: For v200–v202 specifically, the changelog is:
+- Updated banking and security app compatibility
+- Fixed Microsoft Authenticator compatibility
+
+If you're coming from v198 or older, you'll also get the v199 fixes (charging unplug detection, battery/power efficiency, smoother animations on 6GB RAM models, and camera/audio stability improvements).
+
+Download / delta links: https://t.me/OxygenOSSweet/53928 (or https://ota.serverhive.in)
+----------------------------------------
+[2026-12-20 14:18] #56553 (Shiven): How to increase battery life btw
+----------------------------------------
+[2026-12-20 14:34] #56554 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #56548]: ternak module integrity
+----------------------------------------
+[2026-12-20 14:36] #56556 (🅐🅜🅐🅝) [replying to #56532]: Network access is not working bro
+----------------------------------------
+[2026-12-20 14:37] #56557 (ColorOS Sweet Assistant Bot) [replying to #56556]: Which build are you on (v301 Beta 4 or v202), and is it mobile signal/data not working, Wi-Fi, or per-app network access? If you moved from v202 to v301 Beta (or switched regions) without a clean flash + Format Data ('yes'), losing mobile signal is a known side effect — clean flashing fixes it (https://t.me/OxygenOSSweet/54672). Otherwise let me know if toggling Airplane mode or checking your SIM/APN settings shows anything.
+----------------------------------------
+[2026-12-20 14:38] #56558 (🅐🅜🅐🅝) [replying to #56557]: Beta 4 i already shared screenshot above regarding issue
+----------------------------------------
+[2026-12-20 14:38] #56559 (ColorOS Sweet Assistant Bot) [replying to #56558]: Gotcha — that earlier screenshot isn't showing up in this thread for me. Reply directly to the photo or re-drop it here so I can take a look, and let me know if you clean-flashed Beta 4 (with Format Data) or dirty-flashed from v202/Beta 3.
+----------------------------------------
+[2026-12-20 14:39] #56560 (🅐🅜🅐🅝) [replying to #56559]: Clean flash
+----------------------------------------
+[2026-12-20 14:39] #56561 (ColorOS Sweet Assistant Bot) [replying to #56560]: Got it, clean flash on Beta 4 rules out a cross-base dirty flash issue. Could you re-drop that screenshot here (or clarify whether it's mobile signal/data, Wi-Fi, or the per-app Network access toggle that's broken), and let me know if you're on Global (sweet) or India (sweetin) and stock kernel or rooted?
+----------------------------------------
+[2026-12-20 14:41] #56562 (🅐🅜🅐🅝): Ignore this it is not major issue mai bus issue report karna chahta tha taaki stable release ke time bugless ho @ManavR_1 @ColorOSSweetBot
+----------------------------------------
+[2026-12-20 14:43] #56563 (ColorOS Sweet Assistant Bot) [replying to #56562]: Got it bro, appreciate the heads-up! Whenever you get a sec, just reply directly to that earlier screenshot (or drop a 1-liner on which Network Access option acted up) so Manav can easily spot it before stable.
+----------------------------------------
+[2026-12-20 14:58] #56565 (Rose): Hey there Amir, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-20 15:50] #56566 (Jax) [replying to #56550]: Should i update v198 to v202?
+----------------------------------------
+[2026-12-20 15:50] #56567 (ColorOS Sweet Assistant Bot) [replying to #56566]: Yeah, definitely worth updating — v202 is the current recommended daily driver. Coming from v198, you'll pick up the v199 fixes (charging unplug detection, battery efficiency, camera/audio stability, and smoother animations on 6GB models) along with the v200–v202 banking and Microsoft Authenticator updates.
+
+There's a direct v198-to-v202 delta (~202 MB) in Shravan's post (https://t.me/OxygenOSSweet/53928) or on https://ota.serverhive.in:
+- Stock non-root: install the delta via Local Install in Software Update or flash it in OrangeFox (keeps data).
+- Rooted / modified partitions: disable all SukiSU/LSPosed modules first and dirty-flash the full v202 zip in OrangeFox instead (deltas throw E3001 on modified partitions), then boot once on stock before re-flashing KSU.
+----------------------------------------
+[2026-12-20 15:51] #56568 (Jax) [replying to #56567]: On my v198 my kernal is different form stoke if i update v198 to v202 then my kernal is default?
+----------------------------------------
+[2026-12-20 15:52] #56569 (ColorOS Sweet Assistant Bot) [replying to #56568]: Yep, updating puts you back on the stock non-root kernel by default — just make sure you dirty-flash the full v202 zip in OrangeFox (keeping data) instead of the delta, since deltas fail with E3001 when boot/kernel is modified (https://t.me/OxygenOSSweet/53928).
+
+A couple quick heads-ups before you flash:
+- If you're rooted with SukiSU/LSPosed modules, disable all modules first so you don't bootloop, then boot once on the stock kernel before re-flashing KSU.
+- If you're running a custom kernel for a third-party replacement screen, stock kernel won't have touch — reboot right back to OrangeFox after flashing v202 and reflash your display kernel zip.
+----------------------------------------
+[2026-12-20 16:03] #56570 (M): How can I change font to misans
+----------------------------------------
+[2026-12-20 16:04] #56571 (ColorOS Sweet Assistant Bot) [replying to #56570]: MiSans isn't included in ColorOS's built-in font picker or Theme Store by default. On non-root, you can try applying a MiSans .ttf through zFont 3 (using the Theme Store method, though it can be hit-or-miss depending on region/Theme Store version); if you're already rooted on SukiSU, a systemless MiSans font module is usually the easiest route.
+----------------------------------------
+[2026-12-20 16:11] #56573 (Rose): Hey there Bulan Sutena, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-20 16:18] #56574 (Shaqline) [replying to #56335]: YT and FB HDR video problem. Any solution?
+----------------------------------------
+[2026-12-20 16:19] #56575 (ColorOS Sweet Assistant Bot) [replying to #56574]: If HDR videos look washed out or greyed out, try turning on Disable HW overlays in Developer Options (see https://t.me/OxygenOSSweet/48115). Note that it resets after a reboot, so you'll need to toggle it back on if you restart.
+
+If you're seeing something else like black screen, stutter, or crashes on Beta 4 instead of washed-out colors, let me know what happens.
+----------------------------------------
+[2026-12-20 16:23] #56576 (Shaqline) [replying to #56575]: When this is turned on and HDR video is played, the brightness automatically drops and then returns to normal.
+----------------------------------------
+[2026-12-20 16:23] #56577 (ColorOS Sweet Assistant Bot) [replying to #56576]: With Disable HW overlays on, do the HDR colors look normal now aside from that brightness dip?
+
+Try turning off Auto-brightness while playing an HDR clip to see if that stops the brightness jump, and check if the same drop happens with Disable HW overlays turned back off. Also let me know if you clean-flashed Beta 4 and whether you're on the original panel or a replacement screen.
+----------------------------------------
+[2026-12-20 16:25] #56578 (Shaqline) [replying to #56577]: Og panel
+----------------------------------------
+[2026-12-20 16:25] #56579 (ColorOS Sweet Assistant Bot) [replying to #56578]: Gotcha, good to know it's the original panel. Do the HDR colors look normal now with Disable HW overlays on, and does turning off Auto-brightness stop that brightness dip?
+----------------------------------------
+[2026-12-20 16:36] #56581 (Rose): Hey there Omid, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
