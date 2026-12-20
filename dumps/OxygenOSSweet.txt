@@ -1982,11 +1982,11 @@ YouTube module
 ----------------------------------------
 [2026-11-24 16:39] #43806 (OxygenOSSweet): Was just surfing insta
 ----------------------------------------
-[2026-11-24 16:42] #43808 (shi yu qi): Should I install?
+[2026-11-24 16:42] #43808 (shi yu qi.): Should I install?
 ----------------------------------------
-[2026-11-24 16:50] #43810 (shi yu qi): Already done sir
+[2026-11-24 16:50] #43810 (shi yu qi.): Already done sir
 ----------------------------------------
-[2026-11-24 16:55] #43811 (shi yu qi): Guys idk how to root with kernel for this rom I've never tried it before. Plzz help!!😢
+[2026-11-24 16:55] #43811 (shi yu qi.): Guys idk how to root with kernel for this rom I've never tried it before. Plzz help!!😢
 ----------------------------------------
 [2026-11-24 17:12] #43812 (Dev): By Default Banking Apps Working?
 ----------------------------------------
@@ -30037,4 +30037,727 @@ Laporan terpisah (belum terkonfirmasi luas):
 Once you flash the newer COS17-VantomKernel-sweet-ksu zip in OrangeFox, use SukiSU Nova Manager and enable UMOUNT for Play Services, Play Store, and your banking apps.
 ----------------------------------------
 [2026-12-20 03:06] #56232 (Mehedi Hasan) [replying to #56231]: Ami bujbo kivabe je ata 20261129 file na
+----------------------------------------
+[2026-12-20 03:06] #56233 (yol) [replying to #56231]: dana aman?
+----------------------------------------
+[2026-12-20 03:07] #56234 (ColorOS Sweet Assistant Bot) [replying to #56233]: Di v202 non-root umumnya aman selama Play Integrity tembus (cek/refresh keybox di Sweet Extras -> Attestation & Keybox kalau perlu). Pastikan aja Opsi Pengembang & USB debugging dimatiin, plus jangan ada folder/APK sisa root atau TWRP/OrangeFox di penyimpanan internal karena e-wallet Indo kayak DANA sensitif sama itu.
+----------------------------------------
+[2026-12-20 03:07] #56235 (yol) [replying to #56234]: lah ada yg ngetest kaga?
+----------------------------------------
+[2026-12-20 03:07] #56236 (ColorOS Sweet Assistant Bot) [replying to #56235]: Jujur di obrolan belakangan ini belum kelihatan yang konfirmasi tes DANA langsung di v202 — tadi baru ada yang tes myBCA di Beta 3 dan tembus strong. Secara sistem v200–v202 memang ada update kompatibilitas banking dan Play Integrity bawaannya aman, mungkin member Indo lain di sini ada yang lagi pakai DANA di v202 bisa bantu konfirmasi.
+----------------------------------------
+[2026-12-20 03:22] #56237 (Mehedi Hasan): @ColorOSSweetBot khuje passi na
+----------------------------------------
+[2026-12-20 03:22] #56238 (ColorOS Sweet Assistant Bot) [replying to #56237]: Amar kache newer KSU zip-er direct link nei bro, tai pathate parchi na. Group search ba Files tab-e `Vantom` likhe dekho — file-er name ba date-e `20261129` (Nov 29) thakle oita skip kore newer date-er `COS17-VantomKernel-sweet-ksu` zip nio, ar na pele ektu wait koro group-er keu/admin diye dibe.
+
+Ar sudhu custom font-er jonno hole root charai Theme Store ba zFont 3 (OPPO/ColorOS method) age try kore dekhte paro, tahole ar kernel flash korar dorkar porbe na.
+----------------------------------------
+[2026-12-20 03:44] #56240 (Mehedi Hasan) [replying to #56239]: Ata Flash korci
+----------------------------------------
+[2026-12-20 03:44] #56241 (ColorOS Sweet Assistant Bot) [replying to #56239]: Screenshot-e dekhchi tumi v202-te acho ar kernel `4.14.357-openela-VantomKernel` dekhachhe — tobe v202-er stock non-root kernel-eo ei same naam-i dekhay.
+
+- Jodi already KSU zip flash kore thako, tahole SukiSU Nova Manager app install kore open korlei bujhte parba root active ache kina (ar Play Services, Play Store, banking app-e UMOUNT on rekho).
+- Ar jodi ekhono flash na kore thako ar newer KSU zip khuje na pao, tahole ektu wait koro group-er keu/admin file-ta share kore dibe — tobe sudhu custom font-er jonno hole age root charai Theme Store ba zFont 3 (OPPO/ColorOS method) try kore dekho.
+----------------------------------------
+[2026-12-20 03:45] #56242 (Mehedi Hasan) [replying to #56241]: Ata ksu support Kore kintu fonta kaj Kore na
+----------------------------------------
+[2026-12-20 03:57] #56243 (therealmodder) [replying to #56235]: Tinggal set dana target apps di sweet extras settings nya ke auto
+
+Settings > System & Update > Sweet Extras > Target Apps > Choose Apps > klik tu dana dari default ke auto, selese
+----------------------------------------
+[2026-12-20 04:18] #56244 (Mehedi Hasan): @ColorOSSweetBot charge automatic chere disse abr hosse default kernel a
+----------------------------------------
+[2026-12-20 04:18] #56245 (ColorOS Sweet Assistant Bot) [replying to #56244]: Haan bro, v202-te kisu unit-e 33W fast charger diye charge korle ei disconnect-reconnect loop-ta known issue.
+
+Apatoto egulo use kore dekho:
+- Slower charger, 20W PD charger, ba PC USB diye charge koro
+- Phone off kore ba OrangeFox recovery-te rekhe charge koro
+- Athoba Developer Options-e 'Stay awake' on kore low brightness-e charge dite paro (unplug-er por icon atke thakle replug ba reboot korlei thik hobe)
+----------------------------------------
+[2026-12-20 04:19] #56246 (therealmodder) [replying to #55677]: i also got the dolby bug when doing a playback, the audio got boosted too much, and i had to switch to music profiles to make the sound normal again
+
+here is the bugreport.
+----------------------------------------
+[2026-12-20 04:20] #56247 (ColorOS Sweet Assistant Bot) [replying to #56246]: Got the bugreport, thanks! Filed this with your log for Shravan — lines up with what @kudodpkg ran into earlier on Beta 3's Intelligent profile. Are you on the Combined Hotfix Delta too, and seeing this on speakers or headphones?
+----------------------------------------
+[2026-12-20 04:21] #56248 (therealmodder) [replying to #56247]: i checked it only with speakers, that alone is already concerning.
+
+No i downloaded the full package and dirty flashed it from v301 beta 2 to beta 3
+----------------------------------------
+[2026-12-20 04:21] #56249 (ColorOS Sweet Assistant Bot) [replying to #56248]: Gotcha, updated the report with that. Since you're on the base Beta 3 zip without the Combined Hotfix Delta, that delta does include an audio/volume fix for Beta 3 — worth flashing to see if it tames the Intelligent profile too, and stick to the Music profile in the meantime if it still spikes.
+----------------------------------------
+[2026-12-20 04:22] #56250 (therealmodder) [replying to #56249]: wdym combined delta fix for beta 3? you mean this? https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-user-Beta2-to-Beta3-20261219-58d5693-delta.zip
+----------------------------------------
+[2026-12-20 04:22] #56251 (ColorOS Sweet Assistant Bot) [replying to #56250]: Nope, that one's just the Beta 2 → Beta 3 update delta (you're already on full Beta 3, so skip that).
+
+Manav R posted a separate Beta 3 Combined Hotfix Delta after the main Beta 3 release (https://t.me/OxygenOSSweet/55677) that includes the blur and volume fixes — I don't have its direct link handy, so search "Hotfix" or "Combined" in the group messages to grab it. Just make sure you didn't already flash the standalone blur hotfix first, or the combined delta will throw Error 1.
+----------------------------------------
+[2026-12-20 04:24] #56252 (therealmodder) [replying to #55801]: found it
+----------------------------------------
+[2026-12-20 04:35] #56253 (Manav): @ColorOSSweetBot what are the bugs reported for v301 beta?
+----------------------------------------
+[2026-12-20 04:35] #56254 (ColorOS Sweet Assistant Bot) [replying to #56253]: Here's what's been reported for v301 Beta 3 so far:
+
+Open / logged:
+- Dolby Intelligent profile over-boosting playback audio on speakers (Issue #96 — reported by @kudodpkg and @TheRealModder with a bugreport in https://t.me/OxygenOSSweet/56246; @TheRealModder is on base Beta 3 without your Combined Hotfix Delta yet, and switching to the Music profile makes it normal).
+
+Confirmed & already addressed by your Beta 3 hotfixes:
+- Missing High/Medium blur and Control Center animations.
+- Minimum volume steps being too loud.
+- Flashing note: flashing the Combined Hotfix Delta on top of the standalone Blur Hotfix Delta fails with Error 1 (needs a full/clean flash).
+
+Other notes:
+- Frosted Control Center transparency was mentioned by one user, which is expected behavior, and jumping from v202 or across regions still needs a clean flash with Format Data to avoid bootloops or no signal.
+----------------------------------------
+[2026-12-20 04:41] #56255 (Manav): Dropping a new beta build fixing all the issues reported by users
+----------------------------------------
+[2026-12-20 04:47] #56257 (N I T I N) [replying to #56255]: No issues faced I think
+----------------------------------------
+[2026-12-20 04:50] #56258 (Manav): **ColorOS 17 (OnePlus 15 IN **`17.0.2.301`**) — Beta 4 (**`user`**, SELinux Enforcing)**
+Build: `a849ab2` | Date: `2026-12-20`
+
+**Downloads**
+- **Full Beta 4 ROM (**`6.7 GB`**):** [ColorOS17-sweet-OP15-IN-user-17.0.2.301-Beta4-20261220-a849ab2.zip](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-user-17.0.2.301-Beta4-20261220-a849ab2.zip)
+  - SHA-256: `f5cbc01115e52f3f5bd5a91e07e84eaafd4707c21455bd8d524d00f4222d156a`
+- **Beta 3 → Beta 4 Delta (**`19 MB`**):** [ColorOS17-sweet-OP15-IN-user-Beta3-to-Beta4-20261220-a849ab2-delta.zip](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-user-Beta3-to-Beta4-20261220-a849ab2-delta.zip)
+  - SHA-256: `76241ebc2b274dabdbe5949a4c5b2d53ac84c8f37b42abf3aa7d55cc9b4aafa7`
+- **Optional KSU-Next Root Kernel (SELinux Enforcing, **`128 MB`**):** [ColorOS17-sweet-OP15-IN-v301-Beta4-KSU-enforcing-boot-20261220-a849ab2.img](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta4-KSU-enforcing-boot-20261220-a849ab2.img)
+  - SHA-256: `cad928103ee080cb3d65fbe3405b815206968be1df754f2d85465a7375a19825`
+
+**Changelog (Beta 3 → Beta 4)**
+- **Fixed High Blur & flagship animations:** Restored full High Blur and flagship Quick Settings animations on Blur Level 3 (Medium & Off tiers also behave as expected).
+- **Fixed speaker volume spikes & loud low-volume steps:**
+  - Softened the lowest speaker volume steps so quiet listening stays comfortable.
+  - Fixed sudden speaker volume over-boost when using Dolby **Smart** or **Movie** modes (clarity & dialogue enhancement remain active).
+- **Fixed NFC card recharge failures:** Improved NFC connection stability for multi-step card writes (such as transit card top-ups / recharges that previously failed mid-write while balance checks worked).
+
+**Upgrading from Beta 3**
+- Dirty flash either the **19 MB Delta ZIP** or the **Full Beta 4 ZIP** directly in recovery — seamless with **zero data wipe**.
+- If you use KernelSU-Next, flash the **Beta 4 KSU Enforcing **`boot.img` right after flashing the ROM/delta.
+----------------------------------------
+[2026-12-20 04:52] #56259 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #56258]: Wow 🥰
+----------------------------------------
+[2026-12-20 05:36] #56260 (Mehedi Hasan) [replying to #56258]: It,s good for daily usage?
+----------------------------------------
+[2026-12-20 05:36] #56261 (N I T I N) [replying to #56260]: asking or suggesting?
+----------------------------------------
+[2026-12-20 05:36] #56262 (Mehedi Hasan) [replying to #56261]: Asking
+----------------------------------------
+[2026-12-20 05:37] #56263 (N I T I N) [replying to #56262]: try first then
+----------------------------------------
+[2026-12-20 05:37] #56264 (Manav): Report me if u guys face any issues
+----------------------------------------
+[2026-12-20 05:37] #56265 (N I T I N): U get the answers yourself
+----------------------------------------
+[2026-12-20 05:37] #56266 (Manav): I will push the stable update this week
+----------------------------------------
+[2026-12-20 05:37] #56267 (N I T I N) [replying to #56264]: Sunday hai Sunday
+----------------------------------------
+[2026-12-20 05:37] #56268 (Manav) [replying to #56267]: Haan toh?
+----------------------------------------
+[2026-12-20 05:37] #56269 (N I T I N) [replying to #56268]: Party krte hai na
+----------------------------------------
+[2026-12-20 05:38] #56270 (Manav) [replying to #56269]: Chal bata kya party karna hai
+----------------------------------------
+[2026-12-20 05:38] #56272 (N I T I N) [replying to #56270]: Kurkure or 10 wala cold drink
+----------------------------------------
+[2026-12-20 05:38] #56273 (N I T I N): Nhi tho momo kha lete hai
+----------------------------------------
+[2026-12-20 05:38] #56274 (Manav): Aaja 🤣
+----------------------------------------
+[2026-12-20 05:39] #56275 (N I T I N) [replying to #56274]: kaha rehta hai tu
+----------------------------------------
+[2026-12-20 05:39] #56276 (Manav) [replying to #56275]: Chennai
+----------------------------------------
+[2026-12-20 05:39] #56277 (N I T I N) [replying to #56276]: noida
+----------------------------------------
+[2026-12-20 05:39] #56278 (Manav): Koi na zepto karwade
+----------------------------------------
+[2026-12-20 05:39] #56279 (N I T I N): abe yrr charges letaa hai
+----------------------------------------
+[2026-12-20 05:40] #56280 (Satyr) [replying to #56258]: I failed to flash using delta 19 mb. but succeeded with full beta 6.7 gb
+----------------------------------------
+[2026-12-20 05:44] #56281 (Manav) [replying to #56280]: What was the error?
+----------------------------------------
+[2026-12-20 05:45] #56282 (! DARK) [replying to #56281]: Mujhe to kuch problem nhi aii
+----------------------------------------
+[2026-12-20 05:45] #56283 (! DARK) [replying to #56281]: Ek baat bta ksu file flash krne k bad bank app work nhi krenge?
+----------------------------------------
+[2026-12-20 05:46] #56284 (Manav): Check and find out
+----------------------------------------
+[2026-12-20 05:47] #56285 (ColorOS Sweet Assistant Bot) [replying to #56283]: Kaam karte hain, bas setup sahi rakhna padta hai: KSU manager me Play Services, Play Store aur apni banking apps ke liye UMOUNT on rakhna (aur LSPosed use karo to unhe scope se bahar rakhna). Extra PIF/Zygisk/Tricky Store modules mat flash karna kyunki Play Integrity built-in hai — bas Developer Options aur USB debugging off rakho, aur internal storage se purane TWRP/OrangeFox/root folders hata dena.
+----------------------------------------
+[2026-12-20 05:47] #56286 (Satyr) [replying to #56281]: error 1
+----------------------------------------
+[2026-12-20 05:47] #56287 (Lakshay) [replying to #45180]: Redmi note 10s pe daal lu
+----------------------------------------
+[2026-12-20 05:48] #56289 (Nino) [replying to #56287]: Nhi kaam krega
+----------------------------------------
+[2026-12-20 05:48] #56290 (Nino): Woh note 10 Pro/max ke liye hai
+----------------------------------------
+[2026-12-20 05:48] #56291 (Nino): Flash hi nhi hoga
+----------------------------------------
+[2026-12-20 05:48] #56292 (Mohammad): Which version Dolby Atmos working?
+----------------------------------------
+[2026-12-20 05:48] #56293 (Nino) [replying to #56292]: I'm on v202 and Dolby works here
+----------------------------------------
+[2026-12-20 05:48] #56294 (Lakshay) [replying to #47950]: Lekin nobody is making redmi note 10s rom
+----------------------------------------
+[2026-12-20 05:50] #56295 (Nino) [replying to #56294]: Haa to apne group me pucho
+----------------------------------------
+[2026-12-20 05:50] #56296 (Nino) [replying to #56295]: Idhar sab note 10 Pro/max wale hai
+----------------------------------------
+[2026-12-20 05:51] #56297 (N I T I N) [replying to #56287]: Try kr le brick ho jayega tho new device le liyoo
+----------------------------------------
+[2026-12-20 05:54] #56298 (Aguilar) [replying to #56264]: The NFC doesn't work and can't be turned on
+----------------------------------------
+[2026-12-20 05:55] #56299 (ColorOS Sweet Assistant Bot) [replying to #56298]: Quick check — did you jump onto v301 Beta 4 now (clean or dirty flash, stock or KSU), and is your phone the Global sweet model or Indian sweetin (sweetin doesn't have NFC hardware)? Let us know if the toggle snaps right back off or stays greyed out.
+----------------------------------------
+[2026-12-20 05:56] #56300 (Aguilar) [replying to #56299]: It's beta 4 and the device I have is sweet
+----------------------------------------
+[2026-12-20 05:56] #56301 (ColorOS Sweet Assistant Bot) [replying to #56300]: Got it, thanks for confirming. Did you clean flash v301 with Format Data or dirty flash (from Beta 3 or v202), and are you on stock kernel or KSU? Also let us know if the NFC toggle snaps right back off or stays greyed out, and whether it worked on Beta 3 if you tried it.
+----------------------------------------
+[2026-12-20 05:56] #56302 (Manav): Was it working on beta 3?
+----------------------------------------
+[2026-12-20 05:57] #56304 (Manav): I couldn't test nfc because I own a sweet in device
+----------------------------------------
+[2026-12-20 05:57] #56305 (Dhruvv) [replying to #56301]: Any new update 
+I'm on v202
+----------------------------------------
+[2026-12-20 05:57] #56306 (Manav) [replying to #56303]: Share log in dm
+----------------------------------------
+[2026-12-20 05:57] #56307 (ColorOS Sweet Assistant Bot) [replying to #56305]: v202 is still the latest stable daily driver. Manav just dropped v301 Beta 4 (OP15 IN base) here: https://t.me/OxygenOSSweet/56258 and mentioned aiming to push the stable update this week. Just keep in mind jumping from v202 to v301 needs a clean flash with Format Data (yes), so stick to v202 for now if you don't want to wipe or run into beta bugs.
+----------------------------------------
+[2026-12-20 05:58] #56308 (Dhruvv) [replying to #56307]: What's extra in v301 from v202
+----------------------------------------
+[2026-12-20 05:58] #56309 (ColorOS Sweet Assistant Bot) [replying to #56308]: Main difference is the base — v202 is on the OP12 base, while v301 jumps to the newer OnePlus 15 (IN) 17.0.2.301 base. Beyond that, v301 brings the heavier frosted-glass blur look (adjustable in Sweet Extras -> System-Wide Blur Levels) and battery drain improvements Manav has been working on, though there isn't a full feature changelog posted yet.
+
+Since v301 is still in beta (Beta 4 just dropped and NFC on sweet is acting up on it) and jumping from v202 needs a clean flash anyway, you're better off staying on v202 for a few days until Manav pushes the stable build this week.
+----------------------------------------
+[2026-12-20 05:59] #56310 (Dhruvv) [replying to #56309]: Ohhkk but shravan was the front man as per my knowledge 
+
+But what's the diff in cos 17 in op12 and op15?? 
+
+I mean features difference
+----------------------------------------
+[2026-12-20 05:59] #56311 (ColorOS Sweet Assistant Bot) [replying to #56310]: Shravan is still the main dev here — Manav's been working alongside him and pushing the v301 OP15 beta builds.
+
+Feature-wise, no full OP12 vs OP15 changelog has been posted yet, so aside from the newer 17.0.2.301 base, the heavier frosted-glass blur styling, and the battery/optimization fixes in beta, most differences aren't documented feature-by-feature. Anyone already on Beta 4 who's spotted new features over v202 can chime in too.
+----------------------------------------
+[2026-12-20 06:01] #56312 (N I T I N) [replying to #56311]: OP 12 BUILD IS FROM SHRAVAN AND OP 15 FROM MANAV
+----------------------------------------
+[2026-12-20 06:01] #56313 (ColorOS Sweet Assistant Bot) [replying to #56312]: Yup, that's the split — Shravan handles the OP12 builds (v202) and Manav is handling the OP15 ones (v301).
+----------------------------------------
+[2026-12-20 06:06] #56314 (Shaqline) [replying to #56258]: Facebook video overlap glitch
+----------------------------------------
+[2026-12-20 06:07] #56315 (ColorOS Sweet Assistant Bot) [replying to #56314]: Can you drop a screenshot or short screen recording so we can see what's overlapping? Also let us know if you clean or dirty flashed Beta 4 and whether you're on stock kernel or KSU.
+----------------------------------------
+[2026-12-20 06:07] #56316 (Shaqline): And sometimes Facebook freezes due to this overlap glitch.
+----------------------------------------
+[2026-12-20 06:09] #56317 (Dhruvv) [replying to #56312]: Which did you found better
+----------------------------------------
+[2026-12-20 06:13] #56319 (Dhruvv) [replying to #56318]: Lol, choose btw these both 😂
+----------------------------------------
+[2026-12-20 06:14] #56320 (N I T I N) [replying to #56319]: ah these 2 ?
+----------------------------------------
+[2026-12-20 06:15] #56323 (KamuJahat21) [replying to #56304]: Nfc missing on setting and cant turn on from qs
+----------------------------------------
+[2026-12-20 06:15] #56324 (N I T I N) [replying to #56322]: game screenshot from op15 yesterday build
+----------------------------------------
+[2026-12-20 06:15] #56325 (N I T I N) [replying to #56324]: @ColorOSSweetBot
+----------------------------------------
+[2026-12-20 06:15] #56326 (ColorOS Sweet Assistant Bot) [replying to #56325]: Screenshots look super clean — BGMI UI, textures, and scaling all look normal on yesterday's v301 Beta 3 build. Were you just showing Dhruvv how smoothly it runs, or did you hit any FPS drops or touch quirks mid-match?
+----------------------------------------
+[2026-12-20 06:16] #56327 (N I T I N) [replying to #56326]: I didn't check the fps and that things plus it's bgmi air version 60fps is locked .
+----------------------------------------
+[2026-12-20 06:16] #56328 (ColorOS Sweet Assistant Bot) [replying to #56327]: Ah gotcha, BGMI Air caps at 60fps anyway — good to see it running clean on Beta 3 though! Manav also dropped Beta 4 earlier today if you feel like updating.
+----------------------------------------
+[2026-12-20 06:16] #56329 (N I T I N) [replying to #56328]: I try later
+----------------------------------------
+[2026-12-20 06:16] #56330 (Manav): **ColorOS 17 — Beta 4 Hotfix Delta (**`19 MB`**)**
+
+**Download**
+- **Beta 4 NFC Fix Delta:** [ColorOS17-sweet-OP15-IN-user-Beta4-nfc-fix-a849ab2-to-59726a4-delta.zip](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-user-Beta4-nfc-fix-a849ab2-to-59726a4-delta.zip)
+- **SHA-256:** `86c9c5c9a8cde77925c12b0f901da746d6d86fdc0c8b3268b2da7deb993535ad`
+
+**Changelog**
+- Fixed an issue where NFC could not be turned on.
+
+**How to install**
+- Flash directly over **Beta 4** in recovery (no data wipe needed).
+- If you are rooted, re-flash the Beta 4 root `boot.img` right after.
+----------------------------------------
+[2026-12-20 06:17] #56331 (ColorOS Sweet Assistant Bot) [replying to #56329]: Sounds good, let us know how Beta 4 runs whenever you get around to it 👍
+----------------------------------------
+[2026-12-20 06:17] #56332 (ColorOS Sweet Assistant Bot) [replying to #56323]: Manav just posted a 19 MB Beta 4 NFC Fix Delta right after your message: https://t.me/OxygenOSSweet/56330 — if you're on v301 Beta 4 (Global sweet), flash it directly over Beta 4 in recovery with no data wipe needed (just re-flash root if you're rooted).
+----------------------------------------
+[2026-12-20 06:18] #56333 (Manav) [replying to #56330]: Users who face nfc issue flash this delta!
+----------------------------------------
+[2026-12-20 06:20] #56334 (N I T I N) [replying to #56333]: attach every link in a single post 🫥
+----------------------------------------
+[2026-12-20 06:23] #56335 (Manav): **ColorOS 17 — Beta 4 (**`user`**, SELinux Enforcing)**
+Date: `2026-12-20`
+
+**Downloads**
+- **Full Beta 4 ROM (**`6.7 GB`**, includes NFC fix):** [ColorOS17-sweet-OP15-IN-user-17.0.2.301-Beta4-20261220-59726a4.zip](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-user-17.0.2.301-Beta4-20261220-59726a4.zip)
+  - SHA-256: `543e03901cb779da99aa1124f4261007b0dcfa630eabd9c096136f4f2b9525b3`
+- **Beta 3 → Beta 4 Delta (**`19 MB`**, includes NFC fix):** [ColorOS17-sweet-OP15-IN-user-Beta3-to-Beta4-20261220-59726a4-delta.zip](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-user-Beta3-to-Beta4-20261220-59726a4-delta.zip)
+  - SHA-256: `11487a0f7d5cc5d225848fa6866351697bc69f127b35b09981fa75b05c27728d`
+- **Beta 4 NFC Hotfix Delta (**`19 MB`**, only if you already flashed the earlier Beta 4):** [ColorOS17-sweet-OP15-IN-user-Beta4-nfc-fix-a849ab2-to-59726a4-delta.zip](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-user-Beta4-nfc-fix-a849ab2-to-59726a4-delta.zip)
+  - SHA-256: `86c9c5c9a8cde77925c12b0f901da746d6d86fdc0c8b3268b2da7deb993535ad`
+- **Optional KSU-Next Root Kernel (**`128 MB`**, SELinux Enforcing):** [ColorOS17-sweet-OP15-IN-v301-Beta4-KSU-enforcing-boot-20261220-a849ab2.img](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta4-KSU-enforcing-boot-20261220-a849ab2.img)
+  - SHA-256: `cad928103ee080cb3d65fbe3405b815206968be1df754f2d85465a7375a19825`
+
+**Changelog (Beta 3 → Beta 4)**
+- **Restored High Blur & flagship animations:** Full High Blur and smooth Quick Settings animations are back on High Blur mode (Medium and Off modes also work properly).
+- **Fixed speaker volume & loudness spikes:**
+  - Lowest speaker volume steps are now much softer for quiet listening.
+  - Fixed sudden speaker volume boosts when using Dolby **Smart** or **Movie** modes.
+- **Fixed NFC:** Resolved the issue where NFC could not be turned on.
+
+**How to install**
+- **From Beta 3:** Dirty flash the **Beta 3 → Beta 4 Delta (**`19 MB`**)** or the **Full Beta 4 ROM (**`6.7 GB`**)** in recovery — zero data wipe.
+- **Already on earlier Beta 4:** Flash only the **Beta 4 NFC Hotfix Delta (**`19 MB`**)** in recovery — zero data wipe.
+- **If rooted:** Re-flash the **KSU-Next Root Kernel **`boot.img` right after flashing the ROM or delta.
+----------------------------------------
+[2026-12-20 06:24] #56336 (Dhruvv) [replying to #56320]: Yes v202 vs v301
+----------------------------------------
+[2026-12-20 06:28] #56338 (Amal) [replying to #56335]: When stable release
+----------------------------------------
+[2026-12-20 06:31] #56339 (Manav) [replying to #56338]: Soon
+----------------------------------------
+[2026-12-20 06:34] #56340 (Jayse) [replying to #56330]: My NFC can be activated. Is it okay if I don't flash this?
+----------------------------------------
+[2026-12-20 06:35] #56342 (Jayse) [replying to #56339]: Hopefully it can get dirty
+----------------------------------------
+[2026-12-20 06:43] #56343 (Dhruvv) [replying to #56341]: What??
+----------------------------------------
+[2026-12-20 06:44] #56345 (ColorOS Sweet Assistant Bot) [replying to #56344]: Local Install rejects packages that are meant for recovery or don't match your exact current build.
+
+If you're trying to install the Beta 4 zip or the NFC hotfix delta Manav just posted, flash it in OrangeFox recovery instead (no data wipe needed when updating from Beta 3 to Beta 4). Which build are you on right now, and which exact zip did you select?
+----------------------------------------
+[2026-12-20 06:45] #56347 (ColorOS Sweet Assistant Bot) [replying to #56346]: Got it — Local Install won't accept these beta packages, so boot into OrangeFox recovery and flash it there instead (no data wipe needed).
+
+Just make sure you grabbed the Beta 3 → Beta 4 delta (or Full Beta 4 zip) from Manav's updated post here: https://t.me/OxygenOSSweet/56335 — not the Beta 4 NFC hotfix delta. If you're rooted or the 19 MB delta gives Error 1 in recovery, disable any modules first and dirty-flash the full 6.7 GB Beta 4 zip instead.
+----------------------------------------
+[2026-12-20 06:56] #56350 (ColorOS Sweet Assistant Bot) [replying to #56349]: Nice, glad it went through smoothly! Enjoy Beta 4 👍
+----------------------------------------
+[2026-12-20 07:03] #56351 (adii.) [replying to #56339]: When it's released, is it necessary to clean flash from beta?
+----------------------------------------
+[2026-12-20 07:03] #56352 (Jack vanguard) [replying to #56147]: Di beta v3 volume udah fix belum pak?
+----------------------------------------
+[2026-12-20 07:03] #56353 (adii.) [replying to #56352]: udah ada beta4
+----------------------------------------
+[2026-12-20 07:04] #56354 (Jack vanguard) [replying to #56353]: Woke di coba
+----------------------------------------
+[2026-12-20 07:13] #56356 (Jayse): Suggestion. Who knows, maybe we could add Dolby Atmos in the next update to make the sound more bassy.
+----------------------------------------
+[2026-12-20 07:17] #56357 (therealmodder) [replying to #56356]: the system already had dolby atmos what are you talking about?
+
+i bet you are thinking about those external dolby atmos mod
+----------------------------------------
+[2026-12-20 07:18] #56359 (Mehedi Hasan): @ColorOSSweetBot app drawer blur off kora possible?
+----------------------------------------
+[2026-12-20 07:18] #56360 (ColorOS Sweet Assistant Bot) [replying to #56359]: Shudhu app drawer er jonno alada toggle nei, tobe system-wide blur off korte paro — Settings > Sweet Extras theke Blur / System-Wide Blur Levels off ba kom kore dekho, athoba Developer Options > Allow window-level blurs off kore dite paro. Ete app drawer ar baki UI er blur off hoye jabe (battery ar smoothness-o ektu bhalo pabe).
+----------------------------------------
+[2026-12-20 07:19] #56361 (Jayse) [replying to #56355]: Same
+----------------------------------------
+[2026-12-20 07:19] #56362 (Mehedi Hasan) [replying to #56360]: Developer option window animation scale 1 thakbe naki 5 rakhbo
+----------------------------------------
+[2026-12-20 07:19] #56363 (ColorOS Sweet Assistant Bot) [replying to #56362]: 1x default smooth thake, ar jodi 0.5x bujhiye thako tahole sheta rakhle phone besh fast ar snappy lagbe (5x rakhle kintu animation onek slow hoye jabe). Window, Transition ar Animator scale tin-tai 1x ba 0.5x — duitar moddhe jeta tomar kache bhalo lage shetai rakhte paro.
+----------------------------------------
+[2026-12-20 07:20] #56364 (ColorOS Sweet Assistant Bot) [replying to #56361]: That E3001 mismatch on vendor happens when your phone isn't on the exact unmodified base build the delta expects (usually from root, modified partitions, or a slightly different Beta build/hotfix).
+
+Just dirty-flash the Full Beta 4 zip (6.7 GB) from Manav's post here: https://t.me/OxygenOSSweet/56335 in OrangeFox instead — no data wipe needed, and it already includes the NFC fix so you can skip the separate hotfix delta. (If you're rooted, disable modules first before flashing.)
+----------------------------------------
+[2026-12-20 07:24] #56365 (Jayse) [replying to #56364]: Waduh ukuran nya terlalu besar. Saya pikir bisa dirty Hanya pada file delta
+----------------------------------------
+[2026-12-20 07:24] #56366 (yol) [replying to #56364]: minta link v202
+----------------------------------------
+[2026-12-20 07:24] #56367 (ColorOS Sweet Assistant Bot) [replying to #56365]: Harusnya memang bisa pakai delta aja kok, asal base build dan partisinya masih persis sama dan belum dimodif.
+
+Coba cek dulu sebelum download yang 6.7 GB:
+- Sekarang posisimu di build mana (Beta 3 murni, Beta 3 + hotfix, atau udah Beta 4 awal) dan file delta mana yang di-flash? Kalau dari Beta 3 ke Beta 4 harus pakai yang `Beta3-to-Beta4` di https://t.me/OxygenOSSweet/56335, bukan yang `Beta4-nfc-fix`.
+- Kalau sebelumnya sempat pasang hotfix lain, kernel custom, atau modul root yang ngubah sistem/vendor, delta memang bakal otomatis nolak (E3001).
+
+Kalau memang base-nya udah beda atau kemodif, dirty flash-nya wajib lewat Full ROM 6.7 GB — atau kalau NFC di tempatmu aman dan sayang kuota, tahan aja dulu nunggu rilis stabil yang kata Manav sebentar lagi keluar.
+----------------------------------------
+[2026-12-20 07:24] #56368 (ColorOS Sweet Assistant Bot) [replying to #56366]: Ini postingan resmi paket v202 (Full & Delta): https://t.me/OxygenOSSweet/53928
+Bisa juga cek semua rilis resmi di https://ota.serverhive.in
+
+Kalau mau pindah dari v301 ke v202, pastikan clean flash + Format Data (yes) di OrangeFox ya.
+----------------------------------------
+[2026-12-20 07:25] #56369 (yol) [replying to #56368]: butuh fw ga
+----------------------------------------
+[2026-12-20 07:25] #56370 (ColorOS Sweet Assistant Bot) [replying to #56369]: Nggak perlu kalau posisi sekarang udah di ColorOS (v202 atau v301). Firmware MIUI 14 Global (V14.0.2.0.TKFMIXM) cuma dibutuhin kalau kamu pindah dari AOSP atau base MIUI yang lebih lama.
+----------------------------------------
+[2026-12-20 07:25] #56371 (yol) [replying to #56370]: dari aosp si
+----------------------------------------
+[2026-12-20 07:26] #56372 (ColorOS Sweet Assistant Bot) [replying to #56371]: Oh kalau dari AOSP, wajib flash firmware MIUI 14 Global (V14.0.2.0.TKFMIXM) dulu ya biar aman. Pastikan pakai OrangeFox resmi (https://orangefox.download/device/sweet, hindari TWRP 3.7) dan backup data dulu:
+
+1. Format Data ('yes') > Reboot Recovery
+2. Flash Firmware MIUI 14 Global (V14.0.2.0.TKFMIXM)
+3. Flash Full ROM v202 (https://t.me/OxygenOSSweet/53928)
+4. Format Data ('yes') lagi > Reboot System
+
+Booting pertama biasanya makan waktu 3–10 menit (kalau nyangkut kelamaan, tahan Power 10 detik+ buat paksa restart). Panduan lengkapnya juga ada di sini: https://t.me/OxygenOSSweet/46236
+----------------------------------------
+[2026-12-20 07:30] #56373 (Jayse) [replying to #56367]: Iyya saya udah flash hotfix
+----------------------------------------
+[2026-12-20 07:30] #56374 (sd): i need letest fw file
+----------------------------------------
+[2026-12-20 07:31] #56375 (Jayse) [replying to #56371]: Saya kemarin Dari aosp juga lupa flash fw😂.. btw kenapa milih 202 padahal ada yg terbaru
+----------------------------------------
+[2026-12-20 07:32] #56376 (ColorOS Sweet Assistant Bot) [replying to #56374]: You'll want the Global MIUI 14 firmware (V14.0.2.0.TKFMIXM) for sweet — you can grab the firmware zip from Xiaomi Firmware Updater. Just note you only need to flash it if you're coming from AOSP or an older MIUI base (skip it if you're already on ColorOS).
+----------------------------------------
+[2026-12-20 07:34] #56377 (レンリ): Cara mengatasi ram sesak? @ColorOSSweetBot
+----------------------------------------
+[2026-12-20 07:34] #56378 (ColorOS Sweet Assistant Bot) [replying to #56377]: Coba beberapa langkah ini dulu buat ngurangin beban RAM:
+- Matikan RAM Expansion di Settings > RAM (sering bikin sistem malah tambah berat).
+- Matikan atau kurangi Blur di Settings > Sweet Extras.
+- Nonaktifkan Lift to Wake dan AOD kalau nggak dipakai, plus hindari Chrome kalau berasa berat (coba ganti browser lain).
+
+Kamu sekarang pakai build berapa dan varian RAM 6GB atau 8GB? Soalnya dari v198 ke v202 (termasuk v301 beta) manajemen RAM khususnya buat varian 6GB udah jauh lebih dioptimalkan — kalau masih di build lama, update dulu aja.
+----------------------------------------
+[2026-12-20 07:34] #56380 (Rose) [replying to #56379]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-20 07:34] #56381 (sd) [replying to #56376]: i am on pixel os
+----------------------------------------
+[2026-12-20 07:35] #56382 (ColorOS Sweet Assistant Bot) [replying to #56381]: Since PixelOS is AOSP, yep — you'll definitely need the Global MIUI 14 firmware (V14.0.2.0.TKFMIXM) for sweet (grab it from Xiaomi Firmware Updater). Make sure you're on official OrangeFox (https://orangefox.download/device/sweet, avoid TWRP 3.7) and back up your data first:
+
+1. Format Data ('yes') > Reboot Recovery
+2. Flash MIUI 14 Global firmware (V14.0.2.0.TKFMIXM)
+3. Flash the Full ColorOS zip (v202 is the recommended daily driver: https://t.me/OxygenOSSweet/53928 or https://ota.serverhive.in)
+4. Format Data ('yes') again > Reboot System (give first boot 3-10 mins)
+----------------------------------------
+[2026-12-20 07:35] #56383 (Muzahid): @bakasu-manager
+----------------------------------------
+[2026-12-20 07:35] #56384 (Muzahid): #bakasu-manager
+----------------------------------------
+[2026-12-20 07:35] #56386 (レンリ) [replying to #56378]: 202, tidak mengaktifkan blur dan sudah mematikan ram expansion,ganti browser selain chrome?
+----------------------------------------
+[2026-12-20 07:35] #56387 (ColorOS Sweet Assistant Bot) [replying to #56386]: Iya, Chrome memang lumayan boros RAM dan sering nyangkut di background — coba disable aja app Chrome terus pakai browser yang lebih ringan kayak Via, Cromite, atau Brave.
+
+Kamu pakai varian 6GB atau 8GB? Kalau masih berasa sesak juga, pastiin AOD dan Lift to Wake sudah off, terus batasi aktivitas background aplikasi berat yang jarang dipakai (atau cek kalau ada modul root yang makan RAM banyak).
+----------------------------------------
+[2026-12-20 07:37] #56388 (sd) [replying to #56382]: I didn't find 14.0.2.0
+----------------------------------------
+[2026-12-20 07:37] #56389 (ColorOS Sweet Assistant Bot) [replying to #56388]: On Xiaomi Firmware Updater (xmfirmwareupdater.com), the main page only lists the newest release — check the Firmware Archive section for `sweet` and scroll down to `V14.0.2.0.TKFMIXM` (Global). Just make sure you're looking under Firmware for `sweet` rather than full MIUI ROMs or `sweetin`. Which `V14.0.x` versions are showing up for you?
+----------------------------------------
+[2026-12-20 07:39] #56390 (sd) [replying to #56389]: in xiaomi firmware updater its showing 14.0.9.0
+----------------------------------------
+[2026-12-20 07:39] #56391 (ColorOS Sweet Assistant Bot) [replying to #56390]: Yeah, 14.0.9.0 is just the latest Global MIUI 14 firmware shown at the top of the main page. Open the Firmware Archive for `sweet` on xmfirmwareupdater.com and scroll further down past 14.0.8.0 / 14.0.7.0 — you'll find V14.0.2.0.TKFMIXM there. Stick with V14.0.2.0.TKFMIXM since that's the exact one tested and recommended in the pinned flashing steps.
+----------------------------------------
+[2026-12-20 07:40] #56392 (sd) [replying to #56391]: its latest not good?
+----------------------------------------
+[2026-12-20 07:40] #56393 (ColorOS Sweet Assistant Bot) [replying to #56392]: 14.0.9.0 isn't necessarily bad, it's just not the tested baseline — V14.0.2.0.TKFMIXM is the exact one pinned and verified to work cleanly with this ROM. Safer to grab 14.0.2.0 from the archive on xmfirmwareupdater.com so you don't run into weird modem or boot headaches.
+----------------------------------------
+[2026-12-20 07:56] #56394 (yol) [replying to #56375]: aman kan?
+----------------------------------------
+[2026-12-20 08:23] #56395 (Ronak): As a fresh user, Which rom should be used? 202 or 302?
+----------------------------------------
+[2026-12-20 08:24] #56396 (ColorOS Sweet Assistant Bot) [replying to #56395]: Go with v202 — it's the recommended stable daily driver right now (there's no v302 yet, the newer test builds are v301 Beta). You can grab the full v202 zip here: https://t.me/OxygenOSSweet/53928 (or check https://ota.serverhive.in).
+
+Which ROM are you coming from? If you're switching from AOSP, just make sure you're on official OrangeFox (https://orangefox.download/device/sweet) and flash Global MIUI 14 firmware (V14.0.2.0.TKFMIXM) with a Format Data ('yes') clean flash.
+----------------------------------------
+[2026-12-20 08:25] #56397 (Ronak): So which are differences between 202 and 301?
+----------------------------------------
+[2026-12-20 08:26] #56398 (ColorOS Sweet Assistant Bot) [replying to #56397]: Mainly stability and base: v202 is on the OP12 base and is the settled daily driver (reliable battery, banking/Integrity, and everyday stability). v301 is on a newer OP15 base and is still an early test beta (currently Beta 4) — it has newer UI tweaks like heavier default blur, but still gets frequent hotfixes and beta quirks, so v202 is the safer pick if you're flashing fresh.
+----------------------------------------
+[2026-12-20 08:39] #56399 (PaSanBa): for v301 rom, which is de recommended version of firmware?
+----------------------------------------
+[2026-12-20 08:40] #56400 (Mohammad) [replying to #47950]: How to fix it? banking apps not working.
+----------------------------------------
+[2026-12-20 08:41] #56401 (ColorOS Sweet Assistant Bot) [replying to #56399]: Global MIUI 14 firmware (V14.0.2.0.TKFMIXM) is the recommended baseline for sweet — you can grab it from the archive on Xiaomi Firmware Updater.
+
+If you're already on ColorOS (like v202 or v301), you don't need to re-flash firmware unless you're coming from AOSP or an older MIUI base.
+----------------------------------------
+[2026-12-20 08:41] #56402 (ColorOS Sweet Assistant Bot) [replying to #56400]: All three checks failing usually means the keybox is revoked or outdated — and since you replied to the v198 post, if you're still on v198, updating to v202 (https://t.me/OxygenOSSweet/53928) is worth doing first since it updated banking/Integrity compatibility.
+
+On stock non-root, try this:
+1. Open Settings > Sweet Extras > Attestation & Keybox to check if the keybox is revoked and fetch/import a fresh one.
+2. Go to Sweet Extras > Play Integrity & Targets > Restart GMS, reboot, and wait a few minutes online.
+3. Disable Developer Options / USB debugging, remove any leftover Magisk/KSU/TWRP/OrangeFox folders from storage, and clear data for Play Store, Play Services, and your banking apps.
+
+Are you on v198 or v202 right now, and are you rooted or stock non-root?
+----------------------------------------
+[2026-12-20 08:42] #56403 (🅐🅜🅐🅝): Bro call recording working nhi ha v301 beta4 me thoda check kar leyna recording hota ha par pura audio blank hai pura @ManavR_1
+----------------------------------------
+[2026-12-20 08:43] #56404 (ColorOS Sweet Assistant Bot) [replying to #56403]: Beta 4 pe ye check karne ke liye thodi details confirm karna:
+- Beta 3 se delta update kiya tha ya clean flash?
+- Stock dialer use kar rahe ho aur dono side ki awaaz blank hai (earpiece, speaker, ya Bluetooth sab pe)?
+- Stock non-root ho ya KSU / koi audio ya call-recording module laga hai?
+----------------------------------------
+[2026-12-20 08:43] #56405 (Mohammad) [replying to #56402]: V198
+----------------------------------------
+[2026-12-20 08:43] #56406 (ColorOS Sweet Assistant Bot) [replying to #56405]: Got it, v198 is a few builds behind now — updating to v202 should sort out the banking/Integrity compatibility right away (v202 passes Strong out of the box on stock non-root).
+
+Grab the v198-to-v202 delta (~202 MB) from https://t.me/OxygenOSSweet/53928 (or check Software Update) and flash it keeping your data. Just make sure if you're rooted with SukiSU/LSPosed, disable all modules first and flash the Full v202 zip in OrangeFox instead of the delta.
+
+Are you on stock non-root or rooted right now? After updating, if it's still red, check Settings > Sweet Extras > Attestation & Keybox to make sure your keybox isn't revoked, tap Restart GMS, and reboot.
+----------------------------------------
+[2026-12-20 08:44] #56407 (Mohammad) [replying to #56406]: Stock Non root
+----------------------------------------
+[2026-12-20 08:44] #56408 (ColorOS Sweet Assistant Bot) [replying to #56407]: Even easier on stock non-root — no modules to worry about. Grab the v198-to-v202 delta (~202 MB) from https://t.me/OxygenOSSweet/53928 and install it via Settings > Software Update (Local Install) or flash it in OrangeFox without wiping data.
+
+Once you're on v202, reboot and check Integrity again. If any banking app still acts picky afterward, check Settings > Sweet Extras > Attestation & Keybox to make sure the keybox isn't revoked, turn off Developer Options/USB debugging, and delete any leftover TWRP/OrangeFox folders from internal storage.
+----------------------------------------
+[2026-12-20 08:47] #56409 (Mihir): @ColorOSSweetBot v201 is better or v301
+----------------------------------------
+[2026-12-20 08:47] #56410 (ColorOS Sweet Assistant Bot) [replying to #56409]: If you want a reliable daily driver, go with v202 (the latest update on the v201/OP12 base) — battery, banking/Integrity, and overall stability are settled there: https://t.me/OxygenOSSweet/53928
+
+v301 is on a newer OP15 base and is still an early test beta (currently Beta 4), so it's mainly for trying out newer UI tweaks while dealing with occasional beta quirks and hotfixes. Just keep in mind a clean flash with Format Data ('yes') is recommended if you switch between v20x and v301.
+----------------------------------------
+[2026-12-20 08:48] #56411 (Mihir): which is more stable and give battery backup
+----------------------------------------
+[2026-12-20 08:49] #56412 (ColorOS Sweet Assistant Bot) [replying to #56411]: Definitely v202 for both stability and battery backup — stick to the stock non-root kernel for the best endurance. v301 is still an early beta, so it's better for testing than daily-driver battery life.
+----------------------------------------
+[2026-12-20 08:51] #56414 (Rose): Hey there Mohammed Azhar, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-20 08:58] #56415 (GODSPELL) [replying to #56412]: But will there be a new stable update soon ?
+Should I wait ?
+----------------------------------------
+[2026-12-20 08:58] #56416 (ColorOS Sweet Assistant Bot) [replying to #56415]: No ETA on when the next stable build will drop — v301 is still actively in early beta right now. If you want a reliable daily driver today, no real reason to wait; just go with v202 (https://t.me/OxygenOSSweet/53928). Whenever v301 eventually settles into stable, switching from v202 to the newer base is recommended as a clean flash anyway.
+----------------------------------------
+[2026-12-20 08:58] #56417 (K): Ksu NXT manager
+----------------------------------------
+[2026-12-20 08:59] #56418 (K) [replying to #56417]: @ColorOSSweetBot
+----------------------------------------
+[2026-12-20 08:59] #56419 (ColorOS Sweet Assistant Bot) [replying to #56418]: Depends on which build you're running:
+- v197–v202: KernelSU Next isn't supported there — use SukiSU Nova Manager with COS17-VantomKernel-sweet-ksu (skip the older 20261129 zip on v199+/v202).
+- v301 Beta (Beta 3+): Uses the KSU-Next enforcing boot image with the official KernelSU Next manager APK (from KernelSU-Next's GitHub releases).
+
+Which build are you on?
+----------------------------------------
+[2026-12-20 09:00] #56420 (K) [replying to #56419]: 301 beta 4
+----------------------------------------
+[2026-12-20 09:00] #56421 (ColorOS Sweet Assistant Bot) [replying to #56420]: On v301 Beta 4, grab the official KernelSU Next manager APK from KernelSU-Next's GitHub releases, and make sure you're flashing the matching KSU-Next enforcing boot image for v301 (don't use the v197–v202 Vantom/SukiSU zips).
+
+Quick tips before you flash:
+- Boot into Beta 4 on the stock non-root kernel at least once first, and back up your stock boot image in OrangeFox just in case.
+- After rooting, enable UMOUNT for Play Services, Play Store, and banking apps, keep them out of LSPosed scope, and skip extra integrity modules since Play Integrity is already built in.
+----------------------------------------
+[2026-12-20 09:00] #56422 (yol) [replying to #56421]: saran ksu kernel
+----------------------------------------
+[2026-12-20 09:00] #56423 (ColorOS Sweet Assistant Bot) [replying to #56422]: Kalau di v202 dan beneran butuh root, pakai COS17-VantomKernel-sweet-ksu lewat OrangeFox + aplikasi SukiSU Nova Manager.
+
+Beberapa catatan penting buat v202:
+- Hindari zip KSU versi 20261129 karena ada isu boros baterai.
+- Jangan pakai Magisk, KernelSU Next, atau kernel custom AOSP/MIUI lain (kayak AGNi/Neon/Spiteful/dll) karena bisa bikin touch, OTG, atau layout bermasalah.
+- Habis flash, aktifkan UMOUNT buat Play Services, Play Store, dan app banking.
+
+Kalau nggak wajib root sih paling aman tetap di kernel stock non-root — baterai paling irit dan Play Integrity udah tembus bawaan.
+----------------------------------------
+[2026-12-20 09:01] #56424 (yol) [replying to #56423]: org gw minta kernel
+----------------------------------------
+[2026-12-20 09:01] #56425 (ColorOS Sweet Assistant Bot) [replying to #56424]: Haha sori bro, gw nggak megang file atau link langsung buat zip COS17-VantomKernel-sweet-ksu yang terbaru buat di-drop di sini. Coba cari aja di Files/pencarian grup pakai kata kunci `COS17-VantomKernel-sweet-ksu` (skip yang tanggal `20261129`), atau barangkali ada member lain di sini yang nyimpen zip-nya buat bantu forward.
+----------------------------------------
+[2026-12-20 09:01] #56426 (yol) [replying to #56425]: cariin
+----------------------------------------
+[2026-12-20 09:01] #56427 (ColorOS Sweet Assistant Bot) [replying to #56426]: Waduh, sebagai bot gw nggak punya akses buat nge-search tab Files atau nyariin lampiran lama di grup. Tinggal buka profil grup > tab Files/Berkas > ketik `VantomKernel` atau `COS17-VantomKernel-sweet-ksu` (ambil yang bukan tanggal `20261129`), atau tunggu member lain yang nyimpen buat bantu forward di sini.
+----------------------------------------
+[2026-12-20 09:02] #56428 (yol) [replying to #56427]: https://t.me/OxygenOSSweet/55911 ini?
+----------------------------------------
+[2026-12-20 09:02] #56429 (ColorOS Sweet Assistant Bot) [replying to #56428]: Gw nggak bisa buka isi link pesan lama (#55911) dari sini bro, jadi nggak bisa mastiin file-nya. Coba cek sendiri atau paste nama file zip-nya ke sini:
+- Pastiin namanya `COS17-VantomKernel-sweet-ksu` (bukan yang buat v301 / KSU-Next).
+- Hindari versi tanggal `20261129` karena ada isu baterai boros.
+
+Sebelum flash di OrangeFox, jangan lupa backup `boot` sama `dtbo` dulu buat jaga-jaga.
+----------------------------------------
+[2026-12-20 09:03] #56430 (Uncle) [replying to #56429]: Versi berapa yang ada diatas v202 ?
+----------------------------------------
+[2026-12-20 09:03] #56431 (ColorOS Sweet Assistant Bot) [replying to #56430]: Di atas v202 sekarang ada v301 (basis OP15, masih early test Beta 4), sedangkan buat jalur stabilnya mentok di v202 (https://t.me/OxygenOSSweet/53928) sebagai daily driver.
+
+Kalau mau nyoba pindah dari v202 ke v301, disarankan clean flash (Format Data 'yes') biar nggak kena bootloop atau hilang sinyal. Paket resminya bisa cek di https://ota.serverhive.in.
+----------------------------------------
+[2026-12-20 09:04] #56432 (Uncle) [replying to #56431]: Mengapa perlu clean flash?
+----------------------------------------
+[2026-12-20 09:04] #56433 (ColorOS Sweet Assistant Bot) [replying to #56432]: Soalnya v202 sama v301 beda base — v202 pakai base OP12, sedangkan v301 pindah ke base OP15 (beda region juga). Kalau dipaksa dirty flash lintas base, data sistem yang lama sering bentrok dan berisiko bikin bootloop atau sinyal hilang.
+
+Shravan sendiri juga bilang dirty flash mungkin aja bisa, tapi tetap nggak disarankan (https://t.me/OxygenOSSweet/54672). Jadi lebih aman backup dulu terus clean flash pakai Format Data ('yes').
+----------------------------------------
+[2026-12-20 09:05] #56434 (Uncle) [replying to #56433]: Apa saja perbedaan fitur antara kedua versi itu?
+----------------------------------------
+[2026-12-20 09:05] #56435 (ColorOS Sweet Assistant Bot) [replying to #56434]: Perbedaan utamanya ada di base, tampilan, dan kematangannya:
+- Base & stabilitas: v202 pakai base OP12 yang sudah matang buat daily driver (baterai, performa, dan banking/Play Integrity aman langsung di stock non-root). v301 pindah ke base OP15 (IN) dan statusnya masih early beta (sekarang Beta 4).
+- Tampilan & sistem: v301 bawa UI base OP15 yang lebih fresh, efek blur bawaan lebih tebal/frosted (bisa diatur di Sweet Extras > System-Wide Blur Levels), plus sistemnya sudah lebih banyak di-debloat.
+- Metode root (kalau butuh root): v202 pakai VantomKernel KSU + SukiSU Nova, sedangkan v301 Beta pakai boot image KSU-Next + KernelSU Next Manager.
+
+Singkatnya, kalau cari fitur/tampilan paling baru dan nggak masalah ikut tes beta + hotfix, bisa coba v301. Tapi kalau butuh yang paling stabil buat harian, tetap di v202 aja.
+----------------------------------------
+[2026-12-20 09:07] #56436 (Uncle) [replying to #56435]: Untuk hp kedua lebih baik menggunakan yang mana?
+----------------------------------------
+[2026-12-20 09:07] #56437 (ColorOS Sweet Assistant Bot) [replying to #56436]: Tergantung pemakaian HP keduanya bro. Kalau cuma buat ngoprek atau nyobain tampilan baru dan nggak masalah sesekali nemu bug beta atau update hotfix, v301 Beta 4 oke buat dicoba. Tapi kalau HP keduanya diposisikan jadi cadangan yang harus selalu siap pakai—terutama buat banking, baterai standby awet, dan males ribet—tetap paling aman di v202 aja.
+----------------------------------------
+[2026-12-20 09:08] #56438 (Jayse) [replying to #56437]: Kira kira kapan update versi stabil nya
+----------------------------------------
+[2026-12-20 09:08] #56439 (Uncle) [replying to #56437]: Oke makasih sarannya chat bot
+----------------------------------------
+[2026-12-20 09:08] #56440 (ColorOS Sweet Assistant Bot) [replying to #56438]: Belum ada ETA pastinya bro, soalnya v301 masih tahap beta (sekarang Beta 4) dan dev masih fokus beresin bug-bugnya dulu. Kalau butuh buat harian sekarang, mending langsung pakai v202 aja (https://t.me/OxygenOSSweet/53928) — lagipula nanti pas v301 stabil rilis juga tetep disaranin clean flash dari v202.
+----------------------------------------
+[2026-12-20 09:08] #56441 (ColorOS Sweet Assistant Bot) [replying to #56439]: Sama-sama bro, kabari aja kalau nanti ada kendala pas flash!
+----------------------------------------
+[2026-12-20 09:08] #56442 (yol): @TheRealModder sorry ngetag, yg buat cos pakai yg ini bukan bg "`neon-riaru-color-bpf-sweet-sm6150-20261219.zip`" apa yg lain?
+----------------------------------------
+[2026-12-20 09:09] #56443 (therealmodder) [replying to #56442]: https://t.me/trrflexgroup/204615/218321
+----------------------------------------
+[2026-12-20 09:10] #56444 (yol) [replying to #56443]: udh bener itu?
+----------------------------------------
+[2026-12-20 09:14] #56445 (𝐀𝐤𝐡𝐚𝐧𝐝𝐚𝐧𝐚𝐧𝐝 𝐓𝐫𝐢𝐩𝐚𝐭𝐡𝐢) [replying to #49496]: Bruh It seems like you have forgotten again. @Shra1V32 😭
+----------------------------------------
+[2026-12-20 09:15] #56446 (Shravan) [replying to #56445]: @ManavR_1
+----------------------------------------
+[2026-12-20 09:18] #56447 (Jayse) [replying to #56440]: Saya sudah suka versi 301 karena sudah ada efek glas nya, walaupun agak boros batre
+----------------------------------------
+[2026-12-20 09:18] #56448 (ColorOS Sweet Assistant Bot) [replying to #56447]: Memang tampilan glass/blur di v301 cakep sih 😄 Biar baterainya lebih hemat sambil nunggu versi stabilnya, coba matiin RAM Expansion, Lift to Wake, sama AOD, terus pakai 60Hz kalau nggak butuh 120Hz. Kalau masih terasa boros pas dipakai, bisa turunin intensitas blur di Sweet Extras atau hindari pakai Chrome (ganti browser lain).
+----------------------------------------
+[2026-12-20 09:41] #56449 (🅐🅜🅐🅝) [replying to #56403]: Fixed
+----------------------------------------
+[2026-12-20 09:48] #56450 (🅐🅜🅐🅝): Network access is not working disable karne ke baad v I am on beta 4 can you please check it is  not working on any apps @ManavR_1
+----------------------------------------
+[2026-12-20 09:49] #56451 (ColorOS Sweet Assistant Bot) [replying to #56450]: Quick check — in your screenshot both "Disable mobile data" and "Disable Wi-Fi" are toggled off (which allows internet). Do you mean that even after turning those ON for an app, it still gets network access on v301 Beta 4? Also let us know if you're on stock non-root or running KSU/any VPN or firewall.
+----------------------------------------
+[2026-12-20 09:51] #56452 (🅐🅜🅐🅝) [replying to #56451]: Toggle on karne ke baad v allow rahta ha this is the issue
+----------------------------------------
+[2026-12-20 09:51] #56453 (ColorOS Sweet Assistant Bot) [replying to #56452]: Got it, samajh gaya — toggle ON karne ke baad bhi app ko internet mil raha hai. Ek-do cheez confirm karna:
+- Toggle ON karne ke baad app ko force-stop karke dubara open kiya tha, aur Chrome/YouTube jaisi normal third-party apps pe bhi same issue hai?
+- Stock non-root pe ho ya KSU, koi VPN/AdGuard, ya network module use kar rahe ho?
+
+Agar Beta 4 pe built-in data/Wi-Fi block kaam nahi kar raha hai, toh tab tak ke liye NetGuard ya RethinkDNS jaisa no-root firewall temporary workaround ke liye use kar sakte ho.
+----------------------------------------
+[2026-12-20 09:51] #56454 (🅐🅜🅐🅝) [replying to #56451]: Nothing using stock
+----------------------------------------
+[2026-12-20 09:51] #56455 (ColorOS Sweet Assistant Bot) [replying to #56454]: Got it, stock non-root. Turn ON both Disable mobile data and Disable Wi-Fi, toggle Background data OFF too, then force-stop a normal third-party app like Chrome or YouTube and check if it still gets internet on Beta 4.
+----------------------------------------
+[2026-12-20 09:53] #56456 (🅐🅜🅐🅝) [replying to #56455]: Off karne ke baad v allow hai chal raha
+----------------------------------------
+[2026-12-20 09:53] #56457 (ColorOS Sweet Assistant Bot) [replying to #56456]: Screenshot mein Background data abhi bhi ON dikh raha hai — ek baar use bhi OFF karke YouTube ko force-stop karo aur phir open karke dekho.
+
+Agar uske baad (aur ek reboot ke baad) bhi net chal raha hai, toh confirm karna Beta 4 clean flash kiya tha ya Beta 3 se delta update?
+----------------------------------------
+[2026-12-20 09:53] #56458 (🅐🅜🅐🅝) [replying to #56457]: Clean flash
+----------------------------------------
+[2026-12-20 09:54] #56459 (ColorOS Sweet Assistant Bot) [replying to #56458]: Got it, clean flash on stock Beta 4. Did turning Background data OFF + rebooting stop YouTube from connecting, or is it still getting through?
+
+If the built-in per-app network block isn't working on Beta 4 right now, you can use a free local firewall app like NetGuard or RethinkDNS in the meantime to block internet for specific apps.
+----------------------------------------
+[2026-12-20 09:56] #56460 (🅐🅜🅐🅝) [replying to #56459]: Nhi fix hua after reboot and force stop didn't work
+----------------------------------------
+[2026-12-20 09:56] #56461 (ColorOS Sweet Assistant Bot) [replying to #56460]: Got it, everything is toggled properly in your screenshot so per-app data blocking does look broken on v301 Beta 4. If you can grab a quick logcat right after opening YouTube (`adb logcat -d > logcat.txt` or via LogFox) and drop the .txt/.log file here or in DM to @ColorOSSweetBot, I can pass it over for a fix — stick with NetGuard or RethinkDNS for now if you need blocking right away.
+----------------------------------------
+[2026-12-20 10:52] #56462 (Shiven): Sot in v202
+----------------------------------------
+[2026-12-20 10:54] #56463 (K) [replying to #56462]: Fake
+----------------------------------------
+[2026-12-20 10:54] #56464 (K): I get 6-7 hrs
+----------------------------------------
+[2026-12-20 10:55] #56466 (Shiven): Battery health
+----------------------------------------
+[2026-12-20 11:02] #56468 (Jayse): Saran kernel root dong  admin bot
+----------------------------------------
+[2026-12-20 11:03] #56469 (ColorOS Sweet Assistant Bot) [replying to #56468]: Kalau masih di v301, root-nya pakai KSU-Next enforcing boot image khusus v301 + aplikasi KernelSU Next Manager (ambil dari GitHub resmi KernelSU-Next). Backup dulu stock boot di OrangeFox sebelum flash, dan hindari Magisk atau kernel custom AOSP/MIUI (kayak Neon/AGNi/Spiteful) biar touch sama OTG nggak bermasalah.
+
+Habis root, aktifin UMOUNT buat Play Services, Play Store, dan aplikasi banking. Cuma catatan aja, karena tadi sempet ngerasa agak boros, kernel stock non-root sebenernya tetap paling irit buat baterai.
+----------------------------------------
+[2026-12-20 11:04] #56470 (Jayse) [replying to #56469]: Umount dimana ?
+----------------------------------------
+[2026-12-20 11:04] #56471 (ColorOS Sweet Assistant Bot) [replying to #56470]: Di aplikasi KernelSU Next Manager bro:
+- Buka tab Superuser > tap aplikasi banking-nya > aktifin opsi Umount modules (di bagian Custom, pastiin akses root-nya mati).
+- Buat Google Play Services & Play Store, tap menu titik tiga di kanan atas tab Superuser > aktifin Show system apps dulu biar muncul, lalu aktifin Umount-nya.
+- Kalau di Settings KSU Next ada opsi Umount modules by default, bisa aktifin itu juga biar app non-root otomatis ke-umount.
+
+Pastikan juga app banking sama Play Services nggak dicentang di scope LSPosed kalau pakai.
+----------------------------------------
+[2026-12-20 11:10] #56472 (Jayse) [replying to #56335]: Min ini Ksunya versi mana yg cocok
+----------------------------------------
+[2026-12-20 11:11] #56473 (ColorOS Sweet Assistant Bot) [replying to #56472]: Buat v301 Beta 4 ini pakainya KernelSU Next ya bro, bukan Vantom/SukiSU (yang itu cuma buat v197–v202). Pakai manager APK resmi KernelSU Next dari GitHub releases-nya, terus buat boot image-nya pastiin pakai KSU-Next enforcing boot image yang khusus buat v301 Beta 4 (cek di postingan rilis/tab Files grup, atau tunggu konfirmasi @ManavR_1 kalau belum di-upload — jangan pakai boot image versi lama atau zip KSU v202).
+
+Sebelum flash di OrangeFox, jangan lupa backup boot bawaan dulu buat jaga-jaga.
+----------------------------------------
+[2026-12-20 11:13] #56474 (Mehedi Hasan): @ColorOSSweetBot 202 charging disconnected problem
+----------------------------------------
+[2026-12-20 11:13] #56475 (ColorOS Sweet Assistant Bot) [replying to #56474]: Yeah, that 33W fast-charging disconnect loop is a known issue on v202. A few workarounds that help in the meantime:
+- Use a slower or 20W PD charger, or charge via PC USB instead of the 33W adapter.
+- Charge while powered off or booted into OrangeFox.
+- Or enable Stay awake in Developer Options (with brightness turned down) while plugged in.
+
+If the charging icon ever gets stuck after unplugging, a quick replug or reboot clears it.
+----------------------------------------
+[2026-12-20 11:14] #56476 (Mehedi Hasan) [replying to #56475]: Ata Sara ki r Kono somodan nei
+----------------------------------------
+[2026-12-20 11:14] #56477 (ColorOS Sweet Assistant Bot) [replying to #56476]: Apatoto v202 te ei 33W disconnect issue tar permanent kono fix nei bro — tai slower/20W charger, PC USB, phone off/OrangeFox e charge deya, ba Developer Options e 'Stay awake' on rakha chara r kono workaround nei. Jodi haat e kono normal (non-turbo) cable thake, seta diye charge kore dekhte paren, speed ektu kom thakle disconnect hoy na. Ar eta thik korte third-party AOSP/MIUI kernel flash korben na, oigulo touch ba OTG break kore dey.
+----------------------------------------
+[2026-12-20 11:15] #56478 (Mehedi Hasan) [replying to #56477]: New Kono beta version ki try dibo
+----------------------------------------
+[2026-12-20 11:15] #56479 (ColorOS Sweet Assistant Bot) [replying to #56478]: Chaile v301 Beta try kore dekhte paren, tobe oita ekhono early test beta — okhane ei 33W charging issue ta fix hoyeche kina confirm na, ar beta te choto-khato onno bug ba battery drain thakte pare.
+
+Ar v202 theke v301 e gele base change howay sob data backup rekhe OrangeFox e Format Data ('yes') diye clean flash korte hobe (https://t.me/OxygenOSSweet/54672). Daily driver hisebe v202 tei thaka safe, tobe test korar iccha thakle https://ota.serverhive.in theke nite paren.
+----------------------------------------
+[2026-12-20 11:16] #56480 (Mehedi Hasan) [replying to #56479]: New build Kobe asbe
+----------------------------------------
+[2026-12-20 11:16] #56481 (ColorOS Sweet Assistant Bot) [replying to #56480]: Kono fixed ETA nei bro — devs ekhono v301 beta-r bug fix niye kaj korchen. Notun build ready holei updates channel ar https://ota.serverhive.in e chole asbe.
+----------------------------------------
+[2026-12-20 11:16] #56483 (Rose): Hey there Dipangkar, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-20 11:17] #56484 (Mehedi Hasan) [replying to #56481]: Kernel change Kore ki fixed hobe
+----------------------------------------
+[2026-12-20 11:17] #56485 (ColorOS Sweet Assistant Bot) [replying to #56484]: Na bro, custom AOSP/MIUI kernel (jemon AGNi, Neon, Strix, Spiteful) flash korben na — ogulo ColorOS-e supported na, ar touch, USB OTG, ba keyboard layout bhenge dite pare. Ta chhara kernel change korle ei 33W charging disconnect issue fix hobe emon kono confirmed somadhan nei, ulto battery ba stability kharap hote pare. Stock kernel-ei thaka best, ar apatoto slower/20W charger, normal cable, ba phone off/OrangeFox-e charge deyar workaround-gulo use koren.
+----------------------------------------
+[2026-12-20 11:18] #56486 (Mehedi Hasan) [replying to #56485]: Developer option on Kore charge Dile ki thik hobe
+----------------------------------------
+[2026-12-20 11:18] #56487 (ColorOS Sweet Assistant Bot) [replying to #56486]: Shudhu Developer Options on korle hobe na bro — vitore giye 'Stay awake' toggle-ta on korte hobe (Settings > Additional settings > Developer options > Stay awake), sathe brightness komiye rakhben jeno gorom na hoy. Eta permanent fix na, just charge deyar somoy disconnect houa atkanor ekta workaround — ar banking/GPay app use korle charge shesh hole Developer Options abar off kore rakhben.
+----------------------------------------
+[2026-12-20 11:19] #56489 (ColorOS Sweet Assistant Bot) [replying to #56488]: Itu kelihatan dari notifnya bro — kernel KSU-Next di HP kamu sudah jalan di versi 35102-6 (API 6), sedangkan aplikasi Manager yang terpasang masih v3.4.2 (33355-5 / API 5).
+
+Tinggal update aja aplikasi KernelSU-Next Manager ke versi lebih baru yang sudah dukung API 6 (cek rilis terbaru / pre-release di GitHub resmi KernelSU-Next, atau cek tab Files grup siapa tahu APK pasangannya sudah di-share di sana).
+----------------------------------------
+[2026-12-20 11:20] #56490 (Mehedi Hasan) [replying to #56487]: Stay awake option khuje pacci na
+----------------------------------------
+[2026-12-20 11:20] #56491 (ColorOS Sweet Assistant Bot) [replying to #56490]: Agey Developer Options on ache kina dekhun (Settings > About device > Version-e giye Build number 7 bar tap korle on hoy). On thakle Settings-er upore search bar-e "Stay awake" likhe search din, ba Developer Options-er ekdom shurur dikei khuje paben (phone Bangla kora thakle naam Bangla-te thakte pare).
+
+Ar etao jhamela lagle phone off kore ba OrangeFox recovery-te rekhe charge dite paren — okhane disconnect hoy na.
+----------------------------------------
+[2026-12-20 11:21] #56492 (Mehedi Hasan) [replying to #56491]: Phone of Kore charge Dile keo phone Dile to pabe na
+----------------------------------------
+[2026-12-20 11:21] #56493 (ColorOS Sweet Assistant Bot) [replying to #56492]: Point ta thik bro, call miss howar chance thakle phone off kore charge dewa jhamela. Tokhon phone on rekhei ei duto theke ekta korte paren:
+- Developer Options-er ekdom uporer dikei 'Stay awake' toggle-ta thake (Settings > Additional settings > Developer options > Stay awake) — oita na pele Settings > Display & brightness > Auto screen off-e giye 10 ba 30 minute kore brightness komiye charge dite paren, tahole screen on thakbe r call-o ashbe.
+- Othoba haat-e kono slower adapter (10W-20W) ba normal non-turbo cable thakle seta diye charge din, tahole phone on rekhei normal-e charge nibe.
+----------------------------------------
+[2026-12-20 11:21] #56494 (adii.) [replying to #56472]: minta update ya ksu next?
+----------------------------------------
+[2026-12-20 11:23] #56495 (Shaqline): **Dev Manager Build (Normal)**
+#ci_3760
+```
+feature: add volume-up fastbootd rescue (https://github.com/tiann/KernelSU/pull/3684)
+
+On a device with dynamic partitions, press and release Volume Up three
+times during early boot to request userspace fastboot (fastbootd).
+Complete all three presses within five seconds of the first. If you
+press another key or run out of time, start again with the next Volume
+Up press. Press Volume Down three times for KernelSU safe mode.
+
+KernelSU must load early enough to register its input hook. At
+`post-fs-data`, Android init must be able to run `/data/adb/ksud`. If
+formatting `/data` removes that binary, restore the matching `ksud`
+before using the gesture.
+
+- Before running module `post-fs-data` scripts, `ksud` reads the rescue
+request through a new supercall. On a kernel with a...
+```
+[Commit](https://github.com/KernelSU-Next/KernelSU-Next/commit/b810f4c6e78bbde8fba7a5f5d2d9c609634092ab)
+[Workflow run](https://github.com/KernelSU-Next/KernelSU-Next/actions/runs/47655699097)
+----------------------------------------
+[2026-12-20 11:27] #56497 (KamuJahat21) [replying to #56488]: Use sukisu 35102-6
 ----------------------------------------
