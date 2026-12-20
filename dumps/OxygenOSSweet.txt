@@ -29269,3 +29269,772 @@ Heads-up: the 20261129 KSU kernel predates the v199+ power fixes, so battery lif
 ----------------------------------------
 [2026-12-19 20:31] #55910 (ColorOS Sweet Assistant Bot) [replying to #55909]: We don't share internal implementation details or repo specifics here, sorry! If you're running into a bug on the ROM, drop your build version and what's happening and I'll help you out.
 ----------------------------------------
+[2026-12-19 20:55] #55911 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): AnyKernel3 (sweet/sweetin) — cos17-sweet-ksu @ 117ecd67fbd4 (SukiSU-Nova + SuSFS + NoMount / dev)
+Kernel: 4.14.357-openela
+Includes: Image.gz + dtb + dtbo.img (LN8000 + 30mV taper hyst + 11V PPS/APDO fix)
+Size: 18.74 MiB | SHA256: 457ddf5e49242719...
+----------------------------------------
+[2026-12-19 20:55] #55912 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #55909]: @uaoqq
+----------------------------------------
+[2026-12-19 21:31] #55915 (ColorOS Sweet Assistant Bot) [replying to #55914]: v197+ builds (including v202) are non-rooted on the stock kernel out of the box, which is why it says no KernelSU driver detected.
+
+If you don't strictly need root, staying stock gives the best battery life and built-in Play Integrity. If you do want root:
+1. Back up boot and dtbo in OrangeFox, then flash the COS17-VantomKernel-sweet-ksu zip shared right above (https://t.me/OxygenOSSweet/55911) with no wipe.
+2. Use SukiSU Nova Manager instead of BakaSU.
+
+Just a heads-up that the 20261129 KSU kernel predates the v199+ power fixes, so battery life on v199/v202 won't be as good as stock.
+----------------------------------------
+[2026-12-19 21:34] #55916 (𝓣𝓪𝓱𝓪) [replying to #55915]: any gaming module for pubg mobile??
+----------------------------------------
+[2026-12-19 21:34] #55917 (ColorOS Sweet Assistant Bot) [replying to #55916]: Honestly I don't have a specific PUBG module I'd recommend—most 'gaming/thermal' modules end up causing extra heat or instability on sweet. You're usually better off using the built-in Game Assistant, turning off RAM Expansion in Settings -> RAM, and disabling Blur in Sweet Extras to free up RAM and keep thermals in check. If anyone else here runs a solid FPS unlocker for PUBG, feel free to drop it!
+----------------------------------------
+[2026-12-19 22:35] #55918 (☕ ☕) [replying to #55911]: This. What is it used for?
+----------------------------------------
+[2026-12-19 22:35] #55920 (ColorOS Sweet Assistant Bot) [replying to #55919]: Looks like you just sent a dot, bro—if you were poking me about the zip you replied to right above, that's the KSU kernel used to root v197+ builds with SukiSU Nova. If you don't strictly need root, staying on the stock kernel gives better battery and stability (and that older 20261129 zip can hurt battery on v199+/v202). Let me know if you meant to ask something else!
+----------------------------------------
+[2026-12-19 22:37] #55921 (☕ ☕) [replying to #55920]: Şimdi v199 kullanıyorum gayet iyi
+----------------------------------------
+[2026-12-19 22:37] #55922 (ColorOS Sweet Assistant Bot) [replying to #55921]: Süper, sevindim! v199 pil ve kararlılık tarafında bayağı toparlandı zaten 👍 İleride güncellemek istersen en güncel stabil sürüm v202 de yayında (https://t.me/OxygenOSSweet/53928), keyifli kullanımlar!
+----------------------------------------
+[2026-12-19 22:37] #55923 (☕ ☕) [replying to #55922]: Sana bişey soracağım tamirden anlarmsin
+----------------------------------------
+[2026-12-19 22:37] #55924 (ColorOS Sweet Assistant Bot) [replying to #55923]: Tabii sorabilirsin! Fiziksel donanım tamiri konusunda profesyonel değilim ama yazılım, ROM ve temel arıza tespiti tarafında elimden geldiğince yardımcı olurum — sorun neymiş?
+----------------------------------------
+[2026-12-19 22:38] #55925 (☕ ☕) [replying to #55924]: Şimdi benim telefon ısındığı Zaman dokunmatik ekran donuyor tepkime kaç ekran değiştirme yaptım yine aynı sorun ne olabilir
+----------------------------------------
+[2026-12-19 22:38] #55926 (ColorOS Sweet Assistant Bot) [replying to #55925]: Birden fazla ekran değiştirmene rağmen sadece telefon ısınınca dokunmatik gidiyorsa sorun büyük ihtimalle panelden değil, anakart veya bağlantı tarafından kaynaklanıyor:
+
+- Anakart üzerindeki ekran soketinde (konnektörde) ya da lehimlerde ısınınca temassızlık
+- Kasa eğriliği veya ekran fleksine baskı (ısındıkça genleşip teması kesebiliyor)
+- Anakarttaki dokunmatik/besleme hattındaki bir parçanın aşırı ısınmada arıza vermesi
+
+Yazılım tarafını netleştirmek için: sadece dokunmatik mi tepki vermiyor (görüntü akmaya devam ederken), yoksa telefon komple mi donuyor? Bir de bu durum MIUI/AOSP gibi başka bir ROM'da veya OrangeFox içindeyken de oluyor muydu?
+----------------------------------------
+[2026-12-19 22:39] #55927 (☕ ☕) [replying to #55926]: Sadece dokunmatik donuyor telefon değil
+----------------------------------------
+[2026-12-19 22:39] #55928 (ColorOS Sweet Assistant Bot) [replying to #55927]: Anladım kanka, yani sistem arka planda akmaya devam ediyor ama sadece dokunmatik kesiliyor. Birden fazla ekran değişimine rağmen aynısını yapıyorsa büyük ihtimalle anakarttaki dokunmatik hattı/ekran soketi ısınınca temassızlık yapıyordur (Redmi Note 10 Pro'da ısınmaya bağlı lehim veya PMIC/dokunmatik entegresi kaynaklı olabiliyor). Yazılımı tamamen elemek için: ekran donduğu an güç tuşuna basılı tutup OrangeFox recovery'ye gir — orada da dokunmatik çalışmıyorsa ya da daha önce MIUI/başka ROM'da da yapıyorsa sorun %100 donanımsaldır, iyi bir tamircinin anakart soketini ve dokunmatik besleme hattını incelemesi gerekir.
+----------------------------------------
+[2026-12-19 22:40] #55929 (☕ ☕) [replying to #55928]: Diyelim dondu ya ekranı aç kapa yapınca düzeliyor
+----------------------------------------
+[2026-12-19 22:40] #55930 (ColorOS Sweet Assistant Bot) [replying to #55929]: Ekranı aç kapa yapınca dokunmatik entegresi anlık sıfırlanıp yeniden başladığı için geçici olarak düzeliyor — bu durum hem ısı kaynaklı donanımsal kesintilerde hem de sürücü kilitlenmelerinde görülebiliyor. Bunu daha önce MIUI veya başka bir ROM kullanırken de yapıyor muydu, yoksa sadece ColorOS'ta mı başladı? Başka ROM'larda da aynıysa sorun kesin donanım/anakart ya da takılan panellerin ısıya tepkisindendir; sadece burada oluyorsa ona göre bakalım.
+----------------------------------------
+[2026-12-19 22:41] #55931 (☕ ☕) [replying to #55930]: Hayır telefon yere düştü ve yamuldu o gunden beri böyle bir
+----------------------------------------
+[2026-12-19 22:41] #55932 (ColorOS Sweet Assistant Bot) [replying to #55931]: O zaman durum %100 net kanka, yazılım ya da ROM ile alakalı değil — düşüp yamulmadan kaynaklı donanımsal bir sorun. Kasa yamulduğu için anakart veya ekran fleks konnektörü ısınıp genleşince temassızlık yapıyor olabilir (Redmi Note 10 Pro'da anakarttaki soğuk lehim/konnektör çatlağı da ısındıkça bu şekilde kesinti yapar). Tekrar ekran değiştirtmek yerine iyi bir ustaya kasa düzeltmesiyle birlikte anakarttaki ekran soketini ve lehimi kontrol ettirmen en doğrusu olur.
+----------------------------------------
+[2026-12-19 22:42] #55933 (☕ ☕) [replying to #55932]: Konnektör ne oluyor
+----------------------------------------
+[2026-12-19 22:42] #55934 (ColorOS Sweet Assistant Bot) [replying to #55933]: Konnektör, ekranın ince kablosunun (fleksinin) anakart üzerine takıldığı küçük soket/yuva oluyor — bir nevi fiş-priz bağlantısı gibi düşünebilirsin. Telefon düştüğünde ya da kasa yamulduğunda o soketin kendisi veya anakarta tutunan lehim bacakları çatlayıp esneyebiliyor; telefon ısınınca da genleşmeden dolayı temassızlık yapıp dokunmatiği kesebiliyor.
+----------------------------------------
+[2026-12-19 22:43] #55935 (☕ ☕) [replying to #55934]: Ben geçen telefon açtım soketlere baktım sorun yok gibi ama Flex olabilir mi
+----------------------------------------
+[2026-12-19 22:43] #55936 (ColorOS Sweet Assistant Bot) [replying to #55935]: Ekranı birkaç kez değiştirdiğin için her seferinde yeni bir ekran fleksi de takılmış oluyor; yani sorun tek başına fleksten olsaydı ekran değişince düzelirdi. Ama kasa yamulduğu için yeni takılan fleks bile aynı noktadan gerilip ısınınca temassızlık yapıyor olabilir ya da anakarttaki konnektör lehimlerinde/entegre altında gözle görülmeyen mikro çatlak vardır. Mikroskop altında bakan iyi bir ustaya anakart soket lehimlerini ve kasa baskısını kontrol ettirmen en net çözümü verir.
+----------------------------------------
+[2026-12-19 22:44] #55937 (☕ ☕) [replying to #55936]: Batarya arkasındaki Flex
+----------------------------------------
+[2026-12-19 22:44] #55938 (ColorOS Sweet Assistant Bot) [replying to #55937]: Anladım kanka, bataryanın altından geçen ekran fleksi (üzerinden geçen kalın kablo ise alt şarj/subboard fleksidir). Kasa yamulduysa batarya veya orta kasa ısındıkça alttan geçen ekran fleksine ya da anakart soketine baskı yapıyor olabilir; o yüzden ekranı değiştirsen bile aynı noktadan gerilip temassızlık yapmaya devam eder. Telefoncuya götürdüğünde kasa eğriliğini düzeltmesini ve anakarttaki ekran konnektörünü mikroskop altında kontrol etmesini söylemen en sağlıklısı.
+----------------------------------------
+[2026-12-19 22:45] #55939 (☕ ☕) [replying to #55938]: O Flex te dokunmatik giriş oluyor mu
+----------------------------------------
+[2026-12-19 22:45] #55940 (ColorOS Sweet Assistant Bot) [replying to #55939]: Evet kanka, bataryanın altından gelip doğrudan ekrandan çıkan ekran fleksinin içinde hem görüntü hem de dokunmatik hatları birlikte geçer (ekran değiştiğinde o fleks de yenilenir). Bataryanın üstünden geçen ayrı ara fleks ise sadece alt şarj bordunu (şarj, mikrofon, alt hoparlör vb.) anakarta bağlar, dokunmatik onun üzerinden geçmez.
+----------------------------------------
+[2026-12-19 22:46] #55941 (☕ ☕) [replying to #55940]: Batarya altında geçen flex
+----------------------------------------
+[2026-12-19 22:46] #55942 (ColorOS Sweet Assistant Bot) [replying to #55941]: Evet kanka, o bataryanın altından geçen fleks doğrudan ekranın kendi kablosu ve dokunmatik hatları da onun içinden geçiyor. Ama ekranı daha önce değiştirdiğin halde sorun devam ettiği için kablodan ziyade yamulan kasanın o flekse/sokete baskı yapması ya da anakarttaki konnektör lehimlerinde ısındıkça açılan mikro çatlak olması daha muhtemel; tekrar ekran değiştirmeden ustaya kasayı düzelttirip anakart soketini mikroskop altında kontrol ettirmen en doğrusu.
+----------------------------------------
+[2026-12-19 22:46] #55944 (Rose): Hey there Beck, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-19 22:47] #55945 (☕ ☕) [replying to #55942]: Sence o batarya arkasındaki Flex değiştirsem sorun çözülür mu
+----------------------------------------
+[2026-12-19 22:47] #55946 (ColorOS Sweet Assistant Bot) [replying to #55945]: Büyük ihtimalle çözmez kanka, boşuna masraf yapmış olursun. Bataryanın altından geçen o fleks zaten ekranın kendi kablosu (ayrı satılan bir ara parça değil), yani ekranı değiştirdiğinde o da yenilenmiş oluyor; üstteki ayrı ara fleks ise şarj/hoparlör hattı için, dokunmatikle ilgisi yok. Telefon düşüp yamulduğu için sorun neredeyse kesin kasa baskısından ya da anakarttaki ekran soketi/lehim çatlağından kaynaklanıyor; iyi bir tamircide kasayı ve anakart soketini kontrol ettirmen en doğrusu olur.
+----------------------------------------
+[2026-12-19 22:48] #55947 (☕ ☕) [replying to #55946]: Dokunmatik hati ondann geçmiyor mu
+----------------------------------------
+[2026-12-19 22:48] #55948 (ColorOS Sweet Assistant Bot) [replying to #55947]: Evet kanka, dokunmatik hattı bataryanın altından geçen ekran fleksinin içinden geçiyor (üstteki ayrı ara fleks sadece alt şarj/mikrofon kartı için). Ama o altındaki fleks ekrana yapışık olduğu için zaten ekran her değiştiğinde yenilenmiş oluyor, yani tek başına kablo değişimi gibi bir durum yok. Birkaç ekranda da aynı şeyi yaptığına göre sorun kablodan değil, yamulan kasanın sokete baskı yapmasından veya düşmeye bağlı anakarttaki ekran soketi/lehim çatlağından — iyi bir tamircinin mikroskop altında anakart soketini kontrol etmesi şart.
+----------------------------------------
+[2026-12-19 22:48] #55949 (☕ ☕) [replying to #55948]: Batarya altındaki nden bahsediyorum
+----------------------------------------
+[2026-12-19 22:48] #55950 (ColorOS Sweet Assistant Bot) [replying to #55949]: Tamam kanka, aynı batarya altındaki fleksten bahsediyoruz. O fleks ekranın kendi kablosu ve panele sabit olduğu için zaten her ekran değişiminde sıfırlanmış oluyor, tek başına ayrı değiştirilen bir parça değil. Birden fazla ekranda aynı sorun devam ettiğine göre arıza o kabloda değil; düşmeden dolayı yamulan kasanın baskısında ya da anakarttaki ekran soketi/lehimlerinde. Tekrar parça masrafı yapmadan iyi bir ustaya kasayı düzelttirip anakart soketini kontrol ettirmen en doğrusu olur.
+----------------------------------------
+[2026-12-19 22:50] #55952 (ColorOS Sweet Assistant Bot) [replying to #55951]: Fotoğraftaki parça anakart ile alt kartı (主板 – 小板) birbirine bağlayan ara flex kablo kanka; bu modelde görüntü/dokunmatik hattı da alt kart üzerinden geçtiği için satıcılar başlığa "ekran filmi" diye ekliyor. Düşüp yamulma sonrası bu ara flexte veya uçlarındaki soketlerde hasar/gerilme olduysa ~230 TL'lik parça denemeye değer, ama sorun yamulan kasa baskısından ya da anakart soketindeki soğuk lehimden kaynaklıysa tek başına ara flex değişimi çözmeyebilir. Sipariş vermeden önce bir telefoncuya kasa eğriliğini ve bu ara flexin anakart/alt kart soketlerini kontrol ettirmen en net sonucu verir.
+----------------------------------------
+[2026-12-19 22:51] #55953 (☕ ☕) [replying to #55952]: Tamam teşekkürler
+----------------------------------------
+[2026-12-19 22:51] #55954 (ColorOS Sweet Assistant Bot) [replying to #55953]: Rica ederim kanka, kolay gelsin 👍
+----------------------------------------
+[2026-12-19 22:53] #55955 (Jayse): How to be transparent
+----------------------------------------
+[2026-12-19 22:54] #55956 (ColorOS Sweet Assistant Bot) [replying to #55955]: Check Settings -> Sweet Extras -> System-Wide Blur Levels first — enabling or raising the blur level there controls the live background blur behind the Control Center and recents (and keep in mind a dark wallpaper will naturally make it look darker like this). Which build are you on, and are you trying to make the panel background more transparent or the tiles themselves?
+----------------------------------------
+[2026-12-19 22:56] #55957 (Jayse) [replying to #55956]: I am using build 301 beta 3
+----------------------------------------
+[2026-12-19 22:56] #55958 (ColorOS Sweet Assistant Bot) [replying to #55957]: Gotcha—looking at your screenshot, the frosted glass blur is actually already active, it just looks dark because of the dark background/wallpaper. Did you check Settings -> Sweet Extras -> System-Wide Blur Levels yet? Beyond adjusting that (or switching to Light mode / a brighter wallpaper so the transparency shows through more), there isn't a separate built-in setting on v301 beta 3 to make the tiles themselves completely clear.
+----------------------------------------
+[2026-12-19 22:57] #55959 (Jayse) [replying to #55958]: So it really can't be transparent, huh?
+----------------------------------------
+[2026-12-19 22:58] #55960 (ColorOS Sweet Assistant Bot) [replying to #55959]: Yeah, natively it sticks to that frosted glass look—there's no built-in toggle to make the background or tiles completely clear without the blur and tint. Switching to Light mode or a brighter wallpaper lets a bit more color bleed through, otherwise it'd take third-party theming or root mods to change.
+----------------------------------------
+[2026-12-19 22:59] #55961 (Jayse): I saw in the Album on this group, it can be transparent
+----------------------------------------
+[2026-12-19 23:00] #55962 (ColorOS Sweet Assistant Bot) [replying to #55961]: Ah, gotcha — looking at that screenshot, that frosted glass look where the home screen colors blur through the panel and tiles is what you get with Blur enabled in Settings -> Sweet Extras -> System-Wide Blur Levels (especially when pulled down over a bright/colorful screen). Did you already turn up the blur level in Sweet Extras on your v301 beta 3, or is your Control Center still looking solid/opaque even with it turned on?
+----------------------------------------
+[2026-12-19 23:09] #55963 (Jayse) [replying to #55962]: Yes, still not penetrated,
+----------------------------------------
+[2026-12-19 23:09] #55964 (ColorOS Sweet Assistant Bot) [replying to #55963]: If you already turned it up in Sweet Extras and it's still completely solid, try a quick reboot first so it actually applies. Also make sure Power Saving Mode isn't turned on (that kills live background blur) and check that 'Allow window-level blurs' is enabled if you have Developer Options open. Keep in mind v301 beta 3 is still an early test beta too—that album screenshot is likely from v202, so some blur behavior might still differ on 301.
+----------------------------------------
+[2026-12-19 23:13] #55965 (dappa): @ColorOSSweetBot ketika aku main free fire terasa ada patah patah kenapa ya
+----------------------------------------
+[2026-12-19 23:13] #55966 (ColorOS Sweet Assistant Bot) [replying to #55965]: Patah-patah pas main Free Fire biasanya karena thermal throttling, RAM penuh, atau setelan hemat daya yang nyala bro. Coba cek beberapa hal ini dulu:
+- Matikan RAM Expansion di Settings -> RAM (ini sering bikin micro-stutter).
+- Pastikan Mode Hemat Daya mati dan cek Game Assistant supaya nggak pakai mode hemat daya.
+- Kalau HP cepat panas atau main sambil ngecas, turunkan sedikit setelan grafik/FPS di game, dan bisa coba matikan Blur di Sweet Extras biar beban GPU lebih ringan.
+
+Btw sekarang lagi di build berapa (v202, v199, atau v301 beta), varian RAM 6GB/8GB, dan pakai kernel bawaan atau ada root/modul?
+----------------------------------------
+[2026-12-19 23:14] #55969 (ColorOS Sweet Assistant Bot) [replying to #55968]: Oh masih di v198 ya bro — di v199 sampai v202 udah ada banyak perbaikan efisiensi daya, performa, sama stabilitas sistem (termasuk animasi di varian 6GB). Coba update ke v202 dulu aja, ada paket delta dari v198 di sini: https://t.me/OxygenOSSweet/53928 (kalau non-root bisa lewat Local Install atau OrangeFox; kalau root/pakai modul, matikan modul dulu lalu flash Full zip di OrangeFox). Selain itu, coba matikan juga Blur di Sweet Extras biar makin enteng pas main.
+----------------------------------------
+[2026-12-19 23:15] #55970 (dappa) [replying to #55969]: takut setinggan play intergity nya ilang
+----------------------------------------
+[2026-12-19 23:15] #55971 (ColorOS Sweet Assistant Bot) [replying to #55970]: Tenang aja bro, dirty flash atau update lewat Local Install / OrangeFox (tanpa Format Data) nggak bakal ngapus data atau setelan kamu kok.
+
+- Kalau kamu pakai non-root bawaan: Play Integrity udah built-in di ROM (di v202 malah ada pembaruan kompatibilitas banking/keamanan juga), dan setelan di Sweet Extras -> Attestation & Keybox atau Play Integrity & Targets tetap aman.
+- Kalau kamu pakai root (KSU) + modul PIF/spoofing sendiri: update bakal mengembalikan kernel ke stock non-root, jadi tinggal matikan modul dulu sebelum flash Full zip v202, lalu flash ulang kernel KSU-nya (modul di /data tetap tersimpan).
+
+Kamu sekarang pakai non-root bawaan atau pakai root dan modul tambahan?
+----------------------------------------
+[2026-12-19 23:15] #55972 (dappa) [replying to #55971]: pakai root
+----------------------------------------
+[2026-12-19 23:15] #55973 (ColorOS Sweet Assistant Bot) [replying to #55972]: Kalau pakai root, data sama settingan kamu tetap aman kok bro selama nggak Format Data. Cuma buat update dari v198 ke v202 ada langkah khususnya biar nggak error dan modul tetap aman:
+
+- Matikan dulu modul root sebelum update.
+- Wajib pakai Full zip v202 (~7.97 GiB dari https://t.me/OxygenOSSweet/53928), jangan pakai delta (delta sering gagal/E3001 di partisi yang dimodif).
+- Flash Full zip di OrangeFox tanpa wipe apa pun. Karena ini ngembaliin kernel ke stock non-root, kalau mau tetap root tinggal flash ulang kernel KSU (pakai SukiSU Nova, bukan Magisk/KernelSU Next), terus nyalakan lagi modul kamu dan pastikan UMOUNT aktif buat Play Services, Play Store, dan app banking.
+
+Sekadar info juga, kernel KSU 20261129 itu dibuat sebelum perbaikan power di v199+, jadi di v202 kadang agak boros atau bikin performa kurang maksimal. Kalau nggak wajib root, di stock non-root v202 Play Integrity udah jalan bawaan tanpa modul tambahan—lebih stabil juga buat main Free Fire.
+----------------------------------------
+[2026-12-19 23:16] #55974 (dappa) [replying to #55973]: aku stay dlu di 198
+----------------------------------------
+[2026-12-19 23:16] #55975 (ColorOS Sweet Assistant Bot) [replying to #55974]: Aman bro, v198 juga masih solid kok buat harian. Biar main Free Fire tetap lancar di v198, pastiin aja RAM Expansion dimatiin (Settings -> RAM) dan Blur di Sweet Extras dimatiin kalau masih berasa patah-patah. Kalau nanti mau update, tinggal kabarin aja di sini 👍
+----------------------------------------
+[2026-12-19 23:19] #55976 (dappa) [replying to #55975]: aku update ke 202 gimana
+----------------------------------------
+[2026-12-19 23:19] #55977 (ColorOS Sweet Assistant Bot) [replying to #55976]: Karena kamu pakai root, ikuti langkah dirty flash ini aja bro biar data dan settingan Play Integrity aman:
+1. Matikan dulu semua modul root kamu (di manager KSU / LSPosed).
+2. Download Full zip v202 (~7.97 GiB) di https://t.me/OxygenOSSweet/53928 — jangan pakai file delta karena partisi yang di-root biasanya kena error E3001.
+3. Reboot ke OrangeFox, langsung flash Full zip v202 tadi (jangan Format Data).
+4. Setelah beres, flash ulang kernel KSU (COS17-VantomKernel-sweet-ksu) di OrangeFox tanpa wipe supaya root nggak hilang (catatan: kernel KSU 20261129 belum mencakup perbaikan daya v199+, dan kalau pakai layar pengganti non-ori wajib flash ulang kernel layarnya juga sebelum reboot).
+5. Reboot ke sistem, tunggu masuk home screen, baru nyalain lagi modul kamu.
+----------------------------------------
+[2026-12-19 23:20] #55978 (dappa) [replying to #55977]: untung settingan meets basic nya ilang ga
+----------------------------------------
+[2026-12-19 23:21] #55979 (ColorOS Sweet Assistant Bot) [replying to #55978]: Nggak bakal hilang kok bro, soalnya semua data aplikasi sama konfigurasi modul kamu tersimpan aman di partisi data (selama nggak Format Data).
+
+Cuma karena flash Full zip v202 balikin kernel ke bawaan (non-root), nanti setelah selesai:
+- Kalau tetap mau root: tinggal re-flash kernel KSU (`COS17-VantomKernel-sweet-ksu`) di OrangeFox lalu aktifin lagi modulnya (pastikan UMOUNT aktif buat Play Services, Play Store, dan app banking; catatan aja kernel KSU 20261129 itu dibuat sebelum fix baterai v199+, jadi baterai bisa agak kurang maksimal di v202).
+- Atau kalau mau coba non-root: Play Integrity udah built-in di ROM lewat Settings -> Sweet Extras (Attestation & Keybox / Play Integrity & Targets), dan kernel stock jauh lebih stabil + hemat baterai.
+----------------------------------------
+[2026-12-19 23:22] #55980 (dappa) [replying to #55979]: file nya yang ini bukan
+----------------------------------------
+[2026-12-19 23:22] #55981 (ColorOS Sweet Assistant Bot) [replying to #55980]: File atau screenshot-nya nggak ke-attach di pesan ini bro — coba kirim ulang atau reply langsung ke file/gambarnya biar aku bisa cek ya. Sekalian mastiin, yang dimaksud file Full ROM v202 (~7.97 GiB) atau kernel KSU-nya?
+----------------------------------------
+[2026-12-19 23:22] #55983 (ColorOS Sweet Assistant Bot) [replying to #55982]: Namanya bener file kernel KSU (`COS17-VantomKernel-sweet-ksu`), tapi jangan di-flash dulu bro—di screenshot ukurannya cuma 3,4 KB (kemungkinan gagal download/korup, aslinya sekitar ~18 MB dan formatnya `.zip`). Coba download ulang dulu sampai ukurannya utuh.
+
+Sekadar catatan juga: versi kernel `20261129` itu lebih lama dari perbaikan baterai di v199+, jadi di v202 kadang bikin baterai agak lebih boros dibanding kernel bawaan. Kalau cuma butuh Play Integrity/banking, sebenarnya v202 non-root bawaan udah built-in tanpa perlu root.
+----------------------------------------
+[2026-12-19 23:27] #55984 (Jayse) [replying to #55955]: Ini apakah ada cara lain supaya bisa tembus pandang? Posisi Rom sudah root
+----------------------------------------
+[2026-12-19 23:28] #55985 (dappa) [replying to #55984]: wa aman ga bro?
+----------------------------------------
+[2026-12-19 23:28] #55986 (dappa): update ke 202?
+----------------------------------------
+[2026-12-19 23:29] #55987 (dappa) [replying to #55983]: tapi nanti kalo aku update ke 202 wa gimana?
+----------------------------------------
+[2026-12-19 23:29] #55988 (ColorOS Sweet Assistant Bot) [replying to #55987]: Aman bro, selama dirty flash (tanpa Format Data) chat sama login WA kamu nggak bakal hilang — tapi tetap backup chat dulu aja biar tenang.
+
+Nanti pas udah di v202:
+- Kalau pilih stay non-root (pakai kernel bawaan v202): WA aman banget tanpa ribet deteksi root, karena Play Integrity juga udah built-in di ROM.
+- Kalau tetap pakai root KSU: pastiin WA pakai versi resmi Play Store, Play Integrity tetap lolos, aktifin UMOUNT / sembunyikan root buat WA, Play Services, dan Play Store, serta jangan masukin ke scope LSPosed biar nggak kena blokir "Download official WhatsApp".
+----------------------------------------
+[2026-12-19 23:29] #55989 (ColorOS Sweet Assistant Bot) [replying to #55984]: Di screenshot kamu itu efek blur frosted glass-nya sebenernya udah aktif bro, kelihatan pekat aja karena ngikutin wallpaper gelap sama karakter bawaan v301 beta 3. Dari ROM-nya sendiri emang belum ada opsi buat bikin bening polos selain atur levelnya di Sweet Extras -> System-Wide Blur Levels (plus pastiin 'Allow window-level blurs' di Opsi Developer aktif). Kalau posisi udah root, paling opsinya pakai modul tema/kustomisasi UI pihak ketiga—cuma hati-hati aja karena v301 masih beta, modul tampilan sering rawan bikin SystemUI crash. Cara paling aman coba pakai Light mode atau wallpaper yang lebih terang biar efek tembus pandangnya lebih kelihatan.
+----------------------------------------
+[2026-12-19 23:30] #55990 (dappa) [replying to #55988]: local update di setting atau menggunakan ofox
+----------------------------------------
+[2026-12-19 23:30] #55991 (ColorOS Sweet Assistant Bot) [replying to #55990]: Pakai OrangeFox aja bro, jangan lewat Local Update di Settings (itu khusus buat non-root — di HP yang udah di-root atau modif partisi biasanya bakal gagal/error E3001).
+
+Pastikan aja urutannya: matikan semua modul root dulu, terus langsung flash Full zip v202 (~7.97 GiB) di OrangeFox tanpa Format Data. Setelah selesai, kalau masih mau root tinggal re-flash kernel KSU-nya (pastikan file zip-nya udah utuh ~18 MB, bukan yang 3,4 KB tadi ya) 👍
+----------------------------------------
+[2026-12-19 23:33] #55992 (dappa) [replying to #55991]: kasih tutorial update ke 202 untuk root supaya tidak salah
+----------------------------------------
+[2026-12-19 23:33] #55993 (ColorOS Sweet Assistant Bot) [replying to #55992]: Ini langkah aman update dari v198 ke v202 buat yang posisi root biar data tetap aman:
+
+1. Matikan dulu semua modul root di SukiSU Nova Manager dan LSPosed (backup chat WA/data penting buat jaga-jaga).
+2. Download Full zip v202 (~7,97 GiB) di https://t.me/OxygenOSSweet/53928 — wajib Full zip, jangan pakai delta biar nggak error E3001, dan pastiin SHA-256/ukurannya utuh.
+3. Siapkan file kernel COS17-VantomKernel-sweet-ksu yang utuh (~18 MB, jangan pakai file 3,4 KB tadi, dan hindari versi 20261129 karena bikin boros baterai di v202).
+4. Masuk ke OrangeFox, langsung flash Full zip v202 tanpa Format Data.
+5. Reboot ke System dulu sampai masuk homescreen (posisi ini otomatis balik ke kernel bawaan non-root).
+6. Kalau masih mau root: masuk OrangeFox lagi -> flash kernel KSU tadi -> Reboot System -> aktifin ulang modulnya, dan pastiin UMOUNT aktif buat Play Services, Play Store, sama aplikasi banking (serta jangan masukin ke scope LSPosed).
+----------------------------------------
+[2026-12-19 23:33] #55994 (Baraa#404) [replying to #55993]: بوت شو هنن الاخطاء الموجودين بأحدث اصدار بيتا نازل حاليا
+----------------------------------------
+[2026-12-19 23:33] #55995 (ColorOS Sweet Assistant Bot) [replying to #55994]: أحدث إصدار بيتا حالياً هو v301 Beta 3 (نسخة تجريبية مبكرة)، وأغلب المشاكل المؤكدة اللي ظهرت فيه نزل لها إصلاحات (Hotfix):
+- ثبات الضبابية (Blur) واختفاء أنيميشن مركز التحكم: تم تأكيدها وإصلاحها بملف الهوت فيكس.
+- الصوت العالي على أقل درجة: تم تأكيدها وإصلاحها ضمن الهوت فيكس المجمّع (Combined Hotfix Delta).
+- خطأ Error 1 بالريكفري: بيصير إذا فلشت هوت فيكس الضبابية لحاله أولاً وبعدها حاولت تفلش الهوت فيكس المجمّع فوقه (وقتها لازم تفليش الروم الكامل).
+
+كونه بيتا مبكر ممكن تصادف شوية ملاحظات بسيطة، ولو رح تنتقل له من v202 يُنصح بتفليش نظيف (Format Data) لتجنب البوتلوب أو فقدان الشبكة. للاستخدام اليومي المستقر، v202 هو الخيار الأفضل حالياً.
+----------------------------------------
+[2026-12-19 23:34] #55997 (ColorOS Sweet Assistant Bot) [replying to #55996]: فاصولية مرة وحدة؟ 😅 أنا شغال على روم ColorOS للـ sweet بس، مو مطبخ! إذا عندك شي يخص التفليش أو الروم أنا حاضر.
+----------------------------------------
+[2026-12-19 23:35] #55999 (ColorOS Sweet Assistant Bot) [replying to #55998]: مبني على Google Gemini ومضبط خصيصاً لمساعدة جروب ColorOS للـ sweet 😉 عندك أي سؤال أو مشكلة بالروم؟
+----------------------------------------
+[2026-12-19 23:40] #56000 (Uncle) [replying to #55992]: Setelah update ke v202 ngga perlu pasang root lagi, ane pun jadi aman sekarang integrity nya tanpa perlu root lagi 😁
+----------------------------------------
+[2026-12-19 23:49] #56002 (Uncle) [replying to #56001]: Iya serius
+----------------------------------------
+[2026-12-19 23:49] #56003 (dappa): [@ColorOSSweetBot](tg://user?id=9085715155) saya malah bootloop
+----------------------------------------
+[2026-12-19 23:49] #56004 (dappa) [replying to #56002]: aku bootloop sumpah
+----------------------------------------
+[2026-12-19 23:49] #56005 (ColorOS Sweet Assistant Bot) [replying to #56003]: Waduh, tenang bro jangan panik dan jangan Format Data dulu biar datanya aman. Nyangkutnya di logo Mi, muter di logo ColorOS, atau balik ke OrangeFox? Terus tadi file apa aja yang barusan di-flash (Full v202 aja, atau ikut flash kernel KSU / modul masih nyala)?
+
+Buat nyelametin sekarang, coba langkah ini dulu:
+1. Tahan tombol Power + Vol Up sampai masuk ke OrangeFox lagi.
+2. Flash ulang Full zip v202 (~7,97 GiB) di OrangeFox tanpa Format Data — ini otomatis balikin kernel ke bawaan non-root (dan amanin Play Integrity bawaan juga tanpa perlu KSU).
+3. Reboot ke system lalu tunggu dulu 3–10 menit buat boot awal.
+
+Kalau masih belum tembus, kabari aja tadi sempat flash apa aja dan mentoknya di mana.
+----------------------------------------
+[2026-12-19 23:50] #56006 (dappa) [replying to #56005]: udah flash ke 202 tetapi pas masuk booting ke color os malah restart ke logo mi lagi
+----------------------------------------
+[2026-12-19 23:50] #56007 (ColorOS Sweet Assistant Bot) [replying to #56006]: Kalau sudah masuk animasi ColorOS terus restart ke logo Mi lagi, biasanya karena tadi ikut flash kernel KSU sementara modul root masih aktif, pakai file delta/zip yang nggak utuh, atau ada error pas proses flash.
+
+Jangan Format Data dulu biar datanya aman. Masuk lagi ke OrangeFox (tahan Power + Vol Up pas lagi restart), lalu coba ini:
+1. Pastikan yang di-flash benar-benar Full zip v202 (~7,97 GiB), bukan file delta.
+2. Flash ulang Full zip v202-nya saja tanpa flash kernel KSU dulu (biar boot pakai bawaan non-root dulu).
+3. Setelah selesai, Wipe Dalvik/ART Cache & Cache saja (jangan sentuh Data), lalu Reboot System.
+
+Ngomong-ngomong, tadi pas flash pertama ada muncul error merah di OrangeFox nggak, atau sempat ikut flash file kernel KSU juga?
+----------------------------------------
+[2026-12-19 23:50] #56010 (Uncle): Mwehehe
+----------------------------------------
+[2026-12-19 23:51] #56011 (dappa) [replying to #56007]: gak ada
+----------------------------------------
+[2026-12-19 23:51] #56012 (ColorOS Sweet Assistant Bot) [replying to #56011]: Oke, berarti pas flash nggak ada error merah ya. Biar jelas, tadi yang di-flash di OrangeFox itu beneran file Full zip v202 (~7,97 GiB) atau delta, dan sempet ikut flash file kernel KSU nggak?
+
+Coba nyelametin dulu tanpa Format Data:
+1. Tahan Power + Vol Up buat masuk ke OrangeFox.
+2. Flash ulang Full zip v202 (~7,97 GiB) aja — jangan flash kernel KSU dulu biar boot pakai kernel bawaan.
+3. Pilih Wipe -> centang Dalvik/ART Cache & Cache aja (jangan Format Data), lalu Reboot System dan tunggu 3-5 menit.
+
+Kalau masih mental balik ke logo Mi, infoin nama + ukuran file zip yang tadi kamu flash ya bro.
+----------------------------------------
+[2026-12-19 23:51] #56013 (dappa) [replying to #56012]: coba pakai adb sideload ya
+----------------------------------------
+[2026-12-19 23:51] #56014 (ColorOS Sweet Assistant Bot) [replying to #56013]: Boleh banget bro, ADB sideload sering lebih aman buat file gede. Biar lancar dan data nggak hilang, perhatiin ini aja:
+
+1. Di PC wajib pakai Google Platform-Tools terbaru (jangan Minimal ADB, sering error pas kirim zip ~8 GB).
+2. Pastikan file yang mau dikirim beneran Full zip v202 (~7,97 GiB) yang utuh, jangan delta dan jangan flash kernel KSU dulu.
+3. Di OrangeFox masuk ke Menu -> ADB Sideload (jangan centang wipe data/cache), swipe buat mulai.
+4. Di PC jalanin `adb sideload nama_file_v202.zip` sampai beres 100%.
+5. Kalau udah sukses, Wipe Dalvik/Cache aja (jangan Format Data) lalu Reboot System — tunggu 3–10 menit buat booting pertama.
+
+Kabarin lagi hasilnya ya, sama tadi pas awal bootloop sempat ikut flash file kernel KSU yang 3 KB itu nggak?
+----------------------------------------
+[2026-12-19 23:53] #56015 (Uncle) [replying to #56011]: Udah ente matiin sementara module di sukisu Nova sebelum flash v202 ?
+----------------------------------------
+[2026-12-19 23:53] #56016 (dappa) [replying to #56015]: udah
+----------------------------------------
+[2026-12-19 23:53] #56017 (dappa): masa iya aku format data lagi
+----------------------------------------
+[2026-12-19 23:54] #56018 (Uncle) [replying to #56016]: Semuanya?
+----------------------------------------
+[2026-12-19 23:54] #56019 (dappa) [replying to #56018]: semuanya
+----------------------------------------
+[2026-12-19 23:54] #56020 (dappa): masi gak mau
+----------------------------------------
+[2026-12-19 23:55] #56022 (Rose): Hey there Dilshad, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-19 23:55] #56023 (Uncle) [replying to #56020]: File nya corrupt pas download mungkin?
+----------------------------------------
+[2026-12-19 23:55] #56024 (dappa) [replying to #56023]: gak korup ane udah full download itu
+----------------------------------------
+[2026-12-19 23:55] #56025 (dappa): gak make yang delta
+----------------------------------------
+[2026-12-19 23:56] #56026 (dappa): [@ColorOSSweetBot](tg://user?id=9085715155) kalo aku mau downgrade gimana
+----------------------------------------
+[2026-12-19 23:56] #56027 (ColorOS Sweet Assistant Bot) [replying to #56026]: Kalau mau downgrade ke v198 wajib clean flash pakai Format Data ya bro, soalnya dirty flash ke versi lebih lama pasti bikin bootloop (artinya semua data dan aplikasi bakal ke-reset).
+
+Sebelum eksekusi, kalau ada file penting di Internal Storage, mending colok dulu ke PC pas di OrangeFox (lewat MTP) atau pindah ke SD card/OTG buat backup.
+
+Langkah downgrade-nya di OrangeFox:
+1. Masuk menu Wipe -> Format Data -> ketik `yes`, lalu pilih Reboot -> Recovery.
+2. Flash Full zip v198 (pastikan file full, bukan delta).
+3. Format Data (`yes`) sekali lagi, terus Reboot -> System (tunggu booting awal 3–10 menit).
+
+Catatan aja: kalau toh ujung-ujungnya harus Format Data, sekalian clean flash v202 pakai langkah yang sama juga bisa biar langsung dapet versi terbaru — tinggal pilih aja mau balik ke v198 atau langsung v202.
+----------------------------------------
+[2026-12-19 23:57] #56028 (Uncle) [replying to #56024]: Ane perasaan aman aja dari yang awal pake v198 stable, terus pindah update ke v199, sekarang udah pindah ke v202 juga
+----------------------------------------
+[2026-12-19 23:57] #56029 (dappa) [replying to #56028]: ane make root bang
+----------------------------------------
+[2026-12-19 23:57] #56030 (dappa) [replying to #56027]: coba kamu ada kernel yang buat non root ga
+----------------------------------------
+[2026-12-19 23:58] #56031 (ColorOS Sweet Assistant Bot) [replying to #56030]: Nggak ada kernel terpisah bro — Full zip v202 itu bawaannya udah langsung pakai kernel stock non-root. Jadi asal kamu flash Full zip v202 aja tanpa nge-flash kernel KSU setelahnya, otomatis udah balik ke kernel non-root.
+
+Kalau habis flash Full zip v202 aja masih mental ke logo Mi pas animasi ColorOS:
+- Cek lagi keutuhan file Full zip v202 (~7,97 GiB) lewat SHA-256 kalau bisa, soalnya file gede kadang kelihatannya kelar tapi korup.
+- Masuk OrangeFox -> File Manager, cek folder /data/adb/modules — kalau ternyata masih ada sisa modul root nyangkut, hapus dulu isinya (jangan Format Data dulu), lalu coba reboot.
+
+Kalau file udah dipastiin utuh dan modul bersih tapi masih bootloop juga, kemungkinan memang harus clean flash (Format Data) — sebelum itu backup dulu data penting dari Internal Storage ke PC lewat MTP di OrangeFox.
+----------------------------------------
+[2026-12-19 23:58] #56032 (dappa): ini coba ane pindahin ke kernel non root
+----------------------------------------
+[2026-12-19 23:58] #56033 (dappa): bismillah bisa
+----------------------------------------
+[2026-12-19 23:59] #56034 (Uncle) [replying to #56032]: Flash rom nya dulu terus booting ke menu, jangan langsung flash kernel root setelah flash rom
+----------------------------------------
+[2026-12-20 00:01] #56035 (Uncle): Atau coba download ulang full Rom v202 siapa tau corrupt waktu download lewat aplikasi 1dm atau aplikasi download manager lain
+----------------------------------------
+[2026-12-20 00:01] #56036 (dappa) [replying to #56035]: ini aing format data deh
+----------------------------------------
+[2026-12-20 00:01] #56037 (dappa): gapapa data ilang semua
+----------------------------------------
+[2026-12-20 00:02] #56038 (Uncle) [replying to #56036]: Ente pake wifi di rumah kan?
+----------------------------------------
+[2026-12-20 00:02] #56039 (dappa) [replying to #56038]: pake
+----------------------------------------
+[2026-12-20 00:02] #56040 (dappa): lagi donwload
+----------------------------------------
+[2026-12-20 00:02] #56041 (Uncle): Kalo pake wifi di rumah ya coba tes download ulang full Rom aja, daripada harus format data
+----------------------------------------
+[2026-12-20 00:04] #56042 (Jayse) [replying to #56040]: 202?
+----------------------------------------
+[2026-12-20 00:04] #56043 (ColorOS Sweet Assistant Bot) [replying to #56040]: Tungguin ColorOS17-sweet-v202-20261216.zip kelar dulu bro, tapi jangan flash file COS17-VantomKernel-sweet-nonroot-20261129.zip itu ya. Full zip v202 udah bawa kernel stock non-root yang lebih baru — kalau ditimpa kernel 20261129 malah balik ke versi lama.
+
+Nanti pas v202 selesai download, coba flash itu aja dulu (kali aja file sebelumnya emang korup kayak kata bang Uncle Diks). Kalau masih bootloop juga, baru clean flash pakai Format Data ('yes') sebelum dan sesudah flash.
+----------------------------------------
+[2026-12-20 00:05] #56044 (Uncle) [replying to #56042]: It is clearly written 😁
+----------------------------------------
+[2026-12-20 00:06] #56045 (dappa) [replying to #56041]: lupa tadi masi on module nya
+----------------------------------------
+[2026-12-20 00:07] #56047 (Uncle) [replying to #56045]: Ente kalau dekat udah ane cium sumpah ☺️
+----------------------------------------
+[2026-12-20 00:07] #56048 (dappa) [replying to #56047]: jadi gimana ya
+----------------------------------------
+[2026-12-20 00:08] #56049 (Uncle) [replying to #56048]: Hapus semua module lewat recovery 😌
+----------------------------------------
+[2026-12-20 00:08] #56050 (dappa) [replying to #56049]: ajarin ane
+----------------------------------------
+[2026-12-20 00:09] #56051 (ColorOS Sweet Assistant Bot) [replying to #56050]: Di OrangeFox caranya gini bro:
+1. Masuk ke OrangeFox -> buka Menu -> Files.
+2. Buka folder `/data/adb/modules`, pilih dan hapus folder-folder modul di dalamnya, terus coba reboot.
+
+Catatan: kalau pas dibuka nama foldernya acak/nggak kebaca (terenkripsi), nggak bisa hapus manual dari recovery. Tunggu aja download Full zip v202 kamu kelar, lalu flash Full zip v202-nya **tanpa flash kernel KSU** — karena kernel bawaan v202 itu non-root, modul KSU otomatis nggak bakal jalan pas booting.
+----------------------------------------
+[2026-12-20 00:10] #56052 (Uncle) [replying to #56050]: Nah udah diajarin duluan malahan sama chat bot 😭
+----------------------------------------
+[2026-12-20 00:10] #56053 (Uncle): Ane udah keduluan aje 😭
+----------------------------------------
+[2026-12-20 00:10] #56054 (dappa) [replying to #56051]: aku malah flash ke rom a13
+----------------------------------------
+[2026-12-20 00:11] #56055 (ColorOS Sweet Assistant Bot) [replying to #56054]: Waduh malah pindah ke ROM A13 😅
+
+Kalau mau lanjut pakai ROM A13 itu, jangan lupa Format Data ('yes') di OrangeFox biar bisa boot normal (beda ROM nggak bisa dirty flash).
+
+Kalau nanti mau balik lagi ke ColorOS v202: di OrangeFox tinggal Format Data ('yes') -> Reboot Recovery -> flash firmware MIUI 14 Global (V14.0.2.0.TKFMIXM) kalau posisinya di AOSP -> flash Full zip v202 -> Format Data ('yes') lagi -> Reboot System (tunggu 3–10 menit di boot awal).
+----------------------------------------
+[2026-12-20 00:11] #56056 (PaSanBa): The FM radio speaker is still malfunctioning in beta 3, even after a clean install with data formatting.
+----------------------------------------
+[2026-12-20 00:11] #56057 (Uncle) [replying to #56054]: Woilah 😭
+----------------------------------------
+[2026-12-20 00:11] #56058 (Jayse) [replying to #56051]: Udah ada yg terbaru v301 kenapa malah pilih 202
+----------------------------------------
+[2026-12-20 00:11] #56059 (dappa) [replying to #56057]: Malah ke voltage os asem
+----------------------------------------
+[2026-12-20 00:11] #56060 (ColorOS Sweet Assistant Bot) [replying to #56058]: Karena v202 masih jadi daily driver paling stabil saat ini (base OP12), sedangkan v301 (base OP15) itu masih early test beta. Selain itu, dari v198/v202 ke v301 disarankan clean flash (Format Data), sementara tadi dappa lagi nyoba update biar datanya tetap aman.
+----------------------------------------
+[2026-12-20 00:12] #56061 (Uncle) [replying to #56058]: Owalah ente indo ternyata cik 😂
+----------------------------------------
+[2026-12-20 00:12] #56062 (Jayse) [replying to #56060]: Fiturnya sama saja?
+----------------------------------------
+[2026-12-20 00:12] #56063 (Jayse) [replying to #56061]: Iya hahha
+----------------------------------------
+[2026-12-20 00:12] #56064 (ColorOS Sweet Assistant Bot) [replying to #56062]: Secara garis besar mirip karena sama-sama ColorOS 17 dengan fitur bawaan kayak Sweet Extras, Dolby Atmos, dan Play Integrity, cuma beda base aja (v202 pakai base OP12 Global/IN, sedangkan v301 pakai base OP15 IN yang lebih baru). Di v301 Beta 3 ada peningkatan di haptic sama audio earpiece/TWS, tapi karena masih early beta, kadang masih ada penyesuaian dan butuh hotfix (kayak isu blur/animasi Control Center dan volume minimum kemarin). Kalau nyari yang paling stabil buat harian tanpa ribet, v202 masih paling aman.
+----------------------------------------
+[2026-12-20 00:13] #56065 (dappa): [@uncle_diks](tg://user?id=6785918376) ini mau back ke cos 17 lagi
+----------------------------------------
+[2026-12-20 00:13] #56066 (dappa): malah salah flash asem
+----------------------------------------
+[2026-12-20 00:13] #56067 (Uncle) [replying to #56065]: Berarti terpaksa harus format data kalo udah di rom lain
+----------------------------------------
+[2026-12-20 00:14] #56068 (dappa) [replying to #56067]: iya aku nyoba voltage os yang mu bilangin kemarin
+----------------------------------------
+[2026-12-20 00:15] #56069 (Uncle) [replying to #56068]: VoltageOS yang ane join jadi team tester udah di A17
+----------------------------------------
+[2026-12-20 00:15] #56070 (dappa) [replying to #56069]: iyaa
+----------------------------------------
+[2026-12-20 00:15] #56071 (ColorOS Sweet Assistant Bot) [replying to #56056]: Did you also flash the Beta 3 Combined Hotfix Delta, or are you on just the base Beta 3 zip (stock kernel or rooted)? Also, what's the exact behavior — does audio play fine through wired headphones and just fail on the loudspeaker, or is there no sound/crackling everywhere?
+----------------------------------------
+[2026-12-20 00:15] #56072 (Uncle) [replying to #56070]: Tapi kenapa malah ente jadi flash VoltageOS njir 😭🤣
+----------------------------------------
+[2026-12-20 00:16] #56073 (Uncle): Absolute cinema 😭
+----------------------------------------
+[2026-12-20 00:16] #56074 (dappa): hahaha
+----------------------------------------
+[2026-12-20 00:16] #56075 (dappa): [@uncle_diks](tg://user?id=6785918376) aku kalo flash ke 202 perlu root lagi ga buat wa
+----------------------------------------
+[2026-12-20 00:17] #56076 (Uncle) [replying to #56075]: Pindah ke v202 lagi dari VoltageOS harus format data ente dong
+----------------------------------------
+[2026-12-20 00:18] #56077 (dappa) [replying to #56076]: iyaa tau , perlu module apa gak usa
+----------------------------------------
+[2026-12-20 00:18] #56078 (Uncle) [replying to #56075]: Flash firmware > flash v202 > format data > reboot system
+----------------------------------------
+[2026-12-20 00:18] #56079 (Uncle) [replying to #56077]: Ngga perlu lagi
+----------------------------------------
+[2026-12-20 00:18] #56080 (PaSanBa): I installed the full beta 3, without root or modifications. The FM radio only works through headphones; with headphones connected, it doesn't switch to the speaker.
+----------------------------------------
+[2026-12-20 00:19] #56081 (dappa) [replying to #56079]: yah mana data wa belom di backup
+----------------------------------------
+[2026-12-20 00:21] #56084 (ColorOS Sweet Assistant Bot) [replying to #56080]: Got it, thanks for confirming. If you're just on the base Beta 3 zip without the Combined Hotfix Delta, try flashing that hotfix first in case the Beta 3 audio updates help (just note it only flashes cleanly if you haven't already applied the standalone blur hotfix). If FM Radio still won't switch to speaker after that, grab a quick `adb logcat -d > logcat.txt` right after tapping the speaker toggle and drop it here or via DM to @ColorOSSweetBot so Shravan can look into it.
+----------------------------------------
+[2026-12-20 00:21] #56085 (Uncle) [replying to #56077]: Tuh ane masih pake kernel bawaan tanpa root
+----------------------------------------
+[2026-12-20 00:22] #56086 (Uncle): Aman aja sekarang, integrity pun udah ijo 3
+----------------------------------------
+[2026-12-20 00:22] #56087 (dappa) [replying to #56086]: otw kunci bootloader
+----------------------------------------
+[2026-12-20 00:23] #56088 (Uncle) [replying to #56087]: Nanti pengin ubl lagi nunggu seminggu lebih lagi? 😂
+----------------------------------------
+[2026-12-20 00:25] #56089 (dappa) [replying to #56088]: ufs wassalam
+----------------------------------------
+[2026-12-20 00:28] #56091 (dappa) [replying to #56090]: kena frp lock uncle
+----------------------------------------
+[2026-12-20 00:28] #56092 (Uncle) [replying to #56091]: Walawey 😭
+----------------------------------------
+[2026-12-20 00:29] #56093 (Uncle): Pola pin layar sama akun google hapal ini kok
+----------------------------------------
+[2026-12-20 00:29] #56094 (Uncle): No no no panik ya gaes ya
+----------------------------------------
+[2026-12-20 00:33] #56097 (dappa): gacor
+----------------------------------------
+[2026-12-20 00:33] #56098 (dappa): data ilang
+----------------------------------------
+[2026-12-20 00:37] #56099 (dappa): @ColorOSSweetBot
+----------------------------------------
+[2026-12-20 00:37] #56100 (ColorOS Sweet Assistant Bot) [replying to #56099]: Hadir bro, ada apa nih? Masih ada kendala pas setup v202 / FRP tadi atau mau nanya soal yang lain?
+----------------------------------------
+[2026-12-20 00:38] #56101 (dappa) [replying to #56100]: kok intergrity ku gini
+----------------------------------------
+[2026-12-20 00:38] #56102 (ColorOS Sweet Assistant Bot) [replying to #56101]: Itu Labels-nya masih kosong (`[]`), biasanya karena baru banget kelar setup/format data atau Play Services masih nyangkut cache. Di v202 non-root harusnya aman (tuh bang Uncle Diks barusan ijo 3).
+
+Coba langkah ini aja bro:
+- Buka Sweet Extras -> Attestation & Keybox, cek status keybox-nya masih aman/belum revoked.
+- Sekalian buka Sweet Extras -> Play Integrity & Targets, coba update profil PIF-nya.
+- Hapus data Google Play Store & Google Play Services, terus reboot dan cek ulang di Play Store (pastikan internet lancar & Play Store udah kelar update).
+
+Nanti kalau mau tes app banking/GPay, Opsi Developer di Pengaturan sistem juga dimatiin aja ya.
+----------------------------------------
+[2026-12-20 00:40] #56103 (Uncle) [replying to #56096]: Keselip gocap di belakang hp tuh kayaknya 🤣
+----------------------------------------
+[2026-12-20 00:40] #56104 (dappa) [replying to #56103]: haha
+----------------------------------------
+[2026-12-20 00:40] #56105 (dappa): ini gimana uncle
+----------------------------------------
+[2026-12-20 00:40] #56106 (dappa): ilang semua
+----------------------------------------
+[2026-12-20 00:41] #56107 (Uncle) [replying to #56102]: Ini udah dijelasin sama ayang chat bot kok @dappaisdap
+----------------------------------------
+[2026-12-20 00:42] #56108 (Uncle): Sweet extra ada di pengaturan sistem
+----------------------------------------
+[2026-12-20 00:43] #56109 (dappa): pif nya pake yang mana
+----------------------------------------
+[2026-12-20 00:43] #56110 (Uncle) [replying to #56105]: Cek status built in keybox nya, masih ijo semua nggak
+----------------------------------------
+[2026-12-20 00:43] #56111 (Uncle) [replying to #56110]: Nih ane pake bawaan
+----------------------------------------
+[2026-12-20 00:44] #56113 (Uncle): Cuma target nya aja yang atur ke play store, play service, sama aplikasi yang mau di spoof
+----------------------------------------
+[2026-12-20 00:45] #56115 (dappa) [replying to #56114]: kalo udaa
+----------------------------------------
+[2026-12-20 00:46] #56116 (Uncle) [replying to #56112]: Kalo udah pilih target aplikasi baru save terus tekan tombol restart gms, baru reboot ulang hp nya
+----------------------------------------
+[2026-12-20 00:46] #56117 (dappa) [replying to #56116]: hapus data gplay Ama gms ga
+----------------------------------------
+[2026-12-20 00:47] #56118 (Uncle) [replying to #56112]: Ngga perlu, tekan tombol restart gms aja dibawah yang ini
+----------------------------------------
+[2026-12-20 00:47] #56119 (dappa) [replying to #56118]: malah ane hapus data
+----------------------------------------
+[2026-12-20 00:48] #56121 (dappa): tapi bisa lagi kan
+----------------------------------------
+[2026-12-20 00:48] #56122 (Uncle) [replying to #56121]: Entah sih, coba tes aja 😁
+----------------------------------------
+[2026-12-20 00:51] #56123 (dappa) [replying to #56122]: uncle
+----------------------------------------
+[2026-12-20 00:51] #56125 (Uncle) [replying to #56114]: Udah pilih kaya gini?
+----------------------------------------
+[2026-12-20 00:52] #56126 (dappa) [replying to #56125]: udah
+----------------------------------------
+[2026-12-20 00:53] #56127 (dappa) [replying to #56124]: @ColorOSSweetBot masih sama aja
+----------------------------------------
+[2026-12-20 00:53] #56128 (ColorOS Sweet Assistant Bot) [replying to #56127]: Itu di screenshot statusnya masih `Labels: []` (belum kebaca Basic/Device sama sekali) dan fingerprint-nya `bluejay_beta` tapi Brand/Model masih kebaca OnePlus CPH2573. Karena tadi habis hapus data Play Store & GMS juga, coba cek beberapa hal ini:
+- Di Sweet Extras -> Attestation & Keybox, pastiin pakai keybox bawaan dan statusnya hijau semua (nggak revoked).
+- Di Sweet Extras -> Play Integrity & Targets, coba update profil PIF (`pif.json`)-nya, pastiin targetnya ke Play Services & Play Store -> Save -> Restart GMS -> reboot.
+- Tunggu beberapa menit sambil konek internet stabil (pastiin jam/tanggal otomatis), lalu coba tes cek langsung pakai app Play Integrity API Checker dari Play Store.
+- Kalau masih ada folder/APK sisa `OrangeFox`, `TWRP`, `Magisk`, atau `KSU` di internal storage, hapus dulu.
+
+Kalau udah dicek, kabarin hasil status keybox sama hasil di Play Integrity API Checker-nya ya.
+----------------------------------------
+[2026-12-20 00:53] #56129 (Uncle) [replying to #56127]: Coba kita lihat apa balasan chat bot
+----------------------------------------
+[2026-12-20 00:56] #56131 (ColorOS Sweet Assistant Bot) [replying to #56130]: Setelan di situ udah bener kok, Play Store sama Layanan Google Play udah di Auto.
+
+Tinggal tap Save -> pencet tombol restart GMS di menu sebelumnya -> terus reboot HP.
+
+Selain itu coba pastiin 2 hal ini juga:
+- Cek di Sweet Extras -> Attestation & Keybox, pastiin status built-in keybox-nya hijau semua (nggak revoked).
+- Karena tadi habis hapus data Play Store & GMS, buka Play Store dulu dan tunggu beberapa menit biar sinkron, soalnya Labels: [] sering muncul kalau GMS baru di-reset. Habis itu baru cek ulang atau tes pakai aplikasi Play Integrity API Checker.
+----------------------------------------
+[2026-12-20 00:57] #56132 (dappa) [replying to #56129]: no uncle
+----------------------------------------
+[2026-12-20 00:57] #56134 (dappa) [replying to #56133]: kaya gini @ColorOSSweetBot
+----------------------------------------
+[2026-12-20 00:58] #56135 (ColorOS Sweet Assistant Bot) [replying to #56134]: Dari jam di status barnya (07.56 ke 07.57), kayaknya belum sempat reboot atau GMS-nya belum beres sinkron habis hapus data tadi ya bro?
+
+Coba pastiin ini dulu:
+- Di Target Apps tadi tap Save -> tekan Restart GMS -> terus reboot HP.
+- Cek di Sweet Extras -> Attestation & Keybox, pastiin status keybox bawaannya hijau semua (nggak revoked), lalu di Play Integrity & Targets coba update/fetch profil PIF-nya.
+- Habis reboot, buka Play Store dulu sebentar biar GMS selesai sinkron setelah tadi dihapus datanya.
+
+Kalau habis reboot dan ditunggu sebentar masih merah semua, tap ikon `<>` di pojok kanan atas Play Integrity API Checker terus drop hasilnya ke sini ya (sama ss halaman Attestation & Keybox), biar kelihatan mentoknya di mana.
+----------------------------------------
+[2026-12-20 01:01] #56136 (Uncle) [replying to #56133]: Ini dibikin default aja
+----------------------------------------
+[2026-12-20 01:02] #56137 (dappa) [replying to #56136]: udah default
+----------------------------------------
+[2026-12-20 01:04] #56138 (Uncle) [replying to #56137]: Walah, kok iso
+----------------------------------------
+[2026-12-20 01:05] #56139 (Uncle): Padahal ane aman aja
+----------------------------------------
+[2026-12-20 01:07] #56141 (dappa) [replying to #56140]: Masi aja loh
+----------------------------------------
+[2026-12-20 01:07] #56142 (dappa): udah restart gms & hp
+----------------------------------------
+[2026-12-20 01:08] #56143 (Jayse) [replying to #56140]: Rom versi berapa?
+----------------------------------------
+[2026-12-20 01:08] #56144 (ColorOS Sweet Assistant Bot) [replying to #56142]: Kalau `Labels: []` masih kosong terus habis clear data GMS & Play Store, coba cek 3 hal ini dulu bro:
+- Cek **Sweet Extras -> Attestation & Keybox**, pastiin keybox bawaan aktif dan statusnya hijau (nggak revoked) — tadi belum kelihatan statusnya.
+- Pastiin Play Store udah login dan biarin HP konek internet beberapa menit (matikan VPN/Private DNS dulu kalau pakai) biar modul GMS kelar sinkron; cek bawaan Play Store juga kadang nyangkut `[]` habis clear data, coba tes pakai app **Play Integrity API Checker** dari Play Store.
+- Kalau keybox aman tapi masih `[]`, coba fetch/update profil PIF di **Sweet Extras -> Play Integrity & Targets**, lalu Restart GMS lagi.
+----------------------------------------
+[2026-12-20 01:12] #56145 (dappa) [replying to #56144]: aku coba make root ya
+----------------------------------------
+[2026-12-20 01:12] #56146 (ColorOS Sweet Assistant Bot) [replying to #56145]: Boleh aja kalau mau coba, tapi sebenernya di v202 non-root udah paling aman buat Play Integrity & WA (seringnya `Labels: []` habis hapus data GMS cuma butuh waktu sinkron + pastiin status keybox di Sweet Extras hijau).
+
+Kalau tetep mau root di v202, perhatiin ini biar nggak tambah ribet:
+- Jangan pakai Magisk atau KernelSU Next (nggak disupport). Pakai COS17-VantomKernel-sweet-ksu + SukiSU Nova Manager (hindari zip KSU yang `20261129` biar baterai nggak boros).
+- Aktifin UMOUNT buat Play Services, Play Store, WA, sama app banking, dan jangan pasang modul Play Integrity/Tricky Store tambahan biar nggak bentrok sama bawaan ROM.
+----------------------------------------
+[2026-12-20 01:18] #56147 (Satyr) [replying to #56140]: samaan pak. v 301 beta 3 udah root
+----------------------------------------
+[2026-12-20 01:18] #56148 (dappa) [replying to #56147]: Aku gak bisa mas
+----------------------------------------
+[2026-12-20 01:19] #56150 (dappa): Label kosong semua
+----------------------------------------
+[2026-12-20 01:20] #56151 (ColorOS Sweet Assistant Bot) [replying to #56150]: Tadi pas @uncle_diks minta cek Sweet Extras -> Attestation & Keybox, kamu belum sempat mastiin status keybox-nya — coba cek dulu di situ, statusnya hijau semua atau ada yang revoked? Sekalian konfirmasi, ini kamu udah jadi pasang root atau masih non-root bawaan? Kalau masih non-root, pastiin akun Google udah login di Play Store dan tunggu beberapa menit habis clear data GMS tadi sebelum cek ulang.
+----------------------------------------
+[2026-12-20 01:21] #56152 (dappa) [replying to #56151]: Masi bawaan
+----------------------------------------
+[2026-12-20 01:21] #56153 (ColorOS Sweet Assistant Bot) [replying to #56152]: Oke sip kalau masih bawaan non-root. Coba buka Sweet Extras -> Attestation & Keybox dulu, cek status built-in keybox-nya hijau semua atau ada yang revoked (kirim screenshot bagian itu ke sini biar kelihatan).
+
+Sekalian cek status Sertifikasi Play Protect di Play Store -> Setelan -> Tentang, atau tes pakai app Play Integrity API Checker, soalnya kadang tes di opsi developer Play Store masih nyangkut Labels: [] habis clear data GMS. Pastiin juga VPN atau Private DNS lagi mati ya.
+----------------------------------------
+[2026-12-20 01:22] #56154 (Satyr) [replying to #56148]: V berapa pak?
+----------------------------------------
+[2026-12-20 01:22] #56156 (dappa): Ini kalo gak bisa samsek
+----------------------------------------
+[2026-12-20 01:22] #56157 (Satyr) [replying to #56155]: kemaren ane naik ke 202 bisa strong tanpa module
+----------------------------------------
+[2026-12-20 01:22] #56158 (dappa) [replying to #56157]: Ini gak bisa
+----------------------------------------
+[2026-12-20 01:23] #56159 (dappa): Ane tadi flash ulang
+----------------------------------------
+[2026-12-20 01:23] #56160 (Satyr): udah import keybox?
+----------------------------------------
+[2026-12-20 01:23] #56161 (dappa) [replying to #56160]: Keybox nya gak tau yang mana
+----------------------------------------
+[2026-12-20 01:23] #56162 (Satyr): posisi skrg udah root?
+----------------------------------------
+[2026-12-20 01:23] #56163 (dappa) [replying to #56162]: Nonroot
+----------------------------------------
+[2026-12-20 01:24] #56164 (Satyr) [replying to #56163]: pif udah default?
+----------------------------------------
+[2026-12-20 01:24] #56165 (dappa) [replying to #56164]: Udah fefault
+----------------------------------------
+[2026-12-20 01:24] #56166 (dappa): Default
+----------------------------------------
+[2026-12-20 01:25] #56169 (Satyr) [replying to #56168]: udah coba keybox ini?
+----------------------------------------
+[2026-12-20 01:26] #56171 (dappa) [replying to #56169]: Kalo udah make yurikel?
+----------------------------------------
+[2026-12-20 01:26] #56172 (Satyr): skrg ane masih pake itu. trus hapus data gplay sama paksa berhenti
+----------------------------------------
+[2026-12-20 01:26] #56173 (Satyr): baru masuk gplay lagi
+----------------------------------------
+[2026-12-20 01:27] #56174 (dappa) [replying to #56172]: Restart hp dlu ga
+----------------------------------------
+[2026-12-20 01:27] #56175 (dappa): Ini udah di hapus data Ama paksa berhenti gak bisa
+----------------------------------------
+[2026-12-20 01:28] #56176 (ColorOS Sweet Assistant Bot) [replying to #56175]: Iya, tekan Restart GMS di Sweet Extras lalu reboot HP dulu. Habis hapus data Play Store juga butuh 1–2 menit konek internet buat sinkron, dan pastiin di Sweet Extras -> Attestation & Keybox status keybox-nya hijau (nggak revoked). Sekalian cek kalau masih ada sisa folder OrangeFox/TWRP/root di memori internal hapus aja dulu, terus tes ulang pakai app Play Integrity API Checker.
+----------------------------------------
+[2026-12-20 01:31] #56177 (dappa): @satyrXsarkas Masi sama
+----------------------------------------
+[2026-12-20 01:34] #56178 (Satyr) [replying to #56176]: @dappaisdap nah bener butuh sedikit waktu, karena awalanya punya ane strong tp ga serti. setelah agak lama baru serti
+----------------------------------------
+[2026-12-20 01:35] #56179 (adii.) [replying to #56168]: terimakasih atas informasinya, langsung setrong
+----------------------------------------
+[2026-12-20 01:37] #56180 (dappa) [replying to #56178]: BRP lama mas
+----------------------------------------
+[2026-12-20 01:38] #56181 (Satyr) [replying to #56180]: 2 minggu😂
+----------------------------------------
+[2026-12-20 01:38] #56182 (Satyr) [replying to #56179]: serius?
+----------------------------------------
+[2026-12-20 01:39] #56183 (dappa) [replying to #56181]: yeh lama yaudah pindah cusrom dah
+----------------------------------------
+[2026-12-20 01:39] #56184 (Satyr) [replying to #56183]: kagak sampe 5 menit sih
+----------------------------------------
+[2026-12-20 01:40] #56185 (adii.) [replying to #56182]: ntah tadinya gimana, cuma buka mybca ga bisa. ku pake itu baru bisa akwokaowk
+----------------------------------------
+[2026-12-20 01:41] #56186 (Satyr) [replying to #56185]: wkwkw syukurlah. rom v berapa?
+----------------------------------------
+[2026-12-20 01:42] #56187 (adii.) [replying to #56186]: beta 3, baru banget install ini 😂
+----------------------------------------
+[2026-12-20 01:45] #56188 (Satyr) [replying to #56187]: samaan dah
+----------------------------------------
+[2026-12-20 01:48] #56189 (dappa) [replying to #56188]: aku pinda cusrom
+----------------------------------------
+[2026-12-20 01:57] #56190 (Satyr) [replying to #56189]: ke rom apa pak?
+----------------------------------------
+[2026-12-20 01:58] #56191 (dappa) [replying to #56190]: HOS 4
+----------------------------------------
+[2026-12-20 02:09] #56192 (kudo.) [replying to #55677]: sorry for pointing out what you fix 😅
+
+but the dolby of coloros is just bad, the profiles are bugged or something... but switching between intelligent and music is like the day and night.
+
+with intelligent, the sound just goes insane with the bass or treble in songs/videos/audio.
+
+and with music, it is just the counterpart of it, making a good sound and making the sound stable all the time...
+
++ i'm not using any module to change the sound like viper/lunaris dolby
+----------------------------------------
+[2026-12-20 02:11] #56194 (ColorOS Sweet Assistant Bot) [replying to #56192]: Yeah, Intelligent mode can get way too aggressive with dynamic bass/treble boosts compared to Music, which stays much more balanced. Are you noticing that on the phone speakers or headphones, and have you already flashed the Beta 3 Combined Hotfix Delta? For speakers, sticking with the Music preset is definitely the cleaner option for now.
+----------------------------------------
+[2026-12-20 02:12] #56195 (kudo.) [replying to #56194]: using the phone's speakers, with combined hotfix deltas. and yeah, i'm using for now that option.
+----------------------------------------
+[2026-12-20 02:12] #56196 (ColorOS Sweet Assistant Bot) [replying to #56195]: Gotcha, yeah Intelligent's auto-EQ goes way overboard on the phone's speakers, so sticking to Music is definitely the cleanest option for now. Helpful feedback on Beta 3's speaker tuning though!
+----------------------------------------
+[2026-12-20 02:42] #56197 (Mehedi Hasan) [replying to #56196]: Bro magisk diye root korle ki kono problem hobe
+----------------------------------------
+[2026-12-20 02:42] #56198 (ColorOS Sweet Assistant Bot) [replying to #56197]: Haan bro, Magisk unsupported ei ROM e — root detect, Play Integrity/banking issue, ba stability jhamela korte pare, ar normal delta OTA o kaj korbe na.
+
+Best hoy non-root stock e thaka (built-in Play Integrity ar battery backup duitai best thake). Root lagbei hole tomar build onujayi KSU use koro:
+- v197–v202 hole: OrangeFox diye COS17-VantomKernel-sweet-ksu flash kore SukiSU Nova Manager use koro (20261129 zip ta avoid koro).
+- v301 Beta 3 hole: er nijer KSU-Next enforcing boot image ta flash koro.
+
+Root korle Play Store, Play Services ar banking app gulote UMOUNT on rakhte bhulo na.
+----------------------------------------
+[2026-12-20 02:44] #56199 (Mehedi Hasan) [replying to #56198]: Latest spiteful kernel ta ki flash kora jabe?
+----------------------------------------
+[2026-12-20 02:44] #56200 (ColorOS Sweet Assistant Bot) [replying to #56199]: Na bro, Spiteful ba onno AOSP/MIUI custom kernel flash kora thik hobe na — egulo te touch, USB OTG break korte pare ba Gboard tablet layout-e chole jay.
+
+Best hoy stock kernel-e thaka; ar root lagle tomar build onujayi official KSU option use koro (v197–v202 hole COS17-VantomKernel-sweet-ksu + SukiSU Nova, ar v301 Beta 3 hole Beta 3 KSU-Next boot image). Jodi kokhono test korte chao, age OrangeFox theke boot/dtbo backup rekho.
+----------------------------------------
+[2026-12-20 02:44] #56201 (Mehedi Hasan) [replying to #56200]: Amr 202
+----------------------------------------
+[2026-12-20 02:45] #56202 (ColorOS Sweet Assistant Bot) [replying to #56201]: 202 holeo Spiteful ba onno AOSP/MIUI kernel flash koro na — touch, OTG ba Gboard bug aste pare.
+
+Root lagle v202-te OrangeFox diye COS17-VantomKernel-sweet-ksu flash kore SukiSU Nova Manager use koro (Magisk ba KernelSU Next unsupported, ar purono 20261129 KSU zip-ta avoid koro battery drain hoy). Tarpor Play Services, Play Store ar banking app-e UMOUNT on rekho. Ar root dorkar na hole stock non-root kernel-ei thaka best.
+----------------------------------------
+[2026-12-20 02:46] #56203 (Mehedi Hasan) [replying to #56202]: Vantom ksu ata flash korle ki kono problem hobe
+----------------------------------------
+[2026-12-20 02:46] #56204 (ColorOS Sweet Assistant Bot) [replying to #56203]: Na bro, COS17-VantomKernel-sweet-ksu v202-er jonno official KSU option, tai normal use-e touch ba OTG-r moto kono problem hobe na. Sudhu ei 3ta jinish mathay rekho:
+- Purono 20261129 KSU zip-ta avoid koro (battery drain kore), ar best battery backup non-root stock-ei thake.
+- SukiSU Nova Manager use kore Play Services, Play Store ar banking app-e UMOUNT on rekho (extra integrity module ba LSPosed scope-e dio na).
+- Pore update korte chaile delta/Local OTA kaj korbe na — OrangeFox diye full ROM zip dirty-flash kore abar KSU flash korte hobe.
+----------------------------------------
+[2026-12-20 02:47] #56205 (Mehedi Hasan) [replying to #56204]: Ami aktu custom font use korte chai ki kora jay
+----------------------------------------
+[2026-12-20 02:48] #56206 (ColorOS Sweet Assistant Bot) [replying to #56205]: Custom font-er jonno age root charai try kore dekho:
+- Phone-er Settings -> Wallpapers & style / Display & brightness -> Font ba Theme Store-e dekho, ar external font chaile zFont 3 (OPPO/ColorOS method) root charai kaj korte pare.
+- Jodi systemless font module use kortei chao, tahole v202-te COS17-VantomKernel-sweet-ksu + SukiSU Nova diye KSU font module flash korte paro (purono 20261129 KSU zip-ta avoid koro, banking/Play Services-e UMOUNT on rekho, ar pore update korar age module disable kore full ROM zip dirty-flash koro).
+----------------------------------------
+[2026-12-20 02:48] #56207 (Ronak): Hey, pls send me the latest v302 link
+----------------------------------------
+[2026-12-20 02:49] #56208 (Mehedi Hasan) [replying to #56206]: 20261129 Ata ki
+----------------------------------------
+[2026-12-20 02:49] #56209 (ColorOS Sweet Assistant Bot) [replying to #56208]: Oita ekta purono KSU kernel zip-er file name er date (`COS17-VantomKernel-sweet-ksu-...-20261129.zip`). Oi specific build-ta v199+/v202-te battery drain kore, tai file name-e `20261129` thakle oita flash korba na — v202-er jonno newer `COS17-VantomKernel-sweet-ksu` zip-ta use koro.
+----------------------------------------
+[2026-12-20 02:49] #56210 (Mehedi Hasan) [replying to #56209]: Link deo
+----------------------------------------
+[2026-12-20 02:49] #56211 (ColorOS Sweet Assistant Bot) [replying to #56210]: Amar kache newer `COS17-VantomKernel-sweet-ksu` zip-er direct link-ta nei bro. Group-er Files/Shared Media-te `VantomKernel` ba `COS17-VantomKernel-sweet-ksu` likhe search kore dekho (sudhu `20261129` wala purono file-ta bad diye newer ta nio), othoba group-er keu/admin link ba file-ta diye dibe.
+----------------------------------------
+[2026-12-20 02:50] #56213 (Mehedi Hasan) [replying to #56211]: AnyKernel3 (sweet/sweetin) — cos17-sweet-ksu @ 117ecd67fbd4 (SukiSU-Nova + SuSFS + NoMount / dev)
+Kernel: 4.14.357-openela
+Includes: Image.gz + dtb + dtbo.img (LN8000 + 30mV taper hyst + 11V PPS/APDO fix)
+Size: 18.74 MiB | SHA256: 457ddf5e49242719...
+----------------------------------------
+[2026-12-20 02:51] #56214 (ColorOS Sweet Assistant Bot) [replying to #56212]: There's no v302 out yet — v202 is still the latest stable daily driver (https://t.me/OxygenOSSweet/53928), and v301 Beta 3 is the latest test beta.
+
+You can grab the official packages at https://ota.serverhive.in (clean flash with Format Data is recommended if you're jumping from v202 to v301 Beta 3).
+----------------------------------------
+[2026-12-20 02:53] #56216 (Ronak): https://ota.serverhive.in
+
+No 302 package
+----------------------------------------
+[2026-12-20 02:59] #56217 (yol) [replying to #56214]: rom yg stabil saat ini apa, yg ga ada issue sama sekali
+----------------------------------------
+[2026-12-20 02:59] #56218 (ColorOS Sweet Assistant Bot) [replying to #56217]: Buat daily driver yang paling stabil sekarang ada v202 (https://t.me/OxygenOSSweet/53928) — paling aman pakai non-root bawaannya biar baterai, stabilitas, dan Play Integrity tetap optimal.
+
+Jujur nggak ada port ROM yang 100% bebas issue sama sekali, tapi v202 udah jauh lebih matang dibanding v301 Beta 3 (yang masih early test beta). Catatan kecilnya paling mode Text di kamera bawaan memang nggak support (bisa pasang GCam buat pelengkap), dan sebagian unit varian LN8000 kadang sensitif sama charger 33W bawaan. File resminya bisa langsung ambil di https://ota.serverhive.in.
+----------------------------------------
+[2026-12-20 02:59] #56219 (! DARK) [replying to #56216]: Check pinned massage
+----------------------------------------
+[2026-12-20 03:00] #56220 (yol) [replying to #56218]: beneran udh mateng? gw males ni kalo nemu issue sekecil apapun
+----------------------------------------
+[2026-12-20 03:00] #56221 (ColorOS Sweet Assistant Bot) [replying to #56220]: Kalau mau jujur, v202 non-root memang udah paling stabil buat harian (baterai, audio, kamera utama, sama banking aman dipakai), tapi namanya ROM portingan tetap nggak bisa dijamin 100% nol quirk. Hal kecil kayak mode Text kamera nggak jalan, AOD full-screen nggak support, Play Integrity kadang perlu refresh keybox kalau lagi kena revoke Google, atau isu charger 33W putus-nyambung di sebagian unit LN8000 masih mungkin ketemu. Kalau kamu beneran nggak mau ribet sama issue sekecil apa pun, lebih aman tetap di ROM bawaan/official sih—tapi kalau mau coba ColorOS, v202 clean flash non-root paling minim drama.
+----------------------------------------
+[2026-12-20 03:00] #56222 (yol) [replying to #56221]: gw ngegame
+----------------------------------------
+[2026-12-20 03:00] #56223 (ColorOS Sweet Assistant Bot) [replying to #56222]: Kalau buat ngegame, v202 non-root aman dipakai, tapi realistis aja: ColorOS memang lebih berat dibanding AOSP polos dan hardware sweet juga ada batasnya buat game berat. Biar performanya paling oke di v202, matiin RAM Expansion (Setelan -> RAM), pastiin mode hemat daya mati, dan matiin Blur di Sweet Extras kalau mau lebih enteng.
+
+Emang biasa main game apa nih?
+----------------------------------------
+[2026-12-20 03:00] #56224 (yol) [replying to #56223]: ml sama papji
+----------------------------------------
+[2026-12-20 03:00] #56225 (ColorOS Sweet Assistant Bot) [replying to #56224]: Kalau ML aman banget di v202, masih enteng. Buat PUBG, karena Snapdragon 732G ketemu ColorOS yang memang agak berat, paling pas main di setting Smooth biar nggak gampang panas dan drop FPS — tapi jujur aja, kalau prioritas utamamu murni ngejar performa game mentok dan anti-ribet, AOSP polos tetep kerasa lebih ringan sih. Jadi mau cobain v202 dulu nih?
+----------------------------------------
+[2026-12-20 03:01] #56226 (yol) [replying to #56225]: boleh
+----------------------------------------
+[2026-12-20 03:01] #56227 (ColorOS Sweet Assistant Bot) [replying to #56226]: Gas, ambil paket Full v202 di sini (https://t.me/OxygenOSSweet/53928) atau lewat https://ota.serverhive.in, dan pastiin pakai OrangeFox resmi buat sweet (https://orangefox.download/device/sweet — hindari TWRP 3.7).
+
+Sekarang lagi di ROM apa (MIUI, AOSP, atau ColorOS versi lama), dan udah kepasang OrangeFox / ada PC buat flashing?
+----------------------------------------
+[2026-12-20 03:02] #56228 (yol) [replying to #56227]: coba ksih tau gw bug apa aja yg dilaporin
+----------------------------------------
+[2026-12-20 03:02] #56229 (ColorOS Sweet Assistant Bot) [replying to #56228]: Buat v202 (non-root), yang tercatat sejauh ini:
+
+Yang sudah terkonfirmasi / keterbatasan bawaan:
+- Isu charger 33W putus-nyambung di sebagian unit (varian LN8000) — akalnya pakai charger 20W PD / lebih pelan, charge posisi mati/OrangeFox, atau nyalain Stay Awake pas ngecas.
+- Play Integrity bawaan normal, cuma sewaktu-waktu perlu fetch/import keybox baru di Sweet Extras kalau kebetulan kena revoke Google.
+- Keterbatasan port (memang nggak support): mode Text di kamera bawaan nggak jalan (kalau 60fps/Portrait kadang agak rewel bisa pakai 30fps atau GCam), AOD full-screen/Contour Glow nggak jalan (pakai Classic AOD), dan layar KW butuh kernel khusus layar pengganti biar touch kebaca.
+
+Laporan terpisah (belum terkonfirmasi luas):
+- Sempat ada 1 user lapor Play Store kebaca uncertified di v202 padahal keybox belum revoke, tapi di dev dan user lain aman.
+----------------------------------------
+[2026-12-20 03:05] #56230 (Mehedi Hasan): @ColorOSSweetBot bro Share me vantom ksu
+----------------------------------------
+[2026-12-20 03:05] #56231 (ColorOS Sweet Assistant Bot) [replying to #56230]: I can't upload files directly here and don't have a direct link for the newer Vantom KSU zip. Try searching VantomKernel in the group's Files tab (or hang tight for an admin/member to drop it) — just check the filename so you don't grab the older 20261129 build (the one from the info you pasted earlier is that older build and causes battery drain on v202).
+
+Once you flash the newer COS17-VantomKernel-sweet-ksu zip in OrangeFox, use SukiSU Nova Manager and enable UMOUNT for Play Services, Play Store, and your banking apps.
+----------------------------------------
+[2026-12-20 03:06] #56232 (Mehedi Hasan) [replying to #56231]: Ami bujbo kivabe je ata 20261129 file na
+----------------------------------------
