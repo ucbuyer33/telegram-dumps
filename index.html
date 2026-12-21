@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Telegram Dumps Extractor</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --card: #181b24;
+      --border: #2a2f3d;
+      --text: #e6e9f0;
+      --muted: #9aa3b2;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --success: #22c55e;
+      --warn: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 16px;
+      line-height: 1.45;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    h1 { font-size: 1.25rem; margin: 0 0 12px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 14px;
+    }
+    .freshness {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin: 4px 0 12px;
+      min-height: 1.2em;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+      gap: 10px;
+    }
+    label {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    select, input, textarea {
+      width: 100%;
+      background: #0d1017;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 10px;
+      font-size: 0.9rem;
+    }
+    select:focus, input:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+    .presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 10px;
+      align-items: center;
+    }
+    .preset-label {
+      font-size: 0.76rem;
+      color: var(--muted);
+      margin-right: 4px;
+    }
+    button {
+      border: none;
+      border-radius: 8px;
+      padding: 9px 13px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      background: var(--accent);
+      color: #fff;
+      transition: background 0.15s;
+    }
+    button:hover { background: var(--accent-hover); }
+    button.secondary {
+      background: #252a36;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    button.secondary:hover { background: #303747; }
+    button.chip {
+      padding: 5px 10px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      background: #252a36;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+    }
+    button.chip:hover { background: #303747; }
+    button.success { background: var(--success); }
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-top: 12px;
+    }
+    .stats {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-left: auto;
+    }
+    .toggle-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+    .toggle-group input { width: auto; }
+    textarea {
+      min-height: 360px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.81rem;
+      resize: vertical;
+      white-space: pre-wrap;
+    }
+    .preview-note {
+      font-size: 0.78rem;
+      color: var(--warn);
+      margin-top: 6px;
+      display: none;
+    }
+    .status {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Telegram Dumps Extractor</h1>
+
+    <div class="card">
+      <div class="grid">
+        <div>
+          <label for="channel">Channel</label>
+          <select id="channel">
+            <option value="OxygenOSSweetUpdates">OxygenOSSweetUpdates</option>
+            <option value="OxygenOSSweet">OxygenOSSweet</option>
+            <option value="maxDumpsSupport">maxDumpsSupport</option>
+            <option value="RedmiNote10ProChannel">RedmiNote10ProChannel</option>
+            <option value="RedmiNote10ProDiscussion">RedmiNote10ProDiscussion</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="startDate">Start Date</label>
+          <input type="date" id="startDate" />
+        </div>
+
+        <div>
+          <label for="endDate">End Date (optional)</label>
+          <input type="date" id="endDate" />
+        </div>
+
+        <div>
+          <label for="startId">Start Message # (ID)</label>
+          <input type="number" id="startId" placeholder="e.g. 12450" min="1" />
+        </div>
+
+        <div>
+          <label for="lastN">Last N Messages</label>
+          <select id="lastN">
+            <option value="0">All matching</option>
+            <option value="50">Last 50</option>
+            <option value="100">Last 100</option>
+            <option value="250">Last 250</option>
+            <option value="500">Last 500</option>
+          </select>
+        </div>
+
+        <div id="topicWrap" style="display:none;">
+          <label for="topic">Forum Topic</label>
+          <select id="topic">
+            <option value="">All Topics</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="keyword">Keyword (optional)</label>
+          <input type="text" id="keyword" placeholder="e.g. v177, bug, kernel" />
+        </div>
+      </div>
+
+      <div class="freshness" id="freshness"></div>
+
+      <div class="presets">
+        <span class="preset-label">Quick:</span>
+        <button type="button" class="chip" data-days="0">Today</button>
+        <button type="button" class="chip" data-days="3">Last 3d</button>
+        <button type="button" class="chip" data-days="7">Last 7d</button>
+        <button type="button" class="chip" data-days="all">All Dates</button>
+        <button type="button" class="chip" id="sinceReadBtn">New Since Last Read</button>
+        <button type="button" class="chip" id="markReadBtn">Mark as Read</button>
+      </div>
+
+      <div class="toggle-group">
+        <label style="display:flex;align-items:center;gap:6px;margin:0;cursor:pointer;">
+          <input type="checkbox" id="includeSep" checked />
+          Keep separators (<code>----</code>)
+        </label>
+      </div>
+
+      <div class="row">
+        <button type="button" id="copyBtn">Copy Filtered Text</button>
+        <button type="button" id="downloadBtn" class="secondary">Download .txt</button>
+        <button type="button" id="reloadBtn" class="secondary">Reload</button>
+        <span class="stats" id="stats">Loading…</span>
+      </div>
+      <div class="status" id="status"></div>
+    </div>
+
+    <div class="card">
+      <label for="output">Preview (ready to copy)</label>
+      <textarea id="output" readonly placeholder="Messages will appear here…"></textarea>
+      <div class="preview-note" id="previewNote"></div>
+    </div>
+  </div>
+
+  <script>
+    const SEP = "----------------------------------------";
+    const PREVIEW_CAP = 200000;
+    const HEADER_RE = /^\[(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2})\](?: \[([^\]]+)\])? #(\d+) /;
+    const LAST_READ_KEY = "tg_dumps_last_read_v1";
+
+    const channelEl = document.getElementById("channel");
+    const startDateEl = document.getElementById("startDate");
+    const endDateEl = document.getElementById("endDate");
+    const startIdEl = document.getElementById("startId");
+    const lastNEl = document.getElementById("lastN");
+    const topicWrapEl = document.getElementById("topicWrap");
+    const topicEl = document.getElementById("topic");
+    const keywordEl = document.getElementById("keyword");
+    const includeSepEl = document.getElementById("includeSep");
+    const freshnessEl = document.getElementById("freshness");
+    const sinceReadBtn = document.getElementById("sinceReadBtn");
+    const markReadBtn = document.getElementById("markReadBtn");
+    const copyBtn = document.getElementById("copyBtn");
+    const downloadBtn = document.getElementById("downloadBtn");
+    const reloadBtn = document.getElementById("reloadBtn");
+    const statsEl = document.getElementById("stats");
+    const statusEl = document.getElementById("status");
+    const outputEl = document.getElementById("output");
+    const previewNoteEl = document.getElementById("previewNote");
+
+    let parsedMessages = [];
+    let fullFilteredText = "";
+    let latestMsgId = null;
+    let latestMsgStamp = "";
+
+    function getLastReadMap() {
+      try {
+        return JSON.parse(localStorage.getItem(LAST_READ_KEY) || "{}");
+      } catch {
+        return {};
+      }
+    }
+
+    function setLastRead(channel, id) {
+      const map = getLastReadMap();
+      map[channel] = id;
+      localStorage.setItem(LAST_READ_KEY, JSON.stringify(map));
+    }
+
+    function updateFreshness() {
+      const ch = channelEl.value;
+      const savedId = getLastReadMap()[ch];
+      const parts = [];
+      if (latestMsgStamp) {
+        parts.push(`Latest saved: ${latestMsgStamp}${latestMsgId ? ` (#${latestMsgId})` : ""}`);
+      }
+      if (savedId) {
+        parts.push(`Last read: #${savedId}`);
+      }
+      freshnessEl.textContent = parts.join(" · ");
+    }
+
+    function parseDump(raw) {
+      // Split strictly on the 40-dash line emitted by fetch.py so changelogs stay intact
+      const blocks = raw.split(/\r?\n-{40}\r?\n/);
+      const items = [];
+      const topics = new Set();
+
+      for (const block of blocks) {
+        const text = block.trim();
+        if (!text) continue;
+
+        const m = text.match(HEADER_RE);
+        if (m) {
+          const topic = m[3] || "";
+          if (topic) topics.add(topic);
+          items.push({
+            date: m[1],
+            time: m[2],
+            topic,
+            id: parseInt(m[4], 10),
+            raw: text,
+          });
+        } else {
+          const oldDate = text.match(/^\[(\d{4}-\d{2}-\d{2})(?: (\d{2}:\d{2}))?/);
+          items.push({
+            date: oldDate ? oldDate[1] : "",
+            time: oldDate && oldDate[2] ? oldDate[2] : "",
+            topic: "",
+            id: null,
+            raw: text,
+          });
+        }
+      }
+
+      return { items, topics: Array.from(topics).sort() };
+    }
+
+    function populateTopics(topics) {
+      topicEl.innerHTML = '<option value="">All Topics</option>';
+      if (topics.length > 0) {
+        for (const t of topics) {
+          const opt = document.createElement("option");
+          opt.value = t;
+          opt.textContent = t;
+          topicEl.appendChild(opt);
+        }
+        topicWrapEl.style.display = "block";
+      } else {
+        topicWrapEl.style.display = "none";
+      }
+    }
+
+    function applyFilters() {
+      const startDate = startDateEl.value;
+      const endDate = endDateEl.value;
+      const startIdVal = startIdEl.value.trim();
+      const startId = startIdVal ? parseInt(startIdVal, 10) : null;
+      const lastN = parseInt(lastNEl.value, 10) || 0;
+      const topic = topicEl.value;
+      const keyword = keywordEl.value.trim().toLowerCase();
+
+      let filtered = parsedMessages.filter((msg) => {
+        if (startDate && msg.date && msg.date < startDate) return false;
+        if (endDate && msg.date && msg.date > endDate) return false;
+        if (startId !== null && msg.id !== null && msg.id < startId) return false;
+        if (topic && msg.topic !== topic) return false;
+        if (keyword && !msg.raw.toLowerCase().includes(keyword)) return false;
+        return true;
+      });
+
+      if (lastN > 0 && filtered.length > lastN) {
+        filtered = filtered.slice(-lastN);
+      }
+
+      const joiner = includeSepEl.checked ? `\n${SEP}\n` : "\n\n";
+      fullFilteredText = filtered.map((m) => m.raw).join(joiner);
+
+      // Cap visual textarea preview on very large outputs to keep mobile Chrome snappy
+      if (fullFilteredText.length > PREVIEW_CAP) {
+        outputEl.value = fullFilteredText.slice(-PREVIEW_CAP);
+        previewNoteEl.style.display = "block";
+        previewNoteEl.textContent = `Showing latest ${PREVIEW_CAP.toLocaleString()} chars in preview to keep the page fast. Copy and Download include all ${fullFilteredText.length.toLocaleString()} chars.`;
+      } else {
+        outputEl.value = fullFilteredText;
+        previewNoteEl.style.display = "none";
+      }
+
+      const chars = fullFilteredText.length.toLocaleString();
+      const estTokens = Math.round(fullFilteredText.length / 4).toLocaleString();
+      statsEl.textContent = `${filtered.length} / ${parsedMessages.length} msgs · ${chars} chars · ~${estTokens} tokens`;
+    }
+
+    async function loadChannel() {
+      const ch = channelEl.value;
+      statusEl.textContent = `Fetching dumps/${ch}.txt…`;
+      statsEl.textContent = "Loading…";
+      freshnessEl.textContent = "";
+      outputEl.value = "";
+      fullFilteredText = "";
+      previewNoteEl.style.display = "none";
+
+      try {
+        const res = await fetch(`dumps/${ch}.txt?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const text = await res.text();
+        const { items, topics } = parseDump(text);
+        parsedMessages = items;
+
+        latestMsgId = null;
+        latestMsgStamp = "";
+        for (let i = items.length - 1; i >= 0; i--) {
+          if (items[i].id !== null && latestMsgId === null) latestMsgId = items[i].id;
+          if (items[i].date && !latestMsgStamp) {
+            latestMsgStamp = `${items[i].date}${items[i].time ? " " + items[i].time : ""}`;
+          }
+          if (latestMsgId !== null && latestMsgStamp) break;
+        }
+
+        populateTopics(topics);
+        updateFreshness();
+        applyFilters();
+        statusEl.textContent = `Loaded dumps/${ch}.txt`;
+      } catch (err) {
+        parsedMessages = [];
+        latestMsgId = null;
+        latestMsgStamp = "";
+        populateTopics([]);
+        updateFreshness();
+        statsEl.textContent = "0 msgs";
+        statusEl.textContent = `Could not load dumps/${ch}.txt (${err.message}). Make sure the file exists and GitHub Pages is enabled.`;
+      }
+    }
+
+    function formatDateOffset(daysAgo) {
+      const d = new Date();
+      d.setDate(d.getDate() - daysAgo);
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      return `${y}-${m}-${day}`;
+    }
+
+    document.querySelectorAll("button.chip[data-days]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const val = btn.dataset.days;
+        startIdEl.value = "";
+        endDateEl.value = "";
+        if (val === "all") {
+          startDateEl.value = "";
+        } else {
+          startDateEl.value = formatDateOffset(parseInt(val, 10));
+        }
+        applyFilters();
+      });
+    });
+
+    sinceReadBtn.addEventListener("click", () => {
+      const savedId = getLastReadMap()[channelEl.value];
+      if (!savedId) {
+        statusEl.textContent = `No saved read marker for ${channelEl.value} yet. Tap "Mark as Read" after copying.`;
+        return;
+      }
+      startDateEl.value = "";
+      endDateEl.value = "";
+      lastNEl.value = "0";
+      startIdEl.value = String(savedId + 1);
+      applyFilters();
+      statusEl.textContent = `Showing messages newer than #${savedId}.`;
+    });
+
+    markReadBtn.addEventListener("click", () => {
+      if (latestMsgId === null) {
+        statusEl.textContent = "No message #ID available to mark as read.";
+        return;
+      }
+      setLastRead(channelEl.value, latestMsgId);
+      updateFreshness();
+      statusEl.textContent = `Marked ${channelEl.value} read up to #${latestMsgId}.`;
+    });
+
+    copyBtn.addEventListener("click", async () => {
+      if (!fullFilteredText) return;
+      try {
+        await navigator.clipboard.writeText(fullFilteredText);
+      } catch {
+        const tmp = document.createElement("textarea");
+        tmp.value = fullFilteredText;
+        document.body.appendChild(tmp);
+        tmp.select();
+        document.execCommand("copy");
+        document.body.removeChild(tmp);
+      }
+      const prev = copyBtn.textContent;
+      copyBtn.textContent = "Copied!";
+      copyBtn.classList.add("success");
+      setTimeout(() => {
+        copyBtn.textContent = prev;
+        copyBtn.classList.remove("success");
+      }, 1500);
+    });
+
+    downloadBtn.addEventListener("click", () => {
+      if (!fullFilteredText) return;
+      const blob = new Blob([fullFilteredText], { type: "text/plain;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `${channelEl.value}_filtered.txt`;
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    channelEl.addEventListener("change", () => {
+      startIdEl.value = "";
+      topicEl.value = "";
+      loadChannel();
+    });
+    startDateEl.addEventListener("input", applyFilters);
+    endDateEl.addEventListener("input", applyFilters);
+    startIdEl.addEventListener("input", applyFilters);
+    lastNEl.addEventListener("change", applyFilters);
+    topicEl.addEventListener("change", applyFilters);
+    keywordEl.addEventListener("input", applyFilters);
+    includeSepEl.addEventListener("change", applyFilters);
+    reloadBtn.addEventListener("click", loadChannel);
+
+    loadChannel();
+  </script>
+</body>
+</html>
