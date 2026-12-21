@@ -6638,7 +6638,7 @@ Whenever development resumes there will be an announcement, but for now there wo
 
 Whenever he decides to return, it'll be announced here in the group. Until then, you'll either have to manage the screen-off reboots or clean flash back to v177/v180 if it gets too annoying to live with.
 ----------------------------------------
-[2026-11-27 19:07] #45920 (vbajs) [replying to #45914]: Heya maxmaxim, how's you doing nowadays? I hope all is well
+[2026-11-27 19:07] #45920 (Yahya) [replying to #45914]: Heya maxmaxim, how's you doing nowadays? I hope all is well
 ----------------------------------------
 [2026-11-27 19:13] #45921 (Aguilar): I'm on v185, and the most noticeable bug is that when entering suspension mode, the screen locks and won't turn on, then it automatically reboots and works normally until the screen goes black again, at which point the same issue occurs.
 ----------------------------------------
@@ -6730,7 +6730,7 @@ If you do want to try ColorOS, clean flash v177 from https://ota.serverhive.in �
 ----------------------------------------
 [2026-11-27 19:56] #45956 (Rose): Hey there Marek@​$, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
-[2026-11-27 19:59] #45957 (vbajs) [replying to #45936]: I'm doing great, mainly focusing on my studies but slowly making a come back
+[2026-11-27 19:59] #45957 (Yahya) [replying to #45936]: I'm doing great, mainly focusing on my studies but slowly making a come back
 
 Recently got Spiteful to boot on your HOS 4 port
 ----------------------------------------
@@ -31666,4 +31666,436 @@ Also, since your boot partition is modified with KSU, the 23 MB Beta 5 delta wil
 [2026-12-21 13:43] #56831 (اسماعيل): Always strong thanks for developer
 ----------------------------------------
 [2026-12-21 13:56] #56832 (Adit) [replying to #56804]: abe bhai tu koi or jgh add krr , insta dm krr merko apna
+----------------------------------------
+[2026-12-21 13:57] #56833 (Adit) [replying to #56826]: what about integrity ? does is have atleast basic passed ,and if possible have autofetch option ?
+----------------------------------------
+[2026-12-21 13:57] #56834 (ColorOS Sweet Assistant Bot) [replying to #56833]: Play Integrity works out of the box on stock non-root (no KSU or extra modules needed), so Basic and higher verdicts pass as long as the keybox isn't revoked by Google.
+
+And yep, Sweet Extras has built-in options to grab fresh updates if needed:
+- Sweet Extras -> Attestation & Keybox to check Google revocation status and fetch/import a fresh keybox.xml
+- Sweet Extras -> Play Integrity & Targets to update the PIF profile (pif.json) or target apps
+----------------------------------------
+[2026-12-21 13:58] #56835 (Adit) [replying to #56834]: not import but autofetch
+----------------------------------------
+[2026-12-21 13:58] #56836 (ColorOS Sweet Assistant Bot) [replying to #56835]: Yep, there's a built-in fetch option right inside Sweet Extras -> Attestation & Keybox (and you can also update the PIF profile in Sweet Extras -> Play Integrity & Targets), so you don't have to hunt down files to import manually. Not 100% sure if it auto-syncs silently in the background on its own or only when you tap fetch, though—someone running v202 can chime in on that.
+----------------------------------------
+[2026-12-21 14:01] #56837 (Adit) [replying to #56836]: does while flashing ive to flash firware too?
+----------------------------------------
+[2026-12-21 14:01] #56838 (ColorOS Sweet Assistant Bot) [replying to #56837]: Only if you're coming from an AOSP ROM or an older MIUI build — in that case, flash Global MIUI 14 firmware (V14.0.2.0.TKFMIXM) in OrangeFox before flashing the ROM zip. If you're already on MIUI 14 (or just updating ColorOS), you can skip it.
+
+What ROM are you coming from right now?
+----------------------------------------
+[2026-12-21 14:04] #56839 (Adit) [replying to #56838]: im currently on tensei's realmeui 7 port rom , which doesnt needed firmware because it was included in it
+----------------------------------------
+[2026-12-21 14:04] #56840 (ColorOS Sweet Assistant Bot) [replying to #56839]: Gotcha. Since you're switching over from another port ROM, it's still safest to flash Global MIUI 14 firmware (V14.0.2.0.TKFMIXM) first just in case that port bundled a different region or modified base — it takes a few seconds and saves you from random signal or boot headaches.
+
+Just back up your internal storage to a PC/OTG first since clean flashing wipes everything, then in official OrangeFox (https://orangefox.download/device/sweet):
+1. Format Data ('yes') -> Reboot to Recovery
+2. Flash MIUI 14 firmware + the v202 ROM zip
+3. Format Data ('yes') again -> Reboot to System (give first boot 3–10 mins)
+
+Reference guide here if needed: https://t.me/OxygenOSSweet/46236
+----------------------------------------
+[2026-12-21 14:05] #56841 (K) [replying to #56840]: Last time I asked you that when I flash pixel OS on top of colour OS then there was an error in recovery and your suggestion worked now I can flash using external storage or SD card but there is a new issue every time I shift from colour OS I cannot pass integrity on any rom until and unless I flash Mi from my flash tool
+----------------------------------------
+[2026-12-21 14:05] #56842 (ColorOS Sweet Assistant Bot) [replying to #56841]: Glad the external storage tip worked! You shouldn't need to run a full Mi Flash wipe just to switch back to AOSP — try flashing the Global MIUI 14 firmware (V14.0.2.0.TKFMIXM) zip and doing a clean Format Data ('yes') in OrangeFox before flashing PixelOS so it's on stock MIUI firmware.
+
+Also keep in mind Play Integrity on PixelOS/AOSP depends on that ROM's own built-in setup (or modules if you're rooted). Which verdict is failing when you switch (Basic, Device, or Strong), and did you flash the MIUI 14 firmware zip beforehand?
+----------------------------------------
+[2026-12-21 14:06] #56843 (K) [replying to #56842]: Same issue was faced by @BABURAOXNITIN  when he flash Aosp after COS
+----------------------------------------
+[2026-12-21 14:06] #56844 (ColorOS Sweet Assistant Bot) [replying to #56843]: Interesting that both you and @BABURAOXNITIN ran into that going back to AOSP. Did you already try flashing the Global MIUI 14 firmware zip (V14.0.2.0.TKFMIXM) + Format Data ('yes') in OrangeFox before PixelOS, or only direct AOSP vs Mi Flash? Also curious which Integrity verdict failed (even Basic, or just Device/Strong), since Play Integrity on PixelOS/AOSP is handled on that ROM's side.
+----------------------------------------
+[2026-12-21 14:06] #56846 (ColorOS Sweet Assistant Bot) [replying to #56845]: Gotcha, weird that even firmware + Format Data didn't clear it up. Since Play Integrity is handled on PixelOS's side once you switch over, it's tough to pin down from here without knowing which verdict failed (Basic vs Device/Strong) — might be worth asking in the PixelOS group, or seeing if @BABURAOXNITIN remembers anything besides Mi Flash that fixed it for him.
+----------------------------------------
+[2026-12-21 14:06] #56847 (K) [replying to #56844]: Only Basic passing
+----------------------------------------
+[2026-12-21 14:07] #56848 (ColorOS Sweet Assistant Bot) [replying to #56847]: Gotcha — on unlocked-bootloader AOSP ROMs like PixelOS, only Basic passing usually just means that ROM's built-in PIF/keybox got revoked or isn't passing Device/Strong on its own right now. Since flashing MIUI 14 firmware + Format Data already resets everything from our side, it's worth checking PixelOS's own integrity/spoofing settings or asking in their support chat — or seeing if @BABURAOXNITIN figured out a quicker fix than Mi Flash.
+----------------------------------------
+[2026-12-21 14:08] #56849 (MD): Bro I'm using v198 but I want to update, so which version I will update?
+----------------------------------------
+[2026-12-21 14:09] #56850 (ColorOS Sweet Assistant Bot) [replying to #56849]: Update to v202 — it's the latest recommended stable build (v301 Beta 5 is also out, but it's an early test build on a new base and requires a clean format data wipe).
+
+From v198, you can grab the ~202 MB v198-to-v202 delta from Shravan's post (https://t.me/OxygenOSSweet/53928) or https://ota.serverhive.in and update via Local Install or OrangeFox without losing data. Just keep in mind that if you're rooted or have modified partitions, disable all modules first and dirty-flash the full v202 zip in OrangeFox instead so the delta doesn't fail with E3001.
+----------------------------------------
+[2026-12-21 14:11] #56851 (MD) [replying to #56850]: V202 changelog?
+----------------------------------------
+[2026-12-21 14:11] #56852 (ColorOS Sweet Assistant Bot) [replying to #56851]: Since you're jumping from v198, updating to v202 gives you everything from v199 through v202:
+
+- Updated banking and security app compatibility (including Microsoft Authenticator)
+- Improved battery life, power efficiency, and fixed charging status when unplugging
+- Smoother system animations on 6GB RAM models and better Double-Tap to Wake reliability
+- Fixed camera modes, watermarks, and portrait mode, plus a dynamic front camera ring indicator
+- Refined vibration behavior and improved earpiece/speaker audio and overall stability
+----------------------------------------
+[2026-12-21 14:12] #56853 (MD) [replying to #56852]: Can I use here Pref Neon coloros 17 support kernel?
+----------------------------------------
+[2026-12-21 14:12] #56854 (『 リュウᯓ 』): @ManavR_1 beta 5
+----------------------------------------
+[2026-12-21 14:12] #56855 (ColorOS Sweet Assistant Bot) [replying to #56853]: Wouldn't recommend it for daily use — third-party/Neon kernels aren't officially supported here and can break touch, USB OTG, or trigger Gboard's tablet layout.
+
+If you're updating to v202, stick with the stock non-root kernel (best battery and stability, and Play Integrity works out of the box). If you specifically need root on v202, use COS17-VantomKernel-sweet-ksu with SukiSU Nova Manager instead (just skip the 20261129 KSU zip since it had battery drain issues) — and always back up boot and dtbo first so you can easily revert.
+----------------------------------------
+[2026-12-21 14:15] #56859 (Rose): Hey there #Ravikumar, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-21 14:16] #56860 (MD): RiaruKernel (SM6150) (MIUI and ColorOS) has Droidspaces support marked *️⃣ because it is already built into the kernel source.
+
+https://github.com/riarumoda/perf_neon-builder
+
+Check this GitHub recommendation
+----------------------------------------
+[2026-12-21 14:16] #56861 (kudo.) [replying to #56736]: yes, now almost everything works in beta 5, even the sound has improved intelligently... it no longer feels like before when it became aggressive by cleaning up the sound, but the animation of the control center is missing now
+----------------------------------------
+[2026-12-21 14:17] #56863 (ColorOS Sweet Assistant Bot) [replying to #56861]: Glad the Dolby Intelligent profile feels much cleaner on Beta 5! For the missing Control Center animation, check if Blur is turned off in Sweet Extras or if Battery Saver / animation scales got toggled off — or did it just disappear right after the Beta 5 update?
+----------------------------------------
+[2026-12-21 14:18] #56864 (kudo.) [replying to #56863]: i have all in high-end blur on sweet extras, and it is gone after beta 5 update
+----------------------------------------
+[2026-12-21 14:18] #56865 (ColorOS Sweet Assistant Bot) [replying to #56864]: Gotcha, weird that it vanished right after the Beta 5 jump. Try switching Blur off and back on in Sweet Extras with a quick reboot, and double-check Accessibility -> Remove animations and Developer Options animation scales just in case the update toggled something. If it's still flat after that, let us know whether you used the 23 MB delta or clean-flashed so we can see if anyone else on Beta 5 is hitting the same thing.
+----------------------------------------
+[2026-12-21 14:26] #56866 (Adit) [replying to #56840]: btw i havnt got sha256 sum to match the downloaded file ColorOS17-sweet-v202-20261216.zip
+----------------------------------------
+[2026-12-21 14:26] #56867 (ColorOS Sweet Assistant Bot) [replying to #56866]: I don't have the exact SHA-256 string on hand here — check if it's listed on https://ota.serverhive.in or in Shravan's v202 post (https://t.me/OxygenOSSweet/53928).
+
+Even without the hash, double-check that the zip is the full ~7.97 GiB and run a quick archive test (ZArchiver's Test option on your phone or `unzip -t` on PC) before formatting data — if the download got corrupted or cut short, that'll catch a CRC error right away.
+----------------------------------------
+[2026-12-21 14:27] #56868 (Adit) [replying to #56867]: file size in kb is 8354860kb
+----------------------------------------
+[2026-12-21 14:27] #56869 (ColorOS Sweet Assistant Bot) [replying to #56868]: 8,354,860 KB comes out to ~7.97 GiB, so the size matches the full v202 zip! Just run a quick archive test on it (ZArchiver's Test option or `unzip -t` on PC) to be sure it isn't corrupted before formatting data, and if that passes without errors you're good to flash.
+----------------------------------------
+[2026-12-21 14:31] #56870 (Adit) [replying to #56869]: PS D:\> tar -tf .\ColorOS17-sweet-v202-20261216.zip > $null; if ($?) { "ARCHIVE 100% VALID - ZERO CRC ERRORS" } else { "CORRUPTED ZIP - DO NOT FLASH" }
+ARCHIVE 100% VALID - ZERO CRC ERRORS
+----------------------------------------
+[2026-12-21 14:31] #56871 (ColorOS Sweet Assistant Bot) [replying to #56870]: Nice, you're good to flash! Since you're on PC, just make sure you're using the latest Google Platform-Tools (not Minimal ADB) if you're sideloading the ~8 GB zip, and give the first boot 3–10 minutes.
+----------------------------------------
+[2026-12-21 14:31] #56872 (Adit) [replying to #56871]: ive simply first adb pushed then installing , it is installed
+----------------------------------------
+[2026-12-21 14:31] #56873 (ColorOS Sweet Assistant Bot) [replying to #56872]: Nice, adb push works great too! Just make sure to do a Format Data ('yes') in OrangeFox before rebooting to system since you're switching from another ROM, then give the first boot 3–10 minutes.
+----------------------------------------
+[2026-12-21 14:44] #56874 (🅼🅰🆇🅼🅰🆇🅸🅼): SystemUptimeMs: 1163288
+Process: com.coloros.smartsidebar:edgepanel
+PID: 31649
+UID: 10259
+Frozen: false
+Flags: 0x30c83e45
+Package: com.coloros.smartsidebar v170013000 (17.13.0)
+PID: 31649
+Foreground: No
+Process-Runtime: 311
+Timestamp: 2026-12-21 10:53:33.779-0300
+Build: OnePlus/CPH2745IN/OP611FL1:17/CP2A.260605.016/B.R4T3.9e0c88_1d54cf4_1d4dd3d:user/release-keys
+DefaultScreen-State: ON
+Keyguard-Locked: false
+Crash-Handler: com.oplus.drs.statistics.StatisticsExceptionHandler
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+java.lang.SecurityException: Permission denial, must have one of: [android.permission.WRITE_SECURE_SETTINGS]
+ at android.os.Parcel.createExceptionOrNull(Parcel.java:3422)
+ at android.os.Parcel.createException(Parcel.java:3406)
+ at android.os.Parcel.readException(Parcel.java:3389)
+ at android.database.DatabaseUtils.readExceptionFromParcel(DatabaseUtils.java:225)
+ at android.database.DatabaseUtils.readExceptionFromParcel(DatabaseUtils.java:177)
+ at android.content.ContentProviderProxy.call(ContentProviderNative.java:766)
+ at android.provider.Settings$NameValueCache.putStringForUser(Settings.java:3803)
+ at android.provider.Settings$Secure.putStringForUser(Settings.java:7755)
+ at android.provider.Settings$Secure.putStringForUser(Settings.java:7735)
+ at android.provider.Settings$Secure.putIntForUser(Settings.java:7963)
+ at android.provider.Settings$Secure.putInt(Settings.java:7956)
+ at com.coloros.common.settingsvalue.AbsSettingsValueProxy.setSecureIntValue(r8-map-id-554c6a4b3de706dba08d4f00b205039ac1dec99d1a6c0ef7c19604b59945842b:15)
+ at com.coloros.edgepanel.utils.EdgePanelSettingsValueProxy.setMigratePrivateData(r8-map-id-554c6a4b3de706dba08d4f00b205039ac1dec99d1a6c0ef7c19604b59945842b:3)
+ at com.coloros.edgepanel.service.EdgePanelService.lambda$onCreate$0(r8-map-id-554c6a4b3de706dba08d4f00b205039ac1dec99d1a6c0ef7c19604b59945842b:135)
+ at com.coloros.edgepanel.service.EdgePanelService.a(r8-map-id-554c6a4b3de706dba08d4f00b205039ac1dec99d1a6c0ef7c19604b59945842b:1)
+ at r.run(r8-map-id-554c6a4b3de706dba08d4f00b205039ac1dec99d1a6c0ef7c19604b59945842b:332)
+ at android.os.Handler.handleCallback(Handler.java:1101)
+ at android.os.Handler.dispatchMessageImpl(Handler.java:141)
+ at android.os.Handler.dispatchMessage(Handler.java:131)
+ at android.os.Looper.loopOnce(Looper.java:380)
+ at android.os.Looper.loop(Looper.java:504)
+ at android.os.HandlerThread.run(HandlerThread.java:139)
+
+Beta 5
+----------------------------------------
+[2026-12-21 14:44] #56875 (kudo.) [replying to #56861]: + the app drawer presents a little slutter when you scroll slow-fast, even with 60hz or 120hz, and... apps opening presents it too
+----------------------------------------
+[2026-12-21 14:45] #56877 (ColorOS Sweet Assistant Bot) [replying to #56874]: Looks like Smart Sidebar crashed there and the text got cut off by Telegram's limit. Are you on v301 Beta 5 (clean or dirty flash), and did it crash while using the sidebar or randomly in the background? If it keeps happening, drop the full crash log as a .txt file (here or via DM to @ColorOSSweetBot) so it doesn't get truncated.
+----------------------------------------
+[2026-12-21 14:45] #56878 (ColorOS Sweet Assistant Bot) [replying to #56875]: Since you've got high-end Blur enabled in Sweet Extras, try lowering or turning off Blur and disabling RAM Expansion in Settings -> RAM — heavy blur can make the app drawer and app-opening animations stutter a bit on sweet. If you just updated to Beta 5, give it a little time to settle too.
+----------------------------------------
+[2026-12-21 14:48] #56879 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #56877]: Clean flash
+----------------------------------------
+[2026-12-21 14:48] #56880 (ColorOS Sweet Assistant Bot) [replying to #56879]: Got it, thanks for confirming the clean flash. Is this on v301 Beta 5, and did it crash while you were actually using Smart Sidebar or randomly in the background? Also let us know if you're running root/modules, and check if clearing Smart Sidebar's app data or toggling it off and back on stops it.
+----------------------------------------
+[2026-12-21 14:50] #56881 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #56880]: Clean flash. v301 b5. The same thing happens with and without root. It doesn't start, it doesn't appear on the side of the screen, and the log is from trying to configure it from Settings
+----------------------------------------
+[2026-12-21 14:50] #56882 (ColorOS Sweet Assistant Bot) [replying to #56881]: Got it, thanks for confirming it's a clean v301 Beta 5 flash and happens even without root. Try clearing Smart Sidebar's app data (show system apps in App management) and rebooting once to see if the panel shows up, or if it still crashes right away when you open its settings. Curious if anyone else on Beta 5 has Smart Sidebar working on a clean flash too.
+----------------------------------------
+[2026-12-21 14:51] #56883 (Adit) [replying to #56873]: it is booted up ive completed the all set up , now tell me which are the things i should off to optimized on 6gb ram , btw why im feeling little more warm than normal
+----------------------------------------
+[2026-12-21 14:51] #56884 (ColorOS Sweet Assistant Bot) [replying to #56883]: Nice, welcome to v202! Running a little warm right after finishing setup is totally normal — the phone is busy syncing, restoring apps, and indexing everything in the background, so give it an hour or two to settle down.
+
+For smoother performance and better battery on the 6GB model, turn these off:
+- RAM Expansion (Settings -> RAM)
+- Blur in Sweet Extras
+- Lift to Wake and AOD
+- Background activity and 'Hey Google' voice match for the Google app (swapping Chrome for a lighter browser helps too)
+- 60Hz instead of 120Hz if you want extra battery life and cooler temps
+
+Here's the pinned post with those tips as well: https://t.me/OxygenOSSweet/51092
+----------------------------------------
+[2026-12-21 14:58] #56885 (N I T I N) [replying to #56832]: Accha
+----------------------------------------
+[2026-12-21 14:58] #56886 (Adit) [replying to #56885]: dm krrr dm
+----------------------------------------
+[2026-12-21 14:59] #56887 (N I T I N) [replying to #56886]: Kaise
+----------------------------------------
+[2026-12-21 15:01] #56888 (Adit) [replying to #56887]: abe instaa id dm krr bhai
+----------------------------------------
+[2026-12-21 15:15] #56889 (KamuJahat21) [replying to #56854]: Still working fine for me delta update beta 5
+Are u clean flashed full rom?
+----------------------------------------
+[2026-12-21 15:17] #56890 (N I T I N) [replying to #56888]: kiska
+----------------------------------------
+[2026-12-21 15:50] #56891 (Rohit) [replying to #56801]: I don't find any ksu kernel zip after and except that 20261129
+----------------------------------------
+[2026-12-21 15:50] #56892 (ColorOS Sweet Assistant Bot) [replying to #56891]: Yeah, I don't have a direct link on hand here either — try searching further back in the group's Shared Files for an earlier `COS17-VantomKernel-sweet-ksu` zip before `20261129`, since `20261129` was the specific one with the battery regression on v199+/v202. If only `20261129` shows up, drop a ping in chat to see if someone can forward the older zip, or stick with stock non-root for now if you don't strictly need root (best battery and Play Integrity works out of the box).
+----------------------------------------
+[2026-12-21 15:53] #56893 (Dariush) [replying to #56889]: How's the battery life? How many hours of screen time do you get?
+----------------------------------------
+[2026-12-21 15:57] #56894 (SS): So I'm on v202 and the battery backup has really improved
+----------------------------------------
+[2026-12-21 16:03] #56895 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #56882]: It needs to be moved from app to priv-app. That's the solution. In addition to adding their respective permissions:
+
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+    <privapp-permissions package="com.coloros.smartsidebar">
+        <permission name="android.permission.WRITE_SECURE_SETTINGS"/>
+        <permission name="android.permission.INTERACT_ACROSS_USERS"/>
+        <permission name="android.permission.MANAGE_USERS"/>
+        <permission name="android.permission.STATUS_BAR"/>
+        <permission name="android.permission.STOP_APP_SWITCHES"/>
+        <permission name="android.permission.REAL_GET_TASKS"/>
+    </privapp-permissions>
+</permissions>
+----------------------------------------
+[2026-12-21 16:03] #56896 (ColorOS Sweet Assistant Bot) [replying to #56895]: Nice catch — that definitely explains why it was crashing right away on a clean Beta 5 flash even without root. Appreciate you digging into it and sharing the find so it can be sorted out for the next beta!
+----------------------------------------
+[2026-12-21 16:04] #56897 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #56896]: This is creating a significant spam log and causing the CPU to work constantly, draining the battery
+----------------------------------------
+[2026-12-21 16:04] #56898 (ColorOS Sweet Assistant Bot) [replying to #56897]: Yeah, a service crash-looping in the background like that will definitely chew through CPU and battery. Until it's sorted in the next beta, try force-stopping or disabling Smart Sidebar in App management (with system apps shown) — or freezing it temporarily if you're currently rooted — so it stops respawning and draining your battery in the meantime.
+----------------------------------------
+[2026-12-21 16:09] #56899 (! DARK) [replying to #47965]: Which ver is latest
+----------------------------------------
+[2026-12-21 16:16] #56900 (🅼🅰🆇🅼🅰🆇🅸🅼): It would be great if a "keep screen on" feature (caffeine mode) were included in a future update. Adding a tile for it in the Quick Settings would be even better
+----------------------------------------
+[2026-12-21 16:18] #56902 (Rose): Hey there Vyron beack zie, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-21 16:28] #56903 (KamuJahat21) [replying to #56893]: Its quite good, even using 120hz and high blur mode.
+I get average 4 hours, cause my battery has oem replacement for 2 years
+----------------------------------------
+[2026-12-21 16:37] #56904 (Mihir): @ColorOSSweetBot can u give file beta 5
+----------------------------------------
+[2026-12-21 16:37] #56905 (ColorOS Sweet Assistant Bot) [replying to #56904]: I don't have the direct Beta 5 file link on hand here, sorry! Check https://ota.serverhive.in or search the group for Manav's v301 Beta 5 post (there's a 6.7 GB full ROM zip and a 23 MB Beta 4 -> Beta 5 delta).
+
+Quick heads-up: if you're coming from v202 or another ROM, you'll need to clean flash with Format Data ('yes') in official OrangeFox since it's on the new base—and keep in mind Beta 5 is an early test build, while v202 is still the recommended stable daily driver.
+----------------------------------------
+[2026-12-21 16:38] #56906 (Mihir): Give chat link
+----------------------------------------
+[2026-12-21 16:38] #56907 (kudo.) [replying to #56904]: is in the pinned post
+----------------------------------------
+[2026-12-21 16:38] #56908 (kudo.): dude
+----------------------------------------
+[2026-12-21 16:38] #56910 (Mihir): Just saw
+----------------------------------------
+[2026-12-21 16:38] #56911 (Mihir): Thanks
+----------------------------------------
+[2026-12-21 16:45] #56912 (Baraa#404): Bot what are the bugs on latest beta release
+----------------------------------------
+[2026-12-21 16:45] #56913 (Baraa#404): When will it be stable cus i want to flash it
+----------------------------------------
+[2026-12-21 16:46] #56914 (kudo.): *bot ignore him*
+----------------------------------------
+[2026-12-21 16:46] #56915 (kudo.) [replying to #56912]: @ColorOSSweetBot
+----------------------------------------
+[2026-12-21 16:46] #56916 (ColorOS Sweet Assistant Bot) [replying to #56915]: Haha nice try kudo 😄 Here's where v301 Beta 5 stands right now:
+- HDR playback stutter/freezes in MX Player and XPlayer (YouTube and Facebook HDR are fixed in Beta 5)
+- Smart Sidebar crashing on clean flashes (workaround: force-stop or disable it in App management so it doesn't drain battery)
+- Dolby's Intelligent profile can over-boost audio for some users (switching to Music fixes it), and one user also noticed missing Control Center animation after updating
+
+No ETA on when it'll go stable yet — the ROM is still mid-base transition so builds are beta-only for now (https://t.me/OxygenOSSweet/56745). If you want a stable daily driver today, flash v202 instead (https://t.me/OxygenOSSweet/53928), just keep in mind moving between v202 and v301 Beta requires a clean flash with Format Data.
+----------------------------------------
+[2026-12-21 16:47] #56917 (kudo.) [replying to #56916]: ayoo, takes notes about missing animations and lock screen animations in high-end blur on beta 5
+----------------------------------------
+[2026-12-21 16:47] #56919 (ColorOS Sweet Assistant Bot) [replying to #56917]: Haha fair call, keeping an eye on it 👀 Since KJ_21 mentioned animations are still working fine on their Beta 5 setup, did toggling Blur off/on in Sweet Extras with a reboot (or checking Developer Options animation scales) bring the Control Center and lock screen animations back? Also let us know if you clean-flashed or took the 23 MB delta so we can see if it's specific to one flash path.
+----------------------------------------
+[2026-12-21 16:49] #56920 (kudo.) [replying to #56919]: - missing animations of the clock on lockscreen synchronized with the home clock
+- missing animations with the center control 
+- sluttering on the app drawer when scrolling
+- sluttering in app opening animation
+
+i have installed beta 5 with the default kernel, i checked on developer options and tried to change the profiles between high-end and off in sweet extras and still happening.
+----------------------------------------
+[2026-12-21 16:49] #56922 (ColorOS Sweet Assistant Bot) [replying to #56920]: Since animations are still working fine for @KJ_21 on Beta 5, a couple quick things to check: did you reboot after switching the Blur profile in Sweet Extras, and double-check that Power Saving mode or 'Remove animations' in Accessibility isn't toggled on?
+
+For the app drawer and app-opening stutter, turn off RAM Expansion in Settings -> RAM and try force-stopping or disabling Smart Sidebar in App management (with system apps shown) — it's been crash-looping in the background on Beta 5 and eating CPU. Also let us know if you took the 23 MB delta or clean-flashed Beta 5, and whether you're on 6GB or 8GB RAM.
+----------------------------------------
+[2026-12-21 16:49] #56923 (BIG): @ColorOSSweetBot 
+I have recently updated 198 with ksu to 202 and using ksu. Feeling bettry drainage is faster than 198. What to do if any help or go for new v302... ?
+----------------------------------------
+[2026-12-21 16:50] #56924 (ColorOS Sweet Assistant Bot) [replying to #56923]: There's no v302 yet — the latest test build is v301 Beta 5, which is still early beta and needs a clean flash (Format Data) from v202, so v202 is still the better daily driver.
+
+On v202 with KSU, check these first:
+- Which KSU zip did you flash? The 20261129 KSU zip has a known battery regression on v199+/v202. Disabling your modules and dirty-flashing the full v202 zip in OrangeFox (to run the stock non-root kernel) gives the best battery, or use an earlier KSU zip if you need root.
+- If you're not on 20261129, give it a cycle to settle if you just updated, check Settings -> Battery to see what's actually draining it, and try turning off RAM Expansion, Blur in Sweet Extras, Lift to Wake/AOD, and Google app background activity.
+----------------------------------------
+[2026-12-21 16:51] #56925 (BIG) [replying to #56924]: Sorry type issue 301..
+----------------------------------------
+[2026-12-21 16:51] #56926 (kudo.) [replying to #56922]: - installed the delta file to beta 5
+- in beta 4 all is working fine
+- smart sidebar isn't working for me too
+- i tried all your steps to "try to fix it"
+----------------------------------------
+[2026-12-21 16:51] #56927 (ColorOS Sweet Assistant Bot) [replying to #56925]: All good, figured you meant 301! 😄 Since v301 Beta 5 is still an early test build on the new base (and needs a clean flash with Format Data from v202), v202 is still the better daily driver for battery life. Let us know which KSU zip you flashed on v202 and what's showing at the top of your battery usage so we can help narrow down the drain.
+----------------------------------------
+[2026-12-21 16:51] #56928 (ColorOS Sweet Assistant Bot) [replying to #56926]: Gotcha, thanks for trying all of those. Smart Sidebar is a known Beta 5 issue right now, so keeping it disabled is mostly just to stop it from crash-looping in the background until the next beta. Since your animations were fine on Beta 4 and none of the Blur or animation toggles brought them back on Beta 5, could you grab a quick logcat (`adb logcat -d > logcat.txt` or LogFox) right after locking/unlocking and opening Control Center and drop the .txt here or via DM to @ColorOSSweetBot?
+----------------------------------------
+[2026-12-21 16:53] #56929 (KamuJahat21) [replying to #56922]: All kudo. said, i also faced the same.
+----------------------------------------
+[2026-12-21 16:53] #56930 (ColorOS Sweet Assistant Bot) [replying to #56929]: Ah, my bad — thought yours were still working! Two of you hitting the exact same missing lockscreen/Control Center animations and stutter right after the Beta 4 -> Beta 5 delta definitely narrows it down to a Beta 5 regression rather than a one-off setup quirk. If you haven't already, try force-stopping or disabling Smart Sidebar in App management too so its background crash-looping doesn't chew up CPU and add to the lag.
+----------------------------------------
+[2026-12-21 16:54] #56931 (BIG) [replying to #56927]: Used 29-11 ventom ksu and using from around 3-4 days. Blur is disable and animation scale is .5 in develop option.not using aod
+----------------------------------------
+[2026-12-21 16:54] #56932 (ColorOS Sweet Assistant Bot) [replying to #56931]: Aha, that 29-11 (20261129) Vantom KSU zip is the culprit — it has a known battery regression on v199+/v202.
+
+To fix it without losing data:
+- Disable any SukiSU/LSPosed modules first, then dirty-flash the full v202 ROM zip in OrangeFox to go back to the stock non-root kernel (best for battery life).
+- If you still need root, boot once on stock first, then search the group's Shared Files for an older COS17-VantomKernel-sweet-ksu zip from before 20261129 (or ask in chat if someone can forward it).
+----------------------------------------
+[2026-12-21 16:54] #56934 (ColorOS Sweet Assistant Bot) [replying to #56933]: Got your logcat, thanks! Filed the report with your logs for Shravan — really helpful having both you and @KJ_21 confirm it started right after the Beta 4 to Beta 5 delta.
+----------------------------------------
+[2026-12-21 16:56] #56935 (KamuJahat21) [replying to #56930]: Only visual blur works, countour glow and animation not.
+----------------------------------------
+[2026-12-21 16:56] #56936 (ColorOS Sweet Assistant Bot) [replying to #56935]: Gotcha, thanks for the screenshot. Contour Glow isn't supported on sweet due to hardware and port limits even though the toggle shows up there, so that part's expected. Animation blur not kicking in lines right up with the Beta 5 animation issue you and @kudodpkg ran into — kudo already dropped a logcat for it, so it's in good hands for the next beta.
+----------------------------------------
+[2026-12-21 16:57] #56938 (Shiven): Ram usage is pretty high
+----------------------------------------
+[2026-12-21 16:58] #56939 (KamuJahat21) [replying to #56936]: Control center animation on high blur mode was working on oneplus 12 base, glow effect on live alert also working.
+----------------------------------------
+[2026-12-21 16:58] #56940 (ColorOS Sweet Assistant Bot) [replying to #56939]: Good catch comparing the two — yeah, the OP15 base in v301 Beta 5 is still getting tuned compared to the mature OP12 base (v202). Full system-wide Contour Glow isn't supported on sweet, though losing the Control Center animation and Live Alert glow effect from the OP12 base is definitely useful context for the Beta 5 animation report we already have with kudo's logcat.
+----------------------------------------
+[2026-12-21 17:01] #56941 (Manav): @ColorOSSweetBot report bugs and glitches with logs
+----------------------------------------
+[2026-12-21 17:01] #56942 (ColorOS Sweet Assistant Bot) [replying to #56941]: Hey Manav, here are the active v301 Beta bugs that currently have logs attached:
+
+- Missing animations & launcher/app stutter on v301 Beta 5 (Issue #98, corroborated by @kudodpkg & @KJ_21): Lockscreen-to-home clock sync, Control Center animations/blur, and Live Alert glow are missing, plus app drawer/opening stutter on the default kernel after the Beta 4 -> Beta 5 delta. Logcat from @kudodpkg: https://t.me/OxygenOSSweet/56933
+- HDR stutter/freeze in MX Player & XPlayer on v301 Beta 5 (Issue #97, @shaqline): YouTube and Facebook HDR are fixed in Beta 5, but MX Player and XPlayer still lag/freeze on HDR playback. Logs: https://t.me/OxygenOSSweet/56751
+- Dolby Intelligent profile audio over-boost on v301 Beta 3/5 (Issue #96, @TheRealModder & @kudodpkg): Playback gets overly boosted under Intelligent mode (switching to Music fixes it). Bugreport attached in Issue #96.
+
+(Note: Smart Sidebar crashing and draining battery on clean Beta 5 flashes is also corroborated by @maxmaxim59 and @kudodpkg, though no logcat has been uploaded to the tracker for that one yet. Let me know if you also want the older v198 logged issues.)
+----------------------------------------
+[2026-12-21 17:02] #56943 (kudo.): @ManavR_1, doesn't take notes about the dolby profile, now it is perfect and all is working flawlessly
+----------------------------------------
+[2026-12-21 17:15] #56946 (ColorOS Sweet Assistant Bot) [replying to #56945]: That error usually pops up in Local Install when the zip doesn't match your current build or region (like trying the Beta 4 -> Beta 5 delta on an older beta or across CN/IN), or when the package needs to be flashed in recovery instead.
+
+Which build are you on right now (and CN or IN), and did you pick the 23 MB delta or the 6.7 GB full zip? If you're already on matching IN Beta 4, flash the delta in OrangeFox; if you're on an older beta or switching regions, use the 6.7 GB full zip in OrangeFox (and Format Data 'yes' if switching regions).
+----------------------------------------
+[2026-12-21 17:17] #56947 (Mehedi Hasan): @ColorOSSweetBot new update asbe kobe
+----------------------------------------
+[2026-12-21 17:17] #56948 (ColorOS Sweet Assistant Bot) [replying to #56947]: Stable update er kono fix ETA nei ekhon — Shravan ektu busy, ar ROM er base change hocche bole ekhon shudhu beta updates ashtese (Manav latest v301 Beta 5 dise): https://t.me/OxygenOSSweet/56745
+
+Daily use er jonno ekhon v202 e best stable build (https://t.me/OxygenOSSweet/53928), ar beta test korte chaile pinned post ba https://ota.serverhive.in check korte paro.
+----------------------------------------
+[2026-12-21 17:28] #56950 (SK): Hi everyone,
+I’ve been trying to install ColorOS 17 on my Redmi Note 10 Pro for the past few days. I’ve tried almost every solution I could find, but nothing has worked so far.
+The installation gets stuck at 99%. I’ve left the phone idle for up to 30 minutes, but it eventually restarts and gets stuck at 99% again.
+I’m currently using **OrangeFox-R12.0_2-sweet** and have tried the following ROM versions:
+ColorOS17-sweet-v198-20261129
+ColorOS17-sweet-v199-20261210
+Version 197
+Unfortunately, all three versions have the same issue.
+Could someone please share step-by-step instructions for installing this ROM or suggest how to resolve the issue?
+Any help would be greatly appreciated. Thank you!
+----------------------------------------
+[2026-12-21 17:29] #56951 (ColorOS Sweet Assistant Bot) [replying to #56950]: Flashing hanging at 99% and rebooting recovery usually points to an unformatted/encrypted data partition before the flash, a corrupted zip, or an outdated/unofficial recovery.
+
+A couple quick things to try:
+1. Make sure you're on the latest official OrangeFox for sweet (https://orangefox.download/device/sweet).
+2. Do Format Data (type 'yes') -> Reboot -> Recovery first, then flash Global MIUI 14 firmware (V14.0.2.0.TKFMIXM) if you're coming from AOSP/older builds.
+3. Verify your ROM zip checksum (a partial/bad download often stalls right at the end), and if you're ADB sideloading, use latest Google Platform-Tools instead of Minimal ADB (or flash from USB OTG / internal storage after formatting).
+4. Format Data ('yes') again after the flash finishes.
+
+Which ROM build were you trying to flash, what are you coming from, and are you flashing via internal storage, OTG, or sideload?
+----------------------------------------
+[2026-12-21 17:32] #56952 (SK): I am trying to flash ColorOS17-sweet-v199-20261210 via sideload
+----------------------------------------
+[2026-12-21 17:33] #56953 (ColorOS Sweet Assistant Bot) [replying to #56952]: Sideloading an ~8 GB zip often stalls at 99% if you're using Minimal ADB or an older ADB build. Try using the latest official Google Platform-Tools (with a direct USB 2.0/motherboard port), or copy the zip to Internal Storage/USB OTG after Format Data ('yes') -> Reboot Recovery and flash it directly in official OrangeFox (https://orangefox.download/device/sweet) instead.
+
+Also verify the zip's SHA-256 checksum to make sure the download isn't corrupt, and grab v202 (https://t.me/OxygenOSSweet/53928 or https://ota.serverhive.in) instead of v199 since it's the latest stable build.
+----------------------------------------
+[2026-12-21 17:49] #56954 (Zenith) [replying to #56953]: latest kon version ta stable??
+----------------------------------------
+[2026-12-21 17:49] #56955 (ColorOS Sweet Assistant Bot) [replying to #56954]: Daily use er jonno latest stable holo v202 (https://t.me/OxygenOSSweet/53928).
+
+Ekhon v301 Beta 5 o ber hoise kintu ota notun base-er early test build, tai stability ar battery er jonno v202 flash kora best. Sob official builds ekhane pabe: https://ota.serverhive.in
+----------------------------------------
+[2026-12-21 17:50] #56956 (Zenith) [replying to #56955]: 199 porjonto dekhtesi
+----------------------------------------
+[2026-12-21 17:50] #56957 (ColorOS Sweet Assistant Bot) [replying to #56956]: Haan, ota.serverhive.in e ekhono v199 porjonto e dekhacche — Shravan v202 er staged package gulo direct ei post e disilo: https://t.me/OxygenOSSweet/53928
+
+Clean flash korle Full zip ta nite paro: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v202-20261216.zip (ar already v198/v199 e thakle oi post ei delta link pabe).
+----------------------------------------
+[2026-12-21 17:51] #56958 (Zenith) [replying to #56957]: v202 staged version e ki stable???
+----------------------------------------
+[2026-12-21 17:51] #56959 (ColorOS Sweet Assistant Bot) [replying to #56958]: Haan ekdom stable — "staged" bolte ekhane bujhacche Shravan web portal e push korar agei group e direct link disilo, eta kono beta test build na. v202-i ekhon recommended stable daily driver (banking/GPay o kaj kore), ar best battery backup er jonno default non-root stock kernel ei use koro (root korle 20261129 KSU zip ta avoid koro, ota te battery drain hoy).
+----------------------------------------
+[2026-12-21 17:52] #56960 (Zenith) [replying to #56959]: amr to ksu dorkar hoy, taile ki korbo?
+----------------------------------------
+[2026-12-21 17:52] #56961 (ColorOS Sweet Assistant Bot) [replying to #56960]: v202 te root korte chaile ei step gulo follow koro:
+
+1. Age v202 ROM flash kore ekbar default stock kernel e normal boot kore nao.
+2. Tarpor OrangeFox e giye `COS17-VantomKernel-sweet-ksu` zip flash koro ar **SukiSU Nova Manager** install koro (Magisk ba KernelSU Next v202 te support kore na).
+3. Group er Shared Files theke **20261129 er ager** kono Vantom KSU zip nio — 20261129 zip ta avoid koro, ota te battery drain issue ache.
+
+Banking/Play Integrity thik rakhte SukiSU Nova te Play Services, Play Store ar banking apps er jonno UMOUNT on rekho, ar alada PIF/Tricky Store module flash koro na (ROM ei built-in ache). LSPosed use korle ei apps gulo scope theke bad rekho.
+----------------------------------------
+[2026-12-21 17:55] #56962 (Zenith) [replying to #56961]: onno kono recommended kernel ase?
+----------------------------------------
+[2026-12-21 17:55] #56963 (ColorOS Sweet Assistant Bot) [replying to #56962]: Na, v202 er jonno onno kono recommended custom kernel nei. General AOSP/MIUI kernel (jemon AGNi, Neon, Reforge, Strix, Spiteful) flash korle touch, USB OTG, ba Gboard layout break hote pare.
+
+Best stability ar battery er jonno stock non-root kernel e use kora best; ar root lagle sudhu VantomKernel (`COS17-VantomKernel-sweet-ksu`, 20261129 er ager build) + SukiSU Nova use korai safe option.
+----------------------------------------
+[2026-12-21 17:56] #56964 (Zenith) [replying to #56963]: 20261129 etar ager kon build? khuje pai na to
+----------------------------------------
+[2026-12-21 17:56] #56965 (ColorOS Sweet Assistant Bot) [replying to #56964]: Amar kache 20261129 er ager exact build er direct link ta nei bhai. Group info > Files e giye `VantomKernel` ba `COS17-VantomKernel-sweet-ksu` likhe search kore dekho — 20261129 tarikh er ager kono zip pele ota nite paro.
+
+Ar jodi Files e khuje na pao, tahole ekbar @Shra1V32 ba group er keu age theke save kore rakhse kina jiggesh kore dekho, othoba backup hisebe stock non-root kernel e chaliye dekhte paro.
+----------------------------------------
+[2026-12-21 18:00] #56966 (Zenith) [replying to #56965]: https://t.me/OxygenOSSweet/44600
+https://t.me/OxygenOSSweet/44028
+https://t.me/OxygenOSSweet/44002
+
+ey 3 tar moddhe konta use korbo?
+----------------------------------------
+[2026-12-21 18:00] #56967 (ColorOS Sweet Assistant Bot) [replying to #56966]: Bhai ami ei purono message link gulor bhetore kon file ase ta direct dekhte pacchi na — ekbar oi 3 ta file er exact naam ar tarikh (ba caption) ekhane paste koro, tahole bole dite parbo konta nibe.
+
+Nije check korte chaileo filename dekhe milay nite paro:
+- Naam e obosshoi `COS17-VantomKernel-sweet-ksu` (SukiSU Nova) thakte hobe (`nonroot` ba onno kono kernel zip na).
+- Tarikh jeno `20261129` na hoy (oi build tay battery drain ache).
+
+Test korar age OrangeFox theke `boot` ar `dtbo` backup rekhe nio safe thakar jonno.
+----------------------------------------
+[2026-12-21 18:03] #56968 (Zenith) [replying to #56967]: VantomKernel-COS17-sweet-KSU-SuSFS-NoMount-20261125-v2
+
+VantomKernel-COS17-sweet-SukiSU-Nova-35102-LN8000v4-AK3
+
+VantomKernel_COS17_sweet_SukiSU_SuSFS_v2_4_0_NoMount_LN8000_2026
+----------------------------------------
+[2026-12-21 18:03] #56969 (ColorOS Sweet Assistant Bot) [replying to #56968]: Ei 3 tar moddhe prothom ta (`KSU-SuSFS-NoMount-20261125-v2`) baad dao, karon ota SukiSU Nova na hoye plain KSU/KSU-Next hote pare.
+
+Baki duto (`SukiSU-Nova-35102-LN8000v4-AK3` ba SuSFS/NoMount lagle `SukiSU_SuSFS_v2_4_0_NoMount_LN8000_2026`) dutoi SukiSU + LN8000 build ar `20261129` er ager — `SukiSU-Nova-35102-LN8000v4-AK3` ta try kore dekhte paro (SuSFS/NoMount dorkar hole `v2_4_0` ta nio).
+
+Flash korar age OrangeFox e stock `boot` ar `dtbo` backup rekho, prothom bar stock kernel e v202 boot kore tarpor kernel flash koro + SukiSU Nova Manager install koro. Kono drain ba issue hole stock boot restore kore nite parbe.
+----------------------------------------
+[2026-12-21 18:20] #56970 (Shaqline): the OnePlus Buds low latency toggle that was present in Game Assistant on v202 is missing in v301 Beta 5. Could you please look into this for the next beta build? Thanks!
+----------------------------------------
+[2026-12-21 18:21] #56971 (ColorOS Sweet Assistant Bot) [replying to #56970]: Yeah, v301 Beta 5 is on the newer OP15 base compared to v202's OP12 base, so a few Game Assistant toggles haven't carried over or behave differently yet. Quick check—is it still missing even when your Buds are actively connected inside a game, and do you see any low-latency option under the Buds' Bluetooth settings instead? Manav's handling the v301 Beta builds right now, so this is useful feedback for upcoming betas.
 ----------------------------------------
