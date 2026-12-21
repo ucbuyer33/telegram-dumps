@@ -1108,7 +1108,7 @@ I had to flash hybrid mount and flash Koairos AGAIN before it worked. By then I 
 ----------------------------------------
 [2026-09-02 08:49] [General] #7874 (Kris) [replying to #7868]: Ok i'm try, thanks bro 🙂
 ----------------------------------------
-[2026-09-02 09:17] [General] #7875 (.): When global HyperOS 4 for Redmi Note 10 Pro?
+[2026-09-02 09:17] [General] #7875 (James): When global HyperOS 4 for Redmi Note 10 Pro?
 ----------------------------------------
 [2026-09-02 09:29] [General] #7876 (! DARK) [replying to #7501]: Screen on or off problem?
 ----------------------------------------
@@ -15350,4 +15350,70 @@ My phone support first time install
 [2026-12-20 20:30] [General] #17163 (☕ ☕) [replying to #17073]: I don't know, I haven't tried.
 ----------------------------------------
 [2026-12-20 22:31] [General] #17164 (Rose): Hey there musatfa, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-21 07:34] [Topic #5466] #17166 (Хабибуллаев) [replying to #17165]: flash the HOS 4 but if you get any bootloop then flash HOS 3 and boot it to the setup page then you can try flashing HOS 4 again
+----------------------------------------
+[2026-12-21 07:36] [Topic #5466] #17168 (Aman): I try
+----------------------------------------
+[2026-12-21 09:44] [General] #17170 (Rose): Hey there Redmingsu📱😼, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-21 09:49] [General] #17171 (Redmingsu📱😼) [replying to #7350]: Can I use this on HyperOS 4 but on Redmi Note 12 4G?
+----------------------------------------
+[2026-12-21 10:22] [Topic #5466] #17172 (هشوم) [replying to #16606]: Is it compatible with Magisk?
+----------------------------------------
+[2026-12-21 10:35] [General] #17173 (Rose): Hey there Pou, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-21 10:41] [Topic #5466] #17174 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #17172]: It's not a magisk module bro
+----------------------------------------
+[2026-12-21 10:41] [Topic #5466] #17175 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): It's a kernel
+----------------------------------------
+[2026-12-21 10:58] [Topic #5466] #17176 (هشوم) [replying to #17174]: I installed it from recovery.
+----------------------------------------
+[2026-12-21 11:06] [Topic #5466] #17177 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #17176]: Okay great
+----------------------------------------
+[2026-12-21 11:28] [Topic #5466] #17178 (هشوم) [replying to #17177]: However, I'm experiencing some delays with Hyper 4. What's the solution?
+----------------------------------------
+[2026-12-21 11:30] [Topic #5466] #17179 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #17178]: Buy a new device i guess
+----------------------------------------
+[2026-12-21 11:30] [Topic #5466] #17180 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): You are running HOS 4 on sweet, ofc it's gonna lag a little bit
+----------------------------------------
+[2026-12-21 11:31] [Topic #5466] #17181 (هشوم) [replying to #17180]: Haha, yes, but do you have any phone speed-up models?
+----------------------------------------
+[2026-12-21 11:32] [General] #17182 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞): https://pixeldrain.com/u/7t7oZP9k
+
+
+
+TEST
+----------------------------------------
+[2026-12-21 11:32] [General] #17183 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞): Testing hos 4.1
+----------------------------------------
+[2026-12-21 12:21] [General] #17185 (Rose): Hey there 特扶, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-21 12:48] [General] #17186 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #17183]: any mirror?
+----------------------------------------
+[2026-12-21 12:55] [General] #17187 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞) [replying to #17182]: @tmeupai
+----------------------------------------
+[2026-12-21 12:59] [General] #17188 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #17187]: has been deleted
+----------------------------------------
+[2026-12-21 13:01] [General] #17189 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞): https://pixeldrain.com/u/fzS64KTC
+
+
+https://gofile.io/d/OZnbGXmh
+
+
+TEST
+----------------------------------------
+[2026-12-21 13:01] [General] #17190 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞) [replying to #17188]: Update link
+----------------------------------------
+[2026-12-21 13:03] [General] #17191 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #17190]: oke thanks
+----------------------------------------
+[2026-12-21 13:20] [General] #17192 (⟩_BreakCode 👾) [replying to #17189]: Como está está rom
+----------------------------------------
+[2026-12-21 13:30] [General] #17193 (Element) [replying to #17192]: Es de testeo ,  de otro grupo
+----------------------------------------
+[2026-12-21 13:36] [General] #17194 (⟩_BreakCode 👾) [replying to #17193]: O sea que la subieron para hacerle test no es lanzamiento oficial
+----------------------------------------
+[2026-12-21 13:42] [General] #17195 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #17189]: Interesting error ngl
+----------------------------------------
+[2026-12-21 13:59] [General] #17199 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞) [replying to #17195]: Check if the file arrived corrupted...
 ----------------------------------------

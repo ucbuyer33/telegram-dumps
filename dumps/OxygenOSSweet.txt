@@ -31368,3 +31368,302 @@ See how tonight's idle drain looks after that.
 ----------------------------------------
 [2026-12-21 03:05] #56712 (ColorOS Sweet Assistant Bot) [replying to #56711]: Nice, fingers crossed that settles the overnight drain 👍
 ----------------------------------------
+[2026-12-21 03:35] #56714 (Rose): Hey there Landoo, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-21 03:41] #56715 (Manav) [replying to #56700]: Show me ur battery usage
+----------------------------------------
+[2026-12-21 04:06] #56717 (Manav): It's the **Google app** causing the overnight drain (81% usage in the background from 12 AM–2 AM; after 2 AM your phone slept normally).
+
+Go to **App info → Google → Battery usage** and turn off **Allow background activity** (and disable **Hey Google / Voice Match** if you don't use it). Overnight drain should drop to normal!
+----------------------------------------
+[2026-12-21 04:09] #56719 (yol) [replying to #56712]: minta link 202
+----------------------------------------
+[2026-12-21 04:09] #56720 (ColorOS Sweet Assistant Bot) [replying to #56719]: Ini link v202-nya bro (lengkap ada full zip + delta): https://t.me/OxygenOSSweet/53928 atau bisa langsung cek di https://ota.serverhive.in 👍
+----------------------------------------
+[2026-12-21 04:18] #56721 (🅐🅜🅐🅝) [replying to #56717]: Ok i already turned off voice match and hey google
+----------------------------------------
+[2026-12-21 05:06] #56723 (Rose): Hey there yb, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-21 05:13] #56724 (N I T I N): @ColorOSSweetBot is user faced any issue in beta 4
+----------------------------------------
+[2026-12-21 05:13] #56725 (ColorOS Sweet Assistant Bot) [replying to #56724]: Yeah, a few things have come up on v301 Beta 4 since it's still an early test beta:
+- Corroborated / logged: Dolby's Intelligent profile over-boosts audio (switching to Music profile fixes it), and one user logged HDR video playback stutter/freezes plus a wake/sleep loop when locking during YouTube HDR PiP.
+- Fixed on updated zips: The missing NFC toggle on initial Global builds was fixed via the Beta 4 NFC delta and updated zips.
+- Isolated/unverified mentions: A few single reports of per-app data/Wi-Fi toggles not blocking access, a soft reboot when clearing recents, and drain while plugged in.
+
+If you want rock-solid daily use, stick to v202 — if you do try Beta 4 from v202, make sure to clean flash with Format Data ('yes') in OrangeFox.
+----------------------------------------
+[2026-12-21 05:14] #56726 (N I T I N) [replying to #56725]: I'm on beta 3
+----------------------------------------
+[2026-12-21 05:14] #56727 (ColorOS Sweet Assistant Bot) [replying to #56726]: Gotcha — if Beta 3 is behaving well for you, no rush unless you want the newer Beta 4 build (grab the updated Beta 4 zip if you do, since the initial Global NFC bug was fixed there). Just keep in mind Beta 4 is IN-based, so if you're switching regions clean-flashing is safer; if same base, dirty-flashing works (just disable any KSU-Next modules first if rooted). Thinking of updating, or running into anything on Beta 3?
+----------------------------------------
+[2026-12-21 05:15] #56728 (N I T I N) [replying to #56727]: Beta 3 is fine for me . I wait for a stable build
+----------------------------------------
+[2026-12-21 05:15] #56729 (ColorOS Sweet Assistant Bot) [replying to #56728]: Smart call — if Beta 3 is running smooth for you, sticking with it until stable drops is definitely the way to go 👍
+----------------------------------------
+[2026-12-21 05:18] #56730 (Dhruvv) [replying to #56729]: V202 is latest??
+----------------------------------------
+[2026-12-21 05:18] #56731 (ColorOS Sweet Assistant Bot) [replying to #56730]: Yep, v202 is still the latest stable daily driver (https://t.me/OxygenOSSweet/53928). There's also v301 Beta 4 out as an early test beta, otherwise you're already on the latest stable build.
+----------------------------------------
+[2026-12-21 05:19] #56732 (Dhruvv) [replying to #56731]: One question, hasselblad was not there in oneplus 15 compared to oneplus 12
+
+Does color science affect on v202 and v301??
+----------------------------------------
+[2026-12-21 05:19] #56733 (ColorOS Sweet Assistant Bot) [replying to #56732]: Honestly on sweet you're still limited by the Redmi Note 10 Pro's own sensors rather than OnePlus's hardware, so the difference isn't huge. Since v301 uses the OP15 base (which dropped Hasselblad branding/tuning compared to OP12 on v202), you'll mostly notice differences in the stock Oplus camera's Hasselblad-branded modes/watermarks and subtle stock app processing—and if you want consistent color science on either build, running GCam alongside the stock camera is still the way to go.
+----------------------------------------
+[2026-12-21 05:19] #56735 (Rose): Hey there oi, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-21 06:45] #56736 (Manav): **ColorOS 17 (OnePlus 15 IN — **`17.0.2.301`**) Beta 5** for Redmi Note 10 Pro (`sweet` / `sweetin`)
+
+**Downloads (all verified HTTP 200):**
+- **Full ROM (6.7 GB):** https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-user-17.0.2.301-Beta5-20261221-54694ba.zip
+- **Beta 4 → Beta 5 Delta (23 MB, requires updated Beta 4):** https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-user-Beta4-to-Beta5-20261221-54694ba-delta.zip
+- **Optional Root — KSU-Next Boot (128 MB):** https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta4-KSU-enforcing-boot-20261220-a849ab2.img
+
+**What's New in Beta 5:**
+- Fixed HDR video stuttering, lag, and freezing across YouTube, Facebook, and other video apps.
+- Fixed per-app internet blocking ("Disable Wi-Fi" and "Disable mobile data" in App Info → Data usage now work properly).
+- Fixed Mirror Selfie video recording on the front camera.
+- Enabled Live Alerts glow effect and full flagship-level animations in High Blur mode.
+- Improved overall 120 Hz smoothness, High Blur responsiveness, and App Drawer scrolling without hurting standby battery life.
+- Fixed background Call Recorder audio recording reliability.
+- General stability and security improvements.
+----------------------------------------
+[2026-12-21 06:46] #56737 (Shravan) [replying to #56736]: 8g to 6.7g nice tbh
+----------------------------------------
+[2026-12-21 06:46] #56739 (Manav): @Shra1V32 pin beta 5
+----------------------------------------
+[2026-12-21 06:53] #56741 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #56737]: What are you doing man?
+----------------------------------------
+[2026-12-21 06:54] #56742 (Shravan) [replying to #56741]: Just busy these days
+----------------------------------------
+[2026-12-21 06:55] #56743 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #56742]: Then who is building the stable build?🤔🤔
+----------------------------------------
+[2026-12-21 07:04] #56744 (Shravan) [replying to #56743]: Manav
+----------------------------------------
+[2026-12-21 07:04] #56745 (Shravan): Just that we're changing the base, so beta updates only for now.
+----------------------------------------
+[2026-12-21 07:08] #56746 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #56745]: Ok sir
+----------------------------------------
+[2026-12-21 07:52] #56747 (Shaqline) [replying to #56736]: YT and FB HDR videos fixed but others player like mx and x player HDR stuttering, lag, and freezing not solve
+----------------------------------------
+[2026-12-21 07:53] #56748 (ColorOS Sweet Assistant Bot) [replying to #56747]: Good to hear YT and FB HDR are sorted on Beta 5! In MX Player / XPlayer, does switching between HW, HW+, and SW decoding make any difference on HDR videos, or does it stutter and freeze across all modes? Also, did the YouTube HDR PiP wake/sleep loop clear up on Beta 5 too?
+----------------------------------------
+[2026-12-21 07:55] #56749 (kuraiblade09): @ColorOSSweetBot  which other kernal is having linux 5.0 or higher
+----------------------------------------
+[2026-12-21 07:55] #56750 (ColorOS Sweet Assistant Bot) [replying to #56749]: There aren't any Linux 5.0+ kernels for sweet—the Redmi Note 10 Pro runs on Linux 4.14 across the board. Also avoid flashing general AOSP/MIUI custom kernels (like AGNi, Neon, or Spiteful) on ColorOS since they can break touch, USB OTG, or trigger Gboard's tablet layout.
+
+Stick to the stock kernel for the best stability, or if you're looking for root, use COS17-VantomKernel-sweet-ksu on v197–v202 (or the v301-specific KSU-Next boot image on v301 Beta). Were you trying to run a specific module or feature that asked for 5.0+?
+----------------------------------------
+[2026-12-21 07:56] #56751 (Shravan) [replying to #56747]: Send logs
+----------------------------------------
+[2026-12-21 07:57] #56752 (kuraiblade09): Yes Idroid  app @ColorOSSweetBot
+----------------------------------------
+[2026-12-21 07:57] #56753 (ColorOS Sweet Assistant Bot) [replying to #56752]: Ah gotcha — if the iDroid app hard-requires a Linux 5.0+ kernel, it unfortunately won't work on sweet. The Redmi Note 10 Pro is strictly on Linux 4.14 across all ROMs and kernels, so there isn't any 5.0+ kernel you can flash for it (and flashing random kernels will just break things like touch or OTG). Unless iDroid has a build or mode that supports 4.14, it won't run on this device.
+----------------------------------------
+[2026-12-21 08:01] #56754 (kuraiblade09): @ColorOSSweetBot how to install beta 5 from 202v
+----------------------------------------
+[2026-12-21 08:02] #56755 (ColorOS Sweet Assistant Bot) [replying to #56754]: Heads up first: going from v202 (OP12 base) to v301 Beta 5 (OP15 base) requires a clean flash, so back up your files/internal storage to a PC or OTG before starting (dirty flashing can bootloop or break mobile signal). Also keep in mind v301 is still an early test beta.
+
+Steps to clean flash:
+1. Grab the Beta 5 Full ROM zip (6.7 GB) from Manav's post here: https://t.me/OxygenOSSweet/56736 (skip the 23 MB delta, that's only for Beta 4).
+2. Boot into official OrangeFox recovery (https://orangefox.download/device/sweet — don't use TWRP 3.7). No need to flash MIUI firmware since you're already on v202.
+3. Go to Wipe > Format Data, type 'yes', then Reboot > Recovery.
+4. Flash the Beta 5 Full ROM zip (or ADB sideload it using the latest Google Platform-Tools).
+5. Format Data ('yes') again, then Reboot > System and give first boot 3-10 minutes.
+
+If you have a third-party replacement screen, flash your display kernel zip right after the ROM before booting. If you want root later, use the v301-specific KSU-Next boot image rather than the v202 VantomKernel zip.
+----------------------------------------
+[2026-12-21 08:08] #56757 (Rose): Hey there AGM, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-21 08:15] #56758 (AGM): This ColorOS has given my old Redmi Note 10 pro a 2026 flagship look. Awesome and thanks to the developer.
+----------------------------------------
+[2026-12-21 08:16] #56760 (ColorOS Sweet Assistant Bot) [replying to #56759]: Thanks for grabbing that! Added `mx_hdr_log.txt` to your v301 Beta 5 HDR report for Shravan.
+----------------------------------------
+[2026-12-21 08:23] #56761 (N I T I N) [replying to #56758]: Appreciation is good . Need financial support
+----------------------------------------
+[2026-12-21 08:25] #56763 (N I T I N) [replying to #56762]: @ColorOSSweetBot now okay 😂
+----------------------------------------
+[2026-12-21 08:25] #56764 (ColorOS Sweet Assistant Bot) [replying to #56763]: Haha looking clean on 301 😂 Thought you were holding out for stable! Quick tip on the 6GB model though: turning off that +3 GB RAM Expansion in Settings > RAM usually keeps things snappier.
+----------------------------------------
+[2026-12-21 08:25] #56765 (N I T I N) [replying to #56764]: Not that renamed the device
+----------------------------------------
+[2026-12-21 08:25] #56766 (ColorOS Sweet Assistant Bot) [replying to #56765]: Haha gotcha, missed the OnePlus 15 rename — free flagship upgrade right there 😂
+----------------------------------------
+[2026-12-21 08:26] #56767 (adii.) [replying to #56762]: beta 5?
+----------------------------------------
+[2026-12-21 08:27] #56768 (N I T I N) [replying to #56767]: @ColorOSSweetBot
+----------------------------------------
+[2026-12-21 08:27] #56769 (ColorOS Sweet Assistant Bot) [replying to #56768]: All the v301 betas show `17.0.2.301(EX01)` on that screen, so you can't tell from the screenshot alone — though Nitin said earlier he's still chilling on Beta 3 (unless he caved and flashed Beta 5 😅). If anyone's looking for Beta 5, Manav posted it here: https://t.me/OxygenOSSweet/56736
+----------------------------------------
+[2026-12-21 08:50] #56770 (🅐🅜🅐🅝): Why this incompatible I am on beta 4 @ManavR_1
+----------------------------------------
+[2026-12-21 08:51] #56771 (ColorOS Sweet Assistant Bot) [replying to #56770]: Which file did you pick there — the 23 MB delta or the 6.7 GB full zip? That delta specifically requires the updated IN Beta 4 build (https://t.me/OxygenOSSweet/56736), so if you're still on the earlier/initial Beta 4 zip (or Global Beta 4), Local Install will flag it as incompatible.
+
+You can grab the Beta 5 Full ROM zip instead and flash it in OrangeFox — dirty-flash keeping data if you're already on IN Beta 4, or clean-flash if you're switching over from an older Global Beta 4.
+----------------------------------------
+[2026-12-21 08:52] #56772 (🅐🅜🅐🅝) [replying to #56771]: I am on v301 beta 4
+----------------------------------------
+[2026-12-21 08:52] #56773 (ColorOS Sweet Assistant Bot) [replying to #56772]: Right, there were actually a couple of Beta 4 zips (initial/Global vs the updated IN Beta 4), and the 23 MB Beta 5 delta only matches the updated IN Beta 4 build. Which file did you pick in Local Install — the 23 MB delta or the 6.7 GB full zip?
+
+If the delta keeps rejecting it, grab the 6.7 GB Beta 5 Full ROM zip from Manav's post (https://t.me/OxygenOSSweet/56736) and flash it in OrangeFox:
+- Already on IN Beta 4: dirty-flash it directly (keep data).
+- On Global Beta 4: clean-flashing with Format Data ('yes') is safer since Beta 5 is IN-based.
+----------------------------------------
+[2026-12-21 08:53] #56775 (ColorOS Sweet Assistant Bot) [replying to #56774]: Ah, that screenshot shows an earlier Beta 4 build (20261125), so Local Install will reject the 23 MB Beta 5 delta since it requires the updated IN Beta 4. Grab the 6.7 GB Beta 5 Full ROM zip from Manav's post (https://t.me/OxygenOSSweet/56736) and flash it in OrangeFox instead — if you're already on the IN Beta 4 base you can dirty-flash keeping data, though if you're coming from a Global/different region Beta 4, clean-flashing with Format Data ('yes') is safer to avoid bootloops or lost signal.
+----------------------------------------
+[2026-12-21 09:16] #56776 (Ronak) [replying to #56679]: Hi, I check it but it is for redmi note 10 pro Max. And here all have note 10 pro
+----------------------------------------
+[2026-12-21 09:41] #56777 (Adit) [replying to #54898]: aisa kuch nahi jo try maine kiya nahi 🗿
+----------------------------------------
+[2026-12-21 09:42] #56778 (Adit) [replying to #56736]: anyone can tell what is beta5 ??? is that stable for daily driver
+----------------------------------------
+[2026-12-21 09:43] #56779 (ColorOS Sweet Assistant Bot) [replying to #56778]: Beta 5 is the latest v301 test build (OnePlus 15 IN base, maintained by Manav — Shravan mentioned updates on this new base are beta-only for now). It trimmed the zip down to 6.7 GB and fixed YouTube/FB HDR playback, though it's still an early test beta with a few quirks left (like HDR stutter in MX/XPlayer).
+
+If you want a stable daily driver, stick with v202 (https://t.me/OxygenOSSweet/53928). And if you do try Beta 5 from v202, remember it needs a clean flash with Format Data (yes).
+----------------------------------------
+[2026-12-21 10:02] #56780 (Adit) [replying to #56779]: okay so does stable release will not stutter or lag mostly as using in daily driver on 6/128 , 6gb ram
+----------------------------------------
+[2026-12-21 10:02] #56781 (ColorOS Sweet Assistant Bot) [replying to #56780]: Yeah, v202 runs pretty smoothly on 6/128 for daily use — it already includes the 6GB memory management and animation improvements from v198/v199.
+
+Since ColorOS is a bit heavier on 6GB RAM, turning off RAM Expansion in Settings > RAM helps a lot with responsiveness, and disabling Blur in Sweet Extras is an easy tweak if you ever notice UI stutters.
+----------------------------------------
+[2026-12-21 10:40] #56782 (Adit): latest stable version ?
+----------------------------------------
+[2026-12-21 10:41] #56783 (ColorOS Sweet Assistant Bot) [replying to #56782]: v202 is the latest stable build — you can grab it from Shravan's post here (https://t.me/OxygenOSSweet/53928) or on https://ota.serverhive.in.
+----------------------------------------
+[2026-12-21 10:48] #56784 (Manav) [replying to #56736]: @ColorOSSweetBot report bugs
+----------------------------------------
+[2026-12-21 10:48] #56785 (ColorOS Sweet Assistant Bot) [replying to #56784]: Here is what's been reported so far on v301 Beta 5, plus open v301 carryover:
+
+Logged on Beta 5:
+- MX Player & XPlayer HDR stutter/freeze (Issue #97, @shaqline): YouTube and Facebook HDR are fixed on Beta 5, but HDR playback still lags and freezes in MX Player and XPlayer. Log attached here: https://t.me/OxygenOSSweet/56759 (awaiting confirmation on whether the Beta 4 YouTube HDR PiP lock wake/sleep loop is also gone).
+
+Corroborated / logged from Beta 3–4 (not yet confirmed on Beta 5):
+- Dolby Intelligent profile audio over-boost (Issue #96, @TheRealModder & @kudodpkg): Playback gets overly boosted unless switched to the Music profile.
+
+Isolated / unlogged reports from Beta 4 (unverified on Beta 5):
+- Per-app Disable mobile data / Disable Wi-Fi toggles not blocking YouTube.
+- Soft reboots when clearing apps from recents.
+- Battery draining while plugged in.
+
+(Only other Beta 5 friction so far was a user hitting an expected Local Install mismatch trying the 23 MB delta from the older 20261125 Beta 4 build.)
+----------------------------------------
+[2026-12-21 11:09] #56786 (Rohan) [replying to #47950]: 202 version download link please
+----------------------------------------
+[2026-12-21 11:10] #56787 (Rohit): @ColorOSSweetBot On V202,how to lower the battery consumption and idle drain ?
+----------------------------------------
+[2026-12-21 11:10] #56788 (ColorOS Sweet Assistant Bot) [replying to #56787]: These tweaks usually make the biggest difference for idle drain and daily battery on v202 (also summarized here: https://t.me/OxygenOSSweet/51092):
+
+- Curb Google app drain: turn off Allow background activity for the Google app and disable "Hey Google" / Voice Match — it's one of the main overnight drain culprits.
+- Cut display/sensor wakeups: disable Lift to Wake, turn off AOD, and drop to 60Hz if you don't need 120Hz constantly.
+- Reduce background overhead: turn off RAM Expansion (Settings > RAM), disable Blur in Sweet Extras, and consider swapping Chrome for a lighter browser.
+- If you're rooted: stick to stock non-root kernel for best battery, or if you flashed KSU, make sure you aren't on the 20261129 zip (it had battery drain regressions).
+
+How much % are you losing overnight, and is anything specific sitting at the top of your battery usage stats?
+----------------------------------------
+[2026-12-21 11:10] #56789 (ColorOS Sweet Assistant Bot) [replying to #56786]: Here's the v202 post with the full zip and delta links: https://t.me/OxygenOSSweet/53928 — or you can grab it directly from https://ota.serverhive.in 👍
+----------------------------------------
+[2026-12-21 11:12] #56791 (Rose): Hey there Rohan, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-21 11:14] #56792 (🅐🅜🅐🅝) [replying to #56785]: Fixed disable wifi toggle issue it's working perfectly now @ManavR_1
+----------------------------------------
+[2026-12-21 11:14] #56793 (ColorOS Sweet Assistant Bot) [replying to #56792]: Awesome, thanks for confirming the per-app Disable Wi-Fi toggle is sorted on Beta 5 👍
+----------------------------------------
+[2026-12-21 11:17] #56794 (Rohit): @ColorOSSweetBot v202 ksu kernel link ?
+----------------------------------------
+[2026-12-21 11:17] #56795 (ColorOS Sweet Assistant Bot) [replying to #56794]: We don't share internal implementation details or repo specifics here, sorry! If you're running into a bug on the ROM, drop your build version and what's happening and I'll help you out.
+----------------------------------------
+[2026-12-21 11:18] #56796 (Rohit) [replying to #56795]: I need ksu kernel ?
+----------------------------------------
+[2026-12-21 11:18] #56797 (ColorOS Sweet Assistant Bot) [replying to #56796]: We don't share internal implementation details or repo specifics here, sorry! If you're running into a bug on the ROM, drop your build version and what's happening and I'll help you out.
+----------------------------------------
+[2026-12-21 11:18] #56798 (Rohit) [replying to #56797]: I want to root v202
+----------------------------------------
+[2026-12-21 11:18] #56799 (ColorOS Sweet Assistant Bot) [replying to #56798]: My bad on the weird auto-replies earlier 😅 To root v202:
+
+1. Back up `boot` and `dtbo` in OrangeFox first so you can easily revert.
+2. Grab the `COS17-VantomKernel-sweet-ksu` zip from the group files/search and flash it in OrangeFox — just avoid the `20261129` zip, since it has battery drain regressions on v202 (I don't have a direct link on hand, so search the group files or ping in chat if you need the latest one).
+3. Install SukiSU Nova Manager.
+
+Heads up: Magisk and KernelSU Next aren't supported on v202. Also, if you use banking apps, enable UMOUNT in SukiSU Nova for Play Services, Play Store, and your banking apps, and skip extra integrity modules since Play Integrity is already built in.
+----------------------------------------
+[2026-12-21 11:20] #56800 (Rohit) [replying to #56799]: No root kernels without battery drain issues ?
+----------------------------------------
+[2026-12-21 11:20] #56801 (ColorOS Sweet Assistant Bot) [replying to #56800]: Only that specific `20261129` KSU zip had the battery regression on v199+/v202 — other `COS17-VantomKernel-sweet-ksu` builds from group files work fine with SukiSU Nova Manager (just steer clear of general AOSP/MIUI kernels like Neon or AGNi since they break touch and OTG). That said, the stock non-root kernel still gives the best overall battery life, and Play Integrity/attestation works out of the box via Sweet Extras if that's the main reason you wanted root.
+----------------------------------------
+[2026-12-21 11:21] #56803 (ColorOS Sweet Assistant Bot) [replying to #56802]: Heads up, `/v202` isn't a slash command here 🙂 If you're looking for the v202 ROM links (full zip + deltas), they're in Shravan's post here: https://t.me/OxygenOSSweet/53928 or on https://ota.serverhive.in. Or were you looking for the v202 KSU kernel zip specifically?
+----------------------------------------
+[2026-12-21 11:32] #56804 (N I T I N) [replying to #56777]: relationship advice tho di nhi jaati ye sb kr le bs
+----------------------------------------
+[2026-12-21 11:33] #56805 (Sweet _Destroyer) [replying to #56776]: tyr in your phone may be it works cuz i also patched for 64mp and sweet
+----------------------------------------
+[2026-12-21 12:06] #56806 (Ronak) [replying to #56805]: Okey.thnx
+----------------------------------------
+[2026-12-21 12:16] #56809 (ColorOS Sweet Assistant Bot) [replying to #56808]: `/v202` isn't a slash command here 🙂 If you're looking for the v202 download links (full zip + deltas), you can grab them from Shravan's post here: https://t.me/OxygenOSSweet/53928 or at https://ota.serverhive.in
+----------------------------------------
+[2026-12-21 12:29] #56810 (اسماعيل) [replying to #55580]: Does it support a17 v301
+----------------------------------------
+[2026-12-21 12:30] #56811 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #56810]: yes color-bpf
+----------------------------------------
+[2026-12-21 12:33] #56812 (اسماعيل) [replying to #56811]: I didn't find it it's for Samsung a52
+----------------------------------------
+[2026-12-21 12:36] #56813 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #56812]: https://github.com/riarumoda/perf_neon-builder/releases/download/kernel-release-1797749543/neon-riaru-color-bpf-sweet-sm6150-20261220.zip
+----------------------------------------
+[2026-12-21 12:36] #56814 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): ????
+----------------------------------------
+[2026-12-21 12:37] #56815 (اسماعيل) [replying to #56813]: Thanks a lot...
+----------------------------------------
+[2026-12-21 12:40] #56816 (اسماعيل): bakasu-manager
+----------------------------------------
+[2026-12-21 12:51] #56818 (Rose): Hey there MASDUDUN, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-21 12:51] #56819 (☕ ☕) [replying to #56803]: Bu v199 uygulamadan çıkarken hafif kasmma yapıyo sorun ne
+----------------------------------------
+[2026-12-21 12:51] #56820 (ColorOS Sweet Assistant Bot) [replying to #56819]: v199'da uygulama çıkışlarındaki hafif takılma genelde arka plan belleği veya arayüz efektlerinden kaynaklanıyor (özellikle 6 GB RAM modeldeyse daha belirgin olur). Şunları bir dene:
+- Ayarlar > RAM üzerinden RAM Expansion (RAM Genişletme) ayarını kapat.
+- Sweet Extras içinden Blur (bulanıklık) efektini kapatıp dene.
+
+Bir de v199'da kalmana gerek yok — güncel stabil sürüm v202'ye (v199'dan küçük delta paketi de var) geçersen genel akıcılık daha iyi olacaktır: https://t.me/OxygenOSSweet/53928
+----------------------------------------
+[2026-12-21 13:02] #56823 (ColorOS Sweet Assistant Bot) [replying to #56822]: Bisa banget pengaruh dari baterai merek lain (BMS atau sensor suhunya kadang gak akurat pas fast charging, jadi gampang panas/throttling atau persentasenya ngaco), tapi bisa juga kena bug fast charging 33W di ROM-nya.
+
+Coba cek cepat dulu:
+- Tes cas pas HP mati atau di OrangeFox — kalau tetap gak nambah, kemungkinan besar dari baterai atau kabel/adaptornya.
+- Coba pakai charger yang lebih pelan (18W–20W atau USB PC) buat lihat apakah normal lagi.
+
+Sekarang di build versi berapa, dan ada pakai root/modul charging atau thermal tambahan gak?
+----------------------------------------
+[2026-12-21 13:02] #56824 (☕ ☕) [replying to #56686]: What's this
+----------------------------------------
+[2026-12-21 13:02] #56825 (☕ ☕) [replying to #56823]: Türkçe yaz
+----------------------------------------
+[2026-12-21 13:03] #56826 (ColorOS Sweet Assistant Bot) [replying to #56825]: Az önceki mesaj Endonezyaca soran başka bir arkadaşa cevaptı, senin için Türkçe özetleyeyim: Arkadaş yan sanayi batarya taktığı için telefonun şarjdayken dolmak yerine boşaldığını sormuştu.
+
+Özetle şunları önerdim:
+- Yan sanayi bataryalarda ısı/BMS sensörü sapıtıp şarjı kesebiliyor, ya da ROM'daki 33W hızlı şarj bug'ına denk gelmiş olabilir.
+- Telefon kapalıyken veya OrangeFox üzerinden şarj etmeyi dene; orada da dolmuyorsa sorun batarya ya da kablodadır.
+- 18W-20W gibi daha düşük güçlü bir adaptörle test et.
+
+Senin cihazda da benzer bir şarj sorunu varsa hangi sürümde olduğunu ve ne yaşadığını yaz, bakalım.
+----------------------------------------
+[2026-12-21 13:03] #56827 (☕ ☕) [replying to #56826]: Sadece geç doldurma var
+----------------------------------------
+[2026-12-21 13:03] #56828 (ColorOS Sweet Assistant Bot) [replying to #56827]: Anladım, sende sadece yavaş şarj oluyor o zaman. Şu ikisine bir bak:
+- Pil ayarlarından Akıllı Şarj (Smart Charging) açıksa kapat — batarya sağlığı için hızı ~5W civarına kısıyor (https://t.me/OxygenOSSweet/48530).
+- Akıllı Şarj kapalıyken de v199/v202'de bazı cihazların orijinal 33W adaptörle hız düşürme veya kopma durumu olabiliyor; cihaz ısınıyorsa ekran kapalıyken şarj etmeyi ya da farklı bir adaptör/20W PD şarj cihazı denemeyi test edebilirsin.
+----------------------------------------
+[2026-12-21 13:05] #56829 (K): @ColorOSSweetBot if I flash 301 delta 5 on top of beta 4 will lose ksu root ?
+----------------------------------------
+[2026-12-21 13:06] #56830 (ColorOS Sweet Assistant Bot) [replying to #56829]: Yeah, updating restores the stock non-root boot image so you'll lose KSU temporarily until you re-flash it.
+
+Also, since your boot partition is modified with KSU, the 23 MB Beta 5 delta will likely fail with E3001 (and it only works on the updated IN Beta 4 build anyway). Safest way to update:
+- Disable all KSU/LSPosed modules first so you don't bootloop.
+- Dirty-flash the 6.7 GB Beta 5 Full ROM zip (https://t.me/OxygenOSSweet/56736) in OrangeFox keeping data (assuming you're already on the IN Beta 4 base).
+- Boot into system once on the stock kernel.
+- Reboot back to OrangeFox and re-flash the v301 KSU-Next boot image.
+----------------------------------------
+[2026-12-21 13:43] #56831 (اسماعيل): Always strong thanks for developer
+----------------------------------------
+[2026-12-21 13:56] #56832 (Adit) [replying to #56804]: abe bhai tu koi or jgh add krr , insta dm krr merko apna
+----------------------------------------
