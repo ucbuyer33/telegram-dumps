@@ -6,6 +6,7 @@
   <title>Telegram Dumps Extractor</title>
   <style>
     :root {
+      color-scheme: dark;
       --bg: #0f1117;
       --card: #181b24;
       --border: #2a2f3d;
@@ -15,7 +16,7 @@
       --accent-hover: #2563eb;
       --success: #22c55e;
       --warn: #f59e0b;
-      --err: #ef4444;
+      --err: #f87171;
     }
     * { box-sizing: border-box; }
     body {
@@ -36,9 +37,9 @@
       margin-bottom: 14px;
     }
     .freshness {
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       color: var(--muted);
-      margin: 6px 0 12px;
+      margin: 8px 0 12px;
       min-height: 1.2em;
     }
     .grid {
@@ -46,9 +47,10 @@
       grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
       gap: 10px;
     }
+    .full-width { grid-column: 1 / -1; }
     label {
       display: block;
-      font-size: 0.78rem;
+      font-size: 0.8rem;
       color: var(--muted);
       margin-bottom: 4px;
     }
@@ -58,12 +60,15 @@
       color: var(--text);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 9px 10px;
-      font-size: 0.9rem;
+      padding: 10px 11px;
+      font-size: 0.92rem;
     }
-    select:focus, input:focus, textarea:focus {
+    select:focus, input:focus, textarea:focus, button:focus {
       outline: none;
-      border-color: var(--accent);
+    }
+    select:focus-visible, input:focus-visible, textarea:focus-visible, button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
     }
     .mode-tabs {
       display: grid;
@@ -76,8 +81,8 @@
       color: var(--muted);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 8px 6px;
-      font-size: 0.82rem;
+      padding: 10px 8px;
+      font-size: 0.84rem;
       font-weight: 600;
       cursor: pointer;
       text-align: center;
@@ -97,12 +102,12 @@
     }
     .mode-panel.active { display: block; }
     .mode-hint {
-      font-size: 0.76rem;
+      font-size: 0.8rem;
       color: var(--muted);
       margin-top: 8px;
     }
     .mode-error {
-      font-size: 0.78rem;
+      font-size: 0.82rem;
       color: var(--err);
       margin-top: 6px;
       display: none;
@@ -110,20 +115,20 @@
     .presets {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px;
+      gap: 8px;
       margin-top: 10px;
       align-items: center;
     }
     .preset-label {
-      font-size: 0.76rem;
+      font-size: 0.8rem;
       color: var(--muted);
-      margin-right: 4px;
+      margin-right: 2px;
     }
     button {
       border: none;
       border-radius: 8px;
-      padding: 9px 13px;
-      font-size: 0.88rem;
+      padding: 10px 14px;
+      font-size: 0.9rem;
       font-weight: 600;
       cursor: pointer;
       background: var(--accent);
@@ -131,6 +136,10 @@
       transition: background 0.15s;
     }
     button:hover { background: var(--accent-hover); }
+    button:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
     button.secondary {
       background: #252a36;
       color: var(--text);
@@ -138,8 +147,8 @@
     }
     button.secondary:hover { background: #303747; }
     button.chip {
-      padding: 5px 10px;
-      font-size: 0.78rem;
+      padding: 8px 12px;
+      font-size: 0.82rem;
       font-weight: 500;
       background: #252a36;
       color: var(--text);
@@ -147,7 +156,7 @@
       border-radius: 999px;
     }
     button.chip:hover { background: #303747; }
-    button.success { background: var(--success); }
+    button.success { background: var(--success); border-color: var(--success); color: #fff; }
     .row {
       display: flex;
       flex-wrap: wrap;
@@ -156,37 +165,53 @@
       margin-top: 12px;
     }
     .stats {
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       color: var(--muted);
       margin-left: auto;
     }
     .toggle-group {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
+      gap: 10px;
       align-items: center;
-      font-size: 0.82rem;
+      font-size: 0.84rem;
       color: var(--muted);
       margin-top: 10px;
     }
     .toggle-group input { width: auto; }
+    .preview-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .preview-header label { margin: 0; }
+    .copy-mini {
+      padding: 6px 12px;
+      font-size: 0.8rem;
+    }
     textarea {
       min-height: 340px;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 0.81rem;
+      font-size: 0.82rem;
       resize: vertical;
       white-space: pre-wrap;
     }
     .preview-note {
-      font-size: 0.78rem;
+      font-size: 0.8rem;
       color: var(--warn);
       margin-top: 6px;
       display: none;
     }
     .status {
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       color: var(--muted);
       margin-top: 8px;
+    }
+    @media (max-width: 520px) {
+      #copyBtn { flex: 1 1 100%; }
+      .stats { margin-left: 0; width: 100%; }
     }
   </style>
 </head>
@@ -196,7 +221,7 @@
 
     <div class="card">
       <div class="grid">
-        <div>
+        <div class="full-width">
           <label for="channel">Channel</label>
           <select id="channel" autocomplete="off">
             <option value="OxygenOSSweetUpdates">OxygenOSSweetUpdates</option>
@@ -220,40 +245,40 @@
         </div>
       </div>
 
-      <div class="freshness" id="freshness"></div>
+      <div class="freshness" id="freshness" aria-live="polite"></div>
 
       <!-- Mutually exclusive filter modes -->
-      <div class="mode-tabs" role="tablist">
-        <button type="button" class="mode-tab active" data-mode="date">Date Range</button>
-        <button type="button" class="mode-tab" data-mode="id">Message #</button>
-        <button type="button" class="mode-tab" data-mode="last">Last N</button>
+      <div class="mode-tabs" role="tablist" aria-label="Filter mode">
+        <button type="button" id="tab-date" class="mode-tab" role="tab" aria-selected="false" aria-controls="panel-date" data-mode="date">Date Range</button>
+        <button type="button" id="tab-id" class="mode-tab" role="tab" aria-selected="false" aria-controls="panel-id" data-mode="id">Message #</button>
+        <button type="button" id="tab-last" class="mode-tab active" role="tab" aria-selected="true" aria-controls="panel-last" data-mode="last">Last N</button>
       </div>
 
       <!-- Mode 1: Date Range -->
-      <div class="mode-panel active" id="panel-date">
+      <div class="mode-panel" id="panel-date" role="tabpanel" aria-labelledby="tab-date">
         <div class="grid">
           <div>
-            <label for="startDate">Start Date (optional)</label>
+            <label for="startDate">Start Date (UTC, optional)</label>
             <input type="date" id="startDate" autocomplete="off" />
           </div>
           <div>
-            <label for="endDate">End Date (optional)</label>
+            <label for="endDate">End Date (UTC, optional)</label>
             <input type="date" id="endDate" autocomplete="off" />
           </div>
         </div>
         <div class="presets">
-          <span class="preset-label">Quick:</span>
+          <span class="preset-label">Quick (UTC):</span>
           <button type="button" class="chip" data-days="0">Today</button>
           <button type="button" class="chip" data-days="3">Last 3d</button>
           <button type="button" class="chip" data-days="7">Last 7d</button>
           <button type="button" class="chip" data-days="all">All Dates</button>
         </div>
         <div class="mode-hint">Only Start → Start to latest · Only End → Oldest to End · Both → Between dates</div>
-        <div class="mode-error" id="dateError"></div>
+        <div class="mode-error" id="dateError" role="alert"></div>
       </div>
 
       <!-- Mode 2: Message # Range -->
-      <div class="mode-panel" id="panel-id">
+      <div class="mode-panel" id="panel-id" role="tabpanel" aria-labelledby="tab-id">
         <div class="grid">
           <div>
             <label for="startId">Start Message # (optional)</label>
@@ -269,11 +294,11 @@
           <button type="button" class="chip" id="clearIdBtn">Clear #</button>
         </div>
         <div class="mode-hint">Only Start # → Start # to latest · Only End # → Oldest to End # · Both → # to #</div>
-        <div class="mode-error" id="idError"></div>
+        <div class="mode-error" id="idError" role="alert"></div>
       </div>
 
       <!-- Mode 3: Last N Messages -->
-      <div class="mode-panel" id="panel-last">
+      <div class="mode-panel active" id="panel-last" role="tabpanel" aria-labelledby="tab-last">
         <div class="grid">
           <div>
             <label for="lastN">Last N Messages</label>
@@ -302,13 +327,16 @@
         <button type="button" id="copyBtn">Copy Filtered Text</button>
         <button type="button" id="downloadBtn" class="secondary">Download .txt</button>
         <button type="button" id="reloadBtn" class="secondary">Reload</button>
-        <span class="stats" id="stats">Loading…</span>
+        <span class="stats" id="stats" aria-live="polite">Loading…</span>
       </div>
-      <div class="status" id="status"></div>
+      <div class="status" id="status" aria-live="polite"></div>
     </div>
 
     <div class="card">
-      <label for="output">Preview (ready to copy)</label>
+      <div class="preview-header">
+        <label for="output">Preview (ready to copy)</label>
+        <button type="button" id="copyMiniBtn" class="secondary copy-mini">Copy</button>
+      </div>
       <textarea id="output" readonly placeholder="Messages will appear here…"></textarea>
       <div class="preview-note" id="previewNote"></div>
     </div>
@@ -349,6 +377,7 @@
     const markReadBtn = document.getElementById("markReadBtn");
     const resetBtn = document.getElementById("resetBtn");
     const copyBtn = document.getElementById("copyBtn");
+    const copyMiniBtn = document.getElementById("copyMiniBtn");
     const downloadBtn = document.getElementById("downloadBtn");
     const reloadBtn = document.getElementById("reloadBtn");
 
@@ -357,15 +386,20 @@
     const outputEl = document.getElementById("output");
     const previewNoteEl = document.getElementById("previewNote");
 
-    let activeMode = "last"; // Start on "Last N" so something always shows immediately
+    let activeMode = "last";
     let parsedMessages = [];
     let fullFilteredText = "";
     let latestMsgId = null;
     let latestMsgStamp = "";
+    let keywordTimer = null;
 
     function setMode(mode) {
       activeMode = mode;
-      modeTabs.forEach((btn) => btn.classList.toggle("active", btn.dataset.mode === mode));
+      modeTabs.forEach((btn) => {
+        const isActive = btn.dataset.mode === mode;
+        btn.classList.toggle("active", isActive);
+        btn.setAttribute("aria-selected", String(isActive));
+      });
       Object.entries(modePanels).forEach(([key, panel]) => {
         panel.classList.toggle("active", key === mode);
       });
@@ -402,12 +436,18 @@
       const savedId = getLastReadMap()[ch];
       const parts = [];
       if (latestMsgStamp) {
-        parts.push(`Latest saved: ${latestMsgStamp}${latestMsgId ? ` (#${latestMsgId})` : ""}`);
+        parts.push(`Latest saved: ${latestMsgStamp} UTC${latestMsgId ? ` (#${latestMsgId})` : ""}`);
       }
       if (savedId) {
         parts.push(`Last read: #${savedId}`);
       }
       freshnessEl.textContent = parts.join(" · ");
+    }
+
+    function setActionButtonsDisabled(disabled) {
+      copyBtn.disabled = disabled;
+      copyMiniBtn.disabled = disabled;
+      downloadBtn.disabled = disabled;
     }
 
     function parseDump(raw) {
@@ -464,10 +504,10 @@
       dateErrorEl.style.display = "none";
       idErrorEl.style.display = "none";
 
+      let hasError = false;
       const topic = topicEl.value;
       const keyword = keywordEl.value.trim().toLowerCase();
 
-      // Always apply optional non-conflicting topic & keyword filters first
       let filtered = parsedMessages.filter((msg) => {
         if (topic && msg.topic !== topic) return false;
         if (keyword && !msg.raw.toLowerCase().includes(keyword)) return false;
@@ -482,6 +522,7 @@
         if (startDate && endDate && startDate > endDate) {
           dateErrorEl.textContent = "Start Date cannot be after End Date.";
           dateErrorEl.style.display = "block";
+          hasError = true;
           filtered = [];
           rangeDesc = "Invalid date range";
         } else if (startDate || endDate) {
@@ -491,9 +532,9 @@
             if (endDate && msg.date > endDate) return false;
             return true;
           });
-          if (startDate && endDate) rangeDesc = `${startDate} to ${endDate}`;
-          else if (startDate) rangeDesc = `${startDate} to latest`;
-          else rangeDesc = `Oldest to ${endDate}`;
+          if (startDate && endDate) rangeDesc = `${startDate} to ${endDate} (UTC)`;
+          else if (startDate) rangeDesc = `${startDate} (UTC) to latest`;
+          else rangeDesc = `Oldest to ${endDate} (UTC)`;
         }
       } else if (activeMode === "id") {
         const startVal = startIdEl.value.trim();
@@ -504,6 +545,7 @@
         if (startId !== null && endId !== null && startId > endId) {
           idErrorEl.textContent = "Start Message # cannot be greater than End Message #.";
           idErrorEl.style.display = "block";
+          hasError = true;
           filtered = [];
           rangeDesc = "Invalid # range";
         } else if (startId !== null || endId !== null) {
@@ -527,8 +569,17 @@
 
       const joiner = includeSepEl.checked ? `\n${SEP}\n` : "\n\n";
       fullFilteredText = filtered.map((m) => m.raw).join(joiner);
+      setActionButtonsDisabled(!fullFilteredText);
 
-      if (fullFilteredText.length > PREVIEW_CAP) {
+      if (!fullFilteredText) {
+        outputEl.value = "";
+        outputEl.placeholder = hasError
+          ? "Fix the filter error above to view messages."
+          : parsedMessages.length > 0
+            ? "No messages match your current filter."
+            : "Messages will appear here…";
+        previewNoteEl.style.display = "none";
+      } else if (fullFilteredText.length > PREVIEW_CAP) {
         outputEl.value = fullFilteredText.slice(-PREVIEW_CAP);
         previewNoteEl.style.display = "block";
         previewNoteEl.textContent = `Showing latest ${PREVIEW_CAP.toLocaleString()} chars in preview. Copy and Download include all ${fullFilteredText.length.toLocaleString()} chars.`;
@@ -540,7 +591,8 @@
       const chars = fullFilteredText.length.toLocaleString();
       const estTokens = Math.round(fullFilteredText.length / 4).toLocaleString();
       statsEl.textContent = `${filtered.length} / ${parsedMessages.length} msgs · ${chars} chars · ~${estTokens} tokens`;
-      if (parsedMessages.length > 0 && !dateErrorEl.style.display.includes("block") && !idErrorEl.style.display.includes("block")) {
+
+      if (parsedMessages.length > 0 && !hasError) {
         statusEl.textContent = `Filter: ${rangeDesc}`;
       }
     }
@@ -551,7 +603,9 @@
       statsEl.textContent = "Loading…";
       freshnessEl.textContent = "";
       outputEl.value = "";
+      outputEl.placeholder = "Loading messages…";
       fullFilteredText = "";
+      setActionButtonsDisabled(true);
       previewNoteEl.style.display = "none";
 
       try {
@@ -580,18 +634,47 @@
         latestMsgStamp = "";
         populateTopics([]);
         updateFreshness();
+        outputEl.placeholder = "Unable to load dump file.";
         statsEl.textContent = "0 msgs";
         statusEl.textContent = `Could not load dumps/${ch}.txt (${err.message}).`;
       }
     }
 
-    function formatDateOffset(daysAgo) {
+    function formatDateOffsetUTC(daysAgo) {
       const d = new Date();
-      d.setDate(d.getDate() - daysAgo);
-      const y = d.getFullYear();
-      const m = String(d.getMonth() + 1).padStart(2, "0");
-      const day = String(d.getDate()).padStart(2, "0");
+      d.setUTCDate(d.getUTCDate() - daysAgo);
+      const y = d.getUTCFullYear();
+      const m = String(d.getUTCMonth() + 1).padStart(2, "0");
+      const day = String(d.getUTCDate()).padStart(2, "0");
       return `${y}-${m}-${day}`;
+    }
+
+    async function copyFiltered(triggerBtn) {
+      if (!fullFilteredText) return;
+      try {
+        await navigator.clipboard.writeText(fullFilteredText);
+      } catch {
+        const tmp = document.createElement("textarea");
+        tmp.value = fullFilteredText;
+        tmp.setAttribute("readonly", "");
+        tmp.style.position = "fixed";
+        tmp.style.top = "0";
+        tmp.style.left = "0";
+        tmp.style.opacity = "0";
+        tmp.style.pointerEvents = "none";
+        document.body.appendChild(tmp);
+        tmp.select();
+        document.execCommand("copy");
+        document.body.removeChild(tmp);
+      }
+      const prev = triggerBtn.textContent;
+      triggerBtn.textContent = "Copied!";
+      triggerBtn.classList.add("success");
+      statusEl.textContent = `Copied ${fullFilteredText.length.toLocaleString()} characters.`;
+      setTimeout(() => {
+        triggerBtn.textContent = prev;
+        triggerBtn.classList.remove("success");
+      }, 1500);
     }
 
     modeTabs.forEach((btn) => {
@@ -602,7 +685,7 @@
       btn.addEventListener("click", () => {
         const val = btn.dataset.days;
         endDateEl.value = "";
-        startDateEl.value = val === "all" ? "" : formatDateOffset(parseInt(val, 10));
+        startDateEl.value = val === "all" ? "" : formatDateOffsetUTC(parseInt(val, 10));
         setMode("date");
       });
     });
@@ -642,26 +725,8 @@
       setMode("last");
     });
 
-    copyBtn.addEventListener("click", async () => {
-      if (!fullFilteredText) return;
-      try {
-        await navigator.clipboard.writeText(fullFilteredText);
-      } catch {
-        const tmp = document.createElement("textarea");
-        tmp.value = fullFilteredText;
-        document.body.appendChild(tmp);
-        tmp.select();
-        document.execCommand("copy");
-        document.body.removeChild(tmp);
-      }
-      const prev = copyBtn.textContent;
-      copyBtn.textContent = "Copied!";
-      copyBtn.classList.add("success");
-      setTimeout(() => {
-        copyBtn.textContent = prev;
-        copyBtn.classList.remove("success");
-      }, 1500);
-    });
+    copyBtn.addEventListener("click", () => copyFiltered(copyBtn));
+    copyMiniBtn.addEventListener("click", () => copyFiltered(copyMiniBtn));
 
     downloadBtn.addEventListener("click", () => {
       if (!fullFilteredText) return;
@@ -686,11 +751,13 @@
     endIdEl.addEventListener("input", applyFilters);
     lastNEl.addEventListener("change", applyFilters);
     topicEl.addEventListener("change", applyFilters);
-    keywordEl.addEventListener("input", applyFilters);
+    keywordEl.addEventListener("input", () => {
+      clearTimeout(keywordTimer);
+      keywordTimer = setTimeout(applyFilters, 150);
+    });
     includeSepEl.addEventListener("change", applyFilters);
     reloadBtn.addEventListener("click", loadChannel);
 
-    // Ensure clean initial state regardless of browser form restoration
     clearRangeInputs();
     setMode("last");
     loadChannel();
