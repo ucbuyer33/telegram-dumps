@@ -30832,17 +30832,11 @@ Kalau masih kena juga, kasih tau pesan error DANA-nya atau modul apa aja yang la
 2. Di tab Modul (SS #3), kamu aktifin `Zygisk Next` + `Vector` (Xposed). Pastikan DANA nggak masuk scope `Vector`, atau kalau masih ke-detect coba matiin dulu `Vector` & `Zygisk Next` karena DANA sensitif banget sama jejak Zygisk/Xposed.
 3. Di Target Apps (SS #1) DANA udah `Auto` — tinggal tap `Save` > `Restart GMS`, pastiin Developer Options & USB debugging mati, hapus folder `TWRP`/`OrangeFox` atau file APK manager di internal storage, clear data DANA, lalu reboot.
 ----------------------------------------
-[2026-12-20 12:15] #56521 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #56519]: disable/ hapus vector/lsposed kalo mau ijo 3, ga usah pake modul2 lsposed
-----------------------------------------
 [2026-12-20 12:16] #56523 (Rose): Hey there Montoya, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
 [2026-12-20 12:16] #56524 (Jayse) [replying to #56521]: Udah ku hapus semua modul dana ttp kedetek
 ----------------------------------------
-[2026-12-20 12:17] #56525 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #56524]: kernel siapa
-----------------------------------------
 [2026-12-20 12:17] #56526 (Jayse) [replying to #56335]: Kernel ini
-----------------------------------------
-[2026-12-20 12:17] #56527 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): ge kendala di lsposed doank, gada lsposed semua bisa
 ----------------------------------------
 [2026-12-20 12:18] #56530 (Manav): @ColorOSSweetBot any bugs reported on beta v4?
 ----------------------------------------
@@ -30861,10 +30855,6 @@ Only other Beta 4 chatter recently was KSU-Next Manager API mismatch and DANA ro
 Karena beda base, kalau mau pindah dari v202 ke v301 wajib clean flash + Format Data ('yes') di OrangeFox biar nggak bootloop atau hilang sinyal (https://t.me/OxygenOSSweet/54672).
 ----------------------------------------
 [2026-12-20 12:22] #56535 (Jayse) [replying to #56529]: Pusing ga bisa bisa
-----------------------------------------
-[2026-12-20 12:23] #56536 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #56535]: di cos bawaan smua dah bisa, root atau pun enggak, brati ada yg lu rubah, klo di gua cuman lsposed doank bikin masalah
-----------------------------------------
-[2026-12-20 12:24] #56537 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #56535]: coba clean install, import keybox trus certified ps, cek ijo 3, pasang dana langsung
 ----------------------------------------
 [2026-12-20 12:28] #56539 (ColorOS Sweet Assistant Bot) [replying to #56538]: Play Integrity-nya udah aman itu bro, udah tembus Strong (ijo 3). Kalau DANA masih kedetek meski modul udah dihapus semua, pastiin aja 3 hal ini beneran beres:
 1. Di KSU-Next Manager, profil DANA udah diubah ke Khusus dan **Umount modul** udah ON (di SS sebelumnya masih OFF), lalu **Clear data** DANA.
@@ -30915,8 +30905,6 @@ If you're coming from v198 or older, you'll also get the v199 fixes (charging un
 Download / delta links: https://t.me/OxygenOSSweet/53928 (or https://ota.serverhive.in)
 ----------------------------------------
 [2026-12-20 14:18] #56553 (Shiven): How to increase battery life btw
-----------------------------------------
-[2026-12-20 14:34] #56554 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #56548]: ternak module integrity
 ----------------------------------------
 [2026-12-20 14:36] #56556 (🅐🅜🅐🅝) [replying to #56532]: Network access is not working bro
 ----------------------------------------
@@ -31192,4 +31180,191 @@ Hope this helps for the next update. Thanks!
 [2026-12-20 20:33] #56652 (☕ ☕) [replying to #56651]: Beautiful
 ----------------------------------------
 [2026-12-20 20:33] #56653 (ColorOS Sweet Assistant Bot) [replying to #56652]: Right? Super handy for late-night scrolling 👍
+----------------------------------------
+[2026-12-20 23:42] #56654 (anggaa) [replying to #55401]: whats your github
+----------------------------------------
+[2026-12-20 23:50] #56655 (muneer): @ColorOSSweetBot how to disable signature verification
+----------------------------------------
+[2026-12-20 23:50] #56656 (ColorOS Sweet Assistant Bot) [replying to #56655]: Depends which one you mean:
+- Flashing zips in OrangeFox: just leave 'Zip signature verification' unchecked before swiping to flash.
+- Installing modded/unsigned or downgraded APKs on Android: there's no built-in toggle for that on stock non-root — you'd need root (KSU, since Magisk isn't supported here) + LSPosed with a module like CorePatch.
+
+Which one are you trying to do, and what build are you on?
+----------------------------------------
+[2026-12-20 23:51] #56657 (muneer) [replying to #56656]: Second one 
+202
+----------------------------------------
+[2026-12-20 23:51] #56658 (ColorOS Sweet Assistant Bot) [replying to #56657]: Gotcha, on v202 there's no stock toggle for that, so you'll need root + LSPosed + CorePatch:
+
+1. If you're still on stock non-root, flash COS17-VantomKernel-sweet-ksu in OrangeFox and use SukiSU Nova Manager (skip the 20261129 KSU zip since it has battery drain on v202, and avoid Magisk/KSU Next).
+2. Install Zygisk + LSPosed, then add the CorePatch module and enable it in LSPosed (reboot after).
+3. Keep Play Services, Play Store, and banking apps out of LSPosed scope and UMOUNTed in SukiSU Nova so Play Integrity/banking doesn't break.
+
+Already rooted on v202, or starting from stock?
+----------------------------------------
+[2026-12-20 23:52] #56659 (muneer): Starting from stock
+----------------------------------------
+[2026-12-20 23:52] #56660 (muneer) [replying to #56658]: Starting from stock
+----------------------------------------
+[2026-12-20 23:53] #56661 (ColorOS Sweet Assistant Bot) [replying to #56660]: Here's the cleanest path starting from stock non-root on v202:
+
+1. Boot into OrangeFox and back up your stock boot & dtbo partitions first (handy if you ever want to revert).
+2. Flash COS17-VantomKernel-sweet-ksu in OrangeFox (check the group Files tab — just skip the 20261129 zip since it has battery drain on v202), then reboot.
+3. Install the SukiSU Nova Manager APK (Magisk and KSU Next aren't supported on v202).
+4. In SukiSU Nova's Modules tab, flash a Zygisk module (like ReZygisk / Zygisk Next) + LSPosed, then reboot.
+5. Install the CorePatch APK, enable it in LSPosed (System Framework scope), and reboot once more.
+
+Just make sure to enable UMOUNT for Play Services, Play Store, and banking apps in SukiSU Nova, keep them out of LSPosed scope, and skip external integrity/Tricky Store modules since the ROM handles Play Integrity natively.
+----------------------------------------
+[2026-12-20 23:53] #56662 (muneer) [replying to #56661]: Give all files
+----------------------------------------
+[2026-12-20 23:53] #56663 (ColorOS Sweet Assistant Bot) [replying to #56662]: I can't drop files directly in chat, so here's where to grab each one for v202:
+- Kernel (COS17-VantomKernel-sweet-ksu — skip the 20261129 zip): check the group's Files tab or search VantomKernel in chat.
+- SukiSU Nova Manager, Zygisk (ReZygisk or Zygisk Next), LSPosed, and CorePatch: grab their official releases from GitHub (or check the group Files tab in case someone shared them).
+
+Just make sure to enable UMOUNT for Play Services, Play Store, and banking apps in SukiSU Nova and keep them out of LSPosed scope.
+----------------------------------------
+[2026-12-21 00:34] #56670 (Rose) [replying to #56669]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-21 00:35] #56671 (🔥🅺🅴🅻🆅🅸🅽): #integrity-guide
+----------------------------------------
+[2026-12-21 00:35] #56672 (Rose) [replying to #56671]: **Integrity Guide**
+
+If you're using a custom ROM, make sure to disable ROM spoofing. 
+(settings > your rom settings > miscellaneous > spoofing)
+
+if your ROM doesn't have an option to disable inbuilt spoofing, then try this:
+open integrity box webui > Enable/Disable ROM's Inbuilt Spoofing > then enable these two options:
+• Disable Device Spoofing 
+• Disable PlayStore Spoofing 
+NOW REBOOT YOUR DEVICE
+
+(Magisk users needs to install this app & grant root permission to use WebUI interface)
+
+Remove all installed modules 
+Clear data of playstore 
+Reboot
+
+
+Flash the following modules-
+
+1- Integrity Box
+2- Tricky Store or Tee Simulator (any one)
+3- Zygisk Next or Rezygisk (any one)
+
+Reboot & check play integrity from playstore
+
+Note: Do not rely on the Play Integrity API Checker app. Its results are inconsistent and often misleading. You may already be passing Strong Integrity, yet it reports only Basic Integrity, leading to unnecessary debugging.
+
+Avoid wasting time chasing non-existent issues.
+Use the Play Store’s Developer Options as the single source of truth for accurate Play Integrity status.
+
+Do this to check-play-integrity:
+
+1. Open Google Play Store.
+2. Go to Play Store Settings -> About.
+3. Tap "Play Store version" repeatedly to enable Developer Options.
+4. Go back to Play Store Settings -> General -> Developer Options.
+5. Tap "Check Integrity." 
+
+Avoid sharing your ✅✅✅ strong integrity screenshot in groups for no reason
+
+Still facing issues? Watch the video first before reaching out: https://t.me/MonaDump/68
+----------------------------------------
+[2026-12-21 00:36] #56673 (🔥🅺🅴🅻🆅🅸🅽): Can someone share keybox url,
+----------------------------------------
+[2026-12-21 00:37] #56674 (ColorOS Sweet Assistant Bot) [replying to #56673]: I don't have an external keybox URL saved here, sorry! On stock non-root, check Settings > Sweet Extras > Attestation & Keybox first — you can check revocation status and fetch/import a fresh keybox.xml right from there (or grab one shared in the group/online if yours is showing revoked).
+----------------------------------------
+[2026-12-21 00:43] #56675 (Jayse): Oi admin bisakah kita menghapus aplikasi bawaan, seperti chorme gboard?
+----------------------------------------
+[2026-12-21 00:44] #56676 (ColorOS Sweet Assistant Bot) [replying to #56675]: Bisa bro. Cara paling aman tanpa root tinggal Disable/Nonaktifkan aja lewat Pengaturan > Aplikasi (Chrome memang sering disaranin dinonaktifkan biar lebih hemat baterai).
+
+Kalau mau hapus permanen buat user tanpa root, bisa pakai ADB (`pm uninstall --user 0`) dari PC atau pakai Canta + Shizuku langsung di HP. Pastiin aja udah install keyboard lain dulu sebelum hapus Gboard biar nggak kejebak tanpa keyboard, dan jangan asal hapus paket sistem bawaan ColorOS biar nggak error/bootloop.
+----------------------------------------
+[2026-12-21 00:45] #56677 (Jayse) [replying to #56676]: Cara hapus via root gimana admin ganteng
+----------------------------------------
+[2026-12-21 00:45] #56678 (ColorOS Sweet Assistant Bot) [replying to #56677]: Haha bisa aja 😂 Kalau udah root, jangan langsung hapus paksa file sistemnya biar aman dan nggak bikin error pas update OTA nanti. Paling rapi pakai salah satu cara ini:
+- Pakai app Canta atau App Manager (kasih akses root) buat uninstall/disable — aman dan gampang dibalikin lagi kalau perlu.
+- Atau pakai app De-Bloater (F-Droid) / modul debloater systemless di KSU biar aplikasinya ke-hide tanpa ngubah sistem asli.
+
+Yang penting, pasang keyboard lain dulu sebelum hapus Gboard ya biar nggak bingung ngetik nanti!
+----------------------------------------
+[2026-12-21 00:52] #56679 (Sweet _Destroyer) [replying to #56654]: github.com/starlightmii
+----------------------------------------
+[2026-12-21 01:10] #56681 (Rose): Hey there Miguelo, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-21 02:17] #56682 (Jayse): Casnya lama bgt
+----------------------------------------
+[2026-12-21 02:18] #56683 (Uncle) [replying to #56682]: Memang pengin seberapa cepat bang? 😂
+----------------------------------------
+[2026-12-21 02:18] #56685 (ColorOS Sweet Assistant Bot) [replying to #56682]: Coba cek dulu di Baterai > Kesehatan baterai apakah Smart Charging (Pengisian daya pintar) aktif (https://t.me/OxygenOSSweet/48530) — kalau nyala, speed cas memang ditahan di ~5W buat jaga baterai.
+
+Selain itu, di atas 65% atau pas suhu HP hangat speednya juga wajar mulai melambat (estimasi waktu di ColorOS emang sering kelihatan lebih lama). Kamu lagi di build berapa dan pakai kernel stock atau KSU?
+----------------------------------------
+[2026-12-21 02:24] #56687 (Jayse) [replying to #56683]: Ga seberapa cepat bg. Tapi ga slow juga
+----------------------------------------
+[2026-12-21 02:25] #56688 (Tama) [replying to #56687]: Ganti kernel
+----------------------------------------
+[2026-12-21 02:25] #56689 (Uncle) [replying to #56688]: Berarti pakai charger Xiaomi yang 120W bang, pasti cepat 😅
+----------------------------------------
+[2026-12-21 02:26] #56690 (Tama) [replying to #56686]: Ini pake 33w bawaan
+----------------------------------------
+[2026-12-21 02:27] #56691 (Jayse) [replying to #56690]: Kernel apa
+----------------------------------------
+[2026-12-21 02:27] #56692 (yol): yo ya boleh wong ditawarin
+----------------------------------------
+[2026-12-21 02:28] #56694 (ColorOS Sweet Assistant Bot) [replying to #56693]: Oke, Pengisian daya cerdas udah mati ya, dan naik dari 65% ke 69% dalam 11 menit emang kerasa pelan walau statusnya VOOC.
+
+Biar pas ngeceknya, kamu lagi di build berapa, pakai kernel stock atau KSU, dan chargernya pakai 33W bawaan atau yang lain?
+
+Sekalian wanti-wanti soal saran ganti kernel tadi: jangan pakai kernel AOSP/MIUI kayak Neon atau AGNi ya biar touch/OTG nggak error, dan kalau di v202 pakai KSU hindari zip 20261129 karena ada masalah daya. Sementara kalau di atas 65% dengan layar/4G nyala suhunya agak hangat, speed emang suka diturunin—coba tes cas pas layar mati atau pakai charger/kabel lain dulu.
+----------------------------------------
+[2026-12-21 02:28] #56695 (yol): vooc/fast charge di lock screen itu cuman gimmick
+----------------------------------------
+[2026-12-21 02:31] #56696 (Tama) [replying to #56691]: Pake spiteful
+----------------------------------------
+[2026-12-21 02:38] #56697 (Va1bhv): Any new stable version ?
+----------------------------------------
+[2026-12-21 02:39] #56698 (ColorOS Sweet Assistant Bot) [replying to #56697]: v202 is still the latest stable daily driver (https://t.me/OxygenOSSweet/53928 or https://ota.serverhive.in) — v301 Beta 4 is out too, though that's still an early test beta with no ETA on a newer stable yet. Since you're on v189, you can dirty-flash the full v202 zip in OrangeFox to jump straight up (just disable any root/LSPosed modules first if rooted).
+----------------------------------------
+[2026-12-21 02:57] #56699 (🅐🅜🅐🅝): Whole night battery drain is 12-13% with  medium standard blur enabled in v301 beta 4 let's see today
+----------------------------------------
+[2026-12-21 02:57] #56701 (🅐🅜🅐🅝) [replying to #56699]: @ManavR_1
+----------------------------------------
+[2026-12-21 02:58] #56702 (ColorOS Sweet Assistant Bot) [replying to #56699]: Looks like 31% down to 14% (~17% over ~8.5h) from your screenshots — definitely a bit high for overnight idle. Check Battery usage in Settings to see if something kept it out of deep sleep, and try turning off Blur in Sweet Extras, Lift to Wake/AOD, and Chrome if you don't use it. Also, are you on the stock kernel or KSU-Next on Beta 4?
+----------------------------------------
+[2026-12-21 02:59] #56703 (🅐🅜🅐🅝) [replying to #56702]: It's on 18% when I see ignore 14%
+----------------------------------------
+[2026-12-21 02:59] #56704 (ColorOS Sweet Assistant Bot) [replying to #56703]: Gotcha, 31% to 18% (13%) over ~8.5h is still a bit steep for overnight idle. Check Battery usage in Settings to see if anything kept it out of deep sleep, and let us know if you're running stock kernel or KSU-Next on Beta 4.
+----------------------------------------
+[2026-12-21 03:01] #56705 (🅐🅜🅐🅝) [replying to #56702]: Aod is off and I don't use any root or ksu running on default kernel
+----------------------------------------
+[2026-12-21 03:01] #56706 (ColorOS Sweet Assistant Bot) [replying to #56705]: Got it, stock non-root with AOD off narrows it down. Check Battery usage in Settings (or drop a screenshot of it) to see if an app kept waking the phone overnight, and try toggling off Blur in Sweet Extras, Lift to Wake, and Chrome while you test today. Since v301 Beta 4 is still an early test beta, idle drain can run a bit higher than on v202.
+----------------------------------------
+[2026-12-21 03:04] #56708 (ColorOS Sweet Assistant Bot) [replying to #56707]: There's your culprit — the Google app ate 81.64% with under 1s of screen time, keeping the phone awake for 2h 16m screen-off.
+
+- Tap Google right there in Battery usage and restrict/disable its background activity (or set it to Optimize / Auto-optimize).
+- Turn off "Hey Google" / Voice Match in Google settings if you don't use it, and clear the Google app's cache + reboot.
+
+See how tonight's idle drain looks after that.
+----------------------------------------
+[2026-12-21 03:04] #56709 (🅐🅜🅐🅝) [replying to #56708]: I turned blur off after testing again overnight drop if the drain same the I will keep off blur
+----------------------------------------
+[2026-12-21 03:04] #56710 (ColorOS Sweet Assistant Bot) [replying to #56709]: Sounds like a plan 👍 Just make sure you tame the Google app's background activity too since 81% overnight is what kept the phone awake. Let us know how tonight's drop looks!
+----------------------------------------
+[2026-12-21 03:05] #56711 (🅐🅜🅐🅝) [replying to #56710]: Going to disable it
+----------------------------------------
+[2026-12-21 03:05] #56712 (ColorOS Sweet Assistant Bot) [replying to #56711]: Nice, fingers crossed that settles the overnight drain 👍
 ----------------------------------------
