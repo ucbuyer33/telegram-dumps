@@ -15,6 +15,7 @@
       --accent-hover: #2563eb;
       --success: #22c55e;
       --warn: #f59e0b;
+      --err: #ef4444;
     }
     * { box-sizing: border-box; }
     body {
@@ -37,7 +38,7 @@
     .freshness {
       font-size: 0.8rem;
       color: var(--muted);
-      margin: 4px 0 12px;
+      margin: 6px 0 12px;
       min-height: 1.2em;
     }
     .grid {
@@ -63,6 +64,48 @@
     select:focus, input:focus, textarea:focus {
       outline: none;
       border-color: var(--accent);
+    }
+    .mode-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin: 12px 0 10px;
+    }
+    .mode-tab {
+      background: #0d1017;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 6px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+    }
+    .mode-tab.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .mode-panel {
+      display: none;
+      padding: 10px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #12151e;
+      margin-bottom: 10px;
+    }
+    .mode-panel.active { display: block; }
+    .mode-hint {
+      font-size: 0.76rem;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+    .mode-error {
+      font-size: 0.78rem;
+      color: var(--err);
+      margin-top: 6px;
+      display: none;
     }
     .presets {
       display: flex;
@@ -128,7 +171,7 @@
     }
     .toggle-group input { width: auto; }
     textarea {
-      min-height: 360px;
+      min-height: 340px;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 0.81rem;
       resize: vertical;
@@ -155,7 +198,7 @@
       <div class="grid">
         <div>
           <label for="channel">Channel</label>
-          <select id="channel">
+          <select id="channel" autocomplete="off">
             <option value="OxygenOSSweetUpdates">OxygenOSSweetUpdates</option>
             <option value="OxygenOSSweet">OxygenOSSweet</option>
             <option value="maxDumpsSupport">maxDumpsSupport</option>
@@ -164,62 +207,95 @@
           </select>
         </div>
 
-        <div>
-          <label for="startDate">Start Date</label>
-          <input type="date" id="startDate" />
-        </div>
-
-        <div>
-          <label for="endDate">End Date (optional)</label>
-          <input type="date" id="endDate" />
-        </div>
-
-        <div>
-          <label for="startId">Start Message # (ID)</label>
-          <input type="number" id="startId" placeholder="e.g. 12450" min="1" />
-        </div>
-
-        <div>
-          <label for="lastN">Last N Messages</label>
-          <select id="lastN">
-            <option value="0">All matching</option>
-            <option value="50">Last 50</option>
-            <option value="100">Last 100</option>
-            <option value="250">Last 250</option>
-            <option value="500">Last 500</option>
-          </select>
-        </div>
-
         <div id="topicWrap" style="display:none;">
           <label for="topic">Forum Topic</label>
-          <select id="topic">
+          <select id="topic" autocomplete="off">
             <option value="">All Topics</option>
           </select>
         </div>
 
         <div>
           <label for="keyword">Keyword (optional)</label>
-          <input type="text" id="keyword" placeholder="e.g. v177, bug, kernel" />
+          <input type="text" id="keyword" placeholder="e.g. v198, bug, kernel" autocomplete="off" />
         </div>
       </div>
 
       <div class="freshness" id="freshness"></div>
 
-      <div class="presets">
-        <span class="preset-label">Quick:</span>
-        <button type="button" class="chip" data-days="0">Today</button>
-        <button type="button" class="chip" data-days="3">Last 3d</button>
-        <button type="button" class="chip" data-days="7">Last 7d</button>
-        <button type="button" class="chip" data-days="all">All Dates</button>
-        <button type="button" class="chip" id="sinceReadBtn">New Since Last Read</button>
-        <button type="button" class="chip" id="markReadBtn">Mark as Read</button>
+      <!-- Mutually exclusive filter modes -->
+      <div class="mode-tabs" role="tablist">
+        <button type="button" class="mode-tab active" data-mode="date">Date Range</button>
+        <button type="button" class="mode-tab" data-mode="id">Message #</button>
+        <button type="button" class="mode-tab" data-mode="last">Last N</button>
+      </div>
+
+      <!-- Mode 1: Date Range -->
+      <div class="mode-panel active" id="panel-date">
+        <div class="grid">
+          <div>
+            <label for="startDate">Start Date (optional)</label>
+            <input type="date" id="startDate" autocomplete="off" />
+          </div>
+          <div>
+            <label for="endDate">End Date (optional)</label>
+            <input type="date" id="endDate" autocomplete="off" />
+          </div>
+        </div>
+        <div class="presets">
+          <span class="preset-label">Quick:</span>
+          <button type="button" class="chip" data-days="0">Today</button>
+          <button type="button" class="chip" data-days="3">Last 3d</button>
+          <button type="button" class="chip" data-days="7">Last 7d</button>
+          <button type="button" class="chip" data-days="all">All Dates</button>
+        </div>
+        <div class="mode-hint">Only Start → Start to latest · Only End → Oldest to End · Both → Between dates</div>
+        <div class="mode-error" id="dateError"></div>
+      </div>
+
+      <!-- Mode 2: Message # Range -->
+      <div class="mode-panel" id="panel-id">
+        <div class="grid">
+          <div>
+            <label for="startId">Start Message # (optional)</label>
+            <input type="number" id="startId" placeholder="e.g. 50" min="1" autocomplete="off" />
+          </div>
+          <div>
+            <label for="endId">End Message # (optional)</label>
+            <input type="number" id="endId" placeholder="e.g. 86" min="1" autocomplete="off" />
+          </div>
+        </div>
+        <div class="presets">
+          <button type="button" class="chip" id="sinceReadBtn">New Since Last Read</button>
+          <button type="button" class="chip" id="clearIdBtn">Clear #</button>
+        </div>
+        <div class="mode-hint">Only Start # → Start # to latest · Only End # → Oldest to End # · Both → # to #</div>
+        <div class="mode-error" id="idError"></div>
+      </div>
+
+      <!-- Mode 3: Last N Messages -->
+      <div class="mode-panel" id="panel-last">
+        <div class="grid">
+          <div>
+            <label for="lastN">Last N Messages</label>
+            <select id="lastN" autocomplete="off">
+              <option value="50">Last 50</option>
+              <option value="100">Last 100</option>
+              <option value="250">Last 250</option>
+              <option value="500">Last 500</option>
+              <option value="0">All messages</option>
+            </select>
+          </div>
+        </div>
+        <div class="mode-hint">Always takes the newest matching messages without conflicting with dates or IDs.</div>
       </div>
 
       <div class="toggle-group">
         <label style="display:flex;align-items:center;gap:6px;margin:0;cursor:pointer;">
-          <input type="checkbox" id="includeSep" checked />
+          <input type="checkbox" id="includeSep" checked autocomplete="off" />
           Keep separators (<code>----</code>)
         </label>
+        <button type="button" class="chip" id="markReadBtn">Mark as Read</button>
+        <button type="button" class="chip" id="resetBtn">Reset Filters</button>
       </div>
 
       <div class="row">
@@ -245,29 +321,67 @@
     const LAST_READ_KEY = "tg_dumps_last_read_v1";
 
     const channelEl = document.getElementById("channel");
-    const startDateEl = document.getElementById("startDate");
-    const endDateEl = document.getElementById("endDate");
-    const startIdEl = document.getElementById("startId");
-    const lastNEl = document.getElementById("lastN");
     const topicWrapEl = document.getElementById("topicWrap");
     const topicEl = document.getElementById("topic");
     const keywordEl = document.getElementById("keyword");
-    const includeSepEl = document.getElementById("includeSep");
     const freshnessEl = document.getElementById("freshness");
+
+    const modeTabs = document.querySelectorAll(".mode-tab");
+    const modePanels = {
+      date: document.getElementById("panel-date"),
+      id: document.getElementById("panel-id"),
+      last: document.getElementById("panel-last"),
+    };
+
+    const startDateEl = document.getElementById("startDate");
+    const endDateEl = document.getElementById("endDate");
+    const dateErrorEl = document.getElementById("dateError");
+
+    const startIdEl = document.getElementById("startId");
+    const endIdEl = document.getElementById("endId");
+    const idErrorEl = document.getElementById("idError");
+
+    const lastNEl = document.getElementById("lastN");
+    const includeSepEl = document.getElementById("includeSep");
+
     const sinceReadBtn = document.getElementById("sinceReadBtn");
+    const clearIdBtn = document.getElementById("clearIdBtn");
     const markReadBtn = document.getElementById("markReadBtn");
+    const resetBtn = document.getElementById("resetBtn");
     const copyBtn = document.getElementById("copyBtn");
     const downloadBtn = document.getElementById("downloadBtn");
     const reloadBtn = document.getElementById("reloadBtn");
+
     const statsEl = document.getElementById("stats");
     const statusEl = document.getElementById("status");
     const outputEl = document.getElementById("output");
     const previewNoteEl = document.getElementById("previewNote");
 
+    let activeMode = "last"; // Start on "Last N" so something always shows immediately
     let parsedMessages = [];
     let fullFilteredText = "";
     let latestMsgId = null;
     let latestMsgStamp = "";
+
+    function setMode(mode) {
+      activeMode = mode;
+      modeTabs.forEach((btn) => btn.classList.toggle("active", btn.dataset.mode === mode));
+      Object.entries(modePanels).forEach(([key, panel]) => {
+        panel.classList.toggle("active", key === mode);
+      });
+      dateErrorEl.style.display = "none";
+      idErrorEl.style.display = "none";
+      applyFilters();
+    }
+
+    function clearRangeInputs() {
+      startDateEl.value = "";
+      endDateEl.value = "";
+      startIdEl.value = "";
+      endIdEl.value = "";
+      dateErrorEl.style.display = "none";
+      idErrorEl.style.display = "none";
+    }
 
     function getLastReadMap() {
       try {
@@ -297,7 +411,6 @@
     }
 
     function parseDump(raw) {
-      // Split strictly on the 40-dash line emitted by fetch.py so changelogs stay intact
       const blocks = raw.split(/\r?\n-{40}\r?\n/);
       const items = [];
       const topics = new Set();
@@ -348,35 +461,77 @@
     }
 
     function applyFilters() {
-      const startDate = startDateEl.value;
-      const endDate = endDateEl.value;
-      const startIdVal = startIdEl.value.trim();
-      const startId = startIdVal ? parseInt(startIdVal, 10) : null;
-      const lastN = parseInt(lastNEl.value, 10) || 0;
+      dateErrorEl.style.display = "none";
+      idErrorEl.style.display = "none";
+
       const topic = topicEl.value;
       const keyword = keywordEl.value.trim().toLowerCase();
 
+      // Always apply optional non-conflicting topic & keyword filters first
       let filtered = parsedMessages.filter((msg) => {
-        if (startDate && msg.date && msg.date < startDate) return false;
-        if (endDate && msg.date && msg.date > endDate) return false;
-        if (startId !== null && msg.id !== null && msg.id < startId) return false;
         if (topic && msg.topic !== topic) return false;
         if (keyword && !msg.raw.toLowerCase().includes(keyword)) return false;
         return true;
       });
 
-      if (lastN > 0 && filtered.length > lastN) {
-        filtered = filtered.slice(-lastN);
+      let rangeDesc = "All messages";
+
+      if (activeMode === "date") {
+        const startDate = startDateEl.value;
+        const endDate = endDateEl.value;
+        if (startDate && endDate && startDate > endDate) {
+          dateErrorEl.textContent = "Start Date cannot be after End Date.";
+          dateErrorEl.style.display = "block";
+          filtered = [];
+          rangeDesc = "Invalid date range";
+        } else if (startDate || endDate) {
+          filtered = filtered.filter((msg) => {
+            if (!msg.date) return false;
+            if (startDate && msg.date < startDate) return false;
+            if (endDate && msg.date > endDate) return false;
+            return true;
+          });
+          if (startDate && endDate) rangeDesc = `${startDate} to ${endDate}`;
+          else if (startDate) rangeDesc = `${startDate} to latest`;
+          else rangeDesc = `Oldest to ${endDate}`;
+        }
+      } else if (activeMode === "id") {
+        const startVal = startIdEl.value.trim();
+        const endVal = endIdEl.value.trim();
+        const startId = startVal ? parseInt(startVal, 10) : null;
+        const endId = endVal ? parseInt(endVal, 10) : null;
+
+        if (startId !== null && endId !== null && startId > endId) {
+          idErrorEl.textContent = "Start Message # cannot be greater than End Message #.";
+          idErrorEl.style.display = "block";
+          filtered = [];
+          rangeDesc = "Invalid # range";
+        } else if (startId !== null || endId !== null) {
+          filtered = filtered.filter((msg) => {
+            if (msg.id === null) return false;
+            if (startId !== null && msg.id < startId) return false;
+            if (endId !== null && msg.id > endId) return false;
+            return true;
+          });
+          if (startId !== null && endId !== null) rangeDesc = `#${startId} to #${endId}`;
+          else if (startId !== null) rangeDesc = `#${startId} to latest`;
+          else rangeDesc = `Oldest to #${endId}`;
+        }
+      } else if (activeMode === "last") {
+        const lastN = parseInt(lastNEl.value, 10) || 0;
+        if (lastN > 0 && filtered.length > lastN) {
+          filtered = filtered.slice(-lastN);
+        }
+        rangeDesc = lastN > 0 ? `Last ${lastN}` : "All messages";
       }
 
       const joiner = includeSepEl.checked ? `\n${SEP}\n` : "\n\n";
       fullFilteredText = filtered.map((m) => m.raw).join(joiner);
 
-      // Cap visual textarea preview on very large outputs to keep mobile Chrome snappy
       if (fullFilteredText.length > PREVIEW_CAP) {
         outputEl.value = fullFilteredText.slice(-PREVIEW_CAP);
         previewNoteEl.style.display = "block";
-        previewNoteEl.textContent = `Showing latest ${PREVIEW_CAP.toLocaleString()} chars in preview to keep the page fast. Copy and Download include all ${fullFilteredText.length.toLocaleString()} chars.`;
+        previewNoteEl.textContent = `Showing latest ${PREVIEW_CAP.toLocaleString()} chars in preview. Copy and Download include all ${fullFilteredText.length.toLocaleString()} chars.`;
       } else {
         outputEl.value = fullFilteredText;
         previewNoteEl.style.display = "none";
@@ -385,6 +540,9 @@
       const chars = fullFilteredText.length.toLocaleString();
       const estTokens = Math.round(fullFilteredText.length / 4).toLocaleString();
       statsEl.textContent = `${filtered.length} / ${parsedMessages.length} msgs · ${chars} chars · ~${estTokens} tokens`;
+      if (parsedMessages.length > 0 && !dateErrorEl.style.display.includes("block") && !idErrorEl.style.display.includes("block")) {
+        statusEl.textContent = `Filter: ${rangeDesc}`;
+      }
     }
 
     async function loadChannel() {
@@ -416,7 +574,6 @@
         populateTopics(topics);
         updateFreshness();
         applyFilters();
-        statusEl.textContent = `Loaded dumps/${ch}.txt`;
       } catch (err) {
         parsedMessages = [];
         latestMsgId = null;
@@ -424,7 +581,7 @@
         populateTopics([]);
         updateFreshness();
         statsEl.textContent = "0 msgs";
-        statusEl.textContent = `Could not load dumps/${ch}.txt (${err.message}). Make sure the file exists and GitHub Pages is enabled.`;
+        statusEl.textContent = `Could not load dumps/${ch}.txt (${err.message}).`;
       }
     }
 
@@ -437,17 +594,16 @@
       return `${y}-${m}-${day}`;
     }
 
+    modeTabs.forEach((btn) => {
+      btn.addEventListener("click", () => setMode(btn.dataset.mode));
+    });
+
     document.querySelectorAll("button.chip[data-days]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const val = btn.dataset.days;
-        startIdEl.value = "";
         endDateEl.value = "";
-        if (val === "all") {
-          startDateEl.value = "";
-        } else {
-          startDateEl.value = formatDateOffset(parseInt(val, 10));
-        }
-        applyFilters();
+        startDateEl.value = val === "all" ? "" : formatDateOffset(parseInt(val, 10));
+        setMode("date");
       });
     });
 
@@ -457,12 +613,15 @@
         statusEl.textContent = `No saved read marker for ${channelEl.value} yet. Tap "Mark as Read" after copying.`;
         return;
       }
-      startDateEl.value = "";
-      endDateEl.value = "";
-      lastNEl.value = "0";
       startIdEl.value = String(savedId + 1);
+      endIdEl.value = "";
+      setMode("id");
+    });
+
+    clearIdBtn.addEventListener("click", () => {
+      startIdEl.value = "";
+      endIdEl.value = "";
       applyFilters();
-      statusEl.textContent = `Showing messages newer than #${savedId}.`;
     });
 
     markReadBtn.addEventListener("click", () => {
@@ -473,6 +632,14 @@
       setLastRead(channelEl.value, latestMsgId);
       updateFreshness();
       statusEl.textContent = `Marked ${channelEl.value} read up to #${latestMsgId}.`;
+    });
+
+    resetBtn.addEventListener("click", () => {
+      clearRangeInputs();
+      keywordEl.value = "";
+      topicEl.value = "";
+      lastNEl.value = "50";
+      setMode("last");
     });
 
     copyBtn.addEventListener("click", async () => {
@@ -508,19 +675,24 @@
     });
 
     channelEl.addEventListener("change", () => {
-      startIdEl.value = "";
+      clearRangeInputs();
       topicEl.value = "";
       loadChannel();
     });
+
     startDateEl.addEventListener("input", applyFilters);
     endDateEl.addEventListener("input", applyFilters);
     startIdEl.addEventListener("input", applyFilters);
+    endIdEl.addEventListener("input", applyFilters);
     lastNEl.addEventListener("change", applyFilters);
     topicEl.addEventListener("change", applyFilters);
     keywordEl.addEventListener("input", applyFilters);
     includeSepEl.addEventListener("change", applyFilters);
     reloadBtn.addEventListener("click", loadChannel);
 
+    // Ensure clean initial state regardless of browser form restoration
+    clearRangeInputs();
+    setMode("last");
     loadChannel();
   </script>
 </body>
