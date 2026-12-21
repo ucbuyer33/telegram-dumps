@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Telegram Dumps Viewer</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --card: #181b24;
+      --border: #2a2f3d;
+      --text: #e6e9f0;
+      --muted: #9aa3b2;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --success: #22c55e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 16px;
+      line-height: 1.45;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    h1 { font-size: 1.25rem; margin: 0 0 12px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 14px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      gap: 10px;
+    }
+    label {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    select, input, textarea {
+      width: 100%;
+      background: #0d1017;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 10px;
+      font-size: 0.92rem;
+    }
+    select:focus, input:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-top: 12px;
+    }
+    button {
+      border: none;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      background: var(--accent);
+      color: #fff;
+      transition: background 0.15s;
+    }
+    button:hover { background: var(--accent-hover); }
+    button.secondary {
+      background: #252a36;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    button.success { background: var(--success); }
+    .stats {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-left: auto;
+    }
+    textarea {
+      min-height: 360px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.82rem;
+      resize: vertical;
+      white-space: pre-wrap;
+    }
+    .status {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+    .toggle-group {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+    .toggle-group input { width: auto; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Telegram Dumps Extractor</h1>
+
+    <div class="card">
+      <div class="grid">
+        <div>
+          <label for="channel">Channel</label>
+          <select id="channel">
+            <option value="OxygenOSSweetUpdates">OxygenOSSweetUpdates</option>
+            <option value="OxygenOSSweet">OxygenOSSweet</option>
+            <option value="maxDumpsSupport">maxDumpsSupport</option>
+            <option value="RedmiNote10ProChannel">RedmiNote10ProChannel</option>
+            <option value="RedmiNote10ProDiscussion">RedmiNote10ProDiscussion</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="startDate">Start Date</label>
+          <input type="date" id="startDate" />
+        </div>
+
+        <div>
+          <label for="startId">Start Message # (ID)</label>
+          <input type="number" id="startId" placeholder="e.g. 12450" min="1" />
+        </div>
+
+        <div id="topicWrap" style="display:none;">
+          <label for="topic">Forum Topic</label>
+          <select id="topic">
+            <option value="">All Topics</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="keyword">Keyword (optional)</label>
+          <input type="text" id="keyword" placeholder="e.g. v177, bug, kernel" />
+        </div>
+      </div>
+
+      <div class="toggle-group">
+        <label style="display:flex;align-items:center;gap:6px;margin:0;cursor:pointer;">
+          <input type="checkbox" id="includeSep" checked />
+          Keep separators (<code>----</code>)
+        </label>
+      </div>
+
+      <div class="row">
+        <button id="copyBtn">Copy Filtered Text</button>
+        <button id="downloadBtn" class="secondary">Download .txt</button>
+        <button id="reloadBtn" class="secondary">Reload</button>
+        <span class="stats" id="stats">Loading…</span>
+      </div>
+      <div class="status" id="status"></div>
+    </div>
+
+    <div class="card">
+      <label for="output">Preview (ready to copy)</label>
+      <textarea id="output" readonly placeholder="Messages will appear here…"></textarea>
+    </div>
+  </div>
+
+  <script>
+    const SEP = "----------------------------------------";
+    const HEADER_RE = /^\[(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2})\](?: \[([^\]]+)\])? #(\d+) /;
+
+    const channelEl = document.getElementById("channel");
+    const startDateEl = document.getElementById("startDate");
+    const startIdEl = document.getElementById("startId");
+    const topicWrapEl = document.getElementById("topicWrap");
+    const topicEl = document.getElementById("topic");
+    const keywordEl = document.getElementById("keyword");
+    const includeSepEl = document.getElementById("includeSep");
+    const outputEl = document.getElementById("output");
+    const statsEl = document.getElementById("stats");
+    const statusEl = document.getElementById("status");
+    const copyBtn = document.getElementById("copyBtn");
+    const downloadBtn = document.getElementById("downloadBtn");
+    const reloadBtn = document.getElementById("reloadBtn");
+
+    let parsedMessages = [];
+
+    function parseDump(raw) {
+      const blocks = raw.split(/\r?\n-{10,}\r?\n/);
+      const items = [];
+      const topics = new Set();
+
+      for (const block of blocks) {
+        const text = block.trim();
+        if (!text) continue;
+
+        const m = text.match(HEADER_RE);
+        if (m) {
+          const topic = m[3] || "";
+          if (topic) topics.add(topic);
+          items.push({
+            date: m[1],
+            time: m[2],
+            topic,
+            id: parseInt(m[4], 10),
+            raw: text,
+            lower: text.toLowerCase(),
+          });
+        } else {
+          // Fallback for older format without #ID
+          const oldDate = text.match(/^\[(\d{4}-\d{2}-\d{2})/);
+          items.push({
+            date: oldDate ? oldDate[1] : "",
+            time: "",
+            topic: "",
+            id: null,
+            raw: text,
+            lower: text.toLowerCase(),
+          });
+        }
+      }
+
+      return { items, topics: Array.from(topics).sort() };
+    }
+
+    function populateTopics(topics) {
+      topicEl.innerHTML = '<option value="">All Topics</option>';
+      if (topics.length > 0) {
+        for (const t of topics) {
+          const opt = document.createElement("option");
+          opt.value = t;
+          opt.textContent = t;
+          topicEl.appendChild(opt);
+        }
+        topicWrapEl.style.display = "block";
+      } else {
+        topicWrapEl.style.display = "none";
+      }
+    }
+
+    function applyFilters() {
+      const startDate = startDateEl.value;
+      const startIdVal = startIdEl.value.trim();
+      const startId = startIdVal ? parseInt(startIdVal, 10) : null;
+      const topic = topicEl.value;
+      const keyword = keywordEl.value.trim().toLowerCase();
+
+      const filtered = parsedMessages.filter((msg) => {
+        if (startDate && msg.date && msg.date < startDate) return false;
+        if (startId !== null && msg.id !== null && msg.id < startId) return false;
+        if (topic && msg.topic !== topic) return false;
+        if (keyword && !msg.lower.includes(keyword)) return false;
+        return true;
+      });
+
+      const joiner = includeSepEl.checked ? `\n${SEP}\n` : "\n\n";
+      const resultText = filtered.map((m) => m.raw).join(joiner);
+      outputEl.value = resultText;
+
+      const chars = resultText.length.toLocaleString();
+      statsEl.textContent = `${filtered.length} / ${parsedMessages.length} msgs · ${chars} chars`;
+    }
+
+    async function loadChannel() {
+      const ch = channelEl.value;
+      statusEl.textContent = `Fetching dumps/${ch}.txt…`;
+      statsEl.textContent = "Loading…";
+      outputEl.value = "";
+
+      try {
+        const res = await fetch(`dumps/${ch}.txt?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const text = await res.text();
+        const { items, topics } = parseDump(text);
+        parsedMessages = items;
+        populateTopics(topics);
+        applyFilters();
+        statusEl.textContent = `Loaded dumps/${ch}.txt`;
+      } catch (err) {
+        parsedMessages = [];
+        populateTopics([]);
+        statsEl.textContent = "0 msgs";
+        statusEl.textContent = `Could not load dumps/${ch}.txt (${err.message}). Make sure the file exists and GitHub Pages is enabled.`;
+      }
+    }
+
+    copyBtn.addEventListener("click", async () => {
+      if (!outputEl.value) return;
+      try {
+        await navigator.clipboard.writeText(outputEl.value);
+      } catch {
+        outputEl.select();
+        document.execCommand("copy");
+      }
+      const prev = copyBtn.textContent;
+      copyBtn.textContent = "Copied!";
+      copyBtn.classList.add("success");
+      setTimeout(() => {
+        copyBtn.textContent = prev;
+        copyBtn.classList.remove("success");
+      }, 1500);
+    });
+
+    downloadBtn.addEventListener("click", () => {
+      if (!outputEl.value) return;
+      const blob = new Blob([outputEl.value], { type: "text/plain;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `${channelEl.value}_filtered.txt`;
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    channelEl.addEventListener("change", () => {
+      startIdEl.value = "";
+      topicEl.value = "";
+      loadChannel();
+    });
+    startDateEl.addEventListener("input", applyFilters);
+    startIdEl.addEventListener("input", applyFilters);
+    topicEl.addEventListener("change", applyFilters);
+    keywordEl.addEventListener("input", applyFilters);
+    includeSepEl.addEventListener("change", applyFilters);
+    reloadBtn.addEventListener("click", loadChannel);
+
+    loadChannel();
+  </script>
+</body>
+</html>
