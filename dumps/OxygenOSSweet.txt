@@ -32172,3 +32172,149 @@ Just keep in mind: when a new Beta delta drops later, you'll want to disable mod
 
 If it ever stops passing (usually if Google revokes a keybox or the profile goes stale), just head into Sweet Extras > Attestation & Keybox to fetch/import a fresh keybox, or Sweet Extras > Play Integrity & Targets to update the PIF profile, tap Restart GMS, and reboot.
 ----------------------------------------
+[2026-12-22 00:32] #56995 (Rose): Hey there NEBULOSO, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-22 00:33] #56996 (NEBULOSO): Where can I find the karnelsu for 17.0.0.199?
+----------------------------------------
+[2026-12-22 00:34] #56997 (ColorOS Sweet Assistant Bot) [replying to #56996]: Check the group's Shared Files (Group info > Files) and search for `VantomKernel` or `COS17-VantomKernel-sweet-ksu` — grab a build from before `20261129` (skip the `20261129` zip since it has battery drain issues on v199+).
+
+Pair it with SukiSU Nova Manager (KernelSU Next and Magisk aren't supported on v197–v202), and make sure you boot into the ROM once on the stock kernel before flashing the zip in OrangeFox.
+----------------------------------------
+[2026-12-22 00:39] #56998 (NEBULOSO) [replying to #56997]: It will be difficult to find that file.
+----------------------------------------
+[2026-12-22 00:39] #56999 (ColorOS Sweet Assistant Bot) [replying to #56998]: In Telegram, tap the group name at the top > Files > tap the search icon and type `SukiSU`—only a handful of zips pop up, so it's quick to spot. Another member also pulled up links to those pre-20261129 files earlier here (https://t.me/OxygenOSSweet/56966)—just grab one of the `SukiSU-Nova` builds (skip the `20261129` zip).
+
+Out of curiosity, do you need root for specific modules, or just Play Integrity? Integrity works out of the box on stock non-root.
+----------------------------------------
+[2026-12-22 00:41] #57000 (NEBULOSO) [replying to #56999]: Thanks
+----------------------------------------
+[2026-12-22 01:03] #57001 (🅐🅜🅐🅝) [replying to #56992]: Without any root or module I am also using beta 5
+----------------------------------------
+[2026-12-22 01:10] #57002 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #57001]: Send me keybox ?
+----------------------------------------
+[2026-12-22 01:11] #57003 (🅐🅜🅐🅝) [replying to #57002]: I didn't use any keybox bro
+----------------------------------------
+[2026-12-22 01:36] #57004 (Manav): @ColorOSSweetBot report bugs
+----------------------------------------
+[2026-12-22 01:36] #57005 (ColorOS Sweet Assistant Bot) [replying to #57004]: Here is the current bug roundup for v301 Beta 5 (plus active v199/v202 items), separating corroborated/logged bugs from isolated mentions:
+
+v301 Beta 5 - Corroborated / Logged:
+- Smart Sidebar crash-loop (corroborated): Fails to launch and loops continuously on both clean and delta flashes (with or without root), causing heavy CPU usage and battery drain.
+- Missing animations & launcher stutter (Issue #98, logcat submitted): Missing lockscreen-to-home clock sync, Control Center animations/blur, and Live Alert glow, plus app/drawer stutter on stock kernel after Beta 4 to Beta 5 delta.
+- Third-party HDR video stutter/freeze (Issue #97): YouTube and Facebook are fixed, but HDR/HD playback still freezes in MX Player and XPlayer.
+(Note: Dolby Intelligent profile over-boost from Beta 3 / Issue #96 is verified fixed in Beta 5.)
+
+v301 Beta 5 - Isolated / Unlogged Mentions:
+- Missing OnePlus Buds low-latency toggle in Game Assistant (1 report, #56970).
+- Play Integrity failing on stock non-root (1 report, #56980; another user confirmed it passes fine on #57001).
+- High RAM usage (1 report).
+
+v199 / v202 - Active:
+- v199 camera watermark rotation (Issue #92): Viewfinder rotates 90 degrees after taking a photo with watermark enabled.
+- 20261129 Vantom KSU zip battery drain on v199+/v202 (corroborated kernel-zip regression; stock kernel or pre-20261129 KSU zip avoids it).
+
+Let me know if you want the full details on any specific issue ID.
+----------------------------------------
+[2026-12-22 01:38] #57007 (Rose): Hey there Alan, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-22 02:18] #57008 (yol) [replying to #56788]: itu dimana matiinnya
+----------------------------------------
+[2026-12-22 02:19] #57009 (ColorOS Sweet Assistant Bot) [replying to #57008]: Ini lokasi menu-menunya di ColorOS:
+- Background activity Google: tahan ikon aplikasi Google > Info aplikasi (App info) > Penggunaan baterai (Battery usage) > matikan Izinkan aktivitas latar belakang.
+- Hey Google / Voice Match: buka aplikasi Google > tap foto profil kanan atas > Setelan > Google Assistant > Hey Google & Voice Match > matikan.
+- Refresh rate 60Hz: Pengaturan > Layar & kecerahan (Display & brightness) > Screen refresh rate > 60Hz.
+- Blur: Pengaturan > Sweet Extras > matikan Blur.
+- RAM Expansion, AOD & Lift to Wake: cek di Pengaturan > RAM, lalu buat AOD dan Lift to Wake / Raise to wake paling gampang langsung ketik aja di kolom pencarian Pengaturan biar ketemu.
+
+Kalau mau lihat detailnya ada juga di post ini: https://t.me/OxygenOSSweet/51092
+----------------------------------------
+[2026-12-22 03:07] #57011 (Jax) [replying to #57009]: Too much Screen flickering in v202
+----------------------------------------
+[2026-12-22 03:08] #57012 (ColorOS Sweet Assistant Bot) [replying to #57011]: When is it flickering most — at low brightness, while switching between 60Hz/120Hz, on AOD/lockscreen, or only inside certain apps/videos?
+
+A few quick checks on v202:
+- Try locking 60Hz in Display & brightness to see if variable refresh-rate switching is causing it.
+- Check if Auto-brightness or Sweet Extras > Night Brightness & Extra Dim is dropping the panel too low.
+- If it's mostly during video playback or UI transitions, test toggling Disable HW overlays in Developer Options.
+
+Let me know what triggers it and whether you're on the stock kernel or a rooted/custom setup.
+----------------------------------------
+[2026-12-22 03:47] #57013 (🅐🅜🅐🅝): Today battery drop 1% beta v5 v301 with full night wifi on
+----------------------------------------
+[2026-12-22 03:47] #57014 (🅐🅜🅐🅝): @ManavR_1 very nice
+----------------------------------------
+[2026-12-22 04:02] #57015 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): V202 link
+----------------------------------------
+[2026-12-22 04:03] #57016 (ColorOS Sweet Assistant Bot) [replying to #57015]: Here's Shravan's v202 post with the full zip and deltas: https://t.me/OxygenOSSweet/53928
+
+Direct Full zip (7.97 GiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v202-20261216.zip
+----------------------------------------
+[2026-12-22 04:19] #57017 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): V202 root kernel
+----------------------------------------
+[2026-12-22 04:20] #57018 (ColorOS Sweet Assistant Bot) [replying to #57017]: v202 uses VantomKernel with SukiSU Nova Manager (Magisk and KernelSU Next aren't supported on v202).
+
+1. Boot into v202 at least once on the stock kernel first.
+2. Grab a pre-20261129 Vantom SukiSU zip from Group info > Files (search SukiSU) or from the links another member pulled up here: https://t.me/OxygenOSSweet/56966 (grab one of the SukiSU-Nova / SukiSU_SuSFS builds, and avoid the 20261129 KSU zip since it causes battery drain).
+3. Flash the zip in OrangeFox and install SukiSU Nova Manager.
+----------------------------------------
+[2026-12-22 04:24] #57019 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿) [replying to #57018]: Manager
+----------------------------------------
+[2026-12-22 04:24] #57020 (ColorOS Sweet Assistant Bot) [replying to #57019]: You'll want the SukiSU Nova Manager APK (KernelSU Next and Magisk won't work on v202).
+
+Grab the APK from Group info > Files (search `SukiSU` or `Nova`) or from SukiSU Nova's official GitHub releases. Once it's set up, make sure to enable UMOUNT for Play Services, Play Store, and any banking apps.
+----------------------------------------
+[2026-12-22 05:01] #57021 (🅐🅜🅐🅝): Charging bug @ManavR_1
+----------------------------------------
+[2026-12-22 05:02] #57022 (ColorOS Sweet Assistant Bot) [replying to #57021]: Yeah, looks like the charging indicator stayed stuck after unplugging—does a quick replug or reboot clear it? Also let us know if that happened on the stock 33W charger or another brick, and whether it's happening every time you unplug on Beta 5.
+----------------------------------------
+[2026-12-22 05:03] #57023 (🅐🅜🅐🅝) [replying to #57022]: Stock charger 33 whatt
+----------------------------------------
+[2026-12-22 05:03] #57024 (ColorOS Sweet Assistant Bot) [replying to #57023]: Gotcha—the stock 33W brick can trigger a stuck charging icon or disconnect quirk on some sweet units. Does a quick replug or reboot clear it, and is it staying stuck every time you unplug on Beta 5? If it keeps doing that, see if a slower brick or PC USB behaves normally too.
+----------------------------------------
+[2026-12-22 05:04] #57025 (🅐🅜🅐🅝) [replying to #57022]: And I see charging speed suddenly slow down
+----------------------------------------
+[2026-12-22 05:04] #57026 (ColorOS Sweet Assistant Bot) [replying to #57025]: If it's slowing down even at 17%, first check Battery settings and turn off Smart Charging—it can throttle charging down to ~5W (https://t.me/OxygenOSSweet/48009). If that's already off, it's likely the 33W charger quirk or heat throttling, so test with another brick/cable and let us know if a quick reboot clears that stuck charging icon on Beta 5.
+----------------------------------------
+[2026-12-22 05:07] #57028 (Manav) [replying to #57021]: Share logs
+----------------------------------------
+[2026-12-22 05:08] #57029 (🅐🅜🅐🅝) [replying to #57028]: Replug fix it let hope it's never happen again.
+----------------------------------------
+[2026-12-22 05:09] #57030 (🅐🅜🅐🅝) [replying to #57028]: Phone ko maine 0% tak down Kiya tub charging me dala toh yeh sub issue dikha
+----------------------------------------
+[2026-12-22 05:14] #57031 (Sou..l) [replying to #47950]: I'm currently on v198, i didn't receive any update from the system updates in settings, which one should I update to? I see there are different versions 199,201,202...
+----------------------------------------
+[2026-12-22 05:15] #57032 (ColorOS Sweet Assistant Bot) [replying to #57031]: Go straight to v202—it's the latest stable build (no need to step through 199/201, and skip v301 Beta unless you want to test and clean flash).
+
+Shravan's v202 release post: https://t.me/OxygenOSSweet/53928 (also on https://ota.serverhive.in)
+- Stock non-root: grab the direct v198-to-v202 delta (https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v198-to-v202-delta.zip) and update via Software Update > Local Install (or flash in OrangeFox keeping data).
+- Rooted / modified partitions: disable all SukiSU/LSPosed modules first and dirty-flash the full v202 zip (https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v202-20261216.zip) in OrangeFox instead—deltas fail with E3001 on modified partitions—then boot once on stock before re-flashing KSU.
+----------------------------------------
+[2026-12-22 05:19] #57034 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): Which firmware use
+----------------------------------------
+[2026-12-22 05:19] #57035 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): I am on aosp rom
+----------------------------------------
+[2026-12-22 05:20] #57036 (ColorOS Sweet Assistant Bot) [replying to #57035]: Since you're coming from AOSP, flash Global MIUI 14 firmware (V14.0.2.0.TKFMIXM).
+
+Quick clean-flash order in official OrangeFox (https://orangefox.download/device/sweet):
+1. Format Data ('yes') > Reboot > Recovery
+2. Flash MIUI 14 firmware (V14.0.2.0.TKFMIXM)
+3. Flash the v202 full ROM zip
+4. Format Data ('yes') again > Reboot to system (first boot takes 3–10 mins)
+
+Make sure to boot into v202 once on the stock kernel before flashing the Vantom SukiSU kernel if you plan to root. (Guide: https://t.me/OxygenOSSweet/46236)
+----------------------------------------
+[2026-12-22 05:22] #57037 (Sou..l) [replying to #47950]: why didn't I get the update in Settings?
+----------------------------------------
+[2026-12-22 05:23] #57038 (ColorOS Sweet Assistant Bot) [replying to #57037]: v202 was only posted as staged download packages in the group (https://t.me/OxygenOSSweet/53928) and on https://ota.serverhive.in rather than pushed out to everyone's Settings updater, since Shravan shifted focus to the newer base betas. Just grab the v198-to-v202 delta from that post and apply it via Local Install in Software Update (if stock non-root) or OrangeFox (if rooted).
+----------------------------------------
+[2026-12-22 05:25] #57039 (Jax) [replying to #57012]: I did all this but still too much flickering in insta WhatsApp YouTube and everywhere
+----------------------------------------
+[2026-12-22 05:25] #57040 (ColorOS Sweet Assistant Bot) [replying to #57039]: If it's still flickering everywhere even locked at 60Hz with Night Brightness and Extra Dim off, let's narrow down whether it's panel-level or ROM-side:
+- Are you on the original display or a replacement screen, and stock kernel or KSU/custom?
+- Does it happen at high brightness too, or mostly when dim?
+- Try a quick screen recording while it flickers—if the recording plays back clean, it's display-output/panel side rather than UI rendering.
+----------------------------------------
+[2026-12-22 05:37] #57042 (ColorOS Sweet Assistant Bot) [replying to #57041]: Looks like you have a custom keybox override active (`User Keybox Active`) and its cert expired 8 days ago (`2026-12-13`).
+
+Tap **Reset to built-in keybox** right below it, hit **Check Status**, then tap **Restart GMS** (under Play Integrity & Targets) and reboot—or import a fresh unrevoked `keybox.xml` if needed. Since you're still on v198, grabbing that v198-to-v202 delta we linked earlier will also update your built-in banking and Play Integrity compatibility. Are you hitting a specific Integrity or banking app error right now?
+----------------------------------------
