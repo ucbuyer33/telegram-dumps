@@ -32645,3 +32645,245 @@ Drop the `.txt`/`.log` file here (or DM it to @ColorOSSweetBot) once you capture
 ----------------------------------------
 [2026-12-22 13:16] #57161 (Sanaullah): Ok but I am on stock (non rooted) rom, is it possible to generate logs without having a root?
 ----------------------------------------
+[2026-12-22 13:18] #57162 (ColorOS Sweet Assistant Bot) [replying to #57161]: Yep, totally possible without root:
+
+- On-device (no PC): Turn on Wireless debugging in Developer Options, pair Shizuku, and use LogFox (via Shizuku) to save a logcat. You can also tap "Take bug report" right inside Developer Options.
+- With a PC: Turn on USB debugging and run `adb logcat -d > logcat.txt` (or `adb bugreport` for a full zip).
+
+If the phone locks up completely and you have to force-reboot, you can also check `/sys/fs/pstore` in OrangeFox recovery without needing root.
+----------------------------------------
+[2026-12-22 13:19] #57163 (Sanaullah): I will try to get it done
+----------------------------------------
+[2026-12-22 13:20] #57165 (Rose): Hey there Julfiqar, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-22 14:37] #57166 (Sanaullah): This channel is for educational purposes only.
+https://t.me/playintegrity
+----------------------------------------
+[2026-12-22 14:39] #57167 (Sanaullah): For latest keybox files
+----------------------------------------
+[2026-12-22 15:42] #57168 (Jesus) [replying to #57167]: So you just forwarded Keybox from different providers
+----------------------------------------
+[2026-12-22 15:46] #57170 (Manav): @ColorOSSweetBot report bugs
+----------------------------------------
+[2026-12-22 15:46] #57171 (ColorOS Sweet Assistant Bot) [replying to #57170]: Here's the current bug rundown for v301 Beta 5:
+
+Logged / Corroborated:
+- Random hard shutdowns / hangs (Issue #99, @shaqline - dmesg attached): random shutdowns needing a power-button hold to boot on Beta 5 (was fine on Beta 4).
+- Missing animations & launcher stutter (Issue #98, @kudodpkg - logcat attached, corroborated by @KJ_21): missing Control Center animations/blur, Live Alert glow, lockscreen clock sync, and app/drawer stutter after Beta 4 -> Beta 5 delta on stock kernel.
+- Smart Sidebar crash-loop (corroborated on clean and delta flashes, root & non-root): causes high CPU, heating, drain, and stalled charging.
+- Dolby Intelligent over-boost & app-switch volume spikes (Issue #96, @TheRealModder - bugreport attached, corroborated by @kudodpkg & @tmeupai): Intelligent boosts too hard; @tmeupai still sees brief speaker volume spikes switching between media apps and Telegram/games on Beta 5 (you asked him for a log earlier).
+- HDR playback freeze in MX Player / XPlayer (Issue #97, @shaqline): YT/FB are fixed, third-party players still stutter/freeze.
+- 33W charging quirks (corroborated): stuck charging icon after unplugging (@Aman9462) and charging freezing the phone after 5-10s (@S_C_88, trying to grab a non-root log).
+
+Isolated / Unlogged mentions (Beta 5):
+- Black preview box in Backup face unlock (@M_Samy01, screenshot only).
+- Missing OnePlus Buds low-latency toggle in Game Assistant (@shaqline).
+- Slow charging near 90% (13% in 2h with Smart Charging off - Mihir).
+- Play Integrity fail on stock non-root (@S_C_88, though @Aman9462 confirmed it passes fine without a custom keybox).
+
+On v202/older, open items are mostly the LN8000 33W stuck charging icon (Issue #50) and v199 watermark 90-degree viewfinder rotation (Issue #92).
+----------------------------------------
+[2026-12-22 16:15] #57174 (Rose): Hey there musatfa, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-22 16:18] #57175 (Manav): Are all the bugs reported present in beta v5?
+----------------------------------------
+[2026-12-22 16:19] #57176 (ColorOS Sweet Assistant Bot) [replying to #57175]: The older tracker issues (#31–#95) are from v177–v199, not Beta 5. Every item in the Beta 5 rundown was reported on v301 Beta 5 specifically, though a few are still isolated/unlogged:
+
+Logged / corroborated on Beta 5:
+- Random hard shutdowns/hangs (#99, @shaqline — dmesg attached; didn't happen on Beta 4)
+- Missing Control Center/lockscreen animations, blur & launcher stutter (#98, @kudodpkg — logcat attached, corroborated by @KJ_21 on Beta 4 -> Beta 5 delta)
+- HDR video freeze/stutter in MX Player & XPlayer (#97, @shaqline — YT/FB fixed on Beta 5)
+- Smart Sidebar crash-loop causing heating/drain (corroborated across clean & delta flashes, unlogged)
+- 33W charging freeze after 5–10s (@S_C_88, trying to pull logs) & stuck charging icon (@Aman9462)
+
+Isolated / unverified on Beta 5:
+- Speaker volume spike switching apps (@tmeupai; Dolby Intelligent over-boost was also logged in #96 on an earlier beta)
+- Backup face unlock black preview (@M_Samy01 screenshot), missing OP Buds low-latency toggle (@shaqline), slow charge at 90% (Mihir), and one Play Integrity fail (@S_C_88, while @Aman9462 passes unrooted)
+----------------------------------------
+[2026-12-22 16:29] #57178 (Rose): Hey there Mhd, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-22 16:44] #57179 (🅐🅜🅐🅝) [replying to #57175]: One issue i also faced on beta v5 is regarding dialer whenever a call disconnected the display get completed black and 1-2 sec later power button works and everywhere animation are awesome but In dialer slightly delay i personally feel
+----------------------------------------
+[2026-12-22 16:45] #57180 (Manav) [replying to #57179]: Share log
+----------------------------------------
+[2026-12-22 16:45] #57181 (Manav): I'm planning to drop the final beta by tonight
+----------------------------------------
+[2026-12-22 16:45] #57182 (🅐🅜🅐🅝) [replying to #57180]: Tommorow I try to take log
+----------------------------------------
+[2026-12-22 16:46] #57183 (Manav) [replying to #57182]: If possible can u get it done today ?
+----------------------------------------
+[2026-12-22 16:46] #57185 (kudo.) [replying to #57181]: what are your hours?
+----------------------------------------
+[2026-12-22 16:47] #57187 (kudo.): i think someone is adapting 6.18 kernel for this port
+----------------------------------------
+[2026-12-22 16:47] #57188 (kudo.): but, maybe not for now to the people
+----------------------------------------
+[2026-12-22 16:48] #57189 (🅐🅜🅐🅝) [replying to #57183]: I am surprised with your build it's definitely very good and awesome I am also thinking to donate some amount it will help you to keep the device alive
+----------------------------------------
+[2026-12-22 16:48] #57190 (Manav) [replying to #57185]: Means?
+----------------------------------------
+[2026-12-22 16:48] #57191 (Manav) [replying to #57189]: Cools
+----------------------------------------
+[2026-12-22 16:48] #57192 (kudo.) [replying to #57190]: your time, my english is cooked
+----------------------------------------
+[2026-12-22 16:49] #57193 (Manav) [replying to #57192]: IST?
+----------------------------------------
+[2026-12-22 16:49] #57194 (kudo.): 😶‍🌫️
+----------------------------------------
+[2026-12-22 16:49] #57196 (kudo.) [replying to #57193]: What time is it where you live?
+----------------------------------------
+[2026-12-22 16:50] #57197 (! DARK) [replying to #57196]: 10:20
+----------------------------------------
+[2026-12-22 16:50] #57198 (Manav): 10.20pm , India
+----------------------------------------
+[2026-12-22 16:50] #57199 (kudo.): google translator is saving my ahh
+----------------------------------------
+[2026-12-22 16:51] #57202 (N I T I N) [replying to #57196]: What's ur
+----------------------------------------
+[2026-12-22 16:52] #57203 (Manav) [replying to #57182]: Can u share the log now?
+----------------------------------------
+[2026-12-22 16:52] #57204 (🅐🅜🅐🅝) [replying to #57180]: But it happens only sometimes how can I take log for this because I just try this time it's work perfectly  yesterday and today sometime I faced this issue if you also using beta v5 can you please check
+----------------------------------------
+[2026-12-22 16:52] #57205 (kudo.) [replying to #57202]: 12:52 pm
+----------------------------------------
+[2026-12-22 16:52] #57206 (🅐🅜🅐🅝) [replying to #57203]: Yes I can
+----------------------------------------
+[2026-12-22 16:53] #57208 (Manav) [replying to #57206]: Then take and send , it would be better for me to diagnose the issue
+----------------------------------------
+[2026-12-22 16:53] #57209 (N I T I N) [replying to #57203]: Add oneplus 15 charging animation
+----------------------------------------
+[2026-12-22 16:53] #57210 (🅐🅜🅐🅝) [replying to #57208]: Wait I am sharing now
+----------------------------------------
+[2026-12-22 16:53] #57212 (Manav) [replying to #57209]: Isn't that already available?
+----------------------------------------
+[2026-12-22 16:54] #57213 (N I T I N) [replying to #57212]: It is
+----------------------------------------
+[2026-12-22 16:54] #57214 (Manav) [replying to #57213]: Then?
+----------------------------------------
+[2026-12-22 16:54] #57215 (N I T I N) [replying to #57214]: But not like the best one
+----------------------------------------
+[2026-12-22 16:54] #57217 (Manav) [replying to #57215]: what's the best one?
+----------------------------------------
+[2026-12-22 16:54] #57218 (kudo.) [replying to #57214]: maybe him don't know how it is
+----------------------------------------
+[2026-12-22 16:54] #57221 (Manav): Bruh
+----------------------------------------
+[2026-12-22 16:55] #57223 (Manav): @Aman9462 log
+----------------------------------------
+[2026-12-22 16:56] #57224 (Manav) [replying to #57222]: Customisation ultra pro max
+----------------------------------------
+[2026-12-22 16:56] #57225 (N I T I N): kr de na
+----------------------------------------
+[2026-12-22 16:56] #57226 (Manav): 100watts🤣
+----------------------------------------
+[2026-12-22 16:56] #57227 (N I T I N) [replying to #57226]: option daal de
+----------------------------------------
+[2026-12-22 16:56] #57229 (kudo.) [replying to #57222]: how tf 100w
+----------------------------------------
+[2026-12-22 16:56] #57231 (N I T I N) [replying to #57229]: spoofing
+----------------------------------------
+[2026-12-22 16:56] #57232 (kudo.): *explodes*
+----------------------------------------
+[2026-12-22 16:57] #57233 (Manav) [replying to #57227]: Bhai pehle stable toh hone de phir add karne ka dekhta hu me
+----------------------------------------
+[2026-12-22 16:57] #57234 (kudo.): nevermind, probably next year i will buy a oppo devices
+----------------------------------------
+[2026-12-22 16:57] #57235 (N I T I N) [replying to #57233]: ruk 50 krta hu
+----------------------------------------
+[2026-12-22 16:57] #57236 (Manav) [replying to #57234]: Oppo find x10 ultra
+----------------------------------------
+[2026-12-22 16:57] #57237 (kudo.): i finally ended the university and i'm an engineer now of system's
+----------------------------------------
+[2026-12-22 16:57] #57238 (N I T I N) [replying to #57236]: best one
+----------------------------------------
+[2026-12-22 16:58] #57240 (N I T I N) [replying to #57237]: so what r u going to build ?
+----------------------------------------
+[2026-12-22 16:58] #57241 (kudo.) [replying to #57240]: microservices to the microservices
+----------------------------------------
+[2026-12-22 16:58] #57243 (Shravan) [replying to #57237]: nice congo
+----------------------------------------
+[2026-12-22 16:59] #57244 (N I T I N) [replying to #57241]: okaay
+----------------------------------------
+[2026-12-22 17:00] #57245 (N I T I N): @kudodpkg so tell me what is this ?
+----------------------------------------
+[2026-12-22 17:00] #57246 (kudo.) [replying to #57245]: milk
+----------------------------------------
+[2026-12-22 17:01] #57248 (N I T I N) [replying to #57246]: Na it's M I L K
+----------------------------------------
+[2026-12-22 17:02] #57250 (🅐🅜🅐🅝) [replying to #57249]: Check it's ok or not
+----------------------------------------
+[2026-12-22 17:02] #57251 (Manav): okay cool lemme check
+----------------------------------------
+[2026-12-22 17:02] #57252 (Rishy✨): Is there root for v198
+----------------------------------------
+[2026-12-22 17:04] #57253 (ColorOS Sweet Assistant Bot) [replying to #57252]: Yep — v198 ships non-rooted on stock kernel by default, and Magisk / KernelSU Next aren't supported. To root v198, boot once on stock, then flash a pre-20261129 COS17-VantomKernel-sweet-ksu zip in OrangeFox and install SukiSU Nova Manager (skip the 20261129 KSU zip since it has battery drain, and enable UMOUNT for GMS, Play Store, and banking apps). Also, v202 is out as the newer stable if you're looking to update: https://t.me/OxygenOSSweet/53928
+----------------------------------------
+[2026-12-22 17:10] #57254 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #57237]: Make something for us then
+----------------------------------------
+[2026-12-22 17:13] #57255 (kudo.) [replying to #57254]: > don't have a computer/laptop
+
+i'm broke now dude 😭
+----------------------------------------
+[2026-12-22 17:13] #57256 (N I T I N) [replying to #57255]: I have doll
+----------------------------------------
+[2026-12-22 17:16] #57257 (yol) [replying to #57253]: minta link v202
+----------------------------------------
+[2026-12-22 17:17] #57258 (ColorOS Sweet Assistant Bot) [replying to #57257]: Ini link v202-nya:
+- Post rilis resmi (Full + Delta): https://t.me/OxygenOSSweet/53928
+- Portal download resmi: https://ota.serverhive.in
+- Link langsung Full ZIP: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v202-20261216.zip
+----------------------------------------
+[2026-12-22 17:30] #57259 (Jax) [replying to #56736]: Charging loop is fix in this build ??
+----------------------------------------
+[2026-12-22 17:31] #57260 (ColorOS Sweet Assistant Bot) [replying to #57259]: Not fully yet on Beta 5 — a couple of folks on v301 Beta 5 are still running into 33W charger freezes/disconnects and stuck charging icons (Manav was actually collecting logs on it earlier). For now the usual workarounds still apply: use an 18–20W PD/slower charger, PC USB, or charge powered off / in OrangeFox. Just keep in mind you'll need a clean flash with Format Data if you're jumping from v198 to v301.
+----------------------------------------
+[2026-12-22 18:10] #57262 (Manav): dropping beta v6 in sometime
+----------------------------------------
+[2026-12-22 18:11] #57264 (kudo.) [replying to #57262]: i will come back to coloros after i end my test part on the mainline
+----------------------------------------
+[2026-12-22 18:11] #57266 (N I T I N) [replying to #57264]: Go back kudo
+----------------------------------------
+[2026-12-22 18:12] #57269 (N I T I N): Kudo
+----------------------------------------
+[2026-12-22 18:12] #57270 (kudo.) [replying to #57269]: whut
+----------------------------------------
+[2026-12-22 18:15] #57272 (N I T I N) [replying to #57270]: u have a girl ?
+----------------------------------------
+[2026-12-22 18:17] #57274 (N I T I N) [replying to #57273]: then get one
+----------------------------------------
+[2026-12-22 18:18] #57275 (kudo.) [replying to #57274]: i can't
+----------------------------------------
+[2026-12-22 18:20] #57277 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #57262]: Bro, could you please add a 'DP' (display density/scaling) setting to the display options? There should be a setting to make the on-screen pixels appear smaller.
+----------------------------------------
+[2026-12-22 18:22] #57278 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #57267]: Is there a kernel available for ColorOS other than the default one?
+----------------------------------------
+[2026-12-22 18:23] #57279 (kudo.) [replying to #57278]: no/yes, the dev is working for coloros version of 6.18 but don't released for now (him is testing by own hand)
+----------------------------------------
+[2026-12-22 18:24] #57280 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #57279]: Can we use FinaSu with the default kernel?
+----------------------------------------
+[2026-12-22 18:29] #57282 (Sanaullah) [replying to #57175]: Camera Bug during video recording specially switching between resolutions with frame rates
+----------------------------------------
+[2026-12-22 18:29] #57283 (Manav) [replying to #57282]: Bro that ain't a bug
+----------------------------------------
+[2026-12-22 18:30] #57284 (kudo.) [replying to #57282]: isn't a bug 😶‍🌫️
+----------------------------------------
+[2026-12-22 18:30] #57285 (Manav): That is how the camera works
+----------------------------------------
+[2026-12-22 18:30] #57286 (Sanaullah): It goes dark while selecting 1080p resolution in any frame rate
+----------------------------------------
+[2026-12-22 18:35] #57287 (N I T I N) [replying to #57286]: consider as a feature for u
+----------------------------------------
+[2026-12-22 18:38] #57289 (ColorOS Sweet Assistant Bot) [replying to #57288]: If it's just the brief black flicker while switching resolutions/fps—or 1080p looking dimmer indoors—Manav's right, that's normal Oplus camera behavior. Does the 1080p preview stay completely pitch black and fail to record on Beta 5, or does it still record fine (and does GCam behave normally)?
+----------------------------------------
+[2026-12-22 19:15] #57290 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #57277]: @ManavR_1
+----------------------------------------
+[2026-12-22 19:23] #57291 (Mohammad): V202 vs v302 beta which is best?
+----------------------------------------
+[2026-12-22 19:25] #57292 (ColorOS Sweet Assistant Bot) [replying to #57291]: v202 is still the recommended stable daily driver right now. v301 Beta (assuming you meant v301 — Beta 5 is out and Manav is about to drop Beta 6) is on the newer base and feels great, though it still has a few beta quirks like missing animations or random shutdowns on Beta 5. Also keep in mind jumping from v202 to v301 Beta requires a clean flash with Format Data.
+----------------------------------------
+[2026-12-22 19:37] #57293 (Manav) [replying to #57290]: Will try to add in the next update, cant push in this beta v6 it's already on final stage
+----------------------------------------
+[2026-12-22 19:41] #57294 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #57293]: Alright, thank you. I look forward to you releasing V6.
+----------------------------------------
+[2026-12-22 22:30] #57296 (Rose): Hey there Mahmoud, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------

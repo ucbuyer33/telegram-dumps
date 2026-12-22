@@ -7668,19 +7668,19 @@ how fix?
 ----------------------------------------
 [2026-09-20 06:43] [General] #11963 (Arto) [replying to #11962]: its good
 ----------------------------------------
-[2026-09-20 09:25] [Topic #5466] #11966 (Попугайчик 🇷🇺 #Kunzite) [replying to #11795]: Это hyperos 4?
+[2026-09-20 09:25] [Topic #5466] #11966 (Михаил) [replying to #11795]: Это hyperos 4?
 ----------------------------------------
 [2026-09-20 09:31] [Topic #5466] #11967 (Михаил): Всё разобрался,это из-за модуля перевода (в модуле нужно удалить systemui)
 ----------------------------------------
 [2026-09-20 09:32] [Topic #5466] #11968 (Михаил): Это hyperos 4
 ----------------------------------------
-[2026-09-20 09:33] [Topic #5466] #11969 (Попугайчик 🇷🇺 #Kunzite) [replying to #11967]: А как вы русифицировали? просто когда я пытался, там галерея и погода на арабском языке было
+[2026-09-20 09:33] [Topic #5466] #11969 (Михаил) [replying to #11967]: А как вы русифицировали? просто когда я пытался, там галерея и погода на арабском языке было
 ----------------------------------------
 [2026-09-20 09:35] [Topic #5466] #11970 (Михаил): Я сверху ставил глобал
 ----------------------------------------
-[2026-09-20 09:36] [Topic #5466] #11971 (Попугайчик 🇷🇺 #Kunzite) [replying to #11970]: Это как?
+[2026-09-20 09:36] [Topic #5466] #11971 (Михаил) [replying to #11970]: Это как?
 ----------------------------------------
-[2026-09-20 09:36] [Topic #5466] #11973 (Попугайчик 🇷🇺 #Kunzite): Спасибо
+[2026-09-20 09:36] [Topic #5466] #11973 (Михаил): Спасибо
 ----------------------------------------
 [2026-09-20 09:38] [Topic #5466] #11975 (Михаил): Погода правда не сразу открывается
 ----------------------------------------
@@ -10711,9 +10711,9 @@ Now booting in the rom
 ----------------------------------------
 [2026-10-06 15:20] [General] #13986 (Bla) [replying to #13985]: Done bro 😁👍 enjoying hyperos4
 ----------------------------------------
-[2026-10-06 16:55] [General] #13987 (Попугайчик 🇷🇺 #Kunzite): Guys, how to remove the semi undressed woman from hyperos 4 theme preview? I don't want ts on my phone
+[2026-10-06 16:55] [General] #13987 (Михаил): Guys, how to remove the semi undressed woman from hyperos 4 theme preview? I don't want ts on my phone
 ----------------------------------------
-[2026-10-06 16:55] [General] #13988 (Попугайчик 🇷🇺 #Kunzite): It's really annoying me
+[2026-10-06 16:55] [General] #13988 (Михаил): It's really annoying me
 ----------------------------------------
 [2026-10-06 17:06] [General] #13989 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #13987]: In mt manager paste this patch
 
@@ -10724,9 +10724,9 @@ And delete the default.mtz (this will delete the default theme)
 ----------------------------------------
 [2026-10-06 17:09] [General] #13992 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #13990]: Ohh mahh gawd
 ----------------------------------------
-[2026-10-06 17:10] [General] #13994 (Попугайчик 🇷🇺 #Kunzite): Thanks guys ;)
+[2026-10-06 17:10] [General] #13994 (Михаил): Thanks guys ;)
 ----------------------------------------
-[2026-10-06 17:59] [General] #13995 (Попугайчик 🇷🇺 #Kunzite): Guys, i think i'll stick with a gsi
+[2026-10-06 17:59] [General] #13995 (Михаил): Guys, i think i'll stick with a gsi
 ----------------------------------------
 [2026-10-06 20:52] [General] #13997 (Jonathan Ariel): hyper os 4 is for daily use? notifications in stack is bug?
 ----------------------------------------
@@ -14933,7 +14933,7 @@ Hey gng if i flash a diffrent kernel will my data be wiped ?
 ----------------------------------------
 [2026-12-14 06:01] [General] #16908 (Хабибуллаев) [replying to #16809]: Which version of OrangeFox should I use to flash this ROM?
 ----------------------------------------
-[2026-12-14 07:11] [General] #16910 (Попугайчик 🇷🇺 #Kunzite) [replying to #16908]: you can flash this with any orangefox
+[2026-12-14 07:11] [General] #16910 (Михаил) [replying to #16908]: you can flash this with any orangefox
 ----------------------------------------
 [2026-12-14 07:23] [General] #16911 (⸙Comic Dan⸙): theres still better hyperos 4 out now
 ----------------------------------------
@@ -15460,4 +15460,16 @@ TEST
 [2026-12-22 07:34] [General] #17230 (Rose): Hey there Prince, and welcome to MaxDumps Support! How are you?
 ----------------------------------------
 [2026-12-22 12:35] [Topic #5466] #17231 (Im) [replying to #17132]: Link not working bro
+----------------------------------------
+[2026-12-22 16:56] [General] #17232 (Rose): Hey there _PanPingwinek, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-22 19:46] [General] #17233 (Rose): Hey there Pengs, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-22 19:51] [General] #17234 (Rose): Hey there muneer, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-22 20:33] [General] #17235 (zutto): Hos 4 final
+----------------------------------------
+[2026-12-22 20:34] [General] #17238 (zutto): How to combine the files, then decompress and you're done
+----------------------------------------
+[2026-12-22 20:34] [General] #17239 (zutto): Para combinar los archivos
 ----------------------------------------
