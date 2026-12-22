@@ -32318,3 +32318,330 @@ Make sure to boot into v202 once on the stock kernel before flashing the Vantom 
 
 Tap **Reset to built-in keybox** right below it, hit **Check Status**, then tap **Restart GMS** (under Play Integrity & Targets) and reboot—or import a fresh unrevoked `keybox.xml` if needed. Since you're still on v198, grabbing that v198-to-v202 delta we linked earlier will also update your built-in banking and Play Integrity compatibility. Are you hitting a specific Integrity or banking app error right now?
 ----------------------------------------
+[2026-12-22 05:40] #57043 (Sou..l) [replying to #47950]: Okay done but it says it will expire in 5 days..which is quite soon. I had one more question - Why don't I still see Google's new 3d emojis? I'm on latest v202
+----------------------------------------
+[2026-12-22 05:41] #57044 (ColorOS Sweet Assistant Bot) [replying to #57043]: Yeah, keybox certs naturally have short lifespans—once that one expires or gets revoked, just import a fresh `keybox.xml` in Sweet Extras > Attestation & Keybox.
+
+As for the emojis, ColorOS ships with its own system emoji font rather than Google's emoji set, so you won't get Google's style system-wide on stock non-root (apps like Telegram/WhatsApp use their own built-in emojis, while system/Gboard follow ColorOS's font unless swapped with a root font module).
+----------------------------------------
+[2026-12-22 05:48] #57045 (KamuJahat21) [replying to #57039]: Use v301, it has resolved on that build
+----------------------------------------
+[2026-12-22 07:02] #57046 (Mihir): Bro charging problem on v301
+----------------------------------------
+[2026-12-22 07:03] #57047 (ColorOS Sweet Assistant Bot) [replying to #57046]: What's it doing exactly — charging slow, disconnecting repeatedly, or not charging at all? Also let us know which v301 beta you're on and what charger you're using.
+
+If it's just charging slow, check Battery settings and turn off Smart Charging first (https://t.me/OxygenOSSweet/48009); if you're on the stock 33W brick and hitting a disconnect/stuck icon quirk, see if replugging or another adapter/cable behaves differently.
+----------------------------------------
+[2026-12-22 07:03] #57048 (Mihir): 90 percent from last 30min
+----------------------------------------
+[2026-12-22 07:04] #57049 (ColorOS Sweet Assistant Bot) [replying to #57048]: At 90% it could be Smart Charging throttling way down or thermal throttling—try turning off Smart Charging in Battery settings (https://t.me/OxygenOSSweet/48009) and check if the phone feels warm. Also try unplugging/replugging or a quick reboot in case the battery indicator got stuck (common quirk on the 33W brick), and let us know which v301 beta and charger you're using.
+----------------------------------------
+[2026-12-22 07:04] #57050 (Mihir): Smart charging is off still
+----------------------------------------
+[2026-12-22 07:05] #57051 (ColorOS Sweet Assistant Bot) [replying to #57050]: Gotcha—try unplugging and replugging (or a quick reboot) to see if the percentage updates or stays frozen at 90%.
+
+If it's actually charging just super slowly, keep in mind charging naturally tapers way down past 85–90%, especially if the phone is warm or the screen is on. Which v301 beta and charger are you using, and does the phone feel warm?
+----------------------------------------
+[2026-12-22 07:06] #57052 (Mihir): Beta 5 little warm
+----------------------------------------
+[2026-12-22 07:06] #57053 (Mihir): It is charging at low speed
+----------------------------------------
+[2026-12-22 07:07] #57054 (ColorOS Sweet Assistant Bot) [replying to #57053]: That's pretty normal at 90%—charging naturally tapers way down for the last 10%, and even a little warmth will throttle speed to protect the battery. Let it cool down for a few minutes, and see how fast it charges next time you plug in cooler below 50–60%. If it's still crawling even at low battery %, let us know which charger you're using.
+----------------------------------------
+[2026-12-22 07:08] #57055 (Mihir): From last 2 hours only increase in 13 percent
+----------------------------------------
+[2026-12-22 07:08] #57056 (Adit) [replying to #56890]: apna be or kiska
+----------------------------------------
+[2026-12-22 07:09] #57057 (Adit) [replying to #57054]: does stable port version doesn't have tap and hold lock screen to choose presets directly from lock screen like ios or hyperos??
+----------------------------------------
+[2026-12-22 07:09] #57058 (ColorOS Sweet Assistant Bot) [replying to #57057]: Nope, v202 (the stable build) doesn't have iOS/HyperOS-style tap-and-hold on the lock screen to switch presets—ColorOS handles lock screen customization from Settings instead. Not sure if the newer v301 Beta base changed that, so someone running Beta 5 can chime in if they've checked.
+----------------------------------------
+[2026-12-22 07:09] #57059 (ColorOS Sweet Assistant Bot) [replying to #57055]: Yeah, 13% in 2 hours is definitely way too slow even with upper-end tapering. On Beta 5, first check Settings > Apps > App management (enable Show system) and force-stop/disable Smart Sidebar—there's a known crash-loop bug in it right now that spikes CPU, keeps the phone warm, and stalls charging.
+
+If that's not it, try another cable or brick (or test charging in OrangeFox/powered off for a few minutes to rule out a bad cable), and let us know which charger you're using and if you clean-flashed Beta 5 on stock kernel or rooted.
+----------------------------------------
+[2026-12-22 07:11] #57060 (Adit) [replying to #57058]: btw i feel like aod go off only sometimes when phone is upside down , like it is working but not everytime
+----------------------------------------
+[2026-12-22 07:11] #57061 (ColorOS Sweet Assistant Bot) [replying to #57060]: Yeah, that can be a bit hit-or-miss—AOD relies on the proximity sensor to turn off when face-down or pocketed, so it sometimes takes a few seconds or misses if the top bezel isn't covered evenly (a screen protector or case lip near the top can make it pickier too).
+
+Which build are you on right now, and are you noticing it mostly face-down on a table or upside-down in your pocket?
+----------------------------------------
+[2026-12-22 07:12] #57062 (Adit) [replying to #57061]: nope AOD doesn't relies on prioximty sensor to turn off , because sweet doesnt have actual IR prioximity , it has virtual , although aod actually rely on x-y-z axis roatation and orientation , thats why im asking
+----------------------------------------
+[2026-12-22 07:13] #57063 (ColorOS Sweet Assistant Bot) [replying to #57062]: Fair point — sweet only has a virtual proximity sensor, so upside-down and pocket detection ends up relying on motion and orientation cues anyway. Because of that, AOD turning off can be a bit hit-or-miss depending on how fast you flip it or the angle it settles at. Are you on v202 or v301 Beta, and do you have AOD set to Power saving or All day?
+----------------------------------------
+[2026-12-22 07:14] #57065 (Adit) [replying to #57063]: aod is set to all day because , power saving never work it only work as aod peek , which only show as soon as screen is locked and it never show like on gentle movement or single tap , although im in v202
+----------------------------------------
+[2026-12-22 07:14] #57066 (ColorOS Sweet Assistant Bot) [replying to #57065]: Gotcha, yeah—on v202 both of those are pretty normal hardware/port quirks on sweet. Power saving AOD mostly just peeks right after locking instead of waking reliably on a nudge or single tap, and All day AOD turning off when upside-down can be hit-or-miss with sweet's virtual sensor and orientation handling. All day is the only way to keep it showing consistently on v202, though disabling AOD altogether is recommended if you want better battery life.
+----------------------------------------
+[2026-12-22 07:15] #57067 (Adit) [replying to #57066]: why i just dont use my favourite feature just becasue of battery
+----------------------------------------
+[2026-12-22 07:15] #57068 (ColorOS Sweet Assistant Bot) [replying to #57067]: Fair point—if you love AOD, definitely just keep it on All day and enjoy it. Turning it off is only really worth it if you're chasing max idle battery or noticing heavy overnight drain; if your battery gets you through the day fine, rock it.
+----------------------------------------
+[2026-12-22 07:16] #57069 (Adit) [replying to #57068]: any possible way to use power saving aod but with actual relaity of working not fakeing it
+----------------------------------------
+[2026-12-22 07:16] #57070 (ColorOS Sweet Assistant Bot) [replying to #57069]: Honestly no, there's no hidden toggle or workaround to make Power Saving AOD wake reliably on a tap or nudge on v202—that's just a hardware and port limitation on sweet rather than a setting you missed. If you want AOD to actually work, sticking with All Day is really the only option, or you can leave AOD off and just rely on Double-Tap to Wake when you want to check the time or notifications.
+----------------------------------------
+[2026-12-22 09:01] #57071 (N I T I N) [replying to #57056]: Mera ?
+----------------------------------------
+[2026-12-22 09:16] #57072 (Sanaullah): Hi everyone, 
+I am on v301 beta 5, stock.
+The original charger stops charging and  sometimes freezes the phone after 5 to 10 seconds.
+I have tried the type-c PD charger of my laptop which seems to be working well at 18 watts.
+I am assuming that the QC chargers are not fully supported by this ROM.
+----------------------------------------
+[2026-12-22 09:16] #57073 (Adit) [replying to #57071]: haaa bhai
+----------------------------------------
+[2026-12-22 09:17] #57074 (ColorOS Sweet Assistant Bot) [replying to #57072]: Yeah, that's a known quirk on some sweet units with the stock 33W brick—sticking with an 18–20W PD charger like your laptop one, or charging powered off / in OrangeFox, is the most reliable workaround for now (enabling Stay awake at low brightness also helps some people avoid the disconnect loop). Did you clean-flash Beta 5 or update via delta? Since it's freezing the phone on Beta 5, if you can reproduce it and grab a dmesg (`adb shell dmesg > dmesg.txt`), drop the .txt here or DM @ColorOSSweetBot so the devs can take a look.
+----------------------------------------
+[2026-12-22 09:18] #57075 (Sanaullah) [replying to #57074]: Yes I did a clean flash and most of the things are working well except charging
+----------------------------------------
+[2026-12-22 09:18] #57076 (ColorOS Sweet Assistant Bot) [replying to #57075]: Gotcha, clean-flashing definitely rules out any update leftovers then. It's a known quirk with the stock 33W brick on some units rather than fast charging as a whole, so sticking with your 18W PD charger (or charging powered off / in OrangeFox when you need the stock brick) is the easiest workaround while everything else is running smooth on Beta 5.
+----------------------------------------
+[2026-12-22 09:47] #57078 (Jayse): `Rom keren, terimakasih dev`
+----------------------------------------
+[2026-12-22 09:48] #57080 (Rose): Hey there Dark, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-22 09:48] #57081 (Manav) [replying to #57072]: Share log
+----------------------------------------
+[2026-12-22 09:50] #57082 (Jax) [replying to #57045]: Like letest?? Manav build??
+----------------------------------------
+[2026-12-22 09:50] #57083 (ColorOS Sweet Assistant Bot) [replying to #57082]: Yep, v301 Beta 5 — that's Manav's OP15-base beta build (https://t.me/OxygenOSSweet/56744, packages on https://ota.serverhive.in).
+
+Just a heads-up since you're on v202: you have to clean flash with Format Data ('yes') to jump to v301 (dirty flashing from v202 will bootloop), and Beta 5 still has a few early-beta quirks like a Smart Sidebar crash-loop that you'll want to disable in App management.
+----------------------------------------
+[2026-12-22 09:51] #57084 (Mohammad) [replying to #56622]: Now charge decreasing automatically
+----------------------------------------
+[2026-12-22 09:51] #57085 (ColorOS Sweet Assistant Bot) [replying to #57084]: Is it dropping while plugged into the 33W charger, or draining fast on its own when unplugged?
+
+- While plugged in: if the 33W brick is still disconnecting or barely supplying power, screen/system usage will outpace it. Try a quick reboot to clear any stuck battery reading, and test an 18–20W PD charger or charging powered off / in OrangeFox.
+- While unplugged: check Battery usage in Settings to see what's keeping it awake, and try turning off RAM Expansion (Settings > RAM), Blur in Sweet Extras, Lift to Wake, AOD, and background activity for the Google app.
+----------------------------------------
+[2026-12-22 09:51] #57086 (Jax) [replying to #57083]: How to clean flash without PC??
+----------------------------------------
+[2026-12-22 09:51] #57087 (ColorOS Sweet Assistant Bot) [replying to #57086]: Assuming you already have official OrangeFox installed (if not, you'll need a PC or another phone via OTG to fastboot flash it first), the easiest way without a PC is using a microSD card or USB OTG drive since Format Data wipes Internal Storage:
+
+1. Back up anything important off your phone.
+2. Download the v301 Beta 5 zip, test it in ZArchiver to make sure it isn't corrupted, and move it to your SD card or USB OTG.
+3. Boot to OrangeFox -> Wipe -> Format Data (type 'yes') -> Reboot -> Recovery.
+4. Flash the ROM zip from SD/OTG (no need to reflash MIUI firmware since you're already on v202).
+5. Format Data ('yes') again -> Reboot -> System (give it 3–10 min on first boot).
+
+No SD card or OTG? As long as OrangeFox can decrypt your Internal Storage, flash the ROM zip from Internal Storage first, then run Format Data ('yes') right after flashing before rebooting to System. (And if you're on a replacement screen, reflash your display kernel zip right after the ROM before booting.)
+----------------------------------------
+[2026-12-22 09:51] #57088 (Mohammad) [replying to #57085]: When plugged
+----------------------------------------
+[2026-12-22 09:51] #57089 (ColorOS Sweet Assistant Bot) [replying to #57088]: If it's dropping while plugged in, the phone is pulling more power than the charger is actually delivering—usually from that v202 33W disconnect quirk or a worn cable/port. Does it still show the charging icon solid while dropping, or keep flickering on and off?
+
+First, try a different cable with a slower/18–20W PD charger (or PC USB), and also test charging powered off or in OrangeFox for 10–15 minutes to see if the percentage goes up there.
+----------------------------------------
+[2026-12-22 09:53] #57092 (Jax) [replying to #57087]: I have USB but need to adb sideload or just simply flash rom zip via ofox??
+----------------------------------------
+[2026-12-22 09:53] #57093 (ColorOS Sweet Assistant Bot) [replying to #57092]: Just flash the zip directly in OrangeFox from your SD card or USB OTG — skip ADB sideloading, ~8 GB zips tend to stall at 99% over sideload.
+
+Quick flow:
+1. Test the zip in ZArchiver first so you know it isn't corrupted, and copy it to your SD card or USB OTG.
+2. Boot into OrangeFox > Wipe > Format Data (type yes) > Reboot > Recovery.
+3. Tap Files/Install, pick your SD card or USB OTG, and flash the v301 zip.
+4. Format Data (yes) one more time, then Reboot > System (give first boot 3-10 mins).
+----------------------------------------
+[2026-12-22 09:57] #57094 (Mohammad) [replying to #57089]: Charging glitch showing on battery icon. I unplug from charger.but showing still plugged
+----------------------------------------
+[2026-12-22 09:57] #57095 (ColorOS Sweet Assistant Bot) [replying to #57094]: Ah, that explains why the percentage was dropping while "plugged in"—when the 33W brick disconnects on v202, the charging icon can get stuck even after power stops flowing.
+
+A quick reboot (or replugging into a working charger) will clear the stuck icon. To avoid the disconnect loop on v202, try using a slower/18–20W PD charger, PC USB, charging powered off or in OrangeFox, or enabling 'Stay awake' in Developer Options at low brightness.
+----------------------------------------
+[2026-12-22 09:58] #57096 (KamuJahat21) [replying to #57082]: Yes,
+----------------------------------------
+[2026-12-22 09:59] #57097 (Jax) [replying to #57095]: Give me manav's latest build link
+----------------------------------------
+[2026-12-22 09:59] #57098 (ColorOS Sweet Assistant Bot) [replying to #57097]: Grab it from the official portal here: https://ota.serverhive.in (check @OxygenOSSweetUpdates or https://t.me/OxygenOSSweet/56744 for the beta posts as well).
+
+Since you're moving from v202, make sure you download the full v301 Beta 5 zip (not the small delta) and test it in ZArchiver before flashing from your SD card or USB.
+----------------------------------------
+[2026-12-22 10:07] #57100 (Jax) [replying to #57098]: When manav release official build??
+----------------------------------------
+[2026-12-22 10:07] #57101 (ColorOS Sweet Assistant Bot) [replying to #57100]: No ETA on a stable release yet—they're currently transitioning to the OP15 base, so it's beta-only for now while Manav pushes v301 test builds and Shravan is busy (https://t.me/OxygenOSSweet/56745).
+
+If you want something rock-solid without beta quirks, v202 is still the main stable daily driver; otherwise keep an eye on @OxygenOSSweetUpdates for when the next official build drops.
+----------------------------------------
+[2026-12-22 10:28] #57103 (Rose) [replying to #57102]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-22 10:28] #57104 (N I T I N) [replying to #57103]: #flashing-guide
+----------------------------------------
+[2026-12-22 10:28] #57105 (Rose) [replying to #57103]: https://telegra.ph/Flashing-Guide-02-10
+----------------------------------------
+[2026-12-22 10:36] #57106 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): @ColorOSSweetBot how to disable intelegent sounds
+----------------------------------------
+[2026-12-22 10:37] #57107 (ColorOS Sweet Assistant Bot) [replying to #57106]: Open Settings > Sound & vibration > Dolby Atmos (or the Dolby Atmos Quick Settings tile). On speakers, Dolby Atmos only gives you the 4 fixed presets without a full off switch, so if Intelligent sounds over-boosted or harsh, switching it to Music usually sounds much cleaner. With wired or Bluetooth headphones connected you can also use the custom EQ sliders there—just avoid Wavelet or external audio modules.
+----------------------------------------
+[2026-12-22 10:38] #57108 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57107]: can't permanent disable on speaker mode? some glitches sound while move to other apps
+----------------------------------------
+[2026-12-22 10:38] #57109 (ColorOS Sweet Assistant Bot) [replying to #57108]: Yeah, ColorOS doesn't give a full Off switch for Dolby on the speakers, only those 4 presets—switching it from Intelligent to Music should keep it locked on Music instead of shifting EQ between apps. Are you hearing volume/tone jumps when switching apps, or actual audio crackling/stutter? Also let me know which build you're on (v202 or v301 Beta) and if you're using any sound mods or root modules.
+----------------------------------------
+[2026-12-22 10:38] #57110 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57109]: sounda like louder a seconds and then quite
+----------------------------------------
+[2026-12-22 10:38] #57111 (ColorOS Sweet Assistant Bot) [replying to #57110]: That quick loud spike followed by it dropping back down is classic Dolby Intelligent auto-adjusting volume when you switch apps—and on v301 Beta, the Intelligent preset has also been known to over-boost playback until you switch off it.
+
+Does switching Dolby Atmos to the Music preset stop that jump, or does it still happen there too? Also let me know which build you're on (v202 or v301 Beta) and which apps trigger it.
+----------------------------------------
+[2026-12-22 10:39] #57112 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57111]: v301 still happening
+----------------------------------------
+[2026-12-22 10:39] #57113 (ColorOS Sweet Assistant Bot) [replying to #57112]: Gotcha—if it's still spiking for a second when switching apps even on the Music preset, which v301 Beta are you on (Beta 5 or an earlier one), and do you have any root or sound mods installed? Also check if the Movie or Game preset behaves any differently, and let me know which apps usually trigger it.
+----------------------------------------
+[2026-12-22 10:39] #57114 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57111]: like fb to tiktok or YouTube to in game, versa
+----------------------------------------
+[2026-12-22 10:39] #57115 (ColorOS Sweet Assistant Bot) [replying to #57114]: Got it, jumping between media apps and games makes sense for triggering that quick volume spike. Just let me know which v301 Beta you're on (Beta 5 got some Dolby improvements over earlier betas) and whether Movie/Game preset or removing any sound/root mods changes it.
+----------------------------------------
+[2026-12-22 10:40] #57116 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57115]: beta 5
+----------------------------------------
+[2026-12-22 10:40] #57117 (ColorOS Sweet Assistant Bot) [replying to #57116]: Gotcha, thanks for confirming Beta 5. Quick check: are you on stock non-root or running KSU / any audio modules, and did you clean-flash Beta 5 or update from an earlier beta? Also test if the Movie or Game preset changes that volume jump at all when switching out of games or TikTok.
+----------------------------------------
+[2026-12-22 10:40] #57118 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57117]: ksu yeah while watch movie on streaming app and try open tele sometimes got the issue
+----------------------------------------
+[2026-12-22 10:41] #57119 (ColorOS Sweet Assistant Bot) [replying to #57118]: Ah, that makes sense—jumping from a streaming app into Telegram or a game triggers an audio-focus handoff, so Dolby's compressor briefly spikes before settling. Since speaker mode doesn't have a full off switch, try sticking to the Movie or Music preset instead of Intelligent, and turn off in-app sounds and media autoplay in Telegram settings so opening a chat doesn't hijack audio focus. Also double-check that you don't have any KSU sound or volume modules active, since those can clash with stock Dolby.
+----------------------------------------
+[2026-12-22 10:41] #57120 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57119]: only zygisk module
+----------------------------------------
+[2026-12-22 10:41] #57121 (ColorOS Sweet Assistant Bot) [replying to #57120]: Gotcha, so no audio mods are messing with it—it's just an audio-focus handoff quirk on v301 Beta 5 when jumping between media apps on speaker. Try those Telegram sound/autoplay toggles and the Movie preset if you haven't yet, and let me know if that calms the spike down.
+----------------------------------------
+[2026-12-22 10:51] #57122 (Manav) [replying to #57112]: Send log bro
+----------------------------------------
+[2026-12-22 10:57] #57124 (Rose): Hey there ᐯEᑎOᗰ, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-22 11:02] #57126 (Rose) [replying to #57125]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-22 11:03] #57128 (Shaqline): #logs-guide
+----------------------------------------
+[2026-12-22 11:03] #57129 (Rose) [replying to #57128]: **Logs guide**
+
+how-to-take-logs:
+
+For PC users (no root), you must have ADB installed, then follow this:
+- Open Command Prompt or PowerShell with admin rights
+- Type adb logcat -b all > logs.txt
+- And press Ctrl + C when you want it to stop capturing logs.
+
+For Mobile users (root), you can download Termux/any Terminal app from Play Store and enter these commands as follow:
+- su
+- logcat -b all > /sdcard/uwulogs.txt
+(Perform the action may causing issue while recording logs)
+
+For dmesg (root), mobile users:
+- su
+- dmesg > /sdcard/dmesg.log
+
+Using MatLog app:
+- https://github.com/pluscubed/matlog/releases/tag/1.2.3
+
+Using Logfox app:
+- https://github.com/F0x1d/LogFox/releases
+----------------------------------------
+[2026-12-22 11:18] #57130 (M): I'm on beta5
+Backup face unlock not working
+----------------------------------------
+[2026-12-22 11:19] #57132 (ColorOS Sweet Assistant Bot) [replying to #57131]: Seeing the black preview box in your screenshot—looks like the front camera feed isn't coming up for the backup face enrollment on Beta 5. Does your front camera work normally in the Camera app and for primary face unlock, or is it black there too? Also let me know if a quick reboot changes anything, whether you clean-flashed Beta 5 or updated via delta, and if you're on stock non-root or KSU.
+----------------------------------------
+[2026-12-22 11:42] #57134 (Rose): Hey there (●'◡'●), and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-22 12:09] #57136 (Rose): Hey there Deepali, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-22 12:18] #57137 (Im_not): @ColorOSSweetBot what's the new notice
+----------------------------------------
+[2026-12-22 12:19] #57138 (ColorOS Sweet Assistant Bot) [replying to #57137]: The latest update from Shravan is that the ROM is transitioning to the OP15 base, so updates are beta-only for now while he's busy (https://t.me/OxygenOSSweet/56745).
+
+- Manav is handling the v301 Beta builds in the meantime — latest is v301 Beta 5 on https://ota.serverhive.in (https://t.me/OxygenOSSweet/56744).
+- v202 is still the recommended stable daily driver (https://t.me/OxygenOSSweet/53928).
+- If you jump to v301 Beta from an older build or v202, make sure to clean flash with Format Data ('yes') first.
+----------------------------------------
+[2026-12-22 12:20] #57139 (Im_not): @ColorOSSweetBot difference between 198 and 202
+----------------------------------------
+[2026-12-22 12:20] #57140 (ColorOS Sweet Assistant Bot) [replying to #57139]: v202 builds right on top of v198 (including everything from v199–v201) and is the recommended stable daily driver (https://t.me/OxygenOSSweet/53928). Key improvements over v198:
+
+- Battery & charging: better battery life, usage reporting, and charging status detection when unplugging.
+- Display & smoothness: smoother system animations on 6GB RAM models and more reliable Double-Tap to Wake.
+- Camera & audio: fixed camera modes, portrait mode, and watermarks, added a dynamic front camera ring indicator, and improved earpiece/speaker audio stability.
+- Banking & security: updated banking/security app compatibility and fixed Microsoft Authenticator.
+- General: refined vibration behavior for ringtones/alarms/notifications and overall system stability.
+
+If you're choosing between the two, go with v202—and if you're already on v198, there's a small direct v198-to-v202 delta available.
+----------------------------------------
+[2026-12-22 12:21] #57141 (Im_not): Unfortunately moved to crafty os just to experience and those are sloppy chose to revert back to coloros
+----------------------------------------
+[2026-12-22 12:38] #57142 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57140]: is it good w/ 69% bh
+----------------------------------------
+[2026-12-22 12:38] #57143 (ColorOS Sweet Assistant Bot) [replying to #57142]: For a battery sitting at 69% health, getting over 8 hours of SOT (even taking that mid-day top-up around 11 AM into account) is actually really solid on sweet. That degraded cell is holding up surprisingly well on Beta 5!
+----------------------------------------
+[2026-12-22 12:42] #57144 (N I T I N) [replying to #57143]: Should I flash beta 5 ?
+----------------------------------------
+[2026-12-22 12:42] #57145 (ColorOS Sweet Assistant Bot) [replying to #57144]: Depends on what you want out of it. If you want a rock-solid daily driver without messing with workarounds, stick to v202. v301 Beta 5 has solid battery life and is fun to test, just expect a mandatory clean flash (with Format Data) if you're on v202 or another ROM, plus a few early-beta quirks like disabling Smart Sidebar in App management (it crash-loops) and some animation/launcher stutters.
+----------------------------------------
+[2026-12-22 12:42] #57146 (N I T I N) [replying to #57145]: u know na I'm on which build
+----------------------------------------
+[2026-12-22 12:42] #57147 (ColorOS Sweet Assistant Bot) [replying to #57146]: Haha nope, I don't actually see which build you're on from recent messages — what are you running right now? If you're already on an earlier v301 Beta you can update without wiping, whereas coming from v202 or another ROM needs a clean flash.
+----------------------------------------
+[2026-12-22 12:43] #57148 (N I T I N) [replying to #57147]: v301 beta 3
+----------------------------------------
+[2026-12-22 12:43] #57149 (ColorOS Sweet Assistant Bot) [replying to #57148]: Ah gotcha, since you're already on Beta 3 you can update to Beta 5 without wiping data. Just a heads-up on Beta 5's current quirks: Smart Sidebar crash-loops (force-stop/disable it in Settings > Apps > App management > Show system so it doesn't drain battery/heat up), and some folks are seeing missing animations and launcher stutter.
+
+If you want to go ahead:
+- Non-root: grab the files from https://ota.serverhive.in — apply any deltas sequentially (booting between each), or just dirty-flash the full Beta 5 zip in OrangeFox.
+- Rooted (KSU-Next): disable modules first, dirty-flash the full Beta 5 zip in OrangeFox (deltas fail with E3001), boot once on stock, then re-flash the v301 KSU-Next boot image.
+
+If Beta 3 is running solid for you right now, waiting for the next beta isn't a bad call either.
+----------------------------------------
+[2026-12-22 12:44] #57150 (N I T I N) [replying to #57149]: Delta or full rom 
+Is the local update working in settings ?
+----------------------------------------
+[2026-12-22 12:44] #57151 (ColorOS Sweet Assistant Bot) [replying to #57150]: Are you on stock non-root or rooted with KSU-Next?
+
+- Non-root: Local Install in Software Update works if you use the exact matching package for your version, though from Beta 3 you can't jump straight with a Beta 4 -> Beta 5 delta (deltas have to be installed step by step and booted between each). Check https://ota.serverhive.in — if there isn't a direct Beta 3 -> Beta 5 delta, just grab the full Beta 5 ROM zip and dirty-flash it in OrangeFox (no Format Data needed).
+- Rooted: Skip Local Install and deltas (they fail with E3001 on modified partitions). Disable your modules first, dirty-flash the full Beta 5 zip in OrangeFox, boot once on the stock kernel, then re-flash the v301 KSU-Next boot image.
+----------------------------------------
+[2026-12-22 12:44] #57152 (N I T I N) [replying to #57151]: Non rooted
+----------------------------------------
+[2026-12-22 12:44] #57153 (ColorOS Sweet Assistant Bot) [replying to #57152]: Nice, stock non-root makes it easy—Local Install in Settings > Software Update works fine.
+
+Check https://ota.serverhive.in: you can apply the deltas step by step via Local Install (booting between Beta 4 and Beta 5), or just grab the full Beta 5 zip and dirty-flash it via Local Install or OrangeFox without wiping data. Just test the zip in ZArchiver first before flashing.
+----------------------------------------
+[2026-12-22 12:45] #57154 (N I T I N) [replying to #57153]: Got it
+----------------------------------------
+[2026-12-22 12:48] #57156 (Rose): Hey there Mushfiqur, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-22 12:58] #57157 (Sanaullah) [replying to #57081]: How to generate a log?
+----------------------------------------
+[2026-12-22 12:59] #57158 (ColorOS Sweet Assistant Bot) [replying to #57157]: Since it's for the charging freeze, grabbing both a logcat and kernel log (dmesg) is best:
+
+- With a PC (USB debugging on): plug in and run `adb logcat -d > logcat.txt` and `adb shell dmesg > dmesg.txt` right as it acts up. If the phone locks up completely and you have to force-reboot, check `/sys/fs/pstore` for crash logs afterward.
+- On-device (no PC): use LogFox (needs root or Shizuku/wireless debugging) to record a logcat while you plug the charger in.
+
+Drop the `.txt`/`.log` file here (or DM it to @ColorOSSweetBot) once you capture it.
+----------------------------------------
+[2026-12-22 13:14] #57160 (ColorOS Sweet Assistant Bot) [replying to #57159]: That's just the Battery usage screen (showing it charged up to 100% and held there over the last ~3 hours). If you're trying to send the log Manav asked for on the charging freeze, grab the actual .txt/.log file using the LogFox or ADB steps right above and drop that file here—a screenshot won't show what's going on underneath.
+----------------------------------------
+[2026-12-22 13:16] #57161 (Sanaullah): Ok but I am on stock (non rooted) rom, is it possible to generate logs without having a root?
+----------------------------------------
