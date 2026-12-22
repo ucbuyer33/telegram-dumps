@@ -32099,3 +32099,76 @@ Flash korar age OrangeFox e stock `boot` ar `dtbo` backup rekho, prothom bar sto
 ----------------------------------------
 [2026-12-21 18:21] #56971 (ColorOS Sweet Assistant Bot) [replying to #56970]: Yeah, v301 Beta 5 is on the newer OP15 base compared to v202's OP12 base, so a few Game Assistant toggles haven't carried over or behave differently yet. Quick check—is it still missing even when your Buds are actively connected inside a game, and do you see any low-latency option under the Buds' Bluetooth settings instead? Manav's handling the v301 Beta builds right now, so this is useful feedback for upcoming betas.
 ----------------------------------------
+[2026-12-21 18:46] #56972 (SK) [replying to #56953]: I tried to flash V202, but it did not work, still stuck on 99%
+----------------------------------------
+[2026-12-21 18:47] #56973 (ColorOS Sweet Assistant Bot) [replying to #56972]: That's almost certainly because of that unofficial OrangeFox R12.0_2 build — it's known to hang or crash while unpacking dynamic partitions on huge 8GB zips, and ADB sideloading makes it even flakier.
+
+Try this clean setup instead:
+1. Flash the official OrangeFox recovery for sweet from https://orangefox.download/device/sweet (stick to the official stable build, not R12).
+2. Boot into official OrangeFox, tap Menu > Manage Partitions > Format Data (type 'yes'), then Reboot > Recovery.
+3. Instead of sideloading, copy the v202 zip to a USB OTG drive or microSD (or via MTP directly to Internal Storage) and flash it straight from the OrangeFox Files menu.
+4. If you're coming from AOSP or older MIUI, flash Global MIUI 14 firmware (V14.0.2.0.TKFMIXM) first, flash the full ROM zip, do Format Data ('yes') once more, then reboot to system.
+----------------------------------------
+[2026-12-21 18:55] #56974 (SK) [replying to #56973]: Which Orange fox version should I use?
+----------------------------------------
+[2026-12-21 18:55] #56975 (ColorOS Sweet Assistant Bot) [replying to #56974]: Grab the latest official Stable build from https://orangefox.download/device/sweet (avoid any Beta or unofficial R12 builds).
+
+Flash the recovery zip directly in your current OrangeFox -> Reboot Recovery (or via fastboot followed immediately by `fastboot reboot recovery`), then do Format Data ('yes') > Reboot Recovery > flash the ROM zip from Internal Storage or USB OTG instead of sideloading.
+----------------------------------------
+[2026-12-21 18:58] #56976 (SK) [replying to #56975]: R12.0_2 is the official stable version
+----------------------------------------
+[2026-12-21 18:58] #56977 (ColorOS Sweet Assistant Bot) [replying to #56976]: My bad on that—if you grabbed R12.0_2 straight from orangefox.download, your recovery is good! Are you still running adb sideload for v202, or did you try flashing the zip directly from Internal Storage / USB OTG? Sideloading ~8 GB zips commonly stalls right at 99%, so after Format Data ('yes') > Reboot Recovery, copying the zip over and flashing locally (and double-checking the download isn't incomplete/corrupted) usually gets past it.
+----------------------------------------
+[2026-12-21 18:58] #56978 (SK) [replying to #56977]: ADB sideload
+----------------------------------------
+[2026-12-21 18:58] #56979 (ColorOS Sweet Assistant Bot) [replying to #56978]: Yeah, ditch ADB sideload—that's almost certainly why it's stalling at 99% on an ~8 GB zip. Do this instead:
+
+1. In OrangeFox: Format Data (type 'yes') > Reboot > Recovery.
+2. Copy the v202 zip to Internal Storage (via MTP in recovery) or a USB OTG drive, and flash it directly instead of sideloading.
+3. Format Data ('yes') again after the flash finishes, then reboot to system (first boot takes 3–10 min).
+
+If you're coming from AOSP/older MIUI, flash Global MIUI 14 firmware (V14.0.2.0.TKFMIXM) right before the ROM zip. If you don't have OTG and have to use ADB, make sure it's the latest official Google Platform-Tools (not Minimal ADB) on a direct motherboard USB port, and double-check the zip size (~7.97 GiB) / SHA-256 so we know the download isn't corrupt.
+----------------------------------------
+[2026-12-21 18:59] #56980 (Sanaullah): I am on 301 beta 5 with play integrity problem
+----------------------------------------
+[2026-12-21 19:00] #56981 (ColorOS Sweet Assistant Bot) [replying to #56980]: Are you on stock non-root or rooted with KSU-Next, and what verdict is Play Integrity showing (empty labels, Basic only, or Device)?
+
+- Stock non-root: Integrity is built in—check Sweet Extras > Attestation & Keybox to see if the keybox got revoked (fetch/import a fresh one if needed), then check Sweet Extras > Play Integrity & Targets to update the PIF profile / tap Restart GMS and reboot. If a banking app is failing, also turn off Developer Options/USB debugging and delete any leftover Magisk/KSU/OrangeFox folders from internal storage.
+- Rooted (KSU-Next): Remove external PIF/Tricky Store modules, enable UMOUNT for Play Services, Play Store, and banking apps, and keep them out of LSPosed scope.
+----------------------------------------
+[2026-12-21 19:01] #56982 (Sanaullah): I am on stock non rooted
+----------------------------------------
+[2026-12-21 19:02] #56983 (ColorOS Sweet Assistant Bot) [replying to #56982]: Gotcha—on stock non-root it works out of the box, so it's usually just a revoked keybox or outdated PIF profile.
+
+Try this first:
+1. Open Sweet Extras > Attestation & Keybox, check if the keybox is revoked, and fetch/import a fresh one if needed.
+2. Open Sweet Extras > Play Integrity & Targets, update the PIF profile, tap Restart GMS, and reboot.
+
+If it still fails after a couple minutes online, what verdict are you seeing (empty Labels: [], Basic only, etc.) or which banking/UPI app is failing?
+----------------------------------------
+[2026-12-21 19:23] #56985 (Rose): Hey there Pou, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-21 22:57] #56987 (Rose): Hey there ∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-21 22:59] #56988 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ): Is there default KSU support for Beta 5?
+----------------------------------------
+[2026-12-21 23:01] #56989 (ColorOS Sweet Assistant Bot) [replying to #56988]: Nope, v301 Beta 5 ships non-rooted on the stock kernel by default. If you want root on v301 Beta, flash the v301-specific KSU-Next boot image and pair it with KernelSU Next Manager (v3.4.2 / API 6)—don't use Magisk or the older v202 SukiSU zips.
+----------------------------------------
+[2026-12-21 23:03] #56990 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #56989]: Could you please explain to me how to do it for Beta 5?
+----------------------------------------
+[2026-12-21 23:03] #56991 (ColorOS Sweet Assistant Bot) [replying to #56990]: Sure, here's the quick rundown for rooting v301 Beta 5:
+
+1. Make sure you've booted into Beta 5 at least once on the stock kernel first.
+2. Grab the v301-specific KSU-Next enforcing boot image and the KernelSU Next Manager APK (v3.4.2 / API 6) from the group's Shared Files (don't use the older v202 SukiSU zips or Magisk).
+3. Reboot to official OrangeFox, back up your stock Boot partition just in case, then flash the KSU-Next boot image to Boot (or via `fastboot flash boot <filename>.img`).
+4. Reboot to system and install the KernelSU Next Manager APK.
+5. If you use banking apps or Play Integrity, enable UMOUNT for Google Play Services, Play Store, and your banking apps in KSU-Next Manager, keep them out of any LSPosed scope, and skip conflicting integrity modules.
+
+Just keep in mind: when a new Beta delta drops later, you'll want to disable modules and restore the stock boot image first (otherwise Local Install deltas throw E3001).
+----------------------------------------
+[2026-12-21 23:15] #56992 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #56991]: Are we able to pass the Play Integrity check on Beta 5 without having root access?
+----------------------------------------
+[2026-12-21 23:15] #56993 (ColorOS Sweet Assistant Bot) [replying to #56992]: Yep, Play Integrity works out of the box on stock non-root—no KSU or extra modules needed.
+
+If it ever stops passing (usually if Google revokes a keybox or the profile goes stale), just head into Sweet Extras > Attestation & Keybox to fetch/import a fresh keybox, or Sweet Extras > Play Integrity & Targets to update the PIF profile, tap Restart GMS, and reboot.
+----------------------------------------
