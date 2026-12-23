@@ -33913,3 +33913,492 @@ Does switching between the Featured colors (like Coastal) or a quick reboot make
 ----------------------------------------
 [2026-12-23 12:43] #57709 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): bcz i try fm radio  still no output speaker, i downloading full rom
 ----------------------------------------
+[2026-12-23 13:14] #57710 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ): @ManavR_1 I performed a clean install of the R6 update, but now my phone won't connect to the computer via cable. Could there be an error?
+----------------------------------------
+[2026-12-23 13:15] #57711 (ColorOS Sweet Assistant Bot) [replying to #57710]: Does the phone still charge when plugged into the PC (just no File Transfer prompt), or is there zero response at all? Also let us know if you're on the stock r6 boot image or flashed a KSU-Next/custom kernel, and whether MTP works fine in OrangeFox so we can rule out the cable or port. If it's charging without popping up the USB menu, check Developer Options -> Default USB configuration and set it to File Transfer.
+----------------------------------------
+[2026-12-23 13:18] #57712 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #57711]: I set the default USB configuration to "File transfer," but the result is the same: it only charges. Although it appears connected to the computer, an error occurs when I click on the connection. I have not installed KernelSU Next.
+----------------------------------------
+[2026-12-23 13:18] #57713 (ColorOS Sweet Assistant Bot) [replying to #57712]: If it shows up on the PC and throws an error when you open it, that's often a Windows MTP driver hiccup or a flaky cable/port rather than the ROM itself. What exact error pops up on the computer, and does MTP work normally if you boot into OrangeFox with the same cable?
+
+In the meantime, make sure the phone is unlocked when plugging in, try toggling USB debugging off/on (or switching to a rear USB port), and if you're on Windows check Device Manager -> Portable Devices / Android and uninstall the device then replug so it refreshes the MTP driver.
+----------------------------------------
+[2026-12-23 13:20] #57714 (Shravan): well OnePlus 12 new OTA is out
+----------------------------------------
+[2026-12-23 13:28] #57715 (🅐🅜🅐🅝) [replying to #57710]: Which version are you using right now
+----------------------------------------
+[2026-12-23 13:31] #57717 (Mihir) [replying to #57714]: Which
+----------------------------------------
+[2026-12-23 13:34] #57718 (🅐🅜🅐🅝) [replying to #57716]: I am also using r6  Mtp working here
+----------------------------------------
+[2026-12-23 13:36] #57719 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #57718]: Did you perform a dirty installation or a clean installation?
+----------------------------------------
+[2026-12-23 13:36] #57720 (Shravan) [replying to #57710]: Get logs from logcat app maybe?
+----------------------------------------
+[2026-12-23 13:37] #57722 (🅐🅜🅐🅝) [replying to #57719]: dirty flash over beta v6 r3 full rom zip not delta because delta always cause some error or bug
+----------------------------------------
+[2026-12-23 13:37] #57723 (ColorOS Sweet Assistant Bot) [replying to #57721]: Ah, you're on Linux (KDE Dolphin) — that KIO error happens because the phone's MTP name has a `/` in "Redmi Note 10 Pro/Max", so KIO reads it as a subfolder and fails to open it. Try changing the device name in Settings -> About device to remove the `/`, replug, and test again (or check with adb / Android File Transfer). Also just a heads-up, Shravan was asking for a phone-side logcat from an app like LogFox if it still fails after renaming.
+----------------------------------------
+[2026-12-23 13:38] #57724 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #57720]: When the USB is connected, it automatically tries to open a "Max" folder, but no such folder exists. Even when I tell it to go to the main root directory, I still get the same error. :)
+----------------------------------------
+[2026-12-23 13:38] #57725 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #57722]: I performed a clean install of Beta V6 R6, and this is the result.
+----------------------------------------
+[2026-12-23 13:39] #57726 (ColorOS Sweet Assistant Bot) [replying to #57724]: Yeah, that's why even clicking root fails — KDE Dolphin treats the `/` in "Redmi Note 10 Pro/Max" as a folder separator, so it keeps trying to open "Max" (which is why Windows users on R6 like Aman don't hit this even after a clean flash). Try removing the `/` in Settings -> About device and replugging, or use KDE Connect / `adb` in the meantime, and let us know if Dolphin still sees the `/`.
+----------------------------------------
+[2026-12-23 13:40] #57727 (🅐🅜🅐🅝) [replying to #57725]: But working here I saw your msg then go to check
+----------------------------------------
+[2026-12-23 13:41] #57728 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #57727]: There are no issues in Beta 6 R3, but there is a problem in R6. Where and how can I generate a logcat?
+----------------------------------------
+[2026-12-23 13:43] #57729 (ColorOS Sweet Assistant Bot) [replying to #57728]: Two easy ways to grab a logcat for Shravan:
+1. Via PC: Turn on USB debugging in Developer options, plug in, reproduce the error, and run `adb logcat -d > logcat.txt`.
+2. On-device (if USB/adb isn't working): Install LogFox (GitHub/F-Droid) and Shizuku, pair Shizuku over Wireless debugging to grant LogFox log access, reproduce it, and export the `.txt`.
+
+Also, Aman's screenshot actually confirms R6 shows the device as `Redmi Note 10 Pro/Max` — Windows accepts the `/`, whereas KDE Dolphin splits it into a `Max` subfolder (R3 probably didn't have that `/`). Did renaming the device in About device help at all? Either way, drop the `.txt` here once you grab it!
+----------------------------------------
+[2026-12-23 13:44] #57730 (🅐🅜🅐🅝) [replying to #57728]: By pc is very easy
+----------------------------------------
+[2026-12-23 13:45] #57732 (ColorOS Sweet Assistant Bot) [replying to #57731]: Dirty-flashing R6 over a fresh clean install of R6 won't change anything here — your own Windows screenshot actually shows the exact same `Redmi Note 10 Pro/Max` name, which proves R6 MTP itself is fine. Windows handles the `/` normally, whereas KDE Dolphin on Linux treats it as a path separator and tries to open a `Max` subfolder. Testing a device rename without `/` or using `adb` / KDE Connect makes way more sense than reflashing the 6.8 GB zip.
+----------------------------------------
+[2026-12-23 13:47] #57734 (ColorOS Sweet Assistant Bot) [replying to #57733]: Got the logcat, thanks! Filed the report and log for @Shra1V32 and @ManavR_1 to check out. Let us know if renaming the device without the `/` in Settings -> About device gets Dolphin working in the meantime.
+----------------------------------------
+[2026-12-23 13:49] #57735 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #57730]: Could you please send me a screenshot of the "About Phone" screen?
+----------------------------------------
+[2026-12-23 13:54] #57737 (Shravan) [replying to #57727]: Probably because name having / character
+----------------------------------------
+[2026-12-23 13:54] #57738 (Shravan): Will check
+----------------------------------------
+[2026-12-23 13:55] #57739 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #57736]: @Shra1V32 There were no issues when it was written as "OnePlus 15" before :) It seems you’ve changed the text there now; as you suggested, the "/Max" part is likely what’s causing the problem on the computer.
+----------------------------------------
+[2026-12-23 13:57] #57742 (🅐🅜🅐🅝) [replying to #57739]: Yes I also check previously it shows oneplus 15 on computer now it shows redmi note 10 pro/max
+----------------------------------------
+[2026-12-23 13:59] #57745 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #57741]: In that case, we will wait for the Beta V6 R7 fix.
+----------------------------------------
+[2026-12-23 14:03] #57748 (Im): why is there no free fire support in this
+----------------------------------------
+[2026-12-23 14:04] #57749 (ColorOS Sweet Assistant Bot) [replying to #57748]: Which feature or setting is that "Supported apps" list under, and which build are you on? If you're trying to add Free Fire MAX to Game Assistant, open Game Assistant on your home screen and add it directly from there instead — otherwise let me know which menu that screenshot is from so I can check.
+----------------------------------------
+[2026-12-23 14:07] #57751 (ColorOS Sweet Assistant Bot) [replying to #57750]: Ah, gotcha — that's under Screen refresh rate -> Supported apps. ColorOS intentionally leaves games out of that per-app 120 Hz list since it's meant for regular apps, while games manage their frame rate through their own in-game FPS settings and Game Assistant. Is Free Fire actually capped at 60 fps for you in-game, or were you just trying to force it from there?
+----------------------------------------
+[2026-12-23 14:07] #57752 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #57727]: I use the Linux operating system; there might not be an issue with your Windows system, but unfortunately, it doesn't connect to the computer when using Linux. 😅
+----------------------------------------
+[2026-12-23 14:10] #57753 (kuraiblade09): @ColorOSSweetBot  what are the bugs in beta 6
+----------------------------------------
+[2026-12-23 14:10] #57754 (ColorOS Sweet Assistant Bot) [replying to #57753]: Manav just dropped v301 Beta 6 r6 (https://t.me/OxygenOSSweet/57693) which fixed most of the earlier Beta 6 bugs (Smart Sidebar crashes, Styles & Wallpaper glitches, and the 33W charging icon/slowdown past 89%). Here's what's still floating around:
+
+- Confirmed on r6: USB MTP on Linux (KDE Dolphin) fails because of the '/' in the "Redmi Note 10 Pro/Max" device name — Shravan is already looking into it (Windows MTP works fine).
+- Corroborated on earlier Beta 6 / r3 (unconfirmed on r6): Camera Hi-Res mode failing to save (0 B file), and HDR video stutter in third-party players like MX Player/XPlayer.
+- Isolated / unverified reports: One user on r6 still sees System Colors stuck on green (works fine for others) and no FM radio speaker output after the delta; one user on r3 also mentioned Power Button Light Reveal had no effect.
+
+If you just want a reliable daily driver without beta quirks, v202 (https://t.me/OxygenOSSweet/53928) is still the recommended stable build.
+----------------------------------------
+[2026-12-23 14:12] #57755 (PaSanBa) [replying to #57669]: Thanks my friend
+----------------------------------------
+[2026-12-23 14:14] #57756 (KamuJahat21): Hi @ManavR_1 i can confirm dolby smart profile overboost, control center animation, glow effect on live alert, jitter while scrolling on app drawer, and all camera issue has been fixed except high res mode only 64 MP instead 108 MP on my sweet device and photo size only 0b. 
+I flashed full rom v6 r3 over v5 then flashed delta from r3 to r6. 
+I missed document reader and text scanner on v6 r3 full rom. 
+I hope u can include it on next delta update. 
+I attached log for high res cam and lock screen to homescreen clock animation.
+Thanks for all your hard work, i really appreciate it..
+----------------------------------------
+[2026-12-23 14:15] #57759 (ColorOS Sweet Assistant Bot) [replying to #57756]: Thanks for testing all of that on r6 and grabbing both high_res_cam.zip and clock_animation.zip — got both reports and logs filed for @Shra1V32 and @ManavR_1 to look into.
+
+Quick heads-up on the camera Text scanner/Document mode: that one isn't supported on sweet due to hardware limits, whereas the 0 B Hi-Res bug is a real Beta 6 issue so those logs will definitely help.
+----------------------------------------
+[2026-12-23 14:17] #57760 (KamuJahat21) [replying to #57759]: Camera text/document scanner support on sweet. For your info
+----------------------------------------
+[2026-12-23 14:17] #57761 (ColorOS Sweet Assistant Bot) [replying to #57760]: Gotcha, appreciate the heads-up! Our earlier info had the stock camera Text mode listed as unsupported on sweet, so if you had document/text scanner working on Beta 5 before jumping to v6 r3, it might've been dropped intentionally or just went missing in the Beta 6 changes — good to know for Manav to double-check.
+----------------------------------------
+[2026-12-23 14:21] #57762 (KamuJahat21) [replying to #57761]: Oh i mean camera scan document which using Osee app, i dont know which camera text mode u mean.
+----------------------------------------
+[2026-12-23 14:21] #57763 (ColorOS Sweet Assistant Bot) [replying to #57762]: Ah, my bad — I thought you meant the 'Text' mode inside the stock Camera app, not the Osee document/text scanner itself. Since Beta 6 trimmed down the ROM quite a bit compared to Beta 5, it might've been removed intentionally or accidentally left out of the v6 build — definitely worth having @ManavR_1 double-check.
+----------------------------------------
+[2026-12-23 14:22] #57764 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57763]: doc scanner/ text on cam app collaborate with osee app, just install it will support it
+----------------------------------------
+[2026-12-23 14:22] #57765 (ColorOS Sweet Assistant Bot) [replying to #57764]: Oh nice, that clears it up—thanks for sharing the screenshot! @KJ_21 looks like tapping Install on that "Update OSee" prompt (or installing/updating OSee) brings the doc/text scanner right back.
+----------------------------------------
+[2026-12-23 14:23] #57767 (KamuJahat21) [replying to #57763]: Yeah, maybe that text mode was removed from camera feature.. cause never see it since i flash oneplus 15 base.
+----------------------------------------
+[2026-12-23 14:24] #57768 (ColorOS Sweet Assistant Bot) [replying to #57767]: Yeah makes sense, that old Text mode hasn't been there on the OP15 base anyway. Also in case you missed @tmeupai's post above (https://t.me/OxygenOSSweet/57764), installing or updating the OSee app brings the doc scanner right back.
+----------------------------------------
+[2026-12-23 14:24] #57769 (Agri): Mending 301 beta 6 atau 202?
+----------------------------------------
+[2026-12-23 14:24] #57770 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57769]: 202 aja dulu, nunggu stable 301 nongol
+----------------------------------------
+[2026-12-23 14:24] #57772 (Mihir): pls tell
+----------------------------------------
+[2026-12-23 14:25] #57773 (N I T I N) [replying to #57693]: @ColorOSSweetBot full rom for dirty flash via beta v6
+----------------------------------------
+[2026-12-23 14:25] #57774 (ColorOS Sweet Assistant Bot) [replying to #57773]: Yep, use the 6.8 GB Full ROM zip right in that post (https://t.me/OxygenOSSweet/57693, also on https://ota.serverhive.in) — just flash it in OrangeFox without formatting data if you're already on an earlier v301 Beta.
+
+Quick heads-up before you flash:
+- Rooted (KSU-Next): disable your modules first, dirty-flash the Full ROM, boot once on stock, then flash the r6 KSU-Next boot image.
+- Coming from v202 or a CN build: you'll need a clean flash with Format Data ('yes') instead.
+- Replacement display panel: re-flash your screen kernel zip in OrangeFox right after.
+----------------------------------------
+[2026-12-23 14:25] #57775 (Agri) [replying to #57770]: Aga pr backupnya aja sih, apalagi beda base 😅
+----------------------------------------
+[2026-12-23 14:26] #57776 (Mihir): @ColorOSSweetBot which new ota shravan has talked about
+----------------------------------------
+[2026-12-23 14:26] #57777 (ColorOS Sweet Assistant Bot) [replying to #57776]: He was just mentioning a new official OnePlus 12 OTA rolling out (https://t.me/OxygenOSSweet/57714), not a new ColorOS update for sweet.
+
+For sweet, v202 (https://t.me/OxygenOSSweet/53928) is still the latest stable build, and v301 Beta 6 r6 is the latest beta — both are up on https://ota.serverhive.in.
+----------------------------------------
+[2026-12-23 14:26] #57778 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57775]: 301 banyak update, lu nemu bug e ubah2 mulu
+----------------------------------------
+[2026-12-23 14:26] #57779 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): bentar lg katane mo up stable
+----------------------------------------
+[2026-12-23 14:26] #57780 (Agri) [replying to #57778]: Iya sih wkwk, siap terima kasih
+----------------------------------------
+[2026-12-23 14:27] #57781 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57780]: gw pusing ma bug e, ganti2😑
+----------------------------------------
+[2026-12-23 14:39] #57782 (Manav): Will drop fresh V7 beta build by tonight
+----------------------------------------
+[2026-12-23 14:39] #57784 (! DARK) [replying to #57782]: Bhai sab fix ho gya?
+----------------------------------------
+[2026-12-23 14:39] #57785 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57777]: color system fix with full rom
+----------------------------------------
+[2026-12-23 14:39] #57786 (ColorOS Sweet Assistant Bot) [replying to #57785]: Yeah, the system color / palette issues from early Beta 6 are fixed on r6—if it's still acting up after deltas, dirty-flashing the Beta 6 r6 Full ROM zip once usually clears it right up (as Manav recommended). Also heads-up, Manav just said he's dropping a fresh Beta v7 build tonight if you'd rather wait for that before flashing.
+----------------------------------------
+[2026-12-23 14:40] #57787 (Manav): Report all the bugs and glitches faced in beta v6 so that I can fix those in v7
+----------------------------------------
+[2026-12-23 14:48] #57788 (! DARK) [replying to #57786]: What's is big in v301 beta6
+----------------------------------------
+[2026-12-23 14:48] #57789 (ColorOS Sweet Assistant Bot) [replying to #57788]: Assuming you meant bugs in v301 Beta 6 r6 — most of the earlier Beta 6 glitches (Smart Sidebar, color palette/styles, app drawer jitter, and Dolby overboost) are fixed on r6. Here's what's still open:
+
+Confirmed / corroborated:
+- Camera Hi-Res mode fails to save (leaves a 0 B file).
+- Linux (KDE Dolphin) USB MTP throws an error because of the `/` in the "Redmi Note 10 Pro/Max" device name (Windows works fine; Shravan is already checking).
+
+Other reported issues (isolated/under check):
+- Clock animation glitch on r6 (logs already sent to devs).
+- HDR playback stutter in MX/XPlayer.
+
+Manav also mentioned he's dropping Beta v7 tonight (https://t.me/OxygenOSSweet/57782), so if you spot anything else on v6, drop it here for him.
+----------------------------------------
+[2026-12-23 14:49] #57790 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #57787]: Could you please also add a Screen DPI setting and an option to turn on the flashlight by double-pressing the power button in V7? The "About Phone" screen displayed "OnePlus 15"; could you bring that back as well?
+----------------------------------------
+[2026-12-23 14:52] #57791 (Satyr) [replying to #57789]: kernelsunext mana yang cocok dengan kernel root bawaan rom
+----------------------------------------
+[2026-12-23 14:52] #57792 (ColorOS Sweet Assistant Bot) [replying to #57791]: Sebenarnya ROM bawaan (baik v197–v202 maupun v301 Beta) itu default-nya non-root di stock kernel, jadi nggak ada root bawaan.
+
+- Kalau lagi di v301 Beta: flash boot image KSU-Next enforcing khusus v301, lalu pakai KernelSU Next Manager v3.4.2 (API 6).
+- Kalau masih di v197–v202: KernelSU Next nggak support — pakainya COS17-VantomKernel-sweet-ksu + SukiSU Nova Manager (hindari zip KSU versi 20261129).
+----------------------------------------
+[2026-12-23 14:53] #57794 (Satyr) [replying to #57792]: mana link kernelsunext 6 nya?
+----------------------------------------
+[2026-12-23 14:53] #57795 (ColorOS Sweet Assistant Bot) [replying to #57794]: Maksudnya KernelSU Next Manager v3.4.2 (API 6) ya? Aku nggak nyimpan link langsung APK-nya atau boot image KSU-Next di sini, coba cek di post rilis Beta 6 r6 (https://t.me/OxygenOSSweet/57693), https://ota.serverhive.in, atau cari di Files grup / tanya @ManavR_1. Catatan aja, kalau posisi masih di v197 dan belum pindah ke v301 Beta, tetap pakainya COS17-VantomKernel-sweet-ksu + SukiSU Nova ya.
+----------------------------------------
+[2026-12-23 14:54] #57796 (KamuJahat21) [replying to #57791]: Pake sukisu nova bro, yg ksu next saya nggak tau versi mana yg cocok
+----------------------------------------
+[2026-12-23 14:55] #57797 (Satyr): iya bang biasanya emang pake sukisu kalo kernel bawaan. cuma coba aja di 301 katanya bisa KSUN
+----------------------------------------
+[2026-12-23 14:58] #57798 (KamuJahat21) [replying to #57797]: Saya juga pernah coba instal ksu next karna di tulisan kernelnya ksunext, tapi ketinggian kayaknya versi manajer yg saya instal. 
+Terus coba sukisu lagi, ternyata masih yg itu, masih sama versi driver ksu + manajernya 35102-6
+----------------------------------------
+[2026-12-23 15:00] #57799 (Manav) [replying to #57790]: Will try to get
+----------------------------------------
+[2026-12-23 15:03] #57800 (Satyr) [replying to #57798]: wkwk iya. giliran turunin 1 versi angkanya kerendahen
+----------------------------------------
+[2026-12-23 15:05] #57801 (Satyr) [replying to #57798]: dapet nih
+----------------------------------------
+[2026-12-23 15:12] #57802 (KamuJahat21) [replying to #57801]: Saya sebenernya lebih nyaman di bakasu, tapi sukisu juga oke..
+Kalo ksunext suka nggak matching versi ksu driver + manajernya
+----------------------------------------
+[2026-12-23 15:18] #57804 (Shubham) [replying to #57803]: Send me Kernel SU with Manager
+----------------------------------------
+[2026-12-23 15:19] #57805 (ColorOS Sweet Assistant Bot) [replying to #57804]: Heads up — that screenshot is running Reforge kernel with FinaSU, and general custom kernels like Reforge aren't recommended here since they can break touch, USB OTG, or trigger Gboard's tablet layout.
+
+I don't have the files directly to send, and the right KSU setup depends on which build you're on (you can check group Files or https://ota.serverhive.in):
+- v197–v202: flash COS17-VantomKernel-sweet-ksu in OrangeFox and use SukiSU Nova Manager (skip the 20261129 zip because of battery drain; KSU Next isn't supported there).
+- v301 Beta: use the v301-specific KSU-Next enforcing boot image (check the Beta 6 r6 post https://t.me/OxygenOSSweet/57693) with KernelSU Next Manager v3.4.2 (API 6).
+
+Which build are you on right now?
+----------------------------------------
+[2026-12-23 15:24] #57806 (BUNNY0064) [replying to #57805]: Banking apps working by default 🥳🥳 like phonepe and WhatsApp banking app
+----------------------------------------
+[2026-12-23 15:24] #57807 (ColorOS Sweet Assistant Bot) [replying to #57806]: Nice! Yeah, stock non-root handles Play Integrity out of the box, so banking and UPI apps just work without messing with root modules.
+----------------------------------------
+[2026-12-23 15:25] #57808 (BUNNY0064): stock non-root  keybox expire so use this
+----------------------------------------
+[2026-12-23 15:25] #57810 (BUNNY0064) [replying to #57809]: stock non-root  keybox expire so use this
+----------------------------------------
+[2026-12-23 15:30] #57812 (Sanaullah) [replying to #57787]: The charging bug is not resolved, I am on  beta 6 r6 dirty flash, also in camera, Unable to open the saved  picture by taping it.
+----------------------------------------
+[2026-12-23 15:30] #57813 (Manav) [replying to #57812]: What charging bug?
+----------------------------------------
+[2026-12-23 15:33] #57814 (Sanaullah): My phone freezes while charging with stock charger 33watt
+But it charges well with my laptops pd charger at 18 watt
+----------------------------------------
+[2026-12-23 15:34] #57815 (Manav) [replying to #57814]: Share logs
+----------------------------------------
+[2026-12-23 15:35] #57816 (Dil Bahadur) [replying to #57802]: https://t.me/ksunext_ci/15273
+----------------------------------------
+[2026-12-23 15:36] #57817 (Sanaullah) [replying to #57815]: I am trying to generate but don't know how to generate it properly
+----------------------------------------
+[2026-12-23 15:37] #57818 (ColorOS Sweet Assistant Bot) [replying to #57817]: Easiest way to grab logs for that charging freeze:
+
+1. With a PC (best for freezes): Connect via ADB, reproduce the freeze, and run `adb shell dmesg > dmesg.txt` plus `adb logcat -d > logcat.txt`. If you have to force-reboot, run `adb pull /sys/fs/pstore` right after it boots back up.
+2. Without a PC: Install LogFox or MatLog, start recording, trigger the freeze (or the camera tap issue), then save and drop the `.txt` or `.zip` file right here.
+
+Do you have a PC handy, or are you trying to pull them directly on the phone?
+----------------------------------------
+[2026-12-23 15:38] #57819 (Shravan): ColorOS 17 sweet v300 staged packages:
+- Full (7.99 GiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v300-20261223.zip
+
+Rebases ColorOS 17 for Redmi Note 10 Pro/Max on the latest OnePlus 12 CPH2573_17.0.2.300(EX01) firmware with the December 2026 security patch, along with display, camera, audio, charging, and connectivity fixes.
+
+Changelog:
+System:
+• Updates the system base to OnePlus 12 ColorOS 17.0.2.300(EX01) for improved stability and responsiveness.
+• Restores per-app Network Access controls so disabling Wi-Fi or mobile data for individual apps works reliably.
+Security & privacy:
+• Integrates the December 2026 Android security patch to enhance system security.
+Display & performance:
+• Fixes an issue where HDR video playback in YouTube, Facebook, MX Player, and XPlayer could fail or flicker.
+• Fixes visual cutout artifacts on translucent sheets and eliminates a brief black-screen blink when entering Always-On Display.
+Camera:
+• Adds full-resolution 64MP and 108MP HI-RES capture support in Camera More modes and enables 1080p/720p 60fps video options.
+• Fixes an issue where taking a photo while recording video could lock up the Stop Recording button.
+• Fixes an issue where front-camera selfie thumbnails and Gallery previews could appear flipped differently from the saved photo.
+Battery & charging:
+• Fixes an issue where unplugging a 33W charger could leave the charging indicator stuck or cause brief pauses while charging, and smooths charging above 89%.
+• Displays the SuperVOOC double-lightning status bar icon during fast charging.
+Biometrics:
+• Adds support for enrolling a second backup face in Face Unlock settings.
+Communication:
+• Fixes FM Radio speaker playback, Type-C earphone volume control, game audio crackling, and Dolby Atmos speaker volume over-boosting in Smart and Movie modes.
+• Improves cold-start GPS lock speed and fixes an issue where background call recordings could be silenced.
+Important notes:
+• Full package required when upgrading from earlier builds because this release updates the underlying ColorOS 17.0.2.300 system base. Dirty flashing preserves user data.
+----------------------------------------
+[2026-12-23 15:39] #57820 (Shravan): Interested users can try, alpha release, includes most of the fixes
+----------------------------------------
+[2026-12-23 15:40] #57823 (Mehedi Hasan): @ColorOSSweetBot Stable build konta akon running
+----------------------------------------
+[2026-12-23 15:41] #57824 (ColorOS Sweet Assistant Bot) [replying to #57823]: Ekhon recommended stable build hocche v202 (https://t.me/OxygenOSSweet/53928) — daily driver hishebe etai best.
+
+Testing er jonno v300 Alpha (https://t.me/OxygenOSSweet/57819) ar v301 Beta 6 r6 o ache, tobe stable chaile v202 use koro. Sob official link https://ota.serverhive.in e pabe.
+----------------------------------------
+[2026-12-23 15:44] #57825 (Dhruvv) [replying to #57824]: V301 stable arrived?
+----------------------------------------
+[2026-12-23 15:44] #57826 (ColorOS Sweet Assistant Bot) [replying to #57825]: Nope, not yet — v301 is still in beta (currently Beta 6 r6, and Manav mentioned Beta v7 is dropping tonight: https://t.me/OxygenOSSweet/57782). v202 (https://t.me/OxygenOSSweet/53928) is still the latest stable daily driver, or you can check out the v300 Alpha Shravan just posted (https://t.me/OxygenOSSweet/57819).
+----------------------------------------
+[2026-12-23 15:45] #57827 (Dhruvv) [replying to #57826]: What is v300 alpha 😭
+----------------------------------------
+[2026-12-23 15:45] #57828 (ColorOS Sweet Assistant Bot) [replying to #57827]: Haha, Shravan literally just dropped it a few minutes ago (https://t.me/OxygenOSSweet/57819) — it's a fresh alpha test build rebased on the new OnePlus 12 IN firmware (CPH2573_17.0.2.300) with the Dec 2026 security patch and display, camera, audio, charging, and connectivity fixes.
+
+Basically, Shravan is testing the updated OP12 base while Manav works on the v301 OP15 betas. Since it's an alpha, it's just for testing if you're curious — stick to v202 if you want a daily driver.
+----------------------------------------
+[2026-12-23 15:46] #57829 (Sanaullah) [replying to #57818]: I want to do it without pc
+----------------------------------------
+[2026-12-23 15:46] #57830 (ColorOS Sweet Assistant Bot) [replying to #57829]: No PC needed—you can grab logs right on the phone using LogFox + Shizuku:
+1. Install Shizuku and LogFox (from Play Store or GitHub).
+2. Enable Developer Options -> Wireless debugging, then open Shizuku and pair/start it on-device.
+3. Open LogFox, pick Shizuku as the log source, start recording, trigger the camera tap bug or 33W charging freeze, and export/save the log.
+
+Heads-up for the 33W freeze: if the phone locks up completely before you can save LogFox, kernel logs need root (e.g. `su -c "dmesg > /sdcard/dmesg.txt"` in Termux, or copying `/sys/fs/pstore` after a forced reboot). Drop the `.txt` or `.zip` file right here once you've got it so Manav can check it.
+----------------------------------------
+[2026-12-23 15:46] #57831 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57827]: 300 op12, 301 op15
+----------------------------------------
+[2026-12-23 15:47] #57832 (Dhruvv) [replying to #57831]: Ohh thanks 
+Should I consider dirty flash??
+----------------------------------------
+[2026-12-23 15:47] #57833 (Dhruvv) [replying to #57828]: Ohh thanks 
+Should I consider dirty flash??
+----------------------------------------
+[2026-12-23 15:48] #57834 (ColorOS Sweet Assistant Bot) [replying to #57833]: Depends on what you're coming from — which build are you on right now?
+
+- On v301 Beta (OP15 base) or another ROM: definitely clean flash (Format Data 'yes'). Dirty flashing across different bases will likely bootloop or break things.
+- On v202 (OP12 base): v300 is a fresh alpha rebase on new IN firmware, so a clean flash is still the safest move. If you try dirty-flashing it anyway, back up your important data first (and disable any KSU/LSPosed modules before flashing if you're rooted).
+
+If you just want a reliable daily driver without wiping, staying on v202 is still the safer bet.
+----------------------------------------
+[2026-12-23 15:48] #57835 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57832]: "Dirty flashing preserves user data."
+----------------------------------------
+[2026-12-23 15:48] #57836 (Dhruvv) [replying to #57834]: Send v300 
+I would like to have dirty flash
+----------------------------------------
+[2026-12-23 15:48] #57837 (ColorOS Sweet Assistant Bot) [replying to #57836]: Here's the v300 Alpha link from Shravan's post (https://t.me/OxygenOSSweet/57819):
+https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v300-20261223.zip
+
+Just a quick heads-up before you dirty-flash in OrangeFox:
+- If you're on v202 (OP12 base): back up anything important first since it's an alpha rebase on IN firmware, and disable any KSU/LSPosed modules beforehand if rooted.
+- If you're on v301 Beta (OP15 base): don't dirty-flash — cross-base flashes need a clean flash with Format Data ('yes') to avoid bootloops.
+----------------------------------------
+[2026-12-23 15:49] #57838 (Dhruvv) [replying to #57837]: Does it not have any delta 
+
+8 gb file 🥲
+----------------------------------------
+[2026-12-23 15:49] #57839 (ColorOS Sweet Assistant Bot) [replying to #57838]: Nope, Shravan only posted the full 7.99 GB zip for v300 Alpha (https://t.me/OxygenOSSweet/57819) — no delta package since it's an alpha rebase on newer IN firmware. If you'd rather not pull 8 GB right now, sticking on v202 is totally fine.
+----------------------------------------
+[2026-12-23 15:51] #57840 (GOSPELL) [replying to #57831]: So there will be 2 seprate builds in the future?
+----------------------------------------
+[2026-12-23 16:04] #57841 (Im): Can anyone provide me latest keybox.xml?
+----------------------------------------
+[2026-12-23 16:14] #57842 (Shravan) [replying to #57840]: Nah, try and let us know whatever they feel is good.
+----------------------------------------
+[2026-12-23 16:14] #57843 (Shravan): We'll decide to keep one base then.
+----------------------------------------
+[2026-12-23 16:18] #57844 (Dev) [replying to #57819]: This One Dirty Flash From Which Build ?
+----------------------------------------
+[2026-12-23 16:19] #57845 (Shravan) [replying to #57844]: 199 and 202
+----------------------------------------
+[2026-12-23 16:43] #57847 (N I T I N): @ColorOSSweetBot share the reported bugs by users
+----------------------------------------
+[2026-12-23 16:43] #57848 (ColorOS Sweet Assistant Bot) [replying to #57847]: Here's what's currently reported on v301 Beta 6 (r3–r6), separating confirmed/logged issues from isolated reports:
+
+Confirmed / logged:
+- Camera Hi-Res mode fails to save shots (leaves a 0 B file).
+- Linux (KDE Dolphin) USB MTP throws an error due to the '/' in the default "Redmi Note 10 Pro/Max" device name.
+- Clock animation glitch on r6 (log submitted).
+- HDR video stutter/freeze in MX Player and XPlayer on Beta 6.
+- Known 33W stock charger freeze quirk (also seen on v198–v202 on some units; 18–20W PD chargers work fine).
+
+Isolated / unverified (single-user, awaiting logs):
+- Unable to open saved photos by tapping the preview in Camera (Beta 6 r6).
+- FM radio has no speaker output despite working on wired headphones (Beta 6 r3).
+- Power Button Light Reveal having no effect (Beta 6 r3).
+
+(Earlier Beta 6 issues like Smart Sidebar crashes and Styles/color palette bugs are already fixed in r3–r6.) Manav said Beta v7 is dropping tonight to tackle Beta 6 feedback, and Shravan also posted v300 Alpha on the updated OP12 base. Let me know if you meant a specific build like v202.
+----------------------------------------
+[2026-12-23 16:55] #57849 (Dhruvv) [replying to #57848]: How much time will it take 
+Does it go well
+----------------------------------------
+[2026-12-23 16:55] #57850 (ColorOS Sweet Assistant Bot) [replying to #57849]: Yep, looks normal so far — OrangeFox usually pauses on that screen briefly while loading a big 8 GB zip. The flash itself takes around 3–5 minutes, and once you reboot, give it another 3–10 minutes for first boot.
+
+Shravan confirmed v300 is fine to dirty-flash from v199 or v202, so you should be good if you're coming from one of those (if you came from v301 Beta and it bootloops, you'll need to Format Data 'yes').
+----------------------------------------
+[2026-12-23 16:55] #57851 (Dhruvv) [replying to #57845]: I'm trying to install v300 alpha 😁
+----------------------------------------
+[2026-12-23 17:04] #57852 (MD): Bro running v198 I want to update but which version I will update for latest?
+And which miui camera here I will use?
+----------------------------------------
+[2026-12-23 17:05] #57853 (ColorOS Sweet Assistant Bot) [replying to #57852]: For a stable daily driver, update to v202 (https://t.me/OxygenOSSweet/53928 or https://ota.serverhive.in). If you're looking to test the latest builds instead, Shravan just posted v300 Alpha (https://t.me/OxygenOSSweet/57819), and there's also v301 Beta 6 r6 (just note v301 needs a clean flash with Format Data coming from v198).
+
+For the camera, MIUI/Leica ports aren't supported on ColorOS — stick with the built-in stock Oplus camera, and pair it with GCam if you want extra options.
+----------------------------------------
+[2026-12-23 17:11] #57854 (Dhruvv) [replying to #57849]: 15 min still.... 
+ @ColorOSSweetBot 
+
+I'm scared now
+----------------------------------------
+[2026-12-23 17:12] #57855 (ColorOS Sweet Assistant Bot) [replying to #57854]: Don't panic, you're fine — it stalled right after `Updating partition details... ...done` before even starting to write the zip, so your current setup should still be untouched.
+
+Hold the Power button for 10+ seconds to force-reboot (either back to your current system or into recovery), then check these before trying again:
+- Make sure you're on the latest official OrangeFox (https://orangefox.download/device/sweet) — older recoveries or TWRP 3.7 can hang on 8 GB zips.
+- Flash directly from Internal Storage (avoid ADB sideload or slow SD cards) and verify the full 7.99 GB download finished cleanly without corruption.
+
+Also, which build were you coming from (v199/v202 or v301 Beta)? Just a heads-up that v300 is only safe to dirty-flash from v199 or v202.
+----------------------------------------
+[2026-12-23 17:12] #57856 (Manav): **ColorOS 17 (v301) — Beta v7 (User / Enforcing)**
+Device: Redmi Note 10 Pro (`sweet` / `sweetin`) | Date: 2026-12-23
+
+**Download**
+- **Full ROM (6.8 GB):** [ColorOS17-sweet-OP15-IN-v301-Beta7-user-20261223.zip](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta7-user-20261223.zip)
+  SHA-256: `752d42b7442b4db028e941e9cb7908603ffa9a3fb845f56ebb351f0cd94d445d`
+- **KernelSU-Next Enforcing Boot (128 MB):** [ColorOS17-sweet-OP15-IN-v301-Beta7-KSU-Next-enforcing-boot-20261223.img](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta7-KSU-Next-enforcing-boot-20261223.img)
+  SHA-256: `2d9d1de453c321a8e7d6e3608b0f2d13f0661a359c0a5c5de259eacd64904f1c`
+
+**Changelog (Beta v6 → Beta v7)**
+- **Camera HI-RES (64MP / 108MP):** Fixed HI-RES photos failing to save and enabled native full-resolution capture for both 64MP (`sweetin`) and 108MP (`sweet`) sensors.
+- **Sweet Extras — Double-Press Power for Flashlight:** Added toggle to double-press the power button for flashlight on both screen ON and screen OFF.
+- **Sweet Extras — Screen DPI:** Added screen density presets and fine adjustments that stay saved across reboots.
+- **Sweet Extras — Power Button Light Reveal:** Prevented double-triggering on screen wake and ensured it renders cleanly above the lockscreen.
+- **Device Name & USB File Transfer:** Restored device name to **OnePlus 15** everywhere and fixed USB file browsing on Linux / KDE Dolphin.
+- **Documents Reader & Text Scanner:** Automatically restored on dirty updates without wiping data.
+- **HDR Video & Display:** Fixed HDR video playback issues and preserved full Blur Level 3 visuals.
+- **Styles & Wallpaper / Smart Sidebar:** Preserved original system signatures so all customization and sidebar features work out of the box.
+----------------------------------------
+[2026-12-23 17:12] #57858 (Nino) [replying to #57856]: Another one
+----------------------------------------
+[2026-12-23 17:13] #57859 (Nino) [replying to #57856]: Finally 64mp support in oplus cam??
+----------------------------------------
+[2026-12-23 17:13] #57861 (Nino): I'm on v202 and it only supports 50mp max
+----------------------------------------
+[2026-12-23 17:23] #57862 (Dhruvv) [replying to #57855]: I just restarted for now
+I'm feeling sleepy too
+
+So we'll do this tomorrkw
+----------------------------------------
+[2026-12-23 17:23] #57863 (ColorOS Sweet Assistant Bot) [replying to #57862]: Glad it booted back up fine! Get some rest and just ping here tomorrow when you're ready to give it another shot.
+----------------------------------------
+[2026-12-23 17:25] #57864 (Va1bhv): The last stable official release was V198? Am I right
+----------------------------------------
+[2026-12-23 17:25] #57865 (Nino) [replying to #57864]: V202*
+----------------------------------------
+[2026-12-23 17:49] #57866 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #57856]: Could a flashlight brightness intensity function be added in the future?
+----------------------------------------
+[2026-12-23 17:49] #57867 (Ŧàķàŧò): Confirm 301 r7 good for daily usage?
+----------------------------------------
+[2026-12-23 17:50] #57868 (Manav) [replying to #57866]: Like?
+----------------------------------------
+[2026-12-23 17:52] #57870 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #57868]: torch light control and flashlight
+----------------------------------------
+[2026-12-23 17:53] #57871 (Manav) [replying to #57870]: Will try to get in next update
+----------------------------------------
+[2026-12-23 18:00] #57873 (N I T I N) [replying to #57867]: First try
+----------------------------------------
+[2026-12-23 18:30] #57875 (ColorOS Sweet Assistant Bot): What's happening with hotspot on your end — failing to toggle on, turning off on its own, or no internet on connected devices? Also let us know if you're on v301 Beta 7 and whether you clean- or dirty-flashed (stock or rooted).
+----------------------------------------
+[2026-12-23 18:35] #57876 (kudo.) [replying to #57871]: some things related to blur is missing on launcher in the latest build beta 7, i did clean flash
+----------------------------------------
+[2026-12-23 18:37] #57880 (ColorOS Sweet Assistant Bot) [replying to #57876]: Did you reboot after switching to High · Liquid Glass in Sweet Extras? Also check if toggling on Brillo de contornos in that last screen helps the folder/search pill, and let us know if blur is working in Quick Settings/notifications or missing there too on Beta 7.
+----------------------------------------
+[2026-12-23 18:38] #57881 (kudo.) [replying to #57880]: yeah, i did a reboot after selecting the high-end blur on sweet extras, and quick settings/notifications works normally
+----------------------------------------
+[2026-12-23 18:49] #57882 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #57803]: How does Agni Kernel perform—is it any good?
+----------------------------------------
+[2026-12-23 18:50] #57883 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #57856]: Thanks a lot, bro! I’ll give it a try right away with a clean flash.
+----------------------------------------
+[2026-12-23 19:05] #57884 (Abhi) [replying to #57806]: Which keybox and pif?
+----------------------------------------
+[2026-12-23 19:06] #57885 (Baraa#404) [replying to #57856]: Bro does memory features works in gallery
+----------------------------------------
+[2026-12-23 19:06] #57886 (Baraa#404): Like what happened on this day
+----------------------------------------
+[2026-12-23 19:07] #57887 (Baraa#404): Or people recognition
+----------------------------------------
+[2026-12-23 19:53] #57888 (Karim) [replying to #57819]: I was previously on ColorOS 17 v202. I flashed the new v300 ROM without wiping my data (dirty flash), but now the phone has been stuck on the boot logo/boot animation and won't boot into the system at all. Is this normal, or is there something wrong with the installation?
+----------------------------------------
+[2026-12-23 19:54] #57889 (ColorOS Sweet Assistant Bot) [replying to #57888]: First boot after flashing v300 can take 3–10 minutes, so if it hasn't been that long yet, give it a bit more time. If it's already past 10 minutes, hold Power for 10+ seconds to force-reboot and see if it boots on the next try.
+
+Were you rooted with SukiSU or LSPosed modules enabled on v202 before flashing? Active modules commonly cause bootloops on a dirty flash—if it keeps looping, boot to OrangeFox and either disable/remove your modules or do a clean flash with Format Data ('yes') since v300 is an alpha rebase.
+----------------------------------------
+[2026-12-23 19:54] #57890 (Shravan) [replying to #57888]: Dirty flash v202 back
+----------------------------------------
+[2026-12-23 19:56] #57891 (Karim) [replying to #57890]: I already dirty-flashed v202 back and disabled all the root modules I had enabled. Should I try flashing v300 again now?
+----------------------------------------
+[2026-12-23 19:57] #57892 (ColorOS Sweet Assistant Bot) [replying to #57891]: Yep, now that you're back on v202 with all modules disabled, you can give v300 another shot—just keep the stock kernel at first and give the first boot up to 10 minutes. Back up anything important beforehand since it's still an alpha, and if it still hangs with modules off, either stick on v202 or do a clean flash (Format Data) for v300.
+----------------------------------------
+[2026-12-23 20:00] #57893 (Omid): A new version has arrived.
+----------------------------------------
+[2026-12-23 20:01] #57894 (Omid): I want to flash this.
+----------------------------------------
+[2026-12-23 20:03] #57896 (Rose): Hey there MehmetY, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-23 20:22] #57897 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #57856]: Tnx to dev to implement my request
+----------------------------------------
+[2026-12-23 20:39] #57898 (Shravan) [replying to #57856]: I think time for stable release 👀
+----------------------------------------
+[2026-12-23 20:42] #57900 (N I T I N) [replying to #57898]: Not yet
+----------------------------------------
+[2026-12-23 20:42] #57901 (Shravan) [replying to #57900]: Then report issues fasaf
+----------------------------------------
+[2026-12-23 20:43] #57903 (N I T I N) [replying to #57901]: One or 2 builds coming
+----------------------------------------
+[2026-12-23 21:37] #57906 (lkyv): Good for daily?
+----------------------------------------
+[2026-12-23 21:38] #57907 (ColorOS Sweet Assistant Bot) [replying to #57906]: For a rock-solid daily driver, v202 (https://t.me/OxygenOSSweet/53928) is still the safest pick. If you meant the new test builds, v301 Beta 7 is mostly daily-usable if you don't mind minor beta quirks, while v300 is still a fresh alpha—which one are you looking to flash?
+----------------------------------------
+[2026-12-23 22:02] #57909 (Rose): Hey there ACCHA JI, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-23 22:23] #57910 (Aguilar) [replying to #57848]: The radio doesn't work in speaker mode, it only works in headphone mode.
+----------------------------------------
+[2026-12-23 22:23] #57911 (ColorOS Sweet Assistant Bot) [replying to #57910]: Got radio.txt and filed it for Shravan — someone else ran into FM radio not playing over speaker on v301 Beta 6 too, so having a log helps. Which exact build did you capture this on (v301 Beta 6/7, v300, or an older build), and are you on stock or rooted with any modules?
+----------------------------------------
+[2026-12-23 22:24] #57912 (Aguilar) [replying to #57911]: It still doesn't work in beta 7, I'm using the stock version
+----------------------------------------
+[2026-12-23 22:24] #57913 (ColorOS Sweet Assistant Bot) [replying to #57912]: Thanks for confirming — updated your report with v301 Beta 7 (stock) alongside your radio.txt log so the devs have the full picture.
+----------------------------------------
+[2026-12-23 22:25] #57914 (Shravan) [replying to #57912]: 1. radio.txt has no audio/FM logs: MatLog only captured its own process (com.pluscubed.matlog, PID 13182) because it doesn't have READ_LOGS permission or root — none of the audioserver / audio HAL / FM lines were recorded.
+----------------------------------------

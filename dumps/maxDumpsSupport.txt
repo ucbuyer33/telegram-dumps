@@ -736,45 +736,45 @@ Also, try resetting api
 ----------------------------------------
 [2026-08-28 13:45] [General] #7560 (À) [replying to #7558]: I'll ask people on Android 17 if the game is supported or not.
 ----------------------------------------
-[2026-08-28 14:11] [General] #7564 (Ryou): netbpfload (pid 949) starts at 12.37s, logs kver:60c0065, detects 5 of 5: 2026Q2 api:37.0.0=3700, then goes silent
+[2026-08-28 14:11] [General] #7564 (Lugh Tuatha Dé): netbpfload (pid 949) starts at 12.37s, logs kver:60c0065, detects 5 of 5: 2026Q2 api:37.0.0=3700, then goes silent
 At 32.39s: netbpfload: 62 output lines suppressed due to ratelimiting — it wasn't hung, it was spinning and spamming errors that the kernel printk rate-limiter ate
 init's SVC_EXEC watchdog on bpfloader times out (~16s+ waited), and at 38.73s init force-reboots with reboot: Restarting system with command 'bpfloader-failed'
 The only "Call trace" in the log is a harmless scsi_device_quiesce WARNING during the UFS shutdown path triggered by that reboot — not the actual fault, just shutdown noise
 ----------------------------------------
-[2026-08-28 14:11] [General] #7565 (Ryou): How to fix
+[2026-08-28 14:11] [General] #7565 (Lugh Tuatha Dé): How to fix
 ----------------------------------------
-[2026-08-28 14:11] [General] #7566 (Ryou): My
+[2026-08-28 14:11] [General] #7566 (Lugh Tuatha Dé): My
 Kernel is 4.19
 ----------------------------------------
-[2026-08-28 14:11] [General] #7567 (Ryou): Spoofed 6.6
+[2026-08-28 14:11] [General] #7567 (Lugh Tuatha Dé): Spoofed 6.6
 ----------------------------------------
-[2026-08-28 14:11] [General] #7568 (Ryou): Bpf 5.10
+[2026-08-28 14:11] [General] #7568 (Lugh Tuatha Dé): Bpf 5.10
 ----------------------------------------
-[2026-08-28 14:11] [General] #7569 (Ryou): But wont boot a17 hos4
+[2026-08-28 14:11] [General] #7569 (Lugh Tuatha Dé): But wont boot a17 hos4
 ----------------------------------------
 [2026-08-28 14:13] [General] #7570 (maxDumpsSupport) [replying to #7566]: Idk. I am not kernel dev
 ----------------------------------------
-[2026-08-28 14:13] [General] #7571 (Ryou) [replying to #7570]: Oh ok
+[2026-08-28 14:13] [General] #7571 (Lugh Tuatha Dé) [replying to #7570]: Oh ok
 ----------------------------------------
-[2026-08-28 14:13] [General] #7572 (Ryou) [replying to #7570]: U boot hos4?
+[2026-08-28 14:13] [General] #7572 (Lugh Tuatha Dé) [replying to #7570]: U boot hos4?
 ----------------------------------------
-[2026-08-28 14:13] [General] #7573 (Ryou): What kernel version on your device?
+[2026-08-28 14:13] [General] #7573 (Lugh Tuatha Dé): What kernel version on your device?
 ----------------------------------------
 [2026-08-28 14:13] [General] #7574 (maxDumpsSupport) [replying to #7573]: 4.14
 ----------------------------------------
-[2026-08-28 14:14] [General] #7575 (Ryou) [replying to #7574]: My 4.19
+[2026-08-28 14:14] [General] #7575 (Lugh Tuatha Dé) [replying to #7574]: My 4.19
 ----------------------------------------
-[2026-08-28 14:14] [General] #7576 (Ryou) [replying to #7574]: U boot hos4?
+[2026-08-28 14:14] [General] #7576 (Lugh Tuatha Dé) [replying to #7574]: U boot hos4?
 ----------------------------------------
 [2026-08-28 14:14] [General] #7577 (maxDumpsSupport) [replying to #7565]: You can ask a kernel dev @MasMasBertelur
 ----------------------------------------
 [2026-08-28 14:14] [General] #7578 (maxDumpsSupport) [replying to #7576]: Yes. 4.14 vndk 30
 ----------------------------------------
-[2026-08-28 14:15] [General] #7579 (Ryou) [replying to #7578]: Oh u didn't pathch tethering apex?
+[2026-08-28 14:15] [General] #7579 (Lugh Tuatha Dé) [replying to #7578]: Oh u didn't pathch tethering apex?
 ----------------------------------------
 [2026-08-28 14:15] [General] #7580 (Kamilek🇵🇱) [replying to #7564]: Bpf issue
 ----------------------------------------
-[2026-08-28 14:15] [General] #7581 (Ryou) [replying to #7580]: Yes how to fix
+[2026-08-28 14:15] [General] #7581 (Lugh Tuatha Dé) [replying to #7580]: Yes how to fix
 ----------------------------------------
 [2026-08-28 14:15] [General] #7582 (Kamilek🇵🇱) [replying to #7579]: Not needed for A17
 ----------------------------------------
@@ -782,7 +782,7 @@ Kernel is 4.19
 ----------------------------------------
 [2026-08-28 14:16] [General] #7584 (Kamilek🇵🇱): Ported for mi 10
 ----------------------------------------
-[2026-08-28 14:16] [General] #7585 (Ryou): Oh ok
+[2026-08-28 14:16] [General] #7585 (Lugh Tuatha Dé): Oh ok
 ----------------------------------------
 [2026-08-28 15:27] [General] #7591 (seif) [replying to #7541]: no its megaxomen .almost the best hyperos3 port for sweet but its old now
 ----------------------------------------
@@ -15506,4 +15506,36 @@ TEST
 [2026-12-23 11:53] [Topic #5466] #17252 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #17251]: Cuz he want testers (people who use sweet as secondary device) the dev has some imp files on his sweet (ofc rom files) so he Don't wanna lose that data
 ----------------------------------------
 [2026-12-23 11:54] [Topic #5466] #17254 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #17242]: Delete this msg bruh
+----------------------------------------
+[2026-12-23 13:21] [General] #17255 (Rose): Hey there DANNA MORA, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-23 13:35] [General] #17256 (Rose): Hey there malle, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-23 14:24] [General] #17258 (Rose): Hey there Marce, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-23 14:43] [General] #17259 (Aman) [replying to #17236]: Install process
+----------------------------------------
+[2026-12-23 14:44] [General] #17260 (Aman) [replying to #17237]: 2 file install process
+----------------------------------------
+[2026-12-23 14:46] [General] #17261 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #17260]: https://t.me/maxDumpsSupport/1/17239
+
+Watch the video and combine both files using mt manager then flash the combined zip in ofox
+----------------------------------------
+[2026-12-23 14:50] [General] #17263 (Aman): Combinar apk name
+----------------------------------------
+[2026-12-23 15:00] [General] #17265 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #17264]: Or just download the rom from here
+
+https://t.me/maxDumpsSupport/480/17134
+----------------------------------------
+[2026-12-23 15:02] [Topic #5466] #17266 (muneer): IR remote doesn't work
+----------------------------------------
+[2026-12-23 15:13] [Topic #5466] #17268 (Maťo): Can I pay by card with this ROM? Does it have Strong Integrity?
+----------------------------------------
+[2026-12-23 15:14] [Topic #5466] #17269 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #17268]: Not possible
+----------------------------------------
+[2026-12-23 15:20] [General] #17272 (Rose) [replying to #17270]: Reported [DANNA MORA](tg://user?id=1598132574) [`1598132574`] to admins.[​](tg://user?id=8231198998)[​](tg://user?id=2016283320)[​](tg://user?id=5425061274)[​](tg://user?id=5793222574)​
+----------------------------------------
+[2026-12-23 15:52] [General] #17275 (Rose): Hey there Joey, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-23 17:10] [General] #17277 (Rose): Hey there Rizqi, and welcome to MaxDumps Support! How are you?
 ----------------------------------------
