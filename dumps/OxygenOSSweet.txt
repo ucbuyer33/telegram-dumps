@@ -571,7 +571,7 @@ Automated blocklist action, due to a match on: `update`
 ----------------------------------------
 [2026-11-23 18:14] #42922 (Rose): Hey there Abd, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
-[2026-11-23 18:14] #42923 (-) [replying to #42909]: Bro, I actually have a much better solution for this. I've developed my own Zygisk-based module called RenderSwitcher, which is available in one of my GitHub repositories.
+[2026-11-23 18:14] #42923 (EXLOUD〤ꠋꠋꠋꠋꠋꠋꠋꠋꠋ.ٖٖٖٖٖٖٖ) [replying to #42909]: Bro, I actually have a much better solution for this. I've developed my own Zygisk-based module called RenderSwitcher, which is available in one of my GitHub repositories.
 
 The main problem with forcing a single renderer globally is that not every app is fully compatible with SkiaVK. Different apps have different rendering requirements, and forcing Vulkan everywhere can introduce graphical glitches.
 
@@ -603,7 +603,7 @@ In other words, you can use one renderer system-wide and automatically use a dif
 ----------------------------------------
 [2026-11-23 18:19] #42938 (yol): because i always found that bug on rui 7 port, cos 16 port, and oos port
 ----------------------------------------
-[2026-11-23 18:19] #42939 (-): https://github.com/EXLOUD/Render-Switcher
+[2026-11-23 18:19] #42939 (EXLOUD〤ꠋꠋꠋꠋꠋꠋꠋꠋꠋ.ٖٖٖٖٖٖٖ): https://github.com/EXLOUD/Render-Switcher
 ----------------------------------------
 [2026-11-23 18:20] #42940 (bobobob): Very good rom thanks
 ----------------------------------------
@@ -1505,7 +1505,7 @@ Should I change?
 ----------------------------------------
 [2026-11-24 10:26] #43504 (Rose): Hey there R, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
-[2026-11-24 10:28] #43505 (-): Where new build?
+[2026-11-24 10:28] #43505 (EXLOUD〤ꠋꠋꠋꠋꠋꠋꠋꠋꠋ.ٖٖٖٖٖٖٖ): Where new build?
 ----------------------------------------
 [2026-11-24 10:28] #43506 (Prime 𓊈𝑽꯭𝑰꯭𝑷ࠡࠡࠡࠡࠢ𓊉): The OTA update is not coming to my device
 ----------------------------------------
@@ -1992,9 +1992,9 @@ YouTube module
 ----------------------------------------
 [2026-11-24 17:16] #43815 (Rose): Hey there ˙·٠•●♥️𝐒.​𝐉𝐚𝐯𝐚𝐝♥️●•٠·˙, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
-[2026-11-24 17:21] #43816 (-) [replying to #43808]: ? Link sir
+[2026-11-24 17:21] #43816 (EXLOUD〤ꠋꠋꠋꠋꠋꠋꠋꠋꠋ.ٖٖٖٖٖٖٖ) [replying to #43808]: ? Link sir
 ----------------------------------------
-[2026-11-24 17:22] #43817 (-): Anyone ayy
+[2026-11-24 17:22] #43817 (EXLOUD〤ꠋꠋꠋꠋꠋꠋꠋꠋꠋ.ٖٖٖٖٖٖٖ): Anyone ayy
 ----------------------------------------
 [2026-11-24 17:22] #43819 (Håsàn): pls fix this bug , can not change mobile network
 ----------------------------------------
@@ -2082,7 +2082,7 @@ It Will Good For Play Integrity Fix And All.
 ----------------------------------------
 [2026-11-24 18:08] #43867 (~rudra© ™ (remind for study)): I know he's a huge troll I asked if he's the developmer he said no even when he developed
 ----------------------------------------
-[2026-11-24 18:15] #43868 (-) [replying to #43544]: Y can install spoof module guy
+[2026-11-24 18:15] #43868 (EXLOUD〤ꠋꠋꠋꠋꠋꠋꠋꠋꠋ.ٖٖٖٖٖٖٖ) [replying to #43544]: Y can install spoof module guy
 ----------------------------------------
 [2026-11-24 18:21] #43869 (Mahmoud) [replying to #43822]: ????
 ----------------------------------------
@@ -10823,13 +10823,13 @@ Which recovery are you using, and did you do a full Format Data (typing 'yes', n
 ----------------------------------------
 [2026-11-29 17:21] #47830 (Shiven rawat) [replying to #47827]: I was in older version
 ----------------------------------------
-[2026-11-29 17:21] #47831 (-) [replying to #47828]: It's not problem rom
+[2026-11-29 17:21] #47831 (EXLOUD〤ꠋꠋꠋꠋꠋꠋꠋꠋꠋ.ٖٖٖٖٖٖٖ) [replying to #47828]: It's not problem rom
 ----------------------------------------
 [2026-11-29 17:21] #47832 (Amal): Flash from sd card
 ----------------------------------------
 [2026-11-29 17:21] #47833 (Shiven rawat) [replying to #47831]: Then
 ----------------------------------------
-[2026-11-29 17:21] #47834 (-): Issues from your side
+[2026-11-29 17:21] #47834 (EXLOUD〤ꠋꠋꠋꠋꠋꠋꠋꠋꠋ.ٖٖٖٖٖٖٖ): Issues from your side
 ----------------------------------------
 [2026-11-29 17:22] #47835 (Amal) [replying to #47828]: Format data will solve issue
 ----------------------------------------
@@ -10839,7 +10839,7 @@ Which recovery are you using, and did you do a full Format Data (typing 'yes', n
 ----------------------------------------
 [2026-11-29 17:24] #47839 (Shiven rawat) [replying to #47838]: 4 gb limit
 ----------------------------------------
-[2026-11-29 17:24] #47841 (-): If you have a data mounting issue and nothing helps:
+[2026-11-29 17:24] #47841 (EXLOUD〤ꠋꠋꠋꠋꠋꠋꠋꠋꠋ.ٖٖٖٖٖٖٖ): If you have a data mounting issue and nothing helps:
 
 I recommend doing a full reflash to MIUI 14 using CleanAll, WITHOUT relocking the bootloader. Then follow these steps:
 
@@ -10853,7 +10853,7 @@ I recommend doing a full reflash to MIUI 14 using CleanAll, WITHOUT relocking th
 
 Note: Format Data erases everything on your phone, so back up your files first.
 ----------------------------------------
-[2026-11-29 17:25] #47842 (-): I write working instruction for this situation
+[2026-11-29 17:25] #47842 (EXLOUD〤ꠋꠋꠋꠋꠋꠋꠋꠋꠋ.ٖٖٖٖٖٖٖ): I write working instruction for this situation
 ----------------------------------------
 [2026-11-29 17:25] #47843 (Shiven rawat): Let's see it works
 ----------------------------------------
@@ -10863,7 +10863,7 @@ Do you have a PC handy? If yes, boot to fastboot and run `fastboot erase userdat
 ----------------------------------------
 [2026-11-29 17:26] #47845 (ColorOS Sweet Assistant Bot) [replying to #47827]: Yes, if you're coming from an AOSP ROM, flash the latest standalone Global MIUI 14 firmware zip first before clean flashing ColorOS (you don't need the full MIUI ROM). If you're already on an older ColorOS build, you don't need to flash firmware again.
 ----------------------------------------
-[2026-11-29 17:26] #47846 (-): It's instruction write for vayu aka Poco x3 pro but it's equivalent
+[2026-11-29 17:26] #47846 (EXLOUD〤ꠋꠋꠋꠋꠋꠋꠋꠋꠋ.ٖٖٖٖٖٖٖ): It's instruction write for vayu aka Poco x3 pro but it's equivalent
 ----------------------------------------
 [2026-11-29 17:27] #47847 (Im_not) [replying to #47845]: I came from cr droid facing no issues
 ----------------------------------------
@@ -10871,7 +10871,7 @@ Do you have a PC handy? If yes, boot to fastboot and run `fastboot erase userdat
 ----------------------------------------
 [2026-11-29 17:28] #47849 (Im_not): My fingerprint said miui 14 so I just flashed the coloros
 ----------------------------------------
-[2026-11-29 17:29] #47850 (-): Assistant work on Claude , ChatGPT or maybe DeepSeek ?? Interesting
+[2026-11-29 17:29] #47850 (EXLOUD〤ꠋꠋꠋꠋꠋꠋꠋꠋꠋ.ٖٖٖٖٖٖٖ): Assistant work on Claude , ChatGPT or maybe DeepSeek ?? Interesting
 ----------------------------------------
 [2026-11-29 17:30] #47851 (OxygenOSSweet): 198 is insane
 ----------------------------------------
@@ -18314,7 +18314,7 @@ I installed this rom on 4 Dec.k
 ----------------------------------------
 [2026-12-08 06:31] #51070 (Lutfi): Best rom 😍
 ----------------------------------------
-[2026-12-08 06:32] #51071 (-): ios like , but it's glass not recommended for rn10 pro
+[2026-12-08 06:32] #51071 (EXLOUD〤ꠋꠋꠋꠋꠋꠋꠋꠋꠋ.ٖٖٖٖٖٖٖ): ios like , but it's glass not recommended for rn10 pro
 ----------------------------------------
 [2026-12-08 06:34] #51073 (Rose): Hey there Marcin305, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
@@ -20083,7 +20083,7 @@ After that, clear Google Play Store data and reboot so it refreshes certificatio
 ----------------------------------------
 [2026-12-12 01:45] #51884 (Rose): Hey there LynSnøw | RN10P, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
-[2026-12-12 02:09] #51885 (-): **New Revert Debloater ColorOS**
+[2026-12-12 02:09] #51885 (EXLOUD〤ꠋꠋꠋꠋꠋꠋꠋꠋꠋ.ٖٖٖٖٖٖٖ): **New Revert Debloater ColorOS**
 
 Changelogs:
 Apps not found in ColorOS 17 have been removed from the list
@@ -20092,7 +20092,7 @@ Apps not found in ColorOS 17 have been removed from the list
 
 👑 @freesoft_android 👍 @LeanTuPapi ✅
 ----------------------------------------
-[2026-12-12 02:09] #51886 (-) [replying to #51885]: Working:
+[2026-12-12 02:09] #51886 (EXLOUD〤ꠋꠋꠋꠋꠋꠋꠋꠋꠋ.ٖٖٖٖٖٖٖ) [replying to #51885]: Working:
 Share screen (cast)
 Game Assistant
 Dynamic Island
@@ -21859,7 +21859,7 @@ But, i think op15 base smoother than op12.
 ----------------------------------------
 [2026-12-14 03:00] #52735 (Dhruvv) [replying to #52731]: It's not mine lol.
 ----------------------------------------
-[2026-12-14 03:05] #52737 (-): #ColorOS #Port #Marble
+[2026-12-14 03:05] #52737 (EXLOUD〤ꠋꠋꠋꠋꠋꠋꠋꠋꠋ.ٖٖٖٖٖٖٖ): #ColorOS #Port #Marble
 ColorOS 17 | Android 17
 Updated: 26/10/04
 
@@ -21878,13 +21878,13 @@ By @LazyBones_LZY
 Follow @lzyport
 Join @lzychat
 ----------------------------------------
-[2026-12-14 03:06] #52738 (-): Maybe it's helping for porting COS for rn10pro
+[2026-12-14 03:06] #52738 (EXLOUD〤ꠋꠋꠋꠋꠋꠋꠋꠋꠋ.ٖٖٖٖٖٖٖ): Maybe it's helping for porting COS for rn10pro
 ----------------------------------------
 [2026-12-14 03:08] #52739 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #52735]: Why you posted?😂
 ----------------------------------------
 [2026-12-14 03:09] #52740 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #52738]: New to the community??
 ----------------------------------------
-[2026-12-14 03:21] #52742 (-) [replying to #52740]: You mean this group?
+[2026-12-14 03:21] #52742 (EXLOUD〤ꠋꠋꠋꠋꠋꠋꠋꠋꠋ.ٖٖٖٖٖٖٖ) [replying to #52740]: You mean this group?
 ----------------------------------------
 [2026-12-14 03:29] #52744 (⚡𝗧𝗔𝗡𝗗𝗢𝗕): Facing problem like that, 
 Installing apk
@@ -26134,7 +26134,7 @@ Seamless AOD also runs its transition right when you hit the power button, so te
 ----------------------------------------
 [2026-12-17 22:03] #54541 (Rose): Hey there adii.​, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
-[2026-12-18 00:26] #54542 (-): **OnePlus Launcher Liquid Dock** **module**
+[2026-12-18 00:26] #54542 (EXLOUD〤ꠋꠋꠋꠋꠋꠋꠋꠋꠋ.ٖٖٖٖٖٖٖ): **OnePlus Launcher Liquid Dock** **module**
 
 __Works on ColorOs17__
 
@@ -33388,4 +33388,528 @@ If Smart Sidebar is acting up or warming the phone in the meantime, you can disa
 [2026-12-23 04:16] #57512 (Aguilar) [replying to #57508]: The same thing happened to me with the deltas when updating from the same storage, that's why I chose to do it from the PC and I didn't encounter the errors that many others had.
 ----------------------------------------
 [2026-12-23 04:19] #57514 (N I T I N) [replying to #57513]: Noice 👌
+----------------------------------------
+[2026-12-23 04:34] #57515 (Aguilar): The only visual bug there is, I don't know if this is normal in performance mode, is this thing with the bar that becomes transparent
+----------------------------------------
+[2026-12-23 04:35] #57516 (ColorOS Sweet Assistant Bot) [replying to #57515]: Can't watch video clips directly here — could you drop a quick screenshot or let me know which bar is turning transparent (status bar, nav bar, or the Game Assistant bar)? Also let me know if this is after moving to v301 Beta 6 r2 and whether you've got Blur toggled on in Sweet Extras.
+----------------------------------------
+[2026-12-23 04:39] #57517 (N I T I N) [replying to #57515]: Ah this happened again
+----------------------------------------
+[2026-12-23 04:39] #57518 (N I T I N): **Beta v6 Hotfix Delta (33 MB):** [Download](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta6-20261222-to-20261223-r2-hotfix-delta.zip)
+__(For users on the first Beta v6 build)__
+
+- Fixes Smart Sidebar crash
+- Fixes Colors, icon size/style & Control Center palette
+- Fixes Power Button Light Reveal
+----------------------------------------
+[2026-12-23 04:39] #57519 (N I T I N) [replying to #57518]: [Aguilar](tg://user?id=7649473965) flash this
+----------------------------------------
+[2026-12-23 04:41] #57520 (N I T I N) [replying to #57518]: @ColorOSSweetBot flash via recovery or local update
+----------------------------------------
+[2026-12-23 04:41] #57521 (Jack vanguard) [replying to #57515]: Try flash delta fix
+----------------------------------------
+[2026-12-23 04:41] #57522 (ColorOS Sweet Assistant Bot) [replying to #57520]: Either works if you're non-root on the stock kernel and on the first Beta 6 build — you can use Local Install in Software Update or flash it directly in OrangeFox (no Format Data needed).
+
+Just keep in mind:
+- If you're rooted (KSU) or modified anything in system/vendor, deltas will fail with E3001 — disable modules and dirty-flash the full Beta 6 r2 zip in OrangeFox instead.
+- If you already flashed Beta 6 r2, skip this delta (it's only for the first Beta 6 build).
+----------------------------------------
+[2026-12-23 04:42] #57523 (Aguilar) [replying to #57519]: ok bro
+----------------------------------------
+[2026-12-23 04:43] #57524 (Aguilar) [replying to #57521]: Is it the performance mode?
+----------------------------------------
+[2026-12-23 04:47] #57525 (kuraiblade09): @ColorOSSweetBot  is new stable rom available
+----------------------------------------
+[2026-12-23 04:47] #57527 (ColorOS Sweet Assistant Bot) [replying to #57525]: Not yet — v202 (https://t.me/OxygenOSSweet/53928) is still the latest stable daily driver on https://ota.serverhive.in.
+
+Updates are beta-only right now during the base transition (Manav just dropped v301 Beta 6, planned as the final beta), so hang tight on v202 if you're waiting for the stable v301 release.
+----------------------------------------
+[2026-12-23 04:48] #57528 (N I T I N) [replying to #57513]: @kudodpkg kudo 🚀
+----------------------------------------
+[2026-12-23 04:49] #57529 (Aguilar) [replying to #57526]: In those modes it shows up fine for me, but in performance I'm not on rev2
+----------------------------------------
+[2026-12-23 04:50] #57530 (Aguilar): I'm on rev2 xD
+----------------------------------------
+[2026-12-23 05:01] #57531 (kudo.): dayummmn
+----------------------------------------
+[2026-12-23 05:20] #57534 (kudo.) [replying to #57518]: where i can find the full zip to clean flash and try if it works now
+----------------------------------------
+[2026-12-23 05:20] #57535 (kudo.): cuz already flash the delta and still the same
+----------------------------------------
+[2026-12-23 05:21] #57537 (ColorOS Sweet Assistant Bot) [replying to #57534]: You can grab the full ROM zips at https://ota.serverhive.in (or search Manav's Beta 6 r2 post in chat). Honestly though, @MilleniumID already tried both the hotfix delta and the full Beta 6 r2 zip on stock non-root and ran into the exact same Styles & Wallpaper + Smart Sidebar issue, so a clean flash probably won't fix it right now. Manav already has your editor_apply.log, so I'd hold off on wiping unless you just want a fresh start.
+----------------------------------------
+[2026-12-23 05:32] #57538 (Millenium): @ColorOSSweetBot found a new bug. can't change font in theme store
+----------------------------------------
+[2026-12-23 05:32] #57539 (ColorOS Sweet Assistant Bot) [replying to #57538]: What happens when you try to change it — does Theme Store throw an error/region prompt, or does it download and just stay on the default font after tapping Apply? If it's silently failing to apply on Beta 6 r2, it might be tied to the same customization bug affecting Styles & Wallpaper right now.
+----------------------------------------
+[2026-12-23 05:33] #57541 (ColorOS Sweet Assistant Bot) [replying to #57540]: Got it, Theme Store is throwing "Failed to apply (-7)" there. Try clearing Theme Store's app data, deleting that font, and redownloading it — and check if applying a regular theme works or throws -7 too. If it still fails after clearing data, it's likely tied to the same customization apply bug already happening on Beta 6 r2.
+----------------------------------------
+[2026-12-23 05:36] #57542 (Millenium) [replying to #57541]: already clear data theme store app, but same error persists
+----------------------------------------
+[2026-12-23 05:36] #57543 (ColorOS Sweet Assistant Bot) [replying to #57542]: Gotcha, if clearing Theme Store data didn't clear the -7 error then it's almost certainly tied to the same customization apply bug already broken on Beta 6 r2 (Manav already has logs for that). Just to narrow it down, do full themes throw -7 as well or is it only fonts? Either way, hang tight for the next fix build since Beta 6 r2 customization is borked right now.
+----------------------------------------
+[2026-12-23 05:39] #57544 (N I T I N) [replying to #57540]: Fine here
+----------------------------------------
+[2026-12-23 05:43] #57545 (kudo.) [replying to #57544]: bruh, same happening here
+----------------------------------------
+[2026-12-23 05:43] #57547 (N I T I N) [replying to #57545]: For u also ??
+----------------------------------------
+[2026-12-23 05:44] #57548 (kudo.): well, enough for today, time to sleep
+----------------------------------------
+[2026-12-23 05:44] #57549 (kudo.): and wait for a full zip to clean flash
+----------------------------------------
+[2026-12-23 05:44] #57550 (kudo.) [replying to #57547]: yeah, i'm getting error -7
+----------------------------------------
+[2026-12-23 05:44] #57551 (N I T I N) [replying to #57548]: It's morning bruh
+----------------------------------------
+[2026-12-23 05:44] #57552 (kudo.): i'm on rev 2 of beta 6
+----------------------------------------
+[2026-12-23 05:44] #57553 (N I T I N): Come on
+----------------------------------------
+[2026-12-23 05:44] #57554 (kudo.) [replying to #57551]: 1:44 am here
+----------------------------------------
+[2026-12-23 05:44] #57556 (N I T I N) [replying to #57554]: Still it's am
+----------------------------------------
+[2026-12-23 05:45] #57559 (kudo.): also, i'm testing 6.18
+----------------------------------------
+[2026-12-23 05:45] #57560 (kudo.): on the port
+----------------------------------------
+[2026-12-23 05:45] #57563 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57542]: lu beli font?
+----------------------------------------
+[2026-12-23 05:45] #57565 (N I T I N) [replying to #57562]: Sleep
+----------------------------------------
+[2026-12-23 05:45] #57567 (kudo.) [replying to #57565]: okay thenks
+----------------------------------------
+[2026-12-23 05:45] #57568 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57566]: buset, emang sih cuma 5k tp ga worth it
+----------------------------------------
+[2026-12-23 05:57] #57569 (Dev): Which One Is Smooth ?
+
+V301 Beta v6 Or V202
+----------------------------------------
+[2026-12-23 06:01] #57570 (N I T I N) [replying to #57569]: Every single one
+----------------------------------------
+[2026-12-23 06:09] #57571 (Dev) [replying to #57570]: I Flashed V6 301 Now
+
+But Not Feels Smooth As Like V198
+----------------------------------------
+[2026-12-23 06:24] #57572 (☕ ☕) [replying to #57543]: Şimdi son sürüm kaç
+----------------------------------------
+[2026-12-23 06:24] #57573 (ColorOS Sweet Assistant Bot) [replying to #57572]: Şu an en güncel stabil sürüm v202 (https://t.me/OxygenOSSweet/53928) — günlük kullanım için önerilen sürüm hâlâ bu.
+
+Beta tarafında en son v301 Beta 6 (r2) yayınlandı ama özelleştirme ve Tema Mağazası tarafında bilinen birkaç hatası var; sorunsuz bir kurulum istiyorsan https://ota.serverhive.in üzerinden v202 ile devam edebilirsin.
+----------------------------------------
+[2026-12-23 06:25] #57574 (☕ ☕) [replying to #57573]: V 202 herhangi sorunu varmı
+----------------------------------------
+[2026-12-23 06:25] #57575 (ColorOS Sweet Assistant Bot) [replying to #57574]: Genel olarak günlük kullanım için en oturmuş ve sorunsuz sürüm v202 — batarya ve stabilite tarafında şu an en iyisi bu. Yine de bilmen gereken birkaç ufak detay var:
+
+- Bazı cihazlarda stok 33W adaptörle şarjda kesilme/donma olabiliyor; 18-20W PD adaptörle ya da cihaz kapalı/OrangeFox modundayken sorunsuz şarj oluyor. Şarj ~5W'a düşerse Pil ayarlarından Akıllı Şarj'ı kapatabilirsin.
+- Stok kamerada Metin modu desteklenmiyor, 60fps geçişleri veya Portre bulanıklığı bazen sorun çıkarabiliyor (yanına GCam kurmak rahatlatır).
+- Telefonun ekranı yan sanayi (değişmiş) ise stok kernelde dokunmatik çalışmaz, kurulum sonrası OrangeFox'tan uygun ekran kernelini flashlaman gerekir.
+- Bankacılık ve Play Integrity root olmadan kutudan çıktığı gibi çalışıyor; Google keybox'ı iptal ederse Sweet Extras -> Attestation & Keybox içinden yenileyebilirsin.
+
+Bunların dışında günlük kullanımda üzen büyük bir hatası yok.
+----------------------------------------
+[2026-12-23 06:25] #57576 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #57573]: So it's looks like we got 2 seperate port IG ? Can you explain me what difference they have or anything else and which one should I go with ?.
+----------------------------------------
+[2026-12-23 06:25] #57577 (ColorOS Sweet Assistant Bot) [replying to #57576]: Not two completely separate ROMs — it's just the older stable base vs. the newer base transition (https://t.me/OxygenOSSweet/56745):
+
+- v202 (OP12 base, by @Shra1V32): The recommended stable daily driver right now with better battery and fewer bugs (https://t.me/OxygenOSSweet/53928).
+- v301 Beta 6 (OP15 base, handled by Manav): Newer ColorOS 17 base that's still in beta, so it currently has a few quirks like Styles & Wallpaper / Theme Store apply issues.
+
+If you want something solid for daily use, go with v202 from https://ota.serverhive.in. Only flash v301 Beta if you want to test the newer base and don't mind beta bugs — and note that moving between v202 and v301 requires a clean flash with Format Data ('yes').
+----------------------------------------
+[2026-12-23 06:28] #57578 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #57577]: Didn't see 202 in this link 
+And can you tell me bugs reported on both ?
+----------------------------------------
+[2026-12-23 06:29] #57579 (ColorOS Sweet Assistant Bot) [replying to #57578]: For v202, grab the full zip directly from Shravan's post (https://t.me/OxygenOSSweet/53928): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v202-20261216.zip
+
+Here's what's actually reported on both right now:
+
+v202 (Stable daily driver):
+- Stock 33W charging quirk: Some units disconnect or freeze on the stock 33W brick — using an 18-20W PD charger, PC USB, or charging powered off/in OrangeFox avoids it. (If charging just drops to ~5W, that's Smart Charging protecting the battery; you can turn it off in Battery settings.)
+- Stock camera quirks: Text mode isn't supported, and 60fps switching or Portrait blur can occasionally act up (30fps or GCam alongside stock works fine).
+- Display/panel notes: Third-party replacement screens lose touch on the stock kernel and need a panel-specific kernel flashed right after, and only Classic AOD is supported (no seamless/full-screen AOD).
+
+v301 Beta 6 (r2):
+- Corroborated bugs: Styles & Wallpaper fails to apply icon size/shape/colors, Theme Store throws error -7 on fonts, Smart Sidebar still crashes for several users (workaround: disable it in App management -> Show system), and HDR video stutters/freezes in players like MX Player or XPlayer.
+- Ongoing / isolated reports: The same 33W charging quirk shows up on v301 too, plus a few isolated/unverified mentions like Power Button Light Reveal not animating and a transparent bar glitch in performance mode.
+
+If you just want something stable for daily use, go with v202 for now.
+----------------------------------------
+[2026-12-23 06:29] #57581 (Rose): Hey there Abhi, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-23 06:33] #57582 (Manav): @ColorOSSweetBot report bugs for beta v6
+----------------------------------------
+[2026-12-23 06:33] #57583 (ColorOS Sweet Assistant Bot) [replying to #57582]: Here's what's been reported on v301 Beta 6 (including r2 / hotfix) so far:
+
+Corroborated / multi-user (plus open logged issues):
+- Styles & Wallpaper (#98): Icon size/shape, color palette, and Flux customization fail to apply for multiple users (@kudodpkg, @MilleniumID) even on stock clean/full Beta 6 r2 (logs already submitted).
+- Theme Store error (-7): @MilleniumID and @kudodpkg hit "Failed to apply (-7)" when applying fonts on Beta 6 r2 even after clearing Theme Store data (@BABURAOXNITIN reported it working on his setup).
+- Smart Sidebar crashes: Still crashing for some users on Beta 6 r2 and post-hotfix, while working for others on the full ROM.
+- HDR video stutter/freeze (#97): @shaqline reports HDR playback stutter/freeze in MX Player and XPlayer persists on Beta 6 (KSU-Next setup).
+
+Isolated / unverified mentions (no logs):
+- Power Button Light Reveal: Reported showing no effect even after the hotfix delta.
+- Performance mode visual glitch: Aguilar reported a bar turning transparent in performance mode on Beta 6 r2.
+- Smoothness feedback: @Gian914 mentioned Beta 6 feels less smooth than v198 (subjective, no details yet).
+----------------------------------------
+[2026-12-23 06:53] #57584 (Shaqline) [replying to #57583]: It hasn't been added to the Low Latency Game Assistant; please report it.
+----------------------------------------
+[2026-12-23 06:53] #57585 (ColorOS Sweet Assistant Bot) [replying to #57584]: Do you mean the Low Latency toggle is missing in Game Assistant on v301 Beta 6, or is it there and just not working? Let me know if it used to show up on an earlier build or if you're asking for it to be added so Manav knows what to check.
+----------------------------------------
+[2026-12-23 06:57] #57586 (Shaqline) [replying to #57585]: I am suggesting the addition of a low-latency mode.
+----------------------------------------
+[2026-12-23 06:57] #57587 (ColorOS Sweet Assistant Bot) [replying to #57586]: Gotcha, so it's a feature request rather than a bug. Manav's checking Beta v6 feedback in chat right now, though no promises on a Low Latency mode since extra Game Assistant toggles aren't always easy to add.
+----------------------------------------
+[2026-12-23 06:57] #57588 (Shaqline): Op buds 4
+----------------------------------------
+[2026-12-23 07:01] #57589 (Abhi) [replying to #57587]: Which build is stable with ksu support
+----------------------------------------
+[2026-12-23 07:01] #57590 (ColorOS Sweet Assistant Bot) [replying to #57589]: v202 (https://t.me/OxygenOSSweet/53928) is still the recommended stable daily driver.
+
+It ships non-rooted by default, so if you want KSU on v202:
+- Clean flash (or update) and boot once on the stock kernel first.
+- Flash a pre-20261129 COS17-VantomKernel-sweet-ksu zip in OrangeFox (skip the 20261129 zip since it has battery drain) and pair it with SukiSU Nova Manager — Magisk and KernelSU Next aren't supported on v202.
+- Enable UMOUNT for Play Services, Play Store, and banking apps if you use them.
+----------------------------------------
+[2026-12-23 07:03] #57591 (Binku) [replying to #57400]: @ColorOSSweetBot dirty flashable over CN build from a while ago?
+----------------------------------------
+[2026-12-23 07:03] #57592 (ColorOS Sweet Assistant Bot) [replying to #57591]: Nope, don't dirty flash that — crossing from an older CN build to the OP15 IN v301 base will likely cause bootloops or signal loss.
+
+Back up your data first, then do a clean flash in OrangeFox (Format Data -> Reboot to Recovery -> flash the full Beta 6 r2 zip -> Format Data again -> reboot).
+----------------------------------------
+[2026-12-23 07:04] #57593 (Binku): yay we're clean flashing
+----------------------------------------
+[2026-12-23 07:04] #57594 (Binku) [replying to #57592]: when the stable v301 drops it'll be dirty flashable over this beta right
+----------------------------------------
+[2026-12-23 07:04] #57595 (ColorOS Sweet Assistant Bot) [replying to #57594]: Should be, yeah—since it's the same OP15 IN v301 base, you can normally dirty flash stable right over Beta 6. Just check the release post when it drops in case anything changes, and disable any KSU modules first if you end up rooting.
+----------------------------------------
+[2026-12-23 07:14] #57596 (Manav): **ColorOS 17 (v301) — Beta v6 r3 (User / Enforcing)**
+Device: Redmi Note 10 Pro (`sweet` / `sweetin`) | Date: 2026-12-23
+
+**Downloads**
+- **Full ROM (6.8 GB):** [ColorOS17-sweet-OP15-IN-v301-Beta6-user-20261223-r3.zip](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta6-user-20261223-r3.zip)
+  SHA-256: `851026c442715ecd1f2aadfcfc4dd159ea725380bc4cd451c84fb93eb6abe753`
+- **Hotfix Delta over Beta v6 r2 (19 MB):** [ColorOS17-sweet-OP15-IN-v301-Beta6-r2-to-r3-hotfix-delta.zip](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta6-r2-to-r3-hotfix-delta.zip)
+  SHA-256: `6d20ba55aefa950a8f4ee58ef4746b001ad30e0cd68ced7761673f83ea071d87`
+- **Hotfix Delta over first Beta v6 **`20261222`** (33 MB):** [ColorOS17-sweet-OP15-IN-v301-Beta6-r1-to-r3-hotfix-delta.zip](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta6-r1-to-r3-hotfix-delta.zip)
+  SHA-256: `6a140321545321163ed9b432a1859c0d779d809318cf798e31838642debd50c9`
+
+**What's Fixed in r3**
+- **Styles & Wallpaper, Smart Sidebar & Theme Store on dirty updates:** Fixed system apps keeping stale permissions after dirty-flashing or applying a hotfix — icon size/shape, color palettes, Control Center colors, Flux themes, Smart Sidebar, and Theme Store fonts now apply properly without needing a clean flash.
+- **Power Button Light Reveal:** Fixed the wake light sweep so it appears properly over the Lockscreen.
+----------------------------------------
+[2026-12-23 07:15] #57598 (Manav) [replying to #57596]: Hopefully all the things are fixed
+----------------------------------------
+[2026-12-23 07:26] #57600 (Jax) [replying to #57596]: Did anyone try this ???
+----------------------------------------
+[2026-12-23 07:32] #57601 (Millenium) [replying to #57596]: now totally fix, now bug found by me 👍
+----------------------------------------
+[2026-12-23 07:34] #57602 (🅐🅜🅐🅝) [replying to #57596]: Just completed the r2 and now r3 comes up now I have to download it again 😂
+----------------------------------------
+[2026-12-23 07:36] #57603 (Millenium) [replying to #57602]: just download delta update r2 to r3 dude
+----------------------------------------
+[2026-12-23 07:50] #57604 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57596]: @ColorOSSweetBot wich one to flash from beta 6 first release and hotfix😭 so confused
+----------------------------------------
+[2026-12-23 07:50] #57605 (ColorOS Sweet Assistant Bot) [replying to #57604]: If you're unrooted on stock and that earlier hotfix put you on r2, try the 19 MB r2-to-r3 hotfix delta first (Local Install or OrangeFox, keeping data). If it throws a base mismatch / Error 1 — or if you're rooted with KSU — just dirty-flash the full 6.8 GB r3 zip (ColorOS17-sweet-OP15-IN-v301-Beta6-user-20261223-r3.zip) in OrangeFox without formatting data (disable modules first if rooted, then re-flash your v301 KSU-Next boot image after).
+----------------------------------------
+[2026-12-23 07:51] #57606 (PaSanBa): Can someone test in beta 6 to see if the issue with the FM radio speaker has been fixed?
+----------------------------------------
+[2026-12-23 07:52] #57607 (ColorOS Sweet Assistant Bot) [replying to #57606]: Haven't seen anyone test FM radio speaker output on Beta 6 (or the new r3 build) yet, and it wasn't listed in the changelogs. Which build are you on right now, and is it silent on speaker or staying routed to earphones? Maybe someone already on r3 can check too.
+----------------------------------------
+[2026-12-23 07:53] #57609 (ColorOS Sweet Assistant Bot) [replying to #57608]: That "Package incompatible with your system" error in Local Install usually means either the delta doesn't match your exact current Beta revision (for example, trying the r2-to-r3 hotfix when you're on Beta 5 or initial Beta 6) or you're rooted.
+
+Which build/revision are you on right now, and which zip did you pick? If you aren't on Beta 6 r2 (or if you're rooted), skip the delta, disable any KSU modules if rooted, and dirty-flash the full Beta 6 r3 zip in OrangeFox without formatting data.
+----------------------------------------
+[2026-12-23 07:53] #57610 (Mihir): I am on beta 5
+----------------------------------------
+[2026-12-23 07:54] #57611 (ColorOS Sweet Assistant Bot) [replying to #57610]: That's why—the 19 MB hotfix delta is only for Beta 6 r2, so it won't flash over Beta 5. Grab the full 6.8 GB r3 zip from Manav's post (https://t.me/OxygenOSSweet/57596) and dirty-flash it in OrangeFox without formatting data (or via Local Install if you're on stock unrooted). If you're rooted, disable your KSU/LSPosed modules first and boot once on stock before re-flashing the v301 KSU-Next boot image.
+----------------------------------------
+[2026-12-23 07:55] #57612 (Mihir): I am flashing 230 mb delta 5to delta 6
+----------------------------------------
+[2026-12-23 07:58] #57613 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57605]: oke done, r2 to r3, still power button light Reveal no effect, need other configuration??
+----------------------------------------
+[2026-12-23 07:58] #57614 (ColorOS Sweet Assistant Bot) [replying to #57613]: Nice, glad the r2-to-r3 delta flashed cleanly. There's no extra setting needed for Power Button Light Reveal — it hasn't been taking effect on v301 Beta 5/6 yet, and r3 mainly targeted the Styles & Wallpaper and Theme Store fixes. Assuming you don't have animations reduced/disabled in Accessibility or Battery Saver, it's likely just broken/inactive on the current beta for now.
+----------------------------------------
+[2026-12-23 07:59] #57615 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57614]: oke nvm
+----------------------------------------
+[2026-12-23 08:19] #57616 (Dev) [replying to #57400]: Hi Res Not Working In Camera
+----------------------------------------
+[2026-12-23 08:20] #57617 (ColorOS Sweet Assistant Bot) [replying to #57616]: What happens when you try Hi-Res — does the camera freeze/crash, fail to save, or just save at a lower resolution? (If it's saving at 50MP instead of 64MP, that part is normal Oplus camera behavior.) Also let us know if you clean-flashed Beta 6 from v198, whether you're on r2 or the new r3 (https://t.me/OxygenOSSweet/57596), and if you're on stock non-root or rooted.
+----------------------------------------
+[2026-12-23 08:38] #57619 (Mihir): No option for hi res mode
+----------------------------------------
+[2026-12-23 08:39] #57620 (ColorOS Sweet Assistant Bot) [replying to #57619]: Yeah, I see it's not showing under More in your screenshot. Check if it's tucked behind that pencil edit icon at the bottom right or in Photo mode's top bar — though another Beta 6 user just mentioned Hi-Res acting up too, so it might actually be missing on Beta 6. Also check if you're on Beta 6 r2 or the new r3 build Manav just posted (https://t.me/OxygenOSSweet/57596); in the meantime you can use GCam if you need full-res shots.
+----------------------------------------
+[2026-12-23 08:40] #57621 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57617]: i try Hi-Res, but the result only like this
+----------------------------------------
+[2026-12-23 08:40] #57622 (ColorOS Sweet Assistant Bot) [replying to #57621]: Yeah, that 0 B _quick.JPG (648x864 with no camera info) means Hi-Res is failing before it finishes saving the full shot — looks like the same Hi-Res bug @Gian914 ran into on Beta 6. Stick to normal Photo mode or GCam for now. Are you on stock non-root on r3? If you can grab a quick logcat right after taking a Hi-Res shot (adb logcat -d > logcat.txt or LogFox) and drop it here or DM @ColorOSSweetBot, we can pass it to Manav.
+----------------------------------------
+[2026-12-23 08:40] #57623 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57622]: active
+----------------------------------------
+[2026-12-23 08:41] #57624 (ColorOS Sweet Assistant Bot) [replying to #57623]: Got it, so the toggle is active right in the UI, but the camera completely fails to process and save the shot, leaving only that empty 0 B preview.
+
+Looks like Hi-Res processing is broken on Beta 6 r3 right now. Stick to regular Photo mode or GCam for high-res shots until Manav takes a look.
+----------------------------------------
+[2026-12-23 08:54] #57626 (Im): Brother 😭
+----------------------------------------
+[2026-12-23 08:54] #57627 (Im) [replying to #57625]: How will it be ok
+----------------------------------------
+[2026-12-23 08:54] #57628 (K) [replying to #57625]: Don't use ROOT
+----------------------------------------
+[2026-12-23 08:55] #57629 (Im): Understand it well brother
+----------------------------------------
+[2026-12-23 08:55] #57630 (Im): Admin please tell me
+----------------------------------------
+[2026-12-23 08:56] #57632 (ColorOS Sweet Assistant Bot) [replying to #57630]: WhatsApp throws that when it fails Play Integrity / device verification or spots root/mod traces. Are you on stock non-root or rooted, and which build are you on?
+
+A few quick things to fix it:
+1. Make sure WhatsApp is installed straight from the Play Store (not an APK or mod), then clear its app data.
+2. On stock non-root, open Sweet Extras -> Attestation & Keybox to check if the keybox got revoked (fetch/import a fresh one if needed), and check Sweet Extras -> Play Integrity & Targets to make sure Integrity is passing (tap Restart GMS after changes).
+3. Delete any leftover Magisk/KSU/TWRP/OrangeFox folders from internal storage and turn off Developer Options while verifying.
+4. If you're rooted, enable UMOUNT for WhatsApp, Play Services, and Play Store, and keep them out of LSPosed.
+----------------------------------------
+[2026-12-23 09:09] #57633 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #57632]: and can you share the KSU kernel too ? So i can use it with any of these port ?
+----------------------------------------
+[2026-12-23 09:28] #57634 (Rajesh): V203
+----------------------------------------
+[2026-12-23 09:31] #57635 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #57633]: @ColorOSSweetBot kernel ?
+----------------------------------------
+[2026-12-23 09:31] #57636 (ColorOS Sweet Assistant Bot) [replying to #57635]: You can't use the same KSU kernel across both ports — each base needs its own matching file (and both run best non-rooted on the stock kernel if you don't strictly need root):
+
+- For v202: Flash a pre-20261129 COS17-VantomKernel-sweet-ksu zip in OrangeFox (avoid the 20261129 zip due to battery drain) and use SukiSU Nova Manager. Magisk and KernelSU Next aren't supported on v202.
+- For v301 Beta 6: Use the v301-specific KSU-Next enforcing boot image with KernelSU Next Manager (v3.4.2 / API 6).
+
+Also avoid generic AOSP/MIUI custom kernels (like AGNi or Neon) since they break touch or USB OTG. I don't have a direct link for the KSU files handy right now, so grab the one matching whichever build you pick from the group's Files tab (or let us know which build you go with).
+----------------------------------------
+[2026-12-23 09:33] #57637 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #57636]: Can you share me links for both kernel ?
+----------------------------------------
+[2026-12-23 09:33] #57638 (ColorOS Sweet Assistant Bot) [replying to #57637]: I don't have direct download links for those KSU files handy right now—try searching the group's shared files for a pre-20261129 COS17-VantomKernel-sweet-ksu zip (for v202) or the v301 KSU-Next enforcing boot image + KernelSU Next v3.4.2 APK (for Beta 6). If they don't show up in search, someone here can usually forward the post once you decide which build you're flashing.
+----------------------------------------
+[2026-12-23 09:34] #57639 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #57638]: Shared on chat man ?
+----------------------------------------
+[2026-12-23 09:34] #57640 (ColorOS Sweet Assistant Bot) [replying to #57639]: Yeah, they're in the group's Files tab / chat history—just search for "VantomKernel" (for v202) or "KSU" / "boot" (for v301 Beta 6). Which build are you planning to flash? If search doesn't pull it up, someone here can forward the right file once you pick a build.
+----------------------------------------
+[2026-12-23 09:39] #57641 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #55911]: @ColorOSSweetBot this works ?
+----------------------------------------
+[2026-12-23 09:39] #57642 (ColorOS Sweet Assistant Bot) [replying to #57641]: Skip that one — that's the 20261129 build, which has battery/power drain issues on v197–v202 (and it won't work on v301 Beta 6 either).
+
+- If you're going with v202, grab an older pre-20261129 COS17-VantomKernel-sweet-ksu zip + SukiSU Nova Manager.
+- If you're going with v301 Beta 6, look for the v301 KSU-Next enforcing boot image + KernelSU Next v3.4.2 APK.
+
+Which build did you decide on?
+----------------------------------------
+[2026-12-23 09:40] #57643 (Manav): @ColorOSSweetBot report bugs for beta v6
+----------------------------------------
+[2026-12-23 09:40] #57644 (ColorOS Sweet Assistant Bot) [replying to #57643]: Here is what's been reported for v301 Beta 6 so far:
+
+Corroborated / multi-user:
+- Camera Hi-Res failing (unlogged, still on r3): @Gian914 reported Hi-Res not working (#57616), and @tmeupai showed it failing to process/save on Beta 6 r3 (leaves a 0 B _quick.JPG preview, #57621).
+- Styles & Wallpaper not applying (Issue #98, @kudodpkg, Beta 6 r2): Icon size/shape, color palette, and Flux customization failed to apply on r2. @MilleniumID reported r3 fixed it (#57601), still awaiting wider confirmation from r2 users.
+- Smart Sidebar crashes (Beta 6 / r2): Persisted for a few users on r2 and the earlier hotfix; no new reports on r3 yet.
+
+Open tracked issue:
+- HDR video stutter/freeze in MX Player and XPlayer (Issue #97, @shaqline): Reported still happening on Beta 6 (KSU-Next setup; untested on r3).
+
+Isolated / unlogged mentions:
+- Power Button Light Reveal wake animation: @tmeupai confirmed it still shows no effect on Beta 6 r3 (#57613).
+- Transparent bar visual glitch in performance mode: One unlogged report on Beta 6 r2.
+----------------------------------------
+[2026-12-23 09:40] #57645 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #57642]: Share me the chat link for 301 plox
+----------------------------------------
+[2026-12-23 09:40] #57646 (ColorOS Sweet Assistant Bot) [replying to #57645]: Here's the latest v301 Beta 6 r3 ROM post: https://t.me/OxygenOSSweet/57596
+
+I don't have the exact chat link for the v301 KSU-Next enforcing boot image handy though — try searching the group's Files tab or chat for "KSU-Next" or "boot", or someone running rooted v301 here can forward it.
+----------------------------------------
+[2026-12-23 09:41] #57647 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #57646]: Kernel link man in chat for 301
+----------------------------------------
+[2026-12-23 09:41] #57648 (ColorOS Sweet Assistant Bot) [replying to #57647]: I can't look up older message IDs that aren't in my recent context, so I genuinely don't have the direct chat link for the v301 KSU-Next boot image—definitely not trying to hold out on you. Your quickest bet is checking the group's Files tab for "boot" or "KSU-Next", or waiting for someone running rooted v301 here to forward the post. (Also, Beta 6 r3 already includes working Play Integrity out of the box on the stock non-root kernel if you don't strictly need root.)
+----------------------------------------
+[2026-12-23 09:47] #57649 (🅐🅜🅐🅝) [replying to #57644]: Sidebar issue fixed
+----------------------------------------
+[2026-12-23 09:47] #57650 (ColorOS Sweet Assistant Bot) [replying to #57649]: Nice, good to have confirmation that Smart Sidebar is sorted on r3! How are Styles & Wallpaper and Theme Store behaving for you on it?
+----------------------------------------
+[2026-12-23 09:50] #57651 (🅐🅜🅐🅝) [replying to #57650]: I don't use  any theme i think it also fix what are issue with wallpaper and styles
+----------------------------------------
+[2026-12-23 09:50] #57652 (ColorOS Sweet Assistant Bot) [replying to #57651]: Gotcha—on r2 people were seeing icon size/shape, color palette, and Flux customization fail to apply under Styles & Wallpaper. Manav targeted those along with Theme Store in r3, so if you ever tweak icons or colors in there, they should stick properly now.
+----------------------------------------
+[2026-12-23 09:52] #57653 (🅐🅜🅐🅝) [replying to #57652]: Yes icon shape colour palette and flux customisation now working perfectly
+----------------------------------------
+[2026-12-23 09:52] #57654 (ColorOS Sweet Assistant Bot) [replying to #57653]: Awesome, thanks for testing that! Glad to hear r3 sorted out the Styles & Wallpaper stuff too.
+----------------------------------------
+[2026-12-23 09:54] #57655 (🅐🅜🅐🅝) [replying to #57644]: I think camera hi-res issue is the last i also check  it click photo but size is 0 B 
+Personally I don't use it
+----------------------------------------
+[2026-12-23 09:54] #57656 (ColorOS Sweet Assistant Bot) [replying to #57655]: Appreciate you checking that on r3 too! That's three confirmations on the 0 B Hi-Res bug now, so with Smart Sidebar and Styles & Wallpaper sorted, it definitely looks like one of the last main quirks left on Beta 6.
+----------------------------------------
+[2026-12-23 09:56] #57657 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): @ColorOSSweetBot bro send me latest kernel which support ksu
+----------------------------------------
+[2026-12-23 09:56] #57658 (ColorOS Sweet Assistant Bot) [replying to #57657]: We don't share internal implementation details or repo specifics here, sorry! If you're running into a bug on the ROM, drop your build version and what's happening and I'll help you out.
+----------------------------------------
+[2026-12-23 09:56] #57659 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #57658]: Find it in here
+----------------------------------------
+[2026-12-23 09:56] #57660 (ColorOS Sweet Assistant Bot) [replying to #57659]: My bad, misread your last message. I can't browse older chat history or the group's Files tab to pull a direct link, so you'll need to search the Files tab directly depending on your build:
+
+- v197–v202: Search for `COS17-VantomKernel-sweet-ksu` (grab a pre-20261129 zip and skip the `20261129` one due to battery drain) and pair it with SukiSU Nova Manager.
+- v301 Beta: Search for the v301 KSU-Next enforcing boot image and pair it with KernelSU Next Manager v3.4.2.
+
+Which build are you on? (If you don't strictly need root, stock non-root kernel has the best battery and stability on both.)
+----------------------------------------
+[2026-12-23 09:57] #57661 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #57660]: Message link?
+----------------------------------------
+[2026-12-23 09:57] #57662 (ColorOS Sweet Assistant Bot) [replying to #57661]: I don't have that message link in my context and can't search older chat posts, so I can't pull it directly. Tap the group name at the top -> Files and search `COS17-VantomKernel` (for v197–v202, skip the 20261129 zip) or `KSU-Next` (for v301 Beta), or drop which build you're on so someone here can forward it.
+----------------------------------------
+[2026-12-23 09:57] #57663 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #57659]: Share me too if you got working for both the ports plox
+----------------------------------------
+[2026-12-23 09:57] #57664 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #57663]: I use magisk
+----------------------------------------
+[2026-12-23 09:58] #57665 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #57664]: Demn
+----------------------------------------
+[2026-12-23 10:24] #57666 (Manav): Is all the bugs fixed?
+----------------------------------------
+[2026-12-23 10:24] #57667 (Manav) [replying to #57666]: If there are any bugs dm me
+----------------------------------------
+[2026-12-23 10:25] #57668 (ColorOS Sweet Assistant Bot) [replying to #57666]: From r3 feedback so far, @Aman9462 confirmed Smart Sidebar and Styles & Wallpaper (icon shape, colour palette, Flux) are fixed.
+
+Remaining items from chat:
+- Corroborated (unlogged): Camera Hi-Res fails to save / leaves a 0 B preview on r3 (@tmeupai, @Aman9462; also reported on Beta 6 by @Gian914).
+- Isolated / unlogged: Power Button Light Reveal still has no effect on r3 (@tmeupai).
+- Untested on Beta 6/r3: FM radio speaker output (@PaSanBa asked earlier).
+----------------------------------------
+[2026-12-23 11:04] #57669 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57668]: yeah b6 r3 no output speaker on FM radio, i test it
+----------------------------------------
+[2026-12-23 11:04] #57670 (ColorOS Sweet Assistant Bot) [replying to #57669]: Thanks for testing FM radio on Beta 6 r3. Does audio play normally through wired headphones and only cut out when switching to speaker, and are you on stock non-root? If it reproduces clean on stock, worth letting @ManavR_1 know in DM since he's wrapping up Beta 6 feedback (https://t.me/OxygenOSSweet/57667).
+----------------------------------------
+[2026-12-23 11:05] #57671 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57670]: normal on headphone
+----------------------------------------
+[2026-12-23 11:05] #57672 (ColorOS Sweet Assistant Bot) [replying to #57671]: Got it, so FM radio plays fine on wired headphones and only cuts out on speaker on Beta 6 r3. If you're on stock non-root, let @ManavR_1 know in DM since he's collecting final Beta 6 bugs — if you can grab a quick logcat right after switching to speaker (adb logcat -d > logcat.txt or LogFox) and attach it there, that'll help him look into it.
+----------------------------------------
+[2026-12-23 11:19] #57673 (Mihir): @ColorOSSweetBot how to install v202
+----------------------------------------
+[2026-12-23 11:19] #57674 (ColorOS Sweet Assistant Bot) [replying to #57673]: Grab the v202 full zip from https://ota.serverhive.in (or Shravan's post: https://t.me/OxygenOSSweet/53928) and official OrangeFox recovery: https://orangefox.download/device/sweet (avoid TWRP 3.7).
+
+Clean flash (required if coming from AOSP, MIUI, or downgrading from v301 Beta):
+1. Back up your files to a PC/USB (Format Data wipes everything).
+2. Boot into OrangeFox -> Wipe -> Format Data (type 'yes') -> Reboot to Recovery.
+3. If coming from AOSP or older builds, flash Global MIUI 14 firmware (V14.0.2.0.TKFMIXM) first.
+4. Flash the v202 full zip from Internal Storage or USB OTG (avoid ADB sideloading ~8 GB zips).
+5. Format Data ('yes') again -> Reboot to System (first boot takes 3–10 min).
+
+If you're already on v198/v199 stock non-root, you can just use the matching delta from https://t.me/OxygenOSSweet/53928 via Local Install or OrangeFox without wiping data (if rooted, disable modules and dirty-flash the full zip). Which ROM/build are you coming from?
+----------------------------------------
+[2026-12-23 11:20] #57675 (Mihir): 202 is not ther in ata server it is till v199 onlt
+----------------------------------------
+[2026-12-23 11:21] #57676 (ColorOS Sweet Assistant Bot) [replying to #57675]: Yeah, v202 was posted as staged links by Shravan instead of the main OTA page — grab the Full 7.97 GiB zip from his post here: https://t.me/OxygenOSSweet/53928 (direct link: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v202-20261216.zip). Since you're on v301 Beta, skip the deltas and do a clean flash with Format Data ('yes') in OrangeFox.
+----------------------------------------
+[2026-12-23 11:22] #57677 (Ali) [replying to #57676]: What is the latest update and is there is any bug in it or how is the stability and I'm from v198
+----------------------------------------
+[2026-12-23 11:22] #57678 (ColorOS Sweet Assistant Bot) [replying to #57677]: There are two tracks right now depending on whether you want stability or the newest beta:
+
+- Latest Stable (v202): Best daily driver for battery and stability. Over v198, it adds banking/security app fixes (including Microsoft Authenticator), better battery/charging status detection on unplug, smoother 6GB RAM animations, and camera/audio polish. Only real quirk is the occasional 33W charger disconnect on some units (fixed by using an 18–20W PD charger or turning off Smart Charging if speed drops). You can grab the v198-to-v202 delta (or full zip if rooted) from Shravan's post: https://t.me/OxygenOSSweet/53928
+- Latest Beta (v301 Beta 6 r3): Newer OP15 base maintained by Manav. Smart Sidebar and Styles & Wallpaper were just fixed in r3, though people are still seeing a couple of beta quirks like Camera Hi-Res saving 0 B files and FM radio speaker audio cutting out. Moving from v198 to v301 Beta requires a clean flash with Format Data ('yes').
+
+If you want a reliable daily setup without wiping data, go with v202.
+----------------------------------------
+[2026-12-23 11:23] #57679 (Mihir): - Delta (74.91 MiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v199-4070-to-v202-delta.zip
+- Delta (19.14 MiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v199-4076-to-v202-delta.zip
+- Delta (73.20 MiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v199-to-v202-delta.zip       which one to download
+----------------------------------------
+[2026-12-23 11:24] #57680 (Mihir): pls tell fast
+----------------------------------------
+[2026-12-23 11:25] #57681 (ColorOS Sweet Assistant Bot) [replying to #57679]: If you're still on v301 Beta, none of those deltas will work — you need the Full (7.97 GiB) zip (https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v202-20261216.zip) and a clean flash with Format Data ('yes') in OrangeFox.
+
+If you're already on v199 (stock, non-root), check Settings -> About device -> Version to match your exact build number (4070, 4076, or plain v199) and pick the matching delta.
+----------------------------------------
+[2026-12-23 11:27] #57682 (Mihir): i am on v199
+----------------------------------------
+[2026-12-23 11:28] #57683 (ColorOS Sweet Assistant Bot) [replying to #57682]: If it's just plain v199 (no 4070 or 4076 under Settings -> About device -> Version, or in the zip you flashed), grab ColorOS17-sweet-v199-to-v202-delta.zip. If you're on 4070 or 4076, pick the matching one instead.
+
+If you're non-root, flash it via Local Install or OrangeFox (no Format Data). If you're rooted or the delta throws Error 1/E3001, disable KSU modules first and dirty-flash the full v202 zip in OrangeFox.
+----------------------------------------
+[2026-12-23 11:43] #57684 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #57596]: @ColorOSSweetBot @ManavR_1 Which boot image should be flashed for KernelSU Next in version V6?
+----------------------------------------
+[2026-12-23 11:43] #57685 (ColorOS Sweet Assistant Bot) [replying to #57684]: For v301 Beta 6, you need the v301-specific KSU-Next enforcing boot image paired with KernelSU Next Manager (v3.4.2 / API 6) — skip the VantomKernel / SukiSU zips since those are only for v197–v202.
+
+I don't have the exact file link in my recent context, so check the group's Files tab and search for "KSU-Next" or "boot" (or @ManavR_1 / someone on rooted v301 can forward it). Just make sure to boot once on the stock non-root kernel after flashing the ROM before you flash the KSU boot image.
+----------------------------------------
+[2026-12-23 12:01] #57686 (Satyr) [replying to #57685]: apa masih ada laporan bug di beta v6 r3?
+----------------------------------------
+[2026-12-23 12:01] #57687 (ColorOS Sweet Assistant Bot) [replying to #57686]: Sejauh pantauan dari feedback r3 hari ini, Smart Sidebar dan Styles & Wallpaper (bentuk ikon, palet warna, Flux) udah dikonfirmasi aman. Yang masih muncul:
+- Terkonfirmasi beberapa user (belum ada log): mode Hi-Res di kamera gagal nge-save dan hasilin file preview 0 B (`_quick.JPG`).
+- Laporan tunggal / belum terverifikasi: radio FM gak ada suara lewat speaker (normal di headset kabel) dan Power Button Light Reveal belum ngaruh.
+
+Manav juga lagi ngumpulin sisa bug terakhir di r3 sebelum lanjut ke v301 stabil (https://t.me/OxygenOSSweet/57667).
+----------------------------------------
+[2026-12-23 12:11] #57688 (Dev): I Will Switch V202 Soon
+----------------------------------------
+[2026-12-23 12:24] #57690 (Rose): Hey there Jeprii, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-23 12:26] #57691 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57687]: I found system colors doesn't work on b6 r3
+----------------------------------------
+[2026-12-23 12:26] #57692 (ColorOS Sweet Assistant Bot) [replying to #57691]: Interesting—@Aman9462 tested colour palette on r3 earlier and said it was working fine for him. Did you take the 19 MB delta over r2 or flash the full r3 zip, and are you using any third-party themes or root modules?
+
+If you only flashed the delta, Manav recommended flashing the full ROM zip once if weird UI bugs stick around (https://t.me/OxygenOSSweet/57428). If it still fails on the full zip + stock setup, let @ManavR_1 know in DM since he's collecting final r3 bugs (https://t.me/OxygenOSSweet/57667).
+----------------------------------------
+[2026-12-23 12:26] #57693 (Manav): **ColorOS 17 (v301) — Beta v6 r6 (User / Enforcing — All-in-One Final)**
+Device: Redmi Note 10 Pro (`sweet` / `sweetin`) | Date: 2026-12-23
+
+**Downloads**
+- **Full ROM — Non-Root (6.8 GB):** [ColorOS17-sweet-OP15-IN-v301-Beta6-user-20261223-r6.zip](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta6-user-20261223-r6.zip)
+  SHA-256: `6715546c39436648fbbd3d270cb018cca171c583a5c884cd0f651340cca9aa52`
+- **Root Boot Image — KernelSU-Next, Enforcing (128 MB):** [ColorOS17-sweet-OP15-IN-v301-Beta6-r6-KSU-Next-enforcing-boot-20261223.img](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta6-r6-KSU-Next-enforcing-boot-20261223.img)
+  SHA-256: `2d9d1de453c321a8e7d6e3608b0f2d13f0661a359c0a5c5de259eacd64904f1c`
+  __(Flash the ROM or your matching delta first, then flash this __`boot.img`__ to the Boot partition if you want KernelSU-Next root.)__
+
+**Update Deltas (pick the one matching your current build)**
+- **From Beta v5 → Beta v6 r6 (213 MB):** [ColorOS17-sweet-OP15-IN-v301-Beta5-to-Beta6-r6-user-delta.zip](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta5-to-Beta6-r6-user-delta.zip)
+  SHA-256: `5aa571454026a7ccd64a43fe2fc0e638913be28484179ebbb016c8654b58baa9`
+- **From Beta v6 (20261222 / r1) → r6 (100 MB):** [ColorOS17-sweet-OP15-IN-v301-Beta6-r1-to-r6-hotfix-delta.zip](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta6-r1-to-r6-hotfix-delta.zip)
+  SHA-256: `d3d6e7e31784fc0321c42b01831d8b6820d3b125020f61eca3d1d585b0ea2549`
+- **From Beta v6 r2 → r6 (86 MB):** [ColorOS17-sweet-OP15-IN-v301-Beta6-r2-to-r6-hotfix-delta.zip](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta6-r2-to-r6-hotfix-delta.zip)
+  SHA-256: `49e463cfecb97ea644df7d4ae42c8c004c9307e76b89f3c30b694c63e245807a`
+- **From Beta v6 r3 → r6 (86 MB):** [ColorOS17-sweet-OP15-IN-v301-Beta6-r3-to-r6-hotfix-delta.zip](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta6-r3-to-r6-hotfix-delta.zip)
+  SHA-256: `b066ee3afbb0224c9241490fa248f836da801e32663c116a43352a47da3602d8`
+- **From Beta v6 r4 → r6 (19 MB):** [ColorOS17-sweet-OP15-IN-v301-Beta6-r4-to-r6-hotfix-delta.zip](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta6-r4-to-r6-hotfix-delta.zip)
+  SHA-256: `5a93753fe1a8d58ab37521711d880ae642560f3a6a653466b243960f08eff682`
+- **From Beta v6 r5 → r6 (19 MB):** [ColorOS17-sweet-OP15-IN-v301-Beta6-r5-to-r6-hotfix-delta.zip](https://anytime-learned-relatives-nations.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta6-r5-to-r6-hotfix-delta.zip)
+  SHA-256: `cc7a4f170ad3cd8353cc1795ac60cccca297aef2e8c39f762aeccd6dd4306105`
+
+**Changelog (Beta v6 All-in-One)**
+- **HDR Video Playback:** Fixed 4K and 10-bit HDR videos stuttering or freezing in MX Player and XPlayer (works on both clean and dirty updates).
+- **Camera:** Added HI-RES (64MP / 108MP) mode in Camera → MORE with proper full-resolution saving on both 64MP (`sweetin`) and 108MP (`sweet`) models, and fixed the front-camera thumbnail vs Gallery mirror flip glitch. __(If updating from Beta v5, tap Camera → Settings → Restore defaults once — your photos are untouched.)__
+- **Power Button Light Reveal:** Added the smooth Pixel-like light animation on screen wake (power button, double-tap-to-wake, fingerprint) and screen off, rendering cleanly above the Lockscreen (toggleable in Sweet Extras).
+- **Styles & Wallpaper, Smart Sidebar & Theme Store:** Fixed Smart Sidebar crashes and restored full Wallpaper & style customization (icon size/shape, color palettes, Control Center colors, Flux themes) and Theme Store fonts without needing a clean flash. (1/2)
+----------------------------------------
+[2026-12-23 12:26] #57694 (Manav): - **Charging:** Fixed 33W fast charging getting stuck on the charging icon after unplugging or slowing down past 89%, and added the double-lightning fast-charge icon (included in both non-root and KernelSU-Next boot images).
+- **Smoothness & RAM:** Kept Animation blur switched off by default for lag-free transitions (while keeping Visual blur, Contour glow, and Colors working), improved App Drawer, Launcher, Quick Settings, and Live Alerts smoothness, and freed up extra RAM on 6GB models.
+- **Dialer & Calls:** Fixed the 1–2 second black screen / unresponsive power button after ending a call, and sped up Dialer launch and animations.
+- **Face Unlock:** Fixed the black preview screen when adding a backup / alternative face.
+- **Audio, FM Radio & Gaming:** Improved Dolby Atmos Smart profile sound, fixed FM Radio speaker output routing, and restored the OnePlus Buds Low-Latency toggle in Game Assistant.
+- **Apps & Keyboard:** Built-in native support for Gboard Rambler, and restored Documents Reader & Text Scanner. (2/2)
+----------------------------------------
+[2026-12-23 12:27] #57696 (Manav): Fixed all the reported bugs
+----------------------------------------
+[2026-12-23 12:29] #57697 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57692]: wait i try flash new update
+----------------------------------------
+[2026-12-23 12:29] #57698 (ColorOS Sweet Assistant Bot) [replying to #57697]: Sounds good — Manav literally just dropped Beta 6 r6 (https://t.me/OxygenOSSweet/57693) and mentioned Colors is sorted in it. Let us know how it behaves once you're flashed!
+----------------------------------------
+[2026-12-23 12:38] #57700 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57698]: yeah nothing change r8? or i miss
+----------------------------------------
+[2026-12-23 12:38] #57701 (ColorOS Sweet Assistant Bot) [replying to #57699]: Nice, looks like System colours and the wallpaper palettes are applying properly on r6 now! Does the accent stick across Quick Settings and Settings too?
+----------------------------------------
+[2026-12-23 12:38] #57702 (ColorOS Sweet Assistant Bot) [replying to #57700]: Ah yeah, my bad, I see what you mean now — you have Elegant selected, but the volume sliders and toggles in Settings are still stuck on default green.
+
+Does switching between the Featured colors (like Coastal) or a quick reboot make it kick in, or does the UI stay green no matter what palette you pick? If it's completely stuck, definitely shoot Manav a DM with those screens so he can check the palette hook.
+----------------------------------------
+[2026-12-23 12:39] #57703 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57702]: everything stay green, it's working on old build without restart or anything
+----------------------------------------
+[2026-12-23 12:39] #57704 (ColorOS Sweet Assistant Bot) [replying to #57703]: Gotcha, so even Featured colours stay stuck on green when it used to switch right away on older builds. If you're on the full r6 zip with no third-party theme or root module messing with it, forward those two screenshots to @ManavR_1 in DM—since he just dropped r6 as the final Beta 6 build, he'll definitely want to see that.
+----------------------------------------
+[2026-12-23 12:41] #57705 (kudo.) [replying to #57703]: it's working normal here, r6 beta too
+----------------------------------------
+[2026-12-23 12:41] #57707 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #57705]: i will try full rom later
+----------------------------------------
+[2026-12-23 12:41] #57708 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): delta fix do nothing on my device😑
+----------------------------------------
+[2026-12-23 12:43] #57709 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): bcz i try fm radio  still no output speaker, i downloading full rom
 ----------------------------------------
