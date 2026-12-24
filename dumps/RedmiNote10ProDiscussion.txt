@@ -542706,7 +542706,7 @@ These steps should be followed accordingly otherwise your problem may not be fix
 ----------------------------------------
 [2026-01-31 18:48] #2767675 (Rose) [replying to #2767674]: rn10pro_extras
 ----------------------------------------
-[2026-01-31 18:58] #2767676 (Akshay) [replying to #2761446]: I am currently using this version, should i upgrade to the latest pixel os... Only priority are battery and photos unlimited storage and integrity check on playstore without root
+[2026-01-31 18:58] #2767676 (Strikezor) [replying to #2761446]: I am currently using this version, should i upgrade to the latest pixel os... Only priority are battery and photos unlimited storage and integrity check on playstore without root
 ----------------------------------------
 [2026-01-31 19:05] #2767677 (Md) [replying to #2767656]: use morphe
 ----------------------------------------
@@ -743892,20 +743892,20 @@ Try out roms on your own and find out best suitable rom for yourself
 ----------------------------------------
 [2026-10-14 04:05] #2889254 (N I T I N) [replying to #2889253]: Okay
 ----------------------------------------
-[2026-10-14 04:11] #2889255 (Akshay): Guys, i have
+[2026-10-14 04:11] #2889255 (Strikezor): Guys, i have
 PixelOS_sweet-14.0-20241002-0002 currently installed on my redmi note 10 pro, which version should i upgrade to, i just need google photos unlimited and stability
 ----------------------------------------
-[2026-10-14 04:15] #2889257 (Akshay) [replying to #2889256]: Have you tried the 17 build?
+[2026-10-14 04:15] #2889257 (Strikezor) [replying to #2889256]: Have you tried the 17 build?
 ----------------------------------------
-[2026-10-14 04:18] #2889260 (Akshay) [replying to #2889259]: What are the issues with that?
+[2026-10-14 04:18] #2889260 (Strikezor) [replying to #2889259]: What are the issues with that?
 ----------------------------------------
 [2026-10-14 04:20] #2889263 (N I T I N) [replying to #2889260]: You should try first then ask about issues
 ----------------------------------------
-[2026-10-14 04:20] #2889264 (Akshay): Ohh okay
+[2026-10-14 04:20] #2889264 (Strikezor): Ohh okay
 ----------------------------------------
-[2026-10-14 04:20] #2889265 (Akshay) [replying to #2889261]: Thanks for the heads up
+[2026-10-14 04:20] #2889265 (Strikezor) [replying to #2889261]: Thanks for the heads up
 ----------------------------------------
-[2026-10-14 04:21] #2889266 (Akshay) [replying to #2889256]: I'll upgrade to this then
+[2026-10-14 04:21] #2889266 (Strikezor) [replying to #2889256]: I'll upgrade to this then
 ----------------------------------------
 [2026-10-14 04:35] #2889271 (N I T I N) [replying to #2889267]: I won't spare you 😭
 ----------------------------------------
@@ -815792,4 +815792,178 @@ Updated: **__10/11/‘26__
 [2026-12-23 20:24] #2928803 (Mxndro): Apps getting auto log out for not using for a few days. How to turn off auto log out
 ----------------------------------------
 [2026-12-23 20:40] #2928804 (𝕲𝖎𝖓𝖐𝖌𝖔`) [replying to #2335593]: mirror link?
+----------------------------------------
+[2026-12-23 23:31] #2928806 (uvergigi): Resurrected remix has new update
+----------------------------------------
+[2026-12-23 23:55] #2928808 (M1984): Indian Man to the Help
+----------------------------------------
+[2026-12-24 00:01] #2928809 (M1984): Actually you could help me with one thing... How do i unlock the Bootloader without doing this xiaomi waiting thing?
+----------------------------------------
+[2026-12-24 00:02] #2928810 (حسين) [replying to #2928809]: You say it
+----------------------------------------
+[2026-12-24 00:02] #2928811 (حسين): Indiana
+----------------------------------------
+[2026-12-24 00:02] #2928812 (حسين): What do u Expect
+----------------------------------------
+[2026-12-24 00:03] #2928813 (حسين): - they helped me a lot lol -
+----------------------------------------
+[2026-12-24 00:03] #2928814 (حسين): But all Xiaomi devices u need wait a week to unlock the bootloader
+----------------------------------------
+[2026-12-24 00:04] #2928816 (M1984): f***ing hell
+----------------------------------------
+[2026-12-24 00:05] #2928817 (Ale): It looks like you stole the phone ngl
+----------------------------------------
+[2026-12-24 00:08] #2928818 (M1984): Nah dude. I am just a idiot. I threw this phone in the drawer a year ago than I deleated the google account connected to this phone(because I had to reorganize my accounts... And yes I create a new google account for every phone I get) and well.... after a factory reset I couldn't get in anymore
+----------------------------------------
+[2026-12-24 00:09] #2928819 (Ale): Fair then
+----------------------------------------
+[2026-12-24 00:10] #2928820 (M1984): Why did I reset the phone in the first place? Good Question.... Thats what I would wan't to ask myself but apparently being stone cold drunk and working on restauring a phone isn't a good combination
+----------------------------------------
+[2026-12-24 00:10] #2928821 (حسين) [replying to #2928818]: Enable the fastboot and intall new sys
+----------------------------------------
+[2026-12-24 00:10] #2928822 (Ale) [replying to #2928821]: He's on it ig
+----------------------------------------
+[2026-12-24 00:11] #2928823 (M1984): Yep I am on it
+----------------------------------------
+[2026-12-24 00:11] #2928824 (Ale): Looks like he's going to give a second life to sweet
+----------------------------------------
+[2026-12-24 00:12] #2928825 (Ale): U can use CarbonOS/LMODroid if u want something reliable for the long, as they're Android 11 and ig they've been heavily tested
+----------------------------------------
+[2026-12-24 00:12] #2928826 (Ale): Any version of LineageOS works too, it's just aosp in it's pure state
+----------------------------------------
+[2026-12-24 00:12] #2928827 (Ale): PixelOS gives u a closer experience to pixel phones
+----------------------------------------
+[2026-12-24 00:13] #2928829 (M1984): I am most likely going to replace the battery and the back cover and gift it to colleague of mine. Maybe throw lineage os on it idk
+----------------------------------------
+[2026-12-24 00:13] #2928830 (Ale): And other many roms adds more features to aosp, there are too many roms that does that, and too many features they add, sometimes exclusive ones
+----------------------------------------
+[2026-12-24 00:13] #2928831 (Ale): U will need to taste it yourself
+----------------------------------------
+[2026-12-24 00:14] #2928832 (حسين) [replying to #2928829]: Put it as a second phone
+----------------------------------------
+[2026-12-24 00:14] #2928833 (Ale): I am going to warn u: Blur on A16 is heavy af, you're getting stuttering at 120hz most likely if u enable it, and if u enable/disable blur, make sure to reboot so u see its real performance
+----------------------------------------
+[2026-12-24 00:15] #2928835 (حسين) [replying to #2928833]: Blur?
+----------------------------------------
+[2026-12-24 00:15] #2928836 (Ale) [replying to #2928829]: Yea, los is fine
+----------------------------------------
+[2026-12-24 00:16] #2928838 (حسين) [replying to #2928837]: In pixel os is on and it's not heavy
+----------------------------------------
+[2026-12-24 00:16] #2928839 (Ale): LineageOS 24 is most likely fixing the blur for sweet but I'm not sure
+----------------------------------------
+[2026-12-24 00:16] #2928840 (Ale) [replying to #2928838]: A17?
+----------------------------------------
+[2026-12-24 00:16] #2928841 (حسين) [replying to #2928840]: Yes
+Even with a16
+----------------------------------------
+[2026-12-24 00:18] #2928845 (حسين): Good as fck
+----------------------------------------
+[2026-12-24 00:20] #2928846 (حسين): Ok it's bad I will return to the original
+----------------------------------------
+[2026-12-24 01:51] #2928849 (~rudra© ™ (remind for study)) [replying to #2928840]: I had pos it was laggy with blur it was smooth for a while later got laggy
+----------------------------------------
+[2026-12-24 01:54] #2928850 (NotAshor, ♱) [replying to #2928827]: Is project infinityx built on pixelos?
+----------------------------------------
+[2026-12-24 01:55] #2928851 (Shivam Singh): Kindly anyone share latest fw for flashing
+----------------------------------------
+[2026-12-24 01:55] #2928852 (NotAshor, ♱): the only reason i haven't bought a new phone is because of kali nethunter, holy shit you could just build a kernel that supports it, AND YOU HAVE A PHONE THAT CAN HIJACK ANY WIFI LMFAO
+----------------------------------------
+[2026-12-24 01:55] #2928853 (NotAshor, ♱): I legit have hacked over 100 wifi's, i have internet wherever i go,
+i even hijacked the police station wifi
+----------------------------------------
+[2026-12-24 02:00] #2928857 (Rose) [replying to #2928856]: List of notes in Redmi Note 10 Pro | Discussion:
+ - `about_erofs_or_ext4_and_recoveries`
+ - `battery_health`
+ - `best_rom`
+ - `camera_tint_fix`
+ - `codename_confusion`
+ - `custom_dns`
+ - `faq`
+ - `fix_cant_install_apps`
+ - `fix_storage_corrupted_miui`
+ - `fix_this_device_is_locked_message`
+ - `flashing`
+ - `gapps`
+ - `improve_audio_aosp`
+ - `integrity_fix`
+ - `magisk`
+ - `playstore_for_cn_roms`
+ - `recoveries`
+ - `region_groups`
+ - `rn10pro_extras`
+ - `windows_driver`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-24 03:45] #2928860 (Rose) [replying to #2928859]: List of notes in Redmi Note 10 Pro | Discussion:
+ - `about_erofs_or_ext4_and_recoveries`
+ - `battery_health`
+ - `best_rom`
+ - `camera_tint_fix`
+ - `codename_confusion`
+ - `custom_dns`
+ - `faq`
+ - `fix_cant_install_apps`
+ - `fix_storage_corrupted_miui`
+ - `fix_this_device_is_locked_message`
+ - `flashing`
+ - `gapps`
+ - `improve_audio_aosp`
+ - `integrity_fix`
+ - `magisk`
+ - `playstore_for_cn_roms`
+ - `recoveries`
+ - `region_groups`
+ - `rn10pro_extras`
+ - `windows_driver`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-24 03:47] #2928861 (Django): #custom_dns
+----------------------------------------
+[2026-12-24 03:47] #2928862 (Rose) [replying to #2928861]: Custom DNS list 
+
+1. **CloudFlare DNS** (Recommended)
+`1dot1dot1dot1.cloudflare-dns.com`
+
+2. **Adguard DNS** - Adblocking supported
+`dns.adguard.com`
+
+3. **Uncensored DNS**
+`anycast.censurfridns.dk
+unicast.censurfridns.dk`
+
+4. **Google DNS**
+`dns.google`
+
+5. **Quad9 DNS**
+`dns.quad9.net`
+
+6. **Tiar DNS** - Adblocking supported (Recommended)
+`dot.tiar.app`
+
+7. [NextDNS](https://telegra.ph/NEXTDNS-11-13)
+
+How-to: Go Settings>Network & Internet > Private DNS and change.
+----------------------------------------
+[2026-12-24 03:48] #2928863 (Django): #rn10pro_extras
+----------------------------------------
+[2026-12-24 03:48] #2928864 (Rose) [replying to #2928863]: rn10pro_extras
+----------------------------------------
+[2026-12-24 04:03] #2928865 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2928853]: What ? WPA3 too ?
+----------------------------------------
+[2026-12-24 04:16] #2928866 (Harrish): #best_rom
+----------------------------------------
+[2026-12-24 04:16] #2928867 (Rose) [replying to #2928866]: **Trying to find Best Rom ?**
+
+Best rom doesn't exist, people's preference varies according to what they like to use.Someone's best preference could be worst for others
+Try out roms on your own and find out best suitable rom for yourself
+----------------------------------------
+[2026-12-24 04:34] #2928869 (Harrish): #rn10pro_extras
+----------------------------------------
+[2026-12-24 04:34] #2928870 (Rose) [replying to #2928869]: rn10pro_extras
+----------------------------------------
+[2026-12-24 05:22] #2928871 (S) [replying to #2927559]: Im on 4.14.357 openela kernel🫩😭
+----------------------------------------
+[2026-12-24 05:47] #2928874 (Amir): Hi
+What rom is fast, has a low battery drain, call recording??
+Without bug
 ----------------------------------------
