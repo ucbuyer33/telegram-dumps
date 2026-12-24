@@ -1982,11 +1982,11 @@ YouTube module
 ----------------------------------------
 [2026-11-24 16:39] #43806 (OxygenOSSweet): Was just surfing insta
 ----------------------------------------
-[2026-11-24 16:42] #43808 (shi yu qi.): Should I install?
+[2026-11-24 16:42] #43808 (Cold water.): Should I install?
 ----------------------------------------
-[2026-11-24 16:50] #43810 (shi yu qi.): Already done sir
+[2026-11-24 16:50] #43810 (Cold water.): Already done sir
 ----------------------------------------
-[2026-11-24 16:55] #43811 (shi yu qi.): Guys idk how to root with kernel for this rom I've never tried it before. Plzz help!!😢
+[2026-11-24 16:55] #43811 (Cold water.): Guys idk how to root with kernel for this rom I've never tried it before. Plzz help!!😢
 ----------------------------------------
 [2026-11-24 17:12] #43812 (Dev): By Default Banking Apps Working?
 ----------------------------------------
@@ -35282,4 +35282,497 @@ To jump straight to @shaqline's post in Telegram, try searching `shaqline` or `d
 [2026-12-24 12:56] #58210 (Baraa#404) [replying to #58207]: This feature is useless
 ----------------------------------------
 [2026-12-24 13:00] #58211 (Manav) [replying to #58209]: Ahh this will be fixed it was working on the cn build
+----------------------------------------
+[2026-12-24 13:02] #58212 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #58211]: that's why I choose CN, almost all features work 🙃
+----------------------------------------
+[2026-12-24 13:02] #58213 (Manav) [replying to #58212]: U want cn build!?
+----------------------------------------
+[2026-12-24 13:03] #58214 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #58213]: really?
+----------------------------------------
+[2026-12-24 13:03] #58215 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): if any i want switch to CN build
+----------------------------------------
+[2026-12-24 13:04] #58216 (KamuJahat21) [replying to #58211]: Screen off gesture also not work, on OP 12 base it works, but sometime it breaks dt2w/dt2s gesture on lock screen.
+----------------------------------------
+[2026-12-24 13:05] #58218 (ColorOS Sweet Assistant Bot) [replying to #58217]: Got `screen_off_gesture.zip` — filed this screen-off gestures report with your log for Shravan and Manav to look into on the v301 Beta base.
+----------------------------------------
+[2026-12-24 13:07] #58219 (! DARK) [replying to #58211]: Fix kr dega isko
+----------------------------------------
+[2026-12-24 13:07] #58220 (! DARK) [replying to #58213]: Cn m android auto work krega?
+----------------------------------------
+[2026-12-24 13:11] #58221 (Manav) [replying to #58220]: Cn build won't be coming for now maybe in future
+----------------------------------------
+[2026-12-24 13:12] #58222 (Manav) [replying to #58220]: And no idea gotta check
+----------------------------------------
+[2026-12-24 13:14] #58223 (! DARK) [replying to #58221]: Are to global m air gesture ko fix krde na bhai
+----------------------------------------
+[2026-12-24 13:15] #58224 (Manav) [replying to #58223]: Bola na ho jayega kardunga next update me
+----------------------------------------
+[2026-12-24 13:17] #58225 (! DARK) [replying to #58224]: Thankuuuu bhai
+----------------------------------------
+[2026-12-24 13:18] #58226 (lkyv): What kernelsu should i use for the v7 beta?
+----------------------------------------
+[2026-12-24 13:19] #58227 (lkyv) [replying to #58226]: @ColorOSSweetBot
+----------------------------------------
+[2026-12-24 13:19] #58228 (ColorOS Sweet Assistant Bot) [replying to #58227]: For v301 Beta 7, use the matching Beta 7 KernelSU-Next Enforcing boot image from Manav's Beta 7 post paired with KernelSU Next Manager v3.4.2 (API 6).
+
+Don't flash SukiSU Nova, the v202 KSU zip, or Magisk on v301. If you use banking apps, enable UMOUNT for Play Services, Play Store, and your banking apps, and keep them out of LSPosed scope.
+----------------------------------------
+[2026-12-24 13:19] #58229 (N I T I N) [replying to #58225]: Kam bol
+----------------------------------------
+[2026-12-24 13:21] #58230 (aizen) [replying to #58208]: Can I play codm smoothly
+----------------------------------------
+[2026-12-24 13:21] #58231 (ColorOS Sweet Assistant Bot) [replying to #58230]: It's playable on low/medium graphics with high frame rate, though sweet's Snapdragon 732G plus ColorOS being heavier than AOSP means it won't feel like a stripped-down gaming ROM. Stick to v202 stable for now, and if you're on a 6GB variant, turn off RAM Expansion (Settings -> RAM) and Blur in Sweet Extras to free up memory and cut down stutters.
+----------------------------------------
+[2026-12-24 13:22] #58232 (aizen) [replying to #58231]: Will it be smooth?
+----------------------------------------
+[2026-12-24 13:22] #58233 (ColorOS Sweet Assistant Bot) [replying to #58232]: In regular MP on Low graphics + High/Max FPS, yeah, it stays fairly smooth once shaders load in. Heavy BR fights or long sessions will still dip frames when the 732G heats up, so if you want locked competitive FPS, a lighter AOSP ROM will always beat ColorOS here. Are you on the 6GB or 8GB variant?
+----------------------------------------
+[2026-12-24 13:22] #58235 (ColorOS Sweet Assistant Bot) [replying to #58234]: On the 6GB model, regular MP on Low graphics + High/Max FPS is definitely playable—just keep RAM Expansion (Settings -> RAM) and Blur in Sweet Extras turned off, and clear heavy background apps before launching. Heavy BR or long sessions will still drop frames as the 732G warms up, so if competitive gaming is your top priority, a lighter AOSP ROM will handle it better.
+----------------------------------------
+[2026-12-24 13:23] #58236 (aizen) [replying to #58225]: Smoothness kasa ha
+----------------------------------------
+[2026-12-24 13:23] #58237 (! DARK) [replying to #58236]: Acha hai
+----------------------------------------
+[2026-12-24 13:24] #58238 (aizen) [replying to #58237]: Screen recording
+----------------------------------------
+[2026-12-24 13:24] #58240 (! DARK): Abhi flash kra thoda stable hone de
+----------------------------------------
+[2026-12-24 13:24] #58241 (! DARK): Mobile bhi discharge h 5%
+----------------------------------------
+[2026-12-24 13:24] #58242 (aizen) [replying to #58240]: Oh okay
+----------------------------------------
+[2026-12-24 13:25] #58243 (N I T I N) [replying to #58230]: Co*dom ?
+----------------------------------------
+[2026-12-24 13:26] #58244 (Im_not): thats call of duty mobile
+----------------------------------------
+[2026-12-24 13:26] #58245 (Im_not): Call Of Duty Mobile
+----------------------------------------
+[2026-12-24 13:28] #58246 (aizen) [replying to #58243]: Call of duty mobile
+----------------------------------------
+[2026-12-24 13:29] #58248 (Im_not): @ColorOSSweetBot  which is best version as a daily driver
+----------------------------------------
+[2026-12-24 13:29] #58249 (ColorOS Sweet Assistant Bot) [replying to #58248]: v202 (https://t.me/OxygenOSSweet/53928) is still the best daily driver right now — way more polished and fewer quirks than the v301 Beta builds, which are still in testing.
+
+If you're moving up from v181, just grab the full v202 zip from https://ota.serverhive.in and dirty-flash it in OrangeFox so you keep your data.
+----------------------------------------
+[2026-12-24 13:30] #58250 (N I T I N) [replying to #58246]: Omkay
+----------------------------------------
+[2026-12-24 13:34] #58251 (aizen) [replying to #58249]: So why launching new updates? If its the stable , but with bugs , & also fixing bugs in neweer update I got it but woudnt the newer the better?
+----------------------------------------
+[2026-12-24 13:34] #58252 (ColorOS Sweet Assistant Bot) [replying to #58251]: Normally newer = better, yeah, but v301 isn't a regular update on top of v202 — it's a beta testing a completely new base. While v301 fixes a few older quirks (like the 33W charging issue) and brings newer stuff, changing bases also introduces fresh beta bugs like broken screen-off gestures or FM speaker audio that are still being sorted out. That's why v202 stays the safer daily driver until v301 finishes beta testing and goes stable.
+----------------------------------------
+[2026-12-24 13:42] #58253 (Im_not): @ColorOSSweetBot dev group?
+----------------------------------------
+[2026-12-24 13:42] #58254 (ColorOS Sweet Assistant Bot) [replying to #58253]: You're already in it — this is the main sweet group where Shravan and Manav are active and share test builds. Official releases also get posted on @OxygenOSSweetUpdates and at https://ota.serverhive.in.
+----------------------------------------
+[2026-12-24 13:42] #58255 (Im_not): @ColorOSSweetBot do these guys did oxygen os ports for sweet?
+----------------------------------------
+[2026-12-24 13:43] #58256 (ColorOS Sweet Assistant Bot) [replying to #58255]: Right now Shravan and Manav maintain ColorOS for sweet here (ported from OnePlus bases, which share the same codebase as OxygenOS). I don't have older history on whether they released separate OxygenOS-branded builds earlier on, though everything active in @OxygenOSSweet now is ColorOS.
+----------------------------------------
+[2026-12-24 13:52] #58258 (Im_not): @ColorOSSweetBot booted hper os 2 port now fingerprint changed to os2 from miui 14
+----------------------------------------
+[2026-12-24 13:52] #58259 (ColorOS Sweet Assistant Bot) [replying to #58258]: That's normal—every ROM ships its own build fingerprint, so booting a HyperOS 2 port naturally swaps what's reported from MIUI 14 to OS2/Android 15.
+
+If you're switching to ColorOS (v202) next, you don't need to flash full MIUI 14 back: just use official OrangeFox (https://orangefox.download/device/sweet), Format Data ('yes') -> Reboot Recovery, flash Global MIUI 14 firmware (V14.0.2.0.TKFMIXM) just to be safe, flash the v202 zip, and Format Data ('yes') again. Did you mean something else by the fingerprint change?
+----------------------------------------
+[2026-12-24 13:53] #58260 (Im_not) [replying to #58259]: how shoul get the firmware
+----------------------------------------
+[2026-12-24 13:53] #58261 (ColorOS Sweet Assistant Bot) [replying to #58260]: Grab it from Xiaomi Firmware Updater (https://xmfirmwareupdater.com) — search for sweet (Global) and download the V14.0.2.0.TKFMIXM Firmware-only zip (around 100 MB, not the full 3+ GB ROM).
+
+In OrangeFox: Format Data ('yes') -> Reboot Recovery -> flash the firmware zip -> flash the ColorOS v202 zip -> Format Data ('yes') -> Reboot System.
+----------------------------------------
+[2026-12-24 13:54] #58263 (Im_not): @ColorOSSweetBot accidentaly flashed color os in prior
+----------------------------------------
+[2026-12-24 13:54] #58264 (ColorOS Sweet Assistant Bot) [replying to #58263]: No worries — are you still in OrangeFox or did you already reboot? If you're still in recovery (or hit issues like no SIM/Wi-Fi), just flash the V14.0.2.0.TKFMIXM firmware zip now, flash the ColorOS zip once more right after to be safe, Format Data ('yes'), and reboot. If it already booted up and SIM, Wi-Fi, and audio are all working normally, you're good to leave it as is.
+----------------------------------------
+[2026-12-24 14:32] #58265 (Tama): @ColorOSSweetBot report bug the other person's voice echoes during a call.
+----------------------------------------
+[2026-12-24 14:32] #58266 (ColorOS Sweet Assistant Bot) [replying to #58265]: Which build are you on (v202, v301 Beta 7, or an older one)? Also let me know if it happens on regular carrier calls, speakerphone, or VoIP apps like WhatsApp/Telegram, and whether you're on stock or using any root/audio mods.
+----------------------------------------
+[2026-12-24 14:35] #58267 (Dhruvv) [replying to #58266]: DO we get v300 alpha again after fixes??
+----------------------------------------
+[2026-12-24 14:35] #58268 (Tama) [replying to #58266]: V301 Beta 7 
+Instagram and WhatsApp calls when the loudspeaker is turned on
+----------------------------------------
+[2026-12-24 14:35] #58269 (ColorOS Sweet Assistant Bot) [replying to #58267]: No word yet on whether v300 Alpha will be re-uploaded — Shravan pulled it after dirty-flashes over v202 hung on the Mi logo, and they're still deciding which base to stick with while testing v301 Beta. For now, v202 (https://t.me/OxygenOSSweet/53928) stays the stable daily driver.
+----------------------------------------
+[2026-12-24 14:35] #58270 (ColorOS Sweet Assistant Bot) [replying to #58268]: Gotcha, VoIP speakerphone echo on v301 Beta 7. Did you clean-flash Beta 7 with Format Data, and are you on stock or running KSU/any audio or VoIP modules? Also let me know if regular carrier calls on loudspeaker echo too or just Instagram/WhatsApp (and if dropping speaker volume a notch or two stops it).
+----------------------------------------
+[2026-12-24 14:35] #58271 (Manav) [replying to #58265]: Everytime?
+----------------------------------------
+[2026-12-24 14:36] #58272 (Tama) [replying to #58271]: Yass
+----------------------------------------
+[2026-12-24 14:36] #58273 (Manav) [replying to #58272]: Share log
+----------------------------------------
+[2026-12-24 14:36] #58274 (Manav) [replying to #58271]: It works fine for me
+----------------------------------------
+[2026-12-24 14:38] #58275 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #58273]: oh noo don't change sound again, this build B7 has stable sound quality🥺
+----------------------------------------
+[2026-12-24 14:39] #58276 (Tama) [replying to #58274]: If I mute my own microphone, the other person's voice does not echo.
+----------------------------------------
+[2026-12-24 14:39] #58277 (Manav) [replying to #58276]: Share logs without that I can't check
+----------------------------------------
+[2026-12-24 14:40] #58278 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #58276]: @ColorOSSweetBot cara share log
+----------------------------------------
+[2026-12-24 14:40] #58279 (ColorOS Sweet Assistant Bot) [replying to #58278]: Buat ambil log (apalagi untuk bug audio/sistem), paling pas pakai salah satu cara ini:
+
+1. Lewat PC (ADB — paling lengkap kalau non-root):
+- Aktifkan USB Debugging di Opsi Pengembang lalu colok ke PC.
+- Reproduksi dulu bug-nya, lalu jalankan di CMD/terminal:
+  adb logcat -d > logcat.txt
+
+2. Langsung di HP (kalau sudah root / punya izin READ_LOGS):
+- Pakai aplikasi LogFox atau MatLog dan pastikan kasih akses root (tanpa root/READ_LOGS, log sistem dan audio nggak bakal terekam).
+- Mulai rekam -> reproduksi bug-nya -> stop dan simpan.
+
+Kalau file .txt/.log/.zip sudah jadi, tinggal kirim langsung ke grup ini atau DM ke @ColorOSSweetBot.
+----------------------------------------
+[2026-12-24 14:40] #58280 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #58279]: @Hylywlams
+----------------------------------------
+[2026-12-24 14:53] #58282 (ColorOS Sweet Assistant Bot) [replying to #58281]: Got `call_feedback.log` — filed your VoIP loudspeaker echo report on v301 Beta 7 for Shravan and Manav to look into. Just to narrow it down, are you on stock (clean-flashed) or running KSU/audio mods, and does it happen on regular carrier loudspeaker calls too?
+----------------------------------------
+[2026-12-24 14:55] #58283 (Tama) [replying to #58282]: I just tried it via WhatsApp and Instagram while using the loudspeaker.
+----------------------------------------
+[2026-12-24 14:55] #58284 (ColorOS Sweet Assistant Bot) [replying to #58283]: Alright, so regular carrier calls haven't been tested yet. Are you on stock (clean-flashed) or using KSU/any audio mods? That'll help Manav when he checks your log.
+----------------------------------------
+[2026-12-24 14:59] #58285 (Tama) [replying to #58284]: Dirty flash from v202 to v301
+----------------------------------------
+[2026-12-24 14:59] #58286 (ColorOS Sweet Assistant Bot) [replying to #58285]: Ah, that might be why — v202 and v301 Beta are on different bases, so dirty-flashing across them isn't supported and can cause weird glitches like that (which would explain why it works fine for Manav). Back up your data and try a clean flash of v301 Beta 7 with Format Data ('yes') in OrangeFox to see if the echo goes away, or clean-flash back to v202 if you'd rather stick with a stable daily driver.
+----------------------------------------
+[2026-12-24 15:03] #58287 (Tama) [replying to #58286]: Is there any other solution besides formatting the data?
+----------------------------------------
+[2026-12-24 15:03] #58288 (ColorOS Sweet Assistant Bot) [replying to #58287]: Honestly, not really—since v202 and v301 Beta are on different bases, dirty-flashing across them leaves mismatched system/app data behind, so Format Data is the only proper fix (and don't dirty-downgrade back to v202 either, as that risks bootloops).
+
+If you want to hold off on wiping for now, you can try clearing cache/data for WhatsApp and Instagram or dropping the speaker volume a couple notches to reduce mic feedback, and wait to see if Manav spots anything in your log. Otherwise, back up your files externally when you get a chance and clean-flash.
+----------------------------------------
+[2026-12-24 15:54] #58289 (🅐🅜🅐🅝) [replying to #58274]: Working fine for me also
+----------------------------------------
+[2026-12-24 16:22] #58291 (Rose): Hey there grdlsv, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-24 16:25] #58292 (Baraa#404): @ColorOSSweetBot release wen
+----------------------------------------
+[2026-12-24 16:25] #58293 (ColorOS Sweet Assistant Bot) [replying to #58292]: No ETA yet — Shravan and Manav are still testing the v301 Beta builds and ironing out bugs before calling a stable release. Keep an eye on @OxygenOSSweetUpdates or https://ota.serverhive.in for drops; in the meantime, v202 (https://t.me/OxygenOSSweet/53928) is the stable daily driver.
+----------------------------------------
+[2026-12-24 16:47] #58294 (kuraiblade09): @ColorOSSweetBot  WHAT IN BETA 7
+----------------------------------------
+[2026-12-24 16:48] #58295 (ColorOS Sweet Assistant Bot) [replying to #58294]: v301 Beta 7 is Manav's latest testing build on the OP15 base (v202 is still the safer daily driver though). Here's the gist of Beta 7:
+- Fixed the stock 33W charging disconnect/freeze quirk and HDR video playback
+- Ships non-rooted by default (if you want root, you'll need the matching Beta 7 KSU-Next Enforcing boot image + KSU Next Manager v3.4.2)
+- Needs a clean flash with Format Data ('yes') if you're coming from v202 or another base
+
+A few beta quirks are still being sorted out on the v301 series, like FM radio having no speaker output and broken screen-off gestures.
+----------------------------------------
+[2026-12-24 16:53] #58296 (Manav): New beta update coming soon!
+----------------------------------------
+[2026-12-24 17:16] #58298 (N I T I N) [replying to #58294]: Pu**y
+----------------------------------------
+[2026-12-24 17:20] #58299 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #58296]: what's new😭
+----------------------------------------
+[2026-12-24 17:23] #58300 (N I T I N) [replying to #58299]: [https://t.me/OxygenOSSweet/58298](https://t.me/OxygenOSSweet/58298)
+----------------------------------------
+[2026-12-24 17:26] #58301 (Xn.xit7z 🥷🩸) [replying to #47950]: Which app can I use to install the Play Integrity modules of this v199 ROM?
+----------------------------------------
+[2026-12-24 17:27] #58302 (ColorOS Sweet Assistant Bot) [replying to #58301]: You actually don't need any external modules—Play Integrity and Attestation are built into the ROM out of the box on stock non-root (you can manage keybox and PIF profiles in Sweet Extras -> Attestation & Keybox and Play Integrity & Targets).
+
+If you still want root for modules on v197–v202, Magisk and KernelSU Next aren't supported: flash COS17-VantomKernel-sweet-ksu in OrangeFox (skip the 20261129 zip) and use SukiSU Nova Manager, then drop conflicting integrity modules and enable UMOUNT for Play Services, Play Store, and banking apps. Also worth updating to v202 (https://t.me/OxygenOSSweet/53928) for the latest banking app compatibility.
+----------------------------------------
+[2026-12-24 17:33] #58303 (Manav): **ColorOS 17 Beta v8 — Redmi Note 10 Pro (**`sweet`** / **`sweetin`**)**
+`CPH2745_17.0.2.301 (EX01)` · **24 Dec 2026**
+
+**Downloads**
+- **Full ROM (6.8 GB):**
+  https://arrived-patrick-indicate-exposed.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta8-user-20261224.zip
+  SHA-256: `24cf03a9a1ba4e7477c3de68adda60c80b4fdeee47fb5f42af64e7b1a6469526`
+- **Optional Root Boot Image — KernelSU-Next (128 MB):**
+  https://arrived-patrick-indicate-exposed.trycloudflare.com/ColorOS17-sweet-OP15-IN-v301-Beta8-KSU-Next-enforcing-boot-20261224.img
+  SHA-256: `2d9d1de453c321a8e7d6e3608b0f2d13f0661a359c0a5c5de259eacd64904f1c`
+
+**Changelog**
+- **Liquid Glass Dock:** Added matching Liquid Glass styling to the home screen dock with customization options in Sweet Extras.
+- **Liquid Glass Consistency:** Restored true Liquid Glass styling across home screen folders, global search, and notification cards.
+- **Calculator Liquid Glass:** Added matching 3D Liquid Glass glow to the Calculator keypad buttons.
+- **Purple Fast-Charging Indicator:** Fast charging now shows the purple charging indicator, while normal charging shows green.
+- **Quick Settings Flashlight Slider:** Added native flashlight brightness adjustment directly in Quick Settings (and removed the duplicate toggle from Sweet Extras).
+- **Textured Visual Effects Cleanup:** Removed the unused Animation blur option while keeping Visual blur and Contour glow working smoothly.
+- **Double-Tap to Wake Fix:** Fixed an issue where double-tapping to wake the screen could accidentally turn on the flashlight.
+- **Wireless FM Radio on Loudspeaker:** FM Radio now opens and plays directly through the loudspeakers without needing wired earphones plugged in.
+- **Clearer Speaker Calls:** Fixed echo and audio feedback during WhatsApp and Instagram speaker calls.
+- **Air Gestures Restored:** Fixed Air Gestures (Air call control, Air scroll, and Air video control) so they work again.
+- **Hi-Res Camera Support:** Improved 64MP / 108MP Hi-Res camera mode support.
+- **Documents Reader & OSee:** Fixed dirty upgrades so both Documents Reader and OSee install automatically.
+- **Faster & Smoother UI + App Drawer:** Improved app opening speed, scrolling, and App Drawer smoothness with zero impact on visuals or standby battery.
+----------------------------------------
+[2026-12-24 17:43] #58305 (Tama) [replying to #58303]: Thanks sir
+----------------------------------------
+[2026-12-24 17:54] #58307 (kudo.) [replying to #58303]: the root boot is updated to the latest manager version?
+----------------------------------------
+[2026-12-24 17:55] #58308 (ColorOS Sweet Assistant Bot) [replying to #58307]: Not sure if Manav bumped it for Beta 8—Beta 7 used KernelSU Next Manager v3.4.2 (API 6), so try that first or check with Manav if it prompts for a newer manager version.
+----------------------------------------
+[2026-12-24 17:58] #58309 (Mohammad): Hi- RES camera v301 beta 8 . How to look? Filters available?
+----------------------------------------
+[2026-12-24 17:59] #58310 (ColorOS Sweet Assistant Bot) [replying to #58309]: Beta 8 just dropped so nobody's shared camera samples or feedback on it yet. On the stock Oplus camera, Hi-Res / Ultra HD saves at 50MP instead of 64MP (normal for this port), and if you want more shooting options or filters, using GCam alongside the stock cam works well. Have you flashed Beta 8 yet or just checking before updating?
+----------------------------------------
+[2026-12-24 18:25] #58311 (N I T I N) [replying to #58303]: Yeah baby
+----------------------------------------
+[2026-12-24 18:27] #58312 (Baraa#404) [replying to #58303]: Every beta you release i say this rom is perfect and couldn't be better than that
+But after a couple of hours you release a better version
+----------------------------------------
+[2026-12-24 18:28] #58313 (Baraa#404): I am now wondering just how far are you going too with this beast
+----------------------------------------
+[2026-12-24 18:35] #58316 (Xn.xit7z 🥷🩸): Can someone explain how this works so I can get Play Integrity?
+----------------------------------------
+[2026-12-24 18:35] #58317 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #58310]: confirm hires work on B8 full rom
+----------------------------------------
+[2026-12-24 18:35] #58318 (ColorOS Sweet Assistant Bot) [replying to #58317]: Nice, thanks for confirming! Good to know Hi-Res is working on Beta 8 — any idea if the camera filters work fine on it too?
+----------------------------------------
+[2026-12-24 18:36] #58319 (Jax) [replying to #58316]: Which build ?
+----------------------------------------
+[2026-12-24 18:36] #58320 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #58318]: there's no filter on cam
+----------------------------------------
+[2026-12-24 18:36] #58321 (ColorOS Sweet Assistant Bot) [replying to #58320]: Gotcha, appreciate you checking! So on v301 Beta 8 Hi-Res is working fine, just no filters in the stock camera — GCam is still the move if you want filters.
+----------------------------------------
+[2026-12-24 18:36] #58322 (Xn.xit7z 🥷🩸) [replying to #58319]: I am using version 199v
+----------------------------------------
+[2026-12-24 18:37] #58323 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #58321]: as i know, cos have colors filter palette alone
+----------------------------------------
+[2026-12-24 18:37] #58324 (ColorOS Sweet Assistant Bot) [replying to #58323]: Ah gotcha, good to know—appreciate the heads-up on Beta 8!
+----------------------------------------
+[2026-12-24 18:38] #58325 (ColorOS Sweet Assistant Bot) [replying to #58322]: You can see right at the top of your screenshot why it's likely failing — the built-in keybox expired on Dec 16.
+
+Here's how that screen works:
+1. Keybox: Get an active, unrevoked keybox.xml and load it via Import keybox.xml (or Fetch remote keybox with an HTTPS URL).
+2. PIF & Targets: You can leave Play Integrity profile (PIF) on ROM Default unless you need to import a newer profile, and keep Target apps at default (only switch target mode to Auto if you see empty integrity labels).
+3. Apply: Tap Restart GMS & Play Store, clear data for Play Store / Play Services if needed, turn off Developer Options / USB debugging, and reboot.
+
+Since you're still on v199, updating to v202 (https://t.me/OxygenOSSweet/53928 / https://ota.serverhive.in) is also recommended — v200–v202 updated banking and security app compatibility.
+----------------------------------------
+[2026-12-24 18:39] #58326 (Jax) [replying to #58303]: New beta every hour wow 🔥🔥
+----------------------------------------
+[2026-12-24 18:40] #58327 (Jax): Did banking apps work in this betasss ??
+----------------------------------------
+[2026-12-24 18:41] #58328 (ColorOS Sweet Assistant Bot) [replying to #58327]: Nobody's confirmed banking apps on Beta 8 specifically yet since it just dropped, though Play Integrity is built in out of the box on stock non-root. On stock you just need an unrevoked keybox in Sweet Extras -> Attestation & Keybox, Developer Options/USB debugging off, and no leftover root/recovery folders in internal storage (or enable UMOUNT for Play Services/Store and banking apps if you flash the Beta 8 KSU-Next boot image). Just remember going from v202 to v301 Beta requires a clean flash with Format Data ('yes').
+----------------------------------------
+[2026-12-24 18:51] #58329 (! DARK) [replying to #58311]: Send wall
+----------------------------------------
+[2026-12-24 18:51] #58330 (! DARK): Air gestures working nowww yayyyy
+----------------------------------------
+[2026-12-24 18:53] #58332 (N I T I N) [replying to #58329]: What
+----------------------------------------
+[2026-12-24 18:53] #58333 (! DARK) [replying to #58332]: Wallpaper send kr bhai
+----------------------------------------
+[2026-12-24 19:08] #58336 (Manav): So is the beta stable?
+----------------------------------------
+[2026-12-24 19:08] #58337 (N I T I N) [replying to #58336]: Push it
+----------------------------------------
+[2026-12-24 19:08] #58338 (Manav): Shall I release the build?
+----------------------------------------
+[2026-12-24 19:08] #58339 (N I T I N) [replying to #58338]: Do it babe
+----------------------------------------
+[2026-12-24 19:09] #58342 (Manav): If no bugs are reported will push the stable update by tomorrow
+----------------------------------------
+[2026-12-24 19:11] #58348 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ): İmport pif or İmport keybox
+----------------------------------------
+[2026-12-24 19:13] #58349 (Binku) [replying to #57859]: does it even matter tho the photos are literally unprocessed
+----------------------------------------
+[2026-12-24 19:14] #58350 (Nino) [replying to #58349]: Didn't test in ultrahd mode yet properly but in normal mode the photos turn out pretty good ngl
+----------------------------------------
+[2026-12-24 19:15] #58351 (kudo.): high resolution in camera is working on sweet
+----------------------------------------
+[2026-12-24 19:15] #58352 (N I T I N) [replying to #58351]: Share something interesting
+----------------------------------------
+[2026-12-24 19:15] #58353 (Binku) [replying to #58351]: HUGE file size for a normal pic
+----------------------------------------
+[2026-12-24 19:16] #58354 (kudo.) [replying to #58353]: well, is the full resolution of the camera (108 mp)
+----------------------------------------
+[2026-12-24 19:16] #58356 (Binku): that's more reasonable
+----------------------------------------
+[2026-12-24 19:16] #58357 (N I T I N): Check the difference 👍
+----------------------------------------
+[2026-12-24 19:17] #58358 (kudo.): usually the size is nearly to 6mb per pic
+----------------------------------------
+[2026-12-24 19:18] #58359 (Jack vanguard) [replying to #58342]: so far all works, even blur on in 6gb ram, but can you add unlimited google photos
+----------------------------------------
+[2026-12-24 19:19] #58360 (N I T I N) [replying to #58359]: Reasonable question
+----------------------------------------
+[2026-12-24 19:19] #58362 (kudo.): use morphe photos
+----------------------------------------
+[2026-12-24 19:20] #58363 (N I T I N) [replying to #58362]: Turn on dock
+----------------------------------------
+[2026-12-24 19:20] #58364 (kudo.) [replying to #58363]: i don't like the liquid glass of it
+----------------------------------------
+[2026-12-24 19:21] #58367 (kudo.): and without liquid glass (0% of intensity) it looks strange
+----------------------------------------
+[2026-12-24 19:21] #58369 (kudo.) [replying to #58365]: where is my liquid
+----------------------------------------
+[2026-12-24 19:21] #58370 (N I T I N) [replying to #58367]: Use default
+----------------------------------------
+[2026-12-24 19:22] #58371 (N I T I N): Wish you everyone merry christmas 🎄
+----------------------------------------
+[2026-12-24 19:23] #58373 (kudo.) [replying to #58372]: @BABURAOXNITIN
+----------------------------------------
+[2026-12-24 19:26] #58374 (N I T I N) [replying to #58373]: Good boy
+----------------------------------------
+[2026-12-24 19:26] #58375 (N I T I N): Send the music application here
+----------------------------------------
+[2026-12-24 19:26] #58376 (kudo.) [replying to #58375]: bitchord
+----------------------------------------
+[2026-12-24 19:27] #58378 (N I T I N) [replying to #58376]: Drop it here
+----------------------------------------
+[2026-12-24 19:27] #58379 (N I T I N) [replying to #58372]: I have only 2 options 💀
+----------------------------------------
+[2026-12-24 19:28] #58380 (kudo.) [replying to #58379]: high-end blur in sweet extras
+----------------------------------------
+[2026-12-24 19:28] #58383 (kudo.): @BABURAOXNITIN
+----------------------------------------
+[2026-12-24 19:29] #58384 (N I T I N) [replying to #58383]: Actually I don't need this . I have Spotify premium
+----------------------------------------
+[2026-12-24 19:29] #58386 (kudo.): why asked
+----------------------------------------
+[2026-12-24 19:29] #58388 (N I T I N): I just asked for someone else
+----------------------------------------
+[2026-12-24 19:33] #58390 (Shiven): Beta v8 can be dirty flash on v202
+----------------------------------------
+[2026-12-24 19:33] #58392 (N I T I N): Don't even try
+----------------------------------------
+[2026-12-24 19:33] #58393 (Shiven): Clean flash mandatory 😭😭
+----------------------------------------
+[2026-12-24 19:33] #58394 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #58390]: u can but it'll be buggy
+----------------------------------------
+[2026-12-24 19:34] #58397 (Shiven): Beta is stable ?
+----------------------------------------
+[2026-12-24 19:34] #58399 (N I T I N): Not yet
+----------------------------------------
+[2026-12-24 19:34] #58400 (Shiven): You tried
+----------------------------------------
+[2026-12-24 19:34] #58401 (N I T I N): Check pinned message
+----------------------------------------
+[2026-12-24 19:34] #58402 (N I T I N) [replying to #58400]: Using
+----------------------------------------
+[2026-12-24 19:34] #58404 (Manav) [replying to #58359]: Its already present
+----------------------------------------
+[2026-12-24 19:35] #58405 (Shiven) [replying to #58401]: Tommorow stable release 😶
+----------------------------------------
+[2026-12-24 19:37] #58406 (N I T I N) [replying to #58405]: If no bugs reported
+----------------------------------------
+[2026-12-24 19:37] #58407 (Shiven): Let's see
+----------------------------------------
+[2026-12-24 19:37] #58408 (N I T I N): manavr@kotakbank
+----------------------------------------
+[2026-12-24 19:41] #58410 (Shiven): Done 🤗
+----------------------------------------
+[2026-12-24 19:42] #58411 (N I T I N) [replying to #58410]: So u r a kid
+----------------------------------------
+[2026-12-24 19:42] #58412 (Shiven): Bank acc is linked
+----------------------------------------
+[2026-12-24 19:51] #58413 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #58313]: Sweet forever
+----------------------------------------
+[2026-12-24 19:55] #58414 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #58342]: After this B8 release, you could launch a stable version. However, if you want and are able, in addition to adding GPhotos spoofing, you could try adding CPU/GPU + GamesProps spoofing, like the COPG module developer did. After that, it's very complete, stable, and absolutely fantastic. Great job and congratulations
+----------------------------------------
+[2026-12-24 19:55] #58415 (Manav) [replying to #58414]: Thank you!
+----------------------------------------
+[2026-12-24 19:56] #58416 (Manav) [replying to #58414]: Will try to add in future updates
+----------------------------------------
+[2026-12-24 19:57] #58417 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ): @ManavR_1 Bro, I have a question. I keep disabling the Google Wallet app under "Default Apps," but every time I restart my phone, it becomes active again. I just reset the phone, and there aren't even any banking apps installed. Is this an issue, and does it need to be fixed?
+----------------------------------------
+[2026-12-24 19:57] #58418 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #58416]: Thank you for your great effort. And by the way, Merry Christmas
+----------------------------------------
+[2026-12-24 19:58] #58419 (ColorOS Sweet Assistant Bot) [replying to #58417]: If you don't have any other wallet or NFC payment app installed, Android tends to fall back to Google Wallet automatically on reboot rather than leaving it unset — nothing to worry about there. Just to be sure though, are you on v301 Beta 8 or v202, and do you mean the Default Wallet selection resetting or the app re-enabling itself after disabling it in App info?
+----------------------------------------
+[2026-12-24 19:59] #58420 (Manav) [replying to #58419]: I debloated the rom aggressively if u want u can download banking apps from playstore and yeah
+----------------------------------------
+[2026-12-24 20:00] #58421 (aizen) [replying to #58419]: How about the heat?
+----------------------------------------
+[2026-12-24 20:00] #58422 (ColorOS Sweet Assistant Bot) [replying to #58421]: Nobody's reported any heating issues on v301 Beta 8 so far, though it just dropped so people are still testing it. Are you asking before flashing, or noticing the phone running warm on your current build?
+----------------------------------------
+[2026-12-24 20:00] #58423 (aizen) [replying to #58422]: Yeah average temperature?
+----------------------------------------
+[2026-12-24 20:00] #58424 (ColorOS Sweet Assistant Bot) [replying to #58423]: Nobody's dropped exact °C numbers on v301 Beta 8 yet since it just came out, so I don't have an exact average to give you. Haven't seen anyone complain about it running hot though—maybe someone already running B8 can chime in with their idle/gaming temps.
+----------------------------------------
+[2026-12-24 20:00] #58425 (aizen) [replying to #58424]: No like on stable one not beta
+----------------------------------------
+[2026-12-24 20:01] #58426 (ColorOS Sweet Assistant Bot) [replying to #58425]: Ah gotcha, you meant v202 stable! I don't have exact °C numbers to quote, but thermals on v202 are generally solid on the stock non-root kernel with no widespread heating complaints. Turning off RAM Expansion, Blur in Sweet Extras, and Lift to Wake also helps keep it running cooler — maybe someone daily-ing v202 right now can chime in with their idle/gaming temps too.
+----------------------------------------
+[2026-12-24 20:01] #58427 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #58420]: I just reset my phone, and as I mentioned, there are no banking apps installed. My understanding is that once the Google Wallet app is disabled and turned off, it shouldn't reactivate on its own—am I mistaken about that? Beta 7
+----------------------------------------
+[2026-12-24 20:01] #58428 (aizen): @Darkbeast099 recording kab?
+----------------------------------------
+[2026-12-24 20:03] #58429 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ): @ManavR_1 In the 301 ROM, is the dialer app OnePlus's own, or is it Google's dialer?
+----------------------------------------
+[2026-12-24 20:09] #58430 (N I T I N) [replying to #58429]: Colour os
+----------------------------------------
+[2026-12-24 20:10] #58431 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #58430]: So, for which countries is the Call Recording feature available and functional?
+----------------------------------------
+[2026-12-24 20:11] #58432 (ColorOS Sweet Assistant Bot) [replying to #58431]: Not sure on the exact country list for v301's ColorOS dialer—haven't seen anyone confirm region restrictions on it yet. Is the record button missing for you on Beta 7, or just checking?
+----------------------------------------
+[2026-12-24 20:14] #58433 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #58432]: There is a button to save the search, but it doesn't save. 😅
+----------------------------------------
+[2026-12-24 20:14] #58434 (ColorOS Sweet Assistant Bot) [replying to #58433]: Gotcha, you mean the call record button is there but tapping it doesn't actually save the recording. Check App info for the Phone/Dialer app and make sure Storage/Files and Microphone permissions are allowed (and check the Recordings folder in the Recorder or Files app in case it's saving silently). Also Beta 8 just dropped, so if you update to B8 and it still refuses to save there, let us know before Manav pushes stable!
+----------------------------------------
+[2026-12-24 20:53] #58436 (Rose): Hey there علی, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-24 21:04] #58437 (Manav) [replying to #58433]: Where do u live?
+----------------------------------------
+[2026-12-24 21:10] #58438 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #58437]: Turkey
+----------------------------------------
+[2026-12-24 21:13] #58439 (Manav) [replying to #58438]: Okay cool
+----------------------------------------
+[2026-12-24 21:13] #58440 (Manav): Lemme have a look
+----------------------------------------
+[2026-12-24 21:13] #58441 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #58440]: Soja bhai
+----------------------------------------
+[2026-12-24 21:14] #58442 (Manav) [replying to #58441]: Ek baar ye khatam karleta hu phir aaram se
+----------------------------------------
+[2026-12-24 21:15] #58443 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #58440]: Thx bro
+----------------------------------------
+[2026-12-24 21:15] #58444 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #58442]: Aram kabhi nhi milenge, dev hai jo unko humesa kuch na kuch karne ka Maan kar te hai, mei sala 34h nhi soya tha ekbar phir pata chala nsdk ek like extra add ho gaya tha code mei my mistake 😂🤣😂
+----------------------------------------
+[2026-12-24 21:16] #58446 (Manav) [replying to #58443]: Apparently turkey was blocked from recording calls in Cos 17
+----------------------------------------
+[2026-12-24 21:16] #58447 (Manav) [replying to #58446]: U didn't get this bug in the previous builds?
+----------------------------------------
+[2026-12-24 21:19] #58448 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #58447]: I haven't tried this in previous versions. Is it necessary to change the region to remove the restriction, or could you lift the restriction for Turkey?
+----------------------------------------
+[2026-12-24 21:20] #58449 (Manav) [replying to #58448]: I will lift the restriction from all the regions
+----------------------------------------
+[2026-12-24 21:20] #58450 (Manav) [replying to #58449]: I will not give a beta version separately for this now so wait until I release the stable build
+----------------------------------------
+[2026-12-24 21:24] #58452 (Rose): Hey there Ajay, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-24 21:24] #58453 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #58450]: Okey bro thank you
+----------------------------------------
+[2026-12-24 21:24] #58454 (Manav): Anything else u found ?
+----------------------------------------
+[2026-12-24 21:25] #58455 (Manav) [replying to #58454]: So I can fix it before releasing the stable build
+----------------------------------------
+[2026-12-24 21:25] #58457 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ): Is it possible to disable the screen rotation icon that appears in the bottom-left corner when the screen is rotated?
+----------------------------------------
+[2026-12-24 21:25] #58458 (kudo.) [replying to #58450]: just a little request 🥺
+
+can you make the dock for homescreen match with the blur of the folder and pills of the search button when the liquid glass is on 0% of intensity?
+----------------------------------------
+[2026-12-24 21:26] #58459 (Manav) [replying to #58457]: No I wont that's a necessary feature for most ppl
+----------------------------------------
+[2026-12-24 21:27] #58460 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #58454]: Also, I disable the Google Wallet app from the list of default apps, but it re-enables itself whenever the phone is restarted.
+----------------------------------------
+[2026-12-24 21:27] #58461 (Manav) [replying to #58458]: Is it really that necessary?
+----------------------------------------
+[2026-12-24 21:27] #58462 (Manav) [replying to #58419]: That happens due this
+----------------------------------------
+[2026-12-24 21:27] #58463 (ColorOS Sweet Assistant Bot) [replying to #58462]: Makes sense 👍 So yeah @teknoberk, since no other wallet or NFC payment app is installed, Android automatically defaults back to Google Wallet on reboot — expected behavior rather than a bug.
+----------------------------------------
+[2026-12-24 21:28] #58464 (kudo.) [replying to #58461]: no, is just a request for your own decision if it is worth it or nah
+----------------------------------------
+[2026-12-24 21:30] #58466 (Manav) [replying to #58458]: adding the dock was such a big challenge while maintaining the smoothness , not sure if that is possible to add , lemme give it a try though
+----------------------------------------
+[2026-12-24 21:32] #58468 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ): I’m using Beta 7, and I haven’t noticed anything other than what I’ve already mentioned. I’m looking forward to the stable version you’ll be sharing tomorrow.
+----------------------------------------
+[2026-12-24 21:35] #58469 (Manav) [replying to #58468]: Hopefully , I'm trying something if that works fine then I will push the build by tomorrow or else by this weekend
+----------------------------------------
+[2026-12-24 22:09] #58470 (Jayse) [replying to #57957]: Ini instal nya lewat apa
+----------------------------------------
+[2026-12-24 22:14] #58471 (Abhi) [replying to #58458]: Try tensei module
+----------------------------------------
+[2026-12-24 22:15] #58472 (kudo.) [replying to #58471]: makes the launcher go to dark screen
+----------------------------------------
+[2026-12-24 22:15] #58473 (kudo.): i already try it
 ----------------------------------------
