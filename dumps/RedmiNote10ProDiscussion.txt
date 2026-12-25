@@ -640491,7 +640491,7 @@ You can retrieve these notes by using `/get notename`, or `#notename`
 ----------------------------------------
 [2026-06-06 03:58] #2825562 (Sarthak): Is there any Data Backup Restore App that works with NON ROOT?
 ----------------------------------------
-[2026-06-06 04:19] #2825567 (qwezqq): I cannot unlock my mi unlock status.. plz can anyone help ??
+[2026-06-06 04:19] #2825567 (Qwizzz): I cannot unlock my mi unlock status.. plz can anyone help ??
 ----------------------------------------
 [2026-06-06 04:35] #2825568 (THUNDER ⚡) [replying to #2825168]: Can anyone tell me how to check Charging Driver ?
 ----------------------------------------
@@ -643405,7 +643405,7 @@ I use it for torch
 ----------------------------------------
 [2026-06-08 12:05] #2827461 (THUNDER ⚡) [replying to #2827414]: Bro i flash stock rom boot img with termux but still my ph got bootloop
 ----------------------------------------
-[2026-06-08 12:12] #2827462 (qwezqq): bangladesher kew ki aso
+[2026-06-08 12:12] #2827462 (Qwizzz): bangladesher kew ki aso
 ----------------------------------------
 [2026-06-08 12:14] #2827463 (THUNDER ⚡): Unable to mount storage problem anyone can tell me how to fix
 ----------------------------------------
@@ -643499,9 +643499,9 @@ Follow @RETR0_gaming
 ----------------------------------------
 [2026-06-08 12:27] #2827490 (RedmiNote10ProDiscussion): Hmmm
 ----------------------------------------
-[2026-06-08 12:28] #2827491 (qwezqq): what is the best rom for gaming and battery
+[2026-06-08 12:28] #2827491 (Qwizzz): what is the best rom for gaming and battery
 ----------------------------------------
-[2026-06-08 12:28] #2827493 (qwezqq): what is the best rom for gaming and battery
+[2026-06-08 12:28] #2827493 (Qwizzz): what is the best rom for gaming and battery
 ----------------------------------------
 [2026-06-08 13:02] #2827500 (@Mynameis): #flashing
 ----------------------------------------
@@ -816518,4 +816518,66 @@ unicast.censurfridns.dk`
 7. [NextDNS](https://telegra.ph/NEXTDNS-11-13)
 
 How-to: Go Settings>Network & Internet > Private DNS and change.
+----------------------------------------
+[2026-12-25 03:48] #2929179 (Suraj): Is the file correct to lock the bootloader?
+----------------------------------------
+[2026-12-25 04:05] #2929180 (RedmiNote10ProDiscussion): #DerpFest #Official #ROM  #Sweet
+DerpFest 17 **- OFFICIAL | Android 17
+Updated:** 24/12/2026
+
+[▪️](https://sourceforge.net/projects/alphadroid-project/files/davinci/AlphaDroid-14.0-20241113-davinci-gapps-v2.6.zip/download)[Gapps Variant](https://sourceforge.net/projects/derpfest/files/sweet/DerpFest-v17-20261224-sweet-Official-Stable.zip/download)
+▪️[Changelog](https://raw.githubusercontent.com/DerpFest-AOSP/Updater-Stuff/68a5746b8088b5170cd224219a6cabda3bc280a9/changelog_sweet.txt) 
+[▪️](https://t.me/alphadroid_davinci)[Support](https://t.me/RedmiNote10ProCHAT)
+
+**Notes:**
+• No Erofs build
+• Dolby included
+• Leica Camera included
+• OTA Support
+
+Credits:
+• aryannn999,neobuddy89 and Lineageos Team for continuing to support this fantastic device.
+• vbajs For repo Spiteful
+
+By stahed**
+**Follow @RedmiNote10ProChannel
+Join @RedmiNote10ProDiscussion
+----------------------------------------
+[2026-12-25 04:08] #2929181 (Sahil) [replying to #2929180]: First
+----------------------------------------
+[2026-12-25 04:08] #2929182 (Михаил) [replying to #2929172]: Thank you
+----------------------------------------
+[2026-12-25 04:09] #2929183 (ABNV) [replying to #2929181]: go back to youtube
+----------------------------------------
+[2026-12-25 04:27] #2929184 (K) [replying to #2929180]: Is the Qs lag fixed ?
+----------------------------------------
+[2026-12-25 04:41] #2929185 (~rudra© ™ (remind for study)): https://github.com/MiDoNaSR545/android_device_xiaomi_sweet2/commits/lineage-23.2
+
+https://github.com/MiDoNaSR545/android_device_xiaomi_sm6150-common/commits/lineage-23.2
+
+https://github.com/crdroidandroid/android_device_xiaomi_sm6150-common/commits/17.0-sweet2/
+
+https://github.com/crdroidandroid/android_device_xiaomi_sweet2/commits/17.0
+
+Also examine the trees in crDroid; powerhint changes alone are not sufficient
+----------------------------------------
+[2026-12-25 04:50] #2929186 (~rudra© ™ (remind for study)) [replying to #2929185]: Pros like @TheRealModder @Kamilek655 @aryannn999 @NawlePapu examine pls, qs lag fixes with blur for 732g, a sweet_k6a dev gave me this
+----------------------------------------
+[2026-12-25 04:57] #2929187 (Suraj): How to fix this pls help
+----------------------------------------
+[2026-12-25 04:58] #2929188 (~rudra© ™ (remind for study)) [replying to #2929187]: Check dm
+----------------------------------------
+[2026-12-25 04:59] #2929189 (⚡𝗠𝗗): **OrangeFox Recovery With Touch Work✅
+(Reforge Based)**
+Sweet/Sweetin
+----------------------------------------
+[2026-12-25 05:00] #2929190 (⚡𝗠𝗗) [replying to #2929189]: Its a version of Orangefox Recovery of redmi note 10 pro
+Which is support the devices display has changed and doesn’t work touch in orangefox recovery latest version it works touch 
+Build by me
+----------------------------------------
+[2026-12-25 05:01] #2929191 (Vasco) [replying to #2873947]: Does anyone use this rom please tell me
+----------------------------------------
+[2026-12-25 05:10] #2929192 (Yuvraj) [replying to #2929180]: someone try and give early update
+----------------------------------------
+[2026-12-25 05:28] #2929193 (Saboor) [replying to #2929187]: just make a blank file with same name
 ----------------------------------------
