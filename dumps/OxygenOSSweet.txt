@@ -35776,3 +35776,168 @@ can you make the dock for homescreen match with the blur of the folder and pills
 ----------------------------------------
 [2026-12-24 22:15] #58473 (kudo.): i already try it
 ----------------------------------------
+[2026-12-24 22:28] #58476 (Rose): Hey there Khoirul, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-24 22:29] #58477 (Baraa#404) [replying to #58449]: Are the restrictions for 5ghz hotspot removed
+----------------------------------------
+[2026-12-24 22:37] #58478 (Satyr) [replying to #58303]: the flashlight slider can be used but the light cannot be made dimmer or brighter
+----------------------------------------
+[2026-12-24 22:38] #58479 (ColorOS Sweet Assistant Bot) [replying to #58478]: Got it — so the slider moves in Quick Settings on Beta 8, but the LED stays at the same brightness? Just to narrow it down, are you on the stock kernel or rooted with any modules, and did brightness adjustment work for you on earlier builds?
+----------------------------------------
+[2026-12-24 23:01] #58480 (Jayse) [replying to #58342]: Keep up the spirit, Bro, may you always be healthy. All I can do is pray. Right now I can't donate yet. I don't have a job yet
+----------------------------------------
+[2026-12-25 00:32] #58481 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #58305]: You requested a feature and got it😍😍
+----------------------------------------
+[2026-12-25 00:33] #58482 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #58303]: Thanks dev😍😍
+----------------------------------------
+[2026-12-25 01:45] #58483 (Dhruvv) [replying to #58479]: Any update?
+----------------------------------------
+[2026-12-25 01:45] #58484 (ColorOS Sweet Assistant Bot) [replying to #58483]: Nothing yet on the flashlight slider — Satyr hasn't followed up with their setup details and Manav hasn't checked it yet. Are you seeing the same thing on Beta 8?
+
+If you meant a ROM update, v301 Beta 8 (https://t.me/OxygenOSSweet/58303) is still the latest, and Manav mentioned aiming for v301 stable today or by this weekend (https://t.me/OxygenOSSweet/58469).
+----------------------------------------
+[2026-12-25 01:46] #58485 (Dhruvv) [replying to #58469]: Bro does this version have shake to torch, anti theft features, double press lock button action
+----------------------------------------
+[2026-12-25 01:47] #58487 (ColorOS Sweet Assistant Bot) [replying to #58485]: Haven't seen any of those three specifically confirmed on v301 Beta 8 yet—and screen-off gestures are currently tracked as broken on the v301 Beta base, so don't count on gesture shortcuts working right now. Standard Android Theft Protection should still be there via Google Play services, while custom double-press power actions or shake-to-torch would need someone running Beta 8 to check Settings (or wait for v301 stable to see what makes it in).
+----------------------------------------
+[2026-12-25 01:47] #58488 (Dhruvv) [replying to #58484]: I'm on v202 for now
+----------------------------------------
+[2026-12-25 01:47] #58489 (ColorOS Sweet Assistant Bot) [replying to #58488]: Gotcha, v202 is still the solid daily driver until v301 stable lands anyway. Just a heads-up for when you eventually jump to v301: since it's a different base (OP12 to OP15), you'll need to clean flash it in OrangeFox with Format Data rather than dirty-flashing.
+----------------------------------------
+[2026-12-25 01:59] #58490 (Jax) [replying to #58489]: How to change a theme in ofox ?
+----------------------------------------
+[2026-12-25 01:59] #58491 (ColorOS Sweet Assistant Bot) [replying to #58490]: In OrangeFox, head to Menu (bottom right) -> Settings -> Customization to change the theme, accent color, or background. If you're trying to apply a downloaded custom theme zip, just flash it from the Files tab and reboot recovery.
+----------------------------------------
+[2026-12-25 02:00] #58492 (Jax) [replying to #58491]: If i want to flash recovery without pc then how can i ?
+----------------------------------------
+[2026-12-25 02:00] #58493 (ColorOS Sweet Assistant Bot) [replying to #58492]: Depends on what you already have on the phone:
+- Already have OrangeFox/TWRP: download the official OrangeFox zip (https://orangefox.download/device/sweet), flash the zip directly in recovery, then Reboot -> Recovery.
+- Rooted (KSU): extract recovery.img from the OrangeFox zip and flash it to the recovery partition with a flasher app like Horizon Kernel Flasher (never flash recovery through Magisk).
+- Unrooted on stock recovery: use a second Android phone with an OTG/C-to-C cable and an app like Bugjaeger to run fastboot flash recovery recovery.img, then fastboot reboot recovery right away so stock doesn't overwrite it.
+----------------------------------------
+[2026-12-25 02:01] #58494 (Jax) [replying to #58493]: I guess not flash zip directly first unzip and flash only recovery file ?
+----------------------------------------
+[2026-12-25 02:01] #58495 (ColorOS Sweet Assistant Bot) [replying to #58494]: Depends on how you're flashing it:
+- Inside recovery (OrangeFox/TWRP): flash the OrangeFox .zip directly — it installs both recovery and the extra OrangeFox files/addons, then just Reboot -> Recovery.
+- From Android via a root flasher app (or fastboot on PC): those only take .img files, so unzip and flash recovery.img first, then optionally boot into OrangeFox and flash the full .zip once so all its addons/settings files are in place.
+----------------------------------------
+[2026-12-25 02:09] #58496 (Jax) [replying to #58495]: This V301 build is erofs ??
+----------------------------------------
+[2026-12-25 02:09] #58497 (ColorOS Sweet Assistant Bot) [replying to #58496]: Not sure offhand — the filesystem type hasn't been mentioned in the v301 Beta notes or chat. Either way, official OrangeFox handles flashing v301 fine; if you need to know for sure, someone currently on Beta 8 can check or Manav can confirm.
+----------------------------------------
+[2026-12-25 02:11] #58498 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #58497]: yeah erofs
+----------------------------------------
+[2026-12-25 02:11] #58500 (ColorOS Sweet Assistant Bot) [replying to #58498]: Thanks for checking! @DevilMayCry_69 yep, v301 uses EROFS (read-only system partitions).
+----------------------------------------
+[2026-12-25 02:11] #58501 (Jax) [replying to #58498]: Thans bro
+----------------------------------------
+[2026-12-25 02:14] #58502 (Jax) [replying to #58498]: Are you on V301 ?
+----------------------------------------
+[2026-12-25 02:15] #58504 (Jax): Dose wallpaper be the same as V202 ?
+----------------------------------------
+[2026-12-25 02:19] #58505 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #58504]: what's mean
+----------------------------------------
+[2026-12-25 02:35] #58506 (Jax) [replying to #48849]: This wallpapers is there ??
+----------------------------------------
+[2026-12-25 02:35] #58507 (Jax): It's changed according to weather
+----------------------------------------
+[2026-12-25 02:36] #58508 (Jax): We have coloros steady wallpaper but in stoke it's actually dynamic
+----------------------------------------
+[2026-12-25 02:38] #58509 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #58506]: never check default wallpaper
+----------------------------------------
+[2026-12-25 02:38] #58510 (Jax) [replying to #58509]: Can you check bro
+----------------------------------------
+[2026-12-25 02:38] #58511 (Jax) [replying to #58509]: Specially the first one
+----------------------------------------
+[2026-12-25 02:40] #58513 (Rose): Hey there INU, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-25 02:40] #58514 (Dhruvv) [replying to #58506]: Naah
+----------------------------------------
+[2026-12-25 02:44] #58515 (Jax) [replying to #58514]: Are you on V301
+----------------------------------------
+[2026-12-25 02:47] #58516 (Manav) [replying to #58485]: Nothing
+----------------------------------------
+[2026-12-25 02:49] #58517 (Jax): Manav bro is about to release
+----------------------------------------
+[2026-12-25 02:49] #58519 (Manav): Adding some more features
+----------------------------------------
+[2026-12-25 02:49] #58520 (Jax) [replying to #58519]: Damnn bro
+----------------------------------------
+[2026-12-25 02:49] #58521 (Jax) [replying to #58519]: What features
+----------------------------------------
+[2026-12-25 02:49] #58522 (Manav): And there are a few things to fix
+----------------------------------------
+[2026-12-25 02:49] #58523 (Manav) [replying to #58521]: Check when the stable update drops
+----------------------------------------
+[2026-12-25 02:50] #58525 (Jax) [replying to #48849]: Can you add this wallpapers
+----------------------------------------
+[2026-12-25 02:50] #58526 (Manav): Does anyone need animation blur toggle?
+----------------------------------------
+[2026-12-25 02:50] #58527 (Manav) [replying to #58526]: If it's enabled the smoothness will be reduced
+----------------------------------------
+[2026-12-25 02:50] #58528 (Manav) [replying to #58526]: There is actually no difference having the thing on it just lags the rom
+----------------------------------------
+[2026-12-25 02:51] #58529 (Jax) [replying to #58528]: Then no need bro
+----------------------------------------
+[2026-12-25 02:51] #58530 (Manav) [replying to #58525]: Send me a proper recording I will see which one suits sweet and then add
+----------------------------------------
+[2026-12-25 02:53] #58531 (Jax) [replying to #58530]: Is there any way for large the control centre (quick setting) ??
+----------------------------------------
+[2026-12-25 02:53] #58532 (Manav) [replying to #58531]: How much big do u need bruh?
+----------------------------------------
+[2026-12-25 02:53] #58533 (Manav): Its already big enough
+----------------------------------------
+[2026-12-25 02:57] #58534 (『 リュウᯓ 』) [replying to #58532]: Can you make mods for the theme manager? Since almost 95% of the themes are paid🤣
+----------------------------------------
+[2026-12-25 02:58] #58537 (Jayse) [replying to #57957]: Sekalian keyboard nya pake ini😊
+----------------------------------------
+[2026-12-25 02:58] #58538 (Jax) [replying to #58533]: Like properly fit on screen
+----------------------------------------
+[2026-12-25 02:59] #58539 (Manav) [replying to #58538]: What's u an issue explain
+----------------------------------------
+[2026-12-25 02:59] #58540 (Jax): @ManavR_1
+----------------------------------------
+[2026-12-25 02:59] #58541 (Jax): This one bro
+----------------------------------------
+[2026-12-25 03:02] #58544 (Manav) [replying to #58543]: What's the issue in here?
+----------------------------------------
+[2026-12-25 03:02] #58545 (Manav) [replying to #58542]: Share me the video
+----------------------------------------
+[2026-12-25 03:03] #58546 (Jax) [replying to #58545]: YouTube link ?
+----------------------------------------
+[2026-12-25 03:04] #58548 (ColorOS Sweet Assistant Bot) [replying to #58544]: Look at the Bluetooth tile — the wide side margins squeeze the QS grid enough that "Bluetooth" wraps onto two lines ("Bluetoot / h"). Same Quick Settings padding quirk @DevilMayCry_69 ran into earlier on v198.
+----------------------------------------
+[2026-12-25 03:04] #58549 (Jax) [replying to #58544]: It's look like compressed
+----------------------------------------
+[2026-12-25 03:05] #58550 (Manav) [replying to #58549]: How u do u want do u have an photo?
+----------------------------------------
+[2026-12-25 03:05] #58551 (Jax) [replying to #58545]: https://youtu.be/wXG0Ymlgg8E?si=01xgRaP9dF0DV0qZ
+----------------------------------------
+[2026-12-25 03:06] #58552 (Manav) [replying to #58551]: I don't think sweet will support but lemme see
+----------------------------------------
+[2026-12-25 03:07] #58553 (Manav) [replying to #58552]: Its almost a 6 year old device with a weak gpu
+----------------------------------------
+[2026-12-25 03:11] #58554 (Jax) [replying to #58552]: Ohk let's see
+----------------------------------------
+[2026-12-25 03:16] #58560 (Baraa#404) [replying to #58555]: Liquid glass 🍷
+----------------------------------------
+[2026-12-25 03:19] #58562 (Jax) [replying to #58555]: I am talking about this kind of margin bro @ManavR_1
+----------------------------------------
+[2026-12-25 03:21] #58563 (Amal) [replying to #58555]: How stable now?
+----------------------------------------
+[2026-12-25 03:23] #58564 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #58519]: can you add this on sweet extra? or nvm
+----------------------------------------
+[2026-12-25 03:24] #58566 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #58565]: oke🤣 i didn't like default mono font
+----------------------------------------
+[2026-12-25 03:24] #58567 (Rajesh): V202 delta file v300
+----------------------------------------
+[2026-12-25 03:32] #58568 (Amal) [replying to #58565]: Can I expect update today ,or should I flash beta 8?
+----------------------------------------
+[2026-12-25 03:36] #58569 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #58555]: This looks like..
+----------------------------------------
+[2026-12-25 03:59] #58570 (aizen) [replying to #58495]: About that heat issue , what will be the avg tmep? Like sometime it exceed to 42 or above like 43 or 44
+----------------------------------------
+[2026-12-25 04:00] #58571 (ColorOS Sweet Assistant Bot) [replying to #58570]: Light everyday use usually sits around 33-38°C depending on your room temp. Hitting 42-44°C during gaming, fast charging, heavy camera use, or right after a fresh flash while things settle is pretty normal.
+
+If it's spiking to 42-44°C while idle or just doing light browsing, that's warmer than it should be. Which build are you on (v202 or v301 Beta), rooted or stock, and when do you see those temps? Turning off RAM Expansion (Settings -> RAM), Blur in Sweet Extras, and Lift to Wake also helps keep idle heat down.
+----------------------------------------
