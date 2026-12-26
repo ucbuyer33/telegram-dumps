@@ -35563,25 +35563,25 @@ If your play integrity is still failing even after using this then it is highly 
 ----------------------------------------
 [2025-01-23 23:05] #2474093 (Vinny): Can anyone recommend me a clean rom without many customizations? Voltages, pixelage or pixelos is better?
 ----------------------------------------
-[2025-01-23 23:15] #2474095 (Arash): Hi guys
+[2025-01-23 23:15] #2474095 (αяαѕн): Hi guys
 Can you help me to download the Hyper Os for Redmi note 10 pro?
 I can't find the link of the file
 ----------------------------------------
 [2025-01-23 23:16] #2474096 (Abyss05) [replying to #2474095]: There is no official hyperos for this phone. There are only ports and custom roms
 ----------------------------------------
-[2025-01-23 23:17] #2474097 (Arash) [replying to #2474096]: Could it damage my phone?
+[2025-01-23 23:17] #2474097 (αяαѕн) [replying to #2474096]: Could it damage my phone?
 ----------------------------------------
 [2025-01-23 23:17] #2474098 (Abyss05) [replying to #2474097]: Probably if you do something wrong when flashing
 ----------------------------------------
 [2025-01-23 23:18] #2474099 (Abyss05): And it can permanently break play integrity on stock rom
 ----------------------------------------
-[2025-01-23 23:19] #2474100 (Arash): Do you have the link of that?
+[2025-01-23 23:19] #2474100 (αяαѕн): Do you have the link of that?
 ----------------------------------------
-[2025-01-23 23:19] #2474101 (Arash): The custom one
+[2025-01-23 23:19] #2474101 (αяαѕн): The custom one
 ----------------------------------------
 [2025-01-23 23:20] #2474102 (Abyss05) [replying to #2474100]: https://t.me/RedmiNote10ProChannel/2321
 ----------------------------------------
-[2025-01-23 23:22] #2474104 (Arash) [replying to #2474102]: Thank you
+[2025-01-23 23:22] #2474104 (αяαѕн) [replying to #2474102]: Thank you
 If I can install it correctly but the phone has problems after installation, can I go back to the previous version?
 ----------------------------------------
 [2025-01-23 23:23] #2474105 (Abyss05) [replying to #2474104]: Yes and going back is very easy
@@ -35590,9 +35590,9 @@ If I can install it correctly but the phone has problems after installation, can
 ----------------------------------------
 [2025-01-23 23:24] #2474107 (RedmiNote10ProDiscussion) [replying to #2474104]: Areh
 ----------------------------------------
-[2025-01-23 23:24] #2474108 (Arash) [replying to #2474106]: Thank you so much
+[2025-01-23 23:24] #2474108 (αяαѕн) [replying to #2474106]: Thank you so much
 ----------------------------------------
-[2025-01-23 23:25] #2474109 (Arash) [replying to #2474107]: Merci
+[2025-01-23 23:25] #2474109 (αяαѕн) [replying to #2474107]: Merci
 ----------------------------------------
 [2025-01-23 23:25] #2474110 (RedmiNote10ProDiscussion) [replying to #2474106]: Bro do u test all of hyperos or what ?
 ----------------------------------------
@@ -401334,7 +401334,7 @@ I already used crdroid for gaming purpose
 ----------------------------------------
 [2025-10-06 16:07] #2685811 (Bony): Lemme check some videos of it
 ----------------------------------------
-[2025-10-06 16:18] #2685813 (:)): Hi i need help 
+[2025-10-06 16:18] #2685813 (Nitin Khasdeo): Hi i need help 
 I tried unlocking bootloader of mediatek redmi 9A using act plus unlock tool 
 
 I pressed volume up nd down together and it promptly identified and pc showed that successful done
@@ -401354,14 +401354,14 @@ To go to advance and enable ADB sideload
 ----------------------------------------
 [2025-10-06 16:20] #2685816 (RedmiNote10ProDiscussion) [replying to #2685814]: what do you want to do
 ----------------------------------------
-[2025-10-06 16:20] #2685817 (:)) [replying to #2685816]: Bro help me
+[2025-10-06 16:20] #2685817 (Nitin Khasdeo) [replying to #2685816]: Bro help me
 ----------------------------------------
 [2025-10-06 16:20] #2685818 (やめてください): I want to flash miui 14 firm
 Then pixel OS 15
 ----------------------------------------
 [2025-10-06 16:21] #2685819 (RedmiNote10ProDiscussion) [replying to #2685818]: Apply Update
 ----------------------------------------
-[2025-10-06 16:21] #2685820 (:)) [replying to #2685817]: I wanted to unlock bootloader but ended up in sth idk what is is please help
+[2025-10-06 16:21] #2685820 (Nitin Khasdeo) [replying to #2685817]: I wanted to unlock bootloader but ended up in sth idk what is is please help
 ----------------------------------------
 [2025-10-06 16:21] #2685822 (RedmiNote10ProDiscussion) [replying to #2685820]: no Idea I'm termux user
 ----------------------------------------
@@ -597265,27 +597265,27 @@ Give it to me
 ----------------------------------------
 [2026-04-21 05:39] #2799098 (Mahesh) [replying to #2799097]: @LUFFY_02
 ----------------------------------------
-[2026-04-21 05:44] #2799099 (zku): Bro, this grey paper is torn a bit, why is the LCD dead, bro?
+[2026-04-21 05:44] #2799099 (Bunga merah bukan punya zku): Bro, this grey paper is torn a bit, why is the LCD dead, bro?
 ----------------------------------------
 [2026-04-21 05:45] #2799100 (Ad ×͜×) [replying to #2798520]: What about bb and smoothness?
 ----------------------------------------
 [2026-04-21 05:46] #2799101 (Paiii π | GARUDA FLASHER 🇮🇩) [replying to #2799099]: No i think
 ----------------------------------------
-[2026-04-21 05:49] #2799102 (zku) [replying to #2799101]: What does "no" mean?
+[2026-04-21 05:49] #2799102 (Bunga merah bukan punya zku) [replying to #2799101]: What does "no" mean?
 ----------------------------------------
 [2026-04-21 05:50] #2799103 (Paiii π | GARUDA FLASHER 🇮🇩) [replying to #2799102]: No way dead if only gray paper torn
 ----------------------------------------
 [2026-04-21 05:51] #2799104 (Paiii π | GARUDA FLASHER 🇮🇩): I think you damage the way too
 ----------------------------------------
-[2026-04-21 05:52] #2799105 (zku) [replying to #2799104]: I put a protective tape on it, I pulled the tape off and it tore too.
+[2026-04-21 05:52] #2799105 (Bunga merah bukan punya zku) [replying to #2799104]: I put a protective tape on it, I pulled the tape off and it tore too.
 ----------------------------------------
-[2026-04-21 05:53] #2799107 (zku): I opened the paper inside and there were no defects or anything.
+[2026-04-21 05:53] #2799107 (Bunga merah bukan punya zku): I opened the paper inside and there were no defects or anything.
 ----------------------------------------
 [2026-04-21 05:54] #2799108 (Paiii π | GARUDA FLASHER 🇮🇩): Can you rip the gray paper? So we can see the flexible
 ----------------------------------------
 [2026-04-21 05:54] #2799109 (Paiii π | GARUDA FLASHER 🇮🇩) [replying to #2799107]: Can you take a super macro pic?
 ----------------------------------------
-[2026-04-21 05:54] #2799110 (zku) [replying to #2799109]: I will take a picture of it
+[2026-04-21 05:54] #2799110 (Bunga merah bukan punya zku) [replying to #2799109]: I will take a picture of it
 ----------------------------------------
 [2026-04-21 06:53] #2799112 (Anmol): Hey guys, need some help. 
 I was running project pixelage 2.5 on redmi note 10 pro with magisk, decided to remove root through magisk's complete uninstall option, but after reboot I'm seeing weird bugs all over the place like camera not opening, volume panel expansion causes system ui crash, no audio, auto brightness not working etc. 
@@ -597395,7 +597395,7 @@ how to fix gplay crashing on 5k hos 2
 ----------------------------------------
 [2026-04-21 09:10] #2799170 (Combot): [Bogumiła Zielińska](https://t.me/combot/cas?startapp=8272230904) has been banned! Reason: CAS ban.
 ----------------------------------------
-[2026-04-21 09:21] #2799172 (zku) [replying to #2799109]: There isn't anything
+[2026-04-21 09:21] #2799172 (Bunga merah bukan punya zku) [replying to #2799109]: There isn't anything
 ----------------------------------------
 [2026-04-21 09:38] #2799174 (Aaah junayed uhhhh) [replying to #2786435]: Hi guys...
 Need some review 
@@ -597436,11 +597436,11 @@ Currently I'm in HOS1
 ----------------------------------------
 [2026-04-21 11:03] #2799203 (Naeem) [replying to #2784205]: rom link?
 ----------------------------------------
-[2026-04-21 11:03] #2799204 (zku) [replying to #2799202]: I turned on the cellphone, the part there was hot
+[2026-04-21 11:03] #2799204 (Bunga merah bukan punya zku) [replying to #2799202]: I turned on the cellphone, the part there was hot
 ----------------------------------------
 [2026-04-21 11:06] #2799205 (Paiii π | GARUDA FLASHER 🇮🇩) [replying to #2799204]: Its indicated the part going short
 ----------------------------------------
-[2026-04-21 11:06] #2799206 (zku) [replying to #2799205]: The solution is to replace the LCD, right, bro?
+[2026-04-21 11:06] #2799206 (Bunga merah bukan punya zku) [replying to #2799205]: The solution is to replace the LCD, right, bro?
 ----------------------------------------
 [2026-04-21 11:09] #2799207 (Paiii π | GARUDA FLASHER 🇮🇩) [replying to #2799206]: The easy way is yes
 ----------------------------------------
@@ -597452,15 +597452,15 @@ Currently I'm in HOS1
 ----------------------------------------
 [2026-04-21 11:29] #2799215 (ㅤ𝖆𝖇𝖚𝖟𝖆𝖗): 5+y without battery replace  & 15% left.im planning to buy nord ce6
 ----------------------------------------
-[2026-04-21 11:33] #2799216 (zku) [replying to #2799213]: How is it?
+[2026-04-21 11:33] #2799216 (Bunga merah bukan punya zku) [replying to #2799213]: How is it?
 ----------------------------------------
-[2026-04-21 11:34] #2799217 (zku): Isn't that part if it's short-circuited you have to replace the whole LCD set?
+[2026-04-21 11:34] #2799217 (Bunga merah bukan punya zku): Isn't that part if it's short-circuited you have to replace the whole LCD set?
 ----------------------------------------
 [2026-04-21 11:48] #2799219 (Aaah junayed uhhhh): Is anyone know how to add IOS recent task task on hyperos 1id?
 ----------------------------------------
 [2026-04-21 11:51] #2799220 (Paiii π | GARUDA FLASHER 🇮🇩) [replying to #2799217]: Technicians can cut the line and then use a jumper to prevent short circuits, or bond the flexible with a new flexible to save costs, especially for amoled screens.
 ----------------------------------------
-[2026-04-21 11:52] #2799221 (zku): Okay thank you
+[2026-04-21 11:52] #2799221 (Bunga merah bukan punya zku): Okay thank you
 ----------------------------------------
 [2026-04-21 11:53] #2799222 (THUNDER ⚡) [replying to #2799086]: Realme Ui 7 port rom
 ----------------------------------------
@@ -597965,7 +597965,7 @@ How-to: Go Settings>Network & Internet > Private DNS and change.
 ----------------------------------------
 [2026-04-21 21:49] #2799561 (RedmiNote10ProDiscussion): **__✅ Yurikey49 ( Valid keybox, 3 certificates, can pass Strong Integrity)__**
 ----------------------------------------
-[2026-04-22 01:28] #2799562 (zku) [replying to #2799220]: Chat gpt
+[2026-04-22 01:28] #2799562 (Bunga merah bukan punya zku) [replying to #2799220]: Chat gpt
 ----------------------------------------
 [2026-04-22 02:16] #2799565 (Avi) [replying to #2799563]: crdroid or lineage
 ----------------------------------------
@@ -614443,7 +614443,7 @@ kernel or roms
 ----------------------------------------
 [2026-05-05 08:21] #2809272 (Neha): Any solution please
 ----------------------------------------
-[2026-05-05 08:29] #2809273 (zku) [replying to #2809272]: Remove the root
+[2026-05-05 08:29] #2809273 (Bunga merah bukan punya zku) [replying to #2809272]: Remove the root
 ----------------------------------------
 [2026-05-05 08:33] #2809274 (Vikash) [replying to #2809272]: Hide app list, hide root
 ----------------------------------------
@@ -622299,7 +622299,7 @@ Automated blocklist action, due to a match on: `👄`
 ----------------------------------------
 [2026-05-15 03:33] #2814143 (Rose) [replying to #2814142]: Fine, [S h i r o n e k o](tg://user?id=8447709730) can speak again.
 ----------------------------------------
-[2026-05-15 03:34] #2814144 (zku) [replying to #2814135]: Beautiful
+[2026-05-15 03:34] #2814144 (Bunga merah bukan punya zku) [replying to #2814135]: Beautiful
 ----------------------------------------
 [2026-05-15 03:35] #2814145 (Doraemon ||) [replying to #2813752]: Currently using miui 13 with no heat
 ----------------------------------------
@@ -817638,4 +817638,110 @@ Notes:
 • **Not guaranteed that it will work on every rom**
 
 Credits: @Robcodemax
+----------------------------------------
+[2026-12-26 05:49] #2929777 (Destaster) [replying to #2929770]: Bro which backup app, you use, swift looks messy
+----------------------------------------
+[2026-12-26 05:52] #2929779 (Xiaomi Geeks Bot) [replying to #2929778]: **Latest Redmi Note 10 Pro / Pro Max** (`sweetin`) **MIUI Official Recovery ROMs**
+----------------------------------------
+[2026-12-26 06:23] #2929780 (Teodor) [replying to #2929677]: No (for Now)
+----------------------------------------
+[2026-12-26 06:25] #2929781 (Kevin) [replying to #2928788]: yeah, turns out the crdroid version doesn't work with crdroid
+----------------------------------------
+[2026-12-26 07:01] #2929784 (Arshit) [replying to #2929180]: Haven't flashed anything on redmi note 10 pro for over the years, so I am kind of not synced with this erofs and other
+Can someone help me with flashing steps for this rom, I am currently on PixelOS android 16
+----------------------------------------
+[2026-12-26 07:57] #2929786 (uvergigi) [replying to #2929180]: Its very laggy
+----------------------------------------
+[2026-12-26 08:32] #2929788 (Ronak) [replying to #2912825]: I m coming from hyperos 2.2 a15. So should I install firmware first before installing this rom or not?
+----------------------------------------
+[2026-12-26 08:43] #2929789 (Damby) [replying to #2929754]: Cr droid
+----------------------------------------
+[2026-12-26 08:53] #2929791 (uvergigi) [replying to #2929788]: You should be on latest firmware
+----------------------------------------
+[2026-12-26 08:54] #2929793 (~rudra© ™ (remind for study)) [replying to #2929789]: A17?
+----------------------------------------
+[2026-12-26 08:56] #2929797 (~rudra© ™ (remind for study)) [replying to #2929737]: Yes stable
+----------------------------------------
+[2026-12-26 09:09] #2929800 (Rose) [replying to #2929799]: List of notes in Redmi Note 10 Pro | Discussion:
+ - `about_erofs_or_ext4_and_recoveries`
+ - `battery_health`
+ - `best_rom`
+ - `camera_tint_fix`
+ - `codename_confusion`
+ - `custom_dns`
+ - `faq`
+ - `fix_cant_install_apps`
+ - `fix_storage_corrupted_miui`
+ - `fix_this_device_is_locked_message`
+ - `flashing`
+ - `gapps`
+ - `improve_audio_aosp`
+ - `integrity_fix`
+ - `magisk`
+ - `playstore_for_cn_roms`
+ - `recoveries`
+ - `region_groups`
+ - `rn10pro_extras`
+ - `windows_driver`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-26 09:21] #2929801 (N.E.O.P): Need help
+----------------------------------------
+[2026-12-26 09:32] #2929803 (uvergigi) [replying to #2929801]: Fingerprint sensors dont work
+----------------------------------------
+[2026-12-26 09:42] #2929806 (Damby): #rn10pro_extras
+----------------------------------------
+[2026-12-26 09:42] #2929807 (Rose) [replying to #2929806]: rn10pro_extras
+----------------------------------------
+[2026-12-26 09:56] #2929810 (حسين): Who does have a Leica camera app?
+----------------------------------------
+[2026-12-26 09:57] #2929811 (حسين): I need to install it on pos
+----------------------------------------
+[2026-12-26 10:09] #2929814 (N.E.O.P): Sensor working but can't setup
+----------------------------------------
+[2026-12-26 10:38] #2929816 (K): Is there any way to get strong integrity on evo and make bhim app working
+----------------------------------------
+[2026-12-26 10:53] #2929821 (Rose) [replying to #2929820]: List of notes in Redmi Note 10 Pro | Discussion:
+ - `about_erofs_or_ext4_and_recoveries`
+ - `battery_health`
+ - `best_rom`
+ - `camera_tint_fix`
+ - `codename_confusion`
+ - `custom_dns`
+ - `faq`
+ - `fix_cant_install_apps`
+ - `fix_storage_corrupted_miui`
+ - `fix_this_device_is_locked_message`
+ - `flashing`
+ - `gapps`
+ - `improve_audio_aosp`
+ - `integrity_fix`
+ - `magisk`
+ - `playstore_for_cn_roms`
+ - `recoveries`
+ - `region_groups`
+ - `rn10pro_extras`
+ - `windows_driver`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-26 10:53] #2929823 (Navjeet): #fix_storage_corrupted_miui
+----------------------------------------
+[2026-12-26 10:53] #2929824 (Rose) [replying to #2929823]: Fix "**find device storage is corrupted, your device is unsafe now**" Issue
+
+Note: 
+**This problem usually occurs because of changing recovery variants frequently (Erofs or Miui variants)
+To fix this you can follow this process:-**
+=========================
+1) Flash OrangeFox Miui variant
+2) Format data and reboot to recovery 
+3) Flash any Aosp ROM (Don't format data again)
+4) Boot till setup page
+5) Come back to recovery and flash again the Miui/HyperOS you wanted to use
+6) Reboot to recovery again and then format data
+
+These steps should be followed accordingly otherwise your problem may not be fixed.
+----------------------------------------
+[2026-12-26 11:33] #2929826 (Haikall) [replying to #2923296]: gapps include?
+----------------------------------------
+[2026-12-26 12:53] #2929827 (Ale) [replying to #2929777]: I use swift, but you can try neo backup, since it works the same
 ----------------------------------------
