@@ -36924,3 +36924,260 @@ For root on v301, you'll need KernelSU Next Manager v3.4.2 (API 6) paired with t
 ----------------------------------------
 [2026-12-25 21:25] #59071 (Rose): Hey there 007, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
+[2026-12-25 22:37] #59072 (Baraa#404): @ColorOSSweetBot what are the bugs on latest Stable release
+----------------------------------------
+[2026-12-25 22:37] #59073 (ColorOS Sweet Assistant Bot) [replying to #59072]: On v301 Stable, here's what's currently confirmed:
+- VoIP speakerphone echo: on WhatsApp/Instagram calls with loudspeaker on, the other side hears an echo (muting your mic stops it).
+- Flashlight strength slider: the manual slider shows up, but it doesn't adjust brightness yet and can stop the torch from working after you slide it.
+- Sweet Extras DP reset: custom DP resets back to 560 dp on reboot (Manav is already working on a fix).
+
+Usual port quirks still apply too — 60fps/Portrait on stock cam can act up (use 30fps or GCam), and third-party replacement screens need their display kernel zip flashed after updating. (If you meant v202, the main quirk there is the stock 33W charger disconnect/freeze on some LN8000 units, which v301 fixes.)
+----------------------------------------
+[2026-12-25 22:59] #59074 (SuperNova): @ColorOSSweetBot Is there a way to set up the fingerprint so that, it takes two clicks to unlock the phone i.e, first tap just shows the lock screen and the second tap actually unlocks the phone instead of the current default which immediately unlocks the phone if the finger touches the scanner?
+----------------------------------------
+[2026-12-25 22:59] #59075 (ColorOS Sweet Assistant Bot) [replying to #59074]: I'm not sure offhand if this build exposes a 'Screen-off unlock' or 'Press to unlock' toggle, since the ColorOS base comes from phones with in-display scanners. Try searching 'Fingerprint' in Settings to check what unlock options are listed there — if it's not available, there isn't a built-in two-tap mode, so using Double-Tap to Wake first or pressing Power with an unregistered finger is the main workaround.
+----------------------------------------
+[2026-12-25 23:18] #59076 (Sid): #ksu
+----------------------------------------
+[2026-12-25 23:19] #59078 (Rose) [replying to #59077]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-25 23:19] #59079 (Sid): #bakasu-manager
+----------------------------------------
+[2026-12-25 23:20] #59084 (dav): #kernel
+----------------------------------------
+[2026-12-26 01:56] #59085 (Dhruvv) [replying to #58919]: Bro can you plz bring in display fingerprint complete setup so that when we tap/tap & hold, it send us to password section till then face unlock does its job and we can get pure flagship experience 
+
+Humble request ❤️
+----------------------------------------
+[2026-12-26 01:58] #59086 (『 リュウᯓ 』): Bro makes sweet work harder😂
+----------------------------------------
+[2026-12-26 02:00] #59087 (Ufone): How to flash v 301 full to v199
+----------------------------------------
+[2026-12-26 02:01] #59088 (ColorOS Sweet Assistant Bot) [replying to #59087]: Since v199 and v301 are on different bases, you have to clean flash with Format Data — dirty flashing won't boot.
+
+1. Back up everything important to a PC or USB OTG and grab the v301 Stable zip from https://ota.serverhive.in (keep it on an SD card/USB OTG, or copy it over from a PC after formatting).
+2. Boot into official OrangeFox recovery (https://orangefox.download/device/sweet — avoid TWRP 3.7).
+3. Format Data (type yes) -> Reboot -> Recovery.
+4. Flash the v301 full zip from storage (avoid ADB sideloading ~8 GB zips).
+5. Format Data (yes) again, then reboot to system and give the first boot 3-10 minutes.
+
+If you had root or modules on v199, don't carry those over to v301.
+----------------------------------------
+[2026-12-26 02:02] #59089 (Dhruvv) [replying to #58981]: May I get a ss of button and gesture menu
+----------------------------------------
+[2026-12-26 02:03] #59090 (Dhruvv) [replying to #59088]: Can I completely backup my device through orangefox 
+I saw an option there previously
+----------------------------------------
+[2026-12-26 02:03] #59091 (ColorOS Sweet Assistant Bot) [replying to #59090]: Not reliably, no — avoid OrangeFox nandroid Data backups when clean flashing or switching ROM bases, since encryption changes usually break the restore (and it doesn't include Internal Storage anyway).
+
+Copy your photos, downloads, and important files from Internal Storage to a PC or USB OTG first, and use Google/cloud backup (or a backup app like Swift Backup if you're rooted) for your apps before formatting data.
+----------------------------------------
+[2026-12-26 02:05] #59092 (Ufone): Can I dirty flash 301 full on v202
+----------------------------------------
+[2026-12-26 02:06] #59093 (ColorOS Sweet Assistant Bot) [replying to #59092]: Nope, you can't dirty flash v301 over v202 either — it switches to the newer OP15 base, so you have to clean flash with Format Data ('yes') in OrangeFox. Just back up your data to a PC or USB OTG first and follow the same clean-flash steps.
+----------------------------------------
+[2026-12-26 02:06] #59094 (Dhruvv) [replying to #59091]: Is there any single app who does this job perfectly and it should be trustworthy
+----------------------------------------
+[2026-12-26 02:07] #59095 (ColorOS Sweet Assistant Bot) [replying to #59094]: Honestly, no single app does a 100% full backup (apps, app data, and all internal files) without root because of Android's sandboxing.
+
+- If you're rooted: Swift Backup (or Neo Backup if you prefer open-source) is the most reliable for apps, app data, SMS, and call logs. You'll still need to copy your Internal Storage (DCIM, Downloads, etc.) to a PC, SD card, or USB OTG before formatting.
+- If you're non-rooted: Google Backup + manually copying your Internal Storage folders to a PC/USB OTG/SD card is the safest way. (Swift Backup with Shizuku can back up APKs without root, just not their private data.)
+
+Just make sure whichever backup you make lives off the phone before you hit Format Data.
+----------------------------------------
+[2026-12-26 02:09] #59096 (Jax) [replying to #59091]: Can I dirty flash V301 over V301 ??
+----------------------------------------
+[2026-12-26 02:09] #59097 (ColorOS Sweet Assistant Bot) [replying to #59096]: Yeah, if you're going from a v301 Beta (like Beta 8) to v301 Stable, dirty flashing works—though clean flash is still recommended if you run into any quirks. If you're already on v301 Stable and trying to revert root or modified partitions, dirty-flashing the same full zip works too (just disable any KSU/LSPosed modules first).
+
+What are you on right now, or what issue are you trying to fix? Note that dirty-flashing the exact same build won't reset app data or system settings.
+----------------------------------------
+[2026-12-26 02:09] #59098 (Jax) [replying to #59097]: I clean flash stable V301 so can i dirty flash over V301 stable
+----------------------------------------
+[2026-12-26 02:10] #59099 (ColorOS Sweet Assistant Bot) [replying to #59098]: Yeah, you can — future updates on the same v301 base can be dirty-flashed over it fine (just disable any KSU/LSPosed modules first if you're rooted).
+
+If you're already on stock non-root v301 Stable though, dirty-flashing the exact same zip over itself only helps if you're trying to revert root or modified partitions — it won't reset data or fix normal bugs. What are you trying to flash or fix?
+----------------------------------------
+[2026-12-26 02:11] #59100 (Jax) [replying to #59099]: My camera 1080p 60fps not working so that i going to flash V301 stable zip in ofox
+----------------------------------------
+[2026-12-26 02:11] #59101 (ColorOS Sweet Assistant Bot) [replying to #59100]: Dirty-flashing the same v301 zip won't fix that unless you're reverting root or mods. Try clearing the Camera app data first, and let us know if you're on sweet or sweetin, whether you came from AOSP without flashing MIUI 14 firmware (V14.0.2.0.TKFMIXM / V14.0.1.0.TKFINXM for sweetin — we've seen missing firmware trigger 1080p 60fps freezes on v301), and what exactly happens when you record (freeze, crash, or lag). For now, 30fps or GCam works as a quick workaround.
+----------------------------------------
+[2026-12-26 02:11] #59102 (Jax) [replying to #59101]: Freeze
+----------------------------------------
+[2026-12-26 02:11] #59103 (ColorOS Sweet Assistant Bot) [replying to #59102]: Gotcha, that freeze on 1080p 60fps has popped up when MIUI 14 firmware was skipped before flashing.
+
+Couple quick checks:
+- Are you on sweet or sweetin, and did you flash MIUI 14 firmware (V14.0.2.0.TKFMIXM or V14.0.1.0.TKFINXM for sweetin) if you came from AOSP?
+- Are you on stock non-root or rooted/custom kernel?
+- Did clearing Camera app data change anything?
+
+In the meantime, 30fps or GCam should record without freezing.
+----------------------------------------
+[2026-12-26 02:12] #59104 (Ronak): @ColorOSSweetBot any bugs in v301 stable
+----------------------------------------
+[2026-12-26 02:12] #59105 (ColorOS Sweet Assistant Bot) [replying to #59104]: On v301 Stable, here are the main confirmed ones right now:
+- VoIP loudspeaker echo: On WhatsApp/Instagram calls with speakerphone on, the other side hears an echo (muting your mic or switching off loudspeaker stops it).
+- Flashlight strength slider: The Quick Settings slider moves without changing LED brightness, and sliding it can stop the torch from turning on until you reboot.
+
+A couple of setup-dependent or expected quirks to keep in mind too:
+- 1080p 60fps freeze has popped up in isolated cases when coming from AOSP without flashing MIUI 14 firmware first (works fine once proper firmware is flashed).
+- GPay / Play Integrity can act up if the keybox is revoked or if external root/PIF modules clash (PhonePe/Paytm/CRED are generally working fine).
+- Newer OP15 Gallery AI tools (aside from AI Eraser) and full-screen AOD/Contour Glow aren't supported due to hardware/port limits.
+----------------------------------------
+[2026-12-26 02:13] #59106 (Jax) [replying to #59103]: I already clean camera app data also non rooted and with stoke kernel 
+
+I flash colourOS over miui then clean flash V301 stable
+----------------------------------------
+[2026-12-26 02:13] #59107 (ColorOS Sweet Assistant Bot) [replying to #59106]: Got it, thanks for confirming. Quick check — are you on sweet or sweetin, and was that MIUI 14 before you switched to ColorOS? If it was an older MIUI 12/13 build, flashing MIUI 14 firmware (V14.0.2.0.TKFMIXM, or V14.0.1.0.TKFINXM for sweetin) in OrangeFox is worth trying for that 60fps freeze.
+
+If you were already on MIUI 14, reproduce the freeze and drop a logcat (adb logcat -d > logcat.txt or via LogFox) as a .txt here or DM @ColorOSSweetBot so Shravan can take a look.
+----------------------------------------
+[2026-12-26 02:13] #59108 (Jax) [replying to #59107]: Miui 14 before colourOS and i am sweetin user
+----------------------------------------
+[2026-12-26 02:13] #59109 (ColorOS Sweet Assistant Bot) [replying to #59108]: Got it, thanks — since you're already on sweetin from MIUI 14 with a clean flash of v301 Stable on stock non-root, dirty-flashing the same ROM zip won't fix it. Stick to 1080p 30fps or GCam for 60fps video for now; another sweetin user confirmed 1080p 60fps works fine on V14.0.1.0.TKFINXM firmware, so if your previous MIUI 14 wasn't that exact firmware, flashing just that firmware zip in OrangeFox (no wipe needed) is worth a shot.
+----------------------------------------
+[2026-12-26 02:14] #59110 (Jax) [replying to #59109]: If i flash firmware zip then is there any other things interrupt?
+----------------------------------------
+[2026-12-26 02:14] #59111 (ColorOS Sweet Assistant Bot) [replying to #59110]: Nope, flashing just the firmware-only zip in OrangeFox won't wipe your data or touch your ROM/kernel — just flash it and reboot straight back to system.
+
+Just make sure it's the small firmware-only zip (~100 MB, like fw_sweetin V14.0.1.0.TKFINXM or Global V14.0.2.0.TKFMIXM) and not the full multi-GB MIUI ROM zip, otherwise that would overwrite ColorOS.
+----------------------------------------
+[2026-12-26 02:14] #59112 (Dr.Pro): @ColorOSSweetBot does the ksu boot.img or the ROM have patched with susfs v2.4.0
+----------------------------------------
+[2026-12-26 02:14] #59113 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59109]: 1080 60 works fine
+----------------------------------------
+[2026-12-26 02:15] #59114 (ColorOS Sweet Assistant Bot) [replying to #59112]: The stock ROM ships non-rooted out of the box with built-in Play Integrity support. I can't confirm whether the separate KSU boot image includes SuSFS v2.4.0 (and we don't share internal kernel details here) — if you're trying to get a specific banking or root-checking app working, let me know which build you're on and what's flagging it.
+----------------------------------------
+[2026-12-26 02:15] #59115 (ColorOS Sweet Assistant Bot) [replying to #59113]: Nice, looks like it's recording fine there (51 fps variable on that 3s clip). Are you on sweet or sweetin, and which MIUI 14 firmware did you flash before v301?
+----------------------------------------
+[2026-12-26 02:15] #59116 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59115]: no fw thingy
+----------------------------------------
+[2026-12-26 02:15] #59118 (ColorOS Sweet Assistant Bot) [replying to #59116]: Gotcha, good to know it's working fine for you without flashing a separate firmware zip — are you on sweet (108MP) or sweetin (64MP)?
+----------------------------------------
+[2026-12-26 02:15] #59120 (ColorOS Sweet Assistant Bot) [replying to #59119]: Gotcha, thanks for confirming — good to have a sweet (108MP) data point showing 1080p 60fps works fine on v301.
+----------------------------------------
+[2026-12-26 02:15] #59121 (Jax) [replying to #59116]: So i need to flash firmware?
+----------------------------------------
+[2026-12-26 02:16] #59122 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59121]: idk ask @ColorOSSweetBot
+----------------------------------------
+[2026-12-26 02:16] #59123 (ColorOS Sweet Assistant Bot) [replying to #59122]: He's on sweet (108MP), whereas you're on sweetin (64MP) — and another sweetin user confirmed 1080p 60fps works on V14.0.1.0.TKFINXM firmware. Since you already came from MIUI 14, flashing just the ~100MB fw_sweetin V14.0.1.0.TKFINXM (or Global V14.0.2.0.TKFMIXM) firmware-only zip in OrangeFox is safe and won't wipe your data, so it's worth a quick shot to see if it clears the freeze. If it still freezes after that, stick to 1080p 30fps or GCam for 60fps.
+----------------------------------------
+[2026-12-26 02:17] #59124 (Jax) [replying to #59123]: Give me firmware link
+----------------------------------------
+[2026-12-26 02:17] #59125 (ColorOS Sweet Assistant Bot) [replying to #59124]: I don't have a direct firmware download link on hand to paste here, bro. Search Xiaomi Firmware Updater (xmfirmwareupdater.com) for sweetin V14.0.1.0.TKFINXM or Global sweet V14.0.2.0.TKFMIXM and grab only the ~100 MB Firmware zip (not the full ROM), or search TKFINXM / TKFMIXM in the group's Files tab.
+----------------------------------------
+[2026-12-26 02:17] #59126 (Dr.Pro): @ManavR_1 does the ksu boot.img or the ROM have patched with susfs v2.4.0
+----------------------------------------
+[2026-12-26 02:26] #59127 (Jax) [replying to #59125]: Didn't work after flashing firmware
+----------------------------------------
+[2026-12-26 02:26] #59128 (ColorOS Sweet Assistant Bot) [replying to #59127]: Gotcha, thanks for testing that. Since it's still freezing on sweetin even after the firmware flash, stick to 1080p 30fps on the stock camera or use GCam if you need 60fps video for now. Which firmware zip did you end up flashing (TKFINXM or TKFMIXM), and does 1080p 30fps record fine without freezing?
+----------------------------------------
+[2026-12-26 02:26] #59129 (Jax) [replying to #59128]: TKFINXM
+----------------------------------------
+[2026-12-26 02:26] #59130 (ColorOS Sweet Assistant Bot) [replying to #59129]: Gotcha, thanks for confirming. Does 1080p 30fps (or GCam) record fine without freezing at least?
+----------------------------------------
+[2026-12-26 02:26] #59131 (Jax) [replying to #59128]: Yes 720 60fps working
+----------------------------------------
+[2026-12-26 02:27] #59132 (ColorOS Sweet Assistant Bot) [replying to #59131]: Got it, good to know 1080p 30fps and 720p 60fps both work fine at least. Stick with those on the stock camera or use GCam when you need 1080p 60fps for now.
+----------------------------------------
+[2026-12-26 02:36] #59133 (Manav): @ColorOSSweetBot report bugs and feature requests for v301 stable
+----------------------------------------
+[2026-12-26 02:36] #59134 (ColorOS Sweet Assistant Bot) [replying to #59133]: Here's what's been reported for v301 Stable so far:
+
+Confirmed Bugs:
+- VoIP loudspeaker echo (Issue #104): WhatsApp/IG calls on speakerphone echo for the other side even on clean flashes; muting the mic or switching off loudspeaker stops it.
+- Flashlight strength slider: Quick Settings slider moves without changing LED brightness and can stop the torch from turning on until a reboot.
+
+Isolated / Unlogged Reports:
+- 1080p 60fps video freeze on sweetin (@DevilMayCry_69): Stock camera freezes on 1080p 60fps on a clean non-root flash even after flashing V14.0.1.0.TKFINXM firmware (1080p 30fps and 720p 60fps work fine; no logcat attached yet). Another sweetin user on TKFINXM and a sweet user confirmed 1080p 60fps works normally.
+- GPay / Play Integrity (setup-dependent): Some users reported PhonePe, Paytm, and CRED working while GPay failed; Play Integrity issues on rooted setups were tied to revoked keyboxes or conflicting modules.
+
+Feature Requests:
+- Lockscreen fingerprint-to-password shortcut (@Dhruvv603): Requested an in-display fingerprint prompt where tapping/holding jumps straight to the password screen while face unlock runs.
+----------------------------------------
+[2026-12-26 02:40] #59135 (Jax) [replying to #59134]: Is there any ripple effect while locking the screen ?
+----------------------------------------
+[2026-12-26 02:41] #59136 (ColorOS Sweet Assistant Bot) [replying to #59135]: I'm not sure if v301 Stable has a lock-screen ripple effect/toggle — seamless full-screen AOD transitions and Contour Glow aren't supported on sweet due to hardware and port limits. Are you trying to enable a specific lock animation, or seeing a visual glitch when hitting the power button?
+----------------------------------------
+[2026-12-26 02:49] #59137 (Jax) [replying to #59136]: Can rom have caffeine feature??
+----------------------------------------
+[2026-12-26 02:49] #59138 (ColorOS Sweet Assistant Bot) [replying to #59137]: ColorOS doesn't ship a built-in Caffeine tile out of the box like AOSP ROMs do. If you just need it right now, a lightweight Play Store app like Caffeinate gives you the same Quick Settings tile (or there's 'Stay awake' in Developer Options if you only need it while charging). Adding it natively to the ROM would be up to Shravan and Manav.
+----------------------------------------
+[2026-12-26 02:49] #59139 (Amal) [replying to #59134]: Who reported echo
+----------------------------------------
+[2026-12-26 02:49] #59140 (ColorOS Sweet Assistant Bot) [replying to #59139]: Tama (@Hylywlams) originally reported it (Issue #104, starting on v301 Beta 7) and it's also confirmed on v301 Stable — happens on WhatsApp/IG calls with loudspeaker on, even on clean flashes. Are you running into it too, or is loudspeaker fine on your end?
+----------------------------------------
+[2026-12-26 02:50] #59141 (Amal) [replying to #59140]: Yestery during video call faced
+----------------------------------------
+[2026-12-26 02:50] #59142 (ColorOS Sweet Assistant Bot) [replying to #59141]: Yeah, that's the same known speakerphone echo bug on v301 — switching off loudspeaker or using earphones stops the echo for the other person in the meantime. Which build are you on right now (v301 Stable or an older/beta build), and was that on WhatsApp or another app?
+----------------------------------------
+[2026-12-26 02:51] #59143 (Amal) [replying to #59142]: This need to be fixed ASAP
+----------------------------------------
+[2026-12-26 02:51] #59144 (ColorOS Sweet Assistant Bot) [replying to #59143]: Yeah, it's already on Shravan and Manav's radar — Manav literally just checked the v301 bug list right above. Stick to earphones or turn off speakerphone on calls in the meantime until they push a fix.
+----------------------------------------
+[2026-12-26 02:52] #59145 (Amal) [replying to #59144]: Ok remind me
+----------------------------------------
+[2026-12-26 02:52] #59146 (ColorOS Sweet Assistant Bot) [replying to #59145]: I can't ping you on my own when an update drops, so keep an eye on @OxygenOSSweetUpdates (or check back here) — the changelog will mention it once it's fixed.
+----------------------------------------
+[2026-12-26 02:54] #59148 (kuraiblade09): Use this keybox it is working
+----------------------------------------
+[2026-12-26 02:54] #59149 (Amal) [replying to #59147]: Gpay issue
+----------------------------------------
+[2026-12-26 02:55] #59150 (ColorOS Sweet Assistant Bot) [replying to #59149]: If Play Integrity is failing because the current keybox got revoked, you can import that keybox.xml in Sweet Extras -> Attestation & Keybox (works on stock non-root). For GPay specifically, also turn off Developer Options and USB debugging, delete any leftover TWRP/OrangeFox/Magisk/KSU folders or APKs from internal storage, clear data for GPay, Play Services, and Play Store, then reboot with your registered SIM active. What exact error is GPay throwing, and which build are you on (stock non-root or rooted)?
+----------------------------------------
+[2026-12-26 03:25] #59151 (ᐯEᑎOᗰ) [replying to #59083]: How did you do this or what module did you use?
+----------------------------------------
+[2026-12-26 03:44] #59152 (Dhruvv) [replying to #59134]: Thanks for mentioning but I guess you ruined the statement
+
+I was saying that it should look like in display fingerprint but works like a shortcut, touching and holding it sents us to password section so that face unlock works at that time 
+
+And it feels like flagship in display fingerprint 
+
+Absolute cinema
+----------------------------------------
+[2026-12-26 03:44] #59153 (ColorOS Sweet Assistant Bot) [replying to #59152]: Haha fair, my bad on mangling that summary — got what you mean now. Basically a cosmetic FOD-style icon on the lock screen that acts as a press-and-hold shortcut straight to the PIN screen (while face unlock kicks in) purely for the flagship vibe. Whether something like that gets added is up to Shravan and Manav, at least the actual idea is clear for them here now.
+----------------------------------------
+[2026-12-26 03:46] #59154 (Abhi) [replying to #58746]: The best cos port till now.
+----------------------------------------
+[2026-12-26 03:47] #59155 (Dhruvv) [replying to #59154]: Are you on v301 stable??
+----------------------------------------
+[2026-12-26 03:51] #59156 (Krishna) [replying to #59044]: Where can I get it from??
+----------------------------------------
+[2026-12-26 03:52] #59157 (ColorOS Sweet Assistant Bot) [replying to #59156]: Not sure what you're referring to from that older thread—if you mean the ColorOS ROM (v301 Stable), you can grab it from https://ota.serverhive.in (release post: https://t.me/OxygenOSSweet/58303). If it's something else, let us know what you're looking for!
+----------------------------------------
+[2026-12-26 03:52] #59158 (Krishna) [replying to #59157]: I'm looking for coloros rom for poco x8 pro
+----------------------------------------
+[2026-12-26 03:52] #59159 (ColorOS Sweet Assistant Bot) [replying to #59158]: Ah, someone was messing with you earlier — this ROM and group are strictly for the Redmi Note 10 Pro / Pro Max (sweet/sweetin). Do NOT flash any files from here on a Poco X8 Pro or you'll risk bricking it; check XDA or a Poco X8 Pro Telegram group to see if anyone builds ColorOS for your device.
+----------------------------------------
+[2026-12-26 03:53] #59160 (Dhruvv): Our 5000 mah devices are literally competing with bigger batteras and still beating some of them 😁
+
+Thanks @admins ❤️
+----------------------------------------
+[2026-12-26 03:53] #59161 (Rose) [replying to #59160]: Reported to admins.[​](tg://user?id=1275402089)[​](tg://user?id=992330243)​[​](tg://user?id=8788022289)​[​](tg://user?id=1263663104)[​](tg://user?id=958267111)[​](tg://user?id=1330655850)[​](tg://user?id=1639502324)[​](tg://user?id=678061066)[​](tg://user?id=1007264903)[​](tg://user?id=623303836)[​](tg://user?id=658048451)
+----------------------------------------
+[2026-12-26 04:00] #59162 (Dhruvv) [replying to #59157]: Which one I should prefer for battery, V202 or V301 stable?
+----------------------------------------
+[2026-12-26 04:00] #59163 (ColorOS Sweet Assistant Bot) [replying to #59162]: Go with v301 Stable (https://t.me/OxygenOSSweet/58303) — it's the current recommended release, ships non-rooted on the stock kernel, and fixes the 33W charging quirk from v198–v202. Just keep in mind that switching between v202 and v301 requires a clean flash with Format Data (yes) since it's a new base. For the best battery on either build, stay non-root on stock kernel and turn off Lift to Wake, AOD, RAM Expansion, and Sweet Extras blur (https://t.me/OxygenOSSweet/51092).
+----------------------------------------
+[2026-12-26 04:01] #59164 (Dhruvv) [replying to #59163]: For now I am on V202 with liquid glass toggle and RAM expanded to 4GB so that it would work perfectly. Moreover, still I got 7+ hours of SOT.
+----------------------------------------
+[2026-12-26 04:01] #59165 (ColorOS Sweet Assistant Bot) [replying to #59164]: 7+ hours SOT even with blur and RAM expansion on is honestly solid! If v202 is already running smooth for you like that, no rush at all to wipe and jump to v301 unless you feel like trying the newer base.
+----------------------------------------
+[2026-12-26 04:03] #59166 (Dhruvv) [replying to #59165]: 1080p 60 fps whatsapp video call are important for me 
+
+
+So I should wait I guess
+----------------------------------------
+[2026-12-26 04:03] #59167 (ColorOS Sweet Assistant Bot) [replying to #59166]: Yeah, waiting on v202 is probably the smart move if WhatsApp video calls are a priority — v301 Stable currently has a confirmed speakerphone echo bug on WhatsApp/IG calls. (1080p 60fps camera recording itself actually works fine on sweet 108MP and only showed an isolated freeze for one sweetin user, though.) Stay put on v202 for now and keep an eye on @OxygenOSSweetUpdates for the next v301 update.
+----------------------------------------
