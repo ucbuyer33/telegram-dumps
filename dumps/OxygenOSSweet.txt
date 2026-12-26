@@ -37181,3 +37181,653 @@ So I should wait I guess
 ----------------------------------------
 [2026-12-26 04:03] #59167 (ColorOS Sweet Assistant Bot) [replying to #59166]: Yeah, waiting on v202 is probably the smart move if WhatsApp video calls are a priority — v301 Stable currently has a confirmed speakerphone echo bug on WhatsApp/IG calls. (1080p 60fps camera recording itself actually works fine on sweet 108MP and only showed an isolated freeze for one sweetin user, though.) Stay put on v202 for now and keep an eye on @OxygenOSSweetUpdates for the next v301 update.
 ----------------------------------------
+[2026-12-26 04:17] #59168 (Abhi) [replying to #59167]: No issue in WhatsApp calling
+----------------------------------------
+[2026-12-26 04:17] #59169 (ColorOS Sweet Assistant Bot) [replying to #59168]: Good to hear it's working cleanly for you. Are you on v301 Stable, and did you test with loudspeaker on too? The echo folks ran into usually only hits the other person's end when speakerphone is active.
+----------------------------------------
+[2026-12-26 04:17] #59170 (Abhi) [replying to #59169]: Yes. 301 & speaker phone
+----------------------------------------
+[2026-12-26 04:18] #59171 (ColorOS Sweet Assistant Bot) [replying to #59170]: Interesting, good data point—seems like the echo doesn't hit every setup on v301 Stable. Are you running stock non-root or KSU, and did you clean flash?
+----------------------------------------
+[2026-12-26 04:18] #59172 (Abhi) [replying to #59171]: Ksu, clean flash
+----------------------------------------
+[2026-12-26 04:18] #59173 (ColorOS Sweet Assistant Bot) [replying to #59172]: Got it, thanks for the info — good to know KSU with a clean flash on v301 Stable is working cleanly without the echo on your end. Seems like it might vary by setup or speaker levels.
+----------------------------------------
+[2026-12-26 04:25] #59174 (Jax) [replying to #59173]: When i put my phone into charging then 33w support charging appears and then after sometime it's again appear and then after sometime it's again appear
+----------------------------------------
+[2026-12-26 04:25] #59175 (ColorOS Sweet Assistant Bot) [replying to #59174]: That sounds like the known 33W stock charger disconnect/reconnect quirk from v198–v202 — it's already fixed in v301 Stable (https://t.me/OxygenOSSweet/58303). If you're still on v202, using an 18–20W PD charger, charging powered off / in OrangeFox, or enabling 'Stay awake' in Developer Options at low brightness usually gets around it. If you already updated to v301 Stable and it's still looping like that, rule out a loose cable or adapter first and let me know if you're on stock kernel or KSU.
+----------------------------------------
+[2026-12-26 04:25] #59176 (Jax) [replying to #59175]: Need to change cable??
+----------------------------------------
+[2026-12-26 04:25] #59177 (ColorOS Sweet Assistant Bot) [replying to #59176]: If you're on v202, no — changing the cable won't fix it since it's the known quirk with the stock 33W brick (an 18–20W PD charger or updating to v301 Stable is what stops it). If you're already on v301 Stable though, then yeah, try another cable/adapter or check the USB-C port for lint.
+----------------------------------------
+[2026-12-26 04:28] #59178 (Manav) [replying to #59174]: Share log
+----------------------------------------
+[2026-12-26 04:33] #59179 (Jax) [replying to #59177]: How to log
+----------------------------------------
+[2026-12-26 04:33] #59180 (ColorOS Sweet Assistant Bot) [replying to #59179]: For charging issues, Manav will need a kernel log (dmesg) right after the 33W popup re-triggers:
+
+- With a PC (or Wireless ADB): plug into the 33W charger until it happens, then connect to PC and run `adb shell dmesg > dmesg.txt`
+- If rooted on-device (Termux): run `su -c "dmesg > /sdcard/dmesg.txt"` while on the charger
+
+Once you've got `dmesg.txt`, just upload the file right here (or send it via DM to @ColorOSSweetBot).
+----------------------------------------
+[2026-12-26 04:36] #59181 (Jax) [replying to #59180]: Log in mobile
+----------------------------------------
+[2026-12-26 04:36] #59182 (ColorOS Sweet Assistant Bot) [replying to #59181]: If you're rooted, run this in Termux right after the 33W popup triggers:
+su -c "dmesg > /sdcard/dmesg.txt"
+
+If you're on stock non-root:
+1. Install Shizuku and aShell from the Play Store.
+2. Connect to Wi-Fi, turn on Wireless Debugging in Developer Options, and pair Shizuku.
+3. Plug into the 33W charger until it loops, then run this in aShell:
+dmesg > /sdcard/dmesg.txt
+
+Once saved, upload dmesg.txt from your Internal Storage right here (or DM it to @ColorOSSweetBot).
+----------------------------------------
+[2026-12-26 04:37] #59185 (ColorOS Sweet Assistant Bot) [replying to #59184]: What error did it show, and are you rooted or on stock non-root?
+
+- Non-root (Shizuku + aShell): dmesg is often blocked without root, and aShell may not save via '>' directly. Try running 'logcat -b kernel -d' in aShell and tap its Save/Export button, or use LogFox with Shizuku enabled to export the log.
+- Rooted (Termux): run 'termux-setup-storage' first to grant storage access, then run: su -c "dmesg > /sdcard/Download/dmesg.txt"
+----------------------------------------
+[2026-12-26 04:57] #59187 (Abhi) [replying to #59185]: Audio jitters is there in YouTube app with full volume
+----------------------------------------
+[2026-12-26 04:57] #59188 (ColorOS Sweet Assistant Bot) [replying to #59187]: Does that happen on the phone speakers, headphones, or both, and only in YouTube or other media apps too? Try toggling Dolby Atmos (or switching presets) in Settings, and double-check you don't have Wavelet or any audio modules running on KSU. Also see if dropping it one notch below 100% stops the jitter.
+----------------------------------------
+[2026-12-26 04:58] #59189 (Abhi) [replying to #59188]: Phone speaker, no audio module installed in ksu
+----------------------------------------
+[2026-12-26 04:58] #59190 (ColorOS Sweet Assistant Bot) [replying to #59189]: Gotcha. Did switching Dolby Atmos presets in Sound settings or dropping volume one notch below 100% stop it? Also check if it happens in other apps or local playback too, or only YouTube.
+----------------------------------------
+[2026-12-26 04:59] #59191 (Manav) [replying to #59190]: It works absolutely fine on my device
+----------------------------------------
+[2026-12-26 05:00] #59192 (ColorOS Sweet Assistant Bot) [replying to #59191]: Good to know it's clean on your end — sounds isolated to @paralyzedabhi's setup or the YouTube app then. @paralyzedabhi let us know if switching Dolby Atmos presets, dropping a notch from max, or testing another app stops the jitter.
+----------------------------------------
+[2026-12-26 05:03] #59193 (Jax) [replying to #59178]: Sorry bro for dm you log text
+----------------------------------------
+[2026-12-26 05:04] #59194 (Manav) [replying to #59193]: Chill u share me the log file so that I can check what's the issue
+----------------------------------------
+[2026-12-26 05:04] #59195 (Jax): Okay
+----------------------------------------
+[2026-12-26 05:41] #59197 (Rose) [replying to #59196]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-26 05:44] #59199 (u): #flashing-guide
+----------------------------------------
+[2026-12-26 05:44] #59200 (Rose) [replying to #59199]: https://telegra.ph/Flashing-Guide-02-10
+----------------------------------------
+[2026-12-26 05:45] #59201 (ColorOS Sweet Assistant Bot) [replying to #59199]: Here's the clean-flash guide for sweet/sweetin (also see https://t.me/OxygenOSSweet/46236):
+
+1. Back up your files externally (PC/SD/OTG) and grab the latest ROM (v301 Stable: https://t.me/OxygenOSSweet/58303) from https://ota.serverhive.in plus official OrangeFox (https://orangefox.download/device/sweet — avoid TWRP 3.7).
+2. Boot into OrangeFox -> Wipe -> Format Data (type 'yes') -> Reboot -> Recovery.
+3. If coming from AOSP or older MIUI, flash the ~100 MB MIUI 14 firmware-only zip first (V14.0.2.0.TKFMIXM for sweet / V14.0.1.0.TKFINXM for sweetin — never a full multi-GB MIUI zip).
+4. Flash the ROM zip from Internal Storage or USB OTG (don't extract it, and skip ADB sideloading ~8 GB zips).
+5. Format Data ('yes') again -> Reboot to System (first boot takes 3–10 mins).
+
+Note: If you're already on a v301 Beta you can dirty-flash (disable KSU/LSPosed modules first); coming from AOSP or v198–v202 requires the clean flash above.
+----------------------------------------
+[2026-12-26 06:31] #59202 (aizen): Anyone on this v301  , if yes , then DM me , I wanna test something (also has root)
+----------------------------------------
+[2026-12-26 06:32] #59204 (N I T I N) [replying to #59202]: Don't dm him
+----------------------------------------
+[2026-12-26 06:34] #59207 (Rose): Hey there Aarav, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-26 06:50] #59208 (u): Any working json file and keybox XML?
+----------------------------------------
+[2026-12-26 06:51] #59209 (ColorOS Sweet Assistant Bot) [replying to #59208]: @kuraiblade09 dropped a working keybox.xml here earlier: https://t.me/OxygenOSSweet/59147
+
+Import it in Sweet Extras -> Attestation & Keybox, and you can update/fetch the pif.json profile in Sweet Extras -> Play Integrity & Targets (tap Restart GMS and reboot after if needed).
+----------------------------------------
+[2026-12-26 06:52] #59210 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): @ManavR_1 oneplus gallery
+----------------------------------------
+[2026-12-26 06:59] #59215 (Lawenz): I'm about to flash the latest ColorOS 301 in my RN10 Pro and I'm using MIUI 14.0.8 stock rom. Do I need to flash MIUI 14.0.2 firmware before flashing the ColorOS?
+----------------------------------------
+[2026-12-26 07:00] #59216 (ColorOS Sweet Assistant Bot) [replying to #59215]: Nope, you're already on MIUI 14 (14.0.8 is newer than 14.0.2), so you can skip the firmware zip.
+
+Just use official OrangeFox (https://orangefox.download/device/sweet — avoid TWRP 3.7): Format Data ('yes') -> Reboot to Recovery -> flash the v301 Stable zip -> Format Data ('yes') again -> reboot, and give it 3–10 mins on first boot.
+----------------------------------------
+[2026-12-26 07:01] #59217 (Lawenz): Okay, thanksss
+----------------------------------------
+[2026-12-26 07:03] #59218 (N I T I N) [replying to #59214]: Buy a new device of these brands realme , oppo and OnePlus. You get every fu*king feature. U want every fu*king feature in this bit*h sweet really?.
+----------------------------------------
+[2026-12-26 07:03] #59219 (aizen) [replying to #59202]: Anyone?
+----------------------------------------
+[2026-12-26 07:05] #59221 (N I T I N) [replying to #59219]: No one 😁
+----------------------------------------
+[2026-12-26 07:08] #59222 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59218]: WDYM?
+----------------------------------------
+[2026-12-26 07:08] #59223 (N I T I N) [replying to #59222]: Did u understand what he said ?
+----------------------------------------
+[2026-12-26 07:09] #59224 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59223]: I'm not talking w/ you b
+----------------------------------------
+[2026-12-26 07:09] #59225 (N I T I N) [replying to #59224]: I'm his lawyer 😇
+----------------------------------------
+[2026-12-26 07:10] #59226 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59225]: none of your business, I didn't force him to make it work, I'm just showing evidence.
+----------------------------------------
+[2026-12-26 07:10] #59227 (ᐯEᑎOᗰ) [replying to #59226]: Please provide this module.
+----------------------------------------
+[2026-12-26 07:10] #59228 (ᐯEᑎOᗰ): Please
+----------------------------------------
+[2026-12-26 07:13] #59230 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59229]: do you understand?
+----------------------------------------
+[2026-12-26 07:13] #59231 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): evidence.....
+----------------------------------------
+[2026-12-26 07:13] #59232 (N I T I N) [replying to #59230]: Not yet
+----------------------------------------
+[2026-12-26 07:13] #59233 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59232]: n then go to hell
+----------------------------------------
+[2026-12-26 07:14] #59234 (Mohammad): Beaconlink are working in v301?
+----------------------------------------
+[2026-12-26 07:15] #59235 (Abhi) [replying to #59218]: ios 27.2 on sweet
+----------------------------------------
+[2026-12-26 07:15] #59236 (ColorOS Sweet Assistant Bot) [replying to #59234]: Haven't seen anyone confirm if BeaconLink works on v301 yet, so not sure if it's supported on sweet. If you're on v301 and give it a shot (or if anyone else here has tested it), let us know!
+----------------------------------------
+[2026-12-26 07:22] #59238 (aizen) [replying to #59221]: Sybau
+----------------------------------------
+[2026-12-26 07:23] #59239 (aizen) [replying to #59230]: Hey bro are using that root IMG?
+----------------------------------------
+[2026-12-26 07:23] #59240 (aizen): I mean provided by this channel
+----------------------------------------
+[2026-12-26 07:24] #59241 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59239]: no i use neon kernel w/ bakasu
+----------------------------------------
+[2026-12-26 07:34] #59242 (adii.) [replying to #59241]: with strong integrity?
+----------------------------------------
+[2026-12-26 07:35] #59243 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59242]: yeah ofc
+----------------------------------------
+[2026-12-26 07:36] #59244 (adii.) [replying to #59243]: nice, thx
+----------------------------------------
+[2026-12-26 07:40] #59246 (Funny Bunny): V301 passing integrity by default ?
+----------------------------------------
+[2026-12-26 07:41] #59247 (Funny Bunny) [replying to #59246]: @ColorOSSweetBot
+----------------------------------------
+[2026-12-26 07:41] #59248 (ColorOS Sweet Assistant Bot) [replying to #59247]: Yep, Play Integrity is built in out of the box on v301 (no root or external modules needed). If it ever stops passing when Google revokes the built-in keybox, just import a fresh keybox.xml in Sweet Extras -> Attestation & Keybox (there's a working one here: https://t.me/OxygenOSSweet/59147) and update the PIF profile under Play Integrity & Targets if needed.
+----------------------------------------
+[2026-12-26 07:42] #59249 (Abhi) [replying to #59245]: Can you tell what files did you use
+----------------------------------------
+[2026-12-26 07:44] #59250 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59249]: none, default rom
+----------------------------------------
+[2026-12-26 07:45] #59251 (aizen) [replying to #59241]: Damnn  , can you use that boot.img I wanna try something
+----------------------------------------
+[2026-12-26 07:48] #59253 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59251]: install neon bruuh😭
+----------------------------------------
+[2026-12-26 07:55] #59256 (Abhi) [replying to #59250]: Keybox & pif?
+----------------------------------------
+[2026-12-26 07:56] #59257 (Beck) [replying to #59254]: What are these two files?
+----------------------------------------
+[2026-12-26 07:57] #59258 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59256]: i don't use it, may be use new yurikey keybox will work on you, and i use default pif (bluejay)
+----------------------------------------
+[2026-12-26 07:58] #59259 (ColorOS Sweet Assistant Bot) [replying to #59257]: Those aren't official ROM files — just wait for @rgmobiletech to clarify what they actually are before flashing anything.
+----------------------------------------
+[2026-12-26 07:58] #59260 (Abhi) [replying to #59258]: How does integrity pass then?
+----------------------------------------
+[2026-12-26 07:58] #59261 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59260]: Out of the box, idk😅
+----------------------------------------
+[2026-12-26 07:59] #59262 (Abhi) [replying to #59261]: Show spoof section in settings
+----------------------------------------
+[2026-12-26 08:01] #59266 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59264]: wdym, we talk about those feature, I'm not forcing anyone to make it work, at least i use my brain to make it work on sweet
+----------------------------------------
+[2026-12-26 08:02] #59267 (aizen) [replying to #59253]: Nope I wanna try something
+----------------------------------------
+[2026-12-26 08:02] #59268 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59264]: if you don't know the conversation then don't judge other people.
+----------------------------------------
+[2026-12-26 08:03] #59272 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59269]: WTF?? Why do you insult me without knowing the context?
+----------------------------------------
+[2026-12-26 08:04] #59273 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59269]: seee?
+----------------------------------------
+[2026-12-26 08:06] #59276 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): I'm not in this channel 24/7. I'll when i have time, we talk about it yesterday
+----------------------------------------
+[2026-12-26 08:06] #59277 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #59273]: Yeah my bad man 🥲
+----------------------------------------
+[2026-12-26 08:08] #59280 (Jax) [replying to #59218]: Bro i flash full zip but camera didn't work
+----------------------------------------
+[2026-12-26 08:09] #59281 (ColorOS Sweet Assistant Bot) [replying to #59280]: Is the camera app completely failing to open now, or is it still just the 1080p 60fps freeze from earlier? Also which full zip did you flash — the v301 Stable ROM zip? If it's still the 60fps mode acting up, reflashing the same v301 zip won't change that, so stick to 1080p 30fps or GCam for now.
+----------------------------------------
+[2026-12-26 08:20] #59283 (BIG): @ColorOSSweetBot hy flashed in new update 301 and using from half day but suddenly while watching reels phone hot black no sound or no power button work need a restart.
+Using ksu version not lsposed installed no modules now.
+----------------------------------------
+[2026-12-26 08:20] #59284 (ColorOS Sweet Assistant Bot) [replying to #59283]: Sounds like a hard freeze. A couple quick checks first:
+- Did you clean-flash v301 Stable (Format Data 'yes'), and are you on the v301-specific KSU-Next boot image rather than an older KSU zip or custom kernel?
+- Try disabling RAM Expansion (Settings -> RAM) and Blur in Sweet Extras, which helps avoid random freezes and reboots.
+
+Has it happened again since, or just that one time?
+----------------------------------------
+[2026-12-26 08:21] #59285 (Dhruvv) [replying to #59284]: Buddy do you find anyone with v301 stable?
+----------------------------------------
+[2026-12-26 08:21] #59286 (ColorOS Sweet Assistant Bot) [replying to #59285]: Yeah, plenty of folks here are already running v301 Stable. Looking to check something specific about it, or thinking of upgrading from v202? If you do make the jump, just keep in mind it's a base change so it needs a clean flash with Format Data ('yes') — release post is here: https://t.me/OxygenOSSweet/58303
+----------------------------------------
+[2026-12-26 08:21] #59287 (BIG) [replying to #59284]: Not using blur and ram expansion is disable. Ksu from main post
+----------------------------------------
+[2026-12-26 08:22] #59288 (ColorOS Sweet Assistant Bot) [replying to #59287]: Gotcha. Did you clean-flash (Format Data 'yes') if you came from v202 or older, and has it happened more than once? If it keeps freezing like that on a clean flash, you can test the stock non-root boot image to rule out KSU, or grab a kernel log right after restarting (`su -c "dmesg > /sdcard/dmesg.txt"` or check `/sys/fs/pstore`) and drop the .txt here or via DM to @ColorOSSweetBot.
+----------------------------------------
+[2026-12-26 08:22] #59289 (BIG) [replying to #59288]: Yes clean flash
+----------------------------------------
+[2026-12-26 08:22] #59290 (ColorOS Sweet Assistant Bot) [replying to #59289]: Got it, solid setup then. Has it frozen again since that one time? If it keeps happening, try turning off Lift to Wake / AOD or switching to 60Hz, or test the stock non-root boot image to rule out KSU.
+----------------------------------------
+[2026-12-26 08:22] #59291 (BIG): Just now 1 time
+----------------------------------------
+[2026-12-26 08:25] #59292 (N I T I N) [replying to #59280]: Really
+----------------------------------------
+[2026-12-26 08:25] #59293 (Dhruvv) [replying to #59287]: Bro are you on v301 stable?
+----------------------------------------
+[2026-12-26 08:25] #59294 (N I T I N): It's working here
+----------------------------------------
+[2026-12-26 08:26] #59295 (Dhruvv) [replying to #59290]: Listen can I root without data loss so that I can backup all my data and then flash v301 stable and then again unroot without loosing data??
+----------------------------------------
+[2026-12-26 08:27] #59296 (ColorOS Sweet Assistant Bot) [replying to #59295]: Yup, rooting and unrooting itself won't wipe your data, just remember jumping from v202 to v301 Stable requires a clean flash with Format Data ('yes'), so copy your backups off the phone (PC, SD card, or USB OTG) before flashing v301.
+
+1. On v202: flash COS17-VantomKernel-sweet-ksu in OrangeFox (skip the 20261129 zip) with SukiSU Nova Manager, back up your apps with Swift/Neo Backup, and copy your backup + Internal Storage externally (avoid OrangeFox nandroid Data backups).
+2. Clean flash v301 Stable (Format Data 'yes' -> Reboot Recovery -> flash v301 -> Format Data 'yes').
+3. On v301: back up stock boot in OrangeFox first, flash the v301-specific KSU-Next enforcing boot image (use KernelSU Next Manager v3.4.2), restore your apps, then restore that stock boot backup in OrangeFox to unroot cleanly without losing data.
+----------------------------------------
+[2026-12-26 08:27] #59297 (BIG) [replying to #59288]: How to get log not able to understand
+----------------------------------------
+[2026-12-26 08:27] #59298 (ColorOS Sweet Assistant Bot) [replying to #59297]: Since you're on KSU, you can grab it right on your phone in a minute:
+1. Install Termux (from GitHub/F-Droid) and open it.
+2. Type termux-setup-storage and allow the storage permission.
+3. Type su -c "dmesg > /sdcard/dmesg.txt" and grant root access when KernelSU Next pops up.
+4. That saves dmesg.txt to your Internal Storage—just drop that file here (or DM @ColorOSSweetBot).
+
+If it only froze once so far though, no stress—just run that right after restarting if it happens again.
+----------------------------------------
+[2026-12-26 08:28] #59299 (Dhruvv) [replying to #59296]: Naah I was saying I root without losing data 
+
+Backup using swift/neo whatever is simpler and then flash v301 and tap format data
+
+Finally restore all the data and then unroot without losing any kind of data 
+
+
+Is it possible to do so??
+----------------------------------------
+[2026-12-26 08:28] #59300 (ColorOS Sweet Assistant Bot) [replying to #59299]: Yep, totally doable without losing data, as long as you copy your backups off the phone first (Format Data wipes Internal Storage too).
+
+- On v202: flash the v202 KSU zip (COS17-VantomKernel-sweet-ksu with SukiSU Nova, skip the 20261129 zip) — doesn't wipe data. Back up your user apps with Swift Backup (simpler than Neo), and move that backup folder + your personal files to a PC, SD card, or USB OTG.
+- Clean-flash v301 Stable with Format Data ('yes'), set it up, then flash the v301 KSU-Next boot image + KernelSU Next Manager v3.4.2 to restore your user apps (skip system app data since v202 to v301 is a base jump).
+- To unroot afterward without losing data: just flash the stock non-root boot.img from the v301 zip in OrangeFox (or dirty-flash the v301 zip without formatting) and uninstall the KSU manager.
+----------------------------------------
+[2026-12-26 08:30] #59301 (Dhruvv) [replying to #59300]: Is it a lengthy process?? 
+Coz I don't wanna customise anything if possible 
+
+Does swift stores all my data wallpaper settings and every single thing?
+----------------------------------------
+[2026-12-26 08:30] #59302 (ColorOS Sweet Assistant Bot) [replying to #59301]: Honestly, yeah—rooting just to back up, clean-flashing v301, rooting again to restore, and then unrooting is a bit of a hassle.
+
+Also, Swift Backup only saves your user apps + app data, SMS, call logs, and wallpapers—it won't keep your ColorOS system settings, home screen layout, or tweaks (and restoring system data across a base jump from v202 to v301 can break things anyway). If you don't feel like setting things up fresh right now, you're fine just staying on v202 until you're ready.
+----------------------------------------
+[2026-12-26 08:31] #59303 (BIG) [replying to #59298]: No file in my internal storage
+----------------------------------------
+[2026-12-26 08:31] #59304 (ColorOS Sweet Assistant Bot) [replying to #59303]: Termux got stuck on a smart/unclosed quote (that's why it's showing `>`) and didn't have storage permission yet. Skip the quotes and do it in two steps:
+
+1. Tap CTRL then C on the Termux bar to clear the `>` prompt.
+2. Type su and hit Enter (grant root when KernelSU Next pops up).
+3. Type dmesg > /sdcard/dmesg.txt and hit Enter.
+
+You'll see dmesg.txt in your Internal Storage right after that.
+----------------------------------------
+[2026-12-26 08:32] #59305 (Dhruvv) [replying to #59302]: But he fixed the 33w charging problem 🥲
+
+And you're saying it has a better battery backup
+----------------------------------------
+[2026-12-26 08:32] #59306 (ColorOS Sweet Assistant Bot) [replying to #59305]: Yeah, v301 Stable has the 33W charging fix for LN8000 and is the recommended daily build now (stock non-root gives the best battery too). Honestly, if the 33W bug is annoying you on v202, it's worth the jump—just skip the whole root/Swift Backup/unroot hassle, copy your personal files to a PC or OTG, clean-flash v301 when you have 20 mins free, and re-sign into your apps fresh.
+----------------------------------------
+[2026-12-26 08:33] #59307 (Dr.Pro): deepsleep-fix
+----------------------------------------
+[2026-12-26 08:33] #59308 (Dr.Pro): #deepsleep-fix
+----------------------------------------
+[2026-12-26 08:33] #59309 (Rose) [replying to #59308]: If you guys facing deep sleep issue do flash this module via magisk
+----------------------------------------
+[2026-12-26 08:33] #59310 (Dr.Pro): #deepsleep
+----------------------------------------
+[2026-12-26 08:33] #59311 (Rose) [replying to #59310]: If you have high battery drain (more than 3% idle drain) -
+1. Check if any battery draining feature is enabled, "AOD", "pocket mode", etc, disable them
+2. Check for apps that are running in background.
+3. Apps like facebook keep phone awake a lot. So restrict such apps and any other app you don't want to run in background activity. 
+4. If its 1st battery cycle after a clean flash or an update. let it settle for 1 or 2 charge cycles.
+5. If still the drain is not fixed, install BBS(Better Battery Stats) available as paid on playstore or available for free on XDA
+6. Run BBS for 1 charge cycle and check whats draining battery.
+----------------------------------------
+[2026-12-26 08:34] #59312 (ColorOS Sweet Assistant Bot) [replying to #59308]: No `#deepsleep` note saved here, but if you're running into idle drain, check the pinned battery/drain tips here: https://t.me/OxygenOSSweet/51092 (biggest culprits are Lift to Wake, AOD, Blur in Sweet Extras, RAM Expansion, and Google app background activity / Hey Google). Which build are you on, and is it staying awake overnight or showing anything weird like a stuck charging icon?
+----------------------------------------
+[2026-12-26 08:34] #59313 (aizen) [replying to #59277]: Bro are you on this v301?
+----------------------------------------
+[2026-12-26 08:59] #59315 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #59313]: Not now downloaded going to boot soon lol 😪
+----------------------------------------
+[2026-12-26 09:00] #59316 (aizen) [replying to #59314]: Mera ek kaam karega?
+----------------------------------------
+[2026-12-26 09:03] #59318 (aizen) [replying to #59317]: Wo provided wala kernel use kar RHA ha na?
+----------------------------------------
+[2026-12-26 09:03] #59319 (aizen) [replying to #59317]: https://arrived-patrick-indicate-exposed.trycloudflare.com/ColorOS17-sweet-OP15-IN-17.0.2.301-Stable-KSU-Next-enforcing-boot-20261225.img
+----------------------------------------
+[2026-12-26 09:04] #59321 (aizen) [replying to #59320]: To mt manager bhi ha?
+----------------------------------------
+[2026-12-26 09:04] #59323 (aizen): 4.14.180.sh
+----------------------------------------
+[2026-12-26 09:04] #59325 (aizen): Put this in data/local/tmp
+----------------------------------------
+[2026-12-26 09:05] #59326 (aizen): & execute
+----------------------------------------
+[2026-12-26 09:05] #59328 (aizen): With root
+----------------------------------------
+[2026-12-26 09:05] #59330 (Abhi): Ye hai kyaoo
+----------------------------------------
+[2026-12-26 09:05] #59331 (aizen) [replying to #59330]: Kernel driver
+----------------------------------------
+[2026-12-26 09:05] #59332 (Abhi) [replying to #59331]: Kya karega ye
+----------------------------------------
+[2026-12-26 09:05] #59333 (aizen) [replying to #59332]: Helps with game cheats
+----------------------------------------
+[2026-12-26 09:06] #59336 (aizen) [replying to #59335]: Try kariyo abhi
+----------------------------------------
+[2026-12-26 09:06] #59337 (aizen): Now*
+----------------------------------------
+[2026-12-26 09:06] #59338 (Abhi): Me nhi karta cheating
+----------------------------------------
+[2026-12-26 09:06] #59339 (aizen) [replying to #59338]: Are try karne liye bol rha
+----------------------------------------
+[2026-12-26 09:07] #59340 (aizen) [replying to #59338]: Woring or not
+----------------------------------------
+[2026-12-26 09:07] #59341 (aizen) [replying to #59338]: Kaha gya
+----------------------------------------
+[2026-12-26 09:09] #59343 (aizen) [replying to #59342]: Root permission kon dega
+----------------------------------------
+[2026-12-26 09:09] #59344 (Abhi) [replying to #59343]: Diya hai
+----------------------------------------
+[2026-12-26 09:10] #59345 (aizen) [replying to #59344]: Mt manager ko nhi
+----------------------------------------
+[2026-12-26 09:10] #59347 (Abhi) [replying to #59345]: Phir
+----------------------------------------
+[2026-12-26 09:10] #59348 (aizen) [replying to #59347]: Tap on the file , phir idhar preference  karke much ayega
+----------------------------------------
+[2026-12-26 09:10] #59350 (aizen): Idhar
+----------------------------------------
+[2026-12-26 09:12] #59351 (aizen): Force reboot?
+----------------------------------------
+[2026-12-26 09:13] #59352 (aizen) [replying to #59347]: Kaha gyaaaa
+----------------------------------------
+[2026-12-26 09:14] #59355 (Rose): Hey there Nathan, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-26 09:15] #59356 (Dev) [replying to #58746]: Faced 1 Time Auto Reboot When I Opened Truecaller App 
+Phone Is Non Root Using By Default Kernel
+----------------------------------------
+[2026-12-26 09:16] #59357 (ColorOS Sweet Assistant Bot) [replying to #59356]: Did you clean-flash v301 with Format Data (yes)? If it was just a one-off, try turning off RAM Expansion in Settings -> RAM and Blur in Sweet Extras (helps prevent random soft reboots) and see if Truecaller triggers it again.
+----------------------------------------
+[2026-12-26 09:18] #59358 (Manav): send log
+----------------------------------------
+[2026-12-26 09:34] #59360 (aizen) [replying to #59359]: Temperature?
+----------------------------------------
+[2026-12-26 09:38] #59361 (KamuJahat21) [replying to #59356]: Reboot or shutdown and need hold power button?
+----------------------------------------
+[2026-12-26 09:42] #59363 (aizen): Hmm warm
+----------------------------------------
+[2026-12-26 09:57] #59364 (Dev) [replying to #59361]: Shutdown then hold power button
+----------------------------------------
+[2026-12-26 09:59] #59365 (ColorOS Sweet Assistant Bot) [replying to #59364]: Good catch from KJ — needing to hold the power button points to a hard shutdown rather than a normal soft reboot. Which build are you on right now, and was it a clean flash with Format Data? If it happens again, since you're non-root, you can pull a kernel log via LogFox or Shizuku + aShell (`logcat -b kernel -d`) and drop it here for Manav.
+----------------------------------------
+[2026-12-26 09:59] #59366 (Jayse): Admin bot, adakah link miror nya
+----------------------------------------
+[2026-12-26 10:00] #59367 (ColorOS Sweet Assistant Bot) [replying to #59366]: Belum ada link mirror resmi, semua paket ROM resminya cuma ada di https://ota.serverhive.in (atau cek postingan rilis v301 Stable di https://t.me/OxygenOSSweet/58303). Kalau download-nya lemot atau sering putus, coba ganti browser atau pakai download manager seperti 1DM/ADM.
+----------------------------------------
+[2026-12-26 10:00] #59368 (KamuJahat21) [replying to #59364]: I faced same issue since beta 4, it happened once a day, sometimes twice..
+----------------------------------------
+[2026-12-26 10:01] #59369 (ColorOS Sweet Assistant Bot) [replying to #59368]: Yeah, that matches the hard-shutdown pattern a couple others hit on the v301 betas too. Are you still on Beta 6 r6 or already on v301 Stable, and are you running KSU or stock kernel? If you're still on the beta, try dirty-flashing v301 Stable first (disable KSU/LSPosed modules before flashing if rooted) to see if it clears up.
+----------------------------------------
+[2026-12-26 10:40] #59370 (Anil): This guide is for those having CC Padding Issue worked for me ( Need Root )
+----------------------------------------
+[2026-12-26 10:48] #59371 (اسماعيل): What about the latest build is it good for daily use, battery backup,google certification,ksu kernel... Vs the v202
+----------------------------------------
+[2026-12-26 10:49] #59372 (ColorOS Sweet Assistant Bot) [replying to #59371]: v301 Stable is the recommended daily over v202 — solid battery (especially on stock non-root) and fixes the 33W charging quirk from v198–v202, with a couple minor known quirks like the QS flashlight slider. Play Integrity is built-in out of the box via Sweet Extras -> Attestation & Keybox (no root needed; just drop in a fresh keybox there if Google revokes one). For root, v301 uses its v301-specific KSU-Next enforcing boot image with KernelSU Next Manager v3.4.2 (API 6). Just keep in mind jumping from v202 to v301 switches bases, so it needs a clean flash with Format Data ('yes'): https://t.me/OxygenOSSweet/58303
+----------------------------------------
+[2026-12-26 10:50] #59373 (bobobob) [replying to #59370]: I think this is working
+----------------------------------------
+[2026-12-26 10:53] #59375 (N I T I N): Try this
+----------------------------------------
+[2026-12-26 10:56] #59378 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #59373]: So does it appy for whole UI the dpi settings or only for the cc ?
+----------------------------------------
+[2026-12-26 11:01] #59379 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59373]: malah keliatan aneh ya, apa krna kebiasaan pake yg bawaan
+----------------------------------------
+[2026-12-26 11:02] #59380 (aizen) [replying to #59372]: Can I use rt drivers on the rooted provided kernel
+----------------------------------------
+[2026-12-26 11:02] #59381 (ColorOS Sweet Assistant Bot) [replying to #59380]: Third-party or game-cheat kernel drivers aren't supported on the provided KSU kernel, and running external driver scripts like that can easily cause crashes or force reboots. We don't test or support them here, so stick to the official KSU setup as-is or you'd be experimenting at your own risk.
+----------------------------------------
+[2026-12-26 11:02] #59382 (bobobob) [replying to #53658]: Ini yg bagus tapi gk bisa di pake di V301
+----------------------------------------
+[2026-12-26 11:02] #59383 (bobobob) [replying to #59379]: Hooh
+----------------------------------------
+[2026-12-26 11:02] #59384 (aizen) [replying to #59381]: Okay
+----------------------------------------
+[2026-12-26 11:03] #59385 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59383]: kalo landscape gimana itu bang
+----------------------------------------
+[2026-12-26 11:05] #59386 (bobobob) [replying to #59385]: Penuh pas layar, tapi aku balikin lagi soalnya pas ngecas tulisannya jadi gede 😭
+----------------------------------------
+[2026-12-26 11:05] #59387 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59386]: wkwk untung blm nyoba, mending pake module lsposed tp kudu full liquid, kalo pake medium/ non blur malah lag
+----------------------------------------
+[2026-12-26 11:06] #59388 (bobobob) [replying to #59387]: Harus edit systemui deh kayaknya kalau mau bagus
+----------------------------------------
+[2026-12-26 11:08] #59389 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59388]: coba aja bang pake claude🙃
+----------------------------------------
+[2026-12-26 11:08] #59391 (Rose): Hey there Nazmul Hossain, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-26 11:10] #59392 (bobobob) [replying to #59389]: Gak ngerti command nya
+----------------------------------------
+[2026-12-26 11:11] #59393 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59392]: kasih gambar+file plugin e dulu, masukin pertanyaan buat ngesize padding CC nya
+----------------------------------------
+[2026-12-26 11:11] #59394 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): token gw abis
+----------------------------------------
+[2026-12-26 11:12] #59395 (Lawenz): Anyone experiencing suddenly blackout in COS17 version 301?
+
+First time flashing it and it happens to me twice.
+----------------------------------------
+[2026-12-26 11:12] #59396 (Dhruvv) [replying to #59370]: Good 
+Wanna try but I'm non root user 😂
+----------------------------------------
+[2026-12-26 11:13] #59397 (ColorOS Sweet Assistant Bot) [replying to #59395]: Yeah, a couple others on v301 ran into sudden blackouts too, and Manav's looking into it. Does it stay dead until you hold the power button, or reboot back on its own? Let us know if you clean-flashed with Format Data and whether you're on stock non-root or KSU—and if it happens again, dropping a dmesg/kernel log here (or via DM to @ColorOSSweetBot) would help Manav trace it.
+----------------------------------------
+[2026-12-26 11:14] #59398 (Lawenz) [replying to #59397]: It stays to black until I hold power button. I do the clean-flash from MIUI 14.0.8 and formatted data. Also using non-root.
+----------------------------------------
+[2026-12-26 11:15] #59399 (ColorOS Sweet Assistant Bot) [replying to #59398]: Got it, that matches the same hard shutdowns a couple others on v301 Stable ran into today, even on clean non-root setups. Try turning off RAM Expansion in Settings -> RAM and Blur in Sweet Extras in the meantime to see if it settles down—also, did it happen while using a specific app or just sitting idle?
+----------------------------------------
+[2026-12-26 11:15] #59400 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59398]: like system ui Force close r8?
+----------------------------------------
+[2026-12-26 11:16] #59401 (Lawenz) [replying to #59400]: No response like that. I need to hold power button to open again.
+----------------------------------------
+[2026-12-26 11:17] #59402 (Baraa#404): @ColorOSSweetBot any news about an update for the stable version
+----------------------------------------
+[2026-12-26 11:17] #59403 (ColorOS Sweet Assistant Bot) [replying to #59402]: No word on the next update or ETA yet—v301 Stable (https://t.me/OxygenOSSweet/58303) is still the latest release right now. The devs are currently looking into the few issues reported on v301 Stable (like the random shutdowns and VoIP speaker echo), so hang tight and keep an eye on @OxygenOSSweetUpdates.
+----------------------------------------
+[2026-12-26 11:17] #59404 (Baraa#404) [replying to #59403]: What are all the bugs
+----------------------------------------
+[2026-12-26 11:17] #59405 (ColorOS Sweet Assistant Bot) [replying to #59404]: On v301 Stable, here's what's actually confirmed or corroborated so far:
+- VoIP speakerphone echo: WhatsApp/Instagram calls can echo for the other person on loudspeaker (using earpiece/earphones avoids it, though some setups don't hit it).
+- QS flashlight slider: Moving the brightness slider doesn't change LED level and can lock up the torch until a reboot.
+- Random blackouts / hard shutdowns (under investigation): A few users have hit sudden black screens needing a long power-button press to boot back up—Manav's collecting logs for it.
+
+A couple isolated one-off reports too (not confirmed widespread): one sweetin user had 1080p 60fps stock cam freeze, one user saw a 33W reconnect popup, and one KSU user noted speaker jitter at 100% on YouTube.
+----------------------------------------
+[2026-12-26 11:19] #59406 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59405]: animation charging showing up on LS sometimes while charging not while plug the charger?
+----------------------------------------
+[2026-12-26 11:19] #59407 (ColorOS Sweet Assistant Bot) [replying to #59406]: Yeah, one other user on v301 Stable reported a 33W charging reconnect popup re-triggering mid-charge too, though it's still an isolated case (most setups don't hit it) and Manav's looking into it. Are you on v301 Stable with the stock 33W brick, and does charging actually drop for a second when the animation pops up or is it just visual? Might also be worth checking another cable or toggling Smart Charging in Battery settings to see if it stops.
+----------------------------------------
+[2026-12-26 11:19] #59408 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59407]: 301 stable, i have the issue
+----------------------------------------
+[2026-12-26 11:19] #59409 (ColorOS Sweet Assistant Bot) [replying to #59408]: Got it, that makes two of you seeing that on v301 Stable now. Are you using the stock 33W charger, and does charging actually cut out for a second when the animation pops up or is it just visual? Also let us know if you're on stock non-root or KSU, and whether trying another cable or toggling Smart Charging changes anything.
+----------------------------------------
+[2026-12-26 11:20] #59410 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59409]: yeah all OG
+----------------------------------------
+[2026-12-26 11:20] #59411 (ColorOS Sweet Assistant Bot) [replying to #59410]: Gotcha, stock 33W brick and cable. Try toggling Smart Charging in Battery settings or testing another cable to see if it stops, and let us know if charging actually cuts out for a second or if it's just the lockscreen animation flashing—also whether you're on stock non-root or KSU.
+----------------------------------------
+[2026-12-26 11:21] #59412 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59411]: the curve
+----------------------------------------
+[2026-12-26 11:21] #59413 (ColorOS Sweet Assistant Bot) [replying to #59412]: That graph is from ~85% to 96%, where charging naturally tapers and steps up/down between ~7.5W and ~16W (it's not dropping to 0W there, though quick power renegotiations can still trigger the lockscreen animation). Does the popup happen at lower battery % too (like 20–70%), or mostly near 90%+? Also let us know if toggling Smart Charging off or trying another cable stops it, and whether you're on stock kernel or KSU.
+----------------------------------------
+[2026-12-26 11:21] #59414 (Nino) [replying to #58746]: So I need to clean flash from v202?
+----------------------------------------
+[2026-12-26 11:22] #59415 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59413]: like this, while input the pin
+----------------------------------------
+[2026-12-26 11:22] #59416 (ColorOS Sweet Assistant Bot) [replying to #59415]: Ah yeah, seeing the 33W SuperVOOC overlay pop right over the PIN pad at 96% makes total sense—and that rapid 7.5W–16W bouncing on your curve lines up with it re-triggering mid-charge. That matches the other v301 Stable report Manav already has logs for. In the meantime, see if toggling Smart Charging in Battery settings (or using a regular 18–20W charger instead of the 33W brick) stops it from interrupting your lockscreen.
+----------------------------------------
+[2026-12-26 11:23] #59417 (ColorOS Sweet Assistant Bot) [replying to #59414]: Yeah, moving from v202 to v301 Stable requires a clean flash since it switches base branches. Back up your data externally first, then in official OrangeFox (https://orangefox.download/device/sweet): Format Data ('yes') -> Reboot Recovery -> flash the v301 Stable zip -> Format Data ('yes') again -> reboot (give it 3–10 min for first boot; no need to re-flash firmware since you're already on v202).
+----------------------------------------
+[2026-12-26 11:23] #59418 (Nino) [replying to #59417]: What are all the reported bugs on v301 and also tell me if anyone reported that same bug on v202 or not
+----------------------------------------
+[2026-12-26 11:23] #59419 (ColorOS Sweet Assistant Bot) [replying to #59418]: Here's what's actually confirmed or corroborated on v301 Stable so far, and how it compares to v202:
+- VoIP loudspeaker echo: WhatsApp/Instagram speakerphone calls can echo for the other side (earpiece or earphones avoid it, and not everyone hits it). Wasn't an issue on v202.
+- QS flashlight slider: Moving the brightness slider doesn't change LED level and can lock up the torch until a reboot. Specific to v301, not on v202.
+- Random blackouts / hard shutdowns (under investigation): A few users hit sudden black screens requiring a long power-button hold to turn back on. Not reported on v202.
+- 33W charging reconnect popup: Two users on the stock 33W charger are seeing the charging overlay re-trigger mid-charge (Manav is looking into logs). v202 had the older v198–v202 LN8000 33W disconnect/freeze quirk instead, which v301 fixed for most setups.
+
+Two isolated single-user reports on v301 Stable (not widespread) are 1080p 60fps freezing on one sweetin unit (works fine on sweet, and 1080p 30fps/GCam work) and YouTube speaker jitter at 100% volume on one KSU setup — neither was reported on v202.
+----------------------------------------
+[2026-12-26 11:24] #59420 (Nino) [replying to #59419]: I'm using v202 with original charger and I didn't face this bug
+----------------------------------------
+[2026-12-26 11:24] #59421 (ColorOS Sweet Assistant Bot) [replying to #59420]: Makes sense—on v198–v202 that 33W charging quirk only affected certain hardware variants, so plenty of units worked fine on the original brick. Even on v301 Stable it's only popped up for a couple of users so far while most have no trouble, so if v202 is running smooth for you right now there's no rush to switch unless you want the newer base.
+----------------------------------------
+[2026-12-26 11:26] #59422 (Nino) [replying to #59421]: Is v301 smoother with glass than v202?
+Because I've noticed unnecessary lags when i have a music played and I try to get the music player to the dynamic island
+That animation transition while closing the music app is a bit too laggy and also after playing music the control center animation and overall ui becomes way laggier than normal
+----------------------------------------
+[2026-12-26 11:26] #59423 (ColorOS Sweet Assistant Bot) [replying to #59422]: Honestly haven't seen anyone directly compare that music-to-Dynamic-Island transition between v202 and v301, so I can't promise it's completely lag-free on v301—heavy glass/blur effects on sweet's chip can still tank UI and Control Center frame rates when media animations are running.
+
+Before wiping to test v301, try dialing down or turning off Blur in Sweet Extras (System-Wide Blur Levels) and make sure RAM Expansion is off in Settings -> RAM—that usually clears up most of the Control Center stutter on v202.
+----------------------------------------
+[2026-12-26 11:26] #59424 (Nino) [replying to #59423]: Ram expansion causes stutters?
+----------------------------------------
+[2026-12-26 11:26] #59425 (ColorOS Sweet Assistant Bot) [replying to #59424]: Yeah, it can—RAM Expansion uses internal storage which is much slower than actual RAM, so it often causes UI stutters and lag. Turning it off in Settings -> RAM (then rebooting) alongside dialing down Blur in Sweet Extras is one of the main tweaks recommended for smoother animations (https://t.me/OxygenOSSweet/51092).
+----------------------------------------
+[2026-12-26 11:27] #59426 (Nino) [replying to #59425]: Bruh I had ram expansion on since day 1 lemme check
+----------------------------------------
+[2026-12-26 11:27] #59427 (ColorOS Sweet Assistant Bot) [replying to #59426]: Haha classic, toggle it off, reboot, and let us know if the animations feel snappier after that.
+----------------------------------------
+[2026-12-26 11:31] #59428 (Nino) [replying to #59427]: Turning off Ram expansion does fix it
+So I'll probably refrain from updating to v301 until current bugs are fixed
+----------------------------------------
+[2026-12-26 11:31] #59429 (ColorOS Sweet Assistant Bot) [replying to #59428]: Nice, glad that smoothed it out! Totally fair to stick with v202 while it's running solid for you—just keep an eye on @OxygenOSSweetUpdates for the next update.
+----------------------------------------
+[2026-12-26 11:32] #59430 (bobobob) [replying to #59393]: Oke tak coba siapa tau bisa
+----------------------------------------
+[2026-12-26 11:35] #59431 (Nino) [replying to #59429]: Also check out for one bug I'm telling u about and I'll ask you later to tell me if anyone is facing it on v301 or not
+So the bug is if I turn off visual blur the control center animation becomes laggier than when I have it turned on, it should've been the opposite but here we are.
+I'm on v202 rn
+----------------------------------------
+[2026-12-26 11:35] #59432 (ColorOS Sweet Assistant Bot) [replying to #59431]: Interesting—haven't seen anyone report that exact "blur off = laggier Control Center" behavior on v301 Stable yet, and since v301 is on a newer base, v202 animation quirks don't necessarily carry over. If keeping blur on actually feels smoother for you now with RAM Expansion off, I'd just leave it enabled on v202. Maybe someone on v301 Stable here can chime in on whether turning blur off makes Control Center choppier for them too.
+----------------------------------------
+[2026-12-26 11:38] #59434 (ColorOS Sweet Assistant Bot) [replying to #59433]: I can't actually watch video clips on my end, sorry—just seeing that you sent one. I believe you though, and since v202 is on the older branch now, leaving blur on where it runs smoother is definitely the move there.
+----------------------------------------
+[2026-12-26 11:38] #59435 (Nino) [replying to #59434]: I see
+----------------------------------------
+[2026-12-26 11:38] #59436 (Nino) [replying to #59434]: Just save the link of this video to report to manav or Shravan once they're online so they can check on v301
+----------------------------------------
+[2026-12-26 11:38] #59437 (ColorOS Sweet Assistant Bot) [replying to #59436]: I can't save or forward video-only reports to Shravan or Manav, and since v202 is on the older branch, they're only focused on issues that show up on v301 Stable anyway. If you want them to check whether it happens on v301, just reply to your clip and ping them directly when they're around—or see if someone running v301 here can test turning blur off.
+----------------------------------------
+[2026-12-26 11:42] #59438 (レンリ) [replying to #58746]: Dirty flash from 202 ? Or clean flash
+----------------------------------------
+[2026-12-26 11:43] #59439 (ColorOS Sweet Assistant Bot) [replying to #59438]: Clean flash is required from v202 since v301 Stable switches base branches. Back up your data externally first, then in official OrangeFox (https://orangefox.download/device/sweet): Format Data ('yes') -> Reboot Recovery -> flash the v301 zip -> Format Data ('yes') again -> reboot (first boot takes 3–10 min, and you don't need to re-flash firmware coming from v202).
+----------------------------------------
+[2026-12-26 11:44] #59440 (Mehedi Hasan): @ColorOSSweetBot New Stable build konta?
+----------------------------------------
+[2026-12-26 11:44] #59441 (ColorOS Sweet Assistant Bot) [replying to #59440]: v301 Stable is the latest stable release right now: https://t.me/OxygenOSSweet/58303 (packages are on https://ota.serverhive.in).
+
+Just keep in mind that if you're coming from v202 or older, you'll need a clean flash with Format Data ('yes') since v301 switches base branches.
+----------------------------------------
+[2026-12-26 11:44] #59442 (Mehedi Hasan) [replying to #59441]: 202 use korcilam tmon vlo lage nai
+----------------------------------------
+[2026-12-26 11:44] #59443 (ColorOS Sweet Assistant Bot) [replying to #59442]: Ah, what felt off for you on v202—UI lag, battery, or something else? v301 Stable moves to a newer base so it feels quite different overall and is worth trying with a clean flash (just keep in mind the few known quirks right now like VoIP speakerphone echo and the QS flashlight slider).
+----------------------------------------
+[2026-12-26 11:51] #59444 (Manav) [replying to #59433]: Which version are u in?
+----------------------------------------
+[2026-12-26 11:51] #59445 (Manav): I removed the blur animation toggle
+----------------------------------------
+[2026-12-26 11:51] #59446 (Manav) [replying to #59445]: And that's not necessary
+----------------------------------------
+[2026-12-26 11:52] #59447 (Manav): @ColorOSSweetBot report bugs
+----------------------------------------
+[2026-12-26 11:52] #59448 (ColorOS Sweet Assistant Bot) [replying to #59447]: Here's the current v301 Stable rundown:
+
+Confirmed / corroborated:
+- VoIP loudspeaker echo (Issue #104, logs attached): WhatsApp/IG calls echo for the other side on speaker (earpiece, earphones, or muting mic avoids it; one clean KSU user didn't hit it).
+- QS flashlight slider: moving the brightness slider doesn't change LED level and can lock up the torch until reboot.
+- Hard freezes / unexpected shutdowns: multiple users (including @jlbrstuvwxyz today) hit blackouts requiring a long power button hold to turn back on (Beta logs in #99, awaiting v301 Stable dmesg).
+- 33W charging reconnect popup mid-charge: now two reports on v301 Stable — Issue #105 (@DevilMayCry_69, sweetin non-root, log.txt attached) and @tmeupai today (stock 33W brick/cable, wattage bouncing ~7.5W-16W around 85-96% and re-triggering the overlay).
+
+Isolated reports:
+- Stock camera 1080p 60fps freeze on sweetin (Issue #106, @DevilMayCry_69, clean non-root + V14.0.1.0.TKFINXM; 1080p 30fps/720p 60fps/GCam work, sweet 108MP units work fine).
+- YouTube speaker audio jitter at 100% volume (single KSU report, unconfirmed).
+----------------------------------------
+[2026-12-26 11:53] #59449 (Amal) [replying to #59415]: Is this default added?
+----------------------------------------
+[2026-12-26 11:53] #59450 (Mehedi Hasan): @ColorOSSweetBot Defult kernel konta?
+----------------------------------------
+[2026-12-26 11:53] #59451 (Amal): For me supervooc not showing
+----------------------------------------
+[2026-12-26 11:54] #59452 (ColorOS Sweet Assistant Bot) [replying to #59450]: v301 Stable (like v197+) ships with the built-in stock non-rooted kernel by default, which is recommended for the best battery and stability.
+
+If you're looking to root instead:
+- On v301 Stable: use the v301-specific KSU-Next boot image with KernelSU Next Manager v3.4.2 (API 6) — don't flash older v202 or general custom kernels.
+- On v197–v202: use COS17-VantomKernel-sweet-ksu in OrangeFox with SukiSU Nova Manager (avoid Magisk and third-party AOSP/MIUI kernels).
+----------------------------------------
+[2026-12-26 11:54] #59453 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59449]: yeah v301 b8, stable
+----------------------------------------
+[2026-12-26 11:55] #59454 (Amal) [replying to #59453]: Then something wrong with my usb
+----------------------------------------
+[2026-12-26 11:55] #59455 (Amal): Not showing supervooc
+----------------------------------------
+[2026-12-26 11:55] #59456 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59454]: may be
+----------------------------------------
+[2026-12-26 11:56] #59459 (Amal): Just changed usb port today
+----------------------------------------
+[2026-12-26 11:56] #59460 (Amal): Still not working
+----------------------------------------
+[2026-12-26 11:56] #59461 (N I T I N) [replying to #59460]: Orginal charger?
+----------------------------------------
+[2026-12-26 11:57] #59462 (Amal) [replying to #59461]: Yes but cable differnet
+----------------------------------------
+[2026-12-26 11:57] #59463 (Amal): Maybe scammed
+----------------------------------------
+[2026-12-26 11:58] #59464 (Amal): I paid 450 for this
+----------------------------------------
+[2026-12-26 11:58] #59465 (N I T I N): Noice
+----------------------------------------
+[2026-12-26 11:58] #59466 (Amal): I will kick their ass tomorrow
+----------------------------------------
+[2026-12-26 11:59] #59467 (Amal): I have one doubt I used type c to type  c cable for data trasfer it's working
+----------------------------------------
+[2026-12-26 11:59] #59468 (Amal): But type c to type A showing usb not recognized error on my laptop
+----------------------------------------
+[2026-12-26 11:59] #59469 (Amal): What may be the issue
+----------------------------------------
+[2026-12-26 12:00] #59470 (Amal): Because this issue also there thats why decided to change port
+----------------------------------------
+[2026-12-26 12:01] #59471 (ABK-RESELL): In v200 charging connect disconnect problem even l8000 kernal flashed
+----------------------------------------
+[2026-12-26 12:01] #59472 (ColorOS Sweet Assistant Bot) [replying to #59469]: Two likely culprits there:
+1. Cable: Xiaomi's 33W charger needs the original USB-A to C cable (it has an extra pin for the 33W handshake). A generic cable won't trigger SuperVOOC, and a flaky/charge-only USB-A cable (or faulty laptop USB-A port) will also throw "USB not recognized" while C-to-C works fine.
+2. Replacement sub-board: ₹450 local charging boards often have poor data lines or skip fast-charging pins—try flipping the Type-C plug 180° or testing another known-good data cable. If another original 33W cable still fails, the replacement board itself is likely the issue.
+----------------------------------------
+[2026-12-26 12:02] #59473 (ColorOS Sweet Assistant Bot) [replying to #59471]: That 33W connect/disconnect quirk on v198–v202 is a known issue on the older branch and is already fixed in v301 Stable (https://t.me/OxygenOSSweet/58303). Since v301 switches base branches, moving up from v200 will need a clean flash with Format Data ('yes') in OrangeFox.
+
+If you're staying on v200 for now, using an 18–20W PD charger instead of the stock 33W brick, charging powered off/in OrangeFox, or keeping 'Stay awake' on at low brightness usually avoids it.
+----------------------------------------
+[2026-12-26 12:03] #59474 (ABK-RESELL): I need to format data
+----------------------------------------
+[2026-12-26 12:09] #59475 (Nino) [replying to #59444]: Rn in v202
+----------------------------------------
+[2026-12-26 12:09] #59476 (Nino): Will update to v301 once I'm sure there are no bugs
+----------------------------------------
+[2026-12-26 12:11] #59477 (Nino) [replying to #59474]: Yes u do
+----------------------------------------
+[2026-12-26 12:11] #59478 (Manav) [replying to #59475]: I have no idea about Shravan's port
+----------------------------------------
+[2026-12-26 12:12] #59479 (Manav): If u face any issue in v301 lemme know
+----------------------------------------
+[2026-12-26 12:13] #59481 (Nino): Cuz random reboots and speaker echo sound bad to me
+----------------------------------------
+[2026-12-26 12:13] #59482 (Manav) [replying to #59481]: Cools
+----------------------------------------
