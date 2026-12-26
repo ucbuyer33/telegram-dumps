@@ -106598,7 +106598,7 @@ __▪️[Vanilla Variant](https://sourceforge.net/projects/sweetrandom/files/los
 ----------------------------------------
 [2025-03-16 14:54] #2512808 (Sajib): Anyone help pless how to fix this
 ----------------------------------------
-[2025-03-16 14:57] #2512811 (454545): i cant flash oos from koOlpUnk why ? i tried some recovery but didnt work
+[2025-03-16 14:57] #2512811 (Milad): i cant flash oos from koOlpUnk why ? i tried some recovery but didnt work
 ----------------------------------------
 [2025-03-16 14:58] #2512812 (Sajib) [replying to #2512811]: Tried TWRP?
 ----------------------------------------
@@ -551175,11 +551175,11 @@ Send me if possible
 ----------------------------------------
 [2026-02-14 11:05] #2772507 (Zzz..): Anyone else facing an issue on Instagram like some reels colors are totally washed out. It has only happened after flashing a16 ? Does anyone else face this?
 ----------------------------------------
-[2026-02-14 11:21] #2772509 (NMYT): Guess I need latest rom for rn10pro
+[2026-02-14 11:21] #2772509 (NM): Guess I need latest rom for rn10pro
 ----------------------------------------
-[2026-02-14 11:21] #2772510 (NMYT): With unlimited photos and interigriy
+[2026-02-14 11:21] #2772510 (NM): With unlimited photos and interigriy
 ----------------------------------------
-[2026-02-14 11:22] #2772511 (NMYT): I just switch rn7 pro to 10 pro
+[2026-02-14 11:22] #2772511 (NM): I just switch rn7 pro to 10 pro
 ----------------------------------------
 [2026-02-14 11:31] #2772513 (FOXY): Please anyone send me redmi note 10 pro kernalsu default support rom
 ----------------------------------------
@@ -551578,19 +551578,19 @@ Join: ****@Tobrut_Exotic**
 [2026-02-15 09:24] #2772735 (Md) [replying to #2772731]: Tried latest one 
 Got bootloop
 ----------------------------------------
-[2026-02-15 09:26] #2772736 (NMYT): gys my redmi note 10 pro  , top speaker and ear speaker not working
+[2026-02-15 09:26] #2772736 (NM): gys my redmi note 10 pro  , top speaker and ear speaker not working
 ----------------------------------------
-[2026-02-15 09:26] #2772737 (NMYT): i havent unlock bootloader and flash any rom yet
+[2026-02-15 09:26] #2772737 (NM): i havent unlock bootloader and flash any rom yet
 ----------------------------------------
-[2026-02-15 09:26] #2772738 (NMYT): anyone have same problem
+[2026-02-15 09:26] #2772738 (NM): anyone have same problem
 ----------------------------------------
 [2026-02-15 09:27] #2772741 (Md) [replying to #2772736]: I think hardware issue
 ----------------------------------------
-[2026-02-15 09:28] #2772742 (NMYT): i think so
+[2026-02-15 09:28] #2772742 (NM): i think so
 ----------------------------------------
-[2026-02-15 09:28] #2772743 (NMYT): and battery alsko drop quick
+[2026-02-15 09:28] #2772743 (NM): and battery alsko drop quick
 ----------------------------------------
-[2026-02-15 09:28] #2772744 (NMYT): what should  i do
+[2026-02-15 09:28] #2772744 (NM): what should  i do
 ----------------------------------------
 [2026-02-15 09:47] #2772746 (jagath) [replying to #2772735]: Same issue
 ----------------------------------------
@@ -556076,25 +556076,25 @@ You can retrieve these notes by using `/get notename`, or `#notename`
 ----------------------------------------
 [2026-02-22 16:25] #2775347 (RedmiNote10ProDiscussion) [replying to #2775346]: I already tried flashing it again twice
 ----------------------------------------
-[2026-02-22 16:26] #2775348 (NMYT): any rom for unlimited photos
+[2026-02-22 16:26] #2775348 (NM): any rom for unlimited photos
 ----------------------------------------
-[2026-02-22 16:26] #2775349 (NMYT): redmi note 10 pro
+[2026-02-22 16:26] #2775349 (NM): redmi note 10 pro
 ----------------------------------------
 [2026-02-22 16:26] #2775350 (Kamilek🇵🇱) [replying to #2775348]: Use copg module
 ----------------------------------------
 [2026-02-22 16:26] #2775351 (Kamilek🇵🇱): For unlimited photos
 ----------------------------------------
-[2026-02-22 16:26] #2775352 (NMYT): what is that
+[2026-02-22 16:26] #2775352 (NM): what is that
 ----------------------------------------
 [2026-02-22 16:26] #2775353 (Kamilek🇵🇱): Spoof module
 ----------------------------------------
-[2026-02-22 16:27] #2775354 (NMYT): megisk??
+[2026-02-22 16:27] #2775354 (NM): megisk??
 ----------------------------------------
-[2026-02-22 16:30] #2775355 (NMYT): isnt there prebuild spoof
+[2026-02-22 16:30] #2775355 (NM): isnt there prebuild spoof
 ----------------------------------------
-[2026-02-22 16:31] #2775356 (NMYT): i dont wanna use megisk
+[2026-02-22 16:31] #2775356 (NM): i dont wanna use megisk
 ----------------------------------------
-[2026-02-22 16:31] #2775357 (NMYT): bcz of  paytm
+[2026-02-22 16:31] #2775357 (NM): bcz of  paytm
 ----------------------------------------
 [2026-02-22 17:38] #2775358 (𝕷𝖔𝖗𝖉 𝖔𝖋 𝖘𝖍𝖆𝖉𝖔𝖜) [replying to #2774738]: In this new update, battery charge limit no longer works☹️
 ----------------------------------------
@@ -557297,7 +557297,7 @@ How-to: Go Settings>Network & Internet > Private DNS and change.
 ----------------------------------------
 [2026-02-25 05:24] #2775997 (Binku) [replying to #2775956]: it's called "turning the phone off"
 ----------------------------------------
-[2026-02-25 05:36] #2775998 (NMYT) [replying to #2775537]: Naah bru , only some latest rom offer ,but no guarantee stability
+[2026-02-25 05:36] #2775998 (NM) [replying to #2775537]: Naah bru , only some latest rom offer ,but no guarantee stability
 ----------------------------------------
 [2026-02-25 05:40] #2776000 (Rose) [replying to #2775999]: Another one bites the dust...!
 Banned [wangzhe](tg://user?id=8253499816).
@@ -639464,7 +639464,7 @@ Automated blocklist action, due to a match on: `usdt`
 ----------------------------------------
 [2026-06-05 04:01] #2824879 (Kr. Hitendra Singh) [replying to #2824863]: You need some reducing reagents like lithium alluminium hydride
 ----------------------------------------
-[2026-06-05 04:02] #2824880 (Yumeejolly Kun) [replying to #2824864]: Change battery
+[2026-06-05 04:02] #2824880 (Yumee Kun) [replying to #2824864]: Change battery
 ----------------------------------------
 [2026-06-05 04:03] #2824881 (Kr. Hitendra Singh): Chinese hyperos2 is crazy for gaming 🥵
 ----------------------------------------
@@ -661048,11 +661048,11 @@ Open Termux, and grant root access by typing `su.` Now to find the
 ----------------------------------------
 [2026-06-25 18:51] #2838931 (mikey) [replying to #2838916]: Which rom ?
 ----------------------------------------
-[2026-06-25 19:00] #2838934 (NMYT) [replying to #2832337]: Battery kernal is not optimised
+[2026-06-25 19:00] #2838934 (NM) [replying to #2832337]: Battery kernal is not optimised
 ----------------------------------------
 [2026-06-25 19:00] #2838935 (Rose) [replying to #2838934]: kernel*
 ----------------------------------------
-[2026-06-25 19:00] #2838936 (NMYT): Yeah
+[2026-06-25 19:00] #2838936 (NM): Yeah
 ----------------------------------------
 [2026-06-25 19:08] #2838937 (Javi) [replying to #2838927]: https://play.google.com/store/apps/details?id=com.monospace.battery
 ----------------------------------------
@@ -680874,19 +680874,19 @@ You can retrieve these notes by using `/get notename`, or `#notename`
 ----------------------------------------
 [2026-07-21 05:17] #2851730 (Man 🇮🇳) [replying to #2851729]: Bro come to aosp rom it has good spoofing option
 ----------------------------------------
-[2026-07-21 05:17] #2851731 (Yumeejolly Kun) [replying to #2851730]: I will use one ui
+[2026-07-21 05:17] #2851731 (Yumee Kun) [replying to #2851730]: I will use one ui
 ----------------------------------------
 [2026-07-21 05:17] #2851733 (Man 🇮🇳) [replying to #2851731]: It not boot on sweet😶‍🌫
 ----------------------------------------
-[2026-07-21 05:18] #2851735 (Yumeejolly Kun) [replying to #2851733]: It would if you try it from the stable soc
+[2026-07-21 05:18] #2851735 (Yumee Kun) [replying to #2851733]: It would if you try it from the stable soc
 ----------------------------------------
-[2026-07-21 05:18] #2851736 (Yumeejolly Kun): Works greart in ginkgo
+[2026-07-21 05:18] #2851736 (Yumee Kun): Works greart in ginkgo
 ----------------------------------------
-[2026-07-21 05:18] #2851737 (Yumeejolly Kun): So it will work on your device too
+[2026-07-21 05:18] #2851737 (Yumee Kun): So it will work on your device too
 ----------------------------------------
 [2026-07-21 05:19] #2851738 (Man 🇮🇳) [replying to #2851737]: Hmm,but no single post about one ui port 😅
 ----------------------------------------
-[2026-07-21 05:19] #2851739 (Yumeejolly Kun) [replying to #2851738]: Boot one
+[2026-07-21 05:19] #2851739 (Yumee Kun) [replying to #2851738]: Boot one
 ----------------------------------------
 [2026-07-21 05:22] #2851740 (Krishna): Which ROM is better out of the two listed below?
 ----------------------------------------
@@ -681682,17 +681682,17 @@ Still facing issues? Watch the video first before reaching out: https://t.me/Mon
 ----------------------------------------
 [2026-07-22 16:24] #2852231 (Khalil) [replying to #2852222]: Thanks for replying and sorry for asking many questions
 ----------------------------------------
-[2026-07-22 16:26] #2852233 (NMYT): Best battery friendly rom for pro max
+[2026-07-22 16:26] #2852233 (NM): Best battery friendly rom for pro max
 ----------------------------------------
 [2026-07-22 16:27] #2852234 (Xyzzy) [replying to #2852233]: Miui
 ----------------------------------------
-[2026-07-22 16:27] #2852235 (NMYT): With photos , integrity
+[2026-07-22 16:27] #2852235 (NM): With photos , integrity
 ----------------------------------------
-[2026-07-22 16:27] #2852236 (NMYT): I want photos too
+[2026-07-22 16:27] #2852236 (NM): I want photos too
 ----------------------------------------
 [2026-07-22 16:27] #2852238 (Xyzzy) [replying to #2852236]: And I want a billion dollars
 ----------------------------------------
-[2026-07-22 16:28] #2852239 (NMYT): You can't have billions , but i think there is lots of rom
+[2026-07-22 16:28] #2852239 (NM): You can't have billions , but i think there is lots of rom
 ----------------------------------------
 [2026-07-22 16:29] #2852240 (Xyzzy) [replying to #2852239]: You didn't have to be so rude
 ----------------------------------------
@@ -682207,7 +682207,7 @@ Try out roms on your own and find out best suitable rom for yourself
 ----------------------------------------
 [2026-07-23 16:16] #2852583 (PRO SHUVO): I need a Hyperos/Miui based custom rom without bugs & play itegrity also fix., plz suggest me
 ----------------------------------------
-[2026-07-23 16:19] #2852584 (NMYT) [replying to #2852238]: And what about this sarcasm
+[2026-07-23 16:19] #2852584 (NM) [replying to #2852238]: And what about this sarcasm
 ----------------------------------------
 [2026-07-23 16:20] #2852585 (Xyzzy) [replying to #2852584]: You literally replied 1 day later😭😂
 ----------------------------------------
@@ -683088,7 +683088,7 @@ By:- @sa1fxploit
 ----------------------------------------
 [2026-07-24 16:24] #2853191 (THUNDER ⚡): Tell me
 ----------------------------------------
-[2026-07-24 16:28] #2853192 (NMYT) [replying to #2852585]: Because iam not free all the time
+[2026-07-24 16:28] #2853192 (NM) [replying to #2852585]: Because iam not free all the time
 ----------------------------------------
 [2026-07-24 16:29] #2853194 (𝗩𝗜𝗦𝗛𝗔𝗟 𝘅 𝗚𝗢𝗝𝗢) [replying to #2853157]: showing when reboot , ignore it
 ----------------------------------------
@@ -739204,7 +739204,7 @@ Try looking under Navigation Gestures
 ----------------------------------------
 [2026-10-05 14:44] #2886557 (Javad) [replying to #2884143]: Thank you very much, dear friend.
 ----------------------------------------
-[2026-10-05 15:04] #2886562 (alice) [replying to #2886187]: Can I use this on evox a14?
+[2026-10-05 15:04] #2886562 (Ems) [replying to #2886187]: Can I use this on evox a14?
 ----------------------------------------
 [2026-10-05 15:05] #2886563 (Mahmoud): Guys. KSU next doesn't work in AGNI reforge kernel in sweet (Infinity X official - A16). Hasn't anyone faced this before?
 ----------------------------------------
@@ -745939,9 +745939,9 @@ Like whitish
 ----------------------------------------
 [2026-10-16 17:19] #2890540 (Jose) [replying to #2715847]: Good morning, I was wondering if it works for the Redmi Note 13 4G.
 ----------------------------------------
-[2026-10-16 17:36] #2890544 (NMYT): Need Custom integrity file
+[2026-10-16 17:36] #2890544 (NM): Need Custom integrity file
 ----------------------------------------
-[2026-10-16 17:36] #2890545 (NMYT): Pif.json
+[2026-10-16 17:36] #2890545 (NM): Pif.json
 ----------------------------------------
 [2026-10-16 18:30] #2890546 (𝙅𝙤𝙝𝙣) [replying to #2890263]: How's Cos 17 on sweet ? Usable ?
 ----------------------------------------
@@ -817744,4 +817744,219 @@ These steps should be followed accordingly otherwise your problem may not be fix
 [2026-12-26 11:33] #2929826 (Haikall) [replying to #2923296]: gapps include?
 ----------------------------------------
 [2026-12-26 12:53] #2929827 (Ale) [replying to #2929777]: I use swift, but you can try neo backup, since it works the same
+----------------------------------------
+[2026-12-26 12:54] #2929828 (Ale): I used neo backup back then but honestly I don't remember why I stopped using it.. Maybe that I don't like the UI
+----------------------------------------
+[2026-12-26 13:23] #2929829 (uvergigi) [replying to #2929828]: Swift is better
+----------------------------------------
+[2026-12-26 13:40] #2929830 (uvergigi) [replying to #2929493]: Very bad 👎
+----------------------------------------
+[2026-12-26 13:42] #2929831 (Anwar) [replying to #2929828]: That ui was ugly and nonintuitive as hell
+----------------------------------------
+[2026-12-26 13:43] #2929833 (uvergigi) [replying to #2929832]: Laggy and no features
+----------------------------------------
+[2026-12-26 13:43] #2929834 (Kamilek🇵🇱): User issue
+----------------------------------------
+[2026-12-26 13:50] #2929837 (Михаил) [replying to #2929833]: You flashed it incorrectly then
+----------------------------------------
+[2026-12-26 13:50] #2929838 (Kamilek🇵🇱): Skill issue
+----------------------------------------
+[2026-12-26 13:51] #2929839 (Михаил) [replying to #2929833]: And what did you expect from aosp
+Its just bare stock android
+----------------------------------------
+[2026-12-26 13:51] #2929840 (Михаил) [replying to #2929838]: May be even device issue
+----------------------------------------
+[2026-12-26 13:51] #2929841 (Михаил): My poco m8 was broken due to china rom
+----------------------------------------
+[2026-12-26 13:52] #2929842 (Михаил): And when i flashed it correctly, it booted
+----------------------------------------
+[2026-12-26 13:52] #2929843 (uvergigi) [replying to #2929841]: I think this is what happened for me
+----------------------------------------
+[2026-12-26 13:52] #2929844 (uvergigi): I flashed china rom and it fucked my phone
+----------------------------------------
+[2026-12-26 13:52] #2929845 (uvergigi): It even damaged my screen
+----------------------------------------
+[2026-12-26 14:12] #2929847 (Destaster) [replying to #2929842]: Pray towards the lord for leaving your phone untouched
+----------------------------------------
+[2026-12-26 14:14] #2929848 (Destaster) [replying to #2929829]: Cost money for space I think
+----------------------------------------
+[2026-12-26 14:15] #2929849 (Legend): Hos 4 port?
+----------------------------------------
+[2026-12-26 14:41] #2929853 (ইমতিয়াজ আহমাদ): Is there any kernel for Android 17 with this feature!?
+----------------------------------------
+[2026-12-26 14:57] #2929857 (ইমতিয়াজ আহমাদ) [replying to #2927572]: Where can I get the SUPER RYZEN KERNEL?
+----------------------------------------
+[2026-12-26 14:59] #2929859 (Rose) [replying to #2929858]: That's 2/2 warnings; [𝙅𝙤𝙝𝙣](tg://user?id=6152093868) is banned!
+**Reasons**:
+1: English Only (Rule 1)
+2: Leaking phone number
+----------------------------------------
+[2026-12-26 14:59] #2929861 (Ale): Was going to give a 30 day mute
+----------------------------------------
+[2026-12-26 15:01] #2929863 (Ale) [replying to #2929862]: Hai pro jagath
+----------------------------------------
+[2026-12-26 15:02] #2929864 (jagath) [replying to #2929863]: Hello bro hope u get a good rom
+----------------------------------------
+[2026-12-26 15:11] #2929866 (Kamilek🇵🇱) [replying to #2929859]: Helll nahhhh
+----------------------------------------
+[2026-12-26 15:14] #2929868 (Ale): I dm'ed him
+----------------------------------------
+[2026-12-26 15:14] #2929869 (Ale): But that looks suspicious af
+----------------------------------------
+[2026-12-26 15:16] #2929872 (Ale): !unban @Zer0_Degree talked with him
+----------------------------------------
+[2026-12-26 15:16] #2929873 (Rose) [replying to #2929872]: Fine, they can join again.
+----------------------------------------
+[2026-12-26 15:17] #2929874 (Rafahed hosen): #recovery
+----------------------------------------
+[2026-12-26 15:17] #2929875 (Rafahed hosen): Anyone send twrp
+----------------------------------------
+[2026-12-26 15:18] #2929877 (Ale): Xiaomi bot ded, huh
+----------------------------------------
+[2026-12-26 15:18] #2929880 (Ale): OH RIGHT THAT WAS FOR ROMS
+----------------------------------------
+[2026-12-26 15:19] #2929885 (Xiaomi Geeks Bot) [replying to #2929881]: **Latest TWRP for Redmi Note 10 Pro:**
+**Updated:** 2024-02-18
+----------------------------------------
+[2026-12-26 15:19] #2929886 (Xiaomi Geeks Bot) [replying to #2929883]: **Latest Redmi Note 10 Pro** (`sweet`) **MIUI Official Recovery ROMs**
+----------------------------------------
+[2026-12-26 15:19] #2929888 (Ale): Bot is lagging
+----------------------------------------
+[2026-12-26 15:22] #2929890 (Ale) [replying to #2929889]: #recoveries
+----------------------------------------
+[2026-12-26 15:22] #2929891 (Rose) [replying to #2929889]: Custom Recoveries for **Redmi Note 10 Pro/Pro Max** (Android 11 - 17)
+----------------------------------------
+[2026-12-26 15:42] #2929892 (MIKEY) [replying to #2929857]: Ib me
+----------------------------------------
+[2026-12-26 16:29] #2929893 (uvergigi): Whats the best rom for bb and daily drive?
+----------------------------------------
+[2026-12-26 16:29] #2929894 (Rose) [replying to #2929893]: **Check-out the best ROMs and kernels below!**
+----------------------------------------
+[2026-12-26 16:29] #2929895 (uvergigi) [replying to #2929894]: Ain't fooling me twice bot !
+----------------------------------------
+[2026-12-26 16:58] #2929897 (gianni): Anyone here on sweet had this?
+Nav bar floating
+----------------------------------------
+[2026-12-26 16:59] #2929899 (gianni): I think it's A15 bug
+----------------------------------------
+[2026-12-26 17:01] #2929900 (gianni): https://issuetracker.google.com/issues/388898584
+----------------------------------------
+[2026-12-26 17:04] #2929901 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2929897]: Owoooo
+----------------------------------------
+[2026-12-26 17:04] #2929902 (⫷⊰♛ ＡＣＥ ♛⊱⫸): Gaygul things
+----------------------------------------
+[2026-12-26 17:24] #2929903 (Ems): Is there a free modded rom here?
+----------------------------------------
+[2026-12-26 17:25] #2929904 (Ems): what's the best rom for gaming?
+----------------------------------------
+[2026-12-26 17:26] #2929907 (! DARK) [replying to #2929904]: Best gaming rom is  dyperos and it runs gta 6 in max graphics
+----------------------------------------
+[2026-12-26 17:42] #2929910 (RedmiNote10ProDiscussion): #VoltageOS #Official #OSS #ROM #C #Sweet
+VoltageOS v6.4 OFFICIAL | Android 17.
+Updated:  24/12/26
+
+▪[️️](https://www.voltageos.com/devices/download/sweet)[Download](https://sourceforge.net/projects/voltage-os/files/sweet/)
+▪[️️](https://telegra.ph/Voltage-OS-v401-12-11)[Flashing Instructions](https://docs.google.com/document/d/15oPsQLmW3GLw4iDTRQmwYQdRf-pyTW80I5nvt52EyIg/edit?usp=sharing) 
+▪[️️](https://telegra.ph/Voltage-OS-v401-12-11)[Support ](https://t.me/foxbuilds)
+
+**Notes:  **
+**• **Read flashing instructions 
+
+**By** @mrfox2003 
+**Follow** @RedmiNote10ProChannel
+**Join** @RedmiNote10ProDiscussion
+----------------------------------------
+[2026-12-26 17:46] #2929911 (Rino) [replying to #2929910]: Does this rom supports Xtrixotic kernel
+----------------------------------------
+[2026-12-26 17:47] #2929912 (Taha) [replying to #2929911]: never heard of this kernel, what's special about it?
+----------------------------------------
+[2026-12-26 17:52] #2929913 (Rino) [replying to #2929912]: Sorry, my mistake, it was StriXotic-Limited kernel, spelling mistake
+----------------------------------------
+[2026-12-26 17:53] #2929914 (uvergigi): Guys which rom good for bb?
+----------------------------------------
+[2026-12-26 17:53] #2929915 (uvergigi): I love resurrected remix but the charging is so painfully slow
+----------------------------------------
+[2026-12-26 17:53] #2929916 (uvergigi): I have to ditched it
+----------------------------------------
+[2026-12-26 17:53] #2929917 (Aravind) [replying to #2929916]: Ex rom
+----------------------------------------
+[2026-12-26 17:54] #2929918 (uvergigi) [replying to #2929917]: Ex rom? Never heard of it
+----------------------------------------
+[2026-12-26 17:57] #2929921 (uvergigi) [replying to #2929910]: Weird rom
+----------------------------------------
+[2026-12-26 17:58] #2929922 (Rino) [replying to #2929786]: Which one?
+----------------------------------------
+[2026-12-26 17:58] #2929923 (uvergigi) [replying to #2929922]: Derpfest same goes for crdroid
+----------------------------------------
+[2026-12-26 17:59] #2929924 (Rino) [replying to #2929180]: Can we flash StriXotic-Limited kernel along with derpfest? Any bootloop issues?
+----------------------------------------
+[2026-12-26 18:00] #2929925 (Rino) [replying to #2929923]: Derpfest is laggy? Because I was planning to flash it, currently on Lunaris with StriXotic-Limited, it's smooth
+----------------------------------------
+[2026-12-26 18:00] #2929926 (uvergigi) [replying to #2929924]: Yes bootloop guaranteed
+----------------------------------------
+[2026-12-26 18:00] #2929927 (uvergigi) [replying to #2929925]: Just stay there i tried derpfest and regretted it
+----------------------------------------
+[2026-12-26 18:08] #2929928 (Abhinav): 🔥 **Resurrected Remix** for the **Redmi Note 10 Pro** (`sweet`)
+
+📅 **Build:** 23 December 2026
+🤖 Android 17 · GApps
+🛡 **Security patch:** December 2026
+📦 **Size:** 2.89 GB
+👤 **Maintainer:** stahed
+⚙️ **Firmware:** the latest MIUI 14 (Android 13)
+
+✨ **What's new**
+🧬 Camera: fixes for crashes when apps look up cameras or read capture data
+📱 MIUI camera: fixes, plus camera files taken from the cupid mod
+📱 BCR call recorder no longer comes with the ROM
+📱 Display: dimming now switches off before the screen turns off
+
+🧩 **Flash images:** [recovery](https://dl.resurrectedremix.com/sweet/ResurrectedRemix-20261223-OFFICIAL-sweet/recovery.img) · [SHA256SUMS](https://dl.resurrectedremix.com/sweet/ResurrectedRemix-20261223-OFFICIAL-sweet/SHA256SUMS)
+
+#ResurrectedRemix #sweet
+----------------------------------------
+[2026-12-26 18:09] #2929929 (Abhinav) [replying to #2929928]: Please can anyone tell me which version of recovery I have to use to flash?
+----------------------------------------
+[2026-12-26 18:33] #2929931 (uvergigi) [replying to #2929928]: Still charging so painfully slow
+----------------------------------------
+[2026-12-26 20:23] #2929932 (𝙁𝘼𝘽𝙄) [replying to #2929910]: Bess 🥰
+----------------------------------------
+[2026-12-26 20:34] #2929933 (Oye!) [replying to #2929931]: Bro let's be honest, i don't know from how long you're into custom roms, but you should know that if you're coming in aosp roms you'll get slow charging, you'll get maximum output of charging is 22w that's it, even i rarely seen that much watts while charging, all the time i am getting 10w, 15w, 18w, so accept it and stop complaining about slow charging man
+----------------------------------------
+[2026-12-26 20:52] #2929936 (Alfaz): is this group for redmi note 10 pro max sweet too? and also what is the best yt tutorial for unlocking bootloader, i dont want to brick my phone
+----------------------------------------
+[2026-12-26 20:53] #2929937 (RedmiNote10ProDiscussion): #LUNARIS #ROM #SWEET #SWEETIN
+LunarisAOSP 3.15 - Community | Android 16
+Updated: __26/12/2026__
+
+▪️[VANILLA](https://sourceforge.net/projects/dirty-project/files/ROM/Xiaomi-Sweet/Lunaris/Lunaris-AOSP-sweet-Community-3.15-VANILLA-2026122612.zip/download) || [GMS](https://sourceforge.net/projects/dirty-project/files/ROM/Xiaomi-Sweet/Lunaris/Lunaris-AOSP-sweet-Community-3.15-GMS-2026122614.zip/download)
+▪️[Screenshot](https://t.me/dirtyshowcase/364?single)
+▪️[Changelog](https://github.com/Lunaris-AOSP/changelogs)
+▪️[Support](https://t.me/Tobrut_Exotic)
+
+Note:
+• Use Latest Firmware Recommended
+• [Default kernel support KSU](https://t.me/Tobrut_Exotic/264475)
+• Use latest official ofox to flash
+• OTA Supported
+
+Credits:
+• LunarisAOSP for ROM Source
+• LineageOS Team for Tree
+• All Tester and contributor
+• @HemalTheWise for Miui Camera 6.7000500
+• @nekoshirro for new Dolby
+• @Shiroon3ko for server
+
+By @MasMasBertelur || [Donate](https://sociabuzz.com/manipulator/tribe) 
+Follow @RedmiNote10ProChannel
+Join @RedmiNote10ProDiscussion
+----------------------------------------
+[2026-12-26 20:53] #2929938 (SARIEL) [replying to #2929937]: rom gaming?
+----------------------------------------
+[2026-12-26 21:04] #2929939 (Ale) [replying to #2929937]: ZAMN
+----------------------------------------
+[2026-12-26 21:05] #2929940 (Ale): Bertelur is cooking
+----------------------------------------
+[2026-12-26 21:40] #2929941 (uvergigi) [replying to #2929933]: bro id be so happy if i get 10w for me its 5w max
 ----------------------------------------
