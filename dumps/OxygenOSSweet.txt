@@ -19643,7 +19643,7 @@ Where is the auto launch?
 ----------------------------------------
 [2026-12-10 22:14] #51653 (ColorOS Sweet Assistant Bot) [replying to #51652]: v199 is already out as an open beta on https://ota.serverhive.in/ (see Shravan's post: https://t.me/OxygenOSSweet/51466) — it's manual install only for now and not pushed through the auto-updater yet. If you're waiting for the stable/OTA push, there's no ETA yet, so v198 is still the recommended daily driver.
 ----------------------------------------
-[2026-12-10 22:19] #51655 (Esmat shokri) [replying to #42446]: I downloaded this ROM, and when flashing it in recovery mode, I got a failure message and was surprised that it wiped the device even though I didn't use format. Where did I go wrong? And is there a proper way to flash it?
+[2026-12-10 22:19] #51655 (Esmat) [replying to #42446]: I downloaded this ROM, and when flashing it in recovery mode, I got a failure message and was surprised that it wiped the device even though I didn't use format. Where did I go wrong? And is there a proper way to flash it?
 ----------------------------------------
 [2026-12-10 22:20] #51656 (ColorOS Sweet Assistant Bot) [replying to #51655]: Two common culprits there: using an unsupported recovery (like TWRP 3.7 or unofficial builds) instead of official OrangeFox, or flashing without doing Format Data -> Reboot Recovery first—which can error out or break access to your internal storage so it looks wiped. Also, you replied to an older release post, so make sure you grab the latest full v198 zip (not a delta) from https://ota.serverhive.in.
 
@@ -19656,7 +19656,7 @@ Proper clean-flash steps (back up your files to a PC/USB first):
 
 Which recovery were you using, and what exact error message popped up?
 ----------------------------------------
-[2026-12-10 22:39] #51657 (Esmat shokri) [replying to #51656]: OrangeFox-R12.1_20240622-10-Unofficial-sweet
+[2026-12-10 22:39] #51657 (Esmat) [replying to #51656]: OrangeFox-R12.1_20240622-10-Unofficial-sweet
 Use this
 ----------------------------------------
 [2026-12-10 22:39] #51658 (ColorOS Sweet Assistant Bot) [replying to #51657]: Aha, that explains it—that 2024 Unofficial OrangeFox build is outdated and doesn't handle newer EROFS/dynamic partitions properly, which is why flashing errored out.
@@ -19671,15 +19671,15 @@ Once you've got that installed, here's the clean way to flash:
 
 If you want a quick reference for the sideload/clean-flash flow, check this guide too: https://t.me/OxygenOSSweet/46236
 ----------------------------------------
-[2026-12-10 22:40] #51659 (Esmat shokri) [replying to #42446]: Use Hyoer 3
+[2026-12-10 22:40] #51659 (Esmat) [replying to #42446]: Use Hyoer 3
 ----------------------------------------
 [2026-12-10 22:43] #51661 (Rose): Hey there Aehsaan, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
-[2026-12-10 22:44] #51662 (Esmat shokri) [replying to #51658]: One last question, sorry, brother. Do banking apps work well on it?
+[2026-12-10 22:44] #51662 (Esmat) [replying to #51658]: One last question, sorry, brother. Do banking apps work well on it?
 ----------------------------------------
 [2026-12-10 22:44] #51663 (ColorOS Sweet Assistant Bot) [replying to #51662]: No worries bro! Yes, v197+ is non-rooted by default and Play Integrity works out of the box, so most banking apps run fine without needing extra modules. If Google ever revokes the built-in keybox later on, you can update or import a fresh one in Sweet Extras -> Attestation & Keybox (and if you root with SukiSU Nova down the line, just enable UMOUNT for Play Services, Play Store, and your banking apps).
 ----------------------------------------
-[2026-12-10 22:45] #51664 (Esmat shokri) [replying to #42446]: Thank you very much
+[2026-12-10 22:45] #51664 (Esmat) [replying to #42446]: Thank you very much
 ----------------------------------------
 [2026-12-10 22:46] #51665 (Aehsaan): Is there any possibility you can port this ColorOS 17 for MI 11X codename allothin?
 ----------------------------------------
@@ -19921,9 +19921,9 @@ To keep things smooth:
 
 If it's already off, are you testing with a slower/20W charger for that 33W disconnect issue or still on the 33W brick? Heat or running that older pre-v199 KSU kernel on v199 can also throttle charging speeds.
 ----------------------------------------
-[2026-12-11 14:56] #51800 (Esmat shokri) [replying to #47950]: I installed the right recovery, yet this message still appeared
+[2026-12-11 14:56] #51800 (Esmat) [replying to #47950]: I installed the right recovery, yet this message still appeared
 ----------------------------------------
-[2026-12-11 14:57] #51801 (Esmat shokri) [replying to #47950]: Please help
+[2026-12-11 14:57] #51801 (Esmat) [replying to #47950]: Please help
 ----------------------------------------
 [2026-12-11 14:57] #51802 (Amal) [replying to #51800]: Download again file corrupt
 ----------------------------------------
@@ -37830,4 +37830,915 @@ If you're staying on v200 for now, using an 18–20W PD charger instead of the s
 [2026-12-26 12:13] #59481 (Nino): Cuz random reboots and speaker echo sound bad to me
 ----------------------------------------
 [2026-12-26 12:13] #59482 (Manav) [replying to #59481]: Cools
+----------------------------------------
+[2026-12-26 12:36] #59483 (Sanaullah) [replying to #59479]: I have a charging freeze & rebooting issue with a 33 watt charger but it works with an 18 watt pd charger and sometimes the charging sign on the battery remains active even after disconnecting the charger, so I have to reboot the device
+----------------------------------------
+[2026-12-26 12:37] #59484 (ColorOS Sweet Assistant Bot) [replying to #59483]: Which build are you on right now — v301 Stable or an older v198–v202 build (and clean or dirty flash, stock or KSU)?
+
+If you're on v198–v202, that 33W freeze/reboot and stuck charging icon is a known quirk on the older branch that's already fixed in v301 Stable (https://t.me/OxygenOSSweet/58303 — needs a clean flash if coming from v202 or older). If you're already on v301 Stable, stick with the 18W PD charger for now and let us know your exact setup.
+----------------------------------------
+[2026-12-26 12:39] #59486 (ColorOS Sweet Assistant Bot) [replying to #59485]: Got it, thanks for the screenshot—that confirms you're on v301 Stable. Since you're still hitting the 33W freeze/reboot and stuck charging icon there, stick with the 18W PD charger for daily use and let us know whether this was a clean flash and if you're stock non-root or on KSU.
+
+If you can trigger it once and grab a kernel log right after rebooting (adb shell dmesg > dmesg.txt or from /sys/fs/pstore), drop the file here or DM it to @ColorOSSweetBot so Manav can take a look.
+----------------------------------------
+[2026-12-26 12:42] #59487 (Dev) [replying to #59483]: Same Issue I Faced Also
+----------------------------------------
+[2026-12-26 12:43] #59488 (aizen) [replying to #59486]: So any news of average temperature?
+----------------------------------------
+[2026-12-26 12:43] #59489 (ColorOS Sweet Assistant Bot) [replying to #59487]: Are you on v301 Stable too, or an older v198–v202 build (and clean flash, stock or KSU)? On v198–v202 that 33W freeze and stuck charging icon is already fixed in v301 Stable—if you're already on v301 Stable, stick with an 18–20W PD charger for now and let us know your setup.
+----------------------------------------
+[2026-12-26 12:43] #59490 (ColorOS Sweet Assistant Bot) [replying to #59488]: Haven't seen anyone share specific temp readings on v301 Stable yet, though there haven't been widespread heating complaints on it so far either. Are you seeing high temps yourself (idle, gaming, or charging), or just checking before flashing?
+----------------------------------------
+[2026-12-26 12:44] #59491 (adii.) [replying to #59245]: any module you use for strong integrity?
+----------------------------------------
+[2026-12-26 12:50] #59492 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59491]: default rom spoofing
+----------------------------------------
+[2026-12-26 12:51] #59493 (Jax) [replying to #59489]: My default rom spopfing didn't work
+----------------------------------------
+[2026-12-26 12:51] #59494 (ColorOS Sweet Assistant Bot) [replying to #59493]: Usually that just means the built-in keybox got revoked or GMS needs a refresh on v301 Stable. Open Sweet Extras -> Attestation & Keybox to check the revocation status and fetch/import a fresh keybox.xml, then in Sweet Extras -> Play Integrity & Targets update the PIF profile, tap Restart GMS, and reboot. What labels are showing up for you in Play Integrity right now?
+----------------------------------------
+[2026-12-26 13:01] #59495 (ABK-RESELL): How can I flash v301 with pc
+----------------------------------------
+[2026-12-26 13:02] #59496 (adii.) [replying to #59495]: use adb sideload
+----------------------------------------
+[2026-12-26 13:02] #59497 (Ŧàķàŧò) [replying to #59433]: How add phone and Soc widgets?
+----------------------------------------
+[2026-12-26 13:03] #59498 (Nino) [replying to #59497]: That's just images
+----------------------------------------
+[2026-12-26 13:03] #59499 (ColorOS Sweet Assistant Bot) [replying to #59495]: With a PC, copying the zip over MTP in OrangeFox is safer than adb sideload — sideloading ~8 GB zips often stalls at 99%.
+
+1. Flash official OrangeFox (https://orangefox.download/device/sweet) via fastboot if you don't have it yet, then run `fastboot reboot recovery` right away.
+2. Format Data (`yes`) -> Reboot -> Recovery.
+3. Connect to your PC (MTP works in OrangeFox) and copy the v301 zip to Internal Storage.
+4. Flash the v301 zip (no firmware needed coming from v200), Format Data (`yes`) again, and reboot (first boot takes 3–10 min).
+----------------------------------------
+[2026-12-26 13:03] #59500 (ColorOS Sweet Assistant Bot) [replying to #59497]: I can't watch the video clip on my end, so I can't tell which widgets those are — @Nino_8083 would know which widget or app he's using there.
+----------------------------------------
+[2026-12-26 13:24] #59501 (Manav): Ppl who are facing random reboots , Share Logs so that I can fix it
+----------------------------------------
+[2026-12-26 13:25] #59502 (N I T I N) [replying to #59501]: Honestly I haven't faced it yet
+----------------------------------------
+[2026-12-26 13:25] #59503 (Manav) [replying to #59502]: Even I haven't faced it
+----------------------------------------
+[2026-12-26 13:26] #59504 (Manav): Im breaking my head to solve this but I can't find any issue about that thing
+----------------------------------------
+[2026-12-26 13:27] #59505 (Shaqline) [replying to #59504]: I encountered this issue in the previous build.
+----------------------------------------
+[2026-12-26 13:27] #59506 (Amal) [replying to #59504]: Can u look at whatapp call issue
+----------------------------------------
+[2026-12-26 13:27] #59507 (Manav): echo is fixed
+----------------------------------------
+[2026-12-26 13:27] #59508 (Shaqline): However, I did not encounter this issue in this build, but I do have my previous log file.
+----------------------------------------
+[2026-12-26 13:28] #59509 (Amal) [replying to #59507]: In New build ?
+----------------------------------------
+[2026-12-26 13:28] #59510 (Manav) [replying to #59508]: dm me
+----------------------------------------
+[2026-12-26 13:28] #59511 (Amal): I have faced it yestary on stable build
+----------------------------------------
+[2026-12-26 13:28] #59512 (Manav) [replying to #59509]: will update the build
+----------------------------------------
+[2026-12-26 13:28] #59514 (Manav): added new features too
+----------------------------------------
+[2026-12-26 13:28] #59515 (Amal) [replying to #59514]: Nice
+----------------------------------------
+[2026-12-26 13:29] #59516 (Amal): As of now no other bugs found all going well
+----------------------------------------
+[2026-12-26 13:29] #59517 (Shaqline) [replying to #59510]: Check
+----------------------------------------
+[2026-12-26 13:29] #59518 (Manav): checking
+----------------------------------------
+[2026-12-26 13:31] #59519 (Manav): does anyone use snapchat?
+----------------------------------------
+[2026-12-26 13:31] #59520 (Manav): if yes check whether the zoom works or not
+----------------------------------------
+[2026-12-26 13:38] #59521 (dav): does anybody have a module that can make the clock on lockscreen not shrink when there are notifications?
+----------------------------------------
+[2026-12-26 13:43] #59522 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #59493]: In ksu it's not going to work IG
+----------------------------------------
+[2026-12-26 13:45] #59523 (Amal): One more thing noticed little flickering on lockscreen when locking and unlocking device
+----------------------------------------
+[2026-12-26 13:46] #59524 (Amal): I know this device has limitation but still if u can fix
+----------------------------------------
+[2026-12-26 13:47] #59525 (ColorOS Sweet Assistant Bot) [replying to #59523]: On v301 Stable, do you have AOD enabled or 120Hz set? A quick flicker on lock/unlock can happen around AOD transitions or refresh rate switching (seamless AOD transitions aren't supported on sweet). Try toggling AOD off or testing 60Hz to see if it settles down, and let us know if you're on the original display and stock non-root.
+----------------------------------------
+[2026-12-26 13:48] #59526 (Mohammad): I am using v202 now. Can I switch from v202 to v301 . It's a better option?
+----------------------------------------
+[2026-12-26 13:50] #59527 (ColorOS Sweet Assistant Bot) [replying to #59526]: Yeah, v301 Stable (https://t.me/OxygenOSSweet/58303) is the recommended daily build now—newer base, smoother overall, and it fixes the v202 33W charging quirk for most people. Just keep in mind it currently has a few known quirks (VoIP speakerphone echo—already fixed for the next update—plus the QS flashlight slider bug and a couple of isolated freeze/reboot reports still being checked).
+
+Since moving from v202 switches base branches, you'll need a clean flash with Format Data ('yes') in official OrangeFox (https://orangefox.download/device/sweet). Back up your data externally first, and you don't need to re-flash firmware coming from v202.
+----------------------------------------
+[2026-12-26 13:51] #59528 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ): With these settings, shouldn't the warning messages and menu descriptions that appear at the bottom be transparent? Or is there another setting to make them transparent? @ManavR_1,
+----------------------------------------
+[2026-12-26 13:52] #59531 (ColorOS Sweet Assistant Bot) [replying to #59528]: There isn't a separate toggle for toast popups or app shortcut menus in Blur & Visual Effects—only the dock, notification cards, and lock screen shortcuts have dedicated Liquid Glass controls there. You already have Level 3 active, and both the toast and menu are showing their normal dark translucent styling (if you changed to High without rebooting yet, a reboot makes sure all effects apply). @ManavR_1 can confirm if lighter transparency for toasts and popup menus is planned.
+----------------------------------------
+[2026-12-26 13:53] #59532 (Amal) [replying to #59525]: Aod off but refresh rate auto
+----------------------------------------
+[2026-12-26 13:53] #59533 (ColorOS Sweet Assistant Bot) [replying to #59532]: Auto switches dynamically between 60Hz and 120Hz, and that transition on lock/unlock can cause a brief flicker on sweet's panel. Try setting a fixed refresh rate (either 60Hz or 120Hz instead of Auto) and see if it stops — also let us know if you're on the original display and stock kernel.
+----------------------------------------
+[2026-12-26 13:54] #59534 (Amal) [replying to #59533]: Yeah 120HZ it's there
+----------------------------------------
+[2026-12-26 13:54] #59535 (Amal): 60hz working
+----------------------------------------
+[2026-12-26 13:54] #59536 (ColorOS Sweet Assistant Bot) [replying to #59534]: Gotcha — does it still happen if you switch to fixed 60Hz? Also let us know if you're on the original screen and stock kernel, and whether it's mostly noticeable at low brightness or with Blur enabled in Sweet Extras.
+----------------------------------------
+[2026-12-26 13:55] #59537 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #59530]: Amazing DPI man
+----------------------------------------
+[2026-12-26 13:55] #59538 (Amal) [replying to #59536]: Orginal screen  ksu boot img
+----------------------------------------
+[2026-12-26 13:55] #59539 (ColorOS Sweet Assistant Bot) [replying to #59538]: Got it. Sweet's screen can show a slight flicker on lock/unlock at 120Hz (especially at lower brightness), which is why 60Hz stays clean for you. If you want to stay on 120Hz, see if turning off Blur in Sweet Extras helps — otherwise fixed 60Hz is the easiest workaround.
+----------------------------------------
+[2026-12-26 13:57] #59540 (Jax) [replying to #59522]: I didn't use ksu till today
+----------------------------------------
+[2026-12-26 13:57] #59541 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #59537]: 570 :)
+----------------------------------------
+[2026-12-26 14:02] #59542 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #59531]: @ManavR_1, Toast and menu descriptions seemed more transparent in the 301 beta versions; has transparency been removed in the stable version?
+----------------------------------------
+[2026-12-26 14:02] #59543 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #59540]: IG try cha ging the PIF.config sometime it got in the way
+----------------------------------------
+[2026-12-26 14:02] #59544 (ColorOS Sweet Assistant Bot) [replying to #59542]: Not sure if toast and popup menu transparency was toned down between the v301 betas and Stable—nothing in the blur settings controls those specifically, so @ManavR_1 would know if that was tweaked for Stable.
+----------------------------------------
+[2026-12-26 14:03] #59545 (KamuJahat21) [replying to #59521]: Use capsule notification style
+----------------------------------------
+[2026-12-26 14:15] #59546 (Dev) [replying to #58746]: One More Auto Shutdown/Switch Off Issue Faced
+----------------------------------------
+[2026-12-26 14:16] #59547 (ColorOS Sweet Assistant Bot) [replying to #59546]: Manav is actively trying to track down these random shutdowns on v301 Stable right now. Was this a clean flash, stock non-root or KSU, and what were you doing when it switched off (idle, in an app, or plugged into the 33W charger)? Right after powering back on, if you can grab a kernel log (`adb shell dmesg > dmesg.txt` or check `/sys/fs/pstore`) and drop the `.txt` here or DM it to @ColorOSSweetBot, that'll help him pin it down.
+----------------------------------------
+[2026-12-26 14:17] #59548 (Amal) [replying to #59546]: Nosuch issue
+----------------------------------------
+[2026-12-26 14:18] #59549 (Manav) [replying to #59546]: Share log bruh
+----------------------------------------
+[2026-12-26 14:19] #59550 (『 リュウᯓ 』) [replying to #59549]: Bro keep reporting but after that gone😂
+----------------------------------------
+[2026-12-26 14:22] #59553 (Abhi): @kudodpkg
+----------------------------------------
+[2026-12-26 14:24] #59554 (『 リュウᯓ 』) [replying to #59552]: Nice rom but i think air gesture keep running and wakelock
+----------------------------------------
+[2026-12-26 14:24] #59555 (『 リュウᯓ 』): Need logcat?
+----------------------------------------
+[2026-12-26 14:25] #59556 (ColorOS Sweet Assistant Bot) [replying to #59555]: Yeah, 601 mAh on AONService definitely looks high. Before pulling a log, check if Air Gestures, Screen Attention, or Lift to Wake are turned on in Settings, and let us know which build you're on (along with your KSU/module setup since you're running FKM). If you're on v301 Stable with those off and it's still draining, feel free to drop a logcat here or DM it to @ColorOSSweetBot.
+----------------------------------------
+[2026-12-26 14:27] #59559 (『 リュウᯓ 』) [replying to #59558]: @ManavR_1
+----------------------------------------
+[2026-12-26 14:27] #59560 (Manav) [replying to #59558]: Cools
+----------------------------------------
+[2026-12-26 14:36] #59563 (Rose): Hey there Anil, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-26 14:43] #59564 (Dev) [replying to #59549]: How to take logs when switch off phone?
+----------------------------------------
+[2026-12-26 14:44] #59565 (ColorOS Sweet Assistant Bot) [replying to #59564]: Power it back on right away (avoid rebooting a second time first). Right after it boots, connect to a PC and run `adb shell dmesg > dmesg.txt`, or grab any files inside `/sys/fs/pstore` (with root or via OrangeFox recovery's file manager/terminal) since that holds what happened right before it shut off. Drop the file here or DM it to @ColorOSSweetBot once you have it.
+----------------------------------------
+[2026-12-26 14:46] #59566 (Manav) [replying to #59554]: Turn off air gestures
+----------------------------------------
+[2026-12-26 14:47] #59567 (『 リュウᯓ 』) [replying to #59566]: So just turn it on when you want to use it?😂
+----------------------------------------
+[2026-12-26 14:47] #59568 (Va1bhv) [replying to #59218]: Chill bruh 🥀
+----------------------------------------
+[2026-12-26 14:47] #59571 (N I T I N) [replying to #59568]: Gussa aa jata hai yrr
+----------------------------------------
+[2026-12-26 14:50] #59573 (Abhi) [replying to #59571]: Meditation karo bhaiya
+----------------------------------------
+[2026-12-26 14:51] #59574 (N I T I N) [replying to #59573]: Semx chahiye
+----------------------------------------
+[2026-12-26 14:53] #59576 (N I T I N) [replying to #59575]: nhi yrr
+----------------------------------------
+[2026-12-26 14:54] #59577 (Abhi) [replying to #59576]: Get married
+----------------------------------------
+[2026-12-26 14:54] #59578 (N I T I N) [replying to #59577]: Seal wali chaiye
+----------------------------------------
+[2026-12-26 14:55] #59579 (Manav): Ban kardu?
+----------------------------------------
+[2026-12-26 14:55] #59580 (N I T I N) [replying to #59579]: Kisko yrr
+----------------------------------------
+[2026-12-26 14:55] #59581 (Manav): Tum dono ko
+----------------------------------------
+[2026-12-26 14:55] #59582 (N I T I N) [replying to #59581]: uska tho samaj aa raha par mujhe kyun
+----------------------------------------
+[2026-12-26 14:56] #59583 (Manav) [replying to #59582]: Ye bhi theek hai
+----------------------------------------
+[2026-12-26 14:56] #59584 (Manav): Chord
+----------------------------------------
+[2026-12-26 14:56] #59585 (Abhi) [replying to #59582]: Mene kya kiya
+----------------------------------------
+[2026-12-26 15:10] #59587 (dav): do anyone have any idea how to hide the gesture on the sides?
+----------------------------------------
+[2026-12-26 15:11] #59588 (ColorOS Sweet Assistant Bot) [replying to #59587]: Do you mean the back-swipe arrow on the edges, or the Smart Sidebar tab? If it's the side back-gesture indicator, I don't know of a built-in option to hide it—maybe someone else here knows a module for that.
+----------------------------------------
+[2026-12-26 15:27] #59589 (Jax) [replying to #59588]: In blootooth music is suddenly stop
+----------------------------------------
+[2026-12-26 15:27] #59590 (ColorOS Sweet Assistant Bot) [replying to #59589]: Does Bluetooth actually disconnect from the device, or does it stay paired and just pause the audio (like when the screen locks)?
+
+A couple quick things to check on v301 Stable:
+- Allow background activity for your music app in App Info -> Battery usage so ColorOS doesn't kill it in the background.
+- In that Bluetooth device's settings, try turning off HD audio (AAC/LDAC) to test SBC, or check if toggling "Disable Bluetooth A2DP hardware offload" in Developer Options stops the cutouts.
+
+Let me know which music app and headset/speaker you're using and whether it happens screen-on or screen-off.
+----------------------------------------
+[2026-12-26 15:39] #59592 (Dhruvv): send me v301 stable, I backup my device
+----------------------------------------
+[2026-12-26 15:40] #59593 (ColorOS Sweet Assistant Bot) [replying to #59592]: You can grab v301 Stable from the release post here: https://t.me/OxygenOSSweet/58303 (all official builds are also on https://ota.serverhive.in).
+
+Just a quick heads-up: use official OrangeFox (https://orangefox.download/device/sweet), and if you're coming from v202/older or another ROM, do a clean flash with Format Data ('yes').
+----------------------------------------
+[2026-12-26 15:41] #59594 (Dhruvv) [replying to #59593]: You accidentally shared beta 8, I need stable
+----------------------------------------
+[2026-12-26 15:41] #59595 (ColorOS Sweet Assistant Bot) [replying to #59594]: My bad on that link! You can grab v301 Stable directly from https://ota.serverhive.in, or check the pinned messages / @OxygenOSSweetUpdates for the Stable release post.
+----------------------------------------
+[2026-12-26 15:43] #59596 (Jax) [replying to #59594]: Check the pin message
+----------------------------------------
+[2026-12-26 15:44] #59597 (Dhruvv) [replying to #59596]: Yeah thanks 
+What version are you on btw
+----------------------------------------
+[2026-12-26 15:49] #59598 (Jax) [replying to #59597]: V301 stable
+----------------------------------------
+[2026-12-26 15:49] #59599 (Jax) [replying to #58746]: This one
+----------------------------------------
+[2026-12-26 15:50] #59602 (Dhruvv) [replying to #59598]: Wahh great, do you find any upgrades or downgrades
+----------------------------------------
+[2026-12-26 15:51] #59604 (Dhruvv) [replying to #59601]: Bhai you were very close to getting banned lol
+----------------------------------------
+[2026-12-26 15:51] #59605 (Jax) [replying to #59602]: Evrything wos smooth for me
+
+But only i have camera 60fps bug and charging bug
+----------------------------------------
+[2026-12-26 15:51] #59606 (N I T I N) [replying to #59604]: Why 😂
+----------------------------------------
+[2026-12-26 15:52] #59607 (Dhruvv) [replying to #59606]: I saw the recent chats 😂
+----------------------------------------
+[2026-12-26 15:52] #59609 (Dhruvv) [replying to #59605]: Ohh does haptics improved?
+----------------------------------------
+[2026-12-26 15:52] #59610 (N I T I N) [replying to #59607]: That's a science project
+----------------------------------------
+[2026-12-26 15:52] #59611 (Dhruvv) [replying to #59610]: Ohh biology??
+----------------------------------------
+[2026-12-26 15:52] #59612 (Jax) [replying to #59609]: Evrything was improved
+----------------------------------------
+[2026-12-26 15:52] #59613 (Dhruvv) [replying to #59612]: Wow great 😁
+----------------------------------------
+[2026-12-26 15:52] #59614 (N I T I N) [replying to #59611]: Chemistry and biology
+----------------------------------------
+[2026-12-26 15:53] #59616 (N I T I N) [replying to #59603]: No more private 😂
+----------------------------------------
+[2026-12-26 15:53] #59617 (kudo.) [replying to #59616]: sure, do what you want.
+----------------------------------------
+[2026-12-26 15:54] #59619 (N I T I N) [replying to #59617]: na I don't want to do anything
+----------------------------------------
+[2026-12-26 15:54] #59620 (Jax) [replying to #59618]: Blur is off
+----------------------------------------
+[2026-12-26 15:55] #59621 (Dhruvv) [replying to #59618]: Looks beautiful ❤️
+----------------------------------------
+[2026-12-26 15:56] #59622 (N I T I N) [replying to #59621]: Not more than her
+----------------------------------------
+[2026-12-26 15:56] #59623 (Dhruvv) [replying to #59605]: It'll become perfect rom for me if they bring the fingerprint which I mentioned 
+
+Absolute cinema 🙌
+----------------------------------------
+[2026-12-26 15:56] #59624 (Dhruvv) [replying to #59622]: Uff 🥀
+----------------------------------------
+[2026-12-26 15:56] #59625 (Dhruvv) [replying to #59622]: She's just perfect🤌
+----------------------------------------
+[2026-12-26 15:57] #59626 (Jax) [replying to #59623]: Which fingerprint??
+----------------------------------------
+[2026-12-26 15:57] #59627 (Dhruvv) [replying to #59626]: Let me mention it
+----------------------------------------
+[2026-12-26 15:57] #59628 (N I T I N) [replying to #59625]: She is too perfect I can't describe her in words 😭
+----------------------------------------
+[2026-12-26 15:57] #59629 (Dhruvv) [replying to #59152]: @DevilMayCry_69
+----------------------------------------
+[2026-12-26 15:57] #59630 (Dhruvv) [replying to #59628]: Yeah correct 💯
+----------------------------------------
+[2026-12-26 15:58] #59631 (aizen): Anyone on v301 dm me
+----------------------------------------
+[2026-12-26 16:07] #59641 (! DARK) [replying to #59631]: Halo
+----------------------------------------
+[2026-12-26 16:07] #59642 (aizen) [replying to #59641]: Hi lol
+----------------------------------------
+[2026-12-26 16:08] #59643 (Legend): Updated to v202 yesterday,
+----------------------------------------
+[2026-12-26 16:08] #59644 (Legend): But facing slow charging issue
+----------------------------------------
+[2026-12-26 16:10] #59645 (ColorOS Sweet Assistant Bot) [replying to #59644]: First thing to check is Smart Charging in Battery settings — it intentionally throttles charging to ~5W for battery health, so turning it off usually brings full speed right back (https://t.me/OxygenOSSweet/48009).
+
+If that's already off and you're on the stock 33W adapter, v202 still has a known 33W charging quirk on some units (charging powered off / in OrangeFox or using an 18–20W PD charger works around it, and it's fixed in v301 Stable on https://ota.serverhive.in — though jumping from v202 to v301 needs a clean flash). Which charger are you using, and is Smart Charging on or off?
+----------------------------------------
+[2026-12-26 16:18] #59646 (Manav) [replying to #59623]: Nope
+----------------------------------------
+[2026-12-26 16:19] #59647 (Dhruvv) [replying to #59646]: Plz bro, it would make our experience much more better 🥲
+
+I'm in love with that feature
+----------------------------------------
+[2026-12-26 16:19] #59649 (Dhruvv) [replying to #59648]: Our works here too 😁
+----------------------------------------
+[2026-12-26 16:20] #59650 (N I T I N): Stop it dhruv
+----------------------------------------
+[2026-12-26 16:20] #59652 (N I T I N): Don't be selfish
+----------------------------------------
+[2026-12-26 16:21] #59653 (Dhruvv) [replying to #59652]: I'm thinking for everyone 
+
+It was a great feature for realme too. I provided to my public through theme and got good rxn
+----------------------------------------
+[2026-12-26 16:21] #59654 (Manav) [replying to #59653]: Im not gonna do that
+----------------------------------------
+[2026-12-26 16:21] #59655 (Dhruvv) [replying to #59654]: Ohh, no worriez
+----------------------------------------
+[2026-12-26 16:21] #59656 (Manav): Any other features if u guys wanna add lemme know
+----------------------------------------
+[2026-12-26 16:22] #59657 (Dhruvv) [replying to #59656]: Yess 😁
+----------------------------------------
+[2026-12-26 16:22] #59658 (Manav) [replying to #59657]: What?
+----------------------------------------
+[2026-12-26 16:22] #59659 (Dhruvv) [replying to #59658]: I'll report the bugs too 😁
+----------------------------------------
+[2026-12-26 16:22] #59660 (Manav) [replying to #59659]: Cool do it
+----------------------------------------
+[2026-12-26 16:22] #59661 (Manav): Lemme try to fix
+----------------------------------------
+[2026-12-26 16:23] #59663 (Amal): Enough feature just make it more stable atleast 99%
+----------------------------------------
+[2026-12-26 16:26] #59664 (Manav) [replying to #59663]: What's not stable?
+----------------------------------------
+[2026-12-26 16:26] #59665 (Amal) [replying to #59664]: WhatsApp voice call
+----------------------------------------
+[2026-12-26 16:27] #59666 (Manav) [replying to #59665]: That's fixed
+----------------------------------------
+[2026-12-26 16:27] #59667 (Manav): Next?
+----------------------------------------
+[2026-12-26 16:27] #59668 (Amal): Some jitters r there while locking and 🔓 ng device
+----------------------------------------
+[2026-12-26 16:27] #59669 (Manav) [replying to #59668]: Like?
+----------------------------------------
+[2026-12-26 16:27] #59670 (Manav): Send log
+----------------------------------------
+[2026-12-26 16:27] #59671 (Amal): Flicker
+----------------------------------------
+[2026-12-26 16:27] #59672 (Amal): But in 60hz not there
+----------------------------------------
+[2026-12-26 16:27] #59673 (Manav) [replying to #59671]: Fixed
+----------------------------------------
+[2026-12-26 16:27] #59674 (ABNV) [replying to #59670]: Camera EIS?
+----------------------------------------
+[2026-12-26 16:28] #59675 (ABNV): Video
+----------------------------------------
+[2026-12-26 16:28] #59676 (Amal): Only in 120hz and auro
+----------------------------------------
+[2026-12-26 16:28] #59677 (Manav) [replying to #59674]: Bruh
+----------------------------------------
+[2026-12-26 16:28] #59678 (Amal) [replying to #59673]: Ohh nice
+----------------------------------------
+[2026-12-26 16:28] #59679 (Amal): Slomotion camera bug
+----------------------------------------
+[2026-12-26 16:28] #59680 (Manav) [replying to #59679]: What's the bug?
+----------------------------------------
+[2026-12-26 16:28] #59681 (Amal) [replying to #59680]: Full flickering
+----------------------------------------
+[2026-12-26 16:29] #59682 (Manav) [replying to #59681]: In slow mo?
+----------------------------------------
+[2026-12-26 16:29] #59683 (Manav): Send log
+----------------------------------------
+[2026-12-26 16:30] #59686 (Amal): How me noob
+----------------------------------------
+[2026-12-26 16:30] #59687 (Amal): Someone pls send slomotion log plz
+----------------------------------------
+[2026-12-26 16:31] #59688 (Amal): On my behalf
+----------------------------------------
+[2026-12-26 16:31] #59689 (Abhi) [replying to #59686]: Logcat appp
+----------------------------------------
+[2026-12-26 16:32] #59690 (ColorOS Sweet Assistant Bot) [replying to #59686]: Easy way since you're already rooted: install LogFox (or MatLog), grant it root access, hit record, open Camera -> Slow-Mo for a few seconds to catch the flicker, then stop and export/save the log and drop the `.txt` file here (or run `adb logcat -d > logcat.txt` from a PC).
+----------------------------------------
+[2026-12-26 16:48] #59692 (Jax): Air charging support still there
+----------------------------------------
+[2026-12-26 16:48] #59693 (ColorOS Sweet Assistant Bot) [replying to #59691]: Your status bar still shows the charging bolt at 16%, so AccuBattery is waiting for the charger to be disconnected before it can calibrate. If you already unplugged the cable and the charging icon is stuck, a quick reboot should clear it—otherwise just unplug for a moment and let it finish.
+----------------------------------------
+[2026-12-26 16:48] #59694 (Jax) [replying to #59693]: I already removed my charger
+----------------------------------------
+[2026-12-26 16:48] #59695 (Abhi) [replying to #59692]: Magsafe too
+----------------------------------------
+[2026-12-26 16:48] #59696 (ColorOS Sweet Assistant Bot) [replying to #59694]: Ah gotcha, that's what you meant by air charging haha. A quick reboot (or plugging the cable back in for a second and unplugging) should clear that stuck bolt so AccuBattery can calibrate. Let us know if it keeps sticking every time you unplug on v301 Stable.
+----------------------------------------
+[2026-12-26 16:55] #59697 (Dhruvv) [replying to #59696]: Hey assistant I downloaded v301 
+I wanna test hos 4 for few minutes 
+
+How to flash through orangefox 
+
+I forgot the steps
+----------------------------------------
+[2026-12-26 16:56] #59698 (ColorOS Sweet Assistant Bot) [replying to #59697]: Here's the clean-flash flow for v301 in official OrangeFox (https://orangefox.download/device/sweet):
+
+1. Back up anything important to PC/USB first (skip OrangeFox nandroid Data backups when switching ROMs, encryption breaks across bases).
+2. Boot to OrangeFox -> Wipe -> Format Data (type yes) -> Reboot -> Recovery.
+3. Copy the v301 zip to Internal Storage via MTP or use USB OTG (skip adb sideload for ~8 GB zips, it tends to stall at 99%).
+4. If you're coming from HyperOS/AOSP or older MIUI, flash the ~100 MB MIUI 14 firmware-only zip first (V14.0.2.0.TKFMIXM for sweet / V14.0.1.0.TKFINXM for sweetin — not a full multi-GB MIUI zip). Coming from v202, you can skip firmware.
+5. Flash the v301 ROM zip.
+6. Format Data (type yes) one more time, then Reboot System.
+
+First boot takes 3–10 mins. If it hangs past that, hold Power 10s+ to force reboot (and if Setup Wizard hits FRP lock, use OrangeFox Addons -> Remove FRP).
+----------------------------------------
+[2026-12-26 17:00] #59699 (Dhruvv) [replying to #59698]: If I switched from hos 4 rom 
+What should I do?
+----------------------------------------
+[2026-12-26 17:00] #59700 (ColorOS Sweet Assistant Bot) [replying to #59699]: Same clean-flash steps apply when coming back from HOS 4 to v301, with one extra check:
+
+- Before wiping, sign out of your Google account on HOS 4 (or use OrangeFox Addons -> Remove FRP if Setup Wizard asks for it later).
+- In OrangeFox, Format Data ('yes') -> Reboot -> Recovery.
+- Flash the ~100 MB MIUI 14 firmware-only zip (V14.0.2.0.TKFMIXM for sweet / V14.0.1.0.TKFINXM for sweetin — never a multi-GB full MIUI zip), then flash the v301 zip.
+- Format Data ('yes') again and reboot (give first boot 3–10 mins).
+----------------------------------------
+[2026-12-26 17:02] #59701 (Dhruvv) [replying to #59700]: One doubt, I have full global rom of it 
+
+How to flash only that 100 mb file??
+----------------------------------------
+[2026-12-26 17:02] #59702 (ColorOS Sweet Assistant Bot) [replying to #59701]: Don't flash that full multi-GB MIUI ROM zip (and don't try to extract it) — it'll overwrite your recovery and partitions. Just download the separate ~100 MB firmware-only zip (V14.0.2.0.TKFMIXM for sweet / V14.0.1.0.TKFINXM for sweetin from Xiaomi Firmware Updater) and flash it in OrangeFox right before flashing the v301 zip.
+
+(Note: if you were already on MIUI 14 firmware before testing HOS 4 and HOS 4 didn't bundle older firmware, you're likely already on it — flashing the ~100 MB firmware zip just makes sure.)
+----------------------------------------
+[2026-12-26 17:03] #59703 (Dhruvv) [replying to #59702]: Send me that 100 mb file
+----------------------------------------
+[2026-12-26 17:03] #59704 (ColorOS Sweet Assistant Bot) [replying to #59703]: I can't send files directly here, and I don't have a verified mirror link on hand. Grab it from Xiaomi Firmware Updater by searching for your variant — V14.0.2.0.TKFMIXM (sweet) or V14.0.1.0.TKFINXM (sweetin) — and make sure you pick the ~100 MB Firmware package (not Recovery or Fastboot), or ask in chat if someone can forward the zip.
+
+Also, if you were already on MIUI 14 firmware before testing HOS 4, you usually don't need to re-flash it unless HOS 4 included older firmware.
+----------------------------------------
+[2026-12-26 17:03] #59706 (Jax) [replying to #59703]: https://xmfirmwareupdater.com/firmware/sweetin/stable/V14.0.1.0.TKFINXM/
+----------------------------------------
+[2026-12-26 17:06] #59707 (Dhruvv) [replying to #59706]: Is that so?? 
+
+How to flash this
+----------------------------------------
+[2026-12-26 17:07] #59708 (ColorOS Sweet Assistant Bot) [replying to #59707]: Yep, that 85 MB Firmware zip is the right type — just make sure the variant matches your phone: V14.0.1.0.TKFINXM (sweetin) is for the Indian unit, whereas if you have the Global unit (sweet) grab V14.0.2.0.TKFMIXM on that same site instead.
+
+To flash it in OrangeFox:
+1. After Format Data ('yes') -> Reboot -> Recovery, copy the firmware zip + v301 zip to Internal Storage (don't extract either).
+2. Flash the firmware zip first, then flash the v301 ROM zip right after it.
+3. Format Data ('yes') again and reboot to system.
+
+(If you were already on MIUI 14 firmware before trying HOS 4, you can skip the firmware zip and just clean flash v301.)
+----------------------------------------
+[2026-12-26 17:08] #59709 (Dhruvv) [replying to #59708]: I'm on coloros 17 v202 for now 
+
+Want to move to hos 4 for few minutes that's why I was asking
+----------------------------------------
+[2026-12-26 17:08] #59710 (ColorOS Sweet Assistant Bot) [replying to #59709]: Ah gotcha! Since you're moving from v202 to HOS 4 first:
+- Back up your important files to a PC or USB first (skip OrangeFox nandroid Data backups, since encryption breaks across ROM switches).
+- Follow HOS 4's own flashing guide for moving onto it (usually Format Data -> Reboot Recovery -> flash HOS 4, plus whatever firmware or recovery that ROM specifically requires).
+
+Then when you're done testing and ready for ColorOS v301, just run the clean-flash steps in official OrangeFox: Format Data ('yes') -> Reboot Recovery -> flash that ~85 MB MIUI 14 firmware zip (matching sweet vs sweetin, safe to flash in case HOS 4 changed firmware) -> flash v301 -> Format Data ('yes') -> reboot.
+----------------------------------------
+[2026-12-26 17:12] #59711 (Jax) [replying to #59707]: Just download and directly flash in ofox
+----------------------------------------
+[2026-12-26 17:12] #59712 (Dhruvv) [replying to #59711]: ohh let me try
+----------------------------------------
+[2026-12-26 17:12] #59713 (Jax) [replying to #59710]: Charging speed is too slow
+----------------------------------------
+[2026-12-26 17:13] #59714 (ColorOS Sweet Assistant Bot) [replying to #59713]: First check if Smart Charging is toggled on in Battery settings — it throttles speeds down to ~5W to protect battery health, so turning it off usually brings full speed back (https://t.me/OxygenOSSweet/48009).
+
+If that's already off, are you on the stock 33W brick with the original Xiaomi USB-A-to-C cable? Let me know roughly what wattage AccuBattery is showing and whether the charging popup is still looping while it's plugged in.
+----------------------------------------
+[2026-12-26 17:17] #59718 (! DARK): Dih destroyer
+----------------------------------------
+[2026-12-26 17:19] #59719 (Jax) [replying to #59718]: What ?
+----------------------------------------
+[2026-12-26 17:20] #59721 (ColorOS Sweet Assistant Bot) [replying to #59720]: 9W usually means it's falling back to basic 5V/2A charging (or throttling while the screen is on). If Smart Charging is already off in Battery settings, double-check you're using the stock 33W brick with the original Xiaomi USB-A-to-C cable (third-party cables won't trigger full speed), and try a quick reboot since your charging icon was stuck earlier. If the 33W quirk on v301 keeps capping it, charging powered off or with an 18–20W PD brick usually pulls better wattage.
+----------------------------------------
+[2026-12-26 17:20] #59722 (! DARK) [replying to #59719]: @starlightmii
+----------------------------------------
+[2026-12-26 17:22] #59723 (Jax): I think i need to flash miui 14 then flash back to this ColorOS
+----------------------------------------
+[2026-12-26 17:22] #59726 (Jax): But i didn't have PC or leptop
+----------------------------------------
+[2026-12-26 17:22] #59727 (Sweet _Destroyer) [replying to #59722]: what ?
+----------------------------------------
+[2026-12-26 17:22] #59728 (Dhruvv) [replying to #59710]: I started adb 
+
+Share me the code
+----------------------------------------
+[2026-12-26 17:23] #59729 (ColorOS Sweet Assistant Bot) [replying to #59728]: Depends on which step you're on right now:
+
+- Boot into OrangeFox: `adb reboot recovery`
+- Copy a zip to Internal Storage (after Format Data -> Reboot Recovery): `adb push filename.zip /sdcard/` (or drag and drop via MTP on your PC)
+- Sideload (from OrangeFox's ADB Sideload option): `adb sideload filename.zip`
+
+Just a heads-up: skip `adb sideload` for ~8 GB ColorOS zips when flashing v301 since it tends to stall at 99% — use `adb push` or MTP and flash directly from Internal Storage instead. If you're trying to install OrangeFox itself via fastboot, let me know.
+----------------------------------------
+[2026-12-26 17:23] #59730 (Sweet _Destroyer) [replying to #59718]: wtf!!
+----------------------------------------
+[2026-12-26 17:24] #59731 (ColorOS Sweet Assistant Bot) [replying to #59726]: Definitely don't flash a full MIUI 14 ROM without a PC — it'll overwrite OrangeFox with stock recovery and you'd need a PC to fastboot recovery back. You're already on MIUI 14 firmware anyway, so going back to MIUI won't fix the v301 33W charging quirk. If you ever need to clean-flash or re-flash the ~85 MB firmware-only zip without a PC, just use a USB OTG pendrive or SD card straight in OrangeFox. In the meantime, try charging powered off or in OrangeFox to see if you get better speeds.
+----------------------------------------
+[2026-12-26 17:25] #59733 (Dhruvv) [replying to #59729]: Naah  mb file flash
+----------------------------------------
+[2026-12-26 17:25] #59734 (ColorOS Sweet Assistant Bot) [replying to #59733]: For the ~85 MB firmware zip, sideloading is super fast:
+
+1. In OrangeFox: tap the bottom right menu (three bars) -> ADB & Sideload -> swipe to start sideload.
+2. In your PC terminal, type `adb sideload ` and drag-and-drop the firmware zip into the command window, then hit Enter.
+
+Once it finishes, you're done—firmware is flashed.
+----------------------------------------
+[2026-12-26 17:25] #59736 (Jax): My leptop motherboard ic burn and service person said that your motherbord is dead no one can repair it's been month they kept my motherboard and he said that we finding alternate motherboard for you 
+
+My motherboard specifications are i5 9gen H series processor, 256SSD, 8GB DDR5 RAM, Nvidia GTX 1650 4GB VRAM, 1 TB HDD, wifi 5
+
+Lenovo IdeaPad gaming L340
+----------------------------------------
+[2026-12-26 17:25] #59737 (! DARK) [replying to #59735]: Ki haal chal
+----------------------------------------
+[2026-12-26 17:26] #59738 (Jax) [replying to #59735]: Bhai tumhara Cam kaha pocha ?
+----------------------------------------
+[2026-12-26 17:26] #59739 (Sweet _Destroyer) [replying to #59738]: ghar par
+----------------------------------------
+[2026-12-26 17:27] #59740 (Jax) [replying to #59739]: Vaha se bahar bhejo 😃
+----------------------------------------
+[2026-12-26 17:27] #59741 (! DARK) [replying to #59739]: Esa na bol yara
+----------------------------------------
+[2026-12-26 17:27] #59743 (Sweet _Destroyer) [replying to #59740]: like cam ka kya karna hai ?
+----------------------------------------
+[2026-12-26 17:28] #59745 (Jax) [replying to #59743]: Tum leica pe kam kar rahe the na ?
+----------------------------------------
+[2026-12-26 17:28] #59746 (! DARK) [replying to #59743]: Leica cam chiye hame da cos ke liye
+----------------------------------------
+[2026-12-26 17:29] #59747 (Sweet _Destroyer) [replying to #59745]: why leica?
+----------------------------------------
+[2026-12-26 17:29] #59748 (Sweet _Destroyer): this cam is working fine
+----------------------------------------
+[2026-12-26 17:29] #59749 (Jax) [replying to #59748]: Are yiu sweetin ?
+----------------------------------------
+[2026-12-26 17:29] #59750 (Sweet _Destroyer): that leica cam have issues with short vidoe ,vlog and other thingss
+----------------------------------------
+[2026-12-26 17:29] #59753 (Jax) [replying to #59750]: Mine didn't work bro
+----------------------------------------
+[2026-12-26 17:29] #59754 (Sweet _Destroyer): wait i will fix soon then tell u if u need
+----------------------------------------
+[2026-12-26 17:30] #59757 (Sweet _Destroyer) [replying to #59753]: i will fix for rooted kernel for this build ok ?
+----------------------------------------
+[2026-12-26 17:30] #59758 (! DARK) [replying to #59748]: Leica m sab work kr rha tere m bas video hi nhi chal rhi
+----------------------------------------
+[2026-12-26 17:30] #59759 (Jax) [replying to #59748]: Can you share your cos cam SS ?
+----------------------------------------
+[2026-12-26 17:30] #59760 (Nino): Should I switch back to hyperos 4 on sweet
+----------------------------------------
+[2026-12-26 17:30] #59761 (! DARK) [replying to #59754]: I neeeeeddd
+----------------------------------------
+[2026-12-26 17:30] #59762 (Jax) [replying to #59759]: Like settings
+----------------------------------------
+[2026-12-26 17:30] #59763 (Nino): Or should I keep coloros
+----------------------------------------
+[2026-12-26 17:30] #59764 (Sweet _Destroyer) [replying to #59758]: hai fix kar dunga wait kar
+----------------------------------------
+[2026-12-26 17:30] #59767 (Nino) [replying to #59765]: I'm bored af for some reason
+----------------------------------------
+[2026-12-26 17:30] #59768 (! DARK) [replying to #59764]: Rom k kiya ho rha
+----------------------------------------
+[2026-12-26 17:31] #59769 (! DARK) [replying to #59767]: Which reasons bro
+----------------------------------------
+[2026-12-26 17:31] #59770 (! DARK) [replying to #59767]: Video mast bana rha tu
+----------------------------------------
+[2026-12-26 17:31] #59771 (Sweet _Destroyer) [replying to #59768]: rom?
+----------------------------------------
+[2026-12-26 17:31] #59772 (Jax) [replying to #59767]: Bro hyperOS bohot lag karegA
+----------------------------------------
+[2026-12-26 17:31] #59773 (Nino) [replying to #59770]: Isliye na
+----------------------------------------
+[2026-12-26 17:31] #59774 (! DARK) [replying to #59771]: Hn teri
+----------------------------------------
+[2026-12-26 17:31] #59775 (Nino): Content ki kami
+----------------------------------------
+[2026-12-26 17:31] #59776 (Sweet _Destroyer): rom bana kar use kar raha tha
+----------------------------------------
+[2026-12-26 17:31] #59777 (! DARK) [replying to #59772]: Nhi krta wese max ka
+----------------------------------------
+[2026-12-26 17:31] #59778 (Jax) [replying to #59777]: Achha pro max heii
+----------------------------------------
+[2026-12-26 17:31] #59779 (! DARK) [replying to #59775]: Rom itni to hai
+----------------------------------------
+[2026-12-26 17:32] #59781 (Sweet _Destroyer): fir pata chala here bots auto making new ota instatly so i am using this now
+----------------------------------------
+[2026-12-26 17:32] #59782 (Dhruvv) [replying to #59734]: I'm in adb folder 
+What to type to get command prompt
+----------------------------------------
+[2026-12-26 17:32] #59783 (Nino) [replying to #59779]: Port rom mil hi na rha
+----------------------------------------
+[2026-12-26 17:32] #59784 (ColorOS Sweet Assistant Bot) [replying to #59782]: Click the address bar at the top of that File Explorer window (or press Alt+D), type cmd, and hit Enter — it'll open Command Prompt right in that folder.
+----------------------------------------
+[2026-12-26 17:32] #59785 (! DARK) [replying to #59778]: Abe max devloper hai
+----------------------------------------
+[2026-12-26 17:32] #59786 (Nino): Log aosp pe views nhi dete
+----------------------------------------
+[2026-12-26 17:32] #59787 (Yousuf): I am currently on this version, what update do I need?
+----------------------------------------
+[2026-12-26 17:32] #59788 (Nino): Need port rom for views
+----------------------------------------
+[2026-12-26 17:32] #59789 (! DARK) [replying to #59783]: Cos to rha
+----------------------------------------
+[2026-12-26 17:32] #59790 (Sweet _Destroyer): fix ho jaega tho bata dunga ok
+----------------------------------------
+[2026-12-26 17:32] #59791 (Nino): OneUI 7 tha
+Woh boot hi na ho rha
+----------------------------------------
+[2026-12-26 17:32] #59792 (! DARK) [replying to #59790]: Kiya?
+----------------------------------------
+[2026-12-26 17:32] #59793 (Nino) [replying to #59789]: Are ek rom pe kitne hi views farm krunga
+----------------------------------------
+[2026-12-26 17:32] #59794 (! DARK) [replying to #59791]: Konfigurare ka?
+----------------------------------------
+[2026-12-26 17:32] #59795 (Sweet _Destroyer) [replying to #59792]: leica cam ok
+----------------------------------------
+[2026-12-26 17:32] #59796 (Nino): Jitne milne the mil gaye already
+----------------------------------------
+[2026-12-26 17:32] #59797 (Nino) [replying to #59794]: Hnji
+----------------------------------------
+[2026-12-26 17:33] #59799 (! DARK) [replying to #59795]: Thik waa Thankyouu
+----------------------------------------
+[2026-12-26 17:33] #59800 (! DARK) [replying to #59798]: Cos better h pr ab
+----------------------------------------
+[2026-12-26 17:33] #59801 (! DARK): Hyperos m ai or bhot si chize work nhi kr rhi thi
+----------------------------------------
+[2026-12-26 17:33] #59802 (Jax) [replying to #59800]: Yes bhaii
+----------------------------------------
+[2026-12-26 17:33] #59803 (Sweet _Destroyer): [@ColorOSSweetBot](tg://user?id=9085715155) make a pr request to port leica cam for stable version if possible
+----------------------------------------
+[2026-12-26 17:33] #59804 (Nino) [replying to #59801]: Maine na
+----------------------------------------
+[2026-12-26 17:33] #59805 (Nino): Ai ke liye
+----------------------------------------
+[2026-12-26 17:33] #59806 (ColorOS Sweet Assistant Bot) [replying to #59803]: I can't submit PRs or feature requests from here, and MIUI/Leica camera ports aren't supported on ColorOS anyway — the devs focus on the stock Oplus camera (https://t.me/OxygenOSSweet/50881). If you want extra tuning or modes alongside stock, GCam is the best option.
+----------------------------------------
+[2026-12-26 17:34] #59807 (Nino): Modded gallery app install Kiya tha
+----------------------------------------
+[2026-12-26 17:34] #59808 (Nino): This looks sax tho
+----------------------------------------
+[2026-12-26 17:34] #59810 (Sweet _Destroyer) [replying to #59808]: live lyrics fixed
+----------------------------------------
+[2026-12-26 17:34] #59811 (Nino) [replying to #59810]: Kisme
+----------------------------------------
+[2026-12-26 17:35] #59812 (Jax): Cos cam is also good
+----------------------------------------
+[2026-12-26 17:35] #59813 (Sweet _Destroyer): stable main
+----------------------------------------
+[2026-12-26 17:35] #59814 (Nino): Ye lyrics kabse aane laga
+----------------------------------------
+[2026-12-26 17:35] #59815 (Nino): Cos me
+----------------------------------------
+[2026-12-26 17:35] #59816 (ColorOS Sweet Assistant Bot) [replying to #59787]: You're on v200 right now. The latest release is v301 Stable (https://t.me/OxygenOSSweet/58303), which you can grab from https://ota.serverhive.in.
+
+Because v301 moves to a new base, you can't OTA or dirty-flash to it from v200 — you'll need a clean flash in official OrangeFox:
+1. Back up your data to a PC or USB first.
+2. In OrangeFox: Format Data (yes) -> Reboot -> Recovery.
+3. Copy the v301 zip to Internal Storage via MTP (or use USB OTG — skip adb sideload since ~8 GB zips often stall) and flash it.
+4. Format Data (yes) again and reboot (first boot takes 3–10 mins; no need to re-flash firmware).
+
+If you don't want to wipe data right now, v202 is the last update on your current branch and can be dirty-flashed from https://ota.serverhive.in.
+----------------------------------------
+[2026-12-26 17:35] #59817 (Sweet _Destroyer) [replying to #59815]: lockscreen lyrics
+----------------------------------------
+[2026-12-26 17:35] #59818 (Nino) [replying to #59817]: Ek gaana bta
+----------------------------------------
+[2026-12-26 17:35] #59819 (Nino): Jisme lyrics aata ho
+----------------------------------------
+[2026-12-26 17:35] #59820 (Nino): Check krta hu
+----------------------------------------
+[2026-12-26 17:36] #59821 (Sweet _Destroyer) [replying to #59818]: it is not working on stable rom
+----------------------------------------
+[2026-12-26 17:36] #59822 (Nino) [replying to #59821]: Mai v202 me hu
+----------------------------------------
+[2026-12-26 17:36] #59823 (Sweet _Destroyer): but i have fixed them
+----------------------------------------
+[2026-12-26 17:36] #59824 (Nino) [replying to #59823]: Accha ji
+----------------------------------------
+[2026-12-26 17:36] #59825 (Sweet _Destroyer): yahh u can try the cos 17 live lyrics module it works
+----------------------------------------
+[2026-12-26 17:36] #59826 (Nino) [replying to #59825]: Kaha
+----------------------------------------
+[2026-12-26 17:36] #59827 (Sweet _Destroyer) [replying to #59826]: find on github
+----------------------------------------
+[2026-12-26 17:37] #59829 (Nino) [replying to #59827]: Are repo to bhej
+----------------------------------------
+[2026-12-26 17:37] #59830 (Sweet _Destroyer): search on google
+----------------------------------------
+[2026-12-26 17:38] #59832 (Nino) [replying to #59830]: Found it
+----------------------------------------
+[2026-12-26 17:40] #59833 (N I T I N) [replying to #59830]: Aagya dimaag khrb krne
+----------------------------------------
+[2026-12-26 17:40] #59835 (Dhruvv) [replying to #59816]: Why it shows error? I tried drag and drop.
+----------------------------------------
+[2026-12-26 17:40] #59836 (ColorOS Sweet Assistant Bot) [replying to #59835]: Two things stand out in that window:
+
+1. Fix the `error: protocol fault / closed`: your `C:\adb` tool is either outdated or the phone isn't actively listening in sideload mode. On the phone in OrangeFox, exit and swipe "ADB & Sideload" fresh (or reboot recovery once), run `adb devices` to confirm it shows `sideload`, and try a different USB port/cable if it still drops. Honestly, if the phone shows up on your PC via MTP in OrangeFox, just copy the zip to Internal Storage and flash it directly instead of sideloading.
+2. Double-check that zip's file size before flashing: `miui_SWEETININGlobal_V14.0.1.0.TKFINXM.zip` is normally the name of the multi-GB full MIUI ROM, whereas firmware-only zips are ~85–100 MB (usually starting with `fw_sweetin_`). Do not flash a multi-GB full MIUI zip or it'll overwrite OrangeFox.
+----------------------------------------
+[2026-12-26 17:41] #59837 (Dhruvv) [replying to #59836]: I downloaded that 85mb file sent here 
+
+And device is attached
+----------------------------------------
+[2026-12-26 17:41] #59838 (ColorOS Sweet Assistant Bot) [replying to #59837]: "Device attached" can still fail sideload if the phone isn't specifically in sideload mode or if that C:\adb binary is too old (that "adb server is out of date" line in your screenshot).
+
+Run `adb devices` in that same CMD window first:
+- If it says `recovery` instead of `sideload`: on the phone in OrangeFox go to the bottom-right menu -> ADB & Sideload -> swipe the slider, then run `adb sideload` again.
+- Even easier: if the phone shows up in Windows File Explorer (or `adb devices` says `recovery`), just drag-and-drop that zip into Internal Storage (or run `adb push C:\Users\HP\Downloads\miui_SWEETININGlobal_V14.0.1.0.TKFINXM.zip /sdcard/`) and flash it straight from OrangeFox's Files tab.
+- If `adb devices` already says `sideload` and it still throws `error: closed`, grab the latest official Google `platform-tools` zip and run CMD from inside that folder instead of `C:\adb`.
+----------------------------------------
+[2026-12-26 17:41] #59839 (Jax) [replying to #59828]: Which player did you use ?
+----------------------------------------
+[2026-12-26 17:42] #59840 (Nino) [replying to #59839]: Bitchord
+----------------------------------------
+[2026-12-26 17:42] #59841 (Jax) [replying to #59835]: Download adb drivers from browser and then restart the computer and then use
+----------------------------------------
+[2026-12-26 17:42] #59842 (Jax) [replying to #59840]: It's better then vivi ??
+----------------------------------------
+[2026-12-26 17:42] #59843 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #59835]: Is TWRP installed?
+----------------------------------------
+[2026-12-26 17:43] #59844 (Nino) [replying to #59842]: Never used vivi so dk
+----------------------------------------
+[2026-12-26 17:43] #59845 (Dhruvv) [replying to #59843]: Yeah I installed v202 and v198 through it 
+
+But it won't let me flash that 85 mb miui rom recovery or whatever
+----------------------------------------
+[2026-12-26 17:44] #59846 (Dhruvv) [replying to #59841]: It might already installed
+----------------------------------------
+[2026-12-26 17:44] #59847 (GOSPELL) [replying to #59816]: Is there any bugs/ issue reported by users in V301
+----------------------------------------
+[2026-12-26 17:44] #59849 (ColorOS Sweet Assistant Bot) [replying to #59847]: Here's what's actually confirmed on v301 Stable so far vs. isolated reports:
+
+Confirmed / multi-user bugs:
+- Sudden hard shutdowns/blackouts requiring a long Power button hold to turn back on (currently under investigation).
+- 33W charging quirks — freezes/reboots, mid-charge animation re-triggering, or a stuck charging icon after unplugging (workaround: use an 18–20W PD charger, or replug/reboot to clear the icon).
+- VoIP speakerphone echo on WhatsApp/IG (fixed for the next update; use earpiece or earphones for now).
+- 120Hz / Auto lock-unlock screen flicker (also fixed for the next update; fixed 60Hz avoids it).
+- QS flashlight slider failing to adjust brightness and occasionally locking the torch until reboot.
+
+Isolated / single-user mentions (not widely reproduced):
+- Stock camera 1080p 60fps preview freezing, slow-mo video flicker, occasional Bluetooth audio pauses, and higher battery drain if Air Gestures are left on.
+
+If you decide to try it from v202 or older, remember it needs a clean flash with Format Data ('yes').
+----------------------------------------
+[2026-12-26 17:44] #59850 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #59845]: Do not install via sideload; instead, move the file to your TWRP or OFox storage and install it from there.
+----------------------------------------
+[2026-12-26 17:45] #59851 (Dhruvv) [replying to #59850]: I tried sideload method 2 times and that worked 
+
+Btw I don't have an sd card and pendrive 
+
+What to do
+----------------------------------------
+[2026-12-26 17:46] #59852 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #59851]: Place the file inside the adb folder and enter the following command: adb sideload file.zip
+----------------------------------------
+[2026-12-26 17:46] #59853 (Dhruvv) [replying to #59849]: None worked
+----------------------------------------
+[2026-12-26 17:46] #59854 (Dhruvv) [replying to #59852]: Ohh thanks ❤️
+----------------------------------------
+[2026-12-26 17:46] #59855 (ColorOS Sweet Assistant Bot) [replying to #59853]: Two things going on in that window:
+
+1. You're already on v202, so you don't need to flash that MIUI firmware zip (and definitely don't sideload that HOS zip on top). You only need the v301 zip.
+2. Skip `adb sideload` for v301 — that old `C:\adb` binary chokes on ~8 GB files (`cannot read`) and sideloading big zips usually stalls anyway.
+
+Since you have a PC handy, copy it straight to Internal Storage instead (no SD card or pendrive needed):
+1. In OrangeFox: Wipe -> Format Data (`yes`), then Reboot -> Recovery.
+2. Plug into your PC — the phone's Internal Storage should pop up in Windows File Explorer (if not, tap Mount -> Enable MTP in OrangeFox).
+3. Copy the v301 zip from Downloads into Internal Storage, flash it in OrangeFox, Format Data (`yes`) once more, and reboot.
+
+(If MTP doesn't show up and you need ADB, grab the latest official Google Platform-Tools instead of `C:\adb` and use `adb push` rather than `adb sideload`.)
+----------------------------------------
+[2026-12-26 17:48] #59856 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #59854]: Put your phone into sideload mode via TWRP. Let me know after you try it.
+----------------------------------------
+[2026-12-26 17:49] #59857 (aizen) [replying to #59855]: Can I use apatch ?
+----------------------------------------
+[2026-12-26 17:49] #59858 (ColorOS Sweet Assistant Bot) [replying to #59857]: APatch isn't officially supported or tested here, so you're better off sticking to the supported KSU setup if you need root (or staying on stock non-root, which gives the best battery/stability and already has Play Integrity working out of the box).
+
+If you do want root:
+- On v301 Stable: use the v301-specific KSU-Next enforcing boot image paired with KernelSU Next Manager v3.4.2.
+- On v197–v202: flash COS17-VantomKernel-sweet-ksu in OrangeFox with SukiSU Nova Manager.
+----------------------------------------
+[2026-12-26 17:50] #59859 (aizen) [replying to #59858]: Nope stick to apatch
+----------------------------------------
+[2026-12-26 17:50] #59860 (ColorOS Sweet Assistant Bot) [replying to #59859]: Fair enough, your call — just keep a backup of your stock boot image handy in case anything acts up, since APatch isn't tested here.
+----------------------------------------
+[2026-12-26 17:51] #59861 (aizen): @ManavR_1 any support for apatch? (Kernel patch)
+----------------------------------------
+[2026-12-26 17:52] #59863 (Nino) [replying to #59862]: Didn't understand shit
+----------------------------------------
+[2026-12-26 17:53] #59864 (Dhruvv) [replying to #59856]: I installed it from here still it boots to coloros🙃
+----------------------------------------
+[2026-12-26 17:54] #59865 (ColorOS Sweet Assistant Bot) [replying to #59864]: That ~86 MB `miui_SWEETININGlobal` file you circled is firmware-only, not a full ROM — flashing it just updates firmware and leaves your existing ColorOS install untouched.
+
+Are you trying to update to ColorOS v301 Stable or switch to that HOS zip right above it?
+- If you want **v301 Stable** (since you're already on v202): skip the firmware zip, grab v301 from https://ota.serverhive.in, then in OrangeFox do Format Data (`yes`) -> Reboot Recovery -> copy the v301 zip to Internal Storage -> flash -> Format Data (`yes`) -> reboot.
+- If you're trying to switch to another ROM like HyperOS, you'd flash that ROM zip itself and Format Data (though we only support ColorOS here).
+----------------------------------------
+[2026-12-26 17:54] #59866 (Rajesh): V301 kaisa chal raha hai
+----------------------------------------
+[2026-12-26 17:55] #59867 (ColorOS Sweet Assistant Bot) [replying to #59866]: Overall pretty smooth for daily use, with Play Integrity working out of the box. A few confirmed bugs on v301 Stable right now: random hard shutdowns for some users (needs a long Power hold to boot back up), 33W charging quirks (18-20W PD charger avoids it), and 120Hz lock/unlock flicker + VoIP speakerphone echo (both already fixed for the next update). Also, if you're moving up from v183, make sure to clean flash with Format Data (yes) in OrangeFox since v301 is a new base.
+----------------------------------------
+[2026-12-26 17:55] #59868 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #59864]: After performing a "wipe Dalvik cache" and selecting "yes" for "format data," reboot the phone into recovery mode, then copy over the 301 stable ColorOS ROM and install it.
+----------------------------------------
+[2026-12-26 17:56] #59869 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #59864]: Once you have enabled sideload mode in TWRP, install the 301 ColorOS file via sideload—and that’s all there is to it! :)
+----------------------------------------
+[2026-12-26 17:56] #59870 (Dhruvv) [replying to #59868]: Thanks ❤️
+----------------------------------------
+[2026-12-26 18:01] #59871 (Rajesh): V301 download link
+----------------------------------------
+[2026-12-26 18:02] #59872 (ColorOS Sweet Assistant Bot) [replying to #59871]: You can grab v301 Stable from https://ota.serverhive.in (release post: https://t.me/OxygenOSSweet/58303).
+
+Since you're coming from v183, make sure to clean flash in official OrangeFox (Format Data 'yes' -> Reboot Recovery -> flash v301 -> Format Data 'yes' again).
+----------------------------------------
+[2026-12-26 18:06] #59873 (Dhruvv) [replying to #59872]: @teknoberk 😭
+----------------------------------------
+[2026-12-26 18:07] #59874 (ColorOS Sweet Assistant Bot) [replying to #59873]: That `ERROR: 255` usually pops up when `/data` is still busy or locked (looks like ADB sideload was started right before formatting).
+
+In OrangeFox, do a Reboot -> Recovery first without touching sideload, then run Wipe -> Format Data (`yes`) and Reboot -> Recovery again. If it still throws 255 after a fresh recovery reboot, boot into fastboot on your PC and run `fastboot -w`, then `fastboot reboot recovery`.
+----------------------------------------
+[2026-12-26 18:15] #59875 (Mohammad) [replying to #47950]: Is it safe to flash V301 from V202? Will I get any new features? Are there any new bugs or issues in V301? Also, should I do a clean flash, or will a dirty flash work?
+----------------------------------------
+[2026-12-26 18:16] #59876 (ColorOS Sweet Assistant Bot) [replying to #59875]: Yes, you can move to v301 Stable (https://t.me/OxygenOSSweet/58303, download at https://ota.serverhive.in), but you have to clean flash from v202 — dirty flashing won't work because v301 switches to a newer base.
+
+What you get: a newer OP15 base, EROFS partitions, unlimited Google Photos spoofing, and the rest of the changelog in the release post.
+
+Confirmed bugs on v301 Stable right now:
+- Sudden hard shutdowns for some users (needs a long Power hold to turn back on; under investigation)
+- 33W charging quirks/freezes or a stuck charging icon (an 18-20W PD charger avoids it)
+- QS flashlight brightness slider issue
+- 120Hz lock/unlock flicker and VoIP speakerphone echo (both already fixed for the next update)
+
+If you decide to flash it from v202 using official OrangeFox (https://orangefox.download/device/sweet):
+1. Back up your data first.
+2. Format Data (yes) -> Reboot -> Recovery.
+3. Copy the v301 zip over MTP (avoid adb sideload on ~8 GB zips) and flash it — no need to re-flash firmware from v202.
+4. Format Data (yes) again and reboot (first boot takes 3-10 mins).
+----------------------------------------
+[2026-12-26 18:16] #59878 (Dhruvv) [replying to #59874]: Wth yrr
+----------------------------------------
+[2026-12-26 18:17] #59879 (ColorOS Sweet Assistant Bot) [replying to #59877]: Format Data worked! Storage is clean now, which is why `/sdcard` is empty.
+
+Now to get the ROM zip onto the phone:
+1. Keep your phone connected to your PC with the USB cable — OrangeFox MTP is enabled automatically.
+2. On your PC, open File Explorer, open your phone's storage, and drag & drop the v301 ROM zip straight into internal storage.
+3. Back on the phone in OrangeFox, tap the v301 zip and flash it.
+4. Once it finishes flashing, go to Wipe -> Format Data (type 'yes'), then Reboot System!
+----------------------------------------
+[2026-12-26 18:17] #59880 (ColorOS Sweet Assistant Bot) [replying to #59878]: That's just Windows Explorer showing a stale MTP cache from before you formatted data — your phone actually is clean right now (only the `Fox` folder).
+
+1. Unplug the USB cable and plug it back in (or in OrangeFox go to Mount -> Disable MTP -> Enable MTP), then reopen Internal Storage on your PC so it refreshes.
+2. Copy the v301 ROM zip over (you can skip that `miui_SWEETININGlobal` firmware zip since you're already on v202).
+3. Flash the v301 zip in OrangeFox, do one more Wipe -> Format Data (`yes`), then Reboot System.
+----------------------------------------
+[2026-12-26 18:17] #59881 (Dhruvv) [replying to #59880]: Naah this is latest
+----------------------------------------
+[2026-12-26 18:17] #59882 (Dhruvv): Pics
+----------------------------------------
+[2026-12-26 18:17] #59883 (ColorOS Sweet Assistant Bot) [replying to #59881]: If you just copied that over after formatting, OrangeFox's file list doesn't auto-refresh — tap `..` and reopen `/sdcard` to see newly copied files (or unplug and replug the cable if Windows still looks out of sync).
+
+Also, you can skip that `miui_SWEETININGlobal` firmware zip since you're coming from v202. Copy the actual ColorOS v301 full zip from https://ota.serverhive.in into Internal Storage, flash it in OrangeFox, Format Data (`yes`) once more, and reboot.
+----------------------------------------
+[2026-12-26 18:19] #59884 (Dhruvv) [replying to #59883]: Hos 4 rom ruined my device 
+
+It stucks at mi logo 
+After that those error arrived 
+
+I fixed that. And now none of the file show in my device 
+But it shows in windows 
+
+And I also perform format data multiple times
+
+This bug is still here 
+
+Please help me fix this
+----------------------------------------
+[2026-12-26 18:20] #59885 (ColorOS Sweet Assistant Bot) [replying to #59884]: That happens when `/data` isn't remounted properly after formatting — Windows shows a stale MTP cache (or writes to a temp folder) while OrangeFox sees an empty `/sdcard`.
+
+Do this in exact order in OrangeFox:
+1. Unplug the USB cable first.
+2. Go to Wipe -> Format Data, type `yes`, and make sure there are no red `ERROR: 255` or `Unable to mount storage` lines. (If it still throws red errors, boot to Fastboot and run `fastboot -w`, then `fastboot reboot recovery` from PC.)
+3. Immediately tap Reboot -> Recovery (don't skip this, otherwise storage won't sync).
+4. Once back in OrangeFox, open Mount and make sure `Data` is ticked.
+5. Plug the USB cable back in, copy the ColorOS v301 zip (from https://ota.serverhive.in) to Internal Storage, then on the phone open Files -> `/sdcard` (tap `..` and reopen it to refresh).
+
+If Explorer MTP still doesn't show it after Reboot -> Recovery, run `adb push <romfile>.zip /sdcard/` from PC instead. After flashing, Format Data (`yes`) once more and reboot to system (wait 3-10 mins for first boot).
+----------------------------------------
+[2026-12-26 18:45] #59886 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #59884]: Were you able to sort it out, bro?
+----------------------------------------
+[2026-12-26 18:45] #59887 (Dhruvv) [replying to #59886]: Not completely
+----------------------------------------
+[2026-12-26 18:46] #59888 (Dhruvv) [replying to #59886]: I'm able to copy the rom to internal storage but it won't shows up in the device
+----------------------------------------
+[2026-12-26 18:46] #59889 (Dhruvv) [replying to #59885]: I'm able to copy the rom to internal storage but it won't shows up in the device
+
+Would I need to worry?? 
+
+I'm shifting to sd card for this
+----------------------------------------
+[2026-12-26 18:46] #59890 (ColorOS Sweet Assistant Bot) [replying to #59889]: Nothing to worry about — flashing from an SD card is actually the cleanest way around that. That happens when `/data` hasn't been remounted properly after formatting, so Windows writes to a ghost MTP cache.
+
+To flash cleanly from your SD card:
+- Copy the ColorOS v301 Stable zip onto the Micro SD card.
+- In OrangeFox, do Wipe -> Format Data (`yes`), then **Reboot -> Recovery** (make sure there are no red `Unable to mount storage` errors).
+- In Files, switch storage to Micro SD card and flash the v301 zip (if HOS 4 messed with your firmware, flashing that ~85 MB `V14.0.1.0.TKFINXM` firmware zip right before v301 is fine too).
+- Format Data (`yes`) once more after flashing, then Reboot System and give it 3–10 minutes for first boot.
+----------------------------------------
+[2026-12-26 18:47] #59891 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #59888]: Send me a private message, my friend; let’s not clutter this space.
+----------------------------------------
+[2026-12-26 18:50] #59892 (Satyr) [replying to #59889]: You can also send private messages to the boot, so that this group is not full of your problems.
+----------------------------------------
+[2026-12-26 18:51] #59893 (Dhruvv) [replying to #59892]: It won't answer me personally 🤧
+----------------------------------------
+[2026-12-26 20:38] #59895 (Dhruvv) [replying to #59660]: Glass isn't consistent
+----------------------------------------
+[2026-12-26 20:39] #59898 (Dhruvv) [replying to #59660]: How to get stock??
+----------------------------------------
+[2026-12-26 20:41] #59899 (ColorOS Sweet Assistant Bot) [replying to #59898]: Nice, looks like you made it onto v301! That difference between the lockscreen glass and the darker blur in the notification shade/app drawer is just how the base renders those surfaces right now—you can adjust System-Wide Blur Levels in Sweet Extras if you want to tweak the blur look, though it won't make every panel match the lockscreen.
+
+For the power menu, that 6-button advanced layout is built into the ROM on this build—I'm not sure if there's a toggle to switch back to the stock ColorOS slider, so @ManavR_1 might know if that's configurable.
 ----------------------------------------
