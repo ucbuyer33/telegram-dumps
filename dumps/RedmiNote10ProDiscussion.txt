@@ -15955,7 +15955,7 @@ You can retrieve these notes by using `/get notename`, or `#notename`
 ----------------------------------------
 [2025-01-10 17:44] #2464127 (D🅸🅿) [replying to #2464126]: Support group
 ----------------------------------------
-[2025-01-10 17:46] #2464129 (onyx): Bro give me link firmware plis😁
+[2025-01-10 17:46] #2464129 (zi'): Bro give me link firmware plis😁
 ----------------------------------------
 [2025-01-10 17:46] #2464130 (RedmiNote10ProDiscussion): Anyone want mi account with bootloaderunlock permissions ??
 ----------------------------------------
@@ -170701,7 +170701,7 @@ Abusive and Toxic
 ----------------------------------------
 [2025-05-15 18:10] #2546780 (RedmiNote10ProDiscussion) [replying to #2546778]: Nice
 ----------------------------------------
-[2025-05-15 18:15] #2546781 (onyx): Bro send link disable thermal plis🙏
+[2025-05-15 18:15] #2546781 (zi'): Bro send link disable thermal plis🙏
 ----------------------------------------
 [2025-05-15 18:25] #2546783 (😭😅🤣😂): screen brightness fix hyper os a15
 ----------------------------------------
@@ -323760,7 +323760,7 @@ These steps should be followed accordingly otherwise your problem may not be fix
 ----------------------------------------
 [2025-08-18 18:02] #2637815 (Ale) [replying to #2637809]: Also u will need to add lsposed module
 ----------------------------------------
-[2025-08-18 18:02] #2637816 (onyx) [replying to #2637814]: Tysm bro😎
+[2025-08-18 18:02] #2637816 (zi') [replying to #2637814]: Tysm bro😎
 ----------------------------------------
 [2025-08-18 18:02] #2637818 (Harmless) [replying to #2637804]: ok wait
 ----------------------------------------
@@ -817547,4 +817547,95 @@ Format data
 [2026-12-25 21:46] #2929738 (H): Could anyone tell when the 12.5 official evolution x will be published for sweet 🙏❤️
 ----------------------------------------
 [2026-12-25 22:47] #2929739 (Rino) [replying to #2929691]: Kk bro, thnx, it won't relock bootloader, ryt?
+----------------------------------------
+[2026-12-25 22:48] #2929740 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #2929739]: Ofc no
+----------------------------------------
+[2026-12-25 23:52] #2929743 (Ale): I just don't find a rule to warn u or ban u
+----------------------------------------
+[2026-12-25 23:52] #2929744 (Ale): But not weird shit here [ZeRo💤♐](tg://user?id=5641823830)
+----------------------------------------
+[2026-12-25 23:53] #2929746 (Rose) [replying to #2929745]: Added 1 blocklist filters in `Redmi Note 10 Pro | Discussion`:
+- `*threads.com*`
+----------------------------------------
+[2026-12-26 00:51] #2929747 (HasX): heyy~
+----------------------------------------
+[2026-12-26 00:51] #2929748 (HasX): yall
+----------------------------------------
+[2026-12-26 00:51] #2929749 (HasX): throw me a
+----------------------------------------
+[2026-12-26 00:51] #2929750 (HasX): MiuiCam apk
+----------------------------------------
+[2026-12-26 01:53] #2929751 (N.E.O.P): Any solution
+----------------------------------------
+[2026-12-26 02:27] #2929754 (~rudra© ™ (remind for study)) [replying to #2929737]: Which rom
+----------------------------------------
+[2026-12-26 02:43] #2929755 (Briant): Have solution? IM using rn Rom project infinity 4.0 and then stuck like that
+----------------------------------------
+[2026-12-26 03:03] #2929756 (Mritunjay): #about_erofs_or_ext4_and_recoveries
+----------------------------------------
+[2026-12-26 03:03] #2929757 (Rose) [replying to #2929756]: "EROFS (Enhanced Read-Only File System) is a modern immutable (read-only) file system for the Linux kernel."
+
+"ext4 (fourth extended filesystem) is a journaling file system for Linux."
+
+As they're both different types of file system, you shouldn't install wrong types of recoveries if the rom requires a certain one.
+For A16/17, most roms requires the new OrangeFox 12.X official recovery, while A15 or older may require OrangeFox 11.7 (By aryan) or TWRP (A13 or lower, or if the rom specifies it).
+NOTE: Roms made by stahed requires OrangeFox 11.7
+
+Now, keep in mind that you can't modify system partitions with EROFS, while you can do it freely with ext4. If you're going to use OrangeFox 11.7, you will see there's two versions, EROFS COMPRESSION and NON EROFS. If the roms specifies it's EROFS. install the EROFS COMPRESSION one, if the rom specifies it's NON EROFS, or EXT4, install the NON EROFS one so you don't have weird bugs like "There's no enough space to install this app." "App not installed" "You can't download this video" etc. You can use OrangeFox with Android 16 and even 17, but if you want to use TWRP, make sure to use it on A13 or A14 at max, or you can brick your phone.
+----------------------------------------
+[2026-12-26 04:05] #2929762 (Xiaomi Geeks Bot) [replying to #2929761]: **Latest Redmi Note 10 Pro / Pro Max** (`sweetin`) **MIUI Official Fastboot ROMs**
+----------------------------------------
+[2026-12-26 04:19] #2929763 (Funny Bunny): Any module to prevent charging disconnect loop in LN 8K charging driver SWEET ?
+----------------------------------------
+[2026-12-26 04:20] #2929764 (Funny Bunny): I am not asking for a fast charging module I just want stable charging.
+----------------------------------------
+[2026-12-26 04:20] #2929766 (Rose) [replying to #2929765]: List of notes in Redmi Note 10 Pro | Discussion:
+ - `about_erofs_or_ext4_and_recoveries`
+ - `battery_health`
+ - `best_rom`
+ - `camera_tint_fix`
+ - `codename_confusion`
+ - `custom_dns`
+ - `faq`
+ - `fix_cant_install_apps`
+ - `fix_storage_corrupted_miui`
+ - `fix_this_device_is_locked_message`
+ - `flashing`
+ - `gapps`
+ - `improve_audio_aosp`
+ - `integrity_fix`
+ - `magisk`
+ - `playstore_for_cn_roms`
+ - `recoveries`
+ - `region_groups`
+ - `rn10pro_extras`
+ - `windows_driver`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-26 04:22] #2929767 (Funny Bunny): Does anyone know about it ?
+----------------------------------------
+[2026-12-26 04:34] #2929768 (Ale) [replying to #2929750]: These guys are rebels
+----------------------------------------
+[2026-12-26 04:35] #2929769 (Ale): Sadly I have leica
+----------------------------------------
+[2026-12-26 04:35] #2929770 (Ale): And I can't really flash miui to give u the apk
+----------------------------------------
+[2026-12-26 05:17] #2929773 (SARIEL) [replying to #2829488]: Es buena para gaming?
+----------------------------------------
+[2026-12-26 05:37] #2929775 (ZED™): #integrity_fix
+----------------------------------------
+[2026-12-26 05:37] #2929776 (Rose) [replying to #2929775]: **Integrity Fix**
+1. Install these modules:
+• Install [NoMount](https://github.com/maxsteeel/nomount) (optional)
+• Install [Zygisk next](https://github.com/Dr-TSNG/ZygiskNext)
+• Install [Integrity Box](https://github.com/MeowDump/Integrity-Box)
+
+2. Do this:
+• Click action button on integrity box,
+• Done
+
+Notes:
+• **Not guaranteed that it will work on every rom**
+
+Credits: @Robcodemax
 ----------------------------------------
