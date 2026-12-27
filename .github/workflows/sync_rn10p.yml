@@ -1,9 +1,12 @@
 name: Sync Redmi Note 10 Pro Channels
 on:
   schedule:
-    # Offset by 15 minutes so it does not collide with sync.yml using the same STRING_SESSION
     - cron: "15 */6 * * *"
   workflow_dispatch:
+
+concurrency:
+  group: telegram-dumps-sync
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -27,7 +30,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add dumps/RedmiNote10ProChannel.txt dumps/RedmiNote10ProDiscussion.txt
+          git add dumps/RedmiNote10ProChannel.* dumps/RedmiNote10ProDiscussion.*
           if ! git diff --cached --quiet; then
             git commit -m "Update RN10P channel dumps"
             git pull --rebase origin main
