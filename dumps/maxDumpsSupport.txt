@@ -31,6 +31,9 @@ CREDITS:
 @ dulquersalmaan22
 @ MasMasBertelur
 ----------------------------------------
+[2026-08-23 18:03] [Topic #14] #7024 (maxDumpsSupport): 
+[Attachment: KernelSU_Next_v3.3.0-spoofed_33214-release.apk (9.7 MB)]
+----------------------------------------
 [2026-08-23 18:12] [General] #7025 (maxDumpsSupport) [replying to #6479]: What is this use for ?
 ----------------------------------------
 [2026-08-23 18:52] [General] #7026 (𝙅𝙤𝙝𝙣): Anyone flashed HyperOS 4 port ?
@@ -368,6 +371,9 @@ I'm on hyperos 3 android 16
 ----------------------------------------
 [2026-08-25 04:59] [General] #7268 (𝙅𝙤𝙝𝙣): Downloaded saar
 ----------------------------------------
+[2026-08-25 05:01] [General] #7270 (kudo.): 
+[Attachment: FixDRM_HotSpot.zip (2.0 MB)]
+----------------------------------------
 [2026-08-25 05:01] [General] #7271 (kudo.) [replying to #7270]: Things to have on mind, using this will delete the fingerprint and couldn't register a new one.
 
 **Flash via Recovery if you want to use it.**
@@ -384,7 +390,11 @@ I'm on hyperos 3 android 16
 ----------------------------------------
 [2026-08-25 09:55] [General] #7279 (Tin): who is anyone use this?
 ----------------------------------------
+[2026-08-25 09:55] [General] #7280 (Tin): 
+[Attachment: FixDRM_HotSpot.zip (2.0 MB)]
+----------------------------------------
 [2026-08-25 11:16] [General] #7281 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #7273]: Flash in magisk or ksu
+[Attachment: chmod 731-fixedthemereset.zip (3 KB)]
 ----------------------------------------
 [2026-08-25 11:55] [General] #7283 (.): This problem happened in hos 4
 ----------------------------------------
@@ -407,12 +417,16 @@ I'm on hyperos 3 android 16
 [2026-08-25 14:31] [General] #7292 (kudo.) [replying to #7291]: Maybe
 ----------------------------------------
 [2026-08-25 16:56] [Topic #14] #7294 (maxDumpsSupport): Fingerprint problem solved. Reflash via Recovery (OFOX)
+[Attachment: FixDRM_HotSpot.zip (2.0 MB)]
 ----------------------------------------
 [2026-08-25 16:58] [General] #7296 (maxDumpsSupport): Fingerprint problem solved. Reflash via Recovery (OFOX)
+[Attachment: FixDRM_HotSpot.zip (2.0 MB)]
 ----------------------------------------
 [2026-08-25 23:03] [Topic #14] #7301 (maxDumpsSupport): Vibrator fix. Flash via Recovery (OFOX)
+[Attachment: VibratorBridge_Fix_sweet_HOS4.zip (296 KB)]
 ----------------------------------------
 [2026-08-25 23:04] [General] #7303 (maxDumpsSupport): Vibrator fix. Flash via Recovery (OFOX)
+[Attachment: VibratorBridge_Fix_sweet_HOS4.zip (296 KB)]
 ----------------------------------------
 [2026-08-25 23:49] [General] #7305 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #7303]: Vibrations are working now lessgoo
 ----------------------------------------
@@ -473,6 +487,12 @@ I'm on hyperos 3 android 16
 [2026-08-26 16:59] [General] #7346 (Funny Bunny): Gonna download the rom.
 ----------------------------------------
 [2026-08-26 17:00] [General] #7347 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #7345]: Yeah and make sure to flash the vibration fix module. Max will release the AOD fix as well
+----------------------------------------
+[2026-08-26 17:15] [Topic #14] #7348 (maxDumpsSupport): 
+[Attachment: AOD_Fix_HOS4.zip (135 KB)]
+----------------------------------------
+[2026-08-26 17:16] [General] #7350 (maxDumpsSupport): 
+[Attachment: AOD_Fix_HOS4.zip (135 KB)]
 ----------------------------------------
 [2026-08-26 17:17] [General] #7353 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #7350]: Flash in recovery?
 ----------------------------------------
@@ -632,8 +652,10 @@ Also try resetting API settings for network...
 [2026-08-27 15:12] [General] #7462 (seif) [replying to #7414]: tried it on 3.0.0.11 and worked fine
 ----------------------------------------
 [2026-08-27 17:53] [Topic #14] #7466 (maxDumpsSupport): Fix video playback on Telegram, X and Instagram (possibly). Flash via recovery
+[Attachment: FixVideos_X_Tg_Ig.zip (163 KB)]
 ----------------------------------------
 [2026-08-27 17:54] [General] #7468 (maxDumpsSupport): Fix video playback on Telegram, X and Instagram (possibly). Flash via recovery
+[Attachment: FixVideos_X_Tg_Ig.zip (163 KB)]
 ----------------------------------------
 [2026-08-27 18:10] [General] #7471 (Baraa#404) [replying to #7468]: Have anyone testing this module
 ----------------------------------------
@@ -644,8 +666,10 @@ Also try resetting API settings for network...
 [2026-08-27 18:21] [General] #7475 (Baraa#404) [replying to #7473]: Bro is legend is should be working at xiaomi better that there dump devs
 ----------------------------------------
 [2026-08-27 18:32] [Topic #14] #7478 (maxDumpsSupport): Improvements in RAM management and resources. Before installing, make a backup of the most important things you have in the internal storage. Flash vía recovery
+[Attachment: Sweet_RAM_Tune_Flush_sweet_HOS4.zip (130 KB)]
 ----------------------------------------
 [2026-08-27 18:34] [General] #7480 (maxDumpsSupport): Improvements in RAM management and resources. Before installing, make a backup of the most important things you have in the internal storage. Flash vía recovery
+[Attachment: Sweet_RAM_Tune_Flush_sweet_HOS4.zip (130 KB)]
 ----------------------------------------
 [2026-08-27 20:12] [General] #7484 (Baraa#404) [replying to #7480]: Beastttt
 ----------------------------------------
@@ -679,6 +703,9 @@ Also, try resetting api
 [2026-08-28 01:06] [General] #7503 (kudo.): Let me give something can you try
 ----------------------------------------
 [2026-08-28 01:06] [General] #7504 (kudo.): Before it
+----------------------------------------
+[2026-08-28 01:06] [General] #7505 (kudo.): 
+[Attachment: Astrid.zip (130 KB)]
 ----------------------------------------
 [2026-08-28 01:07] [General] #7508 (kudo.) [replying to #7507]: Modified Module for the same situation, flash via recovery
 ----------------------------------------
@@ -818,6 +845,9 @@ It's clean
 [2026-08-29 02:55] [General] #7633 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #7632]: Daym cool setup
 ----------------------------------------
 [2026-08-29 02:56] [General] #7634 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): Which control center plugin btw?
+----------------------------------------
+[2026-08-29 02:57] [General] #7635 (Tin): 
+[Attachment: EGLife Plugin 108 HyperOS4_A17.apk (25.9 MB)]
 ----------------------------------------
 [2026-08-29 04:48] [General] #7636 (Ash): The new HOS4 rom lacks quick share feature can someone provide me any modules to fix that!
 ----------------------------------------
@@ -1025,6 +1055,7 @@ I had to flash hybrid mount and flash Koairos AGAIN before it worked. By then I 
 [2026-09-01 21:06] [General] #7798 (☕ ☕): I installed this and the phone turns on and off.
 ----------------------------------------
 [2026-09-01 21:06] [General] #7799 (☕ ☕): Fix video playback on Telegram, X and Instagram (possibly). Flash via recovery
+[Attachment: FixVideos_X_Tg_Ig.zip (163 KB)]
 ----------------------------------------
 [2026-09-01 21:07] [General] #7800 (☕ ☕): I flashed from recovery
 ----------------------------------------
@@ -1033,6 +1064,9 @@ I had to flash hybrid mount and flash Koairos AGAIN before it worked. By then I 
 [2026-09-01 21:31] [General] #7803 (☕ ☕): Same
 ----------------------------------------
 [2026-09-01 22:52] [General] #7804 (Dul@m@n) [replying to #7802]: Hopefully be build will come soon, maybe
+----------------------------------------
+[2026-09-02 00:19] [General] #7807 (Astrid 💚): 
+[Attachment: Astrid.zip (130 KB)]
 ----------------------------------------
 [2026-09-02 00:20] [General] #7808 (Astrid 💚) [replying to #7807]: @Omer72828w9 Flash this to fix the problem
 ----------------------------------------
@@ -1099,6 +1133,12 @@ I had to flash hybrid mount and flash Koairos AGAIN before it worked. By then I 
 [2026-09-02 05:00] [General] #7863 (Sweet _Destroyer) [replying to #7862]: They are not for sweet
 ----------------------------------------
 [2026-09-02 05:14] [General] #7864 (Kris): Can it be made to be as fast as HOS1?
+----------------------------------------
+[2026-09-02 07:17] [General] #7865 (FANO56): 
+[Attachment: Hos4NewLauncherPatched.apk (70.3 MB)]
+----------------------------------------
+[2026-09-02 07:17] [General] #7866 (FANO56): 
+[Attachment: WeatherPatchedHOS4.apk (37.4 MB)]
 ----------------------------------------
 [2026-09-02 07:30] [General] #7869 (FANO56): Hos4
 ----------------------------------------
@@ -1281,6 +1321,7 @@ Join:
 [Channel 1](https://t.me/GettheFuckoutofhear) | [Channel 2](https://t.me/TenseiMods) | [Group](https://t.me/+IiPex96EF2ljMDU1)
 
 By: @getthefckoutofheree
+[Attachment: TenSeiMods-Kernel-sweet-In.zip (20.3 MB)]
 ----------------------------------------
 [2026-09-03 17:25] [General] #7973 (𝙅𝙤𝙝𝙣): This Tensei kernel isn't booting on ColorOS 16.0.5 (GLOBAL)
 ----------------------------------------
@@ -1380,6 +1421,9 @@ CREDITS:
 @ dulquersalmaan22
 @ MasMasBertelur
 ----------------------------------------
+[2026-09-04 23:36] [Topic #14] #8011 (maxDumpsSupport): 
+[Attachment: KaoriosToolbox_HOS4(sweet).zip (41.6 MB)]
+----------------------------------------
 [2026-09-04 23:38] [General] #8013 (maxDumpsSupport): #HyperOS #Port #CN #Sweet #Sweetin #V2
 
 HyperOS 4 | Android 17
@@ -1423,7 +1467,7 @@ CREDITS:
 ----------------------------------------
 [2026-09-04 23:56] [General] #8022 (maxDumpsSupport) [replying to #8021]: This time it was about adding fixes together, improving fluidity, RAM management depending on the device (6 or 8 GB RAM), and a few other things I forgot
 ----------------------------------------
-[2026-09-04 23:57] [General] #8023 (Nodessa.) [replying to #8022]: Kiubo max, como va todo?
+[2026-09-04 23:57] [General] #8023 (Lt.) [replying to #8022]: Kiubo max, como va todo?
 ----------------------------------------
 [2026-09-04 23:57] [General] #8024 (maxDumpsSupport): In my opinion, I think it's the best version they could make
 ----------------------------------------
@@ -1431,15 +1475,15 @@ CREDITS:
 ----------------------------------------
 [2026-09-04 23:58] [General] #8028 (maxDumpsSupport) [replying to #8023]: Bien mi Bro y tú?
 ----------------------------------------
-[2026-09-04 23:58] [General] #8029 (Nodessa.) [replying to #8028]: Pasando por aquí, como buen curioso jajajajaj
+[2026-09-04 23:58] [General] #8029 (Lt.) [replying to #8028]: Pasando por aquí, como buen curioso jajajajaj
 ----------------------------------------
 [2026-09-04 23:59] [General] #8030 (maxDumpsSupport) [replying to #8029]: Harás crossport? Xd
 ----------------------------------------
-[2026-09-04 23:59] [General] #8031 (Nodessa.) [replying to #8030]: Pensando mejor, estoy es viendo que tanto necesita HOS 4 para funcionar en mi perol
+[2026-09-04 23:59] [General] #8031 (Lt.) [replying to #8030]: Pensando mejor, estoy es viendo que tanto necesita HOS 4 para funcionar en mi perol
 ----------------------------------------
 [2026-09-05 00:03] [General] #8032 (maxDumpsSupport) [replying to #8031]: Cierto, el tuyo es mtk
 ----------------------------------------
-[2026-09-05 00:04] [General] #8033 (Nodessa.) [replying to #8032]: Jjjjj, ya emerald lo puede mover, pero estoy es pensando por mi tecno xdxd
+[2026-09-05 00:04] [General] #8033 (Lt.) [replying to #8032]: Jjjjj, ya emerald lo puede mover, pero estoy es pensando por mi tecno xdxd
 ----------------------------------------
 [2026-09-05 00:07] [General] #8034 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #8026]: Okay sar thanks for the info 🙂‍↕️
 ----------------------------------------
@@ -1463,7 +1507,7 @@ CREDITS:
 ----------------------------------------
 [2026-09-05 01:31] [General] #8049 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): It's smooth like butter
 ----------------------------------------
-[2026-09-05 02:00] [General] #8052 (Nodessa.) [replying to #8051]: https://t.me/maxDumpsSupport/1/8026
+[2026-09-05 02:00] [General] #8052 (Lt.) [replying to #8051]: https://t.me/maxDumpsSupport/1/8026
 ----------------------------------------
 [2026-09-05 02:01] [General] #8055 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #8054]: Nope
 ----------------------------------------
@@ -1523,6 +1567,7 @@ And with this, just restart, that's the steps that I do all time
 [2026-09-05 03:19] [General] #8086 (kudo.) [replying to #8085]: No, I install it via SD Card
 ----------------------------------------
 [2026-09-05 04:05] [General] #8091 (AwayFromOxygenOS): Improvements in RAM management and resources. Before installing, make a backup of the most important things you have in the internal storage. Flash vía recovery
+[Attachment: Sweet_RAM_Tune_Flush_sweet_HOS4.zip (130 KB)]
 ----------------------------------------
 [2026-09-05 04:05] [General] #8092 (AwayFromOxygenOS) [replying to #8091]: Can i use this on coloros port?
 ----------------------------------------
@@ -1575,6 +1620,9 @@ And with this, just restart, that's the steps that I do all time
 [2026-09-05 06:14] [General] #8123 (Funny Bunny) [replying to #8122]: Lets wait for other indian users to confirm this problem.
 ----------------------------------------
 [2026-09-05 06:47] [General] #8125 (AwayFromOxygenOS): How to make recovery flashable module like this
+----------------------------------------
+[2026-09-05 06:47] [General] #8126 (AwayFromOxygenOS): 
+[Attachment: KaoriosToolbox_HOS4(sweet).zip (41.6 MB)]
 ----------------------------------------
 [2026-09-05 06:47] [General] #8127 (AwayFromOxygenOS): How to make recovery flashable module like this
 ----------------------------------------
@@ -1969,6 +2017,9 @@ Make sure to use App vault mod alongside to make premium widgets work fine.
 ----------------------------------------
 [2026-09-05 11:13] [General] #8317 (AwayFromOxygenOS) [replying to #8314]: Phone pe kr raha
 ----------------------------------------
+[2026-09-05 11:13] [General] #8318 (AwayFromOxygenOS): 
+[Attachment: KaoriosToolbox_HOS4(sweet).zip (41.6 MB)]
+----------------------------------------
 [2026-09-05 11:16] [General] #8320 (AwayFromOxygenOS): Better than miui12 stock 😆😆😆
 ----------------------------------------
 [2026-09-05 11:20] [General] #8321 (Sweet _Destroyer) [replying to #8316]: Pretty icons
@@ -1988,6 +2039,7 @@ Make sure to use App vault mod alongside to make premium widgets work fine.
 [2026-09-05 12:12] [General] #8329 (! DARK): Pls help
 ----------------------------------------
 [2026-09-05 12:15] [General] #8330 (kudo.): MIUIAICR.apk
+[Attachment: MIUIAICR.apk (168.9 MB)]
 ----------------------------------------
 [2026-09-05 12:15] [General] #8331 (kudo.) [replying to #8329]: Try this, maybe could help
 ----------------------------------------
@@ -2076,6 +2128,9 @@ But I found out that I can backup settings with MIUI and restore after fishing s
 [2026-09-05 13:33] [General] #8411 (Sweet _Destroyer): **New HyperOS 4 CN Themes __"璟"__ bak file**
 ----------------------------------------
 [2026-09-05 13:35] [General] #8412 (AwayFromOxygenOS) [replying to #8410]: Yes but 4g volte calls not working
+----------------------------------------
+[2026-09-05 13:35] [General] #8413 (Sweet _Destroyer): 
+[Attachment: EGLife Plugin 108 HyperOS4_A17.apk (25.9 MB)]
 ----------------------------------------
 [2026-09-05 13:35] [General] #8414 (AwayFromOxygenOS): Airtel uses 2g 3g for calling
 ----------------------------------------
@@ -2325,6 +2380,9 @@ Only maintainer can add this
 ----------------------------------------
 [2026-09-05 14:13] [General] #8563 (☕ ☕): Are we installing this from recovery?
 ----------------------------------------
+[2026-09-05 14:13] [General] #8564 (☕ ☕): 
+[Attachment: KaoriosToolbox_HOS4(sweet).zip (41.6 MB)]
+----------------------------------------
 [2026-09-05 14:17] [General] #8567 (𝙅𝙤𝙝𝙣) [replying to #8560]: We're with you buddy ✌🏻🙃
 ----------------------------------------
 [2026-09-05 14:18] [General] #8569 (𝙅𝙤𝙝𝙣) [replying to #8560]: Who ?
@@ -2519,10 +2577,19 @@ Only maintainer can add this
 [2026-09-05 16:21] [General] #8695 (maxDumpsSupport): Banking apps working?
 ----------------------------------------
 [2026-09-05 16:22] [General] #8696 (☕ ☕): Fingerprint problem solved. Reflash via Recovery (OFOX)
+[Attachment: FixDRM_HotSpot.zip (2.0 MB)]
 ----------------------------------------
 [2026-09-05 16:22] [General] #8697 (☕ ☕): Vibrator fix. Flash via Recovery (OFOX)
+[Attachment: VibratorBridge_Fix_sweet_HOS4.zip (296 KB)]
+----------------------------------------
+[2026-09-05 16:22] [General] #8698 (☕ ☕): 
+[Attachment: AOD_Fix_HOS4.zip (135 KB)]
 ----------------------------------------
 [2026-09-05 16:22] [General] #8699 (☕ ☕): Improvements in RAM management and resources. Before installing, make a backup of the most important things you have in the internal storage. Flash vía recovery
+[Attachment: Sweet_RAM_Tune_Flush_sweet_HOS4.zip (130 KB)]
+----------------------------------------
+[2026-09-05 16:22] [General] #8700 (☕ ☕): 
+[Attachment: KaoriosToolbox_HOS4(sweet).zip (41.6 MB)]
 ----------------------------------------
 [2026-09-05 16:23] [General] #8701 (Funny Bunny) [replying to #8700]: Bro these modules don't fix that 😐
 ----------------------------------------
@@ -2547,6 +2614,9 @@ Only maintainer can add this
 [2026-09-05 16:40] [General] #8715 (👨‍🏫) [replying to #8712]: It will bootloop
 ----------------------------------------
 [2026-09-05 16:42] [General] #8716 (☕ ☕): Which recovery is being used?
+----------------------------------------
+[2026-09-05 16:43] [General] #8717 (☕ ☕): 
+[Attachment: OrangeFox-R12.1_20240622-10-Unofficial-sweet.zip (63.7 MB)]
 ----------------------------------------
 [2026-09-05 16:43] [General] #8718 (☕ ☕) [replying to #8715]: Try this: install the ROM, reboot into recovery, perform a format (select "Yes"), and then restart the phone.
 ----------------------------------------
@@ -2848,6 +2918,7 @@ What's New:
 -Many more....
 
 Join : [Channel](https://t.me/inventoryofmahdii) & [Group](https://t.me/inventorychatofmahdii)
+[Attachment: SystemUI-Plugin_by_Mobius_V2.6.apk (25.2 MB)]
 ----------------------------------------
 [2026-09-06 20:44] [General] #8900 (Omid) [replying to #8896]: It was broadcast; why didn't it work for me?
 ----------------------------------------
@@ -2883,7 +2954,7 @@ Join : [Channel](https://t.me/inventoryofmahdii) & [Group](https://t.me/inventor
 ----------------------------------------
 [2026-09-07 04:07] [General] #8925 (Sweet _Destroyer): Always aod not working
 ----------------------------------------
-[2026-09-07 04:08] [General] #8926 (Nodessa.): battery waster maxxing ahh feature
+[2026-09-07 04:08] [General] #8926 (Lt.): battery waster maxxing ahh feature
 ----------------------------------------
 [2026-09-07 04:09] [General] #8927 (kudo.) [replying to #8926]: Frrr
 ----------------------------------------
@@ -2891,7 +2962,7 @@ Join : [Channel](https://t.me/inventoryofmahdii) & [Group](https://t.me/inventor
 ----------------------------------------
 [2026-09-07 04:09] [General] #8929 (kudo.) [replying to #8928]: Cuz the Launcher stock
 ----------------------------------------
-[2026-09-07 04:09] [General] #8930 (Nodessa.) [replying to #8928]: CN rom lad, not a global shit yk
+[2026-09-07 04:09] [General] #8930 (Lt.) [replying to #8928]: CN rom lad, not a global shit yk
 ----------------------------------------
 [2026-09-07 04:09] [General] #8931 (kudo.): Just change it from modded one
 ----------------------------------------
@@ -2923,7 +2994,7 @@ Join : [Channel](https://t.me/inventoryofmahdii) & [Group](https://t.me/inventor
 ----------------------------------------
 [2026-09-07 04:27] [General] #8955 (Sweet _Destroyer): Same lol
 ----------------------------------------
-[2026-09-07 04:28] [General] #8956 (Nodessa.): @KudoWIP klin?
+[2026-09-07 04:28] [General] #8956 (Lt.): @KudoWIP klin?
 ----------------------------------------
 [2026-09-07 04:30] [General] #8958 (Sweet _Destroyer) [replying to #8953]: But there is not cts option in nav gesture yahh it is giving a vibration then holding nav bat but cts not launching
 ----------------------------------------
@@ -2937,17 +3008,17 @@ Join : [Channel](https://t.me/inventoryofmahdii) & [Group](https://t.me/inventor
 ----------------------------------------
 [2026-09-07 04:37] [General] #8968 (kudo.) [replying to #8956]: Klin
 ----------------------------------------
-[2026-09-07 04:37] [General] #8969 (Nodessa.) [replying to #8968]: Bien klin oigalo estimado
+[2026-09-07 04:37] [General] #8969 (Lt.) [replying to #8968]: Bien klin oigalo estimado
 ----------------------------------------
 [2026-09-07 04:38] [General] #8970 (kudo.) [replying to #8969]: Falta el wall de GR
 ----------------------------------------
-[2026-09-07 04:38] [General] #8972 (Nodessa.) [replying to #8970]: Ya se lo pongo xd
+[2026-09-07 04:38] [General] #8972 (Lt.) [replying to #8970]: Ya se lo pongo xd
 ----------------------------------------
 [2026-09-07 04:38] [General] #8973 (kudo.): Me voy a dormir estimado
 ----------------------------------------
 [2026-09-07 04:38] [General] #8974 (kudo.): Buenas noches
 ----------------------------------------
-[2026-09-07 04:38] [General] #8975 (Nodessa.) [replying to #8973]: Ya pue, bendision pa uste hijo
+[2026-09-07 04:38] [General] #8975 (Lt.) [replying to #8973]: Ya pue, bendision pa uste hijo
 ----------------------------------------
 [2026-09-07 04:38] [General] #8976 (kudo.): Apenas terminé un capítulo de The Walking Dead
 ----------------------------------------
@@ -2961,6 +3032,9 @@ Join : [Channel](https://t.me/inventoryofmahdii) & [Group](https://t.me/inventor
 ----------------------------------------
 [2026-09-07 06:45] [General] #8986 (AwayFromOxygenOS) [replying to #8982]: Jing matrixx lsposed is trash now
 ----------------------------------------
+[2026-09-07 06:46] [General] #8987 (AwayFromOxygenOS): 
+[Attachment: LSPosed-v2.2.0-7854-release.zip (5.7 MB)]
+----------------------------------------
 [2026-09-07 07:33] [General] #8988 (☕ ☕): This is beautiful and fluent, but I can't change the report card, why?
 ----------------------------------------
 [2026-09-07 08:09] [General] #8989 (𝙅𝙤𝙝𝙣): Please Share your profile.txt [Kudo.](tg://user?id=5793222574) Sirrr
@@ -2968,6 +3042,9 @@ Join : [Channel](https://t.me/inventoryofmahdii) & [Group](https://t.me/inventor
 [2026-09-07 08:20] [General] #8990 (Sweet _Destroyer) [replying to #8987]: Yahh I already flashed this
 ----------------------------------------
 [2026-09-07 08:20] [General] #8991 (Sweet _Destroyer): Can u k how to fix cts
+----------------------------------------
+[2026-09-07 09:28] [General] #8992 (☕ ☕): 
+[Attachment: LeicaCamera-5.0.230706.0-GLNRALR-Magisk-Ksu.zip (143.3 MB)]
 ----------------------------------------
 [2026-09-07 09:29] [General] #8993 (☕ ☕): Guys, is this uploaded via recovery?
 ----------------------------------------
@@ -3124,13 +3201,13 @@ I don't have a laptop or PC```🙏
 ----------------------------------------
 [2026-09-07 18:35] [General] #9087 (AwayFromOxygenOS): 13r hos 4 😬
 ----------------------------------------
-[2026-09-07 18:36] [General] #9089 (Nodessa.) [replying to #9088]: Trading peak for trashOS 😭
+[2026-09-07 18:36] [General] #9089 (Lt.) [replying to #9088]: Trading peak for trashOS 😭
 ----------------------------------------
 [2026-09-07 18:36] [General] #9090 (AwayFromOxygenOS) [replying to #9089]: It's good though
 ----------------------------------------
 [2026-09-07 18:36] [General] #9091 (AwayFromOxygenOS): Better than miui
 ----------------------------------------
-[2026-09-07 18:36] [General] #9093 (Nodessa.) [replying to #9091]: Lolol
+[2026-09-07 18:36] [General] #9093 (Lt.) [replying to #9091]: Lolol
 ----------------------------------------
 [2026-09-07 18:37] [General] #9094 (AwayFromOxygenOS): My device booting just in 10 sec🤣
 ----------------------------------------
@@ -3192,6 +3269,9 @@ Which version should I download and flash?
 ----------------------------------------
 [2026-09-07 20:43] [General] #9129 (Sweet _Destroyer) [replying to #9128]: Wait
 ----------------------------------------
+[2026-09-07 20:44] [General] #9130 (Sweet _Destroyer): 
+[Attachment: fw_sweetin_miui_SWEETININGlobal_V14_0_1_0_TKFINXM_022ce09a45_13.zip (84.5 MB)]
+----------------------------------------
 [2026-09-07 20:44] [General] #9131 (Sweet _Destroyer): It is for sweetin
 ----------------------------------------
 [2026-09-07 20:44] [General] #9132 (👨‍🏫) [replying to #9124]: Dirty flash does not work?
@@ -3224,7 +3304,7 @@ Which version should I download and flash?
 ----------------------------------------
 [2026-09-07 20:49] [General] #9149 (Funny Bunny): Don't understand why do other regions people not having this issue, is it really volte issue, bcuz all other region people might have using 4g along with volte and their volte is working but only not in India
 ----------------------------------------
-[2026-09-07 20:50] [General] #9150 (Nodessa.) [replying to #9146]: Global will come more later blud, better wait for hotfix or smth
+[2026-09-07 20:50] [General] #9150 (Lt.) [replying to #9146]: Global will come more later blud, better wait for hotfix or smth
 ----------------------------------------
 [2026-09-07 20:50] [General] #9151 (Sweet _Destroyer) [replying to #9149]: Some files missing in new hos 4 vendor
 ----------------------------------------
@@ -3243,6 +3323,9 @@ Which version should I download and flash?
 [2026-09-08 05:45] [General] #9161 (MehmetY) [replying to #9118]: I installed but SMS not working
 ----------------------------------------
 [2026-09-08 07:10] [General] #9165 (MehmetY) [replying to #9162]: I tried Google messenger
+----------------------------------------
+[2026-09-08 07:18] [General] #9167 (Sweet _Destroyer): 
+[Attachment: sweetin-ims-volte-fix.zip (14 KB)]
 ----------------------------------------
 [2026-09-08 07:18] [General] #9168 (Sweet _Destroyer): To fix Vo lte use in ksu
 ----------------------------------------
@@ -3451,6 +3534,9 @@ Reason: Only English and Spanish
 ----------------------------------------
 [2026-09-08 19:14] [General] #9303 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #9302]: Hmm 😪
 ----------------------------------------
+[2026-09-08 19:15] [General] #9304 (Sweet _Destroyer): 
+[Attachment: Sweetin-IMS-VoLTE-Fix-v1.2.zip (16 KB)]
+----------------------------------------
 [2026-09-08 19:15] [General] #9305 (Sweet _Destroyer): Done use ksu
 ----------------------------------------
 [2026-09-08 19:16] [General] #9307 (Sweet _Destroyer) [replying to #9303]: Hey flash it
@@ -3496,6 +3582,7 @@ What's New:
 -Many more....
 
 Join : [Channel](https://t.me/inventoryofmahdii) & [Group](https://t.me/inventorychatofmahdii)
+[Attachment: SystemUI-Plugin_by_Mobius_V2.6.apk (25.2 MB)]
 ----------------------------------------
 [2026-09-08 19:32] [General] #9326 (Sweet _Destroyer): I am using this module it enhance your hos 4 glass texture a lot
 ----------------------------------------
@@ -3643,6 +3730,9 @@ Vorpal = It is capable of maintaining stable performance even when temperatures 
 ----------------------------------------
 [2026-09-09 05:05] [General] #9412 (AwayFromOxygenOS): I'm nobita
 ----------------------------------------
+[2026-09-09 05:16] [General] #9413 (Sweet _Destroyer) [replying to #9409]: 
+[Attachment: Sweetin-IMS-VoLTE-Fix-v1.2.zip (16 KB)]
+----------------------------------------
 [2026-09-09 05:17] [General] #9414 (Sweet _Destroyer): Bro u should wait for your brain to process some things
 ----------------------------------------
 [2026-09-09 05:17] [General] #9415 (Sweet _Destroyer): Just read the module name first
@@ -3704,6 +3794,9 @@ Vorpal = It is capable of maintaining stable performance even when temperatures 
 [2026-09-09 06:33] [General] #9453 (Sweet _Destroyer) [replying to #9452]: No sar
 ----------------------------------------
 [2026-09-09 06:33] [General] #9454 (Sweet _Destroyer): Only brother
+----------------------------------------
+[2026-09-09 06:38] [General] #9457 (Sweet _Destroyer): 
+[Attachment: Sweetin-IMS-VoLTE-Fix-recovery-v1.2.zip (16 KB)]
 ----------------------------------------
 [2026-09-09 06:42] [General] #9459 (𝙅𝙤𝙝𝙣) [replying to #9457]: Should I again flash this on recovery bcz I flashed one on ksu manager as a module
 ----------------------------------------
@@ -3812,6 +3905,7 @@ Vorpal = It is capable of maintaining stable performance even when temperatures 
 [2026-09-09 07:22] [General] #9521 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #9520]: A15+ so maybe it will work
 ----------------------------------------
 [2026-09-09 07:26] [General] #9522 (Sweet _Destroyer): CTS for hyperos, before using, **set google as default digital assistant app in default apps! (and turn on "Use screen and app data"!)**. You can add this app in control center or side menu
+[Attachment: base.apk (2.3 MB)]
 ----------------------------------------
 [2026-09-09 07:26] [General] #9523 (Sweet _Destroyer) [replying to #9522]: This is working fine
 ----------------------------------------
@@ -4087,6 +4181,7 @@ For deep sleep: minimum 1–2 h of screen off without loading franco kernel.
 
 SHA256:
 ef4f0d04744a2c38686959b72402be445ba315ad85a5c708ad777e3eb66d80df
+[Attachment: VORTEX-Hybrid-Universal-1.0-API-DAILY-TEST1-AnyKernel (1).zip (42.9 MB)]
 ----------------------------------------
 [2026-09-09 14:12] [General] #9655 (maxDumpsSupport): VORTEX Hybrid 1.0 — API/DAILY TEST1
 
@@ -4136,6 +4231,7 @@ For deep sleep: minimum 1–2 h of screen off without loading franco kernel.
 
 SHA256:
 ef4f0d04744a2c38686959b72402be445ba315ad85a5c708ad777e3eb66d80df
+[Attachment: VORTEX-Hybrid-Universal-1.0-API-DAILY-TEST1-AnyKernel (1).zip (42.9 MB)]
 ----------------------------------------
 [2026-09-09 15:26] [General] #9656 (grdlsv) [replying to #9638]: grdlsv:
 https://dosya.co/0uqcfnnsbi1f/zelo-miui-eniyisi.zip.html
@@ -4262,6 +4358,9 @@ Notes:
 ----------------------------------------
 [2026-09-10 14:20] [General] #9731 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #9728]: Try updating the module bruh, I'm using this one and it's working fine for me
 ----------------------------------------
+[2026-09-10 14:20] [General] #9732 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): 
+[Attachment: LSPosed-v2.2.0-7854-release.zip (5.7 MB)]
+----------------------------------------
 [2026-09-10 14:22] [General] #9733 (Buxter) [replying to #9724]: Okay... nice info bro
 ----------------------------------------
 [2026-09-10 14:56] [General] #9734 (Buxter): Does hos4 have dynamic islands?
@@ -4332,6 +4431,9 @@ Notes:
 ----------------------------------------
 [2026-09-10 17:25] [General] #9771 (Buxter) [replying to #9768]: please help see friend
 ----------------------------------------
+[2026-09-10 17:25] [General] #9772 (kudo.): 
+[Attachment: KaoriosToolbox_HOS4(sweet).zip (41.6 MB)]
+----------------------------------------
 [2026-09-10 17:27] [General] #9773 (Buxter) [replying to #9772]: Well... that means there is no "fix" file, right? Just flash this file?
 ----------------------------------------
 [2026-09-10 17:28] [General] #9774 (kudo.) [replying to #9773]: The flash file is only used when you install the ROM for the first time. If you let the system boot, the file will no longer work, as it must be installed before the first boot.
@@ -4366,7 +4468,7 @@ Notes:
 ----------------------------------------
 [2026-09-11 04:49] [General] #9797 (Sasha) [replying to #9030]: osea puedo hablar español tranquilamente sin que me den un warn?
 ----------------------------------------
-[2026-09-11 04:49] [General] #9798 (Nodessa.) [replying to #9009]: Laggmaxxing
+[2026-09-11 04:49] [General] #9798 (Lt.) [replying to #9009]: Laggmaxxing
 ----------------------------------------
 [2026-09-11 04:51] [General] #9799 (Sasha) [replying to #9798]: no mogger, just lagger.
 ----------------------------------------
@@ -4378,7 +4480,7 @@ Notes:
 ----------------------------------------
 [2026-09-11 04:52] [General] #9805 (Sweet _Destroyer): Mods u using
 ----------------------------------------
-[2026-09-11 04:52] [General] #9807 (Nodessa.): Yeah definitely it's just user skill issue
+[2026-09-11 04:52] [General] #9807 (Lt.): Yeah definitely it's just user skill issue
 ----------------------------------------
 [2026-09-11 04:52] [General] #9808 (Sasha): anyone have hyperos 4 launcher?
 ----------------------------------------
@@ -4451,11 +4553,11 @@ Notes:
 ----------------------------------------
 [2026-09-11 04:59] [General] #9842 (Sasha) [replying to #9830]: i asking cuz it says v1
 ----------------------------------------
-[2026-09-11 04:59] [General] #9843 (Nodessa.) [replying to #9835]: Kulo, ese F8 Pro me hace tener envidia
+[2026-09-11 04:59] [General] #9843 (Lt.) [replying to #9835]: Kulo, ese F8 Pro me hace tener envidia
 ----------------------------------------
 [2026-09-11 04:59] [General] #9845 (Sasha) [replying to #9843]: se compro el f8 pro? que crack
 ----------------------------------------
-[2026-09-11 04:59] [General] #9846 (Nodessa.) [replying to #9845]: No, mi mama se compro uno
+[2026-09-11 04:59] [General] #9846 (Lt.) [replying to #9845]: No, mi mama se compro uno
 ----------------------------------------
 [2026-09-11 05:00] [General] #9849 (Sweet _Destroyer) [replying to #9842]: It's hotfix
 ----------------------------------------
@@ -4519,7 +4621,7 @@ Notes:
 ----------------------------------------
 [2026-09-11 05:06] [General] #9888 (kudo.) [replying to #9845]: Ojalá
 ----------------------------------------
-[2026-09-11 05:06] [General] #9889 (Nodessa.) [replying to #9884]: Yo estoy es buscando la forma que me deje ese Viejo Tecno Spark 20 Pro, le pienso meter mano marrana y sacarle un OxygenOS bien rico
+[2026-09-11 05:06] [General] #9889 (Lt.) [replying to #9884]: Yo estoy es buscando la forma que me deje ese Viejo Tecno Spark 20 Pro, le pienso meter mano marrana y sacarle un OxygenOS bien rico
 ----------------------------------------
 [2026-09-11 05:06] [General] #9891 (kudo.) [replying to #9889]: Se lo compras por 40$ relajado
 ----------------------------------------
@@ -4531,7 +4633,7 @@ Notes:
 ----------------------------------------
 [2026-09-11 05:07] [General] #9896 (kudo.) [replying to #9894]: Son la misma mierda
 ----------------------------------------
-[2026-09-11 05:07] [General] #9897 (Nodessa.) [replying to #9894]: En teoria es, y parcialmente si lo es
+[2026-09-11 05:07] [General] #9897 (Lt.) [replying to #9894]: En teoria es, y parcialmente si lo es
 ----------------------------------------
 [2026-09-11 05:07] [General] #9898 (kudo.): El 732G sería mejor si montará Kernel modernos
 ----------------------------------------
@@ -4545,7 +4647,7 @@ Notes:
 ----------------------------------------
 [2026-09-11 05:10] [General] #9907 (kudo.) [replying to #9900]: Riko
 ----------------------------------------
-[2026-09-11 05:10] [General] #9908 (Nodessa.) [replying to #9907]: Creeme que si tendria un titulo, seria OPlus MTK hype
+[2026-09-11 05:10] [General] #9908 (Lt.) [replying to #9907]: Creeme que si tendria un titulo, seria OPlus MTK hype
 ----------------------------------------
 [2026-09-11 05:13] [General] #9909 (Sweet _Destroyer): Guys
 ----------------------------------------
@@ -5062,6 +5164,9 @@ Also, the Kernel what I'm using is the 10/09/2026 of Reforge, the default Kernel
 ----------------------------------------
 [2026-09-11 08:13] [General] #10172 (Funny Bunny) [replying to #10171]: U gay
 ----------------------------------------
+[2026-09-11 08:13] [General] #10174 (Funny Bunny): 
+[Attachment: Indian acdb & dax-default.zip (445 KB)]
+----------------------------------------
 [2026-09-11 08:14] [General] #10175 (Funny Bunny) [replying to #10174]: @Pankajbg123 make it recovery flashable and check if it has any fishy thing ?
 ----------------------------------------
 [2026-09-11 08:15] [General] #10176 (Funny Bunny): Bcuz I got this module from a random guy, it is to fix audio in aosp roms and tune it like miui
@@ -5257,6 +5362,7 @@ This rom?
 ▣ [Screenshots](https://t.me/inventoryofmahdii/684?single)
 
 Join : [Channel](https://t.me/inventoryofmahdii) & [Group](https://t.me/inventorychatofmahdii)
+[Attachment: BrokenS10_18.2.2.2.0.apk (23.0 MB)]
 ----------------------------------------
 [2026-09-12 16:04] [General] #10315 (Sweet _Destroyer) [replying to #10314]: Same mod ?
 ----------------------------------------
@@ -5332,6 +5438,7 @@ Reason: Only English and Spanish
 
 ## 已知问题
 - HyperOS4 设备除柔光玻璃和默认材质外，可能导致超级岛残缺，暂时无法定位问题，建议使用柔光玻璃材质```
+[Attachment: HyperIsland-v3.1.0.apk (5.5 MB)]
 ----------------------------------------
 [2026-09-12 16:52] [General] #10370 (Sweet _Destroyer) [replying to #10368]: Hyperlight apk
 ----------------------------------------
@@ -5459,7 +5566,7 @@ Here is your theme file! Apply it, reboot your device, and enjoy the exclusive L
 ----------------------------------------
 [2026-09-13 07:23] [General] #10472 (AwayFromOxygenOS): Having a xiaomi device is fun
 ----------------------------------------
-[2026-09-13 07:24] [General] #10473 (Nodessa.): Most of times it's not funny
+[2026-09-13 07:24] [General] #10473 (Lt.): Most of times it's not funny
 ----------------------------------------
 [2026-09-13 07:39] [General] #10477 (Faiz) [replying to #10424]: wen yh
 ----------------------------------------
@@ -5740,6 +5847,7 @@ Notes:
 完整更详细的日志可以看评论区哦
 遇到问题可以群组或者评论区里面提，带上 Log，后续会修复好
 因为是针对 Xiaomi 17 Pro 适配的，其他机型或者非国行系统还需要优化，所以很需要提供 Log 哦
+[Attachment: KeiMi_v2.2.0+c482528a.apk (9.6 MB)]
 ----------------------------------------
 [2026-09-13 15:33] [General] #10649 (Sweet _Destroyer): Enjoy
 ----------------------------------------
@@ -6062,6 +6170,7 @@ Can't find language pack
 [2026-09-14 15:42] [General] #10901 (Sweet _Destroyer) [replying to #10871]: I really need
 ----------------------------------------
 [2026-09-14 15:46] [Topic #14] #10903 (maxDumpsSupport): Flash recovery and clear cache before rebooting to system
+[Attachment: Circle2Search_HOS4.zip (33.9 MB)]
 ----------------------------------------
 [2026-09-14 15:46] [General] #10906 (kudo.) [replying to #10904]: And check again
 ----------------------------------------
@@ -6070,6 +6179,7 @@ Can't find language pack
 [2026-09-14 15:46] [General] #10909 (Agung): Ok sir
 ----------------------------------------
 [2026-09-14 15:47] [General] #10910 (maxDumpsSupport): Flash recovery and clear cache before rebooting to system
+[Attachment: Circle2Search_HOS4.zip (33.9 MB)]
 ----------------------------------------
 [2026-09-14 15:56] [General] #10913 (Sweet _Destroyer) [replying to #10910]: Nice
 ----------------------------------------
@@ -6151,6 +6261,7 @@ I see on screenshots and this beautiful
 ----------------------------------------
 [2026-09-14 17:05] [General] #10961 (Sweet _Destroyer): Flash With: Magisk/KSU/Apatch
 Credit: Goes to his developer
+[Attachment: Multi Language Overlay V16 new.zip (79.4 MB)]
 ----------------------------------------
 [2026-09-14 17:05] [General] #10962 (Sweet _Destroyer): Idk work or not
 ----------------------------------------
@@ -6808,6 +6919,7 @@ FYI I'm still on v1, so maybe confirm in v2 if these still exist
 [2026-09-16 08:03] [General] #11365 (𝙅𝙤𝙝𝙣) [replying to #11362]: I think not releasing today!
 ----------------------------------------
 [2026-09-16 08:09] [General] #11366 (𝙅𝙤𝙝𝙣): ROMs Port
+[Attachment: Reforge_KSU-OEM-stable-10092026-2224.zip (22.8 MB)]
 ----------------------------------------
 [2026-09-16 08:09] [General] #11367 (𝙅𝙤𝙝𝙣): @John_snoww_1
 ----------------------------------------
@@ -6861,6 +6973,7 @@ For deep sleep: minimum 1–2 h of screen off without loading franco kernel.
 
 SHA256:
 ef4f0d04744a2c38686959b72402be445ba315ad85a5c708ad777e3eb66d80df
+[Attachment: VORTEX-Hybrid-Universal-1.0-API-DAILY-TEST1-AnyKernel (1).zip (42.9 MB)]
 ----------------------------------------
 [2026-09-16 08:15] [General] #11370 (𝙅𝙤𝙝𝙣) [replying to #11369]: Comes with pre-root or what ?
 ----------------------------------------
@@ -6897,6 +7010,12 @@ FYI I'm still on v1, so maybe confirm in v2 if these still exist
 [2026-09-16 11:50] [General] #11389 (Sweet _Destroyer): install it
 ----------------------------------------
 [2026-09-16 11:52] [General] #11390 (Sweet _Destroyer): Wait sending
+----------------------------------------
+[2026-09-16 11:52] [General] #11391 (Sweet _Destroyer): 
+[Attachment: MIUIAod.apk (55.0 MB)]
+----------------------------------------
+[2026-09-16 11:54] [General] #11392 (Sweet _Destroyer): 
+[Attachment: MIUIAICR.apk (168.8 MB)]
 ----------------------------------------
 [2026-09-16 12:05] [General] #11401 (Sweet _Destroyer): If not work the. Aod
 ----------------------------------------
@@ -7216,23 +7335,23 @@ __~~I've a bonus data and want to use it to download & move to hos4 today.~~__
 ----------------------------------------
 [2026-09-16 16:23] [General] #11640 (Sweet _Destroyer): I built custom music synced keyboard drivers and custom boot logo for
 ----------------------------------------
-[2026-09-16 16:23] [General] #11641 (Nodessa.) [replying to #11637]: Larpch
+[2026-09-16 16:23] [General] #11641 (Lt.) [replying to #11637]: Larpch
 ----------------------------------------
 [2026-09-16 16:23] [General] #11642 (Sweet _Destroyer): Lenovo loq
 ----------------------------------------
 [2026-09-16 16:25] [General] #11643 (Arto) [replying to #11641]: You play pgr
 ----------------------------------------
-[2026-09-16 16:26] [General] #11644 (Nodessa.) [replying to #11643]: Hel yeah
+[2026-09-16 16:26] [General] #11644 (Lt.) [replying to #11643]: Hel yeah
 ----------------------------------------
 [2026-09-16 16:28] [General] #11646 (Sweet _Destroyer) [replying to #11643]: Mean
 ----------------------------------------
-[2026-09-16 16:28] [General] #11648 (Nodessa.) [replying to #11646]: He's talking to me
+[2026-09-16 16:28] [General] #11648 (Lt.) [replying to #11646]: He's talking to me
 ----------------------------------------
 [2026-09-16 16:31] [General] #11653 (Arto): I don't play now current I'm active in genshin wuwa and arknights endfield
 ----------------------------------------
 [2026-09-16 16:31] [General] #11654 (Sweet _Destroyer) [replying to #11650]: Moto phone gaming ui
 ----------------------------------------
-[2026-09-16 16:32] [General] #11655 (Nodessa.) [replying to #11653]: I only play pgr cuz another gacha games aren't for my taste lelel
+[2026-09-16 16:32] [General] #11655 (Lt.) [replying to #11653]: I only play pgr cuz another gacha games aren't for my taste lelel
 ----------------------------------------
 [2026-09-16 16:32] [General] #11656 (Sweet _Destroyer): I have played
 ----------------------------------------
@@ -7244,11 +7363,11 @@ __~~I've a bonus data and want to use it to download & move to hos4 today.~~__
 ----------------------------------------
 [2026-09-16 16:32] [General] #11660 (Sweet _Destroyer): Withering waves
 ----------------------------------------
-[2026-09-16 16:32] [General] #11661 (Nodessa.) [replying to #11658]: Tried it but meh, not for me
+[2026-09-16 16:32] [General] #11661 (Lt.) [replying to #11658]: Tried it but meh, not for me
 ----------------------------------------
-[2026-09-16 16:32] [General] #11662 (Nodessa.): It's good
+[2026-09-16 16:32] [General] #11662 (Lt.): It's good
 ----------------------------------------
-[2026-09-16 16:32] [General] #11663 (Nodessa.): But not for me
+[2026-09-16 16:32] [General] #11663 (Lt.): But not for me
 ----------------------------------------
 [2026-09-16 16:33] [General] #11665 (Sweet _Destroyer): Rdr2
 ----------------------------------------
@@ -7277,6 +7396,12 @@ __~~I've a bonus data and want to use it to download & move to hos4 today.~~__
 [2026-09-16 16:51] [General] #11684 (👨‍🏫): deep in lock screen not working
 ----------------------------------------
 [2026-09-16 16:53] [General] #11685 (Sweet _Destroyer) [replying to #11684]: Working
+----------------------------------------
+[2026-09-16 16:54] [General] #11686 (Sweet _Destroyer): 
+[Attachment: MIUIAod.apk (55.0 MB)]
+----------------------------------------
+[2026-09-16 16:54] [General] #11687 (Sweet _Destroyer): 
+[Attachment: MIUIAICR.apk (168.8 MB)]
 ----------------------------------------
 [2026-09-16 16:54] [General] #11688 (Sweet _Destroyer): Use those
 ----------------------------------------
@@ -7312,9 +7437,9 @@ __~~I've a bonus data and want to use it to download & move to hos4 today.~~__
 ----------------------------------------
 [2026-09-17 01:23] [General] #11710 (kudo.): + is unusable today's
 ----------------------------------------
-[2026-09-17 01:28] [General] #11712 (Nodessa.): Plus Magisk on 2026 🫩✌️
+[2026-09-17 01:28] [General] #11712 (Lt.): Plus Magisk on 2026 🫩✌️
 ----------------------------------------
-[2026-09-17 01:29] [General] #11713 (Nodessa.): Cro, shake away the dust of yo mind
+[2026-09-17 01:29] [General] #11713 (Lt.): Cro, shake away the dust of yo mind
 ----------------------------------------
 [2026-09-17 01:35] [General] #11715 (kudo.) [replying to #11712]: Big 26 💔
 ----------------------------------------
@@ -7638,7 +7763,7 @@ how fix?
 ----------------------------------------
 [2026-09-20 02:23] [General] #11943 (Sweet _Destroyer): Idle drop is too much
 ----------------------------------------
-[2026-09-20 02:23] [General] #11944 (Nodessa.): Using OS4 on an old ass phone vro 🥀
+[2026-09-20 02:23] [General] #11944 (Lt.): Using OS4 on an old ass phone vro 🥀
 ----------------------------------------
 [2026-09-20 02:24] [General] #11945 (Sweet _Destroyer): 7% idle drop
 ----------------------------------------
@@ -7668,19 +7793,25 @@ how fix?
 ----------------------------------------
 [2026-09-20 06:43] [General] #11963 (Arto) [replying to #11962]: its good
 ----------------------------------------
-[2026-09-20 09:25] [Topic #5466] #11966 (Михаил) [replying to #11795]: Это hyperos 4?
+[2026-09-20 09:25] [Topic #5466] #11966 (Попугайчик) [replying to #11795]: Это hyperos 4?
 ----------------------------------------
 [2026-09-20 09:31] [Topic #5466] #11967 (Михаил): Всё разобрался,это из-за модуля перевода (в модуле нужно удалить systemui)
 ----------------------------------------
 [2026-09-20 09:32] [Topic #5466] #11968 (Михаил): Это hyperos 4
 ----------------------------------------
-[2026-09-20 09:33] [Topic #5466] #11969 (Михаил) [replying to #11967]: А как вы русифицировали? просто когда я пытался, там галерея и погода на арабском языке было
+[2026-09-20 09:33] [Topic #5466] #11969 (Попугайчик) [replying to #11967]: А как вы русифицировали? просто когда я пытался, там галерея и погода на арабском языке было
 ----------------------------------------
 [2026-09-20 09:35] [Topic #5466] #11970 (Михаил): Я сверху ставил глобал
 ----------------------------------------
-[2026-09-20 09:36] [Topic #5466] #11971 (Михаил) [replying to #11970]: Это как?
+[2026-09-20 09:36] [Topic #5466] #11971 (Попугайчик) [replying to #11970]: Это как?
 ----------------------------------------
-[2026-09-20 09:36] [Topic #5466] #11973 (Михаил): Спасибо
+[2026-09-20 09:36] [Topic #5466] #11972 (Михаил): 
+[Attachment: HyperOS-4-Gallery-V5.4.2.10-0907-global.apk (106.1 MB)]
+----------------------------------------
+[2026-09-20 09:36] [Topic #5466] #11973 (Попугайчик): Спасибо
+----------------------------------------
+[2026-09-20 09:36] [Topic #5466] #11974 (Михаил): 
+[Attachment: HyperOS-4-Weather-G-18.0.0.24-R.apk (43.2 MB)]
 ----------------------------------------
 [2026-09-20 09:38] [Topic #5466] #11975 (Михаил): Погода правда не сразу открывается
 ----------------------------------------
@@ -7768,6 +7899,12 @@ I'm going to flash again Cos 16
 [KaoriosToolbox_HOS4(sweet).zip](https://t.me/maxDumpsSupport/8011)
  Any support for spes/n ??
 ----------------------------------------
+[2026-09-20 22:50] [Topic #14] #12039 (maxDumpsSupport): 
+[Attachment: Reforge_KSU-OEM-stable-20092026-1800.zip (22.8 MB)]
+----------------------------------------
+[2026-09-20 22:51] [Topic #14] #12041 (maxDumpsSupport): 
+[Attachment: VORTEX-Hybrid-1.0-Stable-AOSP-PORT-AnyKernel.zip (42.8 MB)]
+----------------------------------------
 [2026-09-20 22:53] [Topic #480] #12042 (maxDumpsSupport): Unfortunately (perhaps) this will be my last HOS update. My Sweet is slowly dying and version 4.0.0.30 won't be released because my storage has been wiped. However, you can try and enjoy the latest patched version.
 
 [Versión FINAL 4.0.0.9](https://drive.google.com/file/d/1FrAWgETuIoWrIvCQ7dCliyk1wAKizqks/view?usp=drivesdk)
@@ -7789,6 +7926,7 @@ Recommended kernel: latest version of [Reforge](https://t.me/maxDumpsSupport/14/
 Dirty installation allowed (clean installation recommended)
 
 Recommended latest OFOX Recovery as usual
+[Attachment: Reforge_KSU-OEM-stable-20092026-1800.zip (22.8 MB)]
 ----------------------------------------
 [2026-09-20 22:56] [General] #12048 (Hermin Odar): Good afternoon, and thank you for letting me join. Will there be a HyperOS 4 ROM for the Redmi Note 13 Pro 5G?
 ----------------------------------------
@@ -7809,6 +7947,7 @@ Recommended latest OFOX Recovery as usual
 [2026-09-20 23:25] [General] #12057 (maxDumpsSupport) [replying to #12054]: Gracias , me olvidé de ello
 ----------------------------------------
 [2026-09-20 23:26] [Topic #14] #12058 (maxDumpsSupport): Use this KSU module with Vortex Kernel for a more personalized experience
+[Attachment: VORTEX-Hybrid-Controller-1.0.zip (1.2 MB)]
 ----------------------------------------
 [2026-09-21 00:40] [General] #12060 (Tin): What is the kernel su manager version?
 ----------------------------------------
@@ -7823,8 +7962,10 @@ Recommended latest OFOX Recovery as usual
 [2026-09-21 01:57] [General] #12067 (kudo.): Just removing and adding stuff
 ----------------------------------------
 [2026-09-21 02:05] [Topic #14] #12070 (maxDumpsSupport): Last-minute fix to resolve calls. SIM disconnection issues are no longer present. Sorry for the inconvenience. Install via recovery
+[Attachment: FixCall_HOS4(sweet).zip (9.4 MB)]
 ----------------------------------------
 [2026-09-21 02:06] [General] #12073 (maxDumpsSupport): Last-minute fix to resolve calls. SIM disconnection issues are no longer present. Sorry for the inconvenience. Install via recovery
+[Attachment: FixCall_HOS4(sweet).zip (9.4 MB)]
 ----------------------------------------
 [2026-09-21 02:15] [General] #12074 (! DARK) [replying to #12073]: Bro upi apps working?
 ----------------------------------------
@@ -7946,6 +8087,9 @@ Yeah me
 [2026-09-22 04:05] [General] #12146 (Baraa#404): i was on hos 2 
 did anyone experience this
 ----------------------------------------
+[2026-09-22 04:51] [Topic #5466] #12147 (Михаил): 
+[Attachment: HyperOS 4 Media Editor V2.10.40.4.8-global.apk (244.9 MB)]
+----------------------------------------
 [2026-09-22 07:23] [General] #12148 (Omid) [replying to #12146]: Yes, it happened to me once; I downloaded the ROM again.
 ----------------------------------------
 [2026-09-22 09:22] [General] #12149 (👨‍🏫) [replying to #12145]: what version?
@@ -8001,10 +8145,14 @@ did anyone experience this
 [2026-09-22 14:57] [General] #12182 (👨‍🏫) [replying to #12181]: have new version?
 ----------------------------------------
 [2026-09-22 14:58] [General] #12183 (⁠⁢⁠⁡⁡⁤⁤⁡⁡⁢⁡⁡⁢⁡⁢): Fix video playback on Telegram, X and Instagram (possibly). Flash via recovery
+[Attachment: FixVideos_X_Tg_Ig.zip (163 KB)]
 ----------------------------------------
 [2026-09-22 14:58] [General] #12184 (! DARK) [replying to #12177]: Zygisk next module?
 ----------------------------------------
 [2026-09-22 14:58] [General] #12186 (⁠⁢⁠⁡⁡⁤⁤⁡⁡⁢⁡⁡⁢⁡⁢) [replying to #12183]: Use this
+----------------------------------------
+[2026-09-22 15:02] [General] #12188 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #12182]: 
+[Attachment: LSPosed-v2.2.0-7854-release.zip (5.7 MB)]
 ----------------------------------------
 [2026-09-22 15:02] [General] #12189 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): Try this
 ----------------------------------------
@@ -8044,6 +8192,9 @@ DELETE IT
 [2026-09-22 15:25] [General] #12217 (Arto): Yep I'm not idiot
 ----------------------------------------
 [2026-09-22 15:26] [General] #12220 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): Which version
+----------------------------------------
+[2026-09-22 15:26] [General] #12221 (Arto): 
+[Attachment: LSPosed-v2.2.0-7854-release.zip (5.7 MB)]
 ----------------------------------------
 [2026-09-22 15:26] [General] #12222 (Arto): This one
 ----------------------------------------
@@ -8217,6 +8368,9 @@ If you wanna use it, use FKM and give it root access, go to Display Manager and 
 ----------------------------------------
 [2026-09-23 15:53] [General] #12342 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): Wait
 ----------------------------------------
+[2026-09-23 15:53] [General] #12343 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): 
+[Attachment: Multilanguage V3.0 HyperOS China.zip (61.7 MB)]
+----------------------------------------
 [2026-09-23 15:53] [General] #12344 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): HOS 3 multi language worked on HOS 4 lol
 ----------------------------------------
 [2026-09-23 15:54] [General] #12346 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #12343]: Flash in KSUN
@@ -8379,6 +8533,9 @@ I know it will probably lag with liquid glass and everything, but without it, ho
 ----------------------------------------
 [2026-09-25 19:06] [General] #12467 (Funny Bunny): Which two modules fixed integrity
 ----------------------------------------
+[2026-09-25 19:23] [General] #12468 (Salvatore): 
+[Attachment: Reforge_KSU-OEM-stable-20092026-1800.zip (22.8 MB)]
+----------------------------------------
 [2026-09-25 19:23] [General] #12469 (Salvatore): Which ksu apk version to install? After flashing this
 ----------------------------------------
 [2026-09-25 19:34] [Topic #5466] #12470 (Salvatore): The kernel is not showing. Is it normal?
@@ -8393,6 +8550,9 @@ I know it will probably lag with liquid glass and everything, but without it, ho
 ----------------------------------------
 [2026-09-25 19:38] [Topic #3] #12475 (Salvatore) [replying to #12390]: Flashed. It's pretty smooth even with the liquid glass thing
 ----------------------------------------
+[2026-09-25 19:45] [General] #12477 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): 
+[Attachment: KernelSU_Next_v3.3.0-spoofed_33214-release.apk (9.7 MB)]
+----------------------------------------
 [2026-09-25 19:45] [General] #12478 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): @himm404 try this
 ----------------------------------------
 [2026-09-25 19:49] [General] #12480 (Salvatore): I think not this one
@@ -8403,11 +8563,27 @@ I know it will probably lag with liquid glass and everything, but without it, ho
 ----------------------------------------
 [2026-09-25 23:41] [Topic #5466] #12485 (zutto) [replying to #12474]: @himm404
 ----------------------------------------
+[2026-09-25 23:41] [Topic #5466] #12486 (zutto): 
+[Attachment: KernelSU_Next_v3.4.0_33294-release.apk (11.3 MB)]
+----------------------------------------
 [2026-09-25 23:41] [Topic #5466] #12487 (zutto): instala esta apk de kernelSU-Next
+[Attachment: KernelSU_Next_v3.4.0_33294-release.apk (11.3 MB)]
 ----------------------------------------
 [2026-09-26 00:17] [General] #12488 (Element) [replying to #12484]: usa la version VORTEX-Hybrid-1.0-Stable-AOSP-PORT
 ----------------------------------------
 [2026-09-26 01:27] [General] #12493 (Sweet _Destroyer) [replying to #12455]: Hos 4 .30
+----------------------------------------
+[2026-09-26 01:53] [General] #12495 (! DARK) [replying to #12466]: 
+[Attachment: AlwaysStrong-v1.0.4.zip (4.7 MB)]
+----------------------------------------
+[2026-09-26 01:53] [General] #12496 (! DARK): 
+[Attachment: OnyxZygisk-v1.09-399-820b68b-release.zip (3.9 MB)]
+----------------------------------------
+[2026-09-26 02:08] [Topic #3] #12497 (kudo.): 
+[Attachment: VORTEX-Hybrid-1.2-AOSP-PORT-AnyKernel.zip (42.9 MB)]
+----------------------------------------
+[2026-09-26 02:08] [Topic #3] #12498 (kudo.): 
+[Attachment: VORTEX-Hybrid-Controller-1.1.1.zip (1.2 MB)]
 ----------------------------------------
 [2026-09-26 02:12] [General] #12503 (Ash) [replying to #12493]: link?
 ----------------------------------------
@@ -8448,6 +8624,9 @@ I know it will probably lag with liquid glass and everything, but without it, ho
 [2026-09-26 07:36] [Topic #3] #12530 (Rnpromax) [replying to #12497]: Which KSU version in this kernel?
 ----------------------------------------
 [2026-09-26 07:37] [Topic #3] #12531 (Ash): This one
+----------------------------------------
+[2026-09-26 07:37] [Topic #3] #12532 (Ash): 
+[Attachment: KernelSU_Next_v3.3.0-spoofed_33214-release.apk (9.7 MB)]
 ----------------------------------------
 [2026-09-26 08:29] [Topic #5466] #12534 (Salvatore): Wuthering waves crashed. When the games load
 ----------------------------------------
@@ -8507,9 +8686,16 @@ Now tell me which orange fox recovery recommended for this
 ----------------------------------------
 [2026-09-26 10:59] [General] #12565 (Kirmada): This kernel I need to flash for better ram management right
 ----------------------------------------
+[2026-09-26 10:59] [General] #12566 (Kirmada): 
+[Attachment: Reforge_KSU-OEM-stable-20092026-1800.zip (22.8 MB)]
+----------------------------------------
 [2026-09-26 11:00] [General] #12567 (Kirmada): And what about these 2
 ----------------------------------------
+[2026-09-26 11:00] [General] #12568 (Kirmada): 
+[Attachment: KaoriosToolbox_HOS4(sweet).zip (41.6 MB)]
+----------------------------------------
 [2026-09-26 11:00] [General] #12569 (Kirmada): Flash recovery and clear cache before rebooting to system
+[Attachment: Circle2Search_HOS4.zip (33.9 MB)]
 ----------------------------------------
 [2026-09-26 11:00] [General] #12570 (sd): i flash hos4 after flash mobile goes into bootloop
 ----------------------------------------
@@ -8661,6 +8847,12 @@ Sometimes it won't open any applications, it just gets stuck (I think it's becau
 
 I don't know if it was just me, but when I restarted, it deleted data from some apps (like Mercado Libre).
 ----------------------------------------
+[2026-09-26 14:42] [Topic #3] #12649 (Ibañez): 
+[Attachment: HyperSmooth_90Hz_Titanium(test).zip (4 KB)]
+----------------------------------------
+[2026-09-26 14:42] [Topic #3] #12650 (Ibañez): 
+[Attachment: HyperSmooth_60Hz_Titanium.zip (4 KB)]
+----------------------------------------
 [2026-09-26 14:43] [Topic #3] #12651 (Ibañez): (I did this for anyone who wants to try it and share their results)
 ----------------------------------------
 [2026-09-26 14:54] [Topic #3] #12652 (sd) [replying to #12650]: what is this?
@@ -8696,6 +8888,9 @@ I don't know if it was just me, but when I restarted, it deleted data from some 
 [2026-09-26 16:38] [Topic #3] #12673 (Baraa#404) [replying to #12651]: Which should i flash
 ----------------------------------------
 [2026-09-26 16:56] [General] #12675 (Kirmada): I flash this in recovery but seems nothing happen
+----------------------------------------
+[2026-09-26 16:56] [General] #12676 (Kirmada): 
+[Attachment: KaoriosToolbox_HOS4(sweet).zip (41.6 MB)]
 ----------------------------------------
 [2026-09-26 16:56] [Topic #3] #12677 (N I T I N) [replying to #12673]: i think 2nd one
 ----------------------------------------
@@ -9157,6 +9352,7 @@ Did i have to set it to 90hz before installing the module?
 [2026-09-27 18:58] [General] #12948 (John): Mine's backup is Not that good
 ----------------------------------------
 [2026-09-27 19:03] [General] #12954 (maxDumpsSupport): Kaorios patch updated.
+[Attachment: KaoriosToolbox_HOS4(sweet)_vFINAL-A17.zip.zip (42.8 MB)]
 ----------------------------------------
 [2026-09-27 22:11] [General] #12956 (sd) [replying to #12927]: which kernel you are using?
 ----------------------------------------
@@ -9225,6 +9421,7 @@ Did i have to set it to 90hz before installing the module?
 [2026-09-28 02:15] [General] #12997 (Me) [replying to #12996]: Daaamn sweet is the man
 ----------------------------------------
 [2026-09-28 02:26] [Topic #3] #12998 (Ibañez): Titanium60hz_RockSolid.zip
+[Attachment: Titanium60hz_RockSolid.zip (3 KB)]
 ----------------------------------------
 [2026-09-28 02:26] [Topic #3] #12999 (Ibañez): Try to fix most of the above errors
 ----------------------------------------
@@ -9234,6 +9431,7 @@ Did i have to set it to 90hz before installing the module?
 ----------------------------------------
 [2026-09-28 02:37] [Topic #3] #13002 (Ibañez): Titanium120Hz_Aegis(tessst).zip
 Did I try it? Nope
+[Attachment: Titanium120Hz_Aegis(tessst).zip (3 KB)]
 ----------------------------------------
 [2026-09-28 02:37] [Topic #3] #13003 (Ibañez) [replying to #13002]: I have not tried this
 ----------------------------------------
@@ -9431,6 +9629,12 @@ I don't think i have the knowledge to help you
 ----------------------------------------
 [2026-09-29 02:18] [General] #13127 (Aguilar): kernel agni
 ----------------------------------------
+[2026-09-29 02:20] [General] #13128 (Aguilar): 
+[Attachment: AGNI-Kernel-MIUI-26-06-2025.zip (19.5 MB)]
+----------------------------------------
+[2026-09-29 02:20] [General] #13129 (Aguilar): 
+[Attachment: KSUNext_v1.0.8_AGNI.apk (18.0 MB)]
+----------------------------------------
 [2026-09-29 02:25] [General] #13130 (Aguilar) [replying to #13125]: If you flash the ROM, do not use Karios because it doesn't certify,  you won't be able to certify later because a message will appear stating that you "must reset the device to fix the certification." Do not open the Karios app under any circumstances.
 ----------------------------------------
 [2026-09-29 02:26] [General] #13131 (Emil) [replying to #13130]: Hablas español creo, te puedo escribir al interno?
@@ -9489,7 +9693,7 @@ I don't think i have the knowledge to help you
 ----------------------------------------
 [2026-09-29 17:56] [General] #13170 (N I T I N): Me waiting for cos 17 build
 ----------------------------------------
-[2026-09-29 17:56] [General] #13171 (Nodessa.) [replying to #13170]: Keep waiting more then
+[2026-09-29 17:56] [General] #13171 (Lt.) [replying to #13170]: Keep waiting more then
 ----------------------------------------
 [2026-09-29 17:57] [General] #13173 (N I T I N) [replying to #13171]: Yeah Ik
 ----------------------------------------
@@ -9593,6 +9797,9 @@ Overall bb is good considering the fact that it's hos 4
 [2026-10-01 13:26] [General] #13275 (Riyon): Okay
 ----------------------------------------
 [2026-10-01 13:27] [General] #13276 (Riyon): This one?
+----------------------------------------
+[2026-10-01 13:27] [General] #13277 (Riyon): 
+[Attachment: KernelSU_Next_v3.3.0-spoofed_33214-release.apk (9.7 MB)]
 ----------------------------------------
 [2026-10-01 13:27] [General] #13280 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): This is not a module sar
 ----------------------------------------
@@ -10449,6 +10656,9 @@ I just thought you wanted to connect it to iran dying😂
 ----------------------------------------
 [2026-10-01 19:09] [General] #13762 (Riyon): Asop port? Can I flash to this hos
 ----------------------------------------
+[2026-10-01 19:09] [General] #13763 (Riyon): 
+[Attachment: VORTEX-Hybrid-1.0-Stable-AOSP-PORT-AnyKernel.zip (42.8 MB)]
+----------------------------------------
 [2026-10-01 19:09] [General] #13764 (Sweet _Destroyer) [replying to #13762]: Idk bro
 ----------------------------------------
 [2026-10-01 19:10] [General] #13765 (Sweet _Destroyer): U can try with backup
@@ -10533,6 +10743,7 @@ Ksu > superuser > yt (change app profile to custom and disable unmount modules)
 ━━━━━━━━━━━━━━━━
 ⚠️ Note for developers:
 If you use this app in your own ROM, please give proper credit. 🙏
+[Attachment: MiuiCamera_6.8_Sweet_R1_By_mostafameesr.apk (189.7 MB)]
 ----------------------------------------
 [2026-10-03 17:30] [Topic #5466] #13823 (zutto) [replying to #13810]: funciono, gracias
 ----------------------------------------
@@ -10642,6 +10853,9 @@ If you use this app in your own ROM, please give proper credit. 🙏
 ----------------------------------------
 [2026-10-05 16:35] [General] #13911 (Riyon): Is this a kernel or module?
 ----------------------------------------
+[2026-10-05 16:35] [General] #13912 (Riyon): 
+[Attachment: Reforge_KSU-OEM-stable-20092026-1800.zip (22.8 MB)]
+----------------------------------------
 [2026-10-05 16:36] [General] #13913 (Riyon): How to use kiros toolbox?
 ----------------------------------------
 [2026-10-05 16:43] [General] #13915 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #13912]: Kernel
@@ -10675,6 +10889,7 @@ If you use this app in your own ROM, please give proper credit. 🙏
 [2026-10-05 22:23] [General] #13934 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #13931]: Wait flash this via recovery
 ----------------------------------------
 [2026-10-05 22:23] [General] #13935 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): Last-minute fix to resolve calls. SIM disconnection issues are no longer present. Sorry for the inconvenience. Install via recovery
+[Attachment: FixCall_HOS4(sweet).zip (9.4 MB)]
 ----------------------------------------
 [2026-10-05 22:30] [General] #13937 (anindya): Thanks sir
 ----------------------------------------
@@ -10711,9 +10926,9 @@ Now booting in the rom
 ----------------------------------------
 [2026-10-06 15:20] [General] #13986 (Bla) [replying to #13985]: Done bro 😁👍 enjoying hyperos4
 ----------------------------------------
-[2026-10-06 16:55] [General] #13987 (Михаил): Guys, how to remove the semi undressed woman from hyperos 4 theme preview? I don't want ts on my phone
+[2026-10-06 16:55] [General] #13987 (Попугайчик): Guys, how to remove the semi undressed woman from hyperos 4 theme preview? I don't want ts on my phone
 ----------------------------------------
-[2026-10-06 16:55] [General] #13988 (Михаил): It's really annoying me
+[2026-10-06 16:55] [General] #13988 (Попугайчик): It's really annoying me
 ----------------------------------------
 [2026-10-06 17:06] [General] #13989 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #13987]: In mt manager paste this patch
 
@@ -10724,9 +10939,9 @@ And delete the default.mtz (this will delete the default theme)
 ----------------------------------------
 [2026-10-06 17:09] [General] #13992 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #13990]: Ohh mahh gawd
 ----------------------------------------
-[2026-10-06 17:10] [General] #13994 (Михаил): Thanks guys ;)
+[2026-10-06 17:10] [General] #13994 (Попугайчик): Thanks guys ;)
 ----------------------------------------
-[2026-10-06 17:59] [General] #13995 (Михаил): Guys, i think i'll stick with a gsi
+[2026-10-06 17:59] [General] #13995 (Попугайчик): Guys, i think i'll stick with a gsi
 ----------------------------------------
 [2026-10-06 20:52] [General] #13997 (Jonathan Ariel): hyper os 4 is for daily use? notifications in stack is bug?
 ----------------------------------------
@@ -10824,6 +11039,12 @@ Others i dont use it
 ----------------------------------------
 [2026-10-09 20:52] [General] #14103 (Sann): Which ksun does this kernel use?
 ----------------------------------------
+[2026-10-09 20:52] [General] #14104 (Sann): 
+[Attachment: VORTEX-Hybrid-1.0-Stable-AOSP-PORT-AnyKernel.zip (42.8 MB)]
+----------------------------------------
+[2026-10-09 21:11] [General] #14105 (! DARK) [replying to #14086]: 
+[Attachment: FRP-Remover_by_xradens.zip (123 KB)]
+----------------------------------------
 [2026-10-09 21:11] [General] #14106 (! DARK) [replying to #14105]: Flash this on recovery
 ----------------------------------------
 [2026-10-10 03:36] [General] #14109 (Riyon): Any one using hyper cool v1.4
@@ -10880,6 +11101,7 @@ Fix and integrity check tutorial for HOS ROM version 4.0.0.9
 [2026-10-10 20:19] [General] #14147 (☕ ☕) [replying to #14145]: Where can I download the module file, my friend?
 ----------------------------------------
 [2026-10-10 20:22] [General] #14148 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #14147]: [Try this](https://t.me/maxDumpsSupport/1/12343)
+[Attachment: Multilanguage V3.0 HyperOS China.zip (61.7 MB)]
 ----------------------------------------
 [2026-10-10 20:23] [General] #14149 (☕ ☕) [replying to #14148]: Thanks
 ----------------------------------------
@@ -11045,6 +11267,12 @@ how hide root?
 ----------------------------------------
 [2026-10-13 13:59] [General] #14259 (Ahmad ~): Im using reforge from build manipvulator github build 30 Sept 2026
 ----------------------------------------
+[2026-10-13 14:00] [General] #14260 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): 
+[Attachment: KernelSU_Next_v3.4.0-24-g3b1e46b0-spoofed_33318-release.apk (14.4 MB)]
+----------------------------------------
+[2026-10-13 14:00] [General] #14261 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): 
+[Attachment: Reforge_KSU-OEM-stable-23092026-2145.zip (22.8 MB)]
+----------------------------------------
 [2026-10-13 14:00] [General] #14262 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #14261]: Try this one @whoamis
 ----------------------------------------
 [2026-10-13 14:14] [General] #14263 (Jonathan Ariel): v2 o final versión?
@@ -11072,6 +11300,7 @@ how hide root?
 [2026-10-13 17:41] [General] #14276 (Elysium) [replying to #14268]: You need to install this module via Recve
 ----------------------------------------
 [2026-10-13 17:41] [General] #14277 (Elysium): Last-minute fix to resolve calls. SIM disconnection issues are no longer present. Sorry for the inconvenience. Install via recovery
+[Attachment: FixCall_HOS4(sweet).zip (9.4 MB)]
 ----------------------------------------
 [2026-10-14 04:25] [General] #14279 (Riyon) [replying to #14260]: I am using ksu 3.3 spoofed in final version it working fine
 ----------------------------------------
@@ -11220,6 +11449,9 @@ how hide root?
 [2026-10-15 02:27] [General] #14367 (Afchan) [replying to #14365]: can you send that file ?
 ----------------------------------------
 [2026-10-15 02:27] [General] #14368 (Sweet _Destroyer) [replying to #14367]: Hu wait
+----------------------------------------
+[2026-10-15 02:27] [General] #14370 (Sweet _Destroyer): 
+[Attachment: fw_sweetin_miui_SWEETININGlobal_V14_0_1_0_TKFINXM_022ce09a45_13.zip (84.5 MB)]
 ----------------------------------------
 [2026-10-15 02:27] [General] #14371 (Sweet _Destroyer): It's for Sweetin
 ----------------------------------------
@@ -11495,6 +11727,10 @@ kernel: susfs (LKM): open_redirect: preserve full-width fdinfo ids
 ```
 [Commit](https://github.com/KernelSU-Next/KernelSU-Next/commit/bbe5db8f4cdb128549ccd9e9a589b3f68796d04c)
 [Workflow run](https://github.com/KernelSU-Next/KernelSU-Next/actions/runs/38775487725)
+[Attachment: KernelSU_Next_v3.4.2-26-gbbe5db8f_33381-release.apk (16.1 MB)]
+----------------------------------------
+[2026-10-19 19:29] [General] #14534 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): 
+[Attachment: reforge_KSU-OEM-stable-15102026-1423.zip (22.7 MB)]
 ----------------------------------------
 [2026-10-19 19:29] [General] #14535 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #14532]: Here
 ----------------------------------------
@@ -11679,6 +11915,15 @@ kernel: susfs (LKM): open_redirect: preserve full-width fdinfo ids
 ----------------------------------------
 [2026-10-20 15:20] [General] #14646 (Nino) [replying to #14642]: @ig_darkstar do u know?
 ----------------------------------------
+[2026-10-20 15:20] [Topic #3] #14647 (Element): 
+[Attachment: VORTEX-Hybrid-1.3-AOSP-PORT-AnyKernel.zip (42.6 MB)]
+----------------------------------------
+[2026-10-20 15:20] [Topic #3] #14648 (Element): 
+[Attachment: VORTEX-Hybrid-Controller-1.3.zip (1.2 MB)]
+----------------------------------------
+[2026-10-20 15:20] [Topic #3] #14649 (Element): 
+[Attachment: KernelSU_Next_v3.4.0_33294-release.apk (11.3 MB)]
+----------------------------------------
 [2026-10-20 15:21] [Topic #3] #14650 (☕ ☕): Hey everyone, I installed the latest version of Orange Fox recovery and the touchscreen isn't working. Does anyone know what the problem is?
 ----------------------------------------
 [2026-10-20 15:21] [Topic #3] #14651 (☕ ☕) [replying to #14649]: Thanks, my friend.
@@ -11814,6 +12059,7 @@ Did you test this?
 完整更详细的日志可以看评论区哦
 遇到问题可以群组或者评论区里面提，带上 Log，后续会修复好
 因为是针对 Xiaomi 17 Pro 适配的，其他机型或者非国行系统还需要优化，所以很需要提供 Log 哦
+[Attachment: KeiMi_v2.2.0+c482528a.apk (9.6 MB)]
 ----------------------------------------
 [2026-10-22 14:34] [General] #14765 (Sweet _Destroyer): Credit: [Noah Cat](https://x.com/Cartidise?s=20)
 ----------------------------------------
@@ -11907,6 +12153,7 @@ Works for all oplus roms Android 17.
 
 By: @maxmaxim59
 Thank you so much for the inspiration: @getthefckoutofheree
+[Attachment: Battery.apk (23.7 MB)]
 ----------------------------------------
 [2026-10-23 17:52] [General] #14829 (Ŧàķàŧò) [replying to #14818]: Bugs?
 ----------------------------------------
@@ -12145,6 +12392,9 @@ but any estimated time?
 ----------------------------------------
 [2026-10-27 03:11] [General] #15071 (MD): Sir plz port oxygen os 16 latest
 ----------------------------------------
+[2026-10-27 06:10] [General] #15074 (mie ayam) [replying to #15066]: 
+[Attachment: AlwaysStrong-v1.0.5.zip (5.0 MB)]
+----------------------------------------
 [2026-10-27 06:10] [General] #15075 (mie ayam): Use this bro
 ----------------------------------------
 [2026-10-27 08:22] [General] #15076 (mie ayam): Has anyone been able to use the banking application?
@@ -12243,6 +12493,7 @@ Not my main
 [2026-10-28 00:37] [General] #15151 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞): **LunarisDolby Port v2**(Module)
 Author: @montfort_1607
 Module Lunaris Dolby ported as System App
+[Attachment: LunarisDolby [Port v2.0].zip (13.9 MB)]
 ----------------------------------------
 [2026-10-28 00:37] [General] #15152 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞) [replying to #15150]: Install it, it's a module
 ----------------------------------------
@@ -12262,8 +12513,12 @@ Module Lunaris Dolby ported as System App
 ----------------------------------------
 [2026-10-28 00:54] [General] #15164 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞): #Note: Install this, If you have installed [LunarisDolby Module](https://t.me/ModuleArchives/2683) but lunaris dolby apk does not appear, Manually install lunarisdolby apk, this is just a metamodule factor, using magic mount rs is better
 If the module is working properly, don't install the APK again, it will Dolby broken
+[Attachment: LunarisDolby.apk (45.5 MB)]
 ----------------------------------------
 [2026-10-28 00:55] [General] #15166 (berkan): Which one should I install? I've never installed a metamodule before.
+----------------------------------------
+[2026-10-28 00:55] [General] #15167 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞) [replying to #15166]: 
+[Attachment: mountify-v2.0.5.zip (541 KB)]
 ----------------------------------------
 [2026-10-28 00:56] [General] #15169 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): no mount is best mm than other
 ----------------------------------------
@@ -12326,8 +12581,12 @@ Join ****@SweeperOS**
 ━━━━━━━━━━━━━━━━
 ⚠️ Note for developers:
 If you use this app in your own ROM, please give proper credit. 🙏
+[Attachment: MiuiCamera_6.8_Sweet_R1_By_mostafameesr.apk (189.7 MB)]
 ----------------------------------------
 [2026-10-28 01:55] [General] #15192 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #15186]: I don't ask sar, i just said I'm waiting for cos 17😅😭
+----------------------------------------
+[2026-10-28 02:00] [General] #15193 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞) [replying to #15182]: 
+[Attachment: Audio-Modification-Library-RyukiMod-MagiskModule-v1.3_RM.zip (2.4 MB)]
 ----------------------------------------
 [2026-10-28 02:01] [General] #15194 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞): I think installing that module caused a conflict with other audio services. Use that
 ----------------------------------------
@@ -12338,6 +12597,9 @@ If you use this app in your own ROM, please give proper credit. 🙏
 [2026-10-28 02:54] [General] #15202 (zutto): Report?
 ----------------------------------------
 [2026-10-28 03:23] [General] #15204 (Alcides): Fix OS4 Gallery editor
+----------------------------------------
+[2026-10-28 03:25] [General] #15205 (Alcides): 
+[Attachment: HyperOS4-GalleryEditorMod_v2.11.10.0.3.apk (226.0 MB)]
 ----------------------------------------
 [2026-10-28 04:36] [General] #15209 (Pankaj Gupta) [replying to #15113]: How's the performance
 ----------------------------------------
@@ -12357,11 +12619,17 @@ If you use this app in your own ROM, please give proper credit. 🙏
 ----------------------------------------
 [2026-10-28 10:58] [General] #15220 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞) [replying to #15219]: Use a different APK installer
 ----------------------------------------
+[2026-10-28 10:59] [General] #15221 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞): 
+[Attachment: InstallerX-Revived-online-26.05.01.apk (4.9 MB)]
+----------------------------------------
 [2026-10-28 15:48] [General] #15226 (Shiven): How much sot are you getting in colour os 16 port ?
 ----------------------------------------
 [2026-10-28 18:33] [General] #15227 (𝙅𝙤𝙝𝙣): still No ETA ? 🥲
 ----------------------------------------
 [2026-10-29 01:38] [General] #15230 (anggaa): which version should i use?
+----------------------------------------
+[2026-10-29 02:07] [General] #15234 (Element): 
+[Attachment: KernelSU_Next_v3.4.0_33294-release.apk (11.3 MB)]
 ----------------------------------------
 [2026-10-29 02:07] [General] #15235 (Element): @jnangm
 ----------------------------------------
@@ -12437,6 +12705,9 @@ If you use this app in your own ROM, please give proper credit. 🙏
 ----------------------------------------
 [2026-10-30 11:21] [General] #15289 (Tin) [replying to #15281]: just download the global version theme then search it 26 then if you see the glass icon or that i use balck and white icon then dowanload it and apply it on the icon then delete update the theme
 ----------------------------------------
+[2026-10-30 12:30] [General] #15290 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #15278]: 
+[Attachment: reforge_KSU-OEM-stable-18102026-1222.zip (22.7 MB)]
+----------------------------------------
 [2026-10-30 13:14] [General] #15291 (ＡＡＴＨＩ): Hyper os 4  (init.boot.img) give me please
 ----------------------------------------
 [2026-10-31 07:59] [General] #15297 (Shiven): How can I find it ?
@@ -12464,6 +12735,9 @@ Recommended latest OFOX Recovery as usual
 [2026-10-31 11:03] [General] #15303 (Millenium) [replying to #15290]: Which ksu version is compatible with this kernel?
 ----------------------------------------
 [2026-10-31 11:08] [General] #15304 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #15302]: Reinstall
+----------------------------------------
+[2026-10-31 11:09] [General] #15305 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #15303]: 
+[Attachment: FinaSU_v1.2.1_33074-release.apk (26.5 MB)]
 ----------------------------------------
 [2026-10-31 11:09] [General] #15307 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): Bess port fr
 ----------------------------------------
@@ -12548,6 +12822,18 @@ Recommended latest OFOX Recovery as usual
 [2026-11-02 01:57] [Topic #5466] #15370 (EKRAM): Use this files
 ----------------------------------------
 [2026-11-02 02:19] [Topic #5466] #15371 (Alcides) [replying to #15359]: Share modules please
+----------------------------------------
+[2026-11-02 05:06] [Topic #5466] #15373 (EKRAM): 
+[Attachment: FuryStrong-v1.2.4 (1) (2).zip (1.6 MB)]
+----------------------------------------
+[2026-11-02 05:06] [Topic #5466] #15374 (EKRAM): 
+[Attachment: TEESimulator-v4.0-71-17be1f0-Release (1).zip (16.7 MB)]
+----------------------------------------
+[2026-11-02 05:06] [Topic #5466] #15375 (EKRAM): 
+[Attachment: Yurikey Manager-3.0.6-2 (1).zip (410 KB)]
+----------------------------------------
+[2026-11-02 05:06] [Topic #5466] #15376 (EKRAM): 
+[Attachment: Zygisk Next-v1.5.2 (1).zip (6.4 MB)]
 ----------------------------------------
 [2026-11-02 07:01] [General] #15379 (Millenium) [replying to #15378]: hos 4 final 4.0.0.9
 ----------------------------------------
@@ -13000,11 +13286,20 @@ Keybox Working  but device in not certified please help me
 ----------------------------------------
 [2026-11-09 17:08] [General] #15691 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #15689]: And really finding working KSU manager is very much hard.
 ----------------------------------------
+[2026-11-09 17:09] [General] #15692 (! DARK): 
+[Attachment: KernelSU_Next_v3.4.0_33294-release.apk (11.3 MB)]
+----------------------------------------
 [2026-11-09 17:09] [General] #15693 (! DARK): [https://github.com/Starlightmii/starlight-ports/releases#release-v1.4-ims](https://github.com/Starlightmii/starlight-ports/releases#release-v1.4-ims)
 ----------------------------------------
 [2026-11-09 17:10] [General] #15695 (! DARK) [replying to #15691]: Can u bro suggest m a good oos 16 rom or cos 16
 ----------------------------------------
 [2026-11-09 17:34] [General] #15696 (ABNV) [replying to #15695]: there is one right here in the release channel
+----------------------------------------
+[2026-11-09 19:02] [General] #15699 (Ali): 
+[Attachment: RealmeUI7-Sweet-Incoming-Ringtone-Fix-v1.0.0-STABLE (2).zip (3 KB)]
+----------------------------------------
+[2026-11-09 19:02] [General] #15700 (Ali): 
+[Attachment: RealmeUI7-VoIP-Speaker-Fix-sweet-v1.0.0-rc2.zip (4 KB)]
 ----------------------------------------
 [2026-11-09 19:02] [General] #15701 (Ali): I think those should help the volte
 ----------------------------------------
@@ -13196,6 +13491,9 @@ Bugs:
 • App Lock and Private Safe
 • If you Found any other bugs please report them
 ----------------------------------------
+[2026-11-11 01:56] [General] #15780 (Aguilar): 
+[Attachment: KSUNext_v1.0.8_AGNI.apk (18.0 MB)]
+----------------------------------------
 [2026-11-11 01:58] [General] #15781 (Aguilar) [replying to #15778]: I used the default kernel that the ROM has, because the ISR works and when I changed it, it stopped working
 ----------------------------------------
 [2026-11-11 02:08] [General] #15782 (Aguilar): A tip for those looking for a bit more battery life on some ROMs or ports "works on some, not all" and in my case, it has worked for me.
@@ -13257,6 +13555,9 @@ How is your experience with the battery and the smoothness and he bugs bro ?
 [2026-11-16 18:24] [General] #15836 (Ali) [replying to #15693]: I installed this software but there is a problem with the sms messages I don't get them on any application so what can I do about this !
 ----------------------------------------
 [2026-11-16 18:38] [General] #15837 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #15836]: you read the entire page? there's module fo fix it😐
+----------------------------------------
+[2026-11-16 18:44] [General] #15838 (Ali): 
+[Attachment: Sweetin-ColorOS17-IMS-Radio-HIDL-KSU-v1.zip (1.0 MB)]
 ----------------------------------------
 [2026-11-16 18:45] [General] #15840 (Ali) [replying to #15837]: U mean this one or which one
 ----------------------------------------
@@ -13434,6 +13735,15 @@ right ?
 ----------------------------------------
 [2026-11-20 15:29] [Topic #5466] #15973 (Millenium) [replying to #15971]: kernelsu yang cocok pakai yang mana ya?
 ----------------------------------------
+[2026-11-20 15:49] [Topic #5466] #15975 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): 
+[Attachment: VORTEX-Hybrid-1.3-AOSP-PORT-AnyKernel.zip (42.6 MB)]
+----------------------------------------
+[2026-11-20 15:49] [Topic #5466] #15976 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): 
+[Attachment: VORTEX-Hybrid-Controller-1.3.zip (1.2 MB)]
+----------------------------------------
+[2026-11-20 15:49] [Topic #5466] #15977 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): 
+[Attachment: KernelSU_Next_v3.4.0_33294-release.apk (11.3 MB)]
+----------------------------------------
 [2026-11-20 17:57] [General] #15980 (Sou..l) [replying to #12962]: send ROM
 ----------------------------------------
 [2026-11-20 19:15] [Topic #5466] #15982 (Tin) [replying to #15918]: what version of this?
@@ -13539,11 +13849,17 @@ Can someone tell me procedure from installing orangefox recovery to flashing hyp
 ----------------------------------------
 [2026-11-24 19:04] [General] #16106 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16105]: Security mod from peace mods
 ----------------------------------------
+[2026-11-24 19:06] [General] #16107 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): 
+[Attachment: SecurityMod_v13.6.3@PeaceModss.apk (114.6 MB)]
+----------------------------------------
 [2026-11-24 19:56] [Topic #5466] #16109 (zutto) [replying to #16083]: Te faltó pegar el texto en el chat principal bro
 ----------------------------------------
 [2026-11-25 09:35] [Topic #5466] #16117 (Gramouur): Excuse me, can anyone help me fix my phone restarting while charging?
 ----------------------------------------
 [2026-11-25 10:31] [General] #16119 (sd): anyone please share latest firmware for sweet
+----------------------------------------
+[2026-11-25 11:04] [General] #16121 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞) [replying to #16119]: 
+[Attachment: fw_sweet_miui_SWEETEEAGlobal_V14_0_9_0_TKFEUXM_79417d5d99_13_0.zip (84.6 MB)]
 ----------------------------------------
 [2026-11-25 11:26] [General] #16122 (sd) [replying to #16121]: thanks
 ----------------------------------------
@@ -13578,6 +13894,9 @@ Can someone tell me procedure from installing orangefox recovery to flashing hyp
 [2026-11-25 17:24] [Topic #5466] #16149 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): I flashed it yesterday but forgot to extract the boot animation
 ----------------------------------------
 [2026-11-25 17:24] [Topic #5466] #16152 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): different path
+----------------------------------------
+[2026-11-25 17:24] [Topic #5466] #16153 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): 
+[Attachment: bootanimation.zip (12.4 MB)]
 ----------------------------------------
 [2026-11-25 17:25] [Topic #5466] #16155 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16153]: Thanks a lot
 ----------------------------------------
@@ -13739,6 +14058,7 @@ Can someone tell me procedure from installing orangefox recovery to flashing hyp
 ----------------------------------------
 [2026-11-28 12:38] [General] #16279 (Zahid): https://t.me/maxDumpsSupport/14/12041
 Is it a kernel?
+[Attachment: VORTEX-Hybrid-1.0-Stable-AOSP-PORT-AnyKernel.zip (42.8 MB)]
 ----------------------------------------
 [2026-11-28 13:27] [General] #16280 (Zahid): #ksu_manager
 ----------------------------------------
@@ -13758,6 +14078,7 @@ Why does the screen keeps flickring at 120 hz
 install in twrp recovery 
 or
 push all file with root permission folder system all
+[Attachment: Fixing System Port Hyper OS 4 Sweet v2.zip (51.2 MB)]
 ----------------------------------------
 [2026-11-28 17:13] [Topic #5466] #16295 (People) [replying to #16290]: reinstall
 ----------------------------------------
@@ -14028,6 +14349,7 @@ It says RC90 error
 install in twrp recovery 
 or
 push all file with root permission folder system all
+[Attachment: Fixing System Port Hyper OS 4 Sweet v2.zip (51.2 MB)]
 ----------------------------------------
 [2026-12-01 22:16] [Topic #3] #16467 (Amir) [replying to #16465]: اینو اصلااااا بعد رام فلش نکن
 ----------------------------------------
@@ -14237,9 +14559,15 @@ Join @RedmiNote10ProDiscussion
 ----------------------------------------
 [2026-12-06 20:58] [Topic #5466] #16605 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16604]: Some reforge builds have random reboot issue
 ----------------------------------------
+[2026-12-06 20:59] [Topic #5466] #16606 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): 
+[Attachment: reforge_KSU-OEM-stable-18102026-1222.zip (22.7 MB)]
+----------------------------------------
 [2026-12-06 20:59] [Topic #5466] #16607 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): I'm using this build
 ----------------------------------------
 [2026-12-06 20:59] [Topic #5466] #16608 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): Flash and try
+----------------------------------------
+[2026-12-06 21:00] [Topic #5466] #16609 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): 
+[Attachment: FinaSU_v1.5.0_33174-release.apk (27.3 MB)]
 ----------------------------------------
 [2026-12-06 21:00] [Topic #5466] #16610 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #16609]: Supported Root manager
 ----------------------------------------
@@ -14384,6 +14712,9 @@ CREDITS:
 ----------------------------------------
 [2026-12-07 19:40] [General] #16687 (kudo.) [replying to #16682]: ouuu shiii
 ----------------------------------------
+[2026-12-07 20:23] [Topic #3] #16689 (AR) [replying to #16659]: 
+[Attachment: Reforge_KSU-OEM-stable-20092026-1800.zip (22.8 MB)]
+----------------------------------------
 [2026-12-07 20:24] [Topic #3] #16690 (AR): Flash This kernel...
 ----------------------------------------
 [2026-12-07 20:43] [General] #16691 (Rose): Hey there Leland, and welcome to MaxDumps Support! How are you?
@@ -14408,6 +14739,9 @@ CREDITS:
 ----------------------------------------
 [2026-12-09 06:02] [Topic #3] #16706 (Elysium) [replying to #16695]: What kernel do you have?
 ----------------------------------------
+[2026-12-09 06:05] [Topic #3] #16707 (Elysium): 
+[Attachment: KernelSU_Next_v3.1.0-70-release.apk (9.7 MB)]
+----------------------------------------
 [2026-12-09 08:19] [General] #16708 (Rose): Hey there Anwar, and welcome to MaxDumps Support! How are you?
 ----------------------------------------
 [2026-12-09 11:51] [General] #16709 (Rose): Hey there Pramod, and welcome to MaxDumps Support! How are you?
@@ -14430,8 +14764,10 @@ Join @bpfloader
 [2026-12-09 13:30] [Topic #16710] #16713 (maxDumpsSupport) [replying to #16712]: btw, for better experience on this rom run the command `settings put system deviceLevelList v:1,c:3,g:3` either with adb shell or rooted terminal and reboot
 ----------------------------------------
 [2026-12-09 13:30] [Topic #16710] #16714 (maxDumpsSupport): General Fixes. IR - WFD - AOD & Smoothness Tweaks
+[Attachment: os4_general_fix.zip (224 KB)]
 ----------------------------------------
 [2026-12-09 13:30] [Topic #16710] #16715 (maxDumpsSupport): https://t.me/trrflexgroup/217056
+[Attachment: neon-miui-sweet-bpfspoof-sm6150-20261209.zip (23.9 MB)]
 ----------------------------------------
 [2026-12-09 13:32] [Topic #16710] #16717 (maxDumpsSupport): #ColorOS #Port #A17 #EROFS #Sweet #Sweetin #ROM
 **ColorOS 17 — PORT | Android 17**
@@ -14747,6 +15083,7 @@ CREDITS:
 ----------------------------------------
 [2026-12-12 05:39] [General] #16820 (Nino) [replying to #16818]: https://t.me/maxDumpsSupport/14/12070
 Call hotfix
+[Attachment: FixCall_HOS4(sweet).zip (9.4 MB)]
 ----------------------------------------
 [2026-12-12 05:40] [General] #16821 (EKRAM): Flash this but not work and message notification problem also
 ----------------------------------------
@@ -14905,7 +15242,7 @@ Hey gng if i flash a diffrent kernel will my data be wiped ?
 ----------------------------------------
 [2026-12-14 06:01] [General] #16908 (Хабибуллаев) [replying to #16809]: Which version of OrangeFox should I use to flash this ROM?
 ----------------------------------------
-[2026-12-14 07:11] [General] #16910 (Михаил) [replying to #16908]: you can flash this with any orangefox
+[2026-12-14 07:11] [General] #16910 (Попугайчик) [replying to #16908]: you can flash this with any orangefox
 ----------------------------------------
 [2026-12-14 07:23] [General] #16911 (⸙Comic Dan⸙): theres still better hyperos 4 out now
 ----------------------------------------
@@ -15531,7 +15868,7 @@ https://t.me/maxDumpsSupport/480/17134
 ----------------------------------------
 [2026-12-24 16:49] [General] #17294 (Хабибуллаев): Thank you bro 😄
 ----------------------------------------
-[2026-12-24 18:22] [Topic #5466] #17296 (Михаил): #ColorOS #Port #A17 #EROFS #Sweet #Sweetin #ROM
+[2026-12-24 18:22] [Topic #5466] #17296 (Попугайчик): #ColorOS #Port #A17 #EROFS #Sweet #Sweetin #ROM
 **ColorOS 17 — PORT | Android 17**
 **Released:** __23/11/'26__
 
@@ -15592,4 +15929,12 @@ stop spamming ai projects
 [2026-12-27 12:29] [General] #17319 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞): They are creating a new kernel 6.18, and it is developing well.
 ----------------------------------------
 [2026-12-27 12:30] [General] #17320 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞): https://t.me/VortexKernelSweet
+----------------------------------------
+[2026-12-27 12:32] [General] #17321 (𝐋𝐚 𝐅𝐥𝐚𝐦𝐞): This public group was created to continue testing and improving the kernel with more reports and better feedback.
+----------------------------------------
+[2026-12-27 17:40] [General] #17329 (Ŧàķàŧò) [replying to #17320]: Ok i will try boot on coloros15
+----------------------------------------
+[2026-12-27 17:45] [General] #17330 (Rose): Hey there Alfaz, and welcome to MaxDumps Support! How are you?
+----------------------------------------
+[2026-12-27 17:54] [General] #17331 (Ŧàķàŧò) [replying to #17329]: Not booted bootloop
 ----------------------------------------
