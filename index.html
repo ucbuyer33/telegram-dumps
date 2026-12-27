@@ -3,60 +3,52 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#0e0f12" />
-  <meta name="description" content="Fast, offline-first Telegram archive reader and build tracker for Redmi Note 10 Pro (sweet)." />
-  <meta property="og:title" content="SweetLog — Telegram Archive Reader" />
-  <meta property="og:description" content="Scan ROM builds, trace bug threads, and extract clean logs without leaving the page." />
-  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0b0c0e" />
+  <meta name="description" content="Offline-first Telegram archive reader and build tracker for Redmi Note 10 Pro (sweet)." />
   <link rel="canonical" href="https://ucbuyer33.github.io/telegram-dumps/" />
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" href="icon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="icon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <title>SweetLog</title>
   <style>
     /* ==========================================================================
-       1. DESIGN SYSTEM TOKENS (OKLCH, 4px Scale, Single Accent, Cohesive Radius)
+       DESIGN TOKENS — Monochrome Editorial + Single Cool-Cyan Accent (OKLCH)
        ========================================================================== */
     :root {
       color-scheme: dark;
 
-      /* Surfaces & Borders — Dark */
-      --bg: oklch(0.155 0.008 260);
-      --surface-1: oklch(0.19 0.009 260);
-      --surface-2: oklch(0.23 0.01 260);
-      --border: oklch(0.27 0.01 260);
-      --border-strong: oklch(0.35 0.012 260);
+      --canvas: oklch(0.145 0.004 260);
+      --sidebar: oklch(0.125 0.004 260);
+      --surface: oklch(0.185 0.005 260);
+      --surface-hover: oklch(0.22 0.006 260);
+      --border: oklch(0.24 0.006 260);
+      --border-strong: oklch(0.33 0.008 260);
 
-      /* Ink */
-      --text-1: oklch(0.94 0.006 260);
-      --text-2: oklch(0.68 0.01 260);
-      --text-3: oklch(0.52 0.01 260);
+      --ink-1: oklch(0.94 0.004 260);
+      --ink-2: oklch(0.66 0.006 260);
+      --ink-3: oklch(0.49 0.006 260);
 
-      /* Single Primary Accent (Signal Amber) */
-      --accent: oklch(0.77 0.15 72);
-      --accent-hover: oklch(0.82 0.15 72);
-      --accent-ink: oklch(0.16 0.02 72);
-      --accent-soft: oklch(0.77 0.15 72 / 0.14);
-      --accent-border: oklch(0.77 0.15 72 / 0.42);
+      /* High-contrast monochrome primary CTA */
+      --cta-bg: oklch(0.95 0.003 260);
+      --cta-hover: oklch(0.88 0.004 260);
+      --cta-ink: oklch(0.14 0.004 260);
 
-      /* Semantic Status Only */
-      --ok: oklch(0.72 0.15 152);
-      --ok-soft: oklch(0.72 0.15 152 / 0.14);
-      --err: oklch(0.69 0.17 24);
-      --err-soft: oklch(0.69 0.17 24 / 0.14);
+      /* Single restrained accent (links, active indicator, unread dots) */
+      --accent: oklch(0.74 0.105 220);
+      --accent-soft: oklch(0.74 0.105 220 / 0.12);
+      --accent-border: oklch(0.74 0.105 220 / 0.34);
 
-      /* Highlight */
-      --mark-bg: oklch(0.77 0.15 72 / 0.28);
-      --mark-ink: oklch(0.96 0.05 80);
+      --ok: oklch(0.72 0.13 155);
+      --err: oklch(0.68 0.16 24);
+      --mark-bg: oklch(0.74 0.105 220 / 0.24);
+      --mark-ink: oklch(0.97 0.02 220);
 
-      /* Typography */
       --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-      /* 4px Spacing Scale */
       --s-1: 4px;
       --s-2: 8px;
       --s-3: 12px;
@@ -65,527 +57,438 @@
       --s-6: 24px;
       --s-8: 32px;
 
-      /* Cohesive Radius */
-      --radius: 8px;
-      --radius-sm: 6px;
-
-      /* Motion */
+      --r: 6px;
       --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
-      --dur-fast: 150ms;
-      --dur-med: 220ms;
-
-      /* Layout Heights (Zero CLS) */
-      --header-h: 52px;
-      --cmd-h: 56px;
+      --sidebar-w: 248px;
+      --topbar-h: 52px;
       --measure: 68ch;
-      --max-w: 980px;
     }
 
     [data-theme="amoled"] {
       color-scheme: dark;
-      --bg: oklch(0 0 0);
-      --surface-1: oklch(0.11 0.004 260);
-      --surface-2: oklch(0.16 0.006 260);
-      --border: oklch(0.22 0.008 260);
-      --border-strong: oklch(0.32 0.01 260);
+      --canvas: oklch(0 0 0);
+      --sidebar: oklch(0.06 0.002 260);
+      --surface: oklch(0.11 0.003 260);
+      --surface-hover: oklch(0.16 0.004 260);
+      --border: oklch(0.20 0.005 260);
+      --border-strong: oklch(0.30 0.007 260);
     }
 
     [data-theme="light"] {
       color-scheme: light;
-      --bg: oklch(0.985 0.003 260);
-      --surface-1: oklch(0.955 0.004 260);
-      --surface-2: oklch(0.92 0.006 260);
-      --border: oklch(0.88 0.008 260);
-      --border-strong: oklch(0.76 0.01 260);
-      --text-1: oklch(0.18 0.01 260);
-      --text-2: oklch(0.45 0.012 260);
-      --text-3: oklch(0.58 0.01 260);
-      --accent: oklch(0.56 0.16 62);
-      --accent-hover: oklch(0.50 0.16 62);
-      --accent-ink: oklch(0.99 0.004 70);
-      --accent-soft: oklch(0.56 0.16 62 / 0.12);
-      --accent-border: oklch(0.56 0.16 62 / 0.35);
-      --ok: oklch(0.52 0.14 152);
-      --err: oklch(0.55 0.18 24);
-      --mark-bg: oklch(0.88 0.14 85);
-      --mark-ink: oklch(0.22 0.05 60);
+      --canvas: oklch(0.99 0.002 260);
+      --sidebar: oklch(0.962 0.003 260);
+      --surface: oklch(0.945 0.004 260);
+      --surface-hover: oklch(0.91 0.005 260);
+      --border: oklch(0.885 0.005 260);
+      --border-strong: oklch(0.76 0.008 260);
+      --ink-1: oklch(0.17 0.006 260);
+      --ink-2: oklch(0.45 0.008 260);
+      --ink-3: oklch(0.58 0.006 260);
+      --cta-bg: oklch(0.17 0.006 260);
+      --cta-hover: oklch(0.26 0.008 260);
+      --cta-ink: oklch(0.98 0.002 260);
+      --accent: oklch(0.49 0.12 232);
+      --accent-soft: oklch(0.49 0.12 232 / 0.09);
+      --accent-border: oklch(0.49 0.12 232 / 0.28);
+      --mark-bg: oklch(0.88 0.09 220);
+      --mark-ink: oklch(0.18 0.04 230);
     }
 
     /* ==========================================================================
-       2. BASE & TYPOGRAPHIC RHYTHM
+       BASE & TYPOGRAPHY
        ========================================================================== */
     *, *::before, *::after { box-sizing: border-box; }
-
     html {
-      background: var(--bg);
-      color: var(--text-1);
+      background: var(--canvas);
+      color: var(--ink-1);
       font-family: var(--font-sans);
       font-kerning: normal;
       text-rendering: optimizeLegibility;
       -webkit-font-smoothing: antialiased;
     }
-
     body {
       margin: 0;
       min-height: 100dvh;
-      background: var(--bg);
-      color: var(--text-1);
-      font-size: 0.9375rem;
-      line-height: 1.55;
-      padding-bottom: calc(var(--s-8) + env(safe-area-inset-bottom));
+      background: var(--canvas);
+      color: var(--ink-1);
+      font-size: 0.92rem;
+      line-height: 1.58;
     }
-
     h1, h2, h3 {
       margin: 0;
-      letter-spacing: -0.025em;
-      line-height: 1.15;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
       text-wrap: balance;
-      font-weight: 600;
     }
-
     p { margin: 0; text-wrap: pretty; }
-
-    .mono, .tabular {
-      font-variant-numeric: tabular-nums;
-    }
-    .mono { font-family: var(--font-mono); }
-
-    .micro-label {
-      display: block;
-      font-size: 0.72rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--text-2);
-      margin-bottom: var(--s-1);
-    }
+    .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+    .tabular { font-variant-numeric: tabular-nums; }
 
     .icon {
-      width: 16px;
-      height: 16px;
-      flex: 0 0 16px;
-      display: inline-block;
-      vertical-align: -0.18em;
+      width: 15px;
+      height: 15px;
+      flex: 0 0 15px;
       stroke: currentColor;
       fill: none;
-      stroke-width: 1.75;
+      stroke-width: 1.7;
       stroke-linecap: round;
       stroke-linejoin: round;
     }
 
-    /* Focus rings */
     :focus { outline: none; }
-    :focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 2px;
-    }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
     /* ==========================================================================
-       3. CHROME: STICKY TOPBAR & COMMAND BAR (FLAT, HAIRLINE HIERARCHY)
+       APP SHELL: TWO-COLUMN WORKSPACE (SIDEBAR + MAIN CANVAS)
        ========================================================================== */
-    .shell {
-      max-width: var(--max-w);
-      margin: 0 auto;
+    .workspace {
+      display: grid;
+      grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
+      min-height: 100dvh;
     }
 
+    /* Sidebar */
+    .sidebar {
+      position: sticky;
+      top: 0;
+      height: 100dvh;
+      background: var(--sidebar);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      padding: calc(var(--s-3) + env(safe-area-inset-top)) var(--s-3) calc(var(--s-3) + env(safe-area-inset-bottom));
+      overflow-y: auto;
+      z-index: 50;
+    }
+
+    .sidebar-brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: var(--s-1) var(--s-2) var(--s-4);
+    }
+    .wordmark {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 6px;
+      color: var(--ink-1);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: -0.025em;
+    }
+    .wordmark-sub {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 500;
+      color: var(--ink-3);
+      letter-spacing: 0.02em;
+    }
+
+    .nav-section {
+      margin-bottom: var(--s-5);
+    }
+    .nav-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 var(--s-2) var(--s-1);
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--ink-3);
+    }
+
+    .nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .nav-item {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--s-2);
+      min-height: 32px;
+      padding: 0 var(--s-2);
+      border: 1px solid transparent;
+      border-radius: var(--r);
+      background: transparent;
+      color: var(--ink-2);
+      font-size: 0.82rem;
+      font-weight: 500;
+      text-align: left;
+      cursor: pointer;
+      transition: background 120ms var(--ease), color 120ms var(--ease);
+    }
+    .nav-item:hover { background: var(--surface); color: var(--ink-1); }
+    .nav-item.active {
+      background: var(--surface);
+      color: var(--ink-1);
+      font-weight: 600;
+    }
+    .nav-item-left {
+      display: flex;
+      align-items: center;
+      gap: var(--s-2);
+      min-width: 0;
+    }
+    .nav-item-label {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .nav-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--border-strong);
+      flex: 0 0 6px;
+    }
+    .nav-item.active .nav-dot { background: var(--accent); }
+
+    .nav-count {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--ink-3);
+      flex: 0 0 auto;
+    }
+    .nav-count.unread {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .sidebar-foot {
+      margin-top: auto;
+      padding-top: var(--s-3);
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    /* Main Column */
+    .main-col {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    /* Single 52px Topbar */
     .topbar {
       position: sticky;
       top: 0;
-      z-index: 40;
-      background: var(--bg);
+      z-index: 30;
+      min-height: var(--topbar-h);
+      background: var(--canvas);
       border-bottom: 1px solid var(--border);
-      padding: env(safe-area-inset-top) var(--s-4) 0;
-    }
-
-    .topbar-inner {
-      max-width: var(--max-w);
-      margin: 0 auto;
-      min-height: var(--header-h);
+      padding: env(safe-area-inset-top) var(--s-6) 0;
       display: flex;
       align-items: center;
-      justify-content: space-between;
       gap: var(--s-2);
     }
 
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: var(--s-2);
-      color: var(--text-1);
-      text-decoration: none;
-    }
-    .brand-mark {
-      width: 22px;
-      height: 22px;
-      border-radius: var(--radius-sm);
-      background: var(--accent);
-      color: var(--accent-ink);
-      display: grid;
-      place-items: center;
-    }
-    .brand h1 { font-size: 1rem; }
+    .menu-btn { display: none; }
 
-    .topbar-actions {
-      display: flex;
-      align-items: center;
-      gap: var(--s-1);
-    }
-
-    /* Command Bar */
-    .cmd-bar {
-      border-bottom: 1px solid var(--border);
-      background: var(--bg);
-      padding: var(--s-3) var(--s-4);
-    }
-    .cmd-inner {
-      max-width: var(--max-w);
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: minmax(190px, 240px) 1fr auto auto;
-      gap: var(--s-2);
-      align-items: center;
-    }
-
-    /* Search field */
-    .search-wrap {
+    .search-box {
       position: relative;
+      flex: 1;
+      max-width: 460px;
       display: flex;
       align-items: center;
     }
-    .search-wrap .icon {
+    .search-box .icon {
       position: absolute;
-      left: 11px;
-      color: var(--text-3);
+      left: 10px;
+      color: var(--ink-3);
       pointer-events: none;
     }
-    .search-wrap input {
-      padding-left: 34px;
-      padding-right: 32px;
+    .search-box input {
+      width: 100%;
+      height: 34px;
+      padding: 0 30px 0 32px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      color: var(--ink-1);
+      font-family: inherit;
+      font-size: 0.84rem;
+      transition: border-color 120ms var(--ease), background 120ms var(--ease);
     }
+    .search-box input:focus { border-color: var(--border-strong); background: var(--canvas); }
+    .search-box input::placeholder { color: var(--ink-3); }
     .search-clear {
       position: absolute;
       right: 4px;
-      width: 28px;
-      height: 28px;
+      width: 24px;
+      height: 24px;
       padding: 0;
-      border-radius: var(--radius-sm);
+      border: none;
+      border-radius: 4px;
       background: transparent;
-      color: var(--text-2);
+      color: var(--ink-3);
       display: none;
       place-items: center;
+      cursor: pointer;
     }
     .search-clear.visible { display: grid; }
-    .search-clear:hover { background: var(--surface-2); color: var(--text-1); }
+    .search-clear:hover { color: var(--ink-1); background: var(--surface-hover); }
 
-    /* Sub-bar: View Switch, Freshness & Stats */
-    .subbar {
-      border-bottom: 1px solid var(--border);
-      padding: var(--s-2) var(--s-4);
-    }
-    .subbar-inner {
-      max-width: var(--max-w);
-      margin: 0 auto;
+    .topbar-right {
+      margin-left: auto;
       display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: var(--s-2);
-    }
-
-    .meta-strip {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: var(--s-2) var(--s-3);
-      font-size: 0.8rem;
-      color: var(--text-2);
-      min-height: 24px;
-    }
-    .meta-dot { color: var(--text-3); }
-
-    /* Unread Scanner Strip */
-    .scan-strip {
-      display: none;
-      border-bottom: 1px solid var(--border);
-      background: var(--surface-1);
-      padding: var(--s-2) var(--s-4);
-    }
-    .scan-strip.visible { display: block; }
-    .scan-inner {
-      max-width: var(--max-w);
-      margin: 0 auto;
-      display: flex;
-      flex-wrap: wrap;
-      gap: var(--s-2);
-      align-items: center;
-    }
-    .scan-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: var(--s-2);
-      padding: 0 var(--s-3);
-      height: 34px;
-      border-radius: var(--radius);
-      background: var(--bg);
-      border: 1px solid var(--border);
-      color: var(--text-1);
-      font-size: 0.8rem;
-      font-weight: 500;
-    }
-    .scan-pill:hover { border-color: var(--border-strong); }
-    .scan-count {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 600;
-      padding: 1px 6px;
-      border-radius: var(--radius-sm);
-      background: var(--accent);
-      color: var(--accent-ink);
-    }
-    .scan-count.zero { background: var(--surface-2); color: var(--text-2); }
-
-    /* Chunk Bar */
-    .chunk-bar {
-      display: none;
-      border-bottom: 1px solid var(--border);
-      background: var(--accent-soft);
-      padding: var(--s-2) var(--s-4);
-    }
-    .chunk-bar.visible { display: block; }
-    .chunk-inner {
-      max-width: var(--max-w);
-      margin: 0 auto;
-      display: flex;
-      flex-wrap: wrap;
       align-items: center;
       gap: var(--s-2);
     }
 
-    /* ==========================================================================
-       4. INPUTS, BUTTONS & INTERRUPTIBLE SEGMENTED CONTROLS
-       ========================================================================== */
-    input, select, textarea {
-      width: 100%;
-      min-height: 38px;
-      background: var(--surface-1);
-      color: var(--text-1);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 0 var(--s-3);
-      font-family: inherit;
-      font-size: 0.875rem;
-      transition: border-color var(--dur-fast) var(--ease), background var(--dur-fast) var(--ease);
-    }
-    textarea { padding: var(--s-3); line-height: 1.5; }
-    input:hover, select:hover, textarea:hover { border-color: var(--border-strong); }
-    input:focus, select:focus, textarea:focus { border-color: var(--accent); background: var(--bg); }
-    input::placeholder, textarea::placeholder { color: var(--text-3); }
-
-    button {
+    /* Buttons */
+    .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 6px;
-      min-height: 38px;
+      height: 34px;
       padding: 0 var(--s-3);
-      border: 1px solid transparent;
-      border-radius: var(--radius);
+      border-radius: var(--r);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-1);
       font-family: inherit;
-      font-size: 0.84rem;
-      font-weight: 600;
+      font-size: 0.81rem;
+      font-weight: 500;
       cursor: pointer;
       white-space: nowrap;
-      background: var(--accent);
-      color: var(--accent-ink);
-      transition: background var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease), transform 90ms var(--ease);
+      transition: background 120ms var(--ease), border-color 120ms var(--ease), transform 80ms var(--ease);
     }
-    button:hover:not(:disabled) { background: var(--accent-hover); }
-    button:active:not(:disabled) { transform: scale(0.98); }
-    button:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn:hover:not(:disabled) { background: var(--surface-hover); border-color: var(--border-strong); }
+    .btn:active:not(:disabled) { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.4; cursor: not-allowed; }
 
-    button.ghost {
+    .btn-primary {
+      background: var(--cta-bg);
+      color: var(--cta-ink);
+      border-color: var(--cta-bg);
+      font-weight: 600;
+    }
+    .btn-primary:hover:not(:disabled) { background: var(--cta-hover); border-color: var(--cta-hover); }
+
+    .btn-ghost {
       background: transparent;
-      color: var(--text-2);
       border-color: transparent;
+      color: var(--ink-2);
       padding: 0 var(--s-2);
     }
-    button.ghost:hover:not(:disabled) { background: var(--surface-1); color: var(--text-1); }
+    .btn-ghost:hover:not(:disabled) { background: var(--surface); color: var(--ink-1); border-color: transparent; }
 
-    button.secondary {
-      background: var(--surface-1);
-      color: var(--text-1);
-      border-color: var(--border);
-    }
-    button.secondary:hover:not(:disabled) { background: var(--surface-2); border-color: var(--border-strong); }
-
-    button.ok-flash {
+    .btn-ok {
       background: var(--ok) !important;
       border-color: var(--ok) !important;
-      color: oklch(0.15 0.02 152) !important;
+      color: oklch(0.14 0.02 155) !important;
     }
 
-    .badge-dot {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-width: 18px;
-      height: 18px;
-      padding: 0 5px;
-      border-radius: var(--radius-sm);
-      background: var(--accent);
-      color: var(--accent-ink);
+    .pill-count {
       font-family: var(--font-mono);
       font-size: 0.7rem;
       font-weight: 600;
+      padding: 0 5px;
+      height: 17px;
+      line-height: 17px;
+      border-radius: 4px;
+      background: var(--accent-soft);
+      color: var(--accent);
     }
 
-    /* Segmented Control with Interruptible Sliding Indicator */
-    .segmented {
-      position: relative;
-      display: inline-grid;
-      grid-auto-flow: column;
-      grid-auto-columns: 1fr;
-      background: var(--surface-1);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 2px;
-      isolation: isolate;
+    /* Chunk Strip (only shown when chunking is active) */
+    .chunk-bar {
+      display: none;
+      padding: var(--s-2) var(--s-6);
+      border-bottom: 1px solid var(--border);
+      background: var(--accent-soft);
     }
-    .segmented-thumb {
-      position: absolute;
-      top: 2px;
-      bottom: 2px;
-      left: 2px;
-      border-radius: var(--radius-sm);
-      background: var(--surface-2);
-      border: 1px solid var(--border-strong);
-      z-index: 0;
-      transition: transform var(--dur-med) var(--ease), width var(--dur-med) var(--ease);
-      will-change: transform, width;
-    }
-    .segmented button {
-      position: relative;
-      z-index: 1;
-      min-height: 32px;
-      padding: 0 var(--s-3);
-      background: transparent;
-      border: none;
-      color: var(--text-2);
-      font-size: 0.8rem;
-      font-weight: 600;
-    }
-    .segmented button:hover { background: transparent; color: var(--text-1); }
-    .segmented button[aria-selected="true"],
-    .segmented button.active { color: var(--text-1); }
+    .chunk-bar.visible { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); }
 
     /* ==========================================================================
-       5. ACCESSIBLE COMBOBOX (CHANNEL & FORUM TOPICS)
+       READING CANVAS: CHANNEL HEADER + DATE-GROUPED FEED
        ========================================================================== */
-    .combo { position: relative; }
-    .combo-trigger {
+    .canvas-inner {
       width: 100%;
-      justify-content: space-between;
-      background: var(--surface-1);
-      color: var(--text-1);
-      border: 1px solid var(--border);
-      font-weight: 600;
-      padding: 0 var(--s-3);
-    }
-    .combo-trigger:hover { background: var(--surface-2); border-color: var(--border-strong); }
-    .combo-label {
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-      text-align: left;
-    }
-    .combo-pop {
-      position: absolute;
-      top: calc(100% + var(--s-1));
-      left: 0;
-      right: 0;
-      min-width: 240px;
-      z-index: 60;
-      background: var(--surface-1);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius);
-      padding: var(--s-2);
-      box-shadow: 0 12px 32px oklch(0 0 0 / 0.42);
-      transform-origin: top left;
-      opacity: 0;
-      transform: translateY(-4px) scale(0.98);
-      pointer-events: none;
-      transition: opacity var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease);
-    }
-    .combo.open .combo-pop {
-      opacity: 1;
-      transform: translateY(0) scale(1);
-      pointer-events: auto;
-    }
-    .combo-input {
-      min-height: 34px;
-      margin-bottom: var(--s-2);
-      background: var(--bg);
-      font-size: 0.84rem;
-    }
-    .combo-list {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      max-height: 240px;
-      overflow-y: auto;
-    }
-    .combo-opt {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: var(--s-2);
-      padding: var(--s-2) var(--s-2);
-      border-radius: var(--radius-sm);
-      font-size: 0.84rem;
-      cursor: pointer;
-      color: var(--text-1);
-    }
-    .combo-opt:hover, .combo-opt.highlighted { background: var(--surface-2); }
-    .combo-opt[aria-selected="true"] { color: var(--accent); font-weight: 600; }
-    .combo-empty {
-      padding: var(--s-3) var(--s-2);
-      font-size: 0.8rem;
-      color: var(--text-2);
-      text-align: center;
+      max-width: 820px;
+      padding: var(--s-6) var(--s-6) calc(var(--s-8) + env(safe-area-inset-bottom));
     }
 
-    /* ==========================================================================
-       6. FEED, VAULT & RAW VIEWS (OPEN HAIRLINE LISTS, ZERO CARD BLOAT)
-       ========================================================================== */
-    main {
-      max-width: var(--max-w);
-      margin: 0 auto;
-      padding: 0 var(--s-4);
+    .channel-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--s-2) var(--s-4);
+      padding-bottom: var(--s-4);
+      border-bottom: 1px solid var(--border);
+      margin-bottom: var(--s-2);
     }
+    .channel-title-wrap {
+      display: flex;
+      align-items: baseline;
+      gap: var(--s-2);
+      flex-wrap: wrap;
+    }
+    .channel-title {
+      font-size: 1.15rem;
+      letter-spacing: -0.025em;
+    }
+    .channel-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--s-2);
+      font-size: 0.78rem;
+      color: var(--ink-2);
+    }
+    .sep-dot { color: var(--ink-3); }
 
     .view-panel { display: none; }
     .view-panel.active { display: block; }
 
-    /* Message Rows */
-    .feed-list {
-      display: flex;
-      flex-direction: column;
-      contain: layout style;
+    /* Date Group Dividers */
+    .date-divider {
+      position: sticky;
+      top: var(--topbar-h);
+      z-index: 10;
+      background: var(--canvas);
+      padding: var(--s-3) 0 var(--s-1);
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+      border-bottom: 1px solid var(--border);
     }
+
+    /* Message Rows */
+    .feed-list { contain: layout style; }
 
     .msg-row {
       padding: var(--s-4) 0;
       border-bottom: 1px solid var(--border);
       content-visibility: auto;
-      contain-intrinsic-size: auto 112px;
-      transition: background var(--dur-med) var(--ease);
+      contain-intrinsic-size: auto 96px;
+      transition: background 180ms var(--ease);
     }
     .msg-row.enter {
-      animation: rowIn var(--dur-med) var(--ease) both;
-      animation-delay: calc(var(--i, 0) * 18ms);
+      animation: rowIn 200ms var(--ease) both;
+      animation-delay: calc(var(--i, 0) * 16ms);
     }
     @keyframes rowIn {
-      from { opacity: 0; transform: translateY(6px); }
+      from { opacity: 0; transform: translateY(4px); }
       to { opacity: 1; transform: translateY(0); }
     }
     .msg-row.flash {
@@ -593,162 +496,206 @@
       margin: 0 calc(var(--s-3) * -1);
       padding-left: var(--s-3);
       padding-right: var(--s-3);
-      border-radius: var(--radius);
+      border-radius: var(--r);
     }
 
-    .msg-meta {
+    .msg-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--s-2);
+      margin-bottom: 6px;
+      min-height: 22px;
+    }
+    .msg-head-left {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: var(--s-2);
-      font-size: 0.78rem;
-      color: var(--text-2);
-      margin-bottom: var(--s-2);
+      font-size: 0.76rem;
+      color: var(--ink-3);
     }
-    .msg-sender { font-weight: 600; color: var(--text-1); }
-    .msg-id { font-family: var(--font-mono); color: var(--text-3); }
-    .msg-time { font-family: var(--font-mono); color: var(--text-3); }
+    .msg-sender { font-weight: 600; color: var(--ink-1); font-size: 0.82rem; }
+    .msg-id, .msg-time { font-family: var(--font-mono); }
 
     .tag {
       display: inline-flex;
       align-items: center;
       gap: 4px;
-      padding: 1px 7px;
-      border-radius: var(--radius-sm);
-      background: var(--surface-1);
+      padding: 0 6px;
+      height: 19px;
+      border-radius: 4px;
+      background: var(--surface);
       border: 1px solid var(--border);
-      color: var(--text-2);
-      font-size: 0.72rem;
+      color: var(--ink-2);
+      font-size: 0.7rem;
       font-weight: 500;
     }
-    .tag.accent {
+    .tag-accent {
       background: var(--accent-soft);
       border-color: var(--accent-border);
       color: var(--accent);
     }
 
-    .msg-reply {
+    /* Quiet inline actions in header (fade in on hover) */
+    .msg-actions {
       display: flex;
       align-items: center;
+      gap: 2px;
+      opacity: 0.32;
+      transition: opacity 130ms var(--ease);
+    }
+    .msg-row:hover .msg-actions,
+    .msg-row:focus-within .msg-actions { opacity: 1; }
+    .msg-act {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      height: 24px;
+      padding: 0 6px;
+      border: none;
+      border-radius: 4px;
+      background: transparent;
+      color: var(--ink-2);
+      font-family: inherit;
+      font-size: 0.73rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .msg-act:hover { background: var(--surface); color: var(--ink-1); }
+
+    /* Reply quote */
+    .msg-reply {
+      display: inline-flex;
+      align-items: center;
       gap: 6px;
-      width: fit-content;
       max-width: var(--measure);
-      min-height: 28px;
       padding: 2px var(--s-2);
       margin-bottom: var(--s-2);
       border: none;
-      border-left: 2px solid var(--accent);
-      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-      background: var(--surface-1);
-      color: var(--text-2);
-      font-size: 0.78rem;
-      font-weight: 500;
+      border-left: 2px solid var(--border-strong);
+      border-radius: 0 4px 4px 0;
+      background: var(--surface);
+      color: var(--ink-2);
+      font-family: inherit;
+      font-size: 0.77rem;
+      cursor: pointer;
       text-align: left;
       overflow: hidden;
     }
-    .msg-reply span {
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-    }
-    .msg-reply:hover { background: var(--surface-2); color: var(--text-1); }
+    .msg-reply:hover { border-left-color: var(--accent); color: var(--ink-1); }
+    .msg-reply span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
+    /* Attachment */
     .msg-file {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: var(--s-1) var(--s-2);
+      padding: 4px 8px;
       margin-bottom: var(--s-2);
-      border-radius: var(--radius-sm);
-      background: var(--surface-1);
+      border-radius: var(--r);
+      background: var(--surface);
       border: 1px solid var(--border);
       font-family: var(--font-mono);
-      font-size: 0.78rem;
-      color: var(--text-1);
+      font-size: 0.77rem;
+      color: var(--ink-1);
     }
 
+    /* Rendered Markdown Message Body */
     .msg-body {
       max-width: var(--measure);
-      font-size: 0.9375rem;
-      line-height: 1.55;
+      font-size: 0.92rem;
+      line-height: 1.6;
       white-space: pre-wrap;
       word-break: break-word;
-      color: var(--text-1);
+      color: var(--ink-1);
     }
+    .msg-body strong { font-weight: 600; color: var(--ink-1); }
+    .msg-body em { font-style: italic; color: var(--ink-2); }
     .msg-body a {
       color: var(--accent);
-      text-decoration: underline;
-      text-underline-offset: 3px;
+      text-decoration: none;
+      border-bottom: 1px solid var(--accent-border);
+      transition: border-color 120ms var(--ease);
     }
+    .msg-body a:hover { border-bottom-color: var(--accent); }
     .msg-body mark {
       background: var(--mark-bg);
       color: var(--mark-ink);
       padding: 0 3px;
       border-radius: 3px;
     }
-
-    .msg-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: var(--s-1);
-      margin-top: var(--s-2);
+    .inline-code {
+      font-family: var(--font-mono);
+      font-size: 0.8em;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink-1);
+      cursor: pointer;
     }
-    .msg-actions button {
-      min-height: 30px;
-      padding: 0 var(--s-2);
-      font-size: 0.76rem;
-      font-weight: 500;
+    .inline-code:hover { border-color: var(--accent); }
+    .inline-tag {
+      display: inline;
+      padding: 0;
+      border: none;
+      background: none;
+      color: var(--accent);
+      font-family: var(--font-mono);
+      font-size: 0.84em;
+      cursor: pointer;
     }
-
-    .load-more-wrap {
-      padding: var(--s-5) 0;
-      display: flex;
-      justify-content: center;
-    }
+    .inline-tag:hover { text-decoration: underline; }
 
     /* Vault View */
     .vault-bar {
       display: flex;
       flex-wrap: wrap;
-      gap: var(--s-1);
+      gap: 4px;
       padding: var(--s-3) 0;
       border-bottom: 1px solid var(--border);
     }
     .vault-bar button {
-      min-height: 32px;
-      padding: 0 var(--s-3);
+      height: 28px;
+      padding: 0 10px;
+      border-radius: var(--r);
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--ink-2);
+      font-family: inherit;
       font-size: 0.78rem;
-      background: var(--surface-1);
-      color: var(--text-2);
-      border-color: var(--border);
+      font-weight: 500;
+      cursor: pointer;
     }
+    .vault-bar button:hover { background: var(--surface); color: var(--ink-1); }
     .vault-bar button.active {
-      background: var(--accent-soft);
-      border-color: var(--accent-border);
-      color: var(--accent);
+      background: var(--surface);
+      border-color: var(--border);
+      color: var(--ink-1);
+      font-weight: 600;
     }
     .vault-row {
       padding: var(--s-4) 0;
       border-bottom: 1px solid var(--border);
       content-visibility: auto;
-      contain-intrinsic-size: auto 96px;
+      contain-intrinsic-size: auto 88px;
     }
     .vault-link {
       display: inline-block;
       max-width: var(--measure);
       font-family: var(--font-mono);
-      font-size: 0.85rem;
-      font-weight: 500;
+      font-size: 0.84rem;
       color: var(--accent);
-      word-break: break-all;
       text-decoration: none;
+      word-break: break-all;
     }
     .vault-link:hover { text-decoration: underline; text-underline-offset: 3px; }
     .vault-snippet {
       max-width: var(--measure);
-      margin-top: var(--s-1);
-      font-size: 0.84rem;
-      color: var(--text-2);
+      margin-top: 4px;
+      font-size: 0.83rem;
+      color: var(--ink-2);
       white-space: pre-wrap;
       word-break: break-word;
     }
@@ -756,95 +703,79 @@
     /* Raw View */
     .raw-wrap { padding: var(--s-4) 0; }
     textarea#output {
-      min-height: 62dvh;
+      width: 100%;
+      min-height: 66dvh;
+      padding: var(--s-4);
+      background: var(--sidebar);
+      color: var(--ink-1);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
       font-family: var(--font-mono);
       font-size: 0.8rem;
-      line-height: 1.5;
-      background: var(--surface-1);
+      line-height: 1.55;
       resize: vertical;
     }
-    .preview-note {
-      margin-top: var(--s-2);
-      font-size: 0.8rem;
-      color: var(--accent);
-      display: none;
-    }
+    .preview-note { margin-top: var(--s-2); font-size: 0.78rem; color: var(--accent); display: none; }
 
-    /* Skeleton Loader */
+    /* Skeleton & Empty States */
     .skeleton-row {
       padding: var(--s-4) 0;
       border-bottom: 1px solid var(--border);
       display: flex;
       flex-direction: column;
-      gap: var(--s-2);
+      gap: 8px;
     }
     .skel {
-      border-radius: var(--radius-sm);
-      background: linear-gradient(90deg, var(--surface-1) 25%, var(--surface-2) 50%, var(--surface-1) 75%);
+      border-radius: 4px;
+      background: linear-gradient(90deg, var(--surface) 25%, var(--surface-hover) 50%, var(--surface) 75%);
       background-size: 200% 100%;
       animation: shimmer 1.2s infinite linear;
     }
-    @keyframes shimmer {
-      from { background-position: 200% 0; }
-      to { background-position: -200% 0; }
-    }
+    @keyframes shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
 
-    /* Empty & Error States */
     .state-box {
-      padding: var(--s-8) var(--s-4);
-      max-width: 48ch;
-      margin: var(--s-4) auto;
-      text-align: center;
+      padding: var(--s-8) 0;
+      max-width: 44ch;
       display: flex;
       flex-direction: column;
-      align-items: center;
-      gap: var(--s-3);
+      gap: var(--s-2);
     }
-    .state-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: var(--radius);
-      background: var(--surface-1);
-      border: 1px solid var(--border);
-      color: var(--text-2);
-      display: grid;
-      place-items: center;
-    }
-    .state-box h2 { font-size: 1rem; }
-    .state-box p { font-size: 0.86rem; color: var(--text-2); }
-    .state-actions { display: flex; flex-wrap: wrap; gap: var(--s-2); justify-content: center; }
+    .state-box h2 { font-size: 0.98rem; }
+    .state-box p { font-size: 0.85rem; color: var(--ink-2); }
+    .state-actions { display: flex; gap: var(--s-2); margin-top: var(--s-2); }
+
+    .load-more-wrap { padding: var(--s-5) 0; }
 
     /* ==========================================================================
-       7. ORIGIN-AWARE SHEETS & MODALS (BOTTOM SHEET ON MOBILE)
+       SHEETS & MODALS
        ========================================================================== */
     .backdrop {
       position: fixed;
       inset: 0;
       z-index: 80;
-      background: oklch(0 0 0 / 0.62);
+      background: oklch(0 0 0 / 0.58);
       display: flex;
       align-items: center;
       justify-content: center;
       padding: var(--s-4);
       opacity: 0;
       pointer-events: none;
-      transition: opacity var(--dur-med) var(--ease);
+      transition: opacity 180ms var(--ease);
     }
     .backdrop.open { opacity: 1; pointer-events: auto; }
 
     .sheet {
       width: 100%;
-      max-width: 640px;
+      max-width: 580px;
       max-height: 86dvh;
-      background: var(--bg);
+      background: var(--canvas);
       border: 1px solid var(--border-strong);
-      border-radius: var(--radius);
+      border-radius: var(--r);
       display: flex;
       flex-direction: column;
       overflow: hidden;
-      transform-origin: center top;
-      transform: translateY(12px) scale(0.98);
-      transition: transform var(--dur-med) var(--ease);
+      transform: translateY(10px) scale(0.985);
+      transition: transform 200ms var(--ease);
     }
     .backdrop.open .sheet { transform: translateY(0) scale(1); }
 
@@ -852,12 +783,10 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: var(--s-2);
       padding: var(--s-3) var(--s-4);
       border-bottom: 1px solid var(--border);
     }
-    .sheet-head h2 { font-size: 0.96rem; }
-
+    .sheet-head h2 { font-size: 0.94rem; }
     .sheet-body {
       padding: var(--s-4);
       overflow-y: auto;
@@ -865,64 +794,94 @@
       flex-direction: column;
       gap: var(--s-4);
     }
-
     .sheet-foot {
       padding: var(--s-3) var(--s-4) calc(var(--s-3) + env(safe-area-inset-bottom));
       border-top: 1px solid var(--border);
       display: flex;
-      flex-wrap: wrap;
-      align-items: center;
       justify-content: space-between;
-      gap: var(--s-2);
+      align-items: center;
     }
 
+    .field-label {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-3);
+      margin-bottom: 5px;
+    }
+    .field-input, .field-select, .field-textarea {
+      width: 100%;
+      min-height: 36px;
+      padding: 0 10px;
+      background: var(--surface);
+      color: var(--ink-1);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      font-family: inherit;
+      font-size: 0.85rem;
+    }
+    .field-textarea { padding: 10px; line-height: 1.5; }
     .form-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
       gap: var(--s-3);
     }
+    .div-line { border: none; border-top: 1px solid var(--border); margin: 0; }
 
-    .section-div {
-      border: none;
-      border-top: 1px solid var(--border);
-      margin: 0;
+    .segmented {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      padding: 2px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
     }
-
+    .segmented button {
+      height: 30px;
+      border: none;
+      border-radius: 4px;
+      background: transparent;
+      color: var(--ink-2);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .segmented button[aria-selected="true"] {
+      background: var(--canvas);
+      color: var(--ink-1);
+      font-weight: 600;
+    }
     .mode-panel { display: none; padding-top: var(--s-3); }
     .mode-panel.active { display: block; }
-    .field-hint { font-size: 0.78rem; color: var(--text-2); margin-top: var(--s-2); }
-    .field-err { font-size: 0.8rem; color: var(--err); margin-top: var(--s-2); display: none; }
+    .field-err { font-size: 0.78rem; color: var(--err); margin-top: 6px; display: none; }
 
-    .chip-row { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-top: var(--s-2); }
-    .chip-row button {
-      min-height: 32px;
-      padding: 0 var(--s-3);
-      font-size: 0.78rem;
-      font-weight: 500;
-    }
-
-    .check-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: var(--s-3) var(--s-4);
-    }
+    .check-row { display: flex; flex-wrap: wrap; gap: var(--s-3) var(--s-4); }
     .check-label {
       display: inline-flex;
       align-items: center;
-      gap: var(--s-2);
-      font-size: 0.84rem;
-      color: var(--text-1);
+      gap: 7px;
+      font-size: 0.83rem;
+      color: var(--ink-1);
       cursor: pointer;
     }
-    .check-label input { width: 16px; height: 16px; min-height: 16px; accent-color: var(--accent); }
+    .check-label input { width: 15px; height: 15px; accent-color: var(--accent); }
 
-    /* Thread Tree Nodes */
-    .tree-node {
-      border-left: 2px solid var(--border);
-      padding-left: var(--s-3);
-    }
+    .tree-node { border-left: 2px solid var(--border); padding-left: var(--s-3); }
     .tree-node.focus { border-left-color: var(--accent); }
-    .tree-node .msg-row { padding: var(--s-2) 0; }
+
+    /* Mobile Sidebar Drawer Backdrop */
+    .drawer-scrim {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: oklch(0 0 0 / 0.55);
+      z-index: 45;
+    }
+    .drawer-scrim.open { display: block; }
 
     /* Toast */
     .toast {
@@ -930,72 +889,69 @@
       left: 50%;
       bottom: calc(var(--s-5) + env(safe-area-inset-bottom));
       z-index: 100;
-      transform: translateX(-50%) translateY(12px);
+      transform: translateX(-50%) translateY(10px);
       opacity: 0;
       pointer-events: none;
-      background: var(--text-1);
-      color: var(--bg);
-      padding: var(--s-2) var(--s-4);
-      border-radius: var(--radius);
-      font-size: 0.82rem;
+      background: var(--cta-bg);
+      color: var(--cta-ink);
+      padding: 7px 14px;
+      border-radius: var(--r);
+      font-size: 0.8rem;
       font-weight: 600;
-      box-shadow: 0 8px 24px oklch(0 0 0 / 0.38);
-      transition: opacity var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease);
+      transition: opacity 150ms var(--ease), transform 150ms var(--ease);
     }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
     /* ==========================================================================
-       8. RESPONSIVE, TOUCH ERGONOMICS (44px) & REDUCED MOTION
+       RESPONSIVE & TOUCH ERGONOMICS
        ========================================================================== */
-    @media (max-width: 720px) {
-      .cmd-inner {
-        grid-template-columns: 1fr 1fr;
+    @media (max-width: 860px) {
+      .workspace { grid-template-columns: 1fr; }
+      .sidebar {
+        position: fixed;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: min(290px, 84vw);
+        transform: translateX(-100%);
+        transition: transform 220ms var(--ease);
       }
-      .cmd-inner .combo { grid-column: 1 / -1; }
-      .cmd-inner .search-wrap { grid-column: 1 / -1; }
-
-      .backdrop {
-        align-items: flex-end;
-        padding: 0;
-      }
+      .sidebar.open { transform: translateX(0); }
+      .menu-btn { display: inline-flex; }
+      .topbar { padding: env(safe-area-inset-top) var(--s-3) 0; }
+      .canvas-inner { padding: var(--s-4) var(--s-4) calc(var(--s-8) + env(safe-area-inset-bottom)); }
+      .msg-actions { opacity: 0.85; }
+      .backdrop { align-items: flex-end; padding: 0; }
       .sheet {
         max-width: 100%;
         max-height: 90dvh;
-        border-radius: var(--radius) var(--radius) 0 0;
+        border-radius: var(--r) var(--r) 0 0;
         border-bottom: none;
-        transform-origin: bottom center;
         transform: translateY(100%);
       }
       .backdrop.open .sheet { transform: translateY(0); }
     }
 
     @media (pointer: coarse) {
-      button, input, select, .combo-trigger, .scan-pill, .segmented button {
-        min-height: 44px;
-      }
-      .msg-actions button, .vault-bar button, .chip-row button {
-        min-height: 40px;
-      }
+      .btn, .nav-item, .search-box input, .field-input, .field-select { min-height: 42px; }
+      .msg-act { height: 34px; padding: 0 8px; }
+      .msg-actions { opacity: 1; }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation-duration: 0.01ms !important;
-        transition-duration: 0.01ms !important;
-      }
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
     }
   </style>
 </head>
 <body>
-  <!-- Unified Inline SVG Icon Sprite -->
+  <!-- Inline SVG Sprite -->
   <svg xmlns="http://www.w3.org/2000/svg" style="display:none;" aria-hidden="true">
-    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
     <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></symbol>
     <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol>
     <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
     <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.64-6.36L21 8"/><path d="M21 3v5h-5"/></symbol>
     <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5M12 15V3"/></symbol>
-    <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
     <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></symbol>
     <symbol id="i-reply" viewBox="0 0 24 24"><path d="M9 17l-5-5 5-5"/><path d="M20 18v-2a4 4 0 0 0-4-4H4"/></symbol>
     <symbol id="i-thread" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
@@ -1003,145 +959,152 @@
     <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 2c.5 4-2.5 6-2.5 9.5a2.5 2.5 0 0 0 5 0c0-1.5-.5-2.5-1-3.5 2.5 1.5 4.5 4.2 4.5 7a6 6 0 1 1-12 0c0-3.5 2-6.5 6-13z"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
     <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
-    <symbol id="i-radar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 12l5-5"/><circle cx="12" cy="12" r="2"/></symbol>
-    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></symbol>
     <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></symbol>
+    <symbol id="i-archive" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="5" rx="1"/><path d="M4 9v9a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9M10 13h4"/></symbol>
   </svg>
 
-  <!-- Sticky Topbar -->
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a class="brand" href="./">
-        <span class="brand-mark"><svg class="icon" style="width:14px;height:14px;"><use href="#i-bolt"/></svg></span>
-        <h1>SweetLog</h1>
-      </a>
-      <div class="topbar-actions">
-        <button type="button" id="scanAllBtn" class="ghost" title="Scan all 5 channels for unread messages">
-          <svg class="icon"><use href="#i-radar"/></svg><span>Unread</span>
-        </button>
-        <button type="button" id="openSyncBtn" class="ghost" title="Trigger GitHub Actions sync">
-          <svg class="icon"><use href="#i-refresh"/></svg><span>Sync</span>
-        </button>
-        <button type="button" id="installBtn" class="ghost" style="display:none;">Install</button>
-        <button type="button" id="tzBtn" class="ghost mono" title="Switch IST / UTC">IST</button>
-        <button type="button" id="themeBtn" class="ghost" title="Cycle Dark / AMOLED / Light">
-          <svg class="icon"><use href="#i-sun"/></svg><span id="themeLabel">Dark</span>
-        </button>
-      </div>
-    </div>
-  </header>
+  <div class="drawer-scrim" id="drawerScrim"></div>
 
-  <!-- Unread Scanner Strip -->
-  <section class="scan-strip" id="scanStrip" aria-live="polite">
-    <div class="scan-inner" id="scanInner"></div>
-  </section>
-
-  <!-- Primary Command Bar (Above the Fold) -->
-  <section class="cmd-bar" aria-label="Primary controls">
-    <div class="cmd-inner">
-      <!-- Accessible Channel Combobox -->
-      <div class="combo" id="channelCombo">
-        <button type="button" class="combo-trigger" id="channelBtn" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="channelList">
-          <span class="combo-label" id="channelLabel">OxygenOSSweetUpdates</span>
-          <svg class="icon"><use href="#i-chev"/></svg>
-        </button>
-        <div class="combo-pop">
-          <input type="text" class="combo-input" id="channelSearch" placeholder="Filter channels…" aria-label="Filter channels" autocomplete="off" />
-          <ul class="combo-list" id="channelList" role="listbox"></ul>
-        </div>
-      </div>
-
-      <!-- Quick Search -->
-      <div class="search-wrap">
-        <svg class="icon"><use href="#i-search"/></svg>
-        <input type="text" id="keyword" placeholder="Filter by keyword, build, or comma-separated OR…" autocomplete="off" aria-label="Filter messages" />
-        <button type="button" id="clearSearchBtn" class="search-clear" aria-label="Clear search">
+  <div class="workspace">
+    <!-- Left Navigation Sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="Workspace navigation">
+      <div class="sidebar-brand">
+        <a class="wordmark" href="./">SweetLog <span class="wordmark-sub">sweet</span></a>
+        <button type="button" id="closeDrawerBtn" class="btn btn-ghost menu-btn" style="height:28px;" aria-label="Close menu">
           <svg class="icon"><use href="#i-x"/></svg>
         </button>
       </div>
 
-      <!-- Filter Sheet Trigger -->
-      <button type="button" id="openFiltersBtn" class="secondary">
-        <svg class="icon"><use href="#i-sliders"/></svg>
-        <span>Filters</span>
-        <span class="badge-dot" id="filterCountBadge" style="display:none;">0</span>
-      </button>
-
-      <!-- Primary Copy CTA -->
-      <button type="button" id="copyBtn" disabled>
-        <svg class="icon"><use href="#i-copy"/></svg>
-        <span id="copyBtnLabel">Copy</span>
-      </button>
-    </div>
-  </section>
-
-  <!-- Sub-bar: View Switcher + Live Metrics -->
-  <section class="subbar">
-    <div class="subbar-inner">
-      <div class="segmented" id="viewSwitch" role="tablist" aria-label="View mode">
-        <span class="segmented-thumb" aria-hidden="true"></span>
-        <button type="button" role="tab" aria-selected="true" data-view="cards">Feed</button>
-        <button type="button" role="tab" aria-selected="false" data-view="vault">Vault <span class="mono" id="vaultCount">0</span></button>
-        <button type="button" role="tab" aria-selected="false" data-view="raw">Raw</button>
+      <!-- Channels -->
+      <div class="nav-section">
+        <div class="nav-heading">
+          <span>Channels</span>
+          <button type="button" id="scanAllBtn" class="btn btn-ghost" style="height:22px;padding:0 5px;font-size:0.68rem;">Scan</button>
+        </div>
+        <ul class="nav-list" id="channelNav"></ul>
       </div>
 
-      <div class="meta-strip tabular" aria-live="polite">
-        <span id="stats">Loading…</span>
-        <span class="meta-dot">·</span>
-        <span id="freshness"></span>
-        <button type="button" id="markReadQuickBtn" class="ghost" style="min-height:28px;padding:0 8px;font-size:0.76rem;">
-          <svg class="icon" style="width:14px;height:14px;"><use href="#i-check"/></svg><span>Mark read</span>
+      <!-- Views -->
+      <div class="nav-section">
+        <div class="nav-heading"><span>View</span></div>
+        <ul class="nav-list" id="viewNav">
+          <li><button type="button" class="nav-item active" data-view="cards"><span class="nav-item-left"><svg class="icon"><use href="#i-list"/></svg>Feed</span></button></li>
+          <li><button type="button" class="nav-item" data-view="vault"><span class="nav-item-left"><svg class="icon"><use href="#i-archive"/></svg>Links &amp; Builds</span><span class="nav-count" id="vaultCount">0</span></button></li>
+          <li><button type="button" class="nav-item" data-view="raw"><span class="nav-item-left"><svg class="icon"><use href="#i-code"/></svg>Raw Text</span></button></li>
+        </ul>
+      </div>
+
+      <!-- Quick Ranges -->
+      <div class="nav-section">
+        <div class="nav-heading"><span>Quick Range</span></div>
+        <ul class="nav-list" id="quickRangeNav">
+          <li><button type="button" class="nav-item" data-quick="unread"><span class="nav-item-left">Since last read</span></button></li>
+          <li><button type="button" class="nav-item" data-quick="today"><span class="nav-item-left">Today</span></button></li>
+          <li><button type="button" class="nav-item" data-quick="7d"><span class="nav-item-left">Last 7 days</span></button></li>
+          <li><button type="button" class="nav-item active" data-quick="50"><span class="nav-item-left">Last 50</span></button></li>
+          <li><button type="button" class="nav-item" data-quick="all"><span class="nav-item-left">All messages</span></button></li>
+        </ul>
+      </div>
+
+      <!-- Footer Utilities -->
+      <div class="sidebar-foot">
+        <button type="button" id="openSyncBtn" class="btn btn-ghost" style="height:30px;font-size:0.76rem;">
+          <svg class="icon"><use href="#i-refresh"/></svg>Sync
         </button>
+        <button type="button" id="tzBtn" class="btn btn-ghost mono" style="height:30px;font-size:0.74rem;">IST</button>
+        <button type="button" id="themeBtn" class="btn btn-ghost" style="height:30px;font-size:0.76rem;">Dark</button>
+        <button type="button" id="installBtn" class="btn btn-ghost" style="height:30px;font-size:0.76rem;display:none;">Install</button>
       </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="main-col">
+      <!-- Single 52px Topbar -->
+      <header class="topbar">
+        <button type="button" id="openDrawerBtn" class="btn btn-ghost menu-btn" aria-label="Open channels">
+          <svg class="icon"><use href="#i-menu"/></svg>
+        </button>
+
+        <div class="search-box">
+          <svg class="icon"><use href="#i-search"/></svg>
+          <input type="text" id="keyword" placeholder="Search messages, builds, or #tags…  ( / )" autocomplete="off" aria-label="Search messages" />
+          <button type="button" id="clearSearchBtn" class="search-clear" aria-label="Clear search">
+            <svg class="icon"><use href="#i-x"/></svg>
+          </button>
+        </div>
+
+        <div class="topbar-right">
+          <button type="button" id="openFiltersBtn" class="btn">
+            <svg class="icon"><use href="#i-sliders"/></svg>
+            <span>Filters</span>
+            <span class="pill-count" id="filterCountBadge" style="display:none;">0</span>
+          </button>
+          <button type="button" id="copyBtn" class="btn btn-primary" disabled>
+            <svg class="icon"><use href="#i-copy"/></svg>
+            <span id="copyBtnLabel">Copy</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Smart Chunks Strip -->
+      <div class="chunk-bar" id="chunkBar" aria-live="polite"></div>
+
+      <!-- Reading Canvas -->
+      <main class="canvas-inner">
+        <div class="channel-header">
+          <div class="channel-title-wrap">
+            <h1 class="channel-title" id="channelTitle">@OxygenOSSweetUpdates</h1>
+            <span class="tag" id="activeTopicTag" style="display:none;"></span>
+          </div>
+          <div class="channel-meta tabular" aria-live="polite">
+            <span id="stats">Loading…</span>
+            <span class="sep-dot">·</span>
+            <span id="freshness"></span>
+            <button type="button" id="markReadBtn" class="btn btn-ghost" style="height:24px;padding:0 6px;font-size:0.74rem;">
+              <svg class="icon" style="width:13px;height:13px;"><use href="#i-check"/></svg>Mark read
+            </button>
+          </div>
+        </div>
+
+        <section id="view-cards" class="view-panel active">
+          <div id="cardsList" class="feed-list"></div>
+        </section>
+
+        <section id="view-vault" class="view-panel">
+          <div class="vault-bar" id="vaultFilters">
+            <button type="button" class="active" data-vcat="all">All</button>
+            <button type="button" data-vcat="builds">ZIP / APK / IMG</button>
+            <button type="button" data-vcat="cloud">Cloud Mirrors</button>
+            <button type="button" data-vcat="github">GitHub</button>
+            <button type="button" data-vcat="telegram">Telegram</button>
+            <button type="button" data-vcat="other">Other</button>
+          </div>
+          <div id="vaultList" class="feed-list"></div>
+        </section>
+
+        <section id="view-raw" class="view-panel">
+          <div class="raw-wrap">
+            <textarea id="output" readonly aria-label="Raw filtered output"></textarea>
+            <div class="preview-note" id="previewNote"></div>
+          </div>
+        </section>
+      </main>
     </div>
-  </section>
+  </div>
 
-  <!-- Smart Chunk Copy Bar -->
-  <section class="chunk-bar" id="chunkBar" aria-live="polite">
-    <div class="chunk-inner" id="chunkInner"></div>
-  </section>
-
-  <!-- Main Content -->
-  <main>
-    <section id="view-cards" class="view-panel active">
-      <div id="cardsList" class="feed-list"></div>
-    </section>
-
-    <section id="view-vault" class="view-panel">
-      <div class="vault-bar" id="vaultFilters">
-        <button type="button" class="active" data-vcat="all">All</button>
-        <button type="button" data-vcat="builds">ZIP / APK / IMG</button>
-        <button type="button" data-vcat="cloud">Cloud Mirrors</button>
-        <button type="button" data-vcat="github">GitHub</button>
-        <button type="button" data-vcat="telegram">Telegram</button>
-        <button type="button" data-vcat="other">Other</button>
-      </div>
-      <div id="vaultList" class="feed-list"></div>
-    </section>
-
-    <section id="view-raw" class="view-panel">
-      <div class="raw-wrap">
-        <textarea id="output" readonly aria-label="Raw filtered output"></textarea>
-        <div class="preview-note" id="previewNote"></div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Filter & Export Sheet (Progressive Disclosure) -->
+  <!-- Filters, AI Wrapper & Export Sheet -->
   <div class="backdrop" id="filterSheet" role="dialog" aria-modal="true" aria-labelledby="filterSheetTitle">
     <div class="sheet">
       <div class="sheet-head">
-        <h2 id="filterSheetTitle">Filters, AI Wrapper &amp; Export</h2>
-        <button type="button" id="closeFiltersBtn" class="ghost" aria-label="Close filters">
-          <svg class="icon"><use href="#i-x"/></svg>
-        </button>
+        <h2 id="filterSheetTitle">Filters &amp; Export</h2>
+        <button type="button" id="closeFiltersBtn" class="btn btn-ghost" aria-label="Close"><svg class="icon"><use href="#i-x"/></svg></button>
       </div>
       <div class="sheet-body">
-        <!-- Range Mode Tabs -->
         <div>
-          <span class="micro-label">Range Mode</span>
-          <div class="segmented" id="modeSwitch" style="width:100%;" role="tablist" aria-label="Range mode">
-            <span class="segmented-thumb" aria-hidden="true"></span>
+          <span class="field-label">Range Mode</span>
+          <div class="segmented" id="modeSwitch" role="tablist">
             <button type="button" role="tab" aria-selected="false" data-mode="date">Date Range</button>
             <button type="button" role="tab" aria-selected="false" data-mode="id">Message #</button>
             <button type="button" role="tab" aria-selected="true" data-mode="last">Last N</button>
@@ -1150,21 +1113,13 @@
           <div class="mode-panel" id="panel-date">
             <div class="form-grid">
               <div>
-                <label class="micro-label" for="startDate">Start Date (<span class="tz-label">IST</span>)</label>
-                <input type="date" id="startDate" autocomplete="off" />
+                <label class="field-label" for="startDate">Start Date (<span class="tz-label">IST</span>)</label>
+                <input class="field-input" type="date" id="startDate" autocomplete="off" />
               </div>
               <div>
-                <label class="micro-label" for="endDate">End Date (<span class="tz-label">IST</span>)</label>
-                <input type="date" id="endDate" autocomplete="off" />
+                <label class="field-label" for="endDate">End Date (<span class="tz-label">IST</span>)</label>
+                <input class="field-input" type="date" id="endDate" autocomplete="off" />
               </div>
-            </div>
-            <div class="chip-row">
-              <button type="button" class="secondary" data-days="0">Today</button>
-              <button type="button" class="secondary" data-days="1">Yesterday+</button>
-              <button type="button" class="secondary" data-days="3">3 days</button>
-              <button type="button" class="secondary" data-days="7">7 days</button>
-              <button type="button" class="secondary" data-days="30">30 days</button>
-              <button type="button" class="secondary" data-days="all">All dates</button>
             </div>
             <div class="field-err" id="dateError" role="alert"></div>
           </div>
@@ -1172,55 +1127,40 @@
           <div class="mode-panel" id="panel-id">
             <div class="form-grid">
               <div>
-                <label class="micro-label" for="startId">Start Message #</label>
-                <input type="number" id="startId" placeholder="e.g. 50" min="1" autocomplete="off" />
+                <label class="field-label" for="startId">Start Message #</label>
+                <input class="field-input" type="number" id="startId" placeholder="e.g. 50" min="1" autocomplete="off" />
               </div>
               <div>
-                <label class="micro-label" for="endId">End Message #</label>
-                <input type="number" id="endId" placeholder="e.g. 86" min="1" autocomplete="off" />
+                <label class="field-label" for="endId">End Message #</label>
+                <input class="field-input" type="number" id="endId" placeholder="e.g. 86" min="1" autocomplete="off" />
               </div>
-            </div>
-            <div class="chip-row">
-              <button type="button" class="secondary" id="sinceReadBtn">New since last read</button>
-              <button type="button" class="secondary" id="clearIdBtn">Clear #</button>
             </div>
             <div class="field-err" id="idError" role="alert"></div>
           </div>
 
           <div class="mode-panel active" id="panel-last">
-            <label class="micro-label" for="lastN">Limit to newest messages</label>
-            <select id="lastN" autocomplete="off">
-              <option value="50">Last 50 messages</option>
-              <option value="100">Last 100 messages</option>
-              <option value="250">Last 250 messages</option>
-              <option value="500">Last 500 messages</option>
-              <option value="1000">Last 1,000 messages</option>
+            <label class="field-label" for="lastN">Limit to newest messages</label>
+            <select class="field-select" id="lastN" autocomplete="off">
+              <option value="50">Last 50</option>
+              <option value="100">Last 100</option>
+              <option value="250">Last 250</option>
+              <option value="500">Last 500</option>
+              <option value="1000">Last 1,000</option>
               <option value="0">All messages</option>
             </select>
           </div>
         </div>
 
-        <hr class="section-div" />
+        <hr class="div-line" />
 
-        <!-- Topic Combobox & Sort -->
         <div class="form-grid">
           <div id="topicWrap" style="display:none;">
-            <span class="micro-label">Forum Topic</span>
-            <div class="combo" id="topicCombo">
-              <button type="button" class="combo-trigger" id="topicBtn" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="topicList">
-                <span class="combo-label" id="topicLabel">All Topics</span>
-                <svg class="icon"><use href="#i-chev"/></svg>
-              </button>
-              <div class="combo-pop">
-                <input type="text" class="combo-input" id="topicSearch" placeholder="Filter topics…" aria-label="Filter topics" autocomplete="off" />
-                <ul class="combo-list" id="topicList" role="listbox"></ul>
-              </div>
-            </div>
+            <label class="field-label" for="topicSelect">Forum Topic</label>
+            <select class="field-select" id="topicSelect" autocomplete="off"><option value="">All Topics</option></select>
           </div>
-
           <div>
-            <label class="micro-label" for="sortBy">Sort Order</label>
-            <select id="sortBy" autocomplete="off">
+            <label class="field-label" for="sortBy">Sort Order</label>
+            <select class="field-select" id="sortBy" autocomplete="off">
               <option value="chrono">Chronological (Old → New)</option>
               <option value="newest">Newest First</option>
               <option value="reactions">Most Reacted</option>
@@ -1228,33 +1168,31 @@
           </div>
         </div>
 
-        <!-- Content Refinement -->
         <div class="form-grid">
           <div>
-            <label class="micro-label" for="excludeKw">Exclude Keywords (comma)</label>
-            <input type="text" id="excludeKw" placeholder="e.g. Rose, joined" autocomplete="off" />
+            <label class="field-label" for="excludeKw">Exclude Keywords (comma)</label>
+            <input class="field-input" type="text" id="excludeKw" placeholder="e.g. Rose, joined" autocomplete="off" />
           </div>
           <div>
-            <label class="micro-label" for="senderFilter">Sender Contains</label>
-            <input type="text" id="senderFilter" placeholder="e.g. Max, Admin" autocomplete="off" />
+            <label class="field-label" for="senderFilter">Sender Contains</label>
+            <input class="field-input" type="text" id="senderFilter" placeholder="e.g. Max, Admin" autocomplete="off" />
           </div>
         </div>
 
         <div class="check-row">
-          <label class="check-label"><input type="checkbox" id="regexMode" /> Regex search</label>
+          <label class="check-label"><input type="checkbox" id="regexMode" /> Regex</label>
           <label class="check-label"><input type="checkbox" id="linksOnly" /> Links &amp; files only</label>
           <label class="check-label"><input type="checkbox" id="expandThreads" checked /> Pull reply context</label>
           <label class="check-label"><input type="checkbox" id="includeSep" checked /> Keep separators</label>
         </div>
 
-        <hr class="section-div" />
+        <hr class="div-line" />
 
-        <!-- AI Wrapper & Chunking -->
         <div class="form-grid">
           <div>
-            <label class="micro-label" for="promptPreset">Prepend AI Prompt</label>
-            <select id="promptPreset" autocomplete="off">
-              <option value="none">None (Logs only)</option>
+            <label class="field-label" for="promptPreset">Prepend AI Prompt on Copy</label>
+            <select class="field-select" id="promptPreset" autocomplete="off">
+              <option value="none">None (Raw logs)</option>
               <option value="catchup">Catch Me Up (Builds + Bugs + Fixes)</option>
               <option value="bugs">Bug &amp; Fix Tracker</option>
               <option value="builds">Changelogs &amp; Download Links</option>
@@ -1262,9 +1200,9 @@
             </select>
           </div>
           <div>
-            <label class="micro-label" for="chunkSize">Auto-Split Chunk Size</label>
-            <select id="chunkSize" autocomplete="off">
-              <option value="0">Off (Single copy)</option>
+            <label class="field-label" for="chunkSize">Auto-Split Chunk Size</label>
+            <select class="field-select" id="chunkSize" autocomplete="off">
+              <option value="0">Off</option>
               <option value="60000">60k chars (~15k tok)</option>
               <option value="120000">120k chars (~30k tok)</option>
               <option value="250000">250k chars (~62k tok)</option>
@@ -1272,84 +1210,70 @@
           </div>
         </div>
         <div id="customPromptWrap" style="display:none;">
-          <label class="micro-label" for="customPrompt">Custom Prompt</label>
-          <textarea id="customPrompt" rows="3" placeholder="Summarize these logs focusing on stability, battery, and KernelSU fixes…"></textarea>
+          <label class="field-label" for="customPrompt">Custom Prompt</label>
+          <textarea class="field-textarea" id="customPrompt" rows="3" placeholder="Summarize these logs focusing on stability, battery, and KernelSU fixes…"></textarea>
         </div>
 
-        <hr class="section-div" />
+        <hr class="div-line" />
 
-        <!-- Export & Utilities -->
         <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
-          <select id="exportFmt" style="width:auto;" aria-label="Export format">
+          <select class="field-select" id="exportFmt" style="width:auto;" aria-label="Export format">
             <option value="txt">.txt</option>
             <option value="md">.md</option>
             <option value="json">.json</option>
           </select>
-          <button type="button" id="downloadBtn" class="secondary">
-            <svg class="icon"><use href="#i-download"/></svg><span>Download</span>
-          </button>
-          <button type="button" id="shareLinkBtn" class="secondary">
-            <svg class="icon"><use href="#i-link"/></svg><span>Copy link</span>
-          </button>
-          <button type="button" id="reloadBtn" class="secondary">
-            <svg class="icon"><use href="#i-refresh"/></svg><span>Reload</span>
-          </button>
-          <button type="button" id="clearCacheBtn" class="ghost">Clear cache</button>
+          <button type="button" id="downloadBtn" class="btn"><svg class="icon"><use href="#i-download"/></svg>Download</button>
+          <button type="button" id="shareLinkBtn" class="btn"><svg class="icon"><use href="#i-link"/></svg>Copy link</button>
+          <button type="button" id="reloadBtn" class="btn"><svg class="icon"><use href="#i-refresh"/></svg>Reload</button>
+          <button type="button" id="clearCacheBtn" class="btn btn-ghost">Clear cache</button>
         </div>
       </div>
-
       <div class="sheet-foot">
-        <button type="button" id="resetBtn" class="ghost">Reset all</button>
-        <button type="button" id="applyCloseBtn">Done</button>
+        <button type="button" id="resetBtn" class="btn btn-ghost">Reset all</button>
+        <button type="button" id="applyCloseBtn" class="btn btn-primary">Done</button>
       </div>
     </div>
   </div>
 
-  <!-- Full Thread Tree Sheet -->
+  <!-- Thread Modal -->
   <div class="backdrop" id="threadModal" role="dialog" aria-modal="true" aria-labelledby="threadTitle">
     <div class="sheet">
       <div class="sheet-head">
         <h2 id="threadTitle">Thread</h2>
         <div style="display:flex;gap:6px;">
-          <button type="button" id="copyThreadBtn" class="secondary" style="min-height:32px;font-size:0.8rem;">
-            <svg class="icon"><use href="#i-copy"/></svg><span>Copy thread</span>
-          </button>
-          <button type="button" id="closeThreadBtn" class="ghost" aria-label="Close thread">
-            <svg class="icon"><use href="#i-x"/></svg>
-          </button>
+          <button type="button" id="copyThreadBtn" class="btn" style="height:30px;"><svg class="icon"><use href="#i-copy"/></svg>Copy thread</button>
+          <button type="button" id="closeThreadBtn" class="btn btn-ghost" aria-label="Close"><svg class="icon"><use href="#i-x"/></svg></button>
         </div>
       </div>
       <div class="sheet-body" id="threadBody"></div>
     </div>
   </div>
 
-  <!-- GitHub Actions Force Sync Sheet -->
+  <!-- Sync Modal -->
   <div class="backdrop" id="syncModal" role="dialog" aria-modal="true" aria-labelledby="syncTitle">
-    <div class="sheet" style="max-width:480px;">
+    <div class="sheet" style="max-width:460px;">
       <div class="sheet-head">
         <h2 id="syncTitle">Trigger Archive Sync</h2>
-        <button type="button" id="closeSyncBtn" class="ghost" aria-label="Close sync panel">
-          <svg class="icon"><use href="#i-x"/></svg>
-        </button>
+        <button type="button" id="closeSyncBtn" class="btn btn-ghost" aria-label="Close"><svg class="icon"><use href="#i-x"/></svg></button>
       </div>
       <div class="sheet-body">
-        <p style="font-size:0.84rem;color:var(--text-2);">
-          Store a GitHub Fine-Grained Token scoped strictly to <strong style="color:var(--text-1);">Actions: Read and write</strong> on <code class="mono">ucbuyer33/telegram-dumps</code>. It never leaves this device.
+        <p style="font-size:0.83rem;color:var(--ink-2);">
+          Paste a GitHub Fine-Grained Token scoped strictly to <strong style="color:var(--ink-1);">Actions: Read and write</strong> on <code class="inline-code">ucbuyer33/telegram-dumps</code>. Stored only in this browser.
         </p>
         <div>
-          <label class="micro-label" for="ghTokenInput">GitHub Personal Access Token</label>
-          <input type="password" id="ghTokenInput" placeholder="github_pat_…" autocomplete="off" />
+          <label class="field-label" for="ghTokenInput">GitHub Personal Access Token</label>
+          <input class="field-input" type="password" id="ghTokenInput" placeholder="github_pat_…" autocomplete="off" />
         </div>
         <div style="display:flex;gap:8px;">
-          <button type="button" id="saveTokenBtn" class="secondary">Save token</button>
-          <button type="button" id="clearTokenBtn" class="ghost">Remove</button>
+          <button type="button" id="saveTokenBtn" class="btn">Save token</button>
+          <button type="button" id="clearTokenBtn" class="btn btn-ghost">Remove</button>
         </div>
-        <hr class="section-div" />
+        <hr class="div-line" />
         <div style="display:flex;flex-wrap:wrap;gap:8px;">
-          <button type="button" id="runSyncMainBtn">Sync OxygenOS + MaxDumps</button>
-          <button type="button" id="runSyncRn10pBtn" class="secondary">Sync RN10P</button>
+          <button type="button" id="runSyncMainBtn" class="btn btn-primary">Sync OxygenOS + MaxDumps</button>
+          <button type="button" id="runSyncRn10pBtn" class="btn">Sync RN10P</button>
         </div>
-        <p id="syncStatusBox" class="mono" style="font-size:0.78rem;color:var(--text-2);min-height:1.4em;"></p>
+        <p id="syncStatusBox" class="mono" style="font-size:0.78rem;color:var(--ink-2);min-height:1.4em;"></p>
       </div>
     </div>
   </div>
@@ -1359,14 +1283,15 @@
   <script>
     const REPO = "ucbuyer33/telegram-dumps";
     const CHANNELS = [
-      "OxygenOSSweetUpdates",
-      "OxygenOSSweet",
-      "maxDumpsSupport",
-      "RedmiNote10ProChannel",
-      "RedmiNote10ProDiscussion",
+      { id: "OxygenOSSweetUpdates", label: "OxygenOS Updates" },
+      { id: "OxygenOSSweet", label: "OxygenOS Chat" },
+      { id: "maxDumpsSupport", label: "MaxDumps Support" },
+      { id: "RedmiNote10ProChannel", label: "RN10P Channel" },
+      { id: "RedmiNote10ProDiscussion", label: "RN10P Discussion" },
     ];
+    const CHANNEL_IDS = CHANNELS.map((c) => c.id);
     const CARDS_PAGE_SIZE = 60;
-    const URL_RE = /(https?:\/\/[^\s<>)"']+|(?:^|\s)(t\.me\/[^\s<>)"']+))/gi;
+    const MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
 
     const KEYS = {
       lastRead: "tg_dumps_last_read_v1",
@@ -1385,7 +1310,50 @@
 
     const $ = (id) => document.getElementById(id);
 
+    // Worker RPC
+    const worker = new Worker("./worker.js");
+    let nextReqId = 1;
+    const pending = new Map();
+    worker.onmessage = (e) => {
+      const { reqId, ok, data, error } = e.data;
+      const p = pending.get(reqId);
+      if (!p) return;
+      pending.delete(reqId);
+      ok ? p.resolve(data) : p.reject(new Error(error));
+    };
+    const workerCall = (type, payload) => new Promise((resolve, reject) => {
+      const reqId = nextReqId++;
+      pending.set(reqId, { resolve, reject });
+      worker.postMessage({ reqId, type, payload });
+    });
+
+    // State
+    let currentChannel = CHANNEL_IDS[0];
+    let currentTopic = "";
+    let activeMode = "last";
+    let activeView = "cards";
+    let activeVaultCat = "all";
+    let useIST = localStorage.getItem(KEYS.tz) !== "UTC";
+    let theme = localStorage.getItem(KEYS.theme) || "dark";
+    let lastLoadInfo = null;
+    let unreadCounts = {};
+    let currentMatchedCount = 0;
+    let renderedCardsCount = 0;
+    let lastRenderedDateKey = "";
+    let renderedCardsCache = new Map();
+    let currentThreadText = "";
+    let filterSeq = 0;
+    let debounceTimer = null;
+    let toastTimer = null;
+    let deferredInstallPrompt = null;
+    let pollTimer = null;
+
     // Elements
+    const sidebar = $("sidebar");
+    const drawerScrim = $("drawerScrim");
+    const channelNav = $("channelNav");
+    const channelTitle = $("channelTitle");
+    const activeTopicTag = $("activeTopicTag");
     const keywordEl = $("keyword");
     const clearSearchBtn = $("clearSearchBtn");
     const copyBtn = $("copyBtn");
@@ -1398,11 +1366,7 @@
     const vaultListEl = $("vaultList");
     const outputEl = $("output");
     const previewNoteEl = $("previewNote");
-    const scanStripEl = $("scanStrip");
-    const scanInnerEl = $("scanInner");
-    const scanAllBtn = $("scanAllBtn");
     const chunkBarEl = $("chunkBar");
-    const chunkInnerEl = $("chunkInner");
     const toastEl = $("toast");
 
     const startDateEl = $("startDate");
@@ -1413,6 +1377,7 @@
     const idErrorEl = $("idError");
     const lastNEl = $("lastN");
     const topicWrapEl = $("topicWrap");
+    const topicSelectEl = $("topicSelect");
     const sortByEl = $("sortBy");
     const excludeKwEl = $("excludeKw");
     const senderFilterEl = $("senderFilter");
@@ -1431,53 +1396,16 @@
     const threadModal = $("threadModal");
     const threadTitle = $("threadTitle");
     const threadBody = $("threadBody");
-    const copyThreadBtn = $("copyThreadBtn");
     const syncModal = $("syncModal");
     const ghTokenInput = $("ghTokenInput");
     const syncStatusBox = $("syncStatusBox");
-
-    // --- Worker RPC ---
-    const worker = new Worker("./worker.js");
-    let nextReqId = 1;
-    const pending = new Map();
-    worker.onmessage = (e) => {
-      const { reqId, ok, data, error } = e.data;
-      const p = pending.get(reqId);
-      if (!p) return;
-      pending.delete(reqId);
-      ok ? p.resolve(data) : p.reject(new Error(error));
-    };
-    const workerCall = (type, payload) => new Promise((resolve, reject) => {
-      const reqId = nextReqId++;
-      pending.set(reqId, { resolve, reject });
-      worker.postMessage({ reqId, type, payload });
-    });
-
-    // --- State ---
-    let currentChannel = CHANNELS[0];
-    let currentTopic = "";
-    let activeMode = "last";
-    let activeView = "cards";
-    let activeVaultCat = "all";
-    let useIST = localStorage.getItem(KEYS.tz) !== "UTC";
-    let theme = localStorage.getItem(KEYS.theme) || "dark";
-    let lastLoadInfo = null;
-    let currentMatchedCount = 0;
-    let renderedCardsCount = 0;
-    let renderedCardsCache = new Map();
-    let currentThreadText = "";
-    let filterSeq = 0;
-    let debounceTimer = null;
-    let toastTimer = null;
-    let deferredInstallPrompt = null;
-    let pollTimer = null;
 
     // --- Utilities ---
     function showToast(msg) {
       toastEl.textContent = msg;
       toastEl.classList.add("show");
       clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2200);
+      toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2000);
     }
 
     function escapeHtml(s) {
@@ -1490,14 +1418,20 @@
     }
 
     function formatStamp(ms) {
-      if (!ms) return { date: "", full: "" };
+      if (!ms) return { date: "", time: "", niceDate: "", full: "" };
       const shifted = new Date(ms + (useIST ? 330 * 60000 : 0));
       const y = shifted.getUTCFullYear();
-      const m = String(shifted.getUTCMonth() + 1).padStart(2, "0");
+      const mo = shifted.getUTCMonth();
+      const m = String(mo + 1).padStart(2, "0");
       const d = String(shifted.getUTCDate()).padStart(2, "0");
       const hh = String(shifted.getUTCHours()).padStart(2, "0");
       const mm = String(shifted.getUTCMinutes()).padStart(2, "0");
-      return { date: `${y}-${m}-${d}`, full: `${y}-${m}-${d} ${hh}:${mm}` };
+      return {
+        date: `${y}-${m}-${d}`,
+        time: `${hh}:${mm}`,
+        niceDate: `${d} ${MONTHS[mo]} ${y}`,
+        full: `${y}-${m}-${d} ${hh}:${mm}`,
+      };
     }
 
     const formatDateOffset = (daysAgo) => formatStamp(Date.now() - daysAgo * 86400000).date;
@@ -1506,7 +1440,6 @@
       try { return JSON.parse(localStorage.getItem(KEYS.lastRead) || "{}"); }
       catch { return {}; }
     }
-
     function setLastRead(ch, id) {
       const map = getLastReadMap();
       map[ch] = id;
@@ -1515,9 +1448,9 @@
 
     function applyTheme() {
       document.documentElement.setAttribute("data-theme", theme);
-      $("themeLabel").textContent = theme === "dark" ? "Dark" : theme === "amoled" ? "AMOLED" : "Light";
+      $("themeBtn").textContent = theme === "dark" ? "Dark" : theme === "amoled" ? "AMOLED" : "Light";
       const meta = document.querySelector('meta[name="theme-color"]');
-      if (meta) meta.content = theme === "light" ? "#fafafb" : theme === "amoled" ? "#000000" : "#0e0f12";
+      if (meta) meta.content = theme === "light" ? "#fcfcfd" : theme === "amoled" ? "#000000" : "#0b0c0e";
       localStorage.setItem(KEYS.theme, theme);
     }
 
@@ -1537,11 +1470,6 @@
       return PROMPTS[p] || "";
     }
 
-    function updateDocumentTitle() {
-      const unread = lastLoadInfo && lastLoadInfo.unread > 0 ? ` · ${lastLoadInfo.unread} new` : "";
-      document.title = `@${currentChannel}${unread} — SweetLog`;
-    }
-
     async function copyToClipboard(text, btn) {
       if (!text) return;
       try {
@@ -1557,190 +1485,108 @@
         document.body.removeChild(tmp);
       }
       if (btn) {
-        btn.classList.add("ok-flash");
-        setTimeout(() => btn.classList.remove("ok-flash"), 900);
+        btn.classList.add("btn-ok");
+        setTimeout(() => btn.classList.remove("btn-ok"), 850);
       }
-      showToast(`Copied ${text.length.toLocaleString()} characters`);
+      showToast(`Copied ${text.length.toLocaleString()} chars`);
     }
 
-    // --- Interruptible Sliding Pill Indicator ---
-    function syncThumb(container) {
-      const thumb = container.querySelector(".segmented-thumb");
-      const active = container.querySelector('[aria-selected="true"]');
-      if (!thumb || !active) return;
-      thumb.style.width = `${active.offsetWidth}px`;
-      thumb.style.transform = `translateX(${active.offsetLeft - 2}px)`;
-    }
-
-    // --- Accessible Combobox Factory ---
-    function createCombobox({ rootId, btnId, labelId, inputId, listId, options, initialValue, onSelect }) {
-      const root = $(rootId);
-      const btn = $(btnId);
-      const labelEl = $(labelId);
-      const input = $(inputId);
-      const list = $(listId);
-
-      let allOpts = options.slice();
-      let filtered = options.slice();
-      let value = initialValue;
-      let hiIndex = 0;
-
-      function render() {
-        list.innerHTML = "";
-        if (!filtered.length) {
-          list.innerHTML = `<li class="combo-empty">No matching items</li>`;
-          return;
-        }
-        const frag = document.createDocumentFragment();
-        filtered.forEach((opt, i) => {
-          const li = document.createElement("li");
-          li.className = `combo-opt${i === hiIndex ? " highlighted" : ""}`;
-          li.id = `${listId}_opt_${i}`;
-          li.role = "option";
-          li.setAttribute("aria-selected", String(opt.value === value));
-          li.innerHTML = `<span>${escapeHtml(opt.label)}</span>${opt.value === value ? `<svg class="icon" style="width:14px;height:14px;"><use href="#i-check"/></svg>` : ""}`;
-          li.addEventListener("mousedown", (e) => {
-            e.preventDefault();
-            select(opt.value);
-          });
-          frag.appendChild(li);
-        });
-        list.appendChild(frag);
-        if (filtered[hiIndex]) btn.setAttribute("aria-activedescendant", `${listId}_opt_${hiIndex}`);
-      }
-
-      function open() {
-        document.querySelectorAll(".combo.open").forEach((c) => { if (c !== root) c.classList.remove("open"); });
-        root.classList.add("open");
-        btn.setAttribute("aria-expanded", "true");
-        input.value = "";
-        filtered = allOpts.slice();
-        hiIndex = Math.max(0, filtered.findIndex((o) => o.value === value));
-        render();
-        requestAnimationFrame(() => input.focus());
-      }
-
-      function close() {
-        root.classList.remove("open");
-        btn.setAttribute("aria-expanded", "false");
-      }
-
-      function select(val) {
-        const found = allOpts.find((o) => o.value === val);
-        if (!found) return;
-        value = found.value;
-        labelEl.textContent = found.label;
-        close();
-        onSelect(value);
-      }
-
-      btn.addEventListener("click", () => (root.classList.contains("open") ? close() : open()));
-      input.addEventListener("input", () => {
-        const q = input.value.trim().toLowerCase();
-        filtered = allOpts.filter((o) => o.label.toLowerCase().includes(q));
-        hiIndex = 0;
-        render();
-      });
-      input.addEventListener("keydown", (e) => {
-        if (e.key === "ArrowDown") { e.preventDefault(); hiIndex = Math.min(filtered.length - 1, hiIndex + 1); render(); }
-        else if (e.key === "ArrowUp") { e.preventDefault(); hiIndex = Math.max(0, hiIndex - 1); render(); }
-        else if (e.key === "Enter" && filtered[hiIndex]) { e.preventDefault(); select(filtered[hiIndex].value); }
-        else if (e.key === "Escape") { e.preventDefault(); close(); btn.focus(); }
-      });
-      document.addEventListener("click", (e) => { if (!root.contains(e.target)) close(); });
-
-      return {
-        setValue(val) {
-          const found = allOpts.find((o) => o.value === val) || allOpts[0];
-          if (found) { value = found.value; labelEl.textContent = found.label; }
-        },
-        setOptions(newOpts, keepVal) {
-          allOpts = newOpts.slice();
-          filtered = allOpts.slice();
-          const has = allOpts.some((o) => o.value === keepVal);
-          value = has ? keepVal : (allOpts[0] ? allOpts[0].value : "");
-          const found = allOpts.find((o) => o.value === value);
-          labelEl.textContent = found ? found.label : "";
-        },
+    // --- Real Telegram Markdown Renderer ---
+    function renderTelegramMarkdown(body, highlightTerms) {
+      let s = escapeHtml(body);
+      const tokens = [];
+      const stash = (html) => {
+        const key = `\u0000TOK${tokens.length}\u0000`;
+        tokens.push(html);
+        return key;
       };
+
+      // 1. Inline code (`hash`) -> clickable copy chip
+      s = s.replace(/`([^`\n]+)`/g, (_, code) =>
+        stash(`<code class="inline-code" data-action="copy-code" data-code="${code}" title="Click to copy">${code}</code>`)
+      );
+
+      // 2. Markdown links [Label](https://...)
+      s = s.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (_, label, url) =>
+        stash(`<a href="${url}" target="_blank" rel="noopener noreferrer">${label}</a>`)
+      );
+
+      // 3. Bare URLs (http/https/t.me)
+      s = s.replace(/(https?:\/\/[^\s<>)"']+|(?:^|\s)(t\.me\/[^\s<>)"']+))/gi, (full, _g1, tme) => {
+        const clean = (tme || full).trim();
+        const lead = full.startsWith(" ") ? " " : "";
+        const href = clean.startsWith("http") ? clean : `https://${clean}`;
+        return lead + stash(`<a href="${href}" target="_blank" rel="noopener noreferrer">${clean}</a>`);
+      });
+
+      // 4. Bold (**text**) & Italic (__text__)
+      s = s.replace(/\*\*([^*\n]+?)\*\*/g, "<strong>$1</strong>");
+      s = s.replace(/__([^_\n]+?)__/g, "<em>$1</em>");
+
+      // 5. Clickable #Hashtags
+      s = s.replace(/(^|\s)(#[A-Za-z0-9_]+)/g, (_, lead, tag) =>
+        `${lead}${stash(`<button type="button" class="inline-tag" data-action="tag" data-tag="${tag}">${tag}</button>`)}`
+      );
+
+      // 6. Highlight search terms outside tags & stashed tokens
+      if (highlightTerms.length) {
+        const escaped = highlightTerms.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
+        if (escaped) {
+          const re = new RegExp(`(${escaped})`, "gi");
+          s = s.replace(/(<[^>]+>|\u0000TOK\d+\u0000)|([^\u0000<]+)/g, (m, keep, txt) =>
+            keep ? keep : txt.replace(re, "<mark>$1</mark>")
+          );
+        }
+      }
+
+      // 7. Restore stashed HTML
+      return s.replace(/\u0000TOK(\d+)\u0000/g, (_, idx) => tokens[Number(idx)]);
     }
 
-    const channelCombo = createCombobox({
-      rootId: "channelCombo", btnId: "channelBtn", labelId: "channelLabel",
-      inputId: "channelSearch", listId: "channelList",
-      options: CHANNELS.map((c) => ({ value: c, label: `@${c}` })),
-      initialValue: currentChannel,
-      onSelect: (ch) => {
-        if (ch === currentChannel) return;
-        currentChannel = ch;
-        currentTopic = "";
-        clearRangeInputs();
-        loadChannel(false);
-      },
-    });
+    // --- Sidebar Rendering ---
+    function renderChannelNav() {
+      channelNav.innerHTML = "";
+      for (const ch of CHANNELS) {
+        const li = document.createElement("li");
+        const count = unreadCounts[ch.id];
+        const countHtml = typeof count === "number"
+          ? `<span class="nav-count ${count > 0 ? "unread" : ""}">${count > 0 ? `+${count}` : "0"}</span>`
+          : "";
+        li.innerHTML = `
+          <button type="button" class="nav-item ${ch.id === currentChannel ? "active" : ""}" data-ch="${ch.id}">
+            <span class="nav-item-left"><span class="nav-dot"></span><span class="nav-item-label">${escapeHtml(ch.label)}</span></span>
+            ${countHtml}
+          </button>`;
+        channelNav.appendChild(li);
+      }
+    }
 
-    const topicCombo = createCombobox({
-      rootId: "topicCombo", btnId: "topicBtn", labelId: "topicLabel",
-      inputId: "topicSearch", listId: "topicList",
-      options: [{ value: "", label: "All Topics" }],
-      initialValue: "",
-      onSelect: (t) => { currentTopic = t; applyFilters(); },
-    });
+    function openDrawer() { sidebar.classList.add("open"); drawerScrim.classList.add("open"); }
+    function closeDrawer() { sidebar.classList.remove("open"); drawerScrim.classList.remove("open"); }
 
-    // --- Skeleton & Empty States ---
+    // --- Skeletons & Empty States ---
     function renderSkeletons() {
       let html = "";
-      for (let i = 0; i < 5; i++) {
+      for (let i = 0; i < 6; i++) {
         html += `
           <div class="skeleton-row" aria-hidden="true">
             <div style="display:flex;gap:8px;">
-              <div class="skel" style="width:96px;height:14px;"></div>
-              <div class="skel" style="width:52px;height:14px;"></div>
-              <div class="skel" style="width:110px;height:14px;"></div>
+              <div class="skel" style="width:70px;height:13px;"></div>
+              <div class="skel" style="width:46px;height:13px;"></div>
             </div>
-            <div class="skel" style="width:${82 - i * 6}%;height:16px;"></div>
-            <div class="skel" style="width:${58 + (i % 2) * 18}%;height:16px;"></div>
+            <div class="skel" style="width:${84 - i * 5}%;height:15px;"></div>
+            <div class="skel" style="width:${54 + (i % 2) * 20}%;height:15px;"></div>
           </div>`;
       }
       cardsListEl.innerHTML = html;
     }
 
-    function renderEmptyState(title, desc, showExpand) {
-      return `
-        <div class="state-box">
-          <div class="state-icon"><svg class="icon"><use href="#i-search"/></svg></div>
-          <h2>${escapeHtml(title)}</h2>
-          <p>${escapeHtml(desc)}</p>
-          <div class="state-actions">
-            ${showExpand ? `<button type="button" class="secondary" data-action="expand-all">Search all messages</button>` : ""}
-            <button type="button" class="ghost" data-action="reset-all">Reset filters</button>
-          </div>
-        </div>`;
-    }
-
-    // --- Renderers ---
-    function formatBodyHtml(body, highlightTerms) {
-      let html = escapeHtml(body);
-      html = html.replace(URL_RE, (full, _g1, tme) => {
-        const clean = (tme || full).trim();
-        const lead = full.startsWith(" ") ? " " : "";
-        const href = clean.startsWith("http") ? clean : `https://${clean}`;
-        return `${lead}<a href="${href}" target="_blank" rel="noopener noreferrer">${clean}</a>`;
-      });
-      if (highlightTerms.length) {
-        const escaped = highlightTerms.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
-        if (escaped) {
-          const re = new RegExp(`(${escaped})`, "gi");
-          html = html.replace(/(<[^>]+>)|([^<]+)/g, (m, tag, txt) => (tag ? tag : txt.replace(re, "<mark>$1</mark>")));
-        }
-      }
-      return html;
-    }
-
+    // --- Feed Renderer (with Date Dividers & Quiet Inline Actions) ---
     function appendCards(cards, total, reset, animate = false) {
       if (reset) {
         cardsListEl.innerHTML = "";
         renderedCardsCount = 0;
+        lastRenderedDateKey = "";
         renderedCardsCache.clear();
       }
       const oldMore = cardsListEl.querySelector(".load-more-wrap");
@@ -1749,10 +1595,15 @@
       if (!total) {
         const q = keywordEl.value.trim();
         const isCapped = activeMode === "last" && lastNEl.value !== "0";
-        const desc = q
-          ? `No matches for "${q}" in the current range.`
-          : "No messages match your active filters.";
-        cardsListEl.innerHTML = renderEmptyState("Nothing matched", desc, isCapped);
+        cardsListEl.innerHTML = `
+          <div class="state-box">
+            <h2>No matching messages</h2>
+            <p>${q ? `Nothing matched "${escapeHtml(q)}" in this range.` : "Adjust your date range, message #, or keyword filters."}</p>
+            <div class="state-actions">
+              ${isCapped ? `<button type="button" class="btn" data-action="expand-all">Search all messages</button>` : ""}
+              <button type="button" class="btn btn-ghost" data-action="reset-all">Reset filters</button>
+            </div>
+          </div>`;
         return;
       }
 
@@ -1760,12 +1611,22 @@
         ? keywordEl.value.split(",").map((t) => t.trim()).filter(Boolean)
         : [];
       const frag = document.createDocumentFragment();
-      const tz = useIST ? "IST" : "UTC";
+      const showDateDividers = sortByEl.value !== "reactions";
 
       for (let i = 0; i < cards.length; i++) {
         const m = cards[i];
         const cardKey = m.id !== null ? String(m.id) : `idx_${renderedCardsCount + i}`;
         renderedCardsCache.set(cardKey, m);
+        const st = formatStamp(m.ms);
+
+        // Date group header
+        if (showDateDividers && st.date && st.date !== lastRenderedDateKey) {
+          lastRenderedDateKey = st.date;
+          const div = document.createElement("div");
+          div.className = "date-divider";
+          div.textContent = st.niceDate;
+          frag.appendChild(div);
+        }
 
         const row = document.createElement("article");
         row.className = animate && i < 8 ? "msg-row enter" : "msg-row";
@@ -1773,7 +1634,8 @@
         row.dataset.cardkey = cardKey;
         if (m.id !== null) row.dataset.msgid = String(m.id);
 
-        const stamp = m.ms ? `${formatStamp(m.ms).full} ${tz}` : "";
+        // Skip repeating the channel name on every broadcast post
+        const showSender = m.sender && m.sender.toLowerCase() !== currentChannel.toLowerCase();
         const replyHtml = m.replyTo
           ? `<button type="button" class="msg-reply" data-action="jump" data-id="${m.replyTo}">
                <svg class="icon" style="width:13px;height:13px;"><use href="#i-reply"/></svg>
@@ -1782,21 +1644,23 @@
           : "";
 
         row.innerHTML = `
-          <div class="msg-meta tabular">
-            <span class="msg-sender">${escapeHtml(m.sender)}</span>
-            ${m.topic ? `<span class="tag">${escapeHtml(m.topic)}</span>` : ""}
-            ${m.id !== null ? `<span class="msg-id">#${m.id}</span>` : ""}
-            <span class="msg-time">${stamp}</span>
-            ${m.reactions ? `<span class="tag accent"><svg class="icon" style="width:12px;height:12px;"><use href="#i-flame"/></svg>${m.reactions}</span>` : ""}
+          <div class="msg-head">
+            <div class="msg-head-left tabular">
+              ${showSender ? `<span class="msg-sender">${escapeHtml(m.sender)}</span>` : ""}
+              ${m.id !== null ? `<span class="msg-id">#${m.id}</span>` : ""}
+              <span class="msg-time">${showDateDividers ? st.time : st.full}</span>
+              ${m.topic ? `<span class="tag">${escapeHtml(m.topic)}</span>` : ""}
+              ${m.reactions ? `<span class="tag tag-accent"><svg class="icon" style="width:11px;height:11px;"><use href="#i-flame"/></svg>${m.reactions}</span>` : ""}
+            </div>
+            <div class="msg-actions">
+              ${m.hasThread ? `<button type="button" class="msg-act" data-action="thread" data-id="${m.id}" title="View full thread"><svg class="icon" style="width:13px;height:13px;"><use href="#i-thread"/></svg>Thread</button>` : ""}
+              ${m.id !== null ? `<button type="button" class="msg-act" data-action="start" data-id="${m.id}" title="Filter from #${m.id}"><svg class="icon" style="width:13px;height:13px;"><use href="#i-arrow-right"/></svg>#${m.id}+</button>` : ""}
+              <button type="button" class="msg-act" data-action="copy-one" data-key="${cardKey}" title="Copy message"><svg class="icon" style="width:13px;height:13px;"><use href="#i-copy"/></svg>Copy</button>
+            </div>
           </div>
           ${replyHtml}
           ${m.file ? `<div class="msg-file"><svg class="icon" style="width:14px;height:14px;"><use href="#i-file"/></svg>${escapeHtml(m.file.name)} (${formatSize(m.file.size)})</div>` : ""}
-          <div class="msg-body">${formatBodyHtml(m.body, terms)}</div>
-          <div class="msg-actions">
-            ${m.hasThread ? `<button type="button" class="ghost" data-action="thread" data-id="${m.id}"><svg class="icon" style="width:13px;height:13px;"><use href="#i-thread"/></svg>Thread</button>` : ""}
-            ${m.id !== null ? `<button type="button" class="ghost" data-action="start" data-id="${m.id}"><svg class="icon" style="width:13px;height:13px;"><use href="#i-arrow-right"/></svg>From #${m.id}</button>` : ""}
-            <button type="button" class="ghost" data-action="copy-one" data-key="${cardKey}"><svg class="icon" style="width:13px;height:13px;"><use href="#i-copy"/></svg>Copy</button>
-          </div>
+          <div class="msg-body">${renderTelegramMarkdown(m.body, terms)}</div>
         `;
         frag.appendChild(row);
       }
@@ -1807,7 +1671,7 @@
       if (renderedCardsCount < total) {
         const wrap = document.createElement("div");
         wrap.className = "load-more-wrap";
-        wrap.innerHTML = `<button type="button" class="secondary" data-action="load-more">Load more (${(total - renderedCardsCount).toLocaleString()} remaining)</button>`;
+        wrap.innerHTML = `<button type="button" class="btn" data-action="load-more">Load more (${(total - renderedCardsCount).toLocaleString()} remaining)</button>`;
         cardsListEl.appendChild(wrap);
       }
     }
@@ -1815,60 +1679,66 @@
     function renderVaultList(items, total) {
       vaultListEl.innerHTML = "";
       if (!items.length) {
-        vaultListEl.innerHTML = renderEmptyState("No links or build files", "Try switching to All Messages or clearing your keyword filter.", activeMode === "last" && lastNEl.value !== "0");
+        vaultListEl.innerHTML = `
+          <div class="state-box">
+            <h2>No links or build files</h2>
+            <p>Expand to All messages or clear your search to see older links.</p>
+            <div class="state-actions">
+              <button type="button" class="btn" data-action="expand-all">Show all messages</button>
+            </div>
+          </div>`;
         return;
       }
       const frag = document.createDocumentFragment();
-      const tz = useIST ? "IST" : "UTC";
-      for (let i = 0; i < items.length; i++) {
-        const it = items[i];
-        const stamp = it.ms ? `${formatStamp(it.ms).full} ${tz}` : "";
+      for (const it of items) {
+        const st = formatStamp(it.ms);
         const row = document.createElement("article");
         row.className = "vault-row";
         row.innerHTML = `
-          <div class="msg-meta tabular">
-            <span class="tag accent">${escapeHtml(it.kind)}</span>
-            <span class="msg-sender">${escapeHtml(it.sender)}</span>
-            ${it.topic ? `<span class="tag">${escapeHtml(it.topic)}</span>` : ""}
-            ${it.id !== null ? `<span class="msg-id">#${it.id}</span>` : ""}
-            <span class="msg-time">${stamp}</span>
+          <div class="msg-head">
+            <div class="msg-head-left tabular">
+              <span class="tag tag-accent">${escapeHtml(it.kind)}</span>
+              ${it.id !== null ? `<span class="msg-id">#${it.id}</span>` : ""}
+              <span class="msg-time">${st.full}</span>
+              ${it.topic ? `<span class="tag">${escapeHtml(it.topic)}</span>` : ""}
+            </div>
+            <div class="msg-actions" style="opacity:0.85;">
+              ${it.url ? `<button type="button" class="msg-act" data-action="copy-link" data-url="${escapeHtml(it.url)}"><svg class="icon" style="width:13px;height:13px;"><use href="#i-copy"/></svg>Copy URL</button>` : ""}
+              ${it.id !== null ? `<button type="button" class="msg-act" data-action="jump" data-id="${it.id}"><svg class="icon" style="width:13px;height:13px;"><use href="#i-arrow-right"/></svg>#${it.id}</button>` : ""}
+            </div>
           </div>
           ${it.url
             ? `<a class="vault-link" href="${escapeHtml(it.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(it.title)}</a>`
             : `<div class="msg-file"><svg class="icon" style="width:14px;height:14px;"><use href="#i-file"/></svg>${escapeHtml(it.title)}</div>`
           }
           ${it.snippet ? `<div class="vault-snippet">${escapeHtml(it.snippet)}</div>` : ""}
-          <div class="msg-actions">
-            ${it.url ? `<button type="button" class="ghost" data-action="copy-link" data-url="${escapeHtml(it.url)}"><svg class="icon" style="width:13px;height:13px;"><use href="#i-copy"/></svg>Copy URL</button>` : ""}
-            ${it.id !== null ? `<button type="button" class="ghost" data-action="jump" data-id="${it.id}"><svg class="icon" style="width:13px;height:13px;"><use href="#i-arrow-right"/></svg>Jump to #${it.id}</button>` : ""}
-          </div>
         `;
         frag.appendChild(row);
       }
       vaultListEl.appendChild(frag);
       if (total > items.length) {
         const note = document.createElement("p");
-        note.style.cssText = "padding:16px 0;font-size:0.8rem;color:var(--text-2);text-align:center;";
-        note.textContent = `Showing latest ${items.length} of ${total} items. Narrow your range for older links.`;
+        note.style.cssText = "padding:16px 0;font-size:0.78rem;color:var(--ink-3);";
+        note.textContent = `Showing latest ${items.length} of ${total} items.`;
         vaultListEl.appendChild(note);
       }
     }
 
     function renderChunkBar(chunkMeta) {
-      chunkInnerEl.innerHTML = "";
+      chunkBarEl.innerHTML = "";
       if (!chunkMeta || chunkMeta.length <= 1) {
         chunkBarEl.classList.remove("visible");
         return;
       }
       const label = document.createElement("span");
       label.style.cssText = "font-size:0.78rem;color:var(--accent);font-weight:600;";
-      label.textContent = `${chunkMeta.length} chunks ready:`;
-      chunkInnerEl.appendChild(label);
+      label.textContent = `${chunkMeta.length} chunks:`;
+      chunkBarEl.appendChild(label);
       chunkMeta.forEach((c) => {
         const btn = document.createElement("button");
         btn.type = "button";
-        btn.className = "secondary mono";
-        btn.style.cssText = "min-height:30px;font-size:0.76rem;";
+        btn.className = "btn mono";
+        btn.style.cssText = "height:28px;font-size:0.75rem;";
         btn.textContent = `Part ${c.idx + 1}/${c.total} (~${c.tokens}k tok)`;
         btn.addEventListener("click", async () => {
           const res = await workerCall("getCopyText", {
@@ -1880,7 +1750,7 @@
           });
           copyToClipboard(res.text, btn);
         });
-        chunkInnerEl.appendChild(btn);
+        chunkBarEl.appendChild(btn);
       });
       chunkBarEl.classList.add("visible");
     }
@@ -1897,25 +1767,24 @@
       if (promptPresetEl.value !== "none") count++;
       if (chunkSizeEl.value !== "0") count++;
       filterCountBadge.textContent = String(count);
-      filterCountBadge.style.display = count > 0 ? "inline-flex" : "none";
+      filterCountBadge.style.display = count > 0 ? "inline-block" : "none";
+      activeTopicTag.textContent = currentTopic;
+      activeTopicTag.style.display = currentTopic ? "inline-flex" : "none";
     }
 
     function updateFreshnessLine(info, sourceLabel) {
       if (!info) { freshnessEl.textContent = ""; return; }
       const savedId = getLastReadMap()[currentChannel];
       const parts = [];
-      if (info.latestMs) {
-        parts.push(`Latest ${formatStamp(info.latestMs).full} ${useIST ? "IST" : "UTC"}`);
-      }
-      if (savedId) {
-        parts.push(info.unread > 0 ? `${info.unread} unread` : "All caught up");
-      }
-      if (sourceLabel) parts.push(`${sourceLabel} · ${info.parseMs}ms`);
+      if (info.latestMs) parts.push(`Latest ${formatStamp(info.latestMs).full} ${useIST ? "IST" : "UTC"}`);
+      if (savedId) parts.push(info.unread > 0 ? `${info.unread} unread` : "Caught up");
+      if (sourceLabel) parts.push(sourceLabel);
       freshnessEl.textContent = parts.join(" · ");
-      updateDocumentTitle();
+      const unread = info.unread > 0 ? ` (${info.unread})` : "";
+      document.title = `@${currentChannel}${unread} — SweetLog`;
     }
 
-    // --- Core Worker Calls ---
+    // --- Worker Actions ---
     async function applyFilters(animate = false) {
       const seq = ++filterSeq;
       dateErrorEl.style.display = "none";
@@ -1975,13 +1844,15 @@
 
         statsEl.textContent = `${res.matchedCount.toLocaleString()} / ${res.total.toLocaleString()} msgs · ~${res.estTokens.toLocaleString()} tok`;
       } catch (err) {
-        statsEl.textContent = "Filter failed";
+        statsEl.textContent = "Filter error";
         showToast(err.message);
       }
     }
 
     async function loadChannel(forceNetwork = false, onLoaded = null) {
       const ch = currentChannel;
+      channelTitle.textContent = `@${ch}`;
+      renderChannelNav();
       statsEl.textContent = "Loading…";
       renderSkeletons();
 
@@ -1991,12 +1862,22 @@
         if (currentChannel !== ch) return;
 
         lastLoadInfo = info;
+        if (lastReadId) {
+          unreadCounts[ch] = info.unread;
+          renderChannelNav();
+        }
+
+        topicSelectEl.innerHTML = '<option value="">All Topics</option>';
         if (info.topics.length) {
-          topicCombo.setOptions(
-            [{ value: "", label: "All Topics" }, ...info.topics.map((t) => ({ value: t, label: t }))],
-            currentTopic
-          );
+          for (const t of info.topics) {
+            const opt = document.createElement("option");
+            opt.value = t;
+            opt.textContent = t;
+            topicSelectEl.appendChild(opt);
+          }
           topicWrapEl.style.display = "block";
+          if (info.topics.includes(currentTopic)) topicSelectEl.value = currentTopic;
+          else currentTopic = "";
         } else {
           topicWrapEl.style.display = "none";
           currentTopic = "";
@@ -2014,122 +1895,65 @@
               lastLoadInfo = upd;
               updateFreshnessLine(upd, "Live");
               applyFilters(false);
-              showToast(`Updated @${ch} with newer archive`);
+              showToast(`Updated @${ch}`);
             }
           }).catch(() => {});
         }
       } catch {
         lastLoadInfo = null;
-        statsEl.textContent = "Archive unavailable";
+        statsEl.textContent = "Unavailable";
         freshnessEl.textContent = "";
         cardsListEl.innerHTML = `
           <div class="state-box">
-            <div class="state-icon"><svg class="icon"><use href="#i-file"/></svg></div>
-            <h2>Archive not found for @${escapeHtml(ch)}</h2>
-            <p>The dump file hasn't been generated yet or couldn't be reached. Run a sync or reload to try again.</p>
+            <h2>No archive found for @${escapeHtml(ch)}</h2>
+            <p>The dump file hasn't been generated yet or couldn't be fetched. Trigger a sync or retry.</p>
             <div class="state-actions">
-              <button type="button" id="errSyncBtn">Open Sync</button>
-              <button type="button" class="secondary" id="errRetryBtn">Try again</button>
+              <button type="button" class="btn btn-primary" id="errSyncBtn">Open Sync</button>
+              <button type="button" class="btn" id="errRetryBtn">Retry</button>
             </div>
           </div>`;
-        const sb = $("errSyncBtn");
-        const rb = $("errRetryBtn");
-        if (sb) sb.addEventListener("click", () => openModal(syncModal));
-        if (rb) rb.addEventListener("click", () => loadChannel(true));
+        if ($("errSyncBtn")) $("errSyncBtn").addEventListener("click", () => syncModal.classList.add("open"));
+        if ($("errRetryBtn")) $("errRetryBtn").addEventListener("click", () => loadChannel(true));
       }
     }
 
-    // --- Optimistic Mark as Read (0ms UI update) ---
-    function markCurrentAsRead() {
-      if (!lastLoadInfo || lastLoadInfo.latestId === null) {
-        return showToast("No message #ID available to mark");
-      }
-      setLastRead(currentChannel, lastLoadInfo.latestId);
-      lastLoadInfo.unread = 0;
-      updateFreshnessLine(lastLoadInfo, lastLoadInfo.fromCache ? "Cached" : "Live");
-      showToast(`Marked @${currentChannel} read up to #${lastLoadInfo.latestId}`);
-    }
-
-    // --- Modals & View Transitions ---
-    function openModal(el) { el.classList.add("open"); }
-    function closeModal(el) { el.classList.remove("open"); }
-
-    function setMode(mode) {
-      activeMode = mode;
-      const container = $("modeSwitch");
-      container.querySelectorAll("button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.mode === mode)));
-      syncThumb(container);
-      ["date", "id", "last"].forEach((k) => $(`panel-${k}`).classList.toggle("active", k === mode));
-      applyFilters(false);
-    }
-
-    async function setView(view) {
-      if (view === activeView) return;
-      activeView = view;
-      const applyDOM = async () => {
-        const container = $("viewSwitch");
-        container.querySelectorAll("button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.view === view)));
-        syncThumb(container);
-        ["cards", "vault", "raw"].forEach((k) => $(`view-${k}`).classList.toggle("active", k === view));
-
-        if (view === "cards") {
-          const page = await workerCall("getCardsPage", { offset: 0, limit: CARDS_PAGE_SIZE });
-          appendCards(page.cards, page.total, true, false);
-        } else if (view === "vault") {
-          const v = await workerCall("getVault", { cat: activeVaultCat });
-          renderVaultList(v.items, v.total);
-        } else if (view === "raw") {
-          const r = await workerCall("getRawPreview", { includeSep: includeSepEl.checked, promptPrefix: getPromptPrefix(), useIST });
-          outputEl.value = r.text;
-          previewNoteEl.style.display = r.truncated ? "block" : "none";
-          if (r.truncated) previewNoteEl.textContent = `Showing latest 200,000 chars in preview. Copy and Download include all ${r.fullLen.toLocaleString()} chars.`;
-        }
-      };
-
-      if (document.startViewTransition && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-        document.startViewTransition(applyDOM);
-      } else {
-        await applyDOM();
-      }
-    }
-
-    // --- Thread Tree & Click-to-Jump ---
+    // --- Thread & Jump ---
     async function openThreadModal(focusId) {
       const res = await workerCall("getThread", { focusId, useIST });
-      if (!res.found) return showToast(`Message #${focusId} is outside this archive`);
-      threadTitle.textContent = `Thread from #${res.rootId} (${res.nodes.length} messages)`;
+      if (!res.found) return showToast(`#${focusId} is outside this archive`);
+      threadTitle.textContent = `Thread from #${res.rootId} (${res.nodes.length} msgs)`;
       threadBody.innerHTML = "";
       currentThreadText = res.threadText;
-      const tz = useIST ? "IST" : "UTC";
 
       const frag = document.createDocumentFragment();
       for (const { depth, msg } of res.nodes) {
         const wrap = document.createElement("div");
         wrap.className = `tree-node${msg.id === focusId ? " focus" : ""}`;
         wrap.style.marginLeft = `${depth * 12}px`;
-        const stamp = msg.ms ? `${formatStamp(msg.ms).full} ${tz}` : "";
+        const st = formatStamp(msg.ms);
         wrap.innerHTML = `
-          <div class="msg-row">
-            <div class="msg-meta tabular">
-              <span class="msg-sender">${escapeHtml(msg.sender)}</span>
-              <span class="msg-id">#${msg.id}</span>
-              <span class="msg-time">${stamp}</span>
-              ${msg.reactions ? `<span class="tag accent"><svg class="icon" style="width:12px;height:12px;"><use href="#i-flame"/></svg>${msg.reactions}</span>` : ""}
+          <div class="msg-row" style="padding:10px 0;">
+            <div class="msg-head">
+              <div class="msg-head-left tabular">
+                <span class="msg-sender">${escapeHtml(msg.sender)}</span>
+                <span class="msg-id">#${msg.id}</span>
+                <span class="msg-time">${st.full}</span>
+              </div>
             </div>
             ${msg.file ? `<div class="msg-file"><svg class="icon" style="width:14px;height:14px;"><use href="#i-file"/></svg>${escapeHtml(msg.file.name)} (${formatSize(msg.file.size)})</div>` : ""}
-            <div class="msg-body">${formatBodyHtml(msg.body, [])}</div>
+            <div class="msg-body">${renderTelegramMarkdown(msg.body, [])}</div>
           </div>`;
         frag.appendChild(wrap);
       }
       threadBody.appendChild(frag);
-      openModal(threadModal);
+      threadModal.classList.add("open");
     }
 
     async function jumpToMessage(targetId) {
       const res = await workerCall("findInFiltered", { targetId });
       if (res.idx === -1) {
         if (res.existsInDump) openThreadModal(targetId);
-        else showToast(`#${targetId} is older than this archive's start date`);
+        else showToast(`#${targetId} is older than this archive`);
         return;
       }
       if (activeView !== "cards") await setView("cards");
@@ -2148,7 +1972,48 @@
       }
     }
 
-    // --- Event Delegation ---
+    // --- Modes, Views & Quick Ranges ---
+    function setMode(mode) {
+      activeMode = mode;
+      $("modeSwitch").querySelectorAll("button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.mode === mode)));
+      ["date", "id", "last"].forEach((k) => $(`panel-${k}`).classList.toggle("active", k === mode));
+      applyFilters(false);
+    }
+
+    async function setView(view) {
+      if (view === activeView) return;
+      activeView = view;
+      $("viewNav").querySelectorAll("button").forEach((b) => b.classList.toggle("active", b.dataset.view === view));
+      ["cards", "vault", "raw"].forEach((k) => $(`view-${k}`).classList.toggle("active", k === view));
+      closeDrawer();
+
+      if (view === "cards") {
+        const page = await workerCall("getCardsPage", { offset: 0, limit: CARDS_PAGE_SIZE });
+        appendCards(page.cards, page.total, true, false);
+      } else if (view === "vault") {
+        const v = await workerCall("getVault", { cat: activeVaultCat });
+        renderVaultList(v.items, v.total);
+      } else if (view === "raw") {
+        const r = await workerCall("getRawPreview", { includeSep: includeSepEl.checked, promptPrefix: getPromptPrefix(), useIST });
+        outputEl.value = r.text;
+        previewNoteEl.style.display = r.truncated ? "block" : "none";
+        if (r.truncated) previewNoteEl.textContent = `Showing latest 200,000 chars in preview. Copy and Download include all ${r.fullLen.toLocaleString()} chars.`;
+      }
+    }
+
+    function clearRangeInputs() {
+      startDateEl.value = "";
+      endDateEl.value = "";
+      startIdEl.value = "";
+      endIdEl.value = "";
+      dateErrorEl.style.display = "none";
+      idErrorEl.style.display = "none";
+    }
+
+    function setQuickActive(key) {
+      $("quickRangeNav").querySelectorAll("button").forEach((b) => b.classList.toggle("active", b.dataset.quick === key));
+    }
+
     function resetAllFilters() {
       clearRangeInputs();
       keywordEl.value = "";
@@ -2156,7 +2021,7 @@
       excludeKwEl.value = "";
       senderFilterEl.value = "";
       currentTopic = "";
-      topicCombo.setValue("");
+      topicSelectEl.value = "";
       sortByEl.value = "chrono";
       regexModeEl.checked = false;
       linksOnlyEl.checked = false;
@@ -2164,90 +2029,138 @@
       customPromptWrapEl.style.display = "none";
       chunkSizeEl.value = "0";
       lastNEl.value = "50";
+      setQuickActive("50");
       setMode("last");
       showToast("Filters reset");
     }
 
+    function scheduleFilter() {
+      clearTimeout(debounceTimer);
+      debounceTimer = setTimeout(() => applyFilters(false), 120);
+    }
+
+    // --- Event Delegation ---
     cardsListEl.addEventListener("click", async (e) => {
-      const btn = e.target.closest("[data-action]");
-      if (!btn) return;
-      const action = btn.dataset.action;
+      const el = e.target.closest("[data-action]");
+      if (!el) return;
+      const action = el.dataset.action;
+
       if (action === "load-more") {
-        btn.disabled = true;
-        btn.textContent = "Loading…";
+        el.disabled = true;
+        el.textContent = "Loading…";
         const page = await workerCall("getCardsPage", { offset: renderedCardsCount, limit: CARDS_PAGE_SIZE });
         appendCards(page.cards, page.total, false, false);
       } else if (action === "jump") {
-        jumpToMessage(parseInt(btn.dataset.id, 10));
+        jumpToMessage(parseInt(el.dataset.id, 10));
       } else if (action === "thread") {
-        openThreadModal(parseInt(btn.dataset.id, 10));
+        openThreadModal(parseInt(el.dataset.id, 10));
       } else if (action === "start") {
-        startIdEl.value = btn.dataset.id;
+        startIdEl.value = el.dataset.id;
         endIdEl.value = "";
+        setQuickActive("");
         setMode("id");
-        showToast(`Filtering from #${btn.dataset.id} to latest`);
+        showToast(`Filtering from #${el.dataset.id} to latest`);
       } else if (action === "copy-one") {
-        const m = renderedCardsCache.get(btn.dataset.key);
+        const m = renderedCardsCache.get(el.dataset.key);
         if (!m) return;
-        const st = m.ms ? formatStamp(m.ms).full : "";
+        const st = formatStamp(m.ms).full;
         const topic = m.topic ? ` [${m.topic}]` : "";
         const reply = m.replyTo ? ` [replying to #${m.replyTo}]` : "";
         const fileStr = m.file ? `\n[Attachment: ${m.file.name} (${formatSize(m.file.size)})]` : "";
-        copyToClipboard(`[${st}]${topic} #${m.id ?? "?"} (${m.sender})${reply}: ${m.body}${fileStr}`, btn);
+        copyToClipboard(`[${st}]${topic} #${m.id ?? "?"} (${m.sender})${reply}: ${m.body}${fileStr}`, el);
+      } else if (action === "copy-code") {
+        copyToClipboard(el.dataset.code);
+      } else if (action === "tag") {
+        keywordEl.value = el.dataset.tag;
+        clearSearchBtn.classList.add("visible");
+        applyFilters(false);
       } else if (action === "expand-all") {
         lastNEl.value = "0";
-        applyFilters(false);
+        setQuickActive("all");
+        setMode("last");
       } else if (action === "reset-all") {
         resetAllFilters();
       }
     });
 
     vaultListEl.addEventListener("click", (e) => {
-      const btn = e.target.closest("[data-action]");
-      if (!btn) return;
-      const action = btn.dataset.action;
-      if (action === "copy-link") copyToClipboard(btn.dataset.url, btn);
-      else if (action === "jump") jumpToMessage(parseInt(btn.dataset.id, 10));
-      else if (action === "expand-all") { lastNEl.value = "0"; applyFilters(false); }
-      else if (action === "reset-all") resetAllFilters();
+      const el = e.target.closest("[data-action]");
+      if (!el) return;
+      if (el.dataset.action === "copy-link") copyToClipboard(el.dataset.url, el);
+      else if (el.dataset.action === "jump") jumpToMessage(parseInt(el.dataset.id, 10));
+      else if (el.dataset.action === "expand-all") { lastNEl.value = "0"; setQuickActive("all"); setMode("last"); }
     });
 
-    // --- Unread Scanner ---
-    async function scanAllChannels() {
-      scanAllBtn.disabled = true;
-      scanStripEl.classList.add("visible");
-      scanInnerEl.innerHTML = `<span style="font-size:0.8rem;color:var(--text-2);">Scanning all ${CHANNELS.length} archives…</span>`;
-      try {
-        const { results } = await workerCall("scanAll", { channels: CHANNELS, lastReadMap: getLastReadMap() });
-        scanInnerEl.innerHTML = "";
-        results.forEach(({ ch, unread, savedId, err }) => {
-          const pill = document.createElement("button");
-          pill.type = "button";
-          pill.className = "scan-pill";
-          const countHtml = err
-            ? `<span class="scan-count zero">err</span>`
-            : `<span class="scan-count ${unread === 0 ? "zero" : ""}">${savedId ? `+${unread}` : unread}</span>`;
-          pill.innerHTML = `<span>@${ch}</span>${countHtml}`;
-          if (!err) {
-            pill.addEventListener("click", () => {
-              currentChannel = ch;
-              channelCombo.setValue(ch);
-              currentTopic = "";
-              clearRangeInputs();
-              loadChannel(false, () => {
-                if (savedId && unread > 0) { startIdEl.value = String(savedId + 1); setMode("id"); }
-                else setMode("last");
-              });
-            });
-          }
-          scanInnerEl.appendChild(pill);
-        });
-      } finally {
-        scanAllBtn.disabled = false;
-      }
-    }
+    // Sidebar clicks
+    channelNav.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-ch]");
+      if (!btn) return;
+      const ch = btn.dataset.ch;
+      closeDrawer();
+      if (ch === currentChannel) return;
+      currentChannel = ch;
+      currentTopic = "";
+      clearRangeInputs();
+      loadChannel(false);
+    });
 
-    // --- GitHub Actions Sync ---
+    $("viewNav").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-view]");
+      if (btn) setView(btn.dataset.view);
+    });
+
+    $("quickRangeNav").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-quick]");
+      if (!btn) return;
+      const q = btn.dataset.quick;
+      closeDrawer();
+      if (q === "unread") {
+        const savedId = getLastReadMap()[currentChannel];
+        if (!savedId) return showToast(`No read marker for @${currentChannel} yet`);
+        startIdEl.value = String(savedId + 1);
+        endIdEl.value = "";
+        setQuickActive("unread");
+        setMode("id");
+      } else if (q === "today") {
+        startDateEl.value = formatDateOffset(0);
+        endDateEl.value = "";
+        setQuickActive("today");
+        setMode("date");
+      } else if (q === "7d") {
+        startDateEl.value = formatDateOffset(7);
+        endDateEl.value = "";
+        setQuickActive("7d");
+        setMode("date");
+      } else if (q === "50") {
+        lastNEl.value = "50";
+        setQuickActive("50");
+        setMode("last");
+      } else if (q === "all") {
+        lastNEl.value = "0";
+        setQuickActive("all");
+        setMode("last");
+      }
+    });
+
+    // Scan Unread across all 5 channels right in the sidebar
+    $("scanAllBtn").addEventListener("click", async () => {
+      const btn = $("scanAllBtn");
+      btn.disabled = true;
+      btn.textContent = "…";
+      try {
+        const { results } = await workerCall("scanAll", { channels: CHANNEL_IDS, lastReadMap: getLastReadMap() });
+        for (const r of results) {
+          if (!r.err) unreadCounts[r.ch] = r.unread;
+        }
+        renderChannelNav();
+        showToast("Unread counts updated");
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Scan";
+      }
+    });
+
+    // GitHub Actions Sync
     async function triggerWorkflow(workflowFile, label) {
       const token = localStorage.getItem(KEYS.ghToken);
       if (!token) { syncStatusBox.textContent = "Save your GitHub token first."; return; }
@@ -2264,8 +2177,8 @@
           },
           body: JSON.stringify({ ref: "main" }),
         });
-        if (!res.ok) throw new Error(`GitHub returned ${res.status}. Verify the token has Actions: write access.`);
-        syncStatusBox.textContent = `${label} queued. Checking run status…`;
+        if (!res.ok) throw new Error(`GitHub returned ${res.status}. Verify Actions: write scope.`);
+        syncStatusBox.textContent = `${label} queued…`;
         let tries = 0;
         pollTimer = setInterval(async () => {
           tries++;
@@ -2281,8 +2194,8 @@
             if (run.status === "completed") {
               clearInterval(pollTimer);
               if (run.conclusion === "success") {
-                syncStatusBox.textContent += " — Reloading in 25s after Pages deploy…";
-                setTimeout(() => { loadChannel(true); showToast("Archive refreshed from GitHub"); }, 25000);
+                syncStatusBox.textContent += " — Reloading in 25s…";
+                setTimeout(() => { loadChannel(true); showToast("Archive refreshed"); }, 25000);
               }
             }
           } catch {}
@@ -2293,41 +2206,10 @@
       }
     }
 
-    function clearRangeInputs() {
-      startDateEl.value = "";
-      endDateEl.value = "";
-      startIdEl.value = "";
-      endIdEl.value = "";
-      dateErrorEl.style.display = "none";
-      idErrorEl.style.display = "none";
-    }
-
-    function scheduleFilter() {
-      clearTimeout(debounceTimer);
-      debounceTimer = setTimeout(() => applyFilters(false), 120);
-    }
-
-    // --- Wiring ---
-    $("viewSwitch").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => setView(b.dataset.view)));
-    $("modeSwitch").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => setMode(b.dataset.mode)));
-
-    $("vaultFilters").querySelectorAll("button").forEach((b) => {
-      b.addEventListener("click", async () => {
-        activeVaultCat = b.dataset.vcat;
-        $("vaultFilters").querySelectorAll("button").forEach((x) => x.classList.toggle("active", x === b));
-        const v = await workerCall("getVault", { cat: activeVaultCat });
-        renderVaultList(v.items, v.total);
-      });
-    });
-
-    document.querySelectorAll("[data-days]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const val = btn.dataset.days;
-        endDateEl.value = "";
-        startDateEl.value = val === "all" ? "" : formatDateOffset(parseInt(val, 10));
-        setMode("date");
-      });
-    });
+    // Wiring
+    $("openDrawerBtn").addEventListener("click", openDrawer);
+    $("closeDrawerBtn").addEventListener("click", closeDrawer);
+    drawerScrim.addEventListener("click", closeDrawer);
 
     keywordEl.addEventListener("input", () => {
       clearSearchBtn.classList.toggle("visible", keywordEl.value.length > 0);
@@ -2340,24 +2222,27 @@
       keywordEl.focus();
     });
 
-    $("openFiltersBtn").addEventListener("click", () => { openModal(filterSheet); requestAnimationFrame(() => syncThumb($("modeSwitch"))); });
-    $("closeFiltersBtn").addEventListener("click", () => closeModal(filterSheet));
-    $("applyCloseBtn").addEventListener("click", () => closeModal(filterSheet));
-    filterSheet.addEventListener("click", (e) => { if (e.target === filterSheet) closeModal(filterSheet); });
+    $("openFiltersBtn").addEventListener("click", () => filterSheet.classList.add("open"));
+    $("closeFiltersBtn").addEventListener("click", () => filterSheet.classList.remove("open"));
+    $("applyCloseBtn").addEventListener("click", () => filterSheet.classList.remove("open"));
+    filterSheet.addEventListener("click", (e) => { if (e.target === filterSheet) filterSheet.classList.remove("open"); });
 
-    $("closeThreadBtn").addEventListener("click", () => closeModal(threadModal));
-    threadModal.addEventListener("click", (e) => { if (e.target === threadModal) closeModal(threadModal); });
-    copyThreadBtn.addEventListener("click", () => copyToClipboard(currentThreadText, copyThreadBtn));
+    $("closeThreadBtn").addEventListener("click", () => threadModal.classList.remove("open"));
+    threadModal.addEventListener("click", (e) => { if (e.target === threadModal) threadModal.classList.remove("open"); });
+    $("copyThreadBtn").addEventListener("click", () => copyToClipboard(currentThreadText, $("copyThreadBtn")));
 
-    $("openSyncBtn").addEventListener("click", () => { ghTokenInput.value = localStorage.getItem(KEYS.ghToken) || ""; openModal(syncModal); });
-    $("closeSyncBtn").addEventListener("click", () => closeModal(syncModal));
-    syncModal.addEventListener("click", (e) => { if (e.target === syncModal) closeModal(syncModal); });
-
+    $("openSyncBtn").addEventListener("click", () => {
+      closeDrawer();
+      ghTokenInput.value = localStorage.getItem(KEYS.ghToken) || "";
+      syncModal.classList.add("open");
+    });
+    $("closeSyncBtn").addEventListener("click", () => syncModal.classList.remove("open"));
+    syncModal.addEventListener("click", (e) => { if (e.target === syncModal) syncModal.classList.remove("open"); });
     $("saveTokenBtn").addEventListener("click", () => {
-      const val = ghTokenInput.value.trim();
-      if (!val) return showToast("Paste a token first");
-      localStorage.setItem(KEYS.ghToken, val);
-      syncStatusBox.textContent = "Token saved on this device.";
+      const v = ghTokenInput.value.trim();
+      if (!v) return showToast("Paste a token first");
+      localStorage.setItem(KEYS.ghToken, v);
+      syncStatusBox.textContent = "Token saved locally.";
     });
     $("clearTokenBtn").addEventListener("click", () => {
       localStorage.removeItem(KEYS.ghToken);
@@ -2367,17 +2252,29 @@
     $("runSyncMainBtn").addEventListener("click", () => triggerWorkflow("sync.yml", "OxygenOS + MaxDumps"));
     $("runSyncRn10pBtn").addEventListener("click", () => triggerWorkflow("sync_rn10p.yml", "RN10P"));
 
-    $("sinceReadBtn").addEventListener("click", () => {
-      const savedId = getLastReadMap()[currentChannel];
-      if (!savedId) return showToast(`No read marker for @${currentChannel} yet`);
-      startIdEl.value = String(savedId + 1);
-      endIdEl.value = "";
-      setMode("id");
+    $("modeSwitch").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
+      setQuickActive("");
+      setMode(b.dataset.mode);
+    }));
+
+    $("vaultFilters").querySelectorAll("button").forEach((b) => {
+      b.addEventListener("click", async () => {
+        activeVaultCat = b.dataset.vcat;
+        $("vaultFilters").querySelectorAll("button").forEach((x) => x.classList.toggle("active", x === b));
+        const v = await workerCall("getVault", { cat: activeVaultCat });
+        renderVaultList(v.items, v.total);
+      });
     });
-    $("clearIdBtn").addEventListener("click", () => { startIdEl.value = ""; endIdEl.value = ""; applyFilters(false); });
-    $("markReadQuickBtn").addEventListener("click", markCurrentAsRead);
-    $("resetBtn").addEventListener("click", resetAllFilters);
-    scanAllBtn.addEventListener("click", scanAllChannels);
+
+    $("markReadBtn").addEventListener("click", () => {
+      if (!lastLoadInfo || lastLoadInfo.latestId === null) return showToast("No #ID available");
+      setLastRead(currentChannel, lastLoadInfo.latestId);
+      lastLoadInfo.unread = 0;
+      unreadCounts[currentChannel] = 0;
+      renderChannelNav();
+      updateFreshnessLine(lastLoadInfo, lastLoadInfo.fromCache ? "Cached" : "Live");
+      showToast(`Marked @${currentChannel} read up to #${lastLoadInfo.latestId}`);
+    });
 
     $("tzBtn").addEventListener("click", () => {
       useIST = !useIST;
@@ -2390,32 +2287,24 @@
       applyTheme();
     });
 
+    topicSelectEl.addEventListener("change", () => { currentTopic = topicSelectEl.value; applyFilters(false); });
     promptPresetEl.addEventListener("change", () => {
       customPromptWrapEl.style.display = promptPresetEl.value === "custom" ? "block" : "none";
       applyFilters(false);
     });
     customPromptEl.value = localStorage.getItem(KEYS.customPrompt) || "";
-    customPromptEl.addEventListener("input", () => {
-      localStorage.setItem(KEYS.customPrompt, customPromptEl.value);
-      scheduleFilter();
-    });
+    customPromptEl.addEventListener("input", () => { localStorage.setItem(KEYS.customPrompt, customPromptEl.value); scheduleFilter(); });
 
     copyBtn.addEventListener("click", async () => {
       if (!currentMatchedCount) return;
-      const res = await workerCall("getCopyText", {
-        includeSep: includeSepEl.checked,
-        promptPrefix: getPromptPrefix(),
-        useIST,
-      });
+      const res = await workerCall("getCopyText", { includeSep: includeSepEl.checked, promptPrefix: getPromptPrefix(), useIST });
       copyToClipboard(res.text, copyBtn);
     });
 
     downloadBtn.addEventListener("click", async () => {
       if (!currentMatchedCount) return;
       const fmt = exportFmtEl.value;
-      const res = await workerCall("getExport", {
-        fmt, includeSep: includeSepEl.checked, promptPrefix: getPromptPrefix(), useIST,
-      });
+      const res = await workerCall("getExport", { fmt, includeSep: includeSepEl.checked, promptPrefix: getPromptPrefix(), useIST });
       const blob = new Blob([res.content], { type: res.mime });
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
@@ -2442,32 +2331,28 @@
       copyToClipboard(`${location.origin}${location.pathname}?${p.toString()}`, $("shareLinkBtn"));
     });
 
-    $("reloadBtn").addEventListener("click", () => { closeModal(filterSheet); loadChannel(true); });
+    $("reloadBtn").addEventListener("click", () => { filterSheet.classList.remove("open"); loadChannel(true); });
     $("clearCacheBtn").addEventListener("click", async () => {
       await workerCall("clearCache");
-      closeModal(filterSheet);
-      showToast("Local cache cleared");
+      filterSheet.classList.remove("open");
+      showToast("Cache cleared");
       loadChannel(true);
     });
+    $("resetBtn").addEventListener("click", resetAllFilters);
 
-    [startDateEl, endDateEl, startIdEl, endIdEl].forEach((el) => el.addEventListener("input", () => applyFilters(false)));
+    [startDateEl, endDateEl, startIdEl, endIdEl].forEach((el) => el.addEventListener("input", () => { setQuickActive(""); applyFilters(false); }));
     [lastNEl, sortByEl, regexModeEl, linksOnlyEl, expandThreadsEl, includeSepEl, chunkSizeEl]
       .forEach((el) => el.addEventListener("change", () => applyFilters(false)));
     [excludeKwEl, senderFilterEl].forEach((el) => el.addEventListener("input", scheduleFilter));
 
-    // Keyboard shortcuts
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
-        [filterSheet, threadModal, syncModal].forEach(closeModal);
+        [filterSheet, threadModal, syncModal].forEach((m) => m.classList.remove("open"));
+        closeDrawer();
       } else if (e.key === "/" && !["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) {
         e.preventDefault();
         keywordEl.focus();
       }
-    });
-
-    window.addEventListener("resize", () => {
-      syncThumb($("viewSwitch"));
-      if (filterSheet.classList.contains("open")) syncThumb($("modeSwitch"));
     });
 
     // PWA
@@ -2491,14 +2376,8 @@
     clearRangeInputs();
 
     const p = new URLSearchParams(location.search);
-    if (p.has("ch") && CHANNELS.includes(p.get("ch"))) {
-      currentChannel = p.get("ch");
-      channelCombo.setValue(currentChannel);
-    }
-    if (p.has("q")) {
-      keywordEl.value = p.get("q");
-      clearSearchBtn.classList.add("visible");
-    }
+    if (p.has("ch") && CHANNEL_IDS.includes(p.get("ch"))) currentChannel = p.get("ch");
+    if (p.has("q")) { keywordEl.value = p.get("q"); clearSearchBtn.classList.add("visible"); }
     if (p.has("sd")) startDateEl.value = p.get("sd");
     if (p.has("ed")) endDateEl.value = p.get("ed");
     if (p.has("sid")) startIdEl.value = p.get("sid");
@@ -2509,13 +2388,9 @@
 
     $("modeSwitch").querySelectorAll("button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.mode === activeMode)));
     ["date", "id", "last"].forEach((k) => $(`panel-${k}`).classList.toggle("active", k === activeMode));
-    requestAnimationFrame(() => syncThumb($("viewSwitch")));
-
+    renderChannelNav();
     loadChannel(false, () => {
-      if (initTopic) {
-        currentTopic = initTopic;
-        topicCombo.setValue(initTopic);
-      }
+      if (initTopic) { currentTopic = initTopic; topicSelectEl.value = initTopic; }
     });
   </script>
 </body>
