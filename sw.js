@@ -1,5 +1,5 @@
-const CACHE_NAME = "tg-dumps-shell-v3";
-const SHELL_ASSETS = ["./", "./index.html", "./worker.js", "./manifest.json", "./icon.svg"];
+const CACHE_NAME = "tg-dumps-shell-v4";
+const SHELL_ASSETS = ["./", "./index.html", "./worker.js", "./manifest.json", "./icon.svg", "./404.html"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE_NAME).then((c) => c.addAll(SHELL_ASSETS)));
