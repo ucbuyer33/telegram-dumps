@@ -38955,3 +38955,987 @@ Kalo bootloop males fix nya, padahal bisa aja tapi kaya mager banget 🤣🙏�
 ----------------------------------------
 [2026-12-27 03:37] #59990 (Rajesh): Play integrity fix v301
 ----------------------------------------
+[2026-12-27 04:00] #59991 (Jax) [replying to #59989]: My Device is sweetin so can i flash global firmware??
+----------------------------------------
+[2026-12-27 04:00] #59992 (ColorOS Sweet Assistant Bot) [replying to #59991]: Stick with the sweetin Indian firmware (`V14.0.1.0.TKFINXM` firmware-only zip) — don't flash the Global (`V14.0.2.0.TKFMIXM`) one on a sweetin unit, since the regional hardware/modem config is different and it can break signal or sensors.
+
+If you're already on v301 Stable with `V14.0.1.0.TKFINXM`, you don't need to re-flash firmware at all anyway. Are you trying to fix something specific, or switching ROMs?
+----------------------------------------
+[2026-12-27 04:05] #59993 (Dev) [replying to #58746]: Auto Shutdown Issue I Faced Now Many Times 
+
+I Think I Should Go Back V198 Or V199
+----------------------------------------
+[2026-12-27 04:06] #59994 (Jax) [replying to #59992]: Due to charging discharging loop my battery health 7% reduced 🥲
+----------------------------------------
+[2026-12-27 04:07] #59995 (Dhruvv) [replying to #59992]: Send me integrity key box for v301
+----------------------------------------
+[2026-12-27 04:07] #59996 (ColorOS Sweet Assistant Bot) [replying to #59994]: Ouch, that's rough — flashing Global firmware on your sweetin still won't fix that 33W charging loop though, it'll just risk breaking signal or sensors. Your log is already on file for the v301 charging investigation, and ColorOS's battery health readout can also dip from interrupted cycles. In the meantime, avoid leaving the 33W brick looping while booted so the battery doesn't stay warm — stick to an 18–20W PD charger, PC USB, or charge powered off / in OrangeFox until the fix drops.
+----------------------------------------
+[2026-12-27 04:07] #59997 (ColorOS Sweet Assistant Bot) [replying to #59993]: Sudden shutdowns on v301 Stable are a known issue being looked into right now. Are you on stock non-root or rooted/custom kernel, and did you clean flash v301? If you catch one before wiping, booting once and grabbing `adb shell dmesg > dmesg.txt` (or `/sys/fs/pstore`, dropped here or sent to @ColorOSSweetBot) would really help track it down.
+
+If you do decide to roll back (v202 is more up-to-date than v198/v199), just make sure to clean flash with Format Data ('yes') in OrangeFox—dirty flashing an older base over v301 will bootloop.
+----------------------------------------
+[2026-12-27 04:07] #59998 (ColorOS Sweet Assistant Bot) [replying to #59995]: We don't share standalone keybox files here, and v301 already has Play Integrity built in out of the box.
+
+If yours stopped passing, check Sweet Extras -> Attestation & Keybox to see revocation status and fetch or import a fresh keybox.xml, or update the PIF profile in Sweet Extras -> Play Integrity & Targets. Are you on stock non-root or rooted?
+----------------------------------------
+[2026-12-27 04:07] #59999 (Dhruvv) [replying to #59998]: I wanna import a fresh keybox as stock one doesn't work as expected
+----------------------------------------
+[2026-12-27 04:08] #60000 (ColorOS Sweet Assistant Bot) [replying to #59999]: We don't share keybox files in the group, though you can check revocation status and fetch or import your own keybox.xml in Sweet Extras -> Attestation & Keybox.
+
+Before hunting for a new keybox, check if yours actually shows revoked there—on v301 it's often PIF/targets or environment flags instead:
+- Update the PIF profile in Sweet Extras -> Play Integrity & Targets (if Integrity shows empty Labels: [], set target mode to Auto in Target Apps and tap Restart GMS)
+- Turn off Developer Options and USB debugging, delete any leftover TWRP/OrangeFox/root folders or APKs from internal storage, clear Play Services and Play Store data, then reboot
+
+What's failing for you specifically (Play Integrity check or a banking/GPay app), and are you on stock non-root or rooted?
+----------------------------------------
+[2026-12-27 04:15] #60001 (KamuJahat21) [replying to #59993]: Does it happen when you use your phone continuously for more than an hour?
+----------------------------------------
+[2026-12-27 04:16] #60002 (Dev) [replying to #60001]: Sometimes early too
+----------------------------------------
+[2026-12-27 04:22] #60003 (KamuJahat21) [replying to #60002]: Is your battery health still good?
+I'm currently testing it and trying to get the logs related to this issue.
+----------------------------------------
+[2026-12-27 04:25] #60004 (Jax) [replying to #60000]: When charging loop issue started
+----------------------------------------
+[2026-12-27 04:25] #60005 (Baraa#404): @ColorOSSweetBot any news about any update
+----------------------------------------
+[2026-12-27 04:26] #60006 (ColorOS Sweet Assistant Bot) [replying to #60004]: If you mean which builds it started on, 33W charging quirks have shown up on some units across v198–v202 as well as v301 Stable. And if you meant the 7% battery health drop happened right when the loop started, interrupted charge cycles can throw off ColorOS's health estimate—just avoid letting the 33W brick loop while booted and stick to an 18–20W PD charger or powered-off charging for now until a fix lands.
+----------------------------------------
+[2026-12-27 04:26] #60007 (ColorOS Sweet Assistant Bot) [replying to #60005]: No ETA on the next build yet — v301 Stable is still the latest official release (https://t.me/OxygenOSSweet/58303). Fixes for WhatsApp voice calls and the 120Hz lock/unlock flicker are already queued for the next update, and the sudden shutdowns / 33W charging quirks on v301 are still being looked into. Hang tight!
+----------------------------------------
+[2026-12-27 04:28] #60008 (Manav) [replying to #60005]: Will drop an update soon
+----------------------------------------
+[2026-12-27 04:28] #60009 (Jax) [replying to #42446]: After this build which one have camera fix and charging issue fix build 
+
+@ColorOSSweetBot
+----------------------------------------
+[2026-12-27 04:28] #60010 (ColorOS Sweet Assistant Bot) [replying to #60009]: I can't see which build that older post is from here, but on the previous base v199 is the build that added the camera fixes (modes, watermark, portrait) and the unplug charging-status fix, with v202 being the last pre-v301 build for banking/security updates.
+
+Just a heads-up: 33W charging quirks have still shown up on some units across v198–v202 as well as v301, so rolling back isn't guaranteed to fix the charging loop. If you do downgrade from v301 Stable, remember you'll need a clean flash with Format Data ('yes')—or hang tight if you can, since Manav just mentioned (https://t.me/OxygenOSSweet/60008) an update is dropping soon.
+----------------------------------------
+[2026-12-27 04:29] #60011 (kuraiblade09): @ColorOSSweetBot  what are the bugs in v301
+----------------------------------------
+[2026-12-27 04:29] #60012 (ColorOS Sweet Assistant Bot) [replying to #60011]: On v301 Stable, the main confirmed issues right now are:
+- Sudden hard shutdowns on some units (needs a long power-button hold to boot back up — still being investigated)
+- 33W charging quirks on some units (falling back to slow charging, charging popup loops, or a stuck charging icon; an 18–20W PD charger or charging powered off avoids it)
+- 120Hz lock/unlock screen flicker and WhatsApp voice call issues (both already fixed for the next update, and Manav just mentioned an update will drop soon)
+
+There are also a few isolated/unconfirmed reports like 1080p 60fps camera preview freezing or slow-mo flicker on rooted setups, though most folks on stock non-root aren't hitting those.
+----------------------------------------
+[2026-12-27 04:31] #60013 (Baraa#404) [replying to #60008]: Ok thanks sir...
+----------------------------------------
+[2026-12-27 04:40] #60014 (Jax) [replying to #60012]: Give me review about V196
+----------------------------------------
+[2026-12-27 04:40] #60015 (ColorOS Sweet Assistant Bot) [replying to #60014]: I don't have full reviews or changelogs for v196 since it's quite an older build, though it misses a lot of key fixes that landed later on that base:
+- v197 switched to the non-root stock kernel default for better battery and stability
+- v198 improved 6GB RAM multitasking and PhonePe compatibility
+- v199 fixed camera modes/portrait/watermarks, unplug charging detection, audio stability, and battery efficiency
+- v200–v202 updated banking/security app compatibility
+
+If you're thinking of rolling back from v301, going to v202 (or v199) makes a lot more sense than v196—just remember downgrading from v301 requires a clean flash with Format Data ('yes') in OrangeFox. Manav also just mentioned an update is dropping soon, so it might be worth waiting for that first.
+----------------------------------------
+[2026-12-27 04:41] #60016 (Jax) [replying to #60015]: Also give review and know bug of V177
+----------------------------------------
+[2026-12-27 04:41] #60017 (ColorOS Sweet Assistant Bot) [replying to #60016]: I don't have a full changelog or review for v177 since it's very old at this point, though it's missing a ton of fixes that landed later (v197's non-root stock kernel stability/battery improvements, v198's 6GB RAM & PhonePe fixes, v199's camera/unplug-charging/audio fixes, and v200–v202 banking updates). A couple of users on v177 also reported battery drain, heating, slow charging, and slow Wi-Fi scanning.
+
+If you're looking to roll back from v301, going all the way to v177 isn't really recommended—v202 (or v199) is a much better bet on that older base. Just keep in mind downgrading requires a clean flash with Format Data ('yes') in OrangeFox, and Manav also mentioned a new update will drop soon.
+----------------------------------------
+[2026-12-27 04:42] #60018 (Dhruvv) [replying to #60015]: Honest review of coloros 17 v301 
+@ManavR_1 
+
+Your efforts are appreciable ❤️
+----------------------------------------
+[2026-12-27 04:42] #60019 (ColorOS Sweet Assistant Bot) [replying to #60018]: Glad you're enjoying v301 and appreciate the detailed feedback! 🙌
+
+A couple quick notes on a few things from your list:
+- Glass/blur tone: You can tweak that in Sweet Extras -> System-Wide Blur Levels.
+- Contour Glow: That one (along with full-screen/seamless AOD transitions) isn't supported due to hardware and port limitations.
+- Missing apps / Camera extras / Watermark: Since v301 is on the OP15 base, a few device-specific labels and AI/system extras behave differently or aren't available on sweet. For extra camera controls, running GCam alongside the stock Oplus camera works well.
+----------------------------------------
+[2026-12-27 04:43] #60020 (Dhruvv): It won't even remove older watermark
+----------------------------------------
+[2026-12-27 04:44] #60029 (Jax) [replying to #60017]: Sometimes charging faster and then sometimes very slow lot's of fluctuations in voltage
+----------------------------------------
+[2026-12-27 04:44] #60030 (ColorOS Sweet Assistant Bot) [replying to #60029]: Are you seeing that on v301 right now or back on v177? Normal fast charging will naturally throttle up and down as the phone warms up, with the screen on, or if Smart Charging is toggled on in Battery settings (try turning that off and double-check you're using the original Xiaomi USB-A-to-C cable).
+
+If that's happening on v301 with the 33W brick though, it lines up with the 33W quirk already being looked into—using an 18–20W PD charger or charging powered off usually keeps the speed steady in the meantime.
+----------------------------------------
+[2026-12-27 04:44] #60031 (Dhruvv) [replying to #60019]: You didn't even understand 
+That's why I tag him
+----------------------------------------
+[2026-12-27 04:45] #60032 (ColorOS Sweet Assistant Bot) [replying to #60031]: Fair enough, my bad for jumping in and missing the mark on your list — I see you tagged Manav directly for v301 feedback.
+
+Looking at your screenshots too, I get what you meant now: the Gallery watermark showing OnePlus 15 (and not clearing older watermarks), the camera UI missing Pro Video, and the polish/missing items like the animation blur option, haptics, control center padding, and apps like Zen Space. Some AI/OP15 extras come down to port limits, while the rest is solid feedback for Manav when he checks his tags.
+----------------------------------------
+[2026-12-27 04:45] #60033 (Dhruvv) [replying to #60032]: Many of them are present in v202 
+
+They can bring that from that rom
+----------------------------------------
+[2026-12-27 04:52] #60034 (Manav) [replying to #60033]: Can u elaborate like what was present on v202?
+----------------------------------------
+[2026-12-27 04:56] #60035 (Amal): One thing with light glass effect recent screen went to normal style instead of stack
+----------------------------------------
+[2026-12-27 04:56] #60036 (Jax): #ColorOS #Port #A17 #EROFS #Sweet #Sweetin #ROM
+**ColorOS 17 — PORT | Android 17**
+**Released:** __23/11/'26__
+
+▪️ [Download](https://ota.serverhive.in/downloads/ColorOS17-sweet-v161-20261123.zip) | [Mirror](https://gofile.io/d/OwA9Y76j)
+▪️ [Screenshots](https://t.me/OxygenOSSweet/42415)
+▪️ [Support](https://t.me/OxygenOSSweet) | [Channel](https://t.me/OxygenOSSweetUpdates)
+▪️ MD5: `1d4e79a1213ed5002ac760f4eecd2fe1`
+
+**Notes:**
+• EROFS build
+• Seamless OTA updates supported (monthly & bi-monthly)
+• Flash using the latest official OrangeFox Recovery
+• Give the device at least 15 minutes to settle after initial boot
+
+**Bugs:**
+• Everything tested is working and stable
+
+**Credits:**
+• ServerHive (@ServerRentals) for sponsoring infrastructure for OTA
+• VantomKernel team for their work on the kernel source
+• @yupdrugs for testing
+
+**By** @Shra1V32
+**Follow** @RedmiNote10ProChannel
+**Join** @RedmiNote10ProDiscussion
+----------------------------------------
+[2026-12-27 04:56] #60037 (Amal) [replying to #60036]: Hi jax
+----------------------------------------
+[2026-12-27 04:56] #60038 (Jax) [replying to #60036]: When i download this build there is no charging issue
+----------------------------------------
+[2026-12-27 04:57] #60039 (Jax): Just heat up the device
+----------------------------------------
+[2026-12-27 04:57] #60040 (Jax) [replying to #60037]: Yes bro
+----------------------------------------
+[2026-12-27 04:57] #60041 (Manav) [replying to #60038]: That's fixed up in this update
+----------------------------------------
+[2026-12-27 04:57] #60042 (Amal) [replying to #60040]: R u on new one
+----------------------------------------
+[2026-12-27 04:57] #60043 (Manav): Will drop by tonight
+----------------------------------------
+[2026-12-27 04:57] #60045 (N I T I N) [replying to #60041]: not happened with me sir
+----------------------------------------
+[2026-12-27 04:58] #60046 (Jax) [replying to #60042]: Yupp
+----------------------------------------
+[2026-12-27 04:58] #60047 (Amal) [replying to #60046]: Nice
+----------------------------------------
+[2026-12-27 04:58] #60048 (Manav) [replying to #60045]: Even for me it did not but many ppl r facing the issue
+----------------------------------------
+[2026-12-27 04:58] #60049 (Dhruvv) [replying to #60034]: Glass effect was perfect in that version
+
+I got app opening closing blur in v202 
+
+Next song ripple effect in control center 
+
+Stock power menu 
+
+Bitmoji aod 
+
+Animation blur option 
+
+Zen space and translate app
+
+Camera ui was just perfect just digital zoom option were placed very high 
+
+Calculator had good glass
+----------------------------------------
+[2026-12-27 04:59] #60050 (Jax) [replying to #60048]: I also didn't understand like same device but some ppl have bug and other have none
+----------------------------------------
+[2026-12-27 04:59] #60051 (Dhruvv) [replying to #60041]: I also didn't feeled that 
+
+Charged from 48 to 90 today
+----------------------------------------
+[2026-12-27 04:59] #60052 (Amal) [replying to #60050]: Can u share camera slomotion log
+----------------------------------------
+[2026-12-27 05:00] #60053 (Amal): Manav can u improve front camera quality
+----------------------------------------
+[2026-12-27 05:00] #60054 (Amal): It's little off with oneplus camera
+----------------------------------------
+[2026-12-27 05:00] #60055 (『 リュウᯓ 』) [replying to #60049]: Wen donate
+----------------------------------------
+[2026-12-27 05:00] #60057 (Dhruvv) [replying to #60049]: In this version 
+Notification shade, lockscreen notifications, categories glass, calculator glass doesn't feel consistent
+----------------------------------------
+[2026-12-27 05:01] #60058 (Manav): The stock power menu can't be changed
+
+Animation blur option makes the ui lag so I removed it completely 
+
+Song ripple effect works!
+
+The calculator also has liquid glass!
+
+For camera ui send ss
+----------------------------------------
+[2026-12-27 05:01] #60059 (ColorOS Sweet Assistant Bot) [replying to #60035]: Stacked recents rely on system blur being active, so if the light glass option dials blur down too low it falls back to the normal style. Try bumping the blur level up in Sweet Extras -> System-Wide Blur Levels (https://t.me/OxygenOSSweet/44461) and see if stack comes back — are you on v301 Stable?
+----------------------------------------
+[2026-12-27 05:01] #60060 (Dhruvv) [replying to #60055]: Provide google play store money donation system 
+
+I can share 50% of my balance
+----------------------------------------
+[2026-12-27 05:02] #60061 (Dhruvv) [replying to #60023]: Here's all the ss
+----------------------------------------
+[2026-12-27 05:02] #60062 (Manav) [replying to #60026]: Can't u see liquid glass here?
+----------------------------------------
+[2026-12-27 05:03] #60063 (Jax) [replying to #60058]: Bro can you add more features in camera like slow motion fps change
+----------------------------------------
+[2026-12-27 05:03] #60064 (『 リュウᯓ 』) [replying to #60062]: Maybe he wants the calculator background to be blurred too😂😂😂😂
+----------------------------------------
+[2026-12-27 05:03] #60065 (Manav) [replying to #60064]: Its a 6 year old device and a port rom ppl should understand that
+----------------------------------------
+[2026-12-27 05:04] #60066 (Manav) [replying to #60063]: Like?
+----------------------------------------
+[2026-12-27 05:04] #60067 (Nino) [replying to #60049]: It makes device lag
+----------------------------------------
+[2026-12-27 05:04] #60068 (Manav) [replying to #60066]: Dm me
+----------------------------------------
+[2026-12-27 05:04] #60069 (Dhruvv) [replying to #60062]: This is how it's supposed to be
+----------------------------------------
+[2026-12-27 05:04] #60070 (Manav) [replying to #60067]: Exactly
+----------------------------------------
+[2026-12-27 05:04] #60071 (Nino): Even I have that turned off by default
+----------------------------------------
+[2026-12-27 05:04] #60072 (『 リュウᯓ 』) [replying to #60065]: Yeah, In fact, just using what is already there is enough. 😂
+----------------------------------------
+[2026-12-27 05:04] #60073 (Dhruvv) [replying to #60064]: Good joke 🙃
+----------------------------------------
+[2026-12-27 05:04] #60074 (Nino) [replying to #60069]: Wait I still have v202
+----------------------------------------
+[2026-12-27 05:04] #60075 (Manav) [replying to #60069]: U don't want liquid glass?
+----------------------------------------
+[2026-12-27 05:05] #60076 (Amal): My humble request don't add unnecessary shit and make rom laggy
+----------------------------------------
+[2026-12-27 05:05] #60077 (Nino): Lemme check
+----------------------------------------
+[2026-12-27 05:05] #60079 (Dhruvv) [replying to #60075]: It was minimal in v202 
+And this one looks like a theme 😂
+----------------------------------------
+[2026-12-27 05:05] #60080 (Jax) [replying to #60069]: It's not looking good bro
+----------------------------------------
+[2026-12-27 05:05] #60082 (Nino): It's good enough here
+----------------------------------------
+[2026-12-27 05:05] #60083 (Nino): Idk what's changed on v301
+----------------------------------------
+[2026-12-27 05:06] #60086 (Dhruvv) [replying to #60082]: It's older version
+----------------------------------------
+[2026-12-27 05:06] #60087 (Nino) [replying to #60086]: Show me urs
+----------------------------------------
+[2026-12-27 05:06] #60088 (Jax) [replying to #60085]: Bro can you do this in lockscreen???
+
+@ManavR_1
+----------------------------------------
+[2026-12-27 05:06] #60089 (Dhruvv) [replying to #60085]: Check notification blur here 
+It's not like v202
+----------------------------------------
+[2026-12-27 05:06] #60090 (Manav) [replying to #60085]: Btw lyrics will work on lock screen
+----------------------------------------
+[2026-12-27 05:06] #60091 (Nino) [replying to #60090]: They do now???
+----------------------------------------
+[2026-12-27 05:07] #60093 (Nino): They weren't on v202
+----------------------------------------
+[2026-12-27 05:07] #60094 (Nino) [replying to #60092]: Wait yeah that actually looks ugly
+----------------------------------------
+[2026-12-27 05:07] #60095 (Manav): In the upcoming update
+----------------------------------------
+[2026-12-27 05:07] #60096 (Dhruvv) [replying to #60094]: That's what I was saying 😂
+----------------------------------------
+[2026-12-27 05:07] #60097 (Jax) [replying to #60088]: If possible
+----------------------------------------
+[2026-12-27 05:07] #60098 (Nino): Good looking blur ngl
+----------------------------------------
+[2026-12-27 05:07] #60099 (Dhruvv) [replying to #60098]: This is what I want
+----------------------------------------
+[2026-12-27 05:07] #60100 (Manav) [replying to #60098]: Which version?
+----------------------------------------
+[2026-12-27 05:07] #60101 (Nino) [replying to #60100]: V202
+----------------------------------------
+[2026-12-27 05:08] #60102 (Nino): I haven't updated yet
+----------------------------------------
+[2026-12-27 05:09] #60103 (Jax) [replying to #60084]: I am using performance mode in sweet extract
+----------------------------------------
+[2026-12-27 05:09] #60104 (Dhruvv) [replying to #60101]: That version had the best glass effects everywhere
+----------------------------------------
+[2026-12-27 05:09] #60105 (Nino): Also anyone on v301 can check one thing?
+----------------------------------------
+[2026-12-27 05:09] #60106 (Jax) [replying to #60104]: But i think it's lagging ?
+----------------------------------------
+[2026-12-27 05:10] #60107 (Nino): This weird thick black ring around the camera cutout whenever it detects for face unlock
+----------------------------------------
+[2026-12-27 05:10] #60108 (Nino) [replying to #60106]: It's not here rn
+----------------------------------------
+[2026-12-27 05:10] #60109 (Nino) [replying to #60107]: Can anyone check if it's there on v301
+----------------------------------------
+[2026-12-27 05:10] #60111 (Manav): Its there
+----------------------------------------
+[2026-12-27 05:10] #60112 (Dhruvv) [replying to #60106]: You could turn it off in that 🤌
+----------------------------------------
+[2026-12-27 05:11] #60113 (Nino) [replying to #60111]: That sucks ngl
+----------------------------------------
+[2026-12-27 05:11] #60114 (Nino): It looks weird on og displays
+----------------------------------------
+[2026-12-27 05:11] #60115 (Jax) [replying to #60113]: It's needed in video calls
+----------------------------------------
+[2026-12-27 05:11] #60116 (Nino): This small punchhole looks so much better
+----------------------------------------
+[2026-12-27 05:12] #60117 (Nino) [replying to #60115]: Why would the phone need a big black ball of camera overlay for video calls???
+----------------------------------------
+[2026-12-27 05:12] #60118 (Dhruvv) [replying to #60100]: Volume haptics are not present in any version btw
+----------------------------------------
+[2026-12-27 05:12] #60119 (Manav) [replying to #60118]: Noted
+----------------------------------------
+[2026-12-27 05:15] #60120 (Jax) [replying to #60117]: If it's not there then screen white shadows are shown
+----------------------------------------
+[2026-12-27 05:15] #60121 (Nino) [replying to #60120]: Didn't understand shit
+----------------------------------------
+[2026-12-27 05:15] #60122 (Nino): Blur is still smooth on v202
+----------------------------------------
+[2026-12-27 05:16] #60123 (Jax) [replying to #60122]: Open app drawer did you feel slow down ?
+----------------------------------------
+[2026-12-27 05:18] #60124 (Manav) [replying to #60122]: Check app drawer
+----------------------------------------
+[2026-12-27 05:18] #60125 (Dhruvv) [replying to #60058]: Animation blur lags only when ram expansion is off 
+
+I set it to 4gb ig and then it worked perfectly 
+
+Song ripple missing for me in cc and live alerts
+----------------------------------------
+[2026-12-27 05:18] #60126 (Jax) [replying to #60121]: Bro i am not good in english
+----------------------------------------
+[2026-12-27 05:19] #60127 (Jax) [replying to #60121]: But sometimes bot is better than understanding 😅😅
+----------------------------------------
+[2026-12-27 05:20] #60128 (Dhruvv) [replying to #60124]: It was smooth there too with ram expansion 😁
+----------------------------------------
+[2026-12-27 05:20] #60129 (Jax) [replying to #60128]: Like opening is not faster and take some time for loading
+----------------------------------------
+[2026-12-27 05:21] #60130 (Dhruvv): I'm on 6gb ram btw still it didn't lag for me😁
+----------------------------------------
+[2026-12-27 05:21] #60131 (Jax) [replying to #60122]: See in this when he opens the home screen and wallpaper it takes some time to load
+
+Also in between black screen appier
+----------------------------------------
+[2026-12-27 05:22] #60134 (N I T I N) [replying to #60132]: 12 base
+----------------------------------------
+[2026-12-27 05:22] #60136 (N I T I N) [replying to #60133]: You won't get fluid experience from nord base 🤓
+----------------------------------------
+[2026-12-27 05:23] #60138 (N I T I N) [replying to #60137]: Why not try doing yourself
+----------------------------------------
+[2026-12-27 05:23] #60140 (N I T I N) [replying to #60139]: then stop it
+----------------------------------------
+[2026-12-27 05:24] #60142 (N I T I N) [replying to #60141]: That's my personal life
+----------------------------------------
+[2026-12-27 05:25] #60145 (N I T I N): Next time maybe u get banned for asking these types of questions.
+----------------------------------------
+[2026-12-27 05:25] #60147 (Amal): Ok I delete
+----------------------------------------
+[2026-12-27 05:25] #60148 (Manav): @Nino_8083 send me a video recording for app drawer and categories section
+----------------------------------------
+[2026-12-27 05:25] #60149 (Jax) [replying to #60131]: @ManavR_1
+----------------------------------------
+[2026-12-27 05:26] #60150 (Manav) [replying to #60149]: I saw that I need a clear video so that I can see what's there in v202
+----------------------------------------
+[2026-12-27 05:28] #60151 (Nino) [replying to #60148]: Ok wait
+----------------------------------------
+[2026-12-27 05:30] #60152 (Amal): @BABURAOXNITIN Cool okay
+----------------------------------------
+[2026-12-27 05:30] #60153 (Nino): Ok yeah there are frame drops whenever I open categories in app drawer
+----------------------------------------
+[2026-12-27 05:30] #60154 (Nino): Probably because of the blur
+----------------------------------------
+[2026-12-27 05:30] #60155 (Nino) [replying to #60130]: I'm too
+----------------------------------------
+[2026-12-27 05:31] #60156 (Nino) [replying to #60125]: Turning on ram expansion just adds unnecessary lag for me
+----------------------------------------
+[2026-12-27 05:31] #60157 (Nino) [replying to #60154]: I don't use categories anyways so doesn't matter to me
+----------------------------------------
+[2026-12-27 05:32] #60158 (Nino) [replying to #60153]: @ManavR_1
+----------------------------------------
+[2026-12-27 05:32] #60159 (Manav): I saw
+----------------------------------------
+[2026-12-27 05:32] #60160 (Manav): Now lemme ask a question to you guys
+----------------------------------------
+[2026-12-27 05:33] #60162 (Manav): U guys want liquid glass everywhere or smoothness everywhere and little liquid glass trade off here and there?
+----------------------------------------
+[2026-12-27 05:33] #60163 (Manav) [replying to #60162]: Both can't happen
+----------------------------------------
+[2026-12-27 05:33] #60164 (Amal) [replying to #60162]: Remove liquid glass completly
+----------------------------------------
+[2026-12-27 05:34] #60165 (Manav) [replying to #60164]: Use no blur , no performance mode
+----------------------------------------
+[2026-12-27 05:34] #60166 (Nino) [replying to #60162]: The thing is
+If it was smooth everywhere then I wouldn't have minded it
+But the issue is if I turn off blur completely the cc Animation becomes laggier while everything else becomes smoother
+----------------------------------------
+[2026-12-27 05:34] #60167 (N I T I N) [replying to #60165]: Isko tu ban kr
+----------------------------------------
+[2026-12-27 05:34] #60168 (Nino): Lemme show that
+----------------------------------------
+[2026-12-27 05:34] #60169 (Nino): Better
+----------------------------------------
+[2026-12-27 05:34] #60170 (Manav) [replying to #60165]: Show
+----------------------------------------
+[2026-12-27 05:34] #60171 (Dhruvv) [replying to #60162]: We can do both... 
+In top tier liquid glass, it can be implement 
+
+And in medium settings, it can be trade off
+----------------------------------------
+[2026-12-27 05:35] #60173 (Amal) [replying to #60167]: Whyy
+----------------------------------------
+[2026-12-27 05:35] #60174 (N I T I N) [replying to #60173]: Because of ur nonsense
+----------------------------------------
+[2026-12-27 05:35] #60175 (Manav) [replying to #60171]: If u can do please do it I will leave
+----------------------------------------
+[2026-12-27 05:35] #60176 (Dhruvv) [replying to #60173]: You can use performance mode still you doing such talks 🙃
+----------------------------------------
+[2026-12-27 05:36] #60177 (Amal) [replying to #60174]: Cool bro just jocking
+----------------------------------------
+[2026-12-27 05:36] #60178 (Jax) [replying to #60162]: Bro you did lot's of already in this just give smooth performance and better battery life
+
+Little little liquid glass and some improvements if needed
+----------------------------------------
+[2026-12-27 05:36] #60179 (Dhruvv) [replying to #60175]: I mean I can motivate and support you 😂 
+
+My field is different otherwise I could help you well 🥲
+----------------------------------------
+[2026-12-27 05:37] #60180 (Manav): Both are not possible due to weak gpu!
+----------------------------------------
+[2026-12-27 05:37] #60182 (Jax) [replying to #60178]: Just add lockscreen glass effects in performance mode it's better
+----------------------------------------
+[2026-12-27 05:37] #60183 (Manav) [replying to #60181]: Bhai ye joh Tera hai voh high end wala nahi hai
+----------------------------------------
+[2026-12-27 05:38] #60184 (Manav): Me batata ruk
+----------------------------------------
+[2026-12-27 05:38] #60185 (Jax): Like this phone is too old so i didn't expect much
+----------------------------------------
+[2026-12-27 05:38] #60186 (Nino): @ManavR_1 I would've agreed with turning off the blur completely if it actually made everything smoother
+I actually prefer blur turned off but because the cc gets laggier when blur is turned off I had to turn it on
+If u somehow manage to fix that then yeah u can do
+----------------------------------------
+[2026-12-27 05:38] #60187 (Nino) [replying to #60183]: Ayein
+----------------------------------------
+[2026-12-27 05:38] #60188 (Manav) [replying to #60187]: Haan ruk
+----------------------------------------
+[2026-12-27 05:38] #60189 (Manav): 10 mins
+----------------------------------------
+[2026-12-27 05:40] #60190 (Dhruvv): Check this
+----------------------------------------
+[2026-12-27 05:41] #60191 (Dhruvv): 30 fps recording btw 🙃
+----------------------------------------
+[2026-12-27 05:41] #60192 (Manav) [replying to #60190]: See the smoothness here
+----------------------------------------
+[2026-12-27 05:42] #60193 (Dhruvv) [replying to #60192]: The smoothness was 99.99% same yesterday too 
+
+V202 😂
+----------------------------------------
+[2026-12-27 05:42] #60194 (Baraa#404) [replying to #60162]: Smoothness pls
+----------------------------------------
+[2026-12-27 05:42] #60195 (Manav) [replying to #60193]: Cool
+----------------------------------------
+[2026-12-27 05:43] #60196 (Dhruvv): Btw one of my fav feature 😁
+----------------------------------------
+[2026-12-27 05:45] #60197 (Jax) [replying to #60196]: Power button light reveal didn't work for me
+----------------------------------------
+[2026-12-27 05:46] #60198 (Jax): Bro can you add caffeine mode @ManavR_1
+----------------------------------------
+[2026-12-27 05:46] #60199 (Jax): When reading pdfs device screen is not stayed wake up for long time
+----------------------------------------
+[2026-12-27 05:47] #60200 (ColorOS Sweet Assistant Bot) [replying to #60197]: Does it do nothing at all when you wake with the power button, or could Performance Mode / turned-down animations be suppressing it? Try toggling it off and back on (or checking if animations are scaled down) to see if it kicks in.
+----------------------------------------
+[2026-12-27 05:47] #60201 (ColorOS Sweet Assistant Bot) [replying to #60199]: ColorOS doesn't include a Caffeine QS tile out of the box—while Manav sees your request, bumping up the screen timeout in Display settings or grabbing a lightweight Caffeine tile app is the easiest workaround for reading.
+----------------------------------------
+[2026-12-27 05:48] #60202 (Dhruvv) [replying to #60197]: It worked for me but I'm not a fan of it so turned it off 😅
+----------------------------------------
+[2026-12-27 05:49] #60203 (Jax) [replying to #60202]: Does it create a ripple effect??
+----------------------------------------
+[2026-12-27 05:51] #60204 (Jax) [replying to #60201]: How to see lyrics in lockscreen??
+----------------------------------------
+[2026-12-27 05:51] #60205 (ColorOS Sweet Assistant Bot) [replying to #60204]: Lockscreen lyrics aren't on the current build yet—Manav just mentioned they'll work in the upcoming update (https://t.me/OxygenOSSweet/60095), so hang tight for the next build.
+----------------------------------------
+[2026-12-27 05:52] #60206 (Jax) [replying to #60090]: See this @ColorOSSweetBot
+----------------------------------------
+[2026-12-27 05:52] #60207 (ColorOS Sweet Assistant Bot) [replying to #60206]: Yeah, I saw Manav's message—right after that he clarified it'll be in the upcoming update (https://t.me/OxygenOSSweet/60095), not on the current build yet. That's why your lockscreen media player in the screenshot isn't showing lyrics right now.
+----------------------------------------
+[2026-12-27 05:52] #60208 (Dhruvv) [replying to #60203]: Naah, it worked like vivo phones
+----------------------------------------
+[2026-12-27 05:55] #60210 (Jax) [replying to #60084]: Bro it's the same screen shot of V301 build.
+
+Can you add blur on lockscreen in performance mode. Like second screenshot.
+
+@ManavR_1
+----------------------------------------
+[2026-12-27 05:55] #60211 (Jax) [replying to #60209]: How ?? Which player??
+----------------------------------------
+[2026-12-27 05:55] #60212 (Manav) [replying to #60210]: U use no blur right?
+----------------------------------------
+[2026-12-27 05:56] #60213 (Manav) [replying to #60211]: Will push in the next update
+----------------------------------------
+[2026-12-27 05:56] #60214 (Manav) [replying to #60211]: Default
+----------------------------------------
+[2026-12-27 05:56] #60215 (Jax) [replying to #60213]: Got it
+----------------------------------------
+[2026-12-27 05:56] #60216 (Jax) [replying to #60084]: Yes i just Happy with this kind of little blur with good performance and smoothness
+----------------------------------------
+[2026-12-27 05:57] #60220 (Manav) [replying to #60217]: Yes or no
+----------------------------------------
+[2026-12-27 05:57] #60221 (Manav) [replying to #60216]: Okay cool
+----------------------------------------
+[2026-12-27 05:57] #60222 (Jax) [replying to #60212]: I didn't use any blur
+----------------------------------------
+[2026-12-27 05:57] #60223 (Jax): Just use performance mode
+----------------------------------------
+[2026-12-27 05:58] #60224 (『 リュウᯓ 』): Perfomance mode=no blur
+----------------------------------------
+[2026-12-27 05:58] #60226 (Dhruvv) [replying to #60224]: Correct 💯
+----------------------------------------
+[2026-12-27 06:00] #60228 (Jax): Because liquid glass takes  much battery 😁
+----------------------------------------
+[2026-12-27 06:01] #60229 (Dhruvv) [replying to #60227]: V301?
+----------------------------------------
+[2026-12-27 06:01] #60230 (Manav) [replying to #60227]: Ripple effect works!
+----------------------------------------
+[2026-12-27 06:01] #60232 (Jax) [replying to #60227]: Liquid glass on ?
+----------------------------------------
+[2026-12-27 06:02] #60234 (Jax) [replying to #60213]: Wow new update with built-in player
+----------------------------------------
+[2026-12-27 06:03] #60236 (Manav) [replying to #60235]: Share log
+----------------------------------------
+[2026-12-27 06:03] #60237 (Dhruvv) [replying to #60236]: I once downloaded logcat app but don't know how to share logs through it
+----------------------------------------
+[2026-12-27 06:04] #60238 (Manav) [replying to #60237]: Use pc
+----------------------------------------
+[2026-12-27 06:04] #60240 (Dhruvv) [replying to #60238]: I can get that laptop at night, will share it then 😁
+----------------------------------------
+[2026-12-27 06:05] #60242 (Jax) [replying to #60241]: Don't have a slider lighting
+----------------------------------------
+[2026-12-27 06:06] #60243 (Dhruvv) [replying to #60242]: How much can you expect from performance mode? 😭🤌
+----------------------------------------
+[2026-12-27 06:06] #60244 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #60241]: it's there
+----------------------------------------
+[2026-12-27 06:07] #60245 (Jax) [replying to #60243]: But i didn't know somewhere to have and somewhere didn't
+----------------------------------------
+[2026-12-27 06:07] #60246 (Dhruvv) [replying to #60245]: You should update to medium to get more blurs and animations 😅
+----------------------------------------
+[2026-12-27 06:08] #60247 (Jax) [replying to #60246]: Ohk bro
+----------------------------------------
+[2026-12-27 06:08] #60248 (Khan) [replying to #47950]: How to change the recent apps style on this rom
+----------------------------------------
+[2026-12-27 06:11] #60249 (Millenium) [replying to #60235]: work here
+----------------------------------------
+[2026-12-27 06:13] #60250 (Rajesh): V 300 Version kaisa hai?
+----------------------------------------
+[2026-12-27 06:13] #60251 (Millenium): v301 stable
+----------------------------------------
+[2026-12-27 06:14] #60252 (Rajesh): Play Integrative Fix nahi hai isme
+----------------------------------------
+[2026-12-27 06:14] #60253 (Rajesh): Battery drain zyada ho rahi hai
+----------------------------------------
+[2026-12-27 06:15] #60254 (KamuJahat21) [replying to #60235]: Ripple effects it was works on stable build
+----------------------------------------
+[2026-12-27 06:15] #60255 (Jax) [replying to #60227]: It's work from me with medium settings
+----------------------------------------
+[2026-12-27 06:16] #60256 (Dhruvv) [replying to #60254]: I'm on stable
+----------------------------------------
+[2026-12-27 06:16] #60257 (KamuJahat21) [replying to #60256]: Me too
+----------------------------------------
+[2026-12-27 06:17] #60258 (ColorOS Sweet Assistant Bot) [replying to #60253]: Skip v300 (alpha) and go straight to v301 Stable (https://t.me/OxygenOSSweet/58303) — if you're coming from v183/v202 or older, do a clean flash with Format Data ('yes') in OrangeFox.
+
+- Play Integrity: Built in out of the box on stock non-root (no external PIF module needed). If it ever fails, refresh the keybox or PIF profile in Sweet Extras -> Attestation & Keybox or Play Integrity & Targets.
+- Battery drain: Battery is much better on v301 Stable's stock kernel — also try turning off RAM Expansion, Lift to Wake, AOD, and Hey Google/Google background activity (https://t.me/OxygenOSSweet/51092), and check Battery usage in Settings to see if a specific app is draining.
+----------------------------------------
+[2026-12-27 06:27] #60260 (Jax): Bro i have a new battery and just 100 cycles but i just got 5 to 5.30 hrs Screen on time @ManavR_1
+----------------------------------------
+[2026-12-27 06:29] #60261 (ColorOS Sweet Assistant Bot) [replying to #60260]: 5 to 5.5 hrs SOT is pretty normal if you're on 120Hz, mobile data, or heavy apps, though turning medium blur back on will also shave a bit off. Check Settings -> Battery usage to see if anything weird is draining in the background (Air Gestures, Lift to Wake, AOD, or YouTube/Google background activity)—toggling those off along with RAM Expansion and dropping to 60Hz usually bumps SOT up noticeably. What does your top battery usage look like?
+----------------------------------------
+[2026-12-27 06:30] #60263 (Jax) [replying to #60261]: Just normal web surfacing, read PDFs, some times listening songs and use whatsapp
+----------------------------------------
+[2026-12-27 06:30] #60264 (yol) [replying to #60261]: minta link 202
+----------------------------------------
+[2026-12-27 06:30] #60265 (ColorOS Sweet Assistant Bot) [replying to #60263]: For just browsing, PDFs, music, and WhatsApp, 5–5.5 hrs does feel a bit low on a fresh battery. Check what's sitting at the top of your Battery usage stats and how much % you lose overnight—Air Gestures, Lift to Wake, AOD, and Chrome/Google background activity are the usual culprits. Also let me know if you're on 120Hz or mobile data while reading, since dropping to 60Hz and using a lighter browser than Chrome usually stretches light-use SOT noticeably.
+----------------------------------------
+[2026-12-27 06:30] #60266 (ColorOS Sweet Assistant Bot) [replying to #60264]: Semua package resmi termasuk v202 bisa dicek di https://ota.serverhive.in (atau postingan https://t.me/OxygenOSSweet/45180). Kalau mau sekalian ke versi terbaru yang direkomendasikan, ada v301 Stable di https://t.me/OxygenOSSweet/58303 (wajib clean flash + Format Data kalau dari v202 ke bawah).
+----------------------------------------
+[2026-12-27 06:31] #60267 (yol) [replying to #60266]: v202 direct
+----------------------------------------
+[2026-12-27 06:31] #60268 (ColorOS Sweet Assistant Bot) [replying to #60267]: Aku nggak punya direct link zip v202 yang kesimpan di sini, coba cek langsung di https://ota.serverhive.in atau scroll di @OxygenOSSweetUpdates. Kalau di webnya udah ketimpa rilis terbaru, tunggu admin atau member lain yang masih nyimpan mirror-nya ya.
+----------------------------------------
+[2026-12-27 06:31] #60269 (Jax) [replying to #60267]: Didn't have
+----------------------------------------
+[2026-12-27 06:31] #60270 (yol) [replying to #60268]: padahal kmren klo gw minta dikasih
+----------------------------------------
+[2026-12-27 06:31] #60271 (ColorOS Sweet Assistant Bot) [replying to #60270]: Haha iya, mungkin kemarin sempat ada admin atau member lain yang drop link-nya—kalau di catatanku sekarang emang nggak kesimpan direct link v202. Coba cek langsung di https://ota.serverhive.in atau search di @OxygenOSSweetUpdates, kalau nggak ketemu tunggu member lain yang masih nyimpan link-nya ya.
+----------------------------------------
+[2026-12-27 06:33] #60272 (Jax) [replying to #60267]: https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v202-20261216.zip
+----------------------------------------
+[2026-12-27 06:33] #60273 (Jax): Use this sister
+----------------------------------------
+[2026-12-27 06:34] #60274 (yol) [replying to #60272]: alrdy got it thx
+----------------------------------------
+[2026-12-27 06:35] #60275 (M): I'm on version 202 all things are working fine
+But I have one issue with the  screen display is flickering in some apps while scrolling is there any fixes for this bug plz
+----------------------------------------
+[2026-12-27 06:35] #60277 (Rose): Hey there Abhinav, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-27 06:38] #60278 (ColorOS Sweet Assistant Bot) [replying to #60275]: That's usually dynamic refresh rate switching kicking in between 60Hz and 120Hz while scrolling. Try switching to 60Hz in Display settings to see if it stops, or test 'Disable HW overlays' in Developer Options (just toggle Dev Options back off if you use strict banking apps). Also, v301 Stable (https://t.me/OxygenOSSweet/58303) is the latest release now if you feel like updating—coming from v202 just requires a clean flash with Format Data in OrangeFox.
+----------------------------------------
+[2026-12-27 06:42] #60279 (Jax): Does anyone confirmed that
+
+When we are on lockscreen and increase and decrease volume level dose it's showing??
+----------------------------------------
+[2026-12-27 06:44] #60280 (ColorOS Sweet Assistant Bot) [replying to #60279]: Is the volume actually changing for you on the lockscreen just without the slider popping up, or are the volume keys not responding at all while locked? Also worth checking if it behaves any differently when media is playing vs idle (since you were switching between Performance Mode and Medium earlier).
+----------------------------------------
+[2026-12-27 06:45] #60281 (Jax) [replying to #60280]: I enable medium blur
+----------------------------------------
+[2026-12-27 06:45] #60282 (ColorOS Sweet Assistant Bot) [replying to #60281]: Gotcha, so it's not Performance Mode hiding it. When you press the volume keys on the lockscreen, does the volume actually change without the slider showing, or do the buttons not respond at all — and does it behave any differently while music is playing vs idle?
+----------------------------------------
+[2026-12-27 06:48] #60283 (M) [replying to #60278]: I did it all this troubleshooting and the problem is still exist and I like 202
+----------------------------------------
+[2026-12-27 06:49] #60284 (ColorOS Sweet Assistant Bot) [replying to #60283]: Fair enough if you prefer staying on v202, just keep in mind dev focus has moved to v301 Stable so v202 won't be getting new fixes. Since 60Hz and Disable HW overlays didn't clear it up, which apps is it happening in, and does it mostly show up at low brightness or in dark mode? Also let me know if you're on the stock kernel and whether turning off Blur in Sweet Extras makes any difference.
+----------------------------------------
+[2026-12-27 06:50] #60285 (Jax) [replying to #60284]: Привет не могу скачать прошивку 301
+----------------------------------------
+[2026-12-27 06:50] #60286 (ColorOS Sweet Assistant Bot) [replying to #60285]: Привет! Ссылки на v301 Stable есть в официальном посте https://t.me/OxygenOSSweet/58303 и на сайте https://ota.serverhive.in.
+
+Что именно происходит при скачивании — сайт не открывается или загрузка обрывается на середине? Если файл ~8 ГБ рвётся в браузере или не грузится из-за провайдера, попробуй включить VPN или качать через менеджер загрузок вроде ADM / 1DM.
+----------------------------------------
+[2026-12-27 06:51] #60287 (Jax) [replying to #60286]: Скинь ссылку на прошивку
+----------------------------------------
+[2026-12-27 06:51] #60288 (ColorOS Sweet Assistant Bot) [replying to #60287]: Прямой ссылки на сам zip v301 у меня под рукой нет — официальная загрузка в посте https://t.me/OxygenOSSweet/58303 и на https://ota.serverhive.in. Если ссылка оттуда не открывается или качается с ошибкой, скинь, что именно пишет.
+----------------------------------------
+[2026-12-27 06:55] #60289 (Jax) [replying to #60288]: Can global firmware use for russian
+----------------------------------------
+[2026-12-27 06:56] #60290 (ColorOS Sweet Assistant Bot) [replying to #60289]: If the phone is already on v202 or newer, you can skip flashing firmware completely when moving to v301. Otherwise, Russian Redmi Note 10 Pro units are sweet (not sweetin), so Global V14.0.2.0.TKFMIXM—or the Russian MIUI 14 sweet firmware matching your unit's region—is fine; just never mix sweet and Indian sweetin (V14.0.1.0.TKFINXM) firmware, as that breaks signal and sensors.
+----------------------------------------
+[2026-12-27 07:00] #60292 (Rose): Hey there Толик, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-27 08:26] #60294 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60290]: provide me change logs for the v202 build plox
+----------------------------------------
+[2026-12-27 08:26] #60295 (ColorOS Sweet Assistant Bot) [replying to #60294]: From the v200–v202 changelog:
+- Updated banking and security app compatibility
+- Fixed compatibility with Microsoft Authenticator
+
+You can also check @OxygenOSSweetUpdates or https://ota.serverhive.in if you need the original release posts. If you're looking to update fresh, v301 Stable (https://t.me/OxygenOSSweet/58303) is the latest release now.
+----------------------------------------
+[2026-12-27 08:27] #60297 (ColorOS Sweet Assistant Bot) [replying to #60296]: Yep, both sweet and sweetin have moved to the OP15 base on v301 Stable (https://t.me/OxygenOSSweet/58303), and active updates and fixes are focused on this branch now rather than the older OP12 base. If you decide to jump from v202 or older to v301, just keep in mind it requires a clean flash with Format Data ('yes') in OrangeFox since it's a base switch.
+----------------------------------------
+[2026-12-27 08:28] #60298 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60297]: and both the dev completely shifted to this op15 base ? and op12 base is no more updated further ?
+----------------------------------------
+[2026-12-27 08:28] #60299 (ColorOS Sweet Assistant Bot) [replying to #60298]: Yeah, both Shravan and Manav are focused on the OP15 base (v301) now — the older OP12 base (v202 and below) isn't getting any further updates.
+----------------------------------------
+[2026-12-27 08:28] #60300 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60299]: thanks
+----------------------------------------
+[2026-12-27 08:32] #60301 (اسماعيل): Does any one face gps problem on maps on v202?
+----------------------------------------
+[2026-12-27 08:33] #60302 (ColorOS Sweet Assistant Bot) [replying to #60301]: Haven't seen widespread GPS issues reported on v202 so far. What's happening on yours—is it failing to lock at all, or just drifting/dropping in Maps?
+
+Quick things to check: make sure Google Location Accuracy is enabled, test outdoors, and confirm you're on the matching regional MIUI 14 firmware for your unit (mixing sweet and sweetin firmware can break sensors/GPS). Also let us know if you're on stock kernel or rooted.
+----------------------------------------
+[2026-12-27 08:43] #60303 (Jax) [replying to #60297]: Why did you send this link it's not stable, it's beta 8
+----------------------------------------
+[2026-12-27 08:43] #60304 (ColorOS Sweet Assistant Bot) [replying to #60303]: Good catch, my bad — looks like that post link points to Beta 8 instead of the Stable release. Check https://ota.serverhive.in or @OxygenOSSweetUpdates directly for the latest v301 Stable zip/post.
+----------------------------------------
+[2026-12-27 08:43] #60305 (Jax) [replying to #58746]: This is a stable one @ColorOSSweetBot
+----------------------------------------
+[2026-12-27 08:43] #60306 (ColorOS Sweet Assistant Bot) [replying to #60305]: Thanks for flagging that! Yep, https://t.me/OxygenOSSweet/58746 is the actual v301 Stable post from Manav—I'll point folks there (and https://ota.serverhive.in) instead of #58303.
+----------------------------------------
+[2026-12-27 09:19] #60307 (愛 Hiᵃʳᵐᵃⁿ): @ColorOSSweetBot help
+----------------------------------------
+[2026-12-27 09:19] #60308 (ColorOS Sweet Assistant Bot) [replying to #60307]: Hey! I can't watch video clips directly here — what's happening in it? Let me know which build you're on (like v301 Stable or v202) and whether you're on stock non-root or rooted, or drop a screenshot if that's easier.
+----------------------------------------
+[2026-12-27 09:20] #60309 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60308]: Looks like there is inconsistent glass effect on some places of UI I found on notification shade on both lockscreen and on notification panel
+----------------------------------------
+[2026-12-27 09:20] #60310 (ColorOS Sweet Assistant Bot) [replying to #60309]: Appreciate the heads-up! Which build are you both seeing that on (v301 Stable or v202), and what's set under Sweet Extras -> System-Wide Blur Levels? Changing the blur level (e.g. Medium vs off) or toggling it off and back on affects how that glass effect renders on the shade and lockscreen.
+----------------------------------------
+[2026-12-27 09:21] #60311 (愛 Hiᵃʳᵐᵃⁿ) [replying to #60308]: Aplikasi tiktok Force close (crash ) , saya menggunakan v301 stable
+----------------------------------------
+[2026-12-27 09:21] #60312 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60310]: Latest stable one 301
+----------------------------------------
+[2026-12-27 09:21] #60313 (ColorOS Sweet Assistant Bot) [replying to #60311]: Coba langkah dasar ini dulu buat TikTok yang force close:
+- Hapus cache & data TikTok, atau uninstall lalu install ulang langsung dari Play Store (hindari restore data dari backup).
+- Pastikan Android System WebView dan Google Play Services sudah paling update.
+
+Kalau masih tetap crash, infoin juga ya:
+- Flash v301 Stable-nya kemarin clean flash (Format Data) atau dirty flash?
+- Pakai stock non-root atau ada root / LSPosed / modul?
+- Crash-nya langsung pas buka aplikasi atau pas lagi scroll/putar video?
+----------------------------------------
+[2026-12-27 09:21] #60314 (ColorOS Sweet Assistant Bot) [replying to #60312]: Gotcha, on v301 Stable. What blur level are you running under Sweet Extras -> System-Wide Blur Levels, and does switching or toggling it even out the shade and lockscreen? Drop a screenshot too if you can so we can see which parts look off.
+----------------------------------------
+[2026-12-27 09:22] #60315 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60314]: Yeah I tried on all the effects when I switch to glass effects lvl 3,4 there are glass effect all over but not on notifications on notification panel and notifications on lock screen just proper blur is there that's all
+----------------------------------------
+[2026-12-27 09:22] #60316 (ColorOS Sweet Assistant Bot) [replying to #60315]: Ah, gotcha — that clears it up. Notification cards on the shade and lockscreen seem to stick to regular blur even when levels 3–4 give the glass look elsewhere, and I'm not sure offhand if that's just standard ColorOS styling there or something that can be tweaked on v301. Feel free to drop a screenshot if you want Shravan or Manav to take a look at it.
+----------------------------------------
+[2026-12-27 09:22] #60317 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60314]: Yeah wait I share
+----------------------------------------
+[2026-12-27 09:23] #60318 (愛 Hiᵃʳᵐᵃⁿ) [replying to #60313]: Aplikasi baru di install, untuk rom celan flash, posisi root pake boot yg ada di channel , untuk module hanya, zygisk, vector, waench, always strong, saya coba di versi 202 aman saja
+----------------------------------------
+[2026-12-27 09:23] #60319 (ColorOS Sweet Assistant Bot) [replying to #60318]: Kemungkinan besar itu bentrok dari modul root/Zygisk-nya, soalnya TikTok lumayan sensitif sama injeksi Zygisk/LSPosed. Coba langkah ini dulu:
+- Nonaktifkan atau hapus modul Always Strong, karena Play Integrity & attestation udah bawaan di ROM tanpa perlu modul tambahan (sering bikin konflik kalau ditumpuk).
+- Pastikan UMOUNT di KernelSU Next Manager aktif buat TikTok, dan pastiin TikTok nggak masuk ke scope Vector.
+- Kalau masih FC juga, coba matiin sementara Zygisk & Vector lalu reboot buat cek apakah TikTok-nya aman pas modul off.
+
+Kabarin ya hasilnya gimana!
+----------------------------------------
+[2026-12-27 09:25] #60320 (N I T I N): Any Snapchat user ?
+----------------------------------------
+[2026-12-27 09:33] #60321 (Shiven) [replying to #60320]: Yess
+----------------------------------------
+[2026-12-27 09:33] #60323 (Rose): Hey there Penca, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-27 09:34] #60324 (Jeprii) [replying to #60319]: apakah di versi stable fingerprint udah work?
+----------------------------------------
+[2026-12-27 09:34] #60325 (ColorOS Sweet Assistant Bot) [replying to #60324]: Harusnya normal di v301 Stable, nggak ada laporan bug fingerprint yang ramai di build ini. Pastiin aja clean flash (Format Data 'yes') kalau pindah dari v202/lama, dan jangan sampai ketukar firmware sweet vs sweetin supaya sensornya tetap aman. Dulu sempat bermasalah di build mana nih?
+----------------------------------------
+[2026-12-27 09:39] #60326 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60314]: Here, in v202 there are some glass effect on notification cards too instead on being blur and flat on both notification panel and LS
+----------------------------------------
+[2026-12-27 09:39] #60329 (ColorOS Sweet Assistant Bot) [replying to #60326]: Yeah, I see what you mean in the screenshot — the notification card just has that flatter translucent blur without the glass edge/highlight. Since v301 moved to the OP15 base, that's likely just a difference in how notification cards are styled compared to v202's OP12 base rather than a setting you missed. Having the screenshot here is plenty so Shravan or Manav can take a look if it's something they want to tweak in a future build.
+----------------------------------------
+[2026-12-27 09:41] #60331 (Dhruvv) [replying to #60238]: I fixed something
+----------------------------------------
+[2026-12-27 09:44] #60333 (aizen) [replying to #58746]: Which version of ksu next m
+----------------------------------------
+[2026-12-27 09:45] #60334 (aizen) [replying to #60333]: @ColorOSSweetBot
+----------------------------------------
+[2026-12-27 09:45] #60335 (ColorOS Sweet Assistant Bot) [replying to #60334]: Use KernelSU Next Manager v3.4.2 (API 6) paired with the v301-specific KSU-Next enforcing boot image from the release post (https://t.me/OxygenOSSweet/58746).
+
+Just make sure to enable UMOUNT for Play Services, Play Store, and any banking apps (and skip extra PIF/Tricky Store modules since Play Integrity is already built in).
+----------------------------------------
+[2026-12-27 09:46] #60337 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60336]: Pui theme module ?
+----------------------------------------
+[2026-12-27 09:47] #60339 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60338]: Demn looks good
+----------------------------------------
+[2026-12-27 09:47] #60340 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60330]: Tutorial saar
+----------------------------------------
+[2026-12-27 09:47] #60341 (bobobob) [replying to #60339]: Yes, it's good
+----------------------------------------
+[2026-12-27 09:48] #60342 (bobobob) [replying to #60340]: Edit system UI
+----------------------------------------
+[2026-12-27 09:53] #60343 (aizen) [replying to #60335]: Just flash a while ago like 30 mins , let the rom settle , aa you can see after setting up my phone it's in 39°C
+----------------------------------------
+[2026-12-27 09:53] #60344 (ColorOS Sweet Assistant Bot) [replying to #60343]: 39°C battery (and ~70°C CPU) 30 minutes after a fresh flash and setup is totally normal — the system is still running background app optimization, indexing, and Play Store updates, which is why the clocks are still boosting. Give it a couple of hours (or let it sit idle for a bit) to finish settling. If it still stays warm at idle later on, check Battery usage for anything stuck in the background and try turning off RAM Expansion, Lift to Wake, or Blur in Sweet Extras.
+----------------------------------------
+[2026-12-27 09:54] #60345 (aizen) [replying to #60344]: Also how to fix this no border widgets
+----------------------------------------
+[2026-12-27 09:54] #60346 (ColorOS Sweet Assistant Bot) [replying to #60345]: Check Sweet Extras -> System-Wide Blur Levels first — if blur is turned off or set low, lockscreen widgets and cards can lose their frosted/glass background (bumping it up to level 3 or 4 brings the glass effect back in most places).
+
+If you already have blur turned up and they still show without borders, it's likely just how those lockscreen widgets are styled on v301's OP15 base. Which blur level is selected on yours right now?
+----------------------------------------
+[2026-12-27 09:55] #60347 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60342]: Send yours system UI apk sar lol
+----------------------------------------
+[2026-12-27 10:30] #60348 (Sweet _Destroyer) [replying to #60346]: new stable ksu n kernel wrong batter cunts and cycle fix
+----------------------------------------
+[2026-12-27 10:30] #60349 (ColorOS Sweet Assistant Bot) [replying to #60348]: Just to make sure I'm following—are you on v301 Stable with the KSU-Next boot image, and seeing wrong battery cycle count / health numbers in Settings or an app? Haven't seen other reports on that yet, so let us know what values it's showing (and whether it also happens on the stock non-root boot) plus if actual charging or battery life is affected.
+----------------------------------------
+[2026-12-27 10:31] #60350 (N I T I N) [replying to #60321]: Check the camera in Snapchat
+----------------------------------------
+[2026-12-27 10:31] #60351 (Sweet _Destroyer) [replying to #60349]: yep latest ksun kernel
+----------------------------------------
+[2026-12-27 10:31] #60352 (N I T I N): Try zooming
+----------------------------------------
+[2026-12-27 10:31] #60353 (ColorOS Sweet Assistant Bot) [replying to #60351]: Gotcha, so on v301 Stable with the KSU-Next boot image. What wrong count/numbers are you seeing and where (Battery settings or an app like DevCheck)? Also worth checking if the stock non-root boot shows the right count, or if actual charging and battery life seem affected too.
+----------------------------------------
+[2026-12-27 10:31] #60354 (Shiven) [replying to #60352]: Blur in zooming
+----------------------------------------
+[2026-12-27 10:31] #60355 (Shiven): After 2x
+----------------------------------------
+[2026-12-27 10:33] #60356 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60354]: Yeah I got too
+----------------------------------------
+[2026-12-27 10:33] #60357 (ColorOS Sweet Assistant Bot) [replying to #60356]: Sounds like all three of you are hitting that same Snapchat 2x+ zoom blur. Are @BABURAOXNITIN and Shiven on v301 Stable too, and does zooming past 2x stay sharp in the stock camera and other apps like Instagram/WhatsApp or is it only happening in Snapchat? Also let us know if tapping to focus after 2x clears it up.
+----------------------------------------
+[2026-12-27 10:33] #60358 (Sweet _Destroyer) [replying to #60353]: charge_full=5078000 (5078 mAh) is the learned full-charge snapshot from the last 100%, not a live measurement.
+charge_counter=1320280 µAh (1320 mAh ≈ 26% of 5078) vs reported capacity=14→18% — ~400 mAh offset between coulomb counter and reported SOC.
+voltage_ocv=3766.9 mV vs voltage_now=4145.8 mV (379 mV gap under ~1.3 A load) — OCV/SOC model drift.
+cycle_count=0 and batt_age_level=-22 → this ColorOS 17 kernel doesn't expose cycle/age data; bms/soh=75 is a raw gauge field, not 75% health.
+----------------------------------------
+[2026-12-27 10:34] #60359 (ColorOS Sweet Assistant Bot) [replying to #60358]: Yeah, cycle count and battery age showing 0 or weird negative numbers is normal on sweet — those stats just aren't really supported on this device/port like they are on native OnePlus phones. For the percentage drifting behind the raw charge reading, try doing a full uninterrupted charge to 100% (and leave it plugged in another 20-30 mins) so it can recalibrate. Are you actually getting sudden percentage drops or early shutdowns in daily use, or just checking the raw numbers?
+----------------------------------------
+[2026-12-27 10:34] #60360 (N I T I N) [replying to #60355]: Okay
+----------------------------------------
+[2026-12-27 10:34] #60361 (Sweet _Destroyer) [replying to #60359]: no issue in v301 default kernel issue with rooted kernel
+----------------------------------------
+[2026-12-27 10:35] #60362 (ColorOS Sweet Assistant Bot) [replying to #60361]: Interesting that it's fine on the stock v301 boot and only showing up on the rooted one. Just to rule out a mismatch, are you on the exact KSU-Next boot image from the v301 Stable post (https://t.me/OxygenOSSweet/58746) with no battery/charging modules active?
+
+Also let us know if you're actually seeing sudden percentage drops or early shutdowns in daily use, or just the offset in those readings.
+----------------------------------------
+[2026-12-27 10:36] #60364 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60357]: I am also facing speaker audio cracking issue on full volume
+----------------------------------------
+[2026-12-27 10:36] #60365 (ColorOS Sweet Assistant Bot) [replying to #60364]: Gotcha, on v301 Stable with the KSU boot. First check if you have Wavelet or any external Dolby/audio modules installed—those tend to overdrive the speakers and cause crackling on ColorOS. You can also try switching between the built-in Dolby Atmos presets in system settings to see if it clears up. Does it crackle across all apps and both speakers, or only in specific ones?
+----------------------------------------
+[2026-12-27 10:38] #60366 (Jayse): Is the flashlight brightness slider feature really not working?
+----------------------------------------
+[2026-12-27 10:39] #60367 (ColorOS Sweet Assistant Bot) [replying to #60366]: Haven't seen anyone confirm it working on sweet yet — on a lot of builds the slider shows up in the UI, but the flash itself only does standard on/off without actually dimming. Which build are you on (v301 Stable or v202), and does the slider move with no change or just not respond?
+----------------------------------------
+[2026-12-27 10:39] #60368 (Jayse) [replying to #60367]: Versi 301 stabil. Bisa di geser tapi redup terang tidak berfungsi
+----------------------------------------
+[2026-12-27 10:40] #60369 (ColorOS Sweet Assistant Bot) [replying to #60368]: Iya, memang gitu di sweet — slider-nya muncul di UI ColorOS, tapi level kecerahannya nggak ngaruh dan senternya cuma nyala/mati standar aja. Jadi bukan error di instalasi kamu kok, fitur atur redup-terang senternya memang belum berfungsi di port ini.
+----------------------------------------
+[2026-12-27 10:40] #60370 (Jayse) [replying to #60369]: Terima kasih
+----------------------------------------
+[2026-12-27 10:40] #60371 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60365]: Yeah still there no other dolby or sound module it's just the default dolby that's all
+----------------------------------------
+[2026-12-27 10:40] #60372 (ColorOS Sweet Assistant Bot) [replying to #60370]: Sama-sama! Kabari aja kalau ada hal lain yang mau ditanyain.
+----------------------------------------
+[2026-12-27 10:40] #60373 (ColorOS Sweet Assistant Bot) [replying to #60371]: Gotcha, that rules out module conflicts. Does it crackle on both the top and bottom speakers across all apps (YouTube, local audio, calls), or mostly one speaker? Also let us know if backing off 1–2 volume steps or testing on the stock non-root boot makes any difference.
+----------------------------------------
+[2026-12-27 10:43] #60374 (Dhruvv) [replying to #60340]: Need root
+----------------------------------------
+[2026-12-27 10:43] #60375 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60374]: Already rooted
+----------------------------------------
+[2026-12-27 10:43] #60376 (Dhruvv) [replying to #60375]: Ohh let me share the app and code
+----------------------------------------
+[2026-12-27 10:44] #60377 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60366]: Man for me flash toggle is not working too 😭
+----------------------------------------
+[2026-12-27 10:44] #60378 (Jayse) [replying to #60372]: Kalo fitur Notif getar/senyap tidur muncul dibilah satus, apakah memang begitu jugaa?
+----------------------------------------
+[2026-12-27 10:44] #60379 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60376]: Yeah man plox
+----------------------------------------
+[2026-12-27 10:44] #60380 (Dhruvv): Nice, now do this:
+1. Open KernelSU Next Manager -> Superuser tab -> grant root to TermOne Plus.
+2. Open TermOne Plus, type su and hit Enter.
+3. Run these one by one:
+setprop persist.sys.display.density 500
+getprop persist.sys.display.density
+4. Once it prints 500, run reboot (or just restart from the power menu).
+
+If you ever want to revert it later, run the same thing with 440 instead of 500.
+----------------------------------------
+[2026-12-27 10:44] #60381 (ColorOS Sweet Assistant Bot) [replying to #60378]: Iya, kalau ikon atau indikator mode getar, senyap, atau tidur muncul di bilah status saat aktif, itu memang bawaan normal ColorOS kok—bukan bug. Maksudnya ikonnya aja yang muncul di pojok status bar, atau ada notifikasi yang nyangkut dan nggak bisa digeser?
+----------------------------------------
+[2026-12-27 10:44] #60382 (Dhruvv) [replying to #60379]: What 😂
+----------------------------------------
+[2026-12-27 10:44] #60383 (Dhruvv) [replying to #60380]: @NOOBKARAN
+----------------------------------------
+[2026-12-27 10:44] #60384 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60383]: No App there ?
+----------------------------------------
+[2026-12-27 10:45] #60385 (Dhruvv) [replying to #60384]: It has the app name 
+TermOne Plus 
+
+Available in play store
+----------------------------------------
+[2026-12-27 10:45] #60386 (Jayse) [replying to #60381]: Tidak muncul di status bar. Tapi berfungsi kok. Cuman kita biasanya tidak tau kalo ikonnya tidak muncul
+----------------------------------------
+[2026-12-27 10:45] #60387 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60385]: Okaye I try
+----------------------------------------
+[2026-12-27 10:45] #60388 (ColorOS Sweet Assistant Bot) [replying to #60386]: Oh, maksudnya malah nggak muncul di status bar ya! Di ColorOS (termasuk base OP15 di v301), ikon mode getar/senyap atau mode tidur memang sering nggak ditampilkan di status bar secara default atau kehabisan ruang di samping kamera depan. Coba cek di Pengaturan bagian Notifikasi & bilah status apakah ada pilihan ikon yang masih mati; kalau opsinya memang nggak ada atau tetap nggak muncul, berarti memang bawaan tampilan port ini dan paling gampang cek statusnya langsung lewat Quick Settings.
+----------------------------------------
+[2026-12-27 10:45] #60389 (𝙽𝙾𝙾𝙱.𝙰𝙵): Thanks
+----------------------------------------
+[2026-12-27 10:47] #60391 (ColorOS Sweet Assistant Bot) [replying to #60390]: Oh iya, di screenshot itu Mode senyap sama Jangan Ganggu padahal udah nyala ya. Coba tes matiin dulu Kecepatan jaringan waktu nyata sebentar buat cek apakah ikonnya nggak kebagian ruang di kanan kamera depan. Kalau masih nggak muncul juga (apalagi untuk mode getar atau mode tidur), di base OP15 ini indikatornya memang sering nggak tampil permanen di bilah status dan baru kelihatan pas tarik Control Center.
+----------------------------------------
+[2026-12-27 10:47] #60392 (ColorOS Sweet Assistant Bot) [replying to #60377]: If you mean the flashlight brightness slider, yeah that doesn't work on sweet — the slider shows up in the UI, but the flash only does standard on/off without dimming. Or is the flashlight toggle not turning on at all for you?
+----------------------------------------
+[2026-12-27 10:47] #60393 (Jayse): Di Qs muncul.
+----------------------------------------
+[2026-12-27 10:48] #60394 (ColorOS Sweet Assistant Bot) [replying to #60393]: Nah iya, persis seperti itu bawaan ColorOS terbarunya—ikon seperti mode getar/jangan ganggu memang disembunyikan dari bilah status atas biar nggak penuh (apalagi kalau kecepatan jaringan & mode pesawat aktif), dan baru ditampilin pas Control Center/QS ditarik ke bawah.
+----------------------------------------
+[2026-12-27 10:48] #60395 (Jayse): Di bilah status tidak
+----------------------------------------
+[2026-12-27 10:49] #60396 (Jayse): Terima kasih infonya. Saya sedang menikmati romnya
+----------------------------------------
+[2026-12-27 10:49] #60397 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60392]: Nha man the toggle from the notification shade when it's on flash is not turning on but when I use the shake gesture to turn flash on and off that time it works fine and yeah that hold volume down to toggle flash is not working too for me 😭
+----------------------------------------
+[2026-12-27 10:49] #60398 (ColorOS Sweet Assistant Bot) [replying to #60397]: Weird that shake works fine while the QS tile doesn't — at least that rules out hardware. Try removing and re-adding the Flashlight tile (and nudging the slider on it if one shows up) plus a reboot, or test with any SystemUI/theme/LSPosed modules disabled since those often break QS toggles. For holding Volume Down, double-check that the shortcut is toggled on in Settings and test with the screen off and no media playing — let me know if both still fail on v301.
+----------------------------------------
+[2026-12-27 10:50] #60399 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60398]: Yeah I will try rebooting no module installed yet
+----------------------------------------
+[2026-12-27 10:50] #60400 (ColorOS Sweet Assistant Bot) [replying to #60399]: Sounds good, let us know if a reboot sorts out the QS toggle.
+----------------------------------------
+[2026-12-27 11:01] #60401 (dav): im experiencing bugs—the flash light button on quick settings doesnt turn on the flashlight, but when i alr have the flashlight on via shake to torch or double press to turn on flashlight, it turns it off via quick settings
+----------------------------------------
+[2026-12-27 11:02] #60402 (ColorOS Sweet Assistant Bot) [replying to #60401]: You're actually the second person to hit that exact QS flashlight quirk today — @NOOBKARAN ran into the same thing just above. Try removing and re-adding the Flashlight tile in QS edit and giving it a quick reboot. Also let me know which build you're on (v301 Stable or older) and whether you're rooted or running any modules.
+----------------------------------------
+[2026-12-27 11:03] #60403 (KamuJahat21) [replying to #60395]: On off mode senyap
+----------------------------------------
+[2026-12-27 11:03] #60404 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60402]: Reading the toggle won't help
+----------------------------------------
+[2026-12-27 11:04] #60405 (ColorOS Sweet Assistant Bot) [replying to #60404]: Gotcha, good to know re-adding + rebooting didn't clear it—sounds like a genuine v301 quirk now that @daviccioo is seeing the exact same thing. Does tapping the QS tile still turn the torch off after you trigger it with shake (like dav mentioned), and does nudging the brightness slider on the tile change anything? Also let us know if you happen to test it on the stock non-root boot so we can tell if it's general or KSU-specific.
+----------------------------------------
+[2026-12-27 11:07] #60406 (dav) [replying to #60405]: for me, i don't have any modules that mess with qs
+----------------------------------------
+[2026-12-27 11:07] #60407 (ColorOS Sweet Assistant Bot) [replying to #60406]: Got it, so no QS-related modules in the way. Which build are you on (v301 Stable?) and are you running the stock non-root boot or KSU? Also let me know if removing and re-adding the Flashlight tile or nudging its brightness slider makes any difference.
+----------------------------------------
+[2026-12-27 11:10] #60408 (dav) [replying to #60407]: 301 stable
+----------------------------------------
+[2026-12-27 11:10] #60409 (ColorOS Sweet Assistant Bot) [replying to #60408]: Gotcha, v301 Stable. Are you on stock non-root or the KSU boot? Also check if dragging the brightness slider on the QS tile up (instead of just tapping the tile) lights it up, since @NOOBKARAN hit the exact same thing on KSU earlier.
+----------------------------------------
+[2026-12-27 11:12] #60410 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #60388]: ada kok mode apapun
+----------------------------------------
+[2026-12-27 11:13] #60411 (ColorOS Sweet Assistant Bot) [replying to #60410]: Oh mantap, di screenshot kamu kelihatan jelas tuh ikon getarnya muncul di sebelah Bluetooth! Berarti beneran bisa tampil ya—kemungkinan di punya @Bangjayse tadi cuma ketutup karena status bar-nya penuh (kecepatan jaringan + mode pesawat aktif) atau opsi ikon mode senyapnya masih mati. Kamu lagi di v301 Stable juga?
+----------------------------------------
+[2026-12-27 11:13] #60413 (ColorOS Sweet Assistant Bot) [replying to #60412]: Sip, makasih konfirmasinya! Berarti memang bisa tampil di v301 Stable ya selama ruang di status bar-nya nggak penuh.
+----------------------------------------
+[2026-12-27 11:14] #60414 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #60413]: aman jg ada speed meter
+----------------------------------------
+[2026-12-27 11:14] #60415 (ColorOS Sweet Assistant Bot) [replying to #60414]: Mantap, kelihatan jelas tuh ikon silent sama speed meternya aman tampil bareng di v301 Stable. Berarti di punya @Bangjayse kemungkinan cuma opsi ikonnya di pengaturan Status bar aja yang masih mati, atau memang penuh ketutup kalau mode pesawat/dual SIM lagi aktif.
+----------------------------------------
+[2026-12-27 11:17] #60416 (bobobob) [replying to #60347]: PM me
+----------------------------------------
+[2026-12-27 11:18] #60417 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60405]: After reboot toggle is working but I turned off  all the other gestures and stuff related to torch
+----------------------------------------
+[2026-12-27 11:18] #60418 (ColorOS Sweet Assistant Bot) [replying to #60417]: Oh, nice find! Sounds like one of those torch gestures might be conflicting with the QS tile state. Leaving the torch gestures off is a solid workaround if you mainly use the toggle—and @daviccioo, might be worth testing the same (disable torch gestures + reboot) to see if your QS tile starts turning it on too.
+----------------------------------------
+[2026-12-27 11:24] #60419 (Jax) [replying to #60418]: Any update??
+----------------------------------------
+[2026-12-27 11:25] #60420 (ColorOS Sweet Assistant Bot) [replying to #60419]: If you mean a ROM update, v301 Stable (https://t.me/OxygenOSSweet/58303) is still the latest release—no newer build or ETA yet. If you meant the QS flashlight quirk or your open v301 reports, nothing new from the devs on those yet either.
+----------------------------------------
+[2026-12-27 11:25] #60422 (Jax) [replying to #60348]: Bro are you on v301 ??
+----------------------------------------
+[2026-12-27 11:29] #60423 (N I T I N): @ColorOSSweetBot list all the bugs reported by the user from v301 stable
+----------------------------------------
+[2026-12-27 11:29] #60424 (ColorOS Sweet Assistant Bot) [replying to #60423]: Here's what's been reported on v301 Stable so far, split between confirmed/multi-user issues and isolated mentions:
+
+Confirmed / corroborated on v301 Stable:
+- Flashlight brightness slider shows up and moves, but dimming doesn't work on sweet (on/off only).
+- Face unlock shows a thick black ring overlay around the front camera during detection.
+- Lockscreen lyrics with the default player don't work yet (fix planned for the next update).
+- Volume haptics are missing.
+- Snapchat camera gets blurry when zooming past 2x (reported by 3 users).
+- QS flashlight toggle sometimes won't turn the torch on (2 users hit this today; turning off torch gestures + rebooting fixed it for one).
+
+Logged / isolated unverified reports on v301 Stable:
+- 33W charging popup loop, stuck charging icon, and slow charging (1 logged sweetin report on stock non-root).
+- Stock camera 1080p 60fps preview freezing/blurring (1 isolated sweetin report).
+- Speaker crackling at full volume on KSU-Next boot (isolated reports).
+- Battery % / SOC drift on KSU-Next boot (not seen on stock boot).
+- Volume-Down hold flashlight shortcut not triggering (shake-to-torch still works).
+- TikTok crashing when extra Zygisk/LSPosed/Always Strong modules are installed (built-in Play Integrity works without them on stock).
+----------------------------------------
+[2026-12-27 11:29] #60425 (Jax) [replying to #60423]: Bro can you share the SS of your keyboard emoji ?
+----------------------------------------
+[2026-12-27 11:30] #60427 (Jax) [replying to #60426]: I guess its old emojis ??
+----------------------------------------
+[2026-12-27 11:31] #60429 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60424]: So iguess v202 is more stable for now ?
+----------------------------------------
+[2026-12-27 11:31] #60430 (Jax) [replying to #60428]: Gboard have 3D kind of emojis now a days
+----------------------------------------
+[2026-12-27 11:31] #60431 (ColorOS Sweet Assistant Bot) [replying to #60429]: v202 is more settled since it's the end of the older OP12 line, yeah—but it won't get any more updates. v301 Stable is still the recommended daily driver overall since most of those listed quirks are pretty minor (like the flashlight dimmer or lockscreen lyrics) and active fixes are focused on the OP15 base. Plus, if you're already on v301, going back to v202 would mean clean flashing with a full Format Data anyway.
+----------------------------------------
+[2026-12-27 11:31] #60432 (N I T I N) [replying to #60430]: Actually it's an iOS emoji
+----------------------------------------
+[2026-12-27 11:31] #60433 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60429]: @ColorOSSweetBot
+----------------------------------------
+[2026-12-27 11:31] #60434 (ColorOS Sweet Assistant Bot) [replying to #60433]: Just replied to your message right above! Yeah, v202 is a bit more settled since it was the end of the older base, but it won't get any more updates—v301 Stable is still the better daily driver since most of those quirks are minor (plus going back to v202 from v301 would mean clean flashing with Format Data anyway).
+----------------------------------------
+[2026-12-27 11:31] #60435 (Mihir): How to pass strong integrity in v202
+----------------------------------------
+[2026-12-27 11:33] #60436 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #60431]: Mm k thanks
+----------------------------------------
+[2026-12-27 11:33] #60437 (ColorOS Sweet Assistant Bot) [replying to #60436]: Anytime! 👍
+----------------------------------------
+[2026-12-27 11:33] #60438 (ColorOS Sweet Assistant Bot) [replying to #60435]: Play Integrity is built into v202 out of the box, so if Strong isn't passing it's usually just a revoked keybox. Open Sweet Extras -> Attestation & Keybox to check the status and fetch or import a fresh unrevoked keybox.xml (and check Sweet Extras -> Play Integrity & Targets if you need to update the PIF profile or tap Restart GMS), then reboot and wait a few minutes.
+
+Are you on stock non-root or rooted? If you're on KSU, make sure UMOUNT is enabled for Play Services/Play Store and remove any extra PIF/Tricky Store modules so they don't conflict.
+----------------------------------------
+[2026-12-27 11:50] #60439 (Baraa#404) [replying to #60198]: Yeah can you add this to qs panel it's very useful @ManavR_1,
+----------------------------------------
+[2026-12-27 11:51] #60440 (Dhruvv) [replying to #60431]: When we'll expect to get a new update in v301
+----------------------------------------
+[2026-12-27 11:51] #60441 (ColorOS Sweet Assistant Bot) [replying to #60440]: No ETA yet—Shravan and Manav drop updates whenever the fixes are ready and tested. Keep an eye on @OxygenOSSweetUpdates, that's where any new v301 build will land first.
+----------------------------------------
+[2026-12-27 11:52] #60442 (aizen) [replying to #60441]: Looks good but downside is heat
+----------------------------------------
+[2026-12-27 11:52] #60443 (ColorOS Sweet Assistant Bot) [replying to #60442]: That's a really clean 10-minute CPU throttling run—holding 93% performance with ~140k GIPS avg means it's barely throttling, so getting pretty warm during a synthetic stress test like that is expected.
+
+Is it only heating up during benchmarks/heavy gaming, or are you feeling it get warm in normal daily use too? If it's warm day-to-day, let me know which build you're on (v301 Stable?), whether you're in Performance mode, and how recently you flashed (the first ~30 mins after a clean flash always run a bit warm from background setup).
+----------------------------------------
