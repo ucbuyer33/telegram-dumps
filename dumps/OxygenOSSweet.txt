@@ -38742,3 +38742,216 @@ To flash cleanly from your SD card:
 
 For the power menu, that 6-button advanced layout is built into the ROM on this build—I'm not sure if there's a toggle to switch back to the stock ColorOS slider, so @ManavR_1 might know if that's configurable.
 ----------------------------------------
+[2026-12-26 23:46] #59900 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): **Real smoothness of cos17**
+----------------------------------------
+[2026-12-27 00:06] #59901 (kudo.) [replying to #59900]: so buy a oppo
+----------------------------------------
+[2026-12-27 00:33] #59903 (Jayse) [replying to #59900]: Give me bro
+----------------------------------------
+[2026-12-27 01:07] #59905 (Rose): Hey there b1tzdr3, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-27 01:25] #59906 (b1tzdr3) [replying to #58746]: Is this base on EROFS?
+----------------------------------------
+[2026-12-27 01:26] #59907 (ColorOS Sweet Assistant Bot) [replying to #59906]: Yep, v301 Stable uses EROFS partitions — just make sure to clean flash with Format Data if you're coming from v202 or an older build.
+----------------------------------------
+[2026-12-27 01:27] #59909 (b1tzdr3): What recovery should i use?
+----------------------------------------
+[2026-12-27 01:28] #59910 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59907]: is it good?
+----------------------------------------
+[2026-12-27 01:28] #59911 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59909]: latest ofox official
+----------------------------------------
+[2026-12-27 01:28] #59912 (ColorOS Sweet Assistant Bot) [replying to #59910]: A bit on the high side — 2.1%/h with 71% deep sleep and 202 wakeups overnight means something kept the phone awake (especially that solid chunk right after 1 AM). Ideally you want closer to ~1%/h or lower.
+
+Check the Apps tab in that monitor to see what held it awake, and try these quick checks:
+- Toggle off Air Gestures if you don't actively need them (known to cause heavy wakelocks)
+- Turn off Lift to Wake, AOD, RAM Expansion, and Blur in Sweet Extras
+- Restrict background activity and "Hey Google" voice match for the Google app
+
+Are you on v301 Stable, and was this your first night after flashing?
+----------------------------------------
+[2026-12-27 01:29] #59913 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59912]: i use 301 version from first release
+----------------------------------------
+[2026-12-27 01:29] #59914 (ColorOS Sweet Assistant Bot) [replying to #59913]: If you mean one of the early v301 betas, you can dirty-flash v301 Stable right over it from https://ota.serverhive.in (post: https://t.me/OxygenOSSweet/58303) without wiping data.
+
+If you're already on the Dec 25 Stable build, that drain is from an app wakelock rather than the ROM itself ("Apps kept it awake"). Tap the Apps tab in that monitor and share what's sitting at the top, and let me know if you're on stock non-root or KSU.
+----------------------------------------
+[2026-12-27 01:30] #59916 (b1tzdr3): Does latest release is good for daily driver?
+----------------------------------------
+[2026-12-27 01:30] #59917 (ColorOS Sweet Assistant Bot) [replying to #59915]: There's your culprit — YouTube chewed through ~70k packets all night with SystemJobService wakelocks, alongside Bluetooth (bluetooth_timer).
+
+Quick fixes:
+- Tap Battery settings on YouTube and restrict background activity (and turn off Smart Downloads in YouTube if it's syncing overnight).
+- Switch off Bluetooth before bed if you don't need a watch/band connected, and disable Bluetooth scanning under Location settings.
+
+Also, if "first release" means one of the early v301 betas rather than the Dec 25 Stable, dirty-flashing v301 Stable is worth it — though clamping down YouTube alone should bring that idle drain right back to normal.
+----------------------------------------
+[2026-12-27 01:30] #59918 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59917]: v301 stable release
+----------------------------------------
+[2026-12-27 01:30] #59919 (ColorOS Sweet Assistant Bot) [replying to #59918]: Gotcha, you're already on the latest build then — no need to update or reflash anything. Just try restricting YouTube's background activity and switching off Bluetooth overnight, and see if idle drain drops closer to ~1%/h tonight.
+----------------------------------------
+[2026-12-27 01:31] #59920 (ABK-RESELL): Kya faltu giri hai bhai raat me phone charge lagaya tha abhitak 10 baar full ho jata ...lekin 58% he hai...baar baar connect disconnect ho raha hai ..4din hue mai 3-4 percent battery pe phone use kar Raha hu...what the hell
+----------------------------------------
+[2026-12-27 01:32] #59922 (ColorOS Sweet Assistant Bot) [replying to #59916]: Overall pretty solid for daily use—smooth performance and Play Integrity passes out of the box on stock non-root. Just keep in mind a couple of known v301 Stable quirks: 33W charging can act up on some units (an 18–20W PD charger works around it) and a few folks have hit random hard shutdowns, while the 120Hz lock flicker and VoIP speakerphone echo are already fixed for the next update.
+----------------------------------------
+[2026-12-27 01:32] #59923 (ColorOS Sweet Assistant Bot) [replying to #59920]: That sounds like the 33W charging quirk (or a flaky cable/port). A few quick things to check:
+1. Turn off Smart Charging in Battery settings if it's on.
+2. Try a different cable or an 18–20W PD charger (or charge powered off / in recovery) to see if the connect-disconnect loop stops.
+
+Which build are you on right now, and are you on stock kernel or rooted?
+----------------------------------------
+[2026-12-27 01:34] #59924 (ABK-RESELL) [replying to #59923]: Non root hai 301v normal charger hai 18w ka .. recovery me dekha ho raha hai charge only on condition me nhi ho raha
+----------------------------------------
+[2026-12-27 01:35] #59925 (ColorOS Sweet Assistant Bot) [replying to #59924]: If it charges normally in recovery, your port and cable are likely fine — it's an OS-side charging loop on v301 (some folks hit this on 33W too, though yours is happening on 18W). For now, charging powered off or in recovery is the safest way to top up, and double-check that Smart Charging is off in Battery settings.
+
+Did you clean flash v301, and are you on sweet or sweetin? Also, right after it connects/disconnects a couple times on the 18W charger, plug into a PC and grab `adb shell dmesg > dmesg.txt` (drop the `.txt` here or DM @ColorOSSweetBot) so Shravan can check what's tripping the charge.
+----------------------------------------
+[2026-12-27 01:35] #59926 (ABK-RESELL) [replying to #59925]: I don't have pc ...
+----------------------------------------
+[2026-12-27 01:35] #59927 (ColorOS Sweet Assistant Bot) [replying to #59926]: No worries, skip the logs if you don't have a PC — this v301 charging loop is already being looked into. For now, power the phone off or charge in OrangeFox so it actually tops up without disconnecting, and double-check that Smart Charging is off in Battery settings. Also, did you clean flash v301 (with Format Data) or dirty flash over an older build?
+----------------------------------------
+[2026-12-27 01:36] #59928 (b1tzdr3): How much storage will remain when i flash the latest release?
+----------------------------------------
+[2026-12-27 01:36] #59929 (ABK-RESELL): But Im now in working with phone..Bhai phone off Kiya to malik galiya dega
+----------------------------------------
+[2026-12-27 01:37] #59930 (ColorOS Sweet Assistant Bot) [replying to #59928]: Depends on whether you have the 64GB or 128GB variant—clean flashing v301 requires Format Data (so all current user data is wiped), and while I don't have the exact post-install GB number handy, v301 uses EROFS so the system footprint is a bit leaner than older builds. Which storage variant are you on?
+----------------------------------------
+[2026-12-27 01:37] #59931 (ColorOS Sweet Assistant Bot) [replying to #59929]: Fair enough, definitely don't keep it turned off at work! While it's powered on, make sure Smart Charging is off in Battery settings, do one quick reboot to clear any stuck charging state, and try a different cable, power bank, or a PC/laptop USB port if you have one nearby—sometimes switching off that specific 18W brick stops the live connect-disconnect loop.
+----------------------------------------
+[2026-12-27 01:38] #59932 (b1tzdr3) [replying to #59930]: i'm using 128gb variant.
+----------------------------------------
+[2026-12-27 01:38] #59933 (ColorOS Sweet Assistant Bot) [replying to #59932]: On the 128GB variant you'll have plenty of headroom—I don't have the exact GB readout from a fresh v301 flash handy, so I won't guess an exact number, but with EROFS partitions on v301 the system footprint stays pretty lean and leaves most of your storage free.
+
+Just back up anything important first since moving to v301 requires Format Data (yes) in official OrangeFox. Are you coming from an older ColorOS build or another ROM?
+----------------------------------------
+[2026-12-27 01:38] #59935 (b1tzdr3) [replying to #59934]: Is this accurate?
+----------------------------------------
+[2026-12-27 01:40] #59936 (ColorOS Sweet Assistant Bot) [replying to #59934]: Gotcha, both Smart Charging and Custom charging limit are off there. Did a quick reboot or swapping to a different cable/USB port stop the connect-disconnect loop? Also, just to check, did you clean flash v301 with Format Data?
+----------------------------------------
+[2026-12-27 01:40] #59937 (ColorOS Sweet Assistant Bot) [replying to #59935]: It's just a rough software estimate, so take that percentage as a ballpark rather than an exact measurement. Tracking a few full charge cycles in an app like AccuBattery usually gives a better idea of real battery wear.
+----------------------------------------
+[2026-12-27 01:41] #59938 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59936]: got bug, I cant acces hidden app😒 i was sett it before
+----------------------------------------
+[2026-12-27 01:42] #59939 (ColorOS Sweet Assistant Bot) [replying to #59938]: That popup means the system isn't detecting an active privacy password anymore — did this start after a reboot, restoring a backup, or debloating any system apps on v301 Stable? Try tapping `Settings` right on that prompt to see if it lets you set a privacy password again, or if it loops right back to the same message. Let me know what happens when you tap it (and whether you're stock non-root or rooted).
+----------------------------------------
+[2026-12-27 01:42] #59940 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59939]: yes loop back
+----------------------------------------
+[2026-12-27 01:42] #59941 (ColorOS Sweet Assistant Bot) [replying to #59940]: If that prompt just loops back, try opening System Settings directly and searching for "Privacy password" or "Hide apps" to see if it opens or lets you set it up from there. Also, are you on stock non-root or rooted/debloated, and did you clean flash v301 Stable or dirty-flash/restore a backup?
+----------------------------------------
+[2026-12-27 01:46] #59942 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59941]: i can open the app from PS 🤣
+----------------------------------------
+[2026-12-27 01:46] #59943 (ColorOS Sweet Assistant Bot) [replying to #59942]: Haha, Play Store bypassing the hidden apps lock is classic 😂
+
+Did searching "Privacy password" or "Hide apps" directly inside Settings open anything, or does it still fail there too? Also let me know if you debloated any system/security packages or dirty-flashed v301 Stable.
+----------------------------------------
+[2026-12-27 01:47] #59944 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59943]: still fail write security setting
+----------------------------------------
+[2026-12-27 01:47] #59945 (ColorOS Sweet Assistant Bot) [replying to #59944]: That error usually means something is blocking or broke the privacy storage, especially since you had it working before.
+
+Quick check — are you on stock non-root, or rooted / running any debloater? Debloating built-in system or security packages (or restoring data from an older build onto v301 Stable) commonly causes Privacy Password to fail like that. Also double-check that you still have a regular lockscreen PIN/password set, and give it a quick reboot if you haven't yet.
+----------------------------------------
+[2026-12-27 01:48] #59946 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59945]: ls pin still work
+----------------------------------------
+[2026-12-27 01:49] #59947 (ColorOS Sweet Assistant Bot) [replying to #59946]: Good that the lockscreen PIN still works at least. That write error when setting a privacy password usually points to a debloated/disabled system security package or old settings carried over from a backup or dirty flash.
+
+Are you on stock non-root with nothing debloated, and did you clean flash v301 Stable with Format Data?
+----------------------------------------
+[2026-12-27 01:49] #59948 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #59947]: i didn't debloat anything
+----------------------------------------
+[2026-12-27 01:49] #59949 (ColorOS Sweet Assistant Bot) [replying to #59948]: Gotcha, that rules out debloating then. Try a quick reboot first and check if App Lock throws the same error—usually that write error pops up if security storage got corrupted from dirty-flashing v301 over an older base (like v202) or restoring old system settings. Are you on stock non-root, and did you clean flash v301 with Format Data?
+----------------------------------------
+[2026-12-27 01:51] #59950 (b1tzdr3): Can i debloat the latest release?\
+----------------------------------------
+[2026-12-27 01:52] #59951 (ColorOS Sweet Assistant Bot) [replying to #59950]: Yeah, you can uninstall or disable unwanted apps via Settings or ADB (`pm uninstall --user 0`), and v301 isn't super bloated out of the box anyway. Just steer clear of core ColorOS/Oplus system and security packages—removing those can break things like Privacy Password, App Lock, or system stability.
+----------------------------------------
+[2026-12-27 01:54] #59952 (b1tzdr3): Does latest release have bloated apps?
+----------------------------------------
+[2026-12-27 01:54] #59953 (Uncle): Aku tiba-tiba mengalami bug charging seperti v199 di versi v202 lagi setelah merubah beberapa pengaturan
+----------------------------------------
+[2026-12-27 01:55] #59954 (ColorOS Sweet Assistant Bot) [replying to #59952]: Pretty clean out of the box—just the usual Google and basic ColorOS apps, plus a few extras you can easily uninstall or disable straight from Settings. Nothing heavy.
+----------------------------------------
+[2026-12-27 01:55] #59955 (ColorOS Sweet Assistant Bot) [replying to #59953]: Pengaturan apa aja yang baru kamu ubah, dan gejalanya tepatnya gimana—ikon charging nyangkut setelah dicabut, ngecas jadi pelan, atau putus-nyambung? Coba cek di Pengaturan Baterai apakah Smart Charging aktif (itu memang membatasi ke ~5W), lalu coba reboot sekali kalau status charging-nya nyangkut. Sekadar info juga, sekarang sudah ada rilis terbaru v301 Stable (perlu clean flash + Format Data kalau dari v202).
+----------------------------------------
+[2026-12-27 01:57] #59956 (Uncle) [replying to #59955]: Bug sesekali yang menunjukkan tanda charging, namun setelah lama menunggu ternyata persentase baterai menjadi menurun
+----------------------------------------
+[2026-12-27 01:57] #59957 (ColorOS Sweet Assistant Bot) [replying to #59956]: Kalau ikon petirnya muncul tapi persentase malah turun, biasanya antara status charging-nya nyangkut atau arusnya drop ke mode super pelan/nggak masuk beneran.
+
+Coba langkah ini dulu di v202:
+- Reboot sekali lalu cabut-colok lagi untuk reset status charging.
+- Pastikan Smart Charging mati di Pengaturan Baterai, dan kalau pakai charger 33W bawaan, coba tes pakai charger 18-20W PD, USB PC, atau cas dalam kondisi HP mati untuk lihat apa dayanya beneran masuk.
+
+Btw, pengaturan apa aja yang sempat kamu ubah sebelum kejadian ini, dan posisi sekarang stock non-root atau pakai KSU/custom kernel?
+----------------------------------------
+[2026-12-27 02:00] #59958 (Uncle) [replying to #59957]: Hanya mematikan pengaturan "pengisi daya optimal"
+----------------------------------------
+[2026-12-27 02:00] #59959 (ColorOS Sweet Assistant Bot) [replying to #59958]: Oh, jadi cuma mematikan Pengisi daya optimal aja ya. Di v198–v202 memang kadang ada quirk di charger 33W pas narik full speed — ikon petirnya muncul tapi arusnya nggak masuk sampai persentase malah turun.
+
+Coba langkah ini dulu:
+- Reboot sekali untuk reset status charging yang nyangkut.
+- Tes pakai charger 18–20W PD atau kabel lain (kalau pakai batok 33W, pastikan pakai kabel ori Xiaomi USB-A ke C), atau coba nyalakan lagi Pengisi daya optimal buat lihat apakah arusnya stabil lagi.
+- Kalau masih drop, sementara bisa cas dalam kondisi HP mati atau lewat recovery.
+
+Kabari aja nanti gimana hasilnya setelah dicoba.
+----------------------------------------
+[2026-12-27 02:00] #59960 (adii.) [replying to #59953]: gw pake kernel neon/spiteful, normal. gada bug charging lagi
+----------------------------------------
+[2026-12-27 02:05] #59961 (Amal): Hoping for an update
+----------------------------------------
+[2026-12-27 02:06] #59962 (Amal): I have to go for work tonorrow
+----------------------------------------
+[2026-12-27 02:06] #59963 (Amal): Atleast give update for fix WhatsApp
+----------------------------------------
+[2026-12-27 02:06] #59964 (Uncle) [replying to #59960]: Waktu pake kernel bawaan, ente alami masalah yang sama juga bre?
+----------------------------------------
+[2026-12-27 02:08] #59965 (ColorOS Sweet Assistant Bot) [replying to #59963]: The WhatsApp voice call issue is already fixed for the next update — no ETA yet, so hang tight for the next build. If you're running into a different WhatsApp problem, let me know your build version and what's acting up.
+----------------------------------------
+[2026-12-27 02:08] #59966 (Uncle) [replying to #59960]: Ente di build versi berapa?
+----------------------------------------
+[2026-12-27 02:09] #59967 (adii.) [replying to #59964]: iya sama, ada yg nyaranin ganti kernel ke spiteful. gw ganti jadi normal casnya, pake neon juga normal. pake v202
+----------------------------------------
+[2026-12-27 02:10] #59968 (Uncle) [replying to #59967]: Link kernel nya yang mana tuh?
+----------------------------------------
+[2026-12-27 02:11] #59969 (ColorOS Sweet Assistant Bot) [replying to #59968]: Hati-hati bre, kami nggak nyaranin atau bagiin link kernel AOSP/MIUI kayak Neon atau Spiteful di ColorOS soalnya rawan bikin touch mati, USB OTG bermasalah, atau layout Gboard berubah jadi mode tablet. Lebih aman tetap di kernel bawaan aja—buat ngakalin bug charging 33W di v202, mending tes pakai charger PD 18–20W, USB PC, atau cas pas HP mati/di OrangeFox.
+----------------------------------------
+[2026-12-27 02:13] #59970 (Uncle) [replying to #59969]: Normal pas pakai charger 20W kebawah, namun aku perlu pengecasan yang cepat
+----------------------------------------
+[2026-12-27 02:13] #59971 (ColorOS Sweet Assistant Bot) [replying to #59970]: Paham bre, kalau butuh ngebutnya 33W di v202 tanpa ganti ke kernel AOSP/MIUI, coba dua cara ini:
+- Pastikan pakai kabel ori Xiaomi USB-A ke C di adaptor 33W-nya (kabel lain kadang bikin arusnya nggak masuk/drop).
+- Cas dalam kondisi HP mati atau masuk OrangeFox—biasanya fast charging 33W jalan normal dan tetap ngebut tanpa kena bug sistem.
+
+Memang quirk 33W pas HP nyala itu kejadian di beberapa unit pada v198–v202.
+----------------------------------------
+[2026-12-27 02:14] #59972 (Uncle) [replying to #59971]: Jika update dari v202 ke v301 apakah bisa hilangkan bug charging?
+----------------------------------------
+[2026-12-27 02:14] #59973 (adii.) [replying to #54754]: @uncle_diks pake yg aosp
+----------------------------------------
+[2026-12-27 02:14] #59974 (ColorOS Sweet Assistant Bot) [replying to #59972]: Belum tentu hilang sepenuhnya bre—di v301 Stable juga masih ada beberapa laporan quirk charger 33W (kayak ngecas melambat, popup charging ngulang terus, atau ikon petir nyangkut) dan sekarang masih ditelusuri.
+
+Kalau tetap mau coba pindah ke v301 Stable, ingat wajib clean flash + Format Data ('yes') di OrangeFox resmi karena beda base dari v202—nggak bisa dirty flash atau OTA langsung, tapi firmware MIUI 14 nggak perlu di-flash ulang kalau sudah di v202.
+----------------------------------------
+[2026-12-27 02:15] #59975 (Uncle) [replying to #59973]: Ngga perlu wipe apapun kan pak?
+----------------------------------------
+[2026-12-27 02:15] #59976 (adii.) [replying to #59974]: bener laporannya, tapi pas ganti kernel ke spiteful/neon jadi normal. gada keluhan kaya yang kamu sebutin
+----------------------------------------
+[2026-12-27 02:16] #59977 (ColorOS Sweet Assistant Bot) [replying to #59976]: Syukur kalau di unitmu aman dan nggak kena efek sampingnya, bre. Tetap aja kernel AOSP/MIUI kayak Neon atau Spiteful nggak didukung resmi di ColorOS karena di beberapa unit bisa bikin touch mati, USB OTG bermasalah, atau Gboard masuk mode tablet—jadi kalau ada yang mau nyoba risikonya tanggung sendiri, dan wajib backup boot + dtbo dulu di OrangeFox biar gampang balik ke stok tanpa perlu wipe data.
+----------------------------------------
+[2026-12-27 02:16] #59978 (adii.) [replying to #59975]: ga perlu pak, tinggal flash aja
+----------------------------------------
+[2026-12-27 02:16] #59979 (Uncle) [replying to #59978]: Oh oke oke pak, thanks infonya
+----------------------------------------
+[2026-12-27 02:24] #59980 (Uncle) [replying to #59978]: Udah berhasil flash yang versi non root, ane coba nanti tes charging nya di rumah 😁👍
+----------------------------------------
+[2026-12-27 02:26] #59981 (adii.) [replying to #59980]: sip, aku kmaren juga pake yg non root
+----------------------------------------
+[2026-12-27 02:28] #59982 (Uncle) [replying to #59981]: Soalnya kalo ane pake yang versi root kadang suka khilaf install modul aneh2 😂
+Kalo bootloop males fix nya, padahal bisa aja tapi kaya mager banget 🤣🙏🏻
+----------------------------------------
+[2026-12-27 02:36] #59985 (adii.) [replying to #59982]: sekarang ku di neon, males sebenernya pake yg root. ini dapet strong, tp mybca fc 😭
+----------------------------------------
+[2026-12-27 02:37] #59986 (ColorOS Sweet Assistant Bot) [replying to #59985]: Walaupun udah tembus Strong, app bank kayak myBCA sering langsung FC kalau Opsi Pengembang / USB debugging masih nyala — coba matiin dulu keduanya terus hapus data myBCA. Cek juga penyimpanan internal barangkali masih ada sisa folder Fox/TWRP atau APK root, terus reboot. Kalau masih FC juga, kemungkinan kernel Neon-nya yang bikin masalah (soalnya nggak didukung resmi di ColorOS) — bisa tes balik ke kernel stok v202 buat mastiin.
+----------------------------------------
+[2026-12-27 03:01] #59987 (Jayse): Can the purple color when charging not be changed to green? And what I circled is whether it cannot be changed to User Image/Photo
+----------------------------------------
+[2026-12-27 03:03] #59989 (ColorOS Sweet Assistant Bot) [replying to #59987]: The purple battery pill is just ColorOS's built-in indicator for fast charging (green shows up on standard/slower charging), and there's no built-in option to change that color. For the circled user icon, try tapping it or checking Multiple Users in Settings—if ColorOS doesn't offer a custom photo picker there, it's limited to the default letter/avatars.
+----------------------------------------
+[2026-12-27 03:37] #59990 (Rajesh): Play integrity fix v301
+----------------------------------------
