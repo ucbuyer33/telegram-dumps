@@ -1,4 +1,4 @@
-const CACHE_NAME = "tg-dumps-shell-v4";
+const CACHE_NAME = "tg-dumps-shell";
 const SHELL_ASSETS = ["./", "./index.html", "./worker.js", "./manifest.json", "./icon.svg", "./404.html"];
 
 self.addEventListener("install", (e) => {
