@@ -1,5 +1,5 @@
-const CACHE_NAME = "tg-dumps-shell-v2";
-const SHELL_ASSETS = ["./", "./index.html", "./manifest.json", "./icon.svg"];
+const CACHE_NAME = "tg-dumps-shell-v3";
+const SHELL_ASSETS = ["./", "./index.html", "./worker.js", "./manifest.json", "./icon.svg"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE_NAME).then((c) => c.addAll(SHELL_ASSETS)));
@@ -18,7 +18,7 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   const url = new URL(e.request.url);
   if (url.pathname.includes("/dumps/") || url.hostname === "api.github.com") {
-    return; // Always network-handled by IndexedDB / GitHub API
+    return;
   }
   e.respondWith(
     caches.match(e.request).then((cached) =>
