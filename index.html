@@ -1,91 +1,215 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Telegram Dumps Extractor</title>
+  <title>Telegram Dumps Studio</title>
   <style>
     :root {
       color-scheme: dark;
-      --bg: #0f1117;
-      --card: #181b24;
-      --border: #2a2f3d;
-      --text: #e6e9f0;
-      --muted: #9aa3b2;
+      --bg: #0c0e14;
+      --card: #151822;
+      --panel: #10131b;
+      --input: #0a0c12;
+      --border: #252a38;
+      --text: #e6e9f2;
+      --muted: #949eb0;
       --accent: #3b82f6;
       --accent-hover: #2563eb;
+      --accent-soft: rgba(59, 130, 246, 0.15);
       --success: #22c55e;
       --warn: #f59e0b;
       --err: #f87171;
+      --mark-bg: rgba(245, 158, 11, 0.28);
+      --mark-text: #fde68a;
     }
+    [data-theme="amoled"] {
+      color-scheme: dark;
+      --bg: #000000;
+      --card: #0a0b0e;
+      --panel: #050608;
+      --input: #000000;
+      --border: #1e222d;
+    }
+    [data-theme="light"] {
+      color-scheme: light;
+      --bg: #f3f5f9;
+      --card: #ffffff;
+      --panel: #f8fafc;
+      --input: #ffffff;
+      --border: #d8dee9;
+      --text: #0f172a;
+      --muted: #526074;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --accent-soft: rgba(37, 99, 235, 0.1);
+      --mark-bg: #fef08a;
+      --mark-text: #713f12;
+    }
+
     * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
-      padding: 16px;
+      padding: 14px;
       line-height: 1.45;
     }
-    .container { max-width: 860px; margin: 0 auto; }
-    h1 { font-size: 1.25rem; margin: 0 0 12px; }
+    .container { max-width: 940px; margin: 0 auto; }
+
+    /* Header */
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 8px; }
+    h1 { font-size: 1.2rem; margin: 0; letter-spacing: -0.01em; }
+    .badge {
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent);
+    }
+    .topbar-actions { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+
+    /* Cards & Layout */
     .card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 14px;
-      margin-bottom: 14px;
-    }
-    .freshness {
-      font-size: 0.82rem;
-      color: var(--muted);
-      margin: 8px 0 12px;
-      min-height: 1.2em;
+      margin-bottom: 12px;
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
       gap: 10px;
     }
     .full-width { grid-column: 1 / -1; }
     label {
       display: block;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       color: var(--muted);
       margin-bottom: 4px;
+      font-weight: 500;
     }
     select, input, textarea {
       width: 100%;
-      background: #0d1017;
+      background: var(--input);
       color: var(--text);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 10px 11px;
-      font-size: 0.92rem;
+      padding: 9px 11px;
+      font-size: 0.9rem;
     }
-    select:focus, input:focus, textarea:focus, button:focus {
-      outline: none;
-    }
+    select:focus, input:focus, textarea:focus, button:focus { outline: none; }
     select:focus-visible, input:focus-visible, textarea:focus-visible, button:focus-visible {
       outline: 2px solid var(--accent);
       outline-offset: 2px;
+    }
+
+    /* Buttons & Chips */
+    button {
+      border: none;
+      border-radius: 8px;
+      padding: 9px 13px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      background: var(--accent);
+      color: #fff;
+      transition: background 0.15s, opacity 0.15s;
+    }
+    button:hover { background: var(--accent-hover); }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+    button.secondary {
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    button.secondary:hover { border-color: var(--accent); }
+    button.chip {
+      padding: 7px 11px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+    }
+    button.chip:hover { border-color: var(--accent); }
+    button.chip.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    button.success { background: var(--success); border-color: var(--success); color: #fff; }
+    button.mini { padding: 6px 10px; font-size: 0.78rem; }
+
+    /* Unread Scanner Strip */
+    .scan-strip {
+      display: none;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+      padding: 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    .scan-strip.visible { display: flex; }
+    .scan-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 0.78rem;
+      cursor: pointer;
+    }
+    .scan-pill:hover { border-color: var(--accent); }
+    .scan-count {
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      background: var(--accent);
+      color: #fff;
+    }
+    .scan-count.zero { background: var(--border); color: var(--muted); }
+
+    /* Freshness & Tabs */
+    .freshness {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin: 8px 0 10px;
+      min-height: 1.2em;
     }
     .mode-tabs {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 6px;
-      margin: 12px 0 10px;
+      margin: 10px 0;
     }
     .mode-tab {
-      background: #0d1017;
+      background: var(--panel);
       color: var(--muted);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 10px 8px;
-      font-size: 0.84rem;
+      padding: 9px 6px;
+      font-size: 0.83rem;
       font-weight: 600;
-      cursor: pointer;
-      text-align: center;
     }
     .mode-tab.active {
       background: var(--accent);
@@ -97,119 +221,188 @@
       padding: 10px;
       border: 1px solid var(--border);
       border-radius: 10px;
-      background: #12151e;
+      background: var(--panel);
       margin-bottom: 10px;
     }
     .mode-panel.active { display: block; }
-    .mode-hint {
-      font-size: 0.8rem;
-      color: var(--muted);
-      margin-top: 8px;
-    }
-    .mode-error {
-      font-size: 0.82rem;
-      color: var(--err);
-      margin-top: 6px;
-      display: none;
-    }
-    .presets {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
+    .mode-hint { font-size: 0.78rem; color: var(--muted); margin-top: 8px; }
+    .mode-error { font-size: 0.8rem; color: var(--err); margin-top: 6px; display: none; }
+
+    /* Collapsible Advanced & AI Panels */
+    details {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--panel);
+      padding: 8px 10px;
       margin-top: 10px;
-      align-items: center;
     }
-    .preset-label {
-      font-size: 0.8rem;
-      color: var(--muted);
-      margin-right: 2px;
-    }
-    button {
-      border: none;
-      border-radius: 8px;
-      padding: 10px 14px;
-      font-size: 0.9rem;
-      font-weight: 600;
+    summary {
       cursor: pointer;
-      background: var(--accent);
-      color: #fff;
-      transition: background 0.15s;
-    }
-    button:hover { background: var(--accent-hover); }
-    button:disabled {
-      opacity: 0.55;
-      cursor: not-allowed;
-    }
-    button.secondary {
-      background: #252a36;
+      font-size: 0.83rem;
+      font-weight: 600;
       color: var(--text);
-      border: 1px solid var(--border);
+      user-select: none;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
     }
-    button.secondary:hover { background: #303747; }
-    button.chip {
-      padding: 8px 12px;
-      font-size: 0.82rem;
-      font-weight: 500;
-      background: #252a36;
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-    }
-    button.chip:hover { background: #303747; }
-    button.success { background: var(--success); border-color: var(--success); color: #fff; }
-    .row {
+    summary::after { content: "▾"; color: var(--muted); font-size: 0.9rem; }
+    details[open] summary::after { content: "▴"; }
+    .details-body { margin-top: 10px; }
+
+    .presets, .toggle-group, .row, .chunk-bar {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
       align-items: center;
-      margin-top: 12px;
-    }
-    .stats {
-      font-size: 0.82rem;
-      color: var(--muted);
-      margin-left: auto;
-    }
-    .toggle-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      align-items: center;
-      font-size: 0.84rem;
-      color: var(--muted);
       margin-top: 10px;
     }
-    .toggle-group input { width: auto; }
+    .toggle-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin: 0;
+      font-size: 0.82rem;
+      color: var(--text);
+      cursor: pointer;
+    }
+    .toggle-label input { width: auto; margin: 0; }
+    .stats { font-size: 0.8rem; color: var(--muted); margin-left: auto; }
+    .status { font-size: 0.8rem; color: var(--muted); margin-top: 8px; }
+
+    /* Chunk Buttons */
+    .chunk-bar {
+      display: none;
+      padding: 10px;
+      border-radius: 10px;
+      background: var(--panel);
+      border: 1px dashed var(--accent);
+    }
+    .chunk-bar.visible { display: flex; }
+
+    /* Output Area */
     .preview-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 8px;
-      margin-bottom: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
     }
-    .preview-header label { margin: 0; }
-    .copy-mini {
-      padding: 6px 12px;
-      font-size: 0.8rem;
+    .view-switch {
+      display: inline-flex;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 2px;
     }
-    textarea {
-      min-height: 340px;
+    .view-btn {
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 10px;
+      font-size: 0.78rem;
+      border-radius: 6px;
+    }
+    .view-btn.active { background: var(--accent); color: #fff; }
+
+    textarea#output {
+      min-height: 360px;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 0.82rem;
+      font-size: 0.81rem;
       resize: vertical;
       white-space: pre-wrap;
     }
-    .preview-note {
-      font-size: 0.8rem;
-      color: var(--warn);
-      margin-top: 6px;
+    .preview-note { font-size: 0.78rem; color: var(--warn); margin-top: 6px; display: none; }
+
+    /* Message Cards View */
+    .cards-list {
       display: none;
+      flex-direction: column;
+      gap: 8px;
+      max-height: 640px;
+      overflow-y: auto;
+      padding-right: 2px;
     }
-    .status {
-      font-size: 0.82rem;
+    .cards-list.active { display: flex; }
+    .msg-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .msg-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.76rem;
       color: var(--muted);
-      margin-top: 8px;
+      margin-bottom: 6px;
     }
-    @media (max-width: 520px) {
+    .msg-sender { font-weight: 700; color: var(--text); }
+    .msg-topic {
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .msg-reply {
+      font-style: italic;
+      color: var(--muted);
+      border-left: 2px solid var(--accent);
+      padding-left: 6px;
+      margin-bottom: 6px;
+      font-size: 0.76rem;
+    }
+    .msg-body {
+      font-size: 0.88rem;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .msg-body a { color: var(--accent); text-decoration: underline; }
+    .msg-body mark {
+      background: var(--mark-bg);
+      color: var(--mark-text);
+      padding: 0 2px;
+      border-radius: 3px;
+    }
+    .msg-actions {
+      display: flex;
+      gap: 6px;
+      margin-top: 8px;
+      justify-content: flex-end;
+    }
+    .empty-state {
+      text-align: center;
+      padding: 32px 12px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #111827;
+      color: #fff;
+      border: 1px solid var(--border);
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+      z-index: 999;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 540px) {
       #copyBtn { flex: 1 1 100%; }
       .stats { margin-left: 0; width: 100%; }
     }
@@ -217,7 +410,20 @@
 </head>
 <body>
   <div class="container">
-    <h1>Telegram Dumps Extractor</h1>
+    <div class="topbar">
+      <div class="brand">
+        <h1>Telegram Dumps Studio</h1>
+        <span class="badge">Pro</span>
+      </div>
+      <div class="topbar-actions">
+        <button type="button" id="scanAllBtn" class="secondary mini">Scan All Unread</button>
+        <button type="button" id="tzBtn" class="secondary mini" title="Toggle IST / UTC">IST</button>
+        <button type="button" id="themeBtn" class="secondary mini" title="Switch Theme">Dark</button>
+      </div>
+    </div>
+
+    <!-- Unread Scanner Results -->
+    <div class="scan-strip" id="scanStrip" aria-live="polite"></div>
 
     <div class="card">
       <div class="grid">
@@ -240,14 +446,14 @@
         </div>
 
         <div>
-          <label for="keyword">Keyword (optional)</label>
-          <input type="text" id="keyword" placeholder="e.g. v198, bug, kernel" autocomplete="off" />
+          <label for="keyword">Include Keyword(s) — comma = OR</label>
+          <input type="text" id="keyword" placeholder="e.g. v198, kernel, bug" autocomplete="off" />
         </div>
       </div>
 
       <div class="freshness" id="freshness" aria-live="polite"></div>
 
-      <!-- Mutually exclusive filter modes -->
+      <!-- Mutually Exclusive Range Modes -->
       <div class="mode-tabs" role="tablist" aria-label="Filter mode">
         <button type="button" id="tab-date" class="mode-tab" role="tab" aria-selected="false" aria-controls="panel-date" data-mode="date">Date Range</button>
         <button type="button" id="tab-id" class="mode-tab" role="tab" aria-selected="false" aria-controls="panel-id" data-mode="id">Message #</button>
@@ -258,19 +464,20 @@
       <div class="mode-panel" id="panel-date" role="tabpanel" aria-labelledby="tab-date">
         <div class="grid">
           <div>
-            <label for="startDate">Start Date (UTC, optional)</label>
+            <label for="startDate">Start Date (<span class="tz-label">IST</span>)</label>
             <input type="date" id="startDate" autocomplete="off" />
           </div>
           <div>
-            <label for="endDate">End Date (UTC, optional)</label>
+            <label for="endDate">End Date (<span class="tz-label">IST</span>)</label>
             <input type="date" id="endDate" autocomplete="off" />
           </div>
         </div>
         <div class="presets">
-          <span class="preset-label">Quick (UTC):</span>
           <button type="button" class="chip" data-days="0">Today</button>
+          <button type="button" class="chip" data-days="1">Yesterday+</button>
           <button type="button" class="chip" data-days="3">Last 3d</button>
           <button type="button" class="chip" data-days="7">Last 7d</button>
+          <button type="button" class="chip" data-days="30">Last 30d</button>
           <button type="button" class="chip" data-days="all">All Dates</button>
         </div>
         <div class="mode-hint">Only Start → Start to latest · Only End → Oldest to End · Both → Between dates</div>
@@ -281,11 +488,11 @@
       <div class="mode-panel" id="panel-id" role="tabpanel" aria-labelledby="tab-id">
         <div class="grid">
           <div>
-            <label for="startId">Start Message # (optional)</label>
+            <label for="startId">Start Message #</label>
             <input type="number" id="startId" placeholder="e.g. 50" min="1" autocomplete="off" />
           </div>
           <div>
-            <label for="endId">End Message # (optional)</label>
+            <label for="endId">End Message #</label>
             <input type="number" id="endId" placeholder="e.g. 86" min="1" autocomplete="off" />
           </div>
         </div>
@@ -297,163 +504,303 @@
         <div class="mode-error" id="idError" role="alert"></div>
       </div>
 
-      <!-- Mode 3: Last N Messages -->
+      <!-- Mode 3: Last N -->
       <div class="mode-panel active" id="panel-last" role="tabpanel" aria-labelledby="tab-last">
         <div class="grid">
           <div>
-            <label for="lastN">Last N Messages</label>
+            <label for="lastN">Last N Matching Messages</label>
             <select id="lastN" autocomplete="off">
               <option value="50">Last 50</option>
               <option value="100">Last 100</option>
               <option value="250">Last 250</option>
               <option value="500">Last 500</option>
+              <option value="1000">Last 1,000</option>
               <option value="0">All messages</option>
             </select>
           </div>
         </div>
-        <div class="mode-hint">Always takes the newest matching messages without conflicting with dates or IDs.</div>
+        <div class="mode-hint">Takes the newest matching messages without conflicting with dates or message IDs.</div>
       </div>
 
+      <!-- Advanced Filters -->
+      <details id="advDetails">
+        <summary>Advanced Filters (Sender, Exclude, Threads, Links, Regex)</summary>
+        <div class="details-body">
+          <div class="grid">
+            <div>
+              <label for="excludeKw">Exclude Keyword(s) — comma separated</label>
+              <input type="text" id="excludeKw" placeholder="e.g. Rose, joined, sticker" autocomplete="off" />
+            </div>
+            <div>
+              <label for="senderFilter">Sender Name (contains)</label>
+              <input type="text" id="senderFilter" placeholder="e.g. Max, Admin" autocomplete="off" />
+            </div>
+          </div>
+          <div class="toggle-group">
+            <label class="toggle-label"><input type="checkbox" id="regexMode" autocomplete="off" /> Regex search</label>
+            <label class="toggle-label"><input type="checkbox" id="linksOnly" autocomplete="off" /> Links only (http/t.me)</label>
+            <label class="toggle-label"><input type="checkbox" id="expandThreads" checked autocomplete="off" /> Pull reply context</label>
+            <label class="toggle-label"><input type="checkbox" id="includeSep" checked autocomplete="off" /> Keep <code>----</code></label>
+          </div>
+        </div>
+      </details>
+
+      <!-- AI Prompt Wrapper & Chunking -->
+      <details id="aiDetails">
+        <summary>AI Prompt Wrapper &amp; Smart Chunking</summary>
+        <div class="details-body">
+          <div class="grid">
+            <div>
+              <label for="promptPreset">Prepend AI Prompt on Copy</label>
+              <select id="promptPreset" autocomplete="off">
+                <option value="none">None (Raw logs only)</option>
+                <option value="catchup">Catch Me Up (Updates + Bugs + Fixes)</option>
+                <option value="bugs">Bug &amp; Fix Tracker Only</option>
+                <option value="builds">Changelogs, Builds &amp; Download Links</option>
+                <option value="custom">Custom Prompt (saved)</option>
+              </select>
+            </div>
+            <div>
+              <label for="chunkSize">Auto-Split Chunk Size</label>
+              <select id="chunkSize" autocomplete="off">
+                <option value="0">Off (Single Copy)</option>
+                <option value="60000">~60k chars (~15k tokens)</option>
+                <option value="120000">~120k chars (~30k tokens)</option>
+                <option value="250000">~250k chars (~62k tokens)</option>
+              </select>
+            </div>
+          </div>
+          <div id="customPromptWrap" style="display:none; margin-top:8px;">
+            <label for="customPrompt">Custom Prompt</label>
+            <textarea id="customPrompt" rows="3" placeholder="Summarize these Telegram logs focusing on Redmi Note 10 Pro stability, battery, and KernelSU fixes..."></textarea>
+          </div>
+        </div>
+      </details>
+
+      <!-- Primary Actions -->
       <div class="toggle-group">
-        <label style="display:flex;align-items:center;gap:6px;margin:0;cursor:pointer;">
-          <input type="checkbox" id="includeSep" checked autocomplete="off" />
-          Keep separators (<code>----</code>)
-        </label>
         <button type="button" class="chip" id="markReadBtn">Mark as Read</button>
         <button type="button" class="chip" id="resetBtn">Reset Filters</button>
+        <button type="button" class="chip" id="shareLinkBtn">Copy Filter Link</button>
       </div>
 
       <div class="row">
         <button type="button" id="copyBtn">Copy Filtered Text</button>
-        <button type="button" id="downloadBtn" class="secondary">Download .txt</button>
+        <select id="exportFmt" style="width:auto; padding:9px 10px;" aria-label="Export format">
+          <option value="txt">.txt</option>
+          <option value="md">.md</option>
+          <option value="json">.json</option>
+        </select>
+        <button type="button" id="downloadBtn" class="secondary">Download</button>
         <button type="button" id="reloadBtn" class="secondary">Reload</button>
         <span class="stats" id="stats" aria-live="polite">Loading…</span>
       </div>
+
+      <!-- Smart Chunk Copy Bar -->
+      <div class="chunk-bar" id="chunkBar" aria-live="polite"></div>
       <div class="status" id="status" aria-live="polite"></div>
     </div>
 
+    <!-- Output Card -->
     <div class="card">
       <div class="preview-header">
-        <label for="output">Preview (ready to copy)</label>
-        <button type="button" id="copyMiniBtn" class="secondary copy-mini">Copy</button>
+        <div class="view-switch" role="group" aria-label="View mode">
+          <button type="button" class="view-btn active" data-view="cards">Cards</button>
+          <button type="button" class="view-btn" data-view="raw">Raw Text</button>
+        </div>
+        <button type="button" id="copyMiniBtn" class="secondary mini">Copy All</button>
       </div>
-      <textarea id="output" readonly placeholder="Messages will appear here…"></textarea>
+
+      <div id="cardsView" class="cards-list active"></div>
+      <textarea id="output" readonly style="display:none;" placeholder="Messages will appear here…"></textarea>
       <div class="preview-note" id="previewNote"></div>
     </div>
   </div>
 
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
   <script>
+    const CHANNELS = [
+      "OxygenOSSweetUpdates",
+      "OxygenOSSweet",
+      "maxDumpsSupport",
+      "RedmiNote10ProChannel",
+      "RedmiNote10ProDiscussion",
+    ];
     const SEP = "----------------------------------------";
     const PREVIEW_CAP = 200000;
-    const HEADER_RE = /^\[(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2})\](?: \[([^\]]+)\])? #(\d+) /;
-    const LAST_READ_KEY = "tg_dumps_last_read_v1";
+    const CARDS_PAGE_SIZE = 60;
+    const HEADER_RE = /^\[(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2})\](?: \[([^\]]+)\])? #(\d+) \(([^)]+)\)(?: \[replying to #(\d+)\])?: ([\s\S]*)$/;
+    const URL_RE = /(https?:\/\/[^\s<]+|t\.me\/[^\s<]+)/gi;
 
-    const channelEl = document.getElementById("channel");
-    const topicWrapEl = document.getElementById("topicWrap");
-    const topicEl = document.getElementById("topic");
-    const keywordEl = document.getElementById("keyword");
-    const freshnessEl = document.getElementById("freshness");
-
-    const modeTabs = document.querySelectorAll(".mode-tab");
-    const modePanels = {
-      date: document.getElementById("panel-date"),
-      id: document.getElementById("panel-id"),
-      last: document.getElementById("panel-last"),
+    const KEYS = {
+      lastRead: "tg_dumps_last_read_v1",
+      theme: "tg_dumps_theme_v1",
+      tz: "tg_dumps_tz_v1",
+      customPrompt: "tg_dumps_custom_prompt_v1",
     };
 
-    const startDateEl = document.getElementById("startDate");
-    const endDateEl = document.getElementById("endDate");
-    const dateErrorEl = document.getElementById("dateError");
+    const PROMPTS = {
+      none: "",
+      catchup: "Catch me up on these Telegram logs for Redmi Note 10 Pro (sweet). Group into: 1) New Builds/Releases & Changelogs, 2) Confirmed Bugs & Regressions, 3) Working Fixes/Modules/Kernels, 4) Worth-knowing community tips. Skip chatter.\n\n",
+      bugs: "Extract only confirmed bugs, regressions, workarounds, and fixes from these Telegram logs. Note which ROM/build version each bug applies to.\n\n",
+      builds: "List all ROM builds, kernels, modules, changelogs, and download links mentioned in these Telegram logs in chronological order.\n\n",
+    };
 
-    const startIdEl = document.getElementById("startId");
-    const endIdEl = document.getElementById("endId");
-    const idErrorEl = document.getElementById("idError");
+    // Elements
+    const $ = (id) => document.getElementById(id);
+    const channelEl = $("channel");
+    const topicWrapEl = $("topicWrap");
+    const topicEl = $("topic");
+    const keywordEl = $("keyword");
+    const excludeKwEl = $("excludeKw");
+    const senderFilterEl = $("senderFilter");
+    const regexModeEl = $("regexMode");
+    const linksOnlyEl = $("linksOnly");
+    const expandThreadsEl = $("expandThreads");
+    const includeSepEl = $("includeSep");
+    const promptPresetEl = $("promptPreset");
+    const customPromptWrapEl = $("customPromptWrap");
+    const customPromptEl = $("customPrompt");
+    const chunkSizeEl = $("chunkSize");
+    const chunkBarEl = $("chunkBar");
+    const freshnessEl = $("freshness");
+    const scanAllBtn = $("scanAllBtn");
+    const scanStripEl = $("scanStrip");
+    const tzBtn = $("tzBtn");
+    const themeBtn = $("themeBtn");
 
-    const lastNEl = document.getElementById("lastN");
-    const includeSepEl = document.getElementById("includeSep");
+    const modeTabs = document.querySelectorAll(".mode-tab");
+    const modePanels = { date: $("panel-date"), id: $("panel-id"), last: $("panel-last") };
+    const startDateEl = $("startDate");
+    const endDateEl = $("endDate");
+    const dateErrorEl = $("dateError");
+    const startIdEl = $("startId");
+    const endIdEl = $("endId");
+    const idErrorEl = $("idError");
+    const lastNEl = $("lastN");
 
-    const sinceReadBtn = document.getElementById("sinceReadBtn");
-    const clearIdBtn = document.getElementById("clearIdBtn");
-    const markReadBtn = document.getElementById("markReadBtn");
-    const resetBtn = document.getElementById("resetBtn");
-    const copyBtn = document.getElementById("copyBtn");
-    const copyMiniBtn = document.getElementById("copyMiniBtn");
-    const downloadBtn = document.getElementById("downloadBtn");
-    const reloadBtn = document.getElementById("reloadBtn");
+    const copyBtn = $("copyBtn");
+    const copyMiniBtn = $("copyMiniBtn");
+    const downloadBtn = $("downloadBtn");
+    const exportFmtEl = $("exportFmt");
+    const reloadBtn = $("reloadBtn");
+    const statsEl = $("stats");
+    const statusEl = $("status");
+    const outputEl = $("output");
+    const cardsViewEl = $("cardsView");
+    const previewNoteEl = $("previewNote");
+    const toastEl = $("toast");
 
-    const statsEl = document.getElementById("stats");
-    const statusEl = document.getElementById("status");
-    const outputEl = document.getElementById("output");
-    const previewNoteEl = document.getElementById("previewNote");
-
+    // State
     let activeMode = "last";
+    let activeView = "cards";
+    let useIST = localStorage.getItem(KEYS.tz) !== "UTC";
+    let theme = localStorage.getItem(KEYS.theme) || "dark";
     let parsedMessages = [];
+    let msgById = new Map();
+    let currentFiltered = [];
     let fullFilteredText = "";
+    let currentChunks = [];
     let latestMsgId = null;
-    let latestMsgStamp = "";
-    let keywordTimer = null;
+    let latestMsgMs = null;
+    let renderedCardsCount = 0;
+    let debounceTimer = null;
+    let toastTimer = null;
 
-    function setMode(mode) {
-      activeMode = mode;
-      modeTabs.forEach((btn) => {
-        const isActive = btn.dataset.mode === mode;
-        btn.classList.toggle("active", isActive);
-        btn.setAttribute("aria-selected", String(isActive));
-      });
-      Object.entries(modePanels).forEach(([key, panel]) => {
-        panel.classList.toggle("active", key === mode);
-      });
-      dateErrorEl.style.display = "none";
-      idErrorEl.style.display = "none";
-      applyFilters();
+    // Helpers
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2000);
     }
 
-    function clearRangeInputs() {
-      startDateEl.value = "";
-      endDateEl.value = "";
-      startIdEl.value = "";
-      endIdEl.value = "";
-      dateErrorEl.style.display = "none";
-      idErrorEl.style.display = "none";
+    function escapeHtml(s) {
+      return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    }
+
+    function formatStamp(ms) {
+      if (!ms) return { date: "", time: "", full: "" };
+      const shifted = new Date(ms + (useIST ? 330 * 60000 : 0));
+      const y = shifted.getUTCFullYear();
+      const m = String(shifted.getUTCMonth() + 1).padStart(2, "0");
+      const d = String(shifted.getUTCDate()).padStart(2, "0");
+      const hh = String(shifted.getUTCHours()).padStart(2, "0");
+      const mm = String(shifted.getUTCMinutes()).padStart(2, "0");
+      return { date: `${y}-${m}-${d}`, time: `${hh}:${mm}`, full: `${y}-${m}-${d} ${hh}:${mm}` };
+    }
+
+    function formatDateOffset(daysAgo) {
+      const nowMs = Date.now() - daysAgo * 86400000;
+      return formatStamp(nowMs).date;
     }
 
     function getLastReadMap() {
-      try {
-        return JSON.parse(localStorage.getItem(LAST_READ_KEY) || "{}");
-      } catch {
-        return {};
-      }
+      try { return JSON.parse(localStorage.getItem(KEYS.lastRead) || "{}"); }
+      catch { return {}; }
     }
 
-    function setLastRead(channel, id) {
+    function setLastRead(ch, id) {
       const map = getLastReadMap();
-      map[channel] = id;
-      localStorage.setItem(LAST_READ_KEY, JSON.stringify(map));
+      map[ch] = id;
+      localStorage.setItem(KEYS.lastRead, JSON.stringify(map));
     }
 
-    function updateFreshness() {
-      const ch = channelEl.value;
-      const savedId = getLastReadMap()[ch];
-      const parts = [];
-      if (latestMsgStamp) {
-        parts.push(`Latest saved: ${latestMsgStamp} UTC${latestMsgId ? ` (#${latestMsgId})` : ""}`);
+    function applyTheme() {
+      document.documentElement.setAttribute("data-theme", theme);
+      themeBtn.textContent = theme === "dark" ? "Dark" : theme === "amoled" ? "AMOLED" : "Light";
+      localStorage.setItem(KEYS.theme, theme);
+    }
+
+    function applyTzUI() {
+      const label = useIST ? "IST" : "UTC";
+      tzBtn.textContent = label;
+      document.querySelectorAll(".tz-label").forEach((el) => (el.textContent = label));
+      localStorage.setItem(KEYS.tz, label);
+    }
+
+    function getPromptPrefix() {
+      const p = promptPresetEl.value;
+      if (p === "custom") {
+        const val = customPromptEl.value.trim();
+        return val ? val + "\n\n" : "";
       }
-      if (savedId) {
-        parts.push(`Last read: #${savedId}`);
+      return PROMPTS[p] || "";
+    }
+
+    async function copyToClipboard(text, btn) {
+      if (!text) return;
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch {
+        const tmp = document.createElement("textarea");
+        tmp.value = text;
+        tmp.setAttribute("readonly", "");
+        tmp.style.cssText = "position:fixed;top:0;left:0;opacity:0;pointer-events:none;";
+        document.body.appendChild(tmp);
+        tmp.select();
+        document.execCommand("copy");
+        document.body.removeChild(tmp);
       }
-      freshnessEl.textContent = parts.join(" · ");
+      if (btn) {
+        const prev = btn.textContent;
+        btn.textContent = "Copied!";
+        btn.classList.add("success");
+        setTimeout(() => {
+          btn.textContent = prev;
+          btn.classList.remove("success");
+        }, 1200);
+      }
+      showToast(`Copied ${text.length.toLocaleString()} chars`);
     }
 
-    function setActionButtonsDisabled(disabled) {
-      copyBtn.disabled = disabled;
-      copyMiniBtn.disabled = disabled;
-      downloadBtn.disabled = disabled;
-    }
-
+    // Parsing
     function parseDump(raw) {
       const blocks = raw.split(/\r?\n-{40}\r?\n/);
       const items = [];
       const topics = new Set();
+      const map = new Map();
 
       for (const block of blocks) {
         const text = block.trim();
@@ -461,28 +808,32 @@
 
         const m = text.match(HEADER_RE);
         if (m) {
+          const [y, mo, d] = m[1].split("-").map(Number);
+          const [hh, mm] = m[2].split(":").map(Number);
+          const ms = Date.UTC(y, mo - 1, d, hh, mm);
           const topic = m[3] || "";
+          const id = parseInt(m[4], 10);
+          const sender = m[5] || "";
+          const replyTo = m[6] ? parseInt(m[6], 10) : null;
+          const body = m[7] || "";
           if (topic) topics.add(topic);
-          items.push({
-            date: m[1],
-            time: m[2],
-            topic,
-            id: parseInt(m[4], 10),
-            raw: text,
-          });
+
+          const obj = { ms, topic, id, sender, replyTo, body, raw: text };
+          items.push(obj);
+          map.set(id, obj);
         } else {
-          const oldDate = text.match(/^\[(\d{4}-\d{2}-\d{2})(?: (\d{2}:\d{2}))?/);
-          items.push({
-            date: oldDate ? oldDate[1] : "",
-            time: oldDate && oldDate[2] ? oldDate[2] : "",
-            topic: "",
-            id: null,
-            raw: text,
-          });
+          const old = text.match(/^\[(\d{4}-\d{2}-\d{2})(?: (\d{2}:\d{2}))?\]/);
+          let ms = null;
+          if (old) {
+            const [y, mo, d] = old[1].split("-").map(Number);
+            const [hh, mm] = old[2] ? old[2].split(":").map(Number) : [0, 0];
+            ms = Date.UTC(y, mo - 1, d, hh, mm);
+          }
+          items.push({ ms, topic: "", id: null, sender: "", replyTo: null, body: text, raw: text });
         }
       }
 
-      return { items, topics: Array.from(topics).sort() };
+      return { items, topics: Array.from(topics).sort(), map };
     }
 
     function populateTopics(topics) {
@@ -500,244 +851,598 @@
       }
     }
 
+    function updateFreshness() {
+      const ch = channelEl.value;
+      const savedId = getLastReadMap()[ch];
+      const parts = [];
+      if (latestMsgMs) {
+        parts.push(`Latest: ${formatStamp(latestMsgMs).full} ${useIST ? "IST" : "UTC"}${latestMsgId ? ` (#${latestMsgId})` : ""}`);
+      }
+      if (savedId) {
+        const unread = parsedMessages.filter((m) => m.id !== null && m.id > savedId).length;
+        parts.push(`Last read: #${savedId} (${unread} unread)`);
+      }
+      freshnessEl.textContent = parts.join(" · ");
+    }
+
+    function buildMatcher(input, isRegex) {
+      const trimmed = input.trim();
+      if (!trimmed) return null;
+      if (isRegex) {
+        try {
+          const re = new RegExp(trimmed, "i");
+          return (s) => re.test(s);
+        } catch {
+          return null;
+        }
+      }
+      const terms = trimmed.split(",").map((t) => t.trim().toLowerCase()).filter(Boolean);
+      if (!terms.length) return null;
+      return (s) => {
+        const low = s.toLowerCase();
+        return terms.some((t) => low.includes(t));
+      };
+    }
+
+    function buildChunks(messages, joiner, maxChars, prefix) {
+      if (!maxChars || !messages.length) return [];
+      const chunks = [];
+      let buf = [];
+      let len = prefix.length;
+
+      for (const m of messages) {
+        const addLen = m.raw.length + (buf.length ? joiner.length : 0);
+        if (buf.length && len + addLen > maxChars) {
+          chunks.push(buf.join(joiner));
+          buf = [m.raw];
+          len = m.raw.length;
+        } else {
+          buf.push(m.raw);
+          len += addLen;
+        }
+      }
+      if (buf.length) chunks.push(buf.join(joiner));
+      return chunks.map((text, idx) => {
+        const header = chunks.length > 1 ? `[Part ${idx + 1}/${chunks.length} — ${channelEl.value}]\n` : "";
+        return (idx === 0 ? prefix : "") + header + text;
+      });
+    }
+
+    function renderChunkBar() {
+      chunkBarEl.innerHTML = "";
+      if (currentChunks.length <= 1) {
+        chunkBarEl.classList.remove("visible");
+        return;
+      }
+      const label = document.createElement("span");
+      label.style.cssText = "font-size:0.8rem;color:var(--muted);width:100%;";
+      label.textContent = `Split into ${currentChunks.length} clean chunks (never cuts mid-message):`;
+      chunkBarEl.appendChild(label);
+
+      currentChunks.forEach((chunkText, i) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "secondary mini";
+        btn.textContent = `Copy Part ${i + 1}/${currentChunks.length} (~${Math.round(chunkText.length / 4000)}k tok)`;
+        btn.addEventListener("click", () => copyToClipboard(chunkText, btn));
+        chunkBarEl.appendChild(btn);
+      });
+      chunkBarEl.classList.add("visible");
+    }
+
+    // Cards Rendering (Paginated for mobile speed)
+    function formatBodyHtml(body, highlightTerms) {
+      let html = escapeHtml(body);
+      // Linkify URLs safely
+      html = html.replace(URL_RE, (url) => {
+        const href = url.startsWith("http") ? url : `https://${url}`;
+        return `<a href="${href}" target="_blank" rel="noopener noreferrer">${url}</a>`;
+      });
+      // Highlight keyword terms outside HTML tags
+      if (highlightTerms.length) {
+        const escaped = highlightTerms.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
+        if (escaped) {
+          const re = new RegExp(`(${escaped})`, "gi");
+          html = html.replace(/(<[^>]+>)|([^<]+)/g, (match, tag, text) => {
+            if (tag) return tag;
+            return text.replace(re, "<mark>$1</mark>");
+          });
+        }
+      }
+      return html;
+    }
+
+    function renderCards(reset = true) {
+      if (reset) {
+        cardsViewEl.innerHTML = "";
+        renderedCardsCount = 0;
+      }
+      if (!currentFiltered.length) {
+        cardsViewEl.innerHTML = `<div class="empty-state">${parsedMessages.length ? "No messages match your current filter." : "No messages loaded."}</div>`;
+        return;
+      }
+
+      const oldLoadBtn = cardsViewEl.querySelector(".load-more-btn");
+      if (oldLoadBtn) oldLoadBtn.remove();
+
+      const terms = !regexModeEl.checked
+        ? keywordEl.value.split(",").map((t) => t.trim()).filter(Boolean)
+        : [];
+
+      const end = Math.min(renderedCardsCount + CARDS_PAGE_SIZE, currentFiltered.length);
+      const frag = document.createDocumentFragment();
+
+      for (let i = renderedCardsCount; i < end; i++) {
+        const m = currentFiltered[i];
+        const card = document.createElement("div");
+        card.className = "msg-card";
+
+        const stamp = m.ms ? `${formatStamp(m.ms).full} ${useIST ? "IST" : "UTC"}` : "";
+        let replyHtml = "";
+        if (m.replyTo) {
+          const parent = msgById.get(m.replyTo);
+          const snippet = parent ? ` — ${escapeHtml(parent.body.slice(0, 80))}${parent.body.length > 80 ? "…" : ""}` : "";
+          replyHtml = `<div class="msg-reply">Replying to #${m.replyTo}${snippet}</div>`;
+        }
+
+        card.innerHTML = `
+          <div class="msg-head">
+            <span class="msg-sender">${escapeHtml(m.sender || channelEl.value)}</span>
+            ${m.topic ? `<span class="msg-topic">${escapeHtml(m.topic)}</span>` : ""}
+            ${m.id !== null ? `<span>#${m.id}</span>` : ""}
+            <span>${stamp}</span>
+          </div>
+          ${replyHtml}
+          <div class="msg-body">${formatBodyHtml(m.body, terms)}</div>
+          <div class="msg-actions">
+            ${m.id !== null ? `<button type="button" class="secondary mini start-here-btn">Start from #${m.id}</button>` : ""}
+            <button type="button" class="secondary mini copy-one-btn">Copy</button>
+          </div>
+        `;
+
+        const copyOneBtn = card.querySelector(".copy-one-btn");
+        copyOneBtn.addEventListener("click", () => copyToClipboard(m.raw, copyOneBtn));
+
+        const startHereBtn = card.querySelector(".start-here-btn");
+        if (startHereBtn) {
+          startHereBtn.addEventListener("click", () => {
+            startIdEl.value = String(m.id);
+            endIdEl.value = "";
+            setMode("id");
+            showToast(`Filtering from #${m.id} to latest`);
+          });
+        }
+
+        frag.appendChild(card);
+      }
+
+      cardsViewEl.appendChild(frag);
+      renderedCardsCount = end;
+
+      if (renderedCardsCount < currentFiltered.length) {
+        const moreBtn = document.createElement("button");
+        moreBtn.type = "button";
+        moreBtn.className = "secondary load-more-btn";
+        moreBtn.textContent = `Load more (${currentFiltered.length - renderedCardsCount} remaining)`;
+        moreBtn.addEventListener("click", () => renderCards(false));
+        cardsViewEl.appendChild(moreBtn);
+      }
+    }
+
+    // Core Filtering
     function applyFilters() {
       dateErrorEl.style.display = "none";
       idErrorEl.style.display = "none";
-
       let hasError = false;
+
       const topic = topicEl.value;
-      const keyword = keywordEl.value.trim().toLowerCase();
+      const isRegex = regexModeEl.checked;
+      const incMatch = buildMatcher(keywordEl.value, isRegex);
+      const excMatch = buildMatcher(excludeKwEl.value, isRegex);
+      const senderTerm = senderFilterEl.value.trim().toLowerCase();
+      const linksOnly = linksOnlyEl.checked;
+      const pullThreads = expandThreadsEl.checked;
 
-      let filtered = parsedMessages.filter((msg) => {
-        if (topic && msg.topic !== topic) return false;
-        if (keyword && !msg.raw.toLowerCase().includes(keyword)) return false;
-        return true;
-      });
-
+      // 1. Apply Range Mode first
+      let pool = parsedMessages;
       let rangeDesc = "All messages";
 
       if (activeMode === "date") {
-        const startDate = startDateEl.value;
-        const endDate = endDateEl.value;
-        if (startDate && endDate && startDate > endDate) {
+        const sDate = startDateEl.value;
+        const eDate = endDateEl.value;
+        if (sDate && eDate && sDate > eDate) {
           dateErrorEl.textContent = "Start Date cannot be after End Date.";
           dateErrorEl.style.display = "block";
           hasError = true;
-          filtered = [];
+          pool = [];
           rangeDesc = "Invalid date range";
-        } else if (startDate || endDate) {
-          filtered = filtered.filter((msg) => {
-            if (!msg.date) return false;
-            if (startDate && msg.date < startDate) return false;
-            if (endDate && msg.date > endDate) return false;
+        } else if (sDate || eDate) {
+          pool = pool.filter((m) => {
+            if (!m.ms) return false;
+            const d = formatStamp(m.ms).date;
+            if (sDate && d < sDate) return false;
+            if (eDate && d > eDate) return false;
             return true;
           });
-          if (startDate && endDate) rangeDesc = `${startDate} to ${endDate} (UTC)`;
-          else if (startDate) rangeDesc = `${startDate} (UTC) to latest`;
-          else rangeDesc = `Oldest to ${endDate} (UTC)`;
+          const tz = useIST ? "IST" : "UTC";
+          if (sDate && eDate) rangeDesc = `${sDate} to ${eDate} (${tz})`;
+          else if (sDate) rangeDesc = `${sDate} (${tz}) to latest`;
+          else rangeDesc = `Oldest to ${eDate} (${tz})`;
         }
       } else if (activeMode === "id") {
-        const startVal = startIdEl.value.trim();
-        const endVal = endIdEl.value.trim();
-        const startId = startVal ? parseInt(startVal, 10) : null;
-        const endId = endVal ? parseInt(endVal, 10) : null;
-
-        if (startId !== null && endId !== null && startId > endId) {
+        const sVal = startIdEl.value.trim();
+        const eVal = endIdEl.value.trim();
+        const sId = sVal ? parseInt(sVal, 10) : null;
+        const eId = eVal ? parseInt(eVal, 10) : null;
+        if (sId !== null && eId !== null && sId > eId) {
           idErrorEl.textContent = "Start Message # cannot be greater than End Message #.";
           idErrorEl.style.display = "block";
           hasError = true;
-          filtered = [];
+          pool = [];
           rangeDesc = "Invalid # range";
-        } else if (startId !== null || endId !== null) {
-          filtered = filtered.filter((msg) => {
-            if (msg.id === null) return false;
-            if (startId !== null && msg.id < startId) return false;
-            if (endId !== null && msg.id > endId) return false;
+        } else if (sId !== null || eId !== null) {
+          pool = pool.filter((m) => {
+            if (m.id === null) return false;
+            if (sId !== null && m.id < sId) return false;
+            if (eId !== null && m.id > eId) return false;
             return true;
           });
-          if (startId !== null && endId !== null) rangeDesc = `#${startId} to #${endId}`;
-          else if (startId !== null) rangeDesc = `#${startId} to latest`;
-          else rangeDesc = `Oldest to #${endId}`;
+          if (sId !== null && eId !== null) rangeDesc = `#${sId} to #${eId}`;
+          else if (sId !== null) rangeDesc = `#${sId} to latest`;
+          else rangeDesc = `Oldest to #${eId}`;
         }
-      } else if (activeMode === "last") {
+      }
+
+      // 2. Apply Content Filters (Topic, Keyword, Exclude, Sender, Links)
+      const hasNarrowFilter = Boolean(incMatch || senderTerm || linksOnly);
+      let matched = pool.filter((m) => {
+        if (topic && m.topic !== topic) return false;
+        if (excMatch && excMatch(m.raw)) return false;
+        if (senderTerm && !m.sender.toLowerCase().includes(senderTerm)) return false;
+        if (linksOnly && !URL_RE.test(m.body)) return false;
+        URL_RE.lastIndex = 0;
+        if (incMatch && !incMatch(m.raw)) return false;
+        return true;
+      });
+
+      // 3. Optional Thread Context Expansion (pull parent & direct replies)
+      if (pullThreads && hasNarrowFilter && matched.length > 0 && matched.length < parsedMessages.length) {
+        const keepIds = new Set(matched.map((m) => m.id).filter((id) => id !== null));
+        for (const m of matched) {
+          if (m.replyTo && msgById.has(m.replyTo)) keepIds.add(m.replyTo);
+        }
+        for (const m of pool) {
+          if (m.replyTo && keepIds.has(m.replyTo) && m.id !== null) keepIds.add(m.id);
+        }
+        matched = pool.filter((m) => (m.id !== null ? keepIds.has(m.id) : matched.includes(m)));
+      }
+
+      // 4. Apply Last N cap if in Last N mode
+      if (activeMode === "last") {
         const lastN = parseInt(lastNEl.value, 10) || 0;
-        if (lastN > 0 && filtered.length > lastN) {
-          filtered = filtered.slice(-lastN);
-        }
+        if (lastN > 0 && matched.length > lastN) matched = matched.slice(-lastN);
         rangeDesc = lastN > 0 ? `Last ${lastN}` : "All messages";
       }
 
+      currentFiltered = matched;
       const joiner = includeSepEl.checked ? `\n${SEP}\n` : "\n\n";
-      fullFilteredText = filtered.map((m) => m.raw).join(joiner);
-      setActionButtonsDisabled(!fullFilteredText);
+      const prefix = getPromptPrefix();
+      const rawJoined = matched.map((m) => m.raw).join(joiner);
+      fullFilteredText = rawJoined ? prefix + rawJoined : "";
 
+      const chunkMax = parseInt(chunkSizeEl.value, 10) || 0;
+      currentChunks = buildChunks(matched, joiner, chunkMax, prefix);
+      renderChunkBar();
+
+      const disabled = !fullFilteredText;
+      copyBtn.disabled = disabled;
+      copyMiniBtn.disabled = disabled;
+      downloadBtn.disabled = disabled;
+
+      // Update Raw preview
       if (!fullFilteredText) {
         outputEl.value = "";
-        outputEl.placeholder = hasError
-          ? "Fix the filter error above to view messages."
-          : parsedMessages.length > 0
-            ? "No messages match your current filter."
-            : "Messages will appear here…";
+        outputEl.placeholder = hasError ? "Fix the filter error above." : "No messages match your current filter.";
         previewNoteEl.style.display = "none";
       } else if (fullFilteredText.length > PREVIEW_CAP) {
         outputEl.value = fullFilteredText.slice(-PREVIEW_CAP);
-        previewNoteEl.style.display = "block";
-        previewNoteEl.textContent = `Showing latest ${PREVIEW_CAP.toLocaleString()} chars in preview. Copy and Download include all ${fullFilteredText.length.toLocaleString()} chars.`;
+        previewNoteEl.style.display = activeView === "raw" ? "block" : "none";
+        previewNoteEl.textContent = `Showing latest ${PREVIEW_CAP.toLocaleString()} chars in raw preview. Copy & Download include all ${fullFilteredText.length.toLocaleString()} chars.`;
       } else {
         outputEl.value = fullFilteredText;
         previewNoteEl.style.display = "none";
       }
 
+      if (activeView === "cards") renderCards(true);
+
       const chars = fullFilteredText.length.toLocaleString();
       const estTokens = Math.round(fullFilteredText.length / 4).toLocaleString();
-      statsEl.textContent = `${filtered.length} / ${parsedMessages.length} msgs · ${chars} chars · ~${estTokens} tokens`;
-
+      statsEl.textContent = `${matched.length} / ${parsedMessages.length} msgs · ${chars} chars · ~${estTokens} tok`;
       if (parsedMessages.length > 0 && !hasError) {
-        statusEl.textContent = `Filter: ${rangeDesc}`;
+        statusEl.textContent = `Filter: ${rangeDesc}${prefix ? " + AI Prompt" : ""}`;
       }
     }
 
-    async function loadChannel() {
+    async function loadChannel(onLoaded) {
       const ch = channelEl.value;
       statusEl.textContent = `Fetching dumps/${ch}.txt…`;
       statsEl.textContent = "Loading…";
       freshnessEl.textContent = "";
+      cardsViewEl.innerHTML = `<div class="empty-state">Loading dumps/${ch}.txt…</div>`;
       outputEl.value = "";
-      outputEl.placeholder = "Loading messages…";
       fullFilteredText = "";
-      setActionButtonsDisabled(true);
-      previewNoteEl.style.display = "none";
 
       try {
         const res = await fetch(`dumps/${ch}.txt?t=${Date.now()}`);
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const text = await res.text();
-        const { items, topics } = parseDump(text);
+        const { items, topics, map } = parseDump(text);
         parsedMessages = items;
+        msgById = map;
 
         latestMsgId = null;
-        latestMsgStamp = "";
+        latestMsgMs = null;
         for (let i = items.length - 1; i >= 0; i--) {
           if (items[i].id !== null && latestMsgId === null) latestMsgId = items[i].id;
-          if (items[i].date && !latestMsgStamp) {
-            latestMsgStamp = `${items[i].date}${items[i].time ? " " + items[i].time : ""}`;
-          }
-          if (latestMsgId !== null && latestMsgStamp) break;
+          if (items[i].ms && latestMsgMs === null) latestMsgMs = items[i].ms;
+          if (latestMsgId !== null && latestMsgMs !== null) break;
         }
 
         populateTopics(topics);
         updateFreshness();
+        if (onLoaded) onLoaded();
         applyFilters();
       } catch (err) {
         parsedMessages = [];
+        msgById = new Map();
         latestMsgId = null;
-        latestMsgStamp = "";
+        latestMsgMs = null;
         populateTopics([]);
         updateFreshness();
-        outputEl.placeholder = "Unable to load dump file.";
+        cardsViewEl.innerHTML = `<div class="empty-state">Could not load dumps/${ch}.txt (${escapeHtml(err.message)}).</div>`;
         statsEl.textContent = "0 msgs";
-        statusEl.textContent = `Could not load dumps/${ch}.txt (${err.message}).`;
+        statusEl.textContent = `Load error: ${err.message}`;
       }
     }
 
-    function formatDateOffsetUTC(daysAgo) {
-      const d = new Date();
-      d.setUTCDate(d.getUTCDate() - daysAgo);
-      const y = d.getUTCFullYear();
-      const m = String(d.getUTCMonth() + 1).padStart(2, "0");
-      const day = String(d.getUTCDate()).padStart(2, "0");
-      return `${y}-${m}-${day}`;
+    // Multi-Channel Unread Scanner
+    async function scanAllChannels() {
+      scanAllBtn.disabled = true;
+      scanAllBtn.textContent = "Scanning…";
+      scanStripEl.classList.add("visible");
+      scanStripEl.innerHTML = `<span style="font-size:0.8rem;color:var(--muted);">Checking all ${CHANNELS.length} channels…</span>`;
+
+      const lastReadMap = getLastReadMap();
+      const results = await Promise.allSettled(
+        CHANNELS.map(async (ch) => {
+          const res = await fetch(`dumps/${ch}.txt?t=${Date.now()}`);
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const text = await res.text();
+          const { items } = parseDump(text);
+          const savedId = lastReadMap[ch] || 0;
+          const unread = savedId ? items.filter((m) => m.id !== null && m.id > savedId).length : items.length;
+          return { ch, unread, total: items.length, savedId };
+        })
+      );
+
+      scanStripEl.innerHTML = "";
+      results.forEach((r, idx) => {
+        const ch = CHANNELS[idx];
+        const pill = document.createElement("button");
+        pill.type = "button";
+        pill.className = "scan-pill";
+
+        if (r.status === "fulfilled") {
+          const { unread, savedId } = r.value;
+          const label = savedId ? `+${unread}` : `${unread} all`;
+          pill.innerHTML = `<span>${ch}</span><span class="scan-count ${unread === 0 ? "zero" : ""}">${label}</span>`;
+          pill.addEventListener("click", () => {
+            channelEl.value = ch;
+            clearRangeInputs();
+            topicEl.value = "";
+            loadChannel(() => {
+              if (savedId && unread > 0) {
+                startIdEl.value = String(savedId + 1);
+                setMode("id");
+              } else {
+                setMode("last");
+              }
+            });
+          });
+        } else {
+          pill.innerHTML = `<span>${ch}</span><span class="scan-count zero">err</span>`;
+        }
+        scanStripEl.appendChild(pill);
+      });
+
+      scanAllBtn.disabled = false;
+      scanAllBtn.textContent = "Scan All Unread";
     }
 
-    async function copyFiltered(triggerBtn) {
-      if (!fullFilteredText) return;
-      try {
-        await navigator.clipboard.writeText(fullFilteredText);
-      } catch {
-        const tmp = document.createElement("textarea");
-        tmp.value = fullFilteredText;
-        tmp.setAttribute("readonly", "");
-        tmp.style.position = "fixed";
-        tmp.style.top = "0";
-        tmp.style.left = "0";
-        tmp.style.opacity = "0";
-        tmp.style.pointerEvents = "none";
-        document.body.appendChild(tmp);
-        tmp.select();
-        document.execCommand("copy");
-        document.body.removeChild(tmp);
+    // Mode & View Switching
+    function setMode(mode) {
+      activeMode = mode;
+      modeTabs.forEach((btn) => {
+        const on = btn.dataset.mode === mode;
+        btn.classList.toggle("active", on);
+        btn.setAttribute("aria-selected", String(on));
+      });
+      Object.entries(modePanels).forEach(([k, p]) => p.classList.toggle("active", k === mode));
+      applyFilters();
+    }
+
+    function setView(view) {
+      activeView = view;
+      document.querySelectorAll(".view-btn").forEach((b) => b.classList.toggle("active", b.dataset.view === view));
+      cardsViewEl.classList.toggle("active", view === "cards");
+      outputEl.style.display = view === "raw" ? "block" : "none";
+      previewNoteEl.style.display = view === "raw" && fullFilteredText.length > PREVIEW_CAP ? "block" : "none";
+      if (view === "cards") renderCards(true);
+    }
+
+    function clearRangeInputs() {
+      startDateEl.value = "";
+      endDateEl.value = "";
+      startIdEl.value = "";
+      endIdEl.value = "";
+      dateErrorEl.style.display = "none";
+      idErrorEl.style.display = "none";
+    }
+
+    function scheduleFilter() {
+      clearTimeout(debounceTimer);
+      debounceTimer = setTimeout(applyFilters, 150);
+    }
+
+    // Export (.txt / .md / .json)
+    function downloadExport() {
+      if (!currentFiltered.length) return;
+      const fmt = exportFmtEl.value;
+      const ch = channelEl.value;
+      let content = fullFilteredText;
+      let mime = "text/plain;charset=utf-8";
+
+      if (fmt === "md") {
+        mime = "text/markdown;charset=utf-8";
+        content = `# ${ch} Export (${currentFiltered.length} messages)\n\n` + currentFiltered.map((m) => {
+          const st = m.ms ? `${formatStamp(m.ms).full} ${useIST ? "IST" : "UTC"}` : "";
+          const topic = m.topic ? ` \`${m.topic}\`` : "";
+          return `### ${m.sender || ch}${topic} — #${m.id ?? "?"} (${st})\n\n${m.body}\n`;
+        }).join("\n---\n\n");
+      } else if (fmt === "json") {
+        mime = "application/json;charset=utf-8";
+        content = JSON.stringify(currentFiltered.map((m) => ({
+          id: m.id,
+          timestamp_utc: m.ms ? new Date(m.ms).toISOString() : null,
+          topic: m.topic || null,
+          sender: m.sender || null,
+          reply_to: m.replyTo,
+          text: m.body,
+        })), null, 2);
       }
-      const prev = triggerBtn.textContent;
-      triggerBtn.textContent = "Copied!";
-      triggerBtn.classList.add("success");
-      statusEl.textContent = `Copied ${fullFilteredText.length.toLocaleString()} characters.`;
-      setTimeout(() => {
-        triggerBtn.textContent = prev;
-        triggerBtn.classList.remove("success");
-      }, 1500);
+
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `${ch}_export.${fmt}`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast(`Downloaded ${ch}_export.${fmt}`);
     }
 
-    modeTabs.forEach((btn) => {
-      btn.addEventListener("click", () => setMode(btn.dataset.mode));
-    });
+    // URL Query State
+    function copyFilterLink() {
+      const params = new URLSearchParams();
+      params.set("ch", channelEl.value);
+      params.set("mode", activeMode);
+      if (topicEl.value) params.set("topic", topicEl.value);
+      if (keywordEl.value.trim()) params.set("q", keywordEl.value.trim());
+      if (activeMode === "date") {
+        if (startDateEl.value) params.set("sd", startDateEl.value);
+        if (endDateEl.value) params.set("ed", endDateEl.value);
+      } else if (activeMode === "id") {
+        if (startIdEl.value) params.set("sid", startIdEl.value);
+        if (endIdEl.value) params.set("eid", endIdEl.value);
+      } else {
+        params.set("n", lastNEl.value);
+      }
+      const url = `${location.origin}${location.pathname}?${params.toString()}`;
+      copyToClipboard(url, $("shareLinkBtn"));
+    }
+
+    function applyUrlParams() {
+      const p = new URLSearchParams(location.search);
+      if (p.has("ch") && CHANNELS.includes(p.get("ch"))) channelEl.value = p.get("ch");
+      if (p.has("q")) keywordEl.value = p.get("q");
+      if (p.has("sd")) startDateEl.value = p.get("sd");
+      if (p.has("ed")) endDateEl.value = p.get("ed");
+      if (p.has("sid")) startIdEl.value = p.get("sid");
+      if (p.has("eid")) endIdEl.value = p.get("eid");
+      if (p.has("n")) lastNEl.value = p.get("n");
+      const mode = p.get("mode");
+      if (mode && modePanels[mode]) activeMode = mode;
+      return p.get("topic") || "";
+    }
+
+    // Event Listeners
+    modeTabs.forEach((b) => b.addEventListener("click", () => setMode(b.dataset.mode)));
+    document.querySelectorAll(".view-btn").forEach((b) => b.addEventListener("click", () => setView(b.dataset.view)));
 
     document.querySelectorAll("button.chip[data-days]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const val = btn.dataset.days;
         endDateEl.value = "";
-        startDateEl.value = val === "all" ? "" : formatDateOffsetUTC(parseInt(val, 10));
+        startDateEl.value = val === "all" ? "" : formatDateOffset(parseInt(val, 10));
         setMode("date");
       });
     });
 
-    sinceReadBtn.addEventListener("click", () => {
+    $("sinceReadBtn").addEventListener("click", () => {
       const savedId = getLastReadMap()[channelEl.value];
-      if (!savedId) {
-        statusEl.textContent = `No saved read marker for ${channelEl.value} yet. Tap "Mark as Read" after copying.`;
-        return;
-      }
+      if (!savedId) return showToast(`No read marker for ${channelEl.value} yet`);
       startIdEl.value = String(savedId + 1);
       endIdEl.value = "";
       setMode("id");
     });
 
-    clearIdBtn.addEventListener("click", () => {
+    $("clearIdBtn").addEventListener("click", () => {
       startIdEl.value = "";
       endIdEl.value = "";
       applyFilters();
     });
 
-    markReadBtn.addEventListener("click", () => {
-      if (latestMsgId === null) {
-        statusEl.textContent = "No message #ID available to mark as read.";
-        return;
-      }
+    $("markReadBtn").addEventListener("click", () => {
+      if (latestMsgId === null) return showToast("No #ID available to mark");
       setLastRead(channelEl.value, latestMsgId);
       updateFreshness();
-      statusEl.textContent = `Marked ${channelEl.value} read up to #${latestMsgId}.`;
+      showToast(`Marked ${channelEl.value} read up to #${latestMsgId}`);
     });
 
-    resetBtn.addEventListener("click", () => {
+    $("resetBtn").addEventListener("click", () => {
       clearRangeInputs();
       keywordEl.value = "";
+      excludeKwEl.value = "";
+      senderFilterEl.value = "";
       topicEl.value = "";
+      regexModeEl.checked = false;
+      linksOnlyEl.checked = false;
       lastNEl.value = "50";
       setMode("last");
+      showToast("Filters reset");
     });
 
-    copyBtn.addEventListener("click", () => copyFiltered(copyBtn));
-    copyMiniBtn.addEventListener("click", () => copyFiltered(copyMiniBtn));
+    $("shareLinkBtn").addEventListener("click", copyFilterLink);
+    scanAllBtn.addEventListener("click", scanAllChannels);
 
-    downloadBtn.addEventListener("click", () => {
-      if (!fullFilteredText) return;
-      const blob = new Blob([fullFilteredText], { type: "text/plain;charset=utf-8" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = `${channelEl.value}_filtered.txt`;
-      a.click();
-      URL.revokeObjectURL(url);
+    tzBtn.addEventListener("click", () => {
+      useIST = !useIST;
+      applyTzUI();
+      updateFreshness();
+      applyFilters();
+      showToast(`Timestamps switched to ${useIST ? "IST" : "UTC"}`);
     });
+
+    themeBtn.addEventListener("click", () => {
+      theme = theme === "dark" ? "amoled" : theme === "amoled" ? "light" : "dark";
+      applyTheme();
+    });
+
+    promptPresetEl.addEventListener("change", () => {
+      customPromptWrapEl.style.display = promptPresetEl.value === "custom" ? "block" : "none";
+      applyFilters();
+    });
+
+    customPromptEl.value = localStorage.getItem(KEYS.customPrompt) || "";
+    customPromptEl.addEventListener("input", () => {
+      localStorage.setItem(KEYS.customPrompt, customPromptEl.value);
+      scheduleFilter();
+    });
+
+    copyBtn.addEventListener("click", () => copyToClipboard(fullFilteredText, copyBtn));
+    copyMiniBtn.addEventListener("click", () => copyToClipboard(fullFilteredText, copyMiniBtn));
+    downloadBtn.addEventListener("click", downloadExport);
+    reloadBtn.addEventListener("click", () => loadChannel());
 
     channelEl.addEventListener("change", () => {
       clearRangeInputs();
@@ -745,22 +1450,32 @@
       loadChannel();
     });
 
-    startDateEl.addEventListener("input", applyFilters);
-    endDateEl.addEventListener("input", applyFilters);
-    startIdEl.addEventListener("input", applyFilters);
-    endIdEl.addEventListener("input", applyFilters);
-    lastNEl.addEventListener("change", applyFilters);
-    topicEl.addEventListener("change", applyFilters);
-    keywordEl.addEventListener("input", () => {
-      clearTimeout(keywordTimer);
-      keywordTimer = setTimeout(applyFilters, 150);
-    });
-    includeSepEl.addEventListener("change", applyFilters);
-    reloadBtn.addEventListener("click", loadChannel);
+    [startDateEl, endDateEl, startIdEl, endIdEl].forEach((el) => el.addEventListener("input", applyFilters));
+    [lastNEl, topicEl, regexModeEl, linksOnlyEl, expandThreadsEl, includeSepEl, chunkSizeEl]
+      .forEach((el) => el.addEventListener("change", applyFilters));
+    [keywordEl, excludeKwEl, senderFilterEl].forEach((el) => el.addEventListener("input", scheduleFilter));
 
+    // Keyboard shortcuts (desktop)
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "/" && document.activeElement.tagName !== "INPUT" && document.activeElement.tagName !== "TEXTAREA") {
+        e.preventDefault();
+        keywordEl.focus();
+      } else if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === "c") {
+        e.preventDefault();
+        copyToClipboard(fullFilteredText, copyBtn);
+      }
+    });
+
+    // Init
+    applyTheme();
+    applyTzUI();
     clearRangeInputs();
-    setMode("last");
-    loadChannel();
+    const initialTopic = applyUrlParams();
+    setMode(activeMode);
+    setView("cards");
+    loadChannel(() => {
+      if (initialTopic) topicEl.value = initialTopic;
+    });
   </script>
 </body>
 </html>
