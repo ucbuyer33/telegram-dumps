@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0c0e14" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
   <title>Telegram Dumps Studio</title>
   <style>
     :root {
@@ -16,7 +19,7 @@
       --muted: #949eb0;
       --accent: #3b82f6;
       --accent-hover: #2563eb;
-      --accent-soft: rgba(59, 130, 246, 0.15);
+      --accent-soft: rgba(59, 130, 246, 0.16);
       --success: #22c55e;
       --warn: #f59e0b;
       --err: #f87171;
@@ -56,19 +59,18 @@
       padding: 14px;
       line-height: 1.45;
     }
-    .container { max-width: 940px; margin: 0 auto; }
+    .container { max-width: 960px; margin: 0 auto; }
 
-    /* Header */
     .topbar {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       margin-bottom: 12px;
       flex-wrap: wrap;
     }
     .brand { display: flex; align-items: center; gap: 8px; }
-    h1 { font-size: 1.2rem; margin: 0; letter-spacing: -0.01em; }
+    h1 { font-size: 1.18rem; margin: 0; }
     .badge {
       font-size: 0.7rem;
       font-weight: 700;
@@ -80,7 +82,6 @@
     }
     .topbar-actions { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
 
-    /* Cards & Layout */
     .card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -90,7 +91,7 @@
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
       gap: 10px;
     }
     .full-width { grid-column: 1 / -1; }
@@ -116,7 +117,6 @@
       outline-offset: 2px;
     }
 
-    /* Buttons & Chips */
     button {
       border: none;
       border-radius: 8px;
@@ -126,7 +126,7 @@
       cursor: pointer;
       background: var(--accent);
       color: #fff;
-      transition: background 0.15s, opacity 0.15s;
+      transition: background 0.15s, border-color 0.15s;
     }
     button:hover { background: var(--accent-hover); }
     button:disabled { opacity: 0.5; cursor: not-allowed; }
@@ -145,16 +145,11 @@
       border: 1px solid var(--border);
       border-radius: 999px;
     }
-    button.chip:hover { border-color: var(--accent); }
-    button.chip.active {
-      background: var(--accent-soft);
-      border-color: var(--accent);
-      color: var(--accent);
-    }
+    button.chip:hover, button.chip.active { border-color: var(--accent); color: var(--accent); }
+    button.chip.active { background: var(--accent-soft); }
     button.success { background: var(--success); border-color: var(--success); color: #fff; }
     button.mini { padding: 6px 10px; font-size: 0.78rem; }
 
-    /* Unread Scanner Strip */
     .scan-strip {
       display: none;
       flex-wrap: wrap;
@@ -176,9 +171,7 @@
       border: 1px solid var(--border);
       color: var(--text);
       font-size: 0.78rem;
-      cursor: pointer;
     }
-    .scan-pill:hover { border-color: var(--accent); }
     .scan-count {
       font-weight: 700;
       padding: 1px 6px;
@@ -189,7 +182,6 @@
     }
     .scan-count.zero { background: var(--border); color: var(--muted); }
 
-    /* Freshness & Tabs */
     .freshness {
       font-size: 0.8rem;
       color: var(--muted);
@@ -211,11 +203,7 @@
       font-size: 0.83rem;
       font-weight: 600;
     }
-    .mode-tab.active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #fff;
-    }
+    .mode-tab.active { background: var(--accent); border-color: var(--accent); color: #fff; }
     .mode-panel {
       display: none;
       padding: 10px;
@@ -228,7 +216,6 @@
     .mode-hint { font-size: 0.78rem; color: var(--muted); margin-top: 8px; }
     .mode-error { font-size: 0.8rem; color: var(--err); margin-top: 6px; display: none; }
 
-    /* Collapsible Advanced & AI Panels */
     details {
       border: 1px solid var(--border);
       border-radius: 10px;
@@ -247,7 +234,7 @@
       justify-content: space-between;
       align-items: center;
     }
-    summary::after { content: "▾"; color: var(--muted); font-size: 0.9rem; }
+    summary::after { content: "▾"; color: var(--muted); }
     details[open] summary::after { content: "▴"; }
     .details-body { margin-top: 10px; }
 
@@ -271,7 +258,6 @@
     .stats { font-size: 0.8rem; color: var(--muted); margin-left: auto; }
     .status { font-size: 0.8rem; color: var(--muted); margin-top: 8px; }
 
-    /* Chunk Buttons */
     .chunk-bar {
       display: none;
       padding: 10px;
@@ -281,7 +267,7 @@
     }
     .chunk-bar.visible { display: flex; }
 
-    /* Output Area */
+    /* Output Header & View Switch */
     .preview-header {
       display: flex;
       justify-content: space-between;
@@ -300,8 +286,8 @@
     .view-btn {
       background: transparent;
       color: var(--muted);
-      padding: 5px 10px;
-      font-size: 0.78rem;
+      padding: 6px 11px;
+      font-size: 0.8rem;
       border-radius: 6px;
     }
     .view-btn.active { background: var(--accent); color: #fff; }
@@ -315,21 +301,26 @@
     }
     .preview-note { font-size: 0.78rem; color: var(--warn); margin-top: 6px; display: none; }
 
-    /* Message Cards View */
-    .cards-list {
+    /* Cards & Vault Views */
+    .cards-list, .vault-view {
       display: none;
       flex-direction: column;
       gap: 8px;
-      max-height: 640px;
+      max-height: 680px;
       overflow-y: auto;
       padding-right: 2px;
     }
-    .cards-list.active { display: flex; }
-    .msg-card {
+    .cards-list.active, .vault-view.active { display: flex; }
+    .msg-card, .vault-item {
       background: var(--panel);
       border: 1px solid var(--border);
       border-radius: 10px;
       padding: 10px 12px;
+      transition: border-color 0.25s, box-shadow 0.25s;
+    }
+    .msg-card.flash {
+      border-color: var(--warn);
+      box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.35);
     }
     .msg-head {
       display: flex;
@@ -341,20 +332,49 @@
       margin-bottom: 6px;
     }
     .msg-sender { font-weight: 700; color: var(--text); }
-    .msg-topic {
+    .pill-tag {
       padding: 1px 7px;
       border-radius: 999px;
       background: var(--accent-soft);
       color: var(--accent);
       font-weight: 600;
+      font-size: 0.72rem;
+    }
+    .pill-rx {
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.16);
+      color: var(--warn);
+      font-weight: 600;
+      font-size: 0.72rem;
     }
     .msg-reply {
-      font-style: italic;
-      color: var(--muted);
+      background: transparent;
+      border: none;
       border-left: 2px solid var(--accent);
-      padding-left: 6px;
+      border-radius: 0;
+      padding: 2px 0 2px 8px;
+      margin: 0 0 6px 0;
+      font-size: 0.77rem;
+      font-weight: 500;
+      color: var(--muted);
+      text-align: left;
+      display: block;
+      width: 100%;
+    }
+    .msg-reply:hover { background: var(--accent-soft); color: var(--text); }
+    .msg-file {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 9px;
       margin-bottom: 6px;
-      font-size: 0.76rem;
+      border-radius: 8px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      font-size: 0.78rem;
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
     }
     .msg-body {
       font-size: 0.88rem;
@@ -362,24 +382,80 @@
       word-break: break-word;
     }
     .msg-body a { color: var(--accent); text-decoration: underline; }
-    .msg-body mark {
-      background: var(--mark-bg);
-      color: var(--mark-text);
-      padding: 0 2px;
-      border-radius: 3px;
-    }
+    .msg-body mark { background: var(--mark-bg); color: var(--mark-text); padding: 0 2px; border-radius: 3px; }
     .msg-actions {
       display: flex;
+      flex-wrap: wrap;
       gap: 6px;
       margin-top: 8px;
       justify-content: flex-end;
     }
-    .empty-state {
-      text-align: center;
-      padding: 32px 12px;
-      color: var(--muted);
-      font-size: 0.88rem;
+    .vault-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 8px;
     }
+    .vault-title {
+      font-weight: 700;
+      font-size: 0.88rem;
+      word-break: break-all;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .vault-context {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 4px;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .empty-state { text-align: center; padding: 30px 12px; color: var(--muted); font-size: 0.88rem; }
+
+    /* Modals (Thread Tree & GitHub Actions Sync) */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.7);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      z-index: 900;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      width: 100%;
+      max-width: 720px;
+      max-height: 86vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      gap: 8px;
+    }
+    .modal-head h2 { margin: 0; font-size: 1rem; }
+    .modal-body {
+      padding: 12px 14px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .tree-node {
+      border-left: 2px solid var(--border);
+      padding-left: 10px;
+    }
+    .tree-node.focus > .msg-card { border-color: var(--accent); }
 
     /* Toast */
     .toast {
@@ -413,16 +489,17 @@
     <div class="topbar">
       <div class="brand">
         <h1>Telegram Dumps Studio</h1>
-        <span class="badge">Pro</span>
+        <span class="badge">v2</span>
       </div>
       <div class="topbar-actions">
-        <button type="button" id="scanAllBtn" class="secondary mini">Scan All Unread</button>
-        <button type="button" id="tzBtn" class="secondary mini" title="Toggle IST / UTC">IST</button>
-        <button type="button" id="themeBtn" class="secondary mini" title="Switch Theme">Dark</button>
+        <button type="button" id="openSyncBtn" class="secondary mini">Force Sync</button>
+        <button type="button" id="scanAllBtn" class="secondary mini">Scan Unread</button>
+        <button type="button" id="installBtn" class="secondary mini" style="display:none;">Install App</button>
+        <button type="button" id="tzBtn" class="secondary mini">IST</button>
+        <button type="button" id="themeBtn" class="secondary mini">Dark</button>
       </div>
     </div>
 
-    <!-- Unread Scanner Results -->
     <div class="scan-strip" id="scanStrip" aria-live="polite"></div>
 
     <div class="card">
@@ -447,7 +524,16 @@
 
         <div>
           <label for="keyword">Include Keyword(s) — comma = OR</label>
-          <input type="text" id="keyword" placeholder="e.g. v198, kernel, bug" autocomplete="off" />
+          <input type="text" id="keyword" placeholder="e.g. v198, kernel, susfs" autocomplete="off" />
+        </div>
+
+        <div>
+          <label for="sortBy">Sort Order</label>
+          <select id="sortBy" autocomplete="off">
+            <option value="chrono">Chronological (Old → New)</option>
+            <option value="newest">Newest First</option>
+            <option value="reactions">Most Reacted (🔥)</option>
+          </select>
         </div>
       </div>
 
@@ -460,7 +546,6 @@
         <button type="button" id="tab-last" class="mode-tab active" role="tab" aria-selected="true" aria-controls="panel-last" data-mode="last">Last N</button>
       </div>
 
-      <!-- Mode 1: Date Range -->
       <div class="mode-panel" id="panel-date" role="tabpanel" aria-labelledby="tab-date">
         <div class="grid">
           <div>
@@ -484,7 +569,6 @@
         <div class="mode-error" id="dateError" role="alert"></div>
       </div>
 
-      <!-- Mode 2: Message # Range -->
       <div class="mode-panel" id="panel-id" role="tabpanel" aria-labelledby="tab-id">
         <div class="grid">
           <div>
@@ -504,7 +588,6 @@
         <div class="mode-error" id="idError" role="alert"></div>
       </div>
 
-      <!-- Mode 3: Last N -->
       <div class="mode-panel active" id="panel-last" role="tabpanel" aria-labelledby="tab-last">
         <div class="grid">
           <div>
@@ -522,14 +605,13 @@
         <div class="mode-hint">Takes the newest matching messages without conflicting with dates or message IDs.</div>
       </div>
 
-      <!-- Advanced Filters -->
-      <details id="advDetails">
+      <details>
         <summary>Advanced Filters (Sender, Exclude, Threads, Links, Regex)</summary>
         <div class="details-body">
           <div class="grid">
             <div>
               <label for="excludeKw">Exclude Keyword(s) — comma separated</label>
-              <input type="text" id="excludeKw" placeholder="e.g. Rose, joined, sticker" autocomplete="off" />
+              <input type="text" id="excludeKw" placeholder="e.g. Rose, joined" autocomplete="off" />
             </div>
             <div>
               <label for="senderFilter">Sender Name (contains)</label>
@@ -537,16 +619,15 @@
             </div>
           </div>
           <div class="toggle-group">
-            <label class="toggle-label"><input type="checkbox" id="regexMode" autocomplete="off" /> Regex search</label>
-            <label class="toggle-label"><input type="checkbox" id="linksOnly" autocomplete="off" /> Links only (http/t.me)</label>
+            <label class="toggle-label"><input type="checkbox" id="regexMode" autocomplete="off" /> Regex</label>
+            <label class="toggle-label"><input type="checkbox" id="linksOnly" autocomplete="off" /> Links/Files only</label>
             <label class="toggle-label"><input type="checkbox" id="expandThreads" checked autocomplete="off" /> Pull reply context</label>
             <label class="toggle-label"><input type="checkbox" id="includeSep" checked autocomplete="off" /> Keep <code>----</code></label>
           </div>
         </div>
       </details>
 
-      <!-- AI Prompt Wrapper & Chunking -->
-      <details id="aiDetails">
+      <details>
         <summary>AI Prompt Wrapper &amp; Smart Chunking</summary>
         <div class="details-body">
           <div class="grid">
@@ -564,24 +645,24 @@
               <label for="chunkSize">Auto-Split Chunk Size</label>
               <select id="chunkSize" autocomplete="off">
                 <option value="0">Off (Single Copy)</option>
-                <option value="60000">~60k chars (~15k tokens)</option>
-                <option value="120000">~120k chars (~30k tokens)</option>
-                <option value="250000">~250k chars (~62k tokens)</option>
+                <option value="60000">~60k chars (~15k tok)</option>
+                <option value="120000">~120k chars (~30k tok)</option>
+                <option value="250000">~250k chars (~62k tok)</option>
               </select>
             </div>
           </div>
           <div id="customPromptWrap" style="display:none; margin-top:8px;">
             <label for="customPrompt">Custom Prompt</label>
-            <textarea id="customPrompt" rows="3" placeholder="Summarize these Telegram logs focusing on Redmi Note 10 Pro stability, battery, and KernelSU fixes..."></textarea>
+            <textarea id="customPrompt" rows="3" placeholder="Summarize these logs focusing on ColorOS/RN10P bugs, KernelSU/SUSFS, and new builds..."></textarea>
           </div>
         </div>
       </details>
 
-      <!-- Primary Actions -->
       <div class="toggle-group">
         <button type="button" class="chip" id="markReadBtn">Mark as Read</button>
         <button type="button" class="chip" id="resetBtn">Reset Filters</button>
         <button type="button" class="chip" id="shareLinkBtn">Copy Filter Link</button>
+        <button type="button" class="chip" id="clearCacheBtn">Clear Cache</button>
       </div>
 
       <div class="row">
@@ -596,7 +677,6 @@
         <span class="stats" id="stats" aria-live="polite">Loading…</span>
       </div>
 
-      <!-- Smart Chunk Copy Bar -->
       <div class="chunk-bar" id="chunkBar" aria-live="polite"></div>
       <div class="status" id="status" aria-live="polite"></div>
     </div>
@@ -606,20 +686,78 @@
       <div class="preview-header">
         <div class="view-switch" role="group" aria-label="View mode">
           <button type="button" class="view-btn active" data-view="cards">Cards</button>
+          <button type="button" class="view-btn" data-view="vault">Vault (<span id="vaultCount">0</span>)</button>
           <button type="button" class="view-btn" data-view="raw">Raw Text</button>
         </div>
         <button type="button" id="copyMiniBtn" class="secondary mini">Copy All</button>
       </div>
 
       <div id="cardsView" class="cards-list active"></div>
+
+      <div id="vaultView" class="vault-view">
+        <div class="vault-filters" id="vaultFilters">
+          <button type="button" class="chip active" data-vcat="all">All</button>
+          <button type="button" class="chip" data-vcat="builds">ZIP / APK / IMG</button>
+          <button type="button" class="chip" data-vcat="cloud">Cloud Mirrors</button>
+          <button type="button" class="chip" data-vcat="github">GitHub</button>
+          <button type="button" class="chip" data-vcat="telegram">Telegram</button>
+          <button type="button" class="chip" data-vcat="other">Other</button>
+        </div>
+        <div id="vaultList" style="display:flex;flex-direction:column;gap:8px;"></div>
+      </div>
+
       <textarea id="output" readonly style="display:none;" placeholder="Messages will appear here…"></textarea>
       <div class="preview-note" id="previewNote"></div>
+    </div>
+  </div>
+
+  <!-- Full Thread Tree Modal -->
+  <div class="modal-backdrop" id="threadModal" role="dialog" aria-modal="true" aria-labelledby="threadTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <h2 id="threadTitle">Thread Tree</h2>
+        <div style="display:flex;gap:6px;">
+          <button type="button" id="copyThreadBtn" class="mini">Copy Thread</button>
+          <button type="button" id="closeThreadBtn" class="secondary mini">Close</button>
+        </div>
+      </div>
+      <div class="modal-body" id="threadBody"></div>
+    </div>
+  </div>
+
+  <!-- GitHub Actions Force Sync Modal -->
+  <div class="modal-backdrop" id="syncModal" role="dialog" aria-modal="true" aria-labelledby="syncTitle">
+    <div class="modal" style="max-width:520px;">
+      <div class="modal-head">
+        <h2 id="syncTitle">Trigger GitHub Actions Sync</h2>
+        <button type="button" id="closeSyncBtn" class="secondary mini">Close</button>
+      </div>
+      <div class="modal-body">
+        <div style="font-size:0.82rem;color:var(--muted);">
+          Paste a GitHub Fine-Grained Token scoped <strong>only</strong> to <code>Actions: Read and write</code> on <code>ucbuyer33/telegram-dumps</code>. It is saved strictly in your phone's <code>localStorage</code>.
+        </div>
+        <div>
+          <label for="ghTokenInput">GitHub Personal Access Token</label>
+          <input type="password" id="ghTokenInput" placeholder="github_pat_..." autocomplete="off" />
+        </div>
+        <div class="row" style="margin-top:4px;">
+          <button type="button" id="saveTokenBtn" class="secondary mini">Save Token</button>
+          <button type="button" id="clearTokenBtn" class="secondary mini">Remove Token</button>
+        </div>
+        <hr style="border:none;border-top:1px solid var(--border);width:100%;margin:4px 0;">
+        <div class="row" style="margin-top:0;">
+          <button type="button" id="runSyncMainBtn">Sync OxygenOS + MaxDumps</button>
+          <button type="button" id="runSyncRn10pBtn" class="secondary">Sync RN10P</button>
+        </div>
+        <div id="syncStatusBox" style="font-size:0.82rem;color:var(--muted);min-height:1.4em;"></div>
+      </div>
     </div>
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
+    const REPO = "ucbuyer33/telegram-dumps";
     const CHANNELS = [
       "OxygenOSSweetUpdates",
       "OxygenOSSweet",
@@ -631,13 +769,16 @@
     const PREVIEW_CAP = 200000;
     const CARDS_PAGE_SIZE = 60;
     const HEADER_RE = /^\[(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2})\](?: \[([^\]]+)\])? #(\d+) \(([^)]+)\)(?: \[replying to #(\d+)\])?: ([\s\S]*)$/;
-    const URL_RE = /(https?:\/\/[^\s<]+|t\.me\/[^\s<]+)/gi;
+    const URL_RE = /(https?:\/\/[^\s<>)"']+|(?:^|\s)(t\.me\/[^\s<>)"']+))/gi;
+    const BUILD_EXT_RE = /\.(zip|apk|apks|xapk|img|bin|tar|gz|xz|7z|rar)(\?|$)/i;
+    const CLOUD_HOST_RE = /(drive\.google\.com|pixeldrain\.com|sourceforge\.net|gofile\.io|mega\.nz|mediafire\.com|pling\.com|androidfilehost\.com|1drv\.ms|dropbox\.com)/i;
 
     const KEYS = {
       lastRead: "tg_dumps_last_read_v1",
       theme: "tg_dumps_theme_v1",
       tz: "tg_dumps_tz_v1",
       customPrompt: "tg_dumps_custom_prompt_v1",
+      ghToken: "tg_dumps_gh_pat_v1",
     };
 
     const PROMPTS = {
@@ -647,12 +788,12 @@
       builds: "List all ROM builds, kernels, modules, changelogs, and download links mentioned in these Telegram logs in chronological order.\n\n",
     };
 
-    // Elements
     const $ = (id) => document.getElementById(id);
     const channelEl = $("channel");
     const topicWrapEl = $("topicWrap");
     const topicEl = $("topic");
     const keywordEl = $("keyword");
+    const sortByEl = $("sortBy");
     const excludeKwEl = $("excludeKw");
     const senderFilterEl = $("senderFilter");
     const regexModeEl = $("regexMode");
@@ -669,6 +810,7 @@
     const scanStripEl = $("scanStrip");
     const tzBtn = $("tzBtn");
     const themeBtn = $("themeBtn");
+    const installBtn = $("installBtn");
 
     const modeTabs = document.querySelectorAll(".mode-tab");
     const modePanels = { date: $("panel-date"), id: $("panel-id"), last: $("panel-last") };
@@ -689,35 +831,107 @@
     const statusEl = $("status");
     const outputEl = $("output");
     const cardsViewEl = $("cardsView");
+    const vaultViewEl = $("vaultView");
+    const vaultListEl = $("vaultList");
+    const vaultCountEl = $("vaultCount");
     const previewNoteEl = $("previewNote");
     const toastEl = $("toast");
+
+    const threadModal = $("threadModal");
+    const threadTitle = $("threadTitle");
+    const threadBody = $("threadBody");
+    const copyThreadBtn = $("copyThreadBtn");
+    const syncModal = $("syncModal");
+    const ghTokenInput = $("ghTokenInput");
+    const syncStatusBox = $("syncStatusBox");
 
     // State
     let activeMode = "last";
     let activeView = "cards";
+    let activeVaultCat = "all";
     let useIST = localStorage.getItem(KEYS.tz) !== "UTC";
     let theme = localStorage.getItem(KEYS.theme) || "dark";
     let parsedMessages = [];
     let msgById = new Map();
+    let childrenById = new Map();
     let currentFiltered = [];
+    let currentVaultItems = [];
     let fullFilteredText = "";
     let currentChunks = [];
+    let currentThreadText = "";
     let latestMsgId = null;
     let latestMsgMs = null;
     let renderedCardsCount = 0;
     let debounceTimer = null;
     let toastTimer = null;
+    let deferredInstallPrompt = null;
+    let pollTimer = null;
 
-    // Helpers
+    // --- IndexedDB Cache ---
+    const IDB_NAME = "tg_dumps_cache_v2";
+    const IDB_STORE = "dumps";
+
+    function openIDB() {
+      return new Promise((resolve, reject) => {
+        const req = indexedDB.open(IDB_NAME, 1);
+        req.onupgradeneeded = () => req.result.createObjectStore(IDB_STORE, { keyPath: "key" });
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    async function idbGet(key) {
+      try {
+        const db = await openIDB();
+        return await new Promise((res, rej) => {
+          const tx = db.transaction(IDB_STORE, "readonly");
+          const req = tx.objectStore(IDB_STORE).get(key);
+          req.onsuccess = () => res(req.result || null);
+          req.onerror = () => rej(req.error);
+        });
+      } catch { return null; }
+    }
+
+    async function idbSet(record) {
+      try {
+        const db = await openIDB();
+        await new Promise((res, rej) => {
+          const tx = db.transaction(IDB_STORE, "readwrite");
+          tx.objectStore(IDB_STORE).put(record);
+          tx.oncomplete = () => res();
+          tx.onerror = () => rej(tx.error);
+        });
+      } catch {}
+    }
+
+    async function idbClear() {
+      try {
+        const db = await openIDB();
+        await new Promise((res, rej) => {
+          const tx = db.transaction(IDB_STORE, "readwrite");
+          tx.objectStore(IDB_STORE).clear();
+          tx.oncomplete = () => res();
+          tx.onerror = () => rej(tx.error);
+        });
+      } catch {}
+    }
+
+    // --- Utilities ---
     function showToast(msg) {
       toastEl.textContent = msg;
       toastEl.classList.add("show");
       clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2000);
+      toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2200);
     }
 
     function escapeHtml(s) {
-      return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+      return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    }
+
+    function formatSize(bytes) {
+      if (!bytes) return "";
+      if (bytes >= 1048576) return `${(bytes / 1048576).toFixed(1)} MB`;
+      return `${Math.max(1, Math.round(bytes / 1024))} KB`;
     }
 
     function formatStamp(ms) {
@@ -732,8 +946,7 @@
     }
 
     function formatDateOffset(daysAgo) {
-      const nowMs = Date.now() - daysAgo * 86400000;
-      return formatStamp(nowMs).date;
+      return formatStamp(Date.now() - daysAgo * 86400000).date;
     }
 
     function getLastReadMap() {
@@ -795,17 +1008,62 @@
       showToast(`Copied ${text.length.toLocaleString()} chars`);
     }
 
-    // Parsing
-    function parseDump(raw) {
+    // --- Parsing (.jsonl preferred, .txt fallback) ---
+    function formatRawLine(m, ch) {
+      const st = m.ms ? formatStamp(m.ms).full : "";
+      const topic = m.topic ? ` [${m.topic}]` : "";
+      const reply = m.replyTo ? ` [replying to #${m.replyTo}]` : "";
+      const fileStr = m.file ? `\n[Attachment: ${m.file.name} (${formatSize(m.file.size)})]` : "";
+      return `[${st}]${topic} #${m.id ?? "?"} (${m.sender || ch})${reply}: ${m.body}${fileStr}`;
+    }
+
+    function parseJsonl(raw, ch) {
+      const items = [];
+      const topics = new Set();
+      const map = new Map();
+      const children = new Map();
+
+      for (const line of raw.split(/\r?\n/)) {
+        const s = line.trim();
+        if (!s) continue;
+        try {
+          const rec = JSON.parse(s);
+          const ms = rec.ts ? Date.parse(rec.ts) : null;
+          const topic = rec.topic || "";
+          if (topic) topics.add(topic);
+          const obj = {
+            ms: Number.isNaN(ms) ? null : ms,
+            topic,
+            id: rec.id ?? null,
+            sender: rec.sender || ch,
+            replyTo: rec.reply_to ?? null,
+            body: rec.text || "",
+            file: rec.file || null,
+            reactions: rec.reactions || 0,
+            raw: "",
+          };
+          obj.raw = formatRawLine(obj, ch);
+          items.push(obj);
+          if (obj.id !== null) map.set(obj.id, obj);
+          if (obj.replyTo !== null && obj.id !== null) {
+            if (!children.has(obj.replyTo)) children.set(obj.replyTo, []);
+            children.get(obj.replyTo).push(obj);
+          }
+        } catch {}
+      }
+      return { items, topics: Array.from(topics).sort(), map, children };
+    }
+
+    function parseTxt(raw, ch) {
       const blocks = raw.split(/\r?\n-{40}\r?\n/);
       const items = [];
       const topics = new Set();
       const map = new Map();
+      const children = new Map();
 
       for (const block of blocks) {
         const text = block.trim();
         if (!text) continue;
-
         const m = text.match(HEADER_RE);
         if (m) {
           const [y, mo, d] = m[1].split("-").map(Number);
@@ -813,75 +1071,342 @@
           const ms = Date.UTC(y, mo - 1, d, hh, mm);
           const topic = m[3] || "";
           const id = parseInt(m[4], 10);
-          const sender = m[5] || "";
+          const sender = m[5] || ch;
           const replyTo = m[6] ? parseInt(m[6], 10) : null;
           const body = m[7] || "";
           if (topic) topics.add(topic);
-
-          const obj = { ms, topic, id, sender, replyTo, body, raw: text };
+          const obj = { ms, topic, id, sender, replyTo, body, file: null, reactions: 0, raw: text };
           items.push(obj);
           map.set(id, obj);
-        } else {
-          const old = text.match(/^\[(\d{4}-\d{2}-\d{2})(?: (\d{2}:\d{2}))?\]/);
-          let ms = null;
-          if (old) {
-            const [y, mo, d] = old[1].split("-").map(Number);
-            const [hh, mm] = old[2] ? old[2].split(":").map(Number) : [0, 0];
-            ms = Date.UTC(y, mo - 1, d, hh, mm);
+          if (replyTo !== null) {
+            if (!children.has(replyTo)) children.set(replyTo, []);
+            children.get(replyTo).push(obj);
           }
-          items.push({ ms, topic: "", id: null, sender: "", replyTo: null, body: text, raw: text });
+        } else {
+          items.push({ ms: null, topic: "", id: null, sender: ch, replyTo: null, body: text, file: null, reactions: 0, raw: text });
         }
       }
-
-      return { items, topics: Array.from(topics).sort(), map };
+      return { items, topics: Array.from(topics).sort(), map, children };
     }
 
-    function populateTopics(topics) {
-      topicEl.innerHTML = '<option value="">All Topics</option>';
-      if (topics.length > 0) {
-        for (const t of topics) {
-          const opt = document.createElement("option");
-          opt.value = t;
-          opt.textContent = t;
-          topicEl.appendChild(opt);
+    async function fetchChannelData(ch, forceNetwork = false) {
+      if (!forceNetwork) {
+        const cached = await idbGet(ch);
+        if (cached && cached.raw) {
+          return { raw: cached.raw, format: cached.format, fromCache: true };
         }
-        topicWrapEl.style.display = "block";
-      } else {
-        topicWrapEl.style.display = "none";
+      }
+      const q = `?t=${Date.now()}`;
+      let res = await fetch(`dumps/${ch}.jsonl${q}`);
+      let format = "jsonl";
+      if (!res.ok) {
+        res = await fetch(`dumps/${ch}.txt${q}`);
+        format = "txt";
+      }
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const raw = await res.text();
+      await idbSet({ key: ch, format, raw, savedAt: Date.now() });
+      return { raw, format, fromCache: false };
+    }
+
+    // --- Links & Builds Vault ---
+    function classifyUrl(url) {
+      if (BUILD_EXT_RE.test(url)) return "builds";
+      if (CLOUD_HOST_RE.test(url)) return "cloud";
+      if (/github\.com/i.test(url)) return "github";
+      if (/t\.me\//i.test(url)) return "telegram";
+      return "other";
+    }
+
+    function extractVaultItems(messages) {
+      const entries = [];
+      for (const m of messages) {
+        if (m.file) {
+          entries.push({
+            cat: "builds",
+            kind: "Telegram File",
+            title: `${m.file.name} (${formatSize(m.file.size)})`,
+            url: null,
+            msg: m,
+          });
+        }
+        URL_RE.lastIndex = 0;
+        let match;
+        const seenInMsg = new Set();
+        while ((match = URL_RE.exec(m.body)) !== null) {
+          let rawUrl = (match[2] || match[1]).trim().replace(/[.,;:!?)]+$/, "");
+          const href = rawUrl.startsWith("http") ? rawUrl : `https://${rawUrl}`;
+          if (seenInMsg.has(href)) continue;
+          seenInMsg.add(href);
+          entries.push({
+            cat: classifyUrl(href),
+            kind: classifyUrl(href).toUpperCase(),
+            title: rawUrl,
+            url: href,
+            msg: m,
+          });
+        }
+      }
+      return entries.reverse(); // Newest builds/links first
+    }
+
+    function renderVault() {
+      const items = activeVaultCat === "all"
+        ? currentVaultItems
+        : currentVaultItems.filter((it) => it.cat === activeVaultCat);
+
+      vaultListEl.innerHTML = "";
+      if (!items.length) {
+        vaultListEl.innerHTML = `<div class="empty-state">No links or build files found in the current filter.</div>`;
+        return;
+      }
+
+      const frag = document.createDocumentFragment();
+      const cap = Math.min(items.length, 250);
+      for (let i = 0; i < cap; i++) {
+        const it = items[i];
+        const m = it.msg;
+        const stamp = m.ms ? `${formatStamp(m.ms).full} ${useIST ? "IST" : "UTC"}` : "";
+        const card = document.createElement("div");
+        card.className = "vault-item";
+        const snippet = m.body.length > 180 ? m.body.slice(0, 180) + "…" : m.body;
+
+        card.innerHTML = `
+          <div class="msg-head">
+            <span class="pill-tag">${escapeHtml(it.kind)}</span>
+            <span class="msg-sender">${escapeHtml(m.sender)}</span>
+            ${m.topic ? `<span class="pill-tag">${escapeHtml(m.topic)}</span>` : ""}
+            ${m.id !== null ? `<span>#${m.id}</span>` : ""}
+            <span>${stamp}</span>
+          </div>
+          ${it.url
+            ? `<a class="vault-title" href="${escapeHtml(it.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(it.title)}</a>`
+            : `<div class="vault-title" style="color:var(--text);">📦 ${escapeHtml(it.title)}</div>`
+          }
+          ${snippet ? `<div class="vault-context">${escapeHtml(snippet)}</div>` : ""}
+          <div class="msg-actions">
+            ${it.url ? `<button type="button" class="secondary mini v-copy">Copy Link</button>` : ""}
+            ${m.id !== null ? `<button type="button" class="secondary mini v-jump">Jump to #${m.id}</button>` : ""}
+          </div>
+        `;
+
+        const copyLinkBtn = card.querySelector(".v-copy");
+        if (copyLinkBtn) copyLinkBtn.addEventListener("click", () => copyToClipboard(it.url, copyLinkBtn));
+
+        const jumpBtn = card.querySelector(".v-jump");
+        if (jumpBtn) jumpBtn.addEventListener("click", () => jumpToMessage(m.id));
+
+        frag.appendChild(card);
+      }
+      vaultListEl.appendChild(frag);
+      if (items.length > cap) {
+        const note = document.createElement("div");
+        note.className = "empty-state";
+        note.textContent = `Showing latest ${cap} of ${items.length} vault items. Narrow your filter to see older links.`;
+        vaultListEl.appendChild(note);
       }
     }
 
-    function updateFreshness() {
-      const ch = channelEl.value;
-      const savedId = getLastReadMap()[ch];
-      const parts = [];
-      if (latestMsgMs) {
-        parts.push(`Latest: ${formatStamp(latestMsgMs).full} ${useIST ? "IST" : "UTC"}${latestMsgId ? ` (#${latestMsgId})` : ""}`);
+    // --- Full Thread Trees + Click-to-Jump ---
+    function getThreadRoot(id) {
+      let cur = msgById.get(id);
+      const seen = new Set();
+      while (cur && cur.replyTo && msgById.has(cur.replyTo) && !seen.has(cur.replyTo)) {
+        seen.add(cur.id);
+        cur = msgById.get(cur.replyTo);
       }
-      if (savedId) {
-        const unread = parsedMessages.filter((m) => m.id !== null && m.id > savedId).length;
-        parts.push(`Last read: #${savedId} (${unread} unread)`);
-      }
-      freshnessEl.textContent = parts.join(" · ");
+      return cur;
     }
 
+    function collectTree(root) {
+      const list = [];
+      const visited = new Set();
+      function walk(node, depth) {
+        if (!node || visited.has(node.id)) return;
+        visited.add(node.id);
+        list.push({ node, depth });
+        const kids = childrenById.get(node.id) || [];
+        kids.sort((a, b) => (a.id || 0) - (b.id || 0));
+        for (const k of kids) walk(k, Math.min(depth + 1, 5));
+      }
+      walk(root, 0);
+      return list;
+    }
+
+    function openThreadModal(focusId) {
+      const root = getThreadRoot(focusId);
+      if (!root) return showToast(`Message #${focusId} not found in dump`);
+      const tree = collectTree(root);
+      threadTitle.textContent = `Thread from #${root.id} (${tree.length} msgs)`;
+      threadBody.innerHTML = "";
+      currentThreadText = tree.map((t) => t.node.raw).join(`\n${SEP}\n`);
+
+      for (const { node, depth } of tree) {
+        const wrap = document.createElement("div");
+        wrap.className = `tree-node${node.id === focusId ? " focus" : ""}`;
+        wrap.style.marginLeft = `${depth * 14}px`;
+
+        const stamp = node.ms ? `${formatStamp(node.ms).full} ${useIST ? "IST" : "UTC"}` : "";
+        wrap.innerHTML = `
+          <div class="msg-card">
+            <div class="msg-head">
+              <span class="msg-sender">${escapeHtml(node.sender)}</span>
+              <span>#${node.id}</span>
+              <span>${stamp}</span>
+              ${node.reactions ? `<span class="pill-rx">🔥 ${node.reactions}</span>` : ""}
+            </div>
+            ${node.file ? `<div class="msg-file">📦 ${escapeHtml(node.file.name)} (${formatSize(node.file.size)})</div>` : ""}
+            <div class="msg-body">${formatBodyHtml(node.body, [])}</div>
+          </div>
+        `;
+        threadBody.appendChild(wrap);
+      }
+      threadModal.classList.add("open");
+    }
+
+    function jumpToMessage(targetId) {
+      const idx = currentFiltered.findIndex((m) => m.id === targetId);
+      if (idx === -1) {
+        // Message exists outside current filter — open its full thread tree directly
+        if (msgById.has(targetId)) {
+          openThreadModal(targetId);
+        } else {
+          showToast(`#${targetId} is older than this dump's start date`);
+        }
+        return;
+      }
+      setView("cards");
+      while (renderedCardsCount <= idx) renderCards(false);
+      const card = cardsViewEl.querySelector(`[data-msgid="${targetId}"]`);
+      if (card) {
+        card.scrollIntoView({ behavior: "smooth", block: "center" });
+        card.classList.remove("flash");
+        void card.offsetWidth;
+        card.classList.add("flash");
+        setTimeout(() => card.classList.remove("flash"), 1600);
+      }
+    }
+
+    // --- Cards Rendering ---
+    function formatBodyHtml(body, highlightTerms) {
+      let html = escapeHtml(body);
+      html = html.replace(URL_RE, (full, _g1, tme) => {
+        const clean = (tme || full).trim();
+        const lead = full.startsWith(" ") ? " " : "";
+        const href = clean.startsWith("http") ? clean : `https://${clean}`;
+        return `${lead}<a href="${href}" target="_blank" rel="noopener noreferrer">${clean}</a>`;
+      });
+      if (highlightTerms.length) {
+        const escaped = highlightTerms.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
+        if (escaped) {
+          const re = new RegExp(`(${escaped})`, "gi");
+          html = html.replace(/(<[^>]+>)|([^<]+)/g, (m, tag, txt) => (tag ? tag : txt.replace(re, "<mark>$1</mark>")));
+        }
+      }
+      return html;
+    }
+
+    function renderCards(reset = true) {
+      if (reset) {
+        cardsViewEl.innerHTML = "";
+        renderedCardsCount = 0;
+      }
+      if (!currentFiltered.length) {
+        cardsViewEl.innerHTML = `<div class="empty-state">${parsedMessages.length ? "No messages match your current filter." : "No messages loaded."}</div>`;
+        return;
+      }
+
+      const oldBtn = cardsViewEl.querySelector(".load-more-btn");
+      if (oldBtn) oldBtn.remove();
+
+      const terms = !regexModeEl.checked
+        ? keywordEl.value.split(",").map((t) => t.trim()).filter(Boolean)
+        : [];
+      const end = Math.min(renderedCardsCount + CARDS_PAGE_SIZE, currentFiltered.length);
+      const frag = document.createDocumentFragment();
+
+      for (let i = renderedCardsCount; i < end; i++) {
+        const m = currentFiltered[i];
+        const card = document.createElement("div");
+        card.className = "msg-card";
+        if (m.id !== null) card.dataset.msgid = String(m.id);
+
+        const stamp = m.ms ? `${formatStamp(m.ms).full} ${useIST ? "IST" : "UTC"}` : "";
+        const hasThread = Boolean(
+          (m.replyTo && msgById.has(m.replyTo)) || (m.id !== null && childrenById.has(m.id))
+        );
+
+        let replyBtnHtml = "";
+        if (m.replyTo) {
+          const parent = msgById.get(m.replyTo);
+          const snippet = parent ? ` — ${escapeHtml(parent.body.slice(0, 75))}${parent.body.length > 75 ? "…" : ""}` : "";
+          replyBtnHtml = `<button type="button" class="msg-reply" data-jump="${m.replyTo}">↩ Replying to #${m.replyTo}${snippet}</button>`;
+        }
+
+        card.innerHTML = `
+          <div class="msg-head">
+            <span class="msg-sender">${escapeHtml(m.sender)}</span>
+            ${m.topic ? `<span class="pill-tag">${escapeHtml(m.topic)}</span>` : ""}
+            ${m.id !== null ? `<span>#${m.id}</span>` : ""}
+            <span>${stamp}</span>
+            ${m.reactions ? `<span class="pill-rx">🔥 ${m.reactions}</span>` : ""}
+          </div>
+          ${replyBtnHtml}
+          ${m.file ? `<div class="msg-file">📦 ${escapeHtml(m.file.name)} (${formatSize(m.file.size)})</div>` : ""}
+          <div class="msg-body">${formatBodyHtml(m.body, terms)}</div>
+          <div class="msg-actions">
+            ${hasThread ? `<button type="button" class="secondary mini thread-btn">View Thread</button>` : ""}
+            ${m.id !== null ? `<button type="button" class="secondary mini start-here-btn">Start from #${m.id}</button>` : ""}
+            <button type="button" class="secondary mini copy-one-btn">Copy</button>
+          </div>
+        `;
+
+        const jumpEl = card.querySelector(".msg-reply");
+        if (jumpEl) jumpEl.addEventListener("click", () => jumpToMessage(m.replyTo));
+
+        const threadBtn = card.querySelector(".thread-btn");
+        if (threadBtn) threadBtn.addEventListener("click", () => openThreadModal(m.id));
+
+        const startHereBtn = card.querySelector(".start-here-btn");
+        if (startHereBtn) {
+          startHereBtn.addEventListener("click", () => {
+            startIdEl.value = String(m.id);
+            endIdEl.value = "";
+            setMode("id");
+            showToast(`Filtering from #${m.id} to latest`);
+          });
+        }
+
+        const copyOneBtn = card.querySelector(".copy-one-btn");
+        copyOneBtn.addEventListener("click", () => copyToClipboard(m.raw, copyOneBtn));
+
+        frag.appendChild(card);
+      }
+
+      cardsViewEl.appendChild(frag);
+      renderedCardsCount = end;
+
+      if (renderedCardsCount < currentFiltered.length) {
+        const moreBtn = document.createElement("button");
+        moreBtn.type = "button";
+        moreBtn.className = "secondary load-more-btn";
+        moreBtn.textContent = `Load more (${currentFiltered.length - renderedCardsCount} remaining)`;
+        moreBtn.addEventListener("click", () => renderCards(false));
+        cardsViewEl.appendChild(moreBtn);
+      }
+    }
+
+    // --- Core Filter Pipeline ---
     function buildMatcher(input, isRegex) {
       const trimmed = input.trim();
       if (!trimmed) return null;
       if (isRegex) {
-        try {
-          const re = new RegExp(trimmed, "i");
-          return (s) => re.test(s);
-        } catch {
-          return null;
-        }
+        try { const re = new RegExp(trimmed, "i"); return (s) => re.test(s); }
+        catch { return null; }
       }
       const terms = trimmed.split(",").map((t) => t.trim().toLowerCase()).filter(Boolean);
       if (!terms.length) return null;
-      return (s) => {
-        const low = s.toLowerCase();
-        return terms.some((t) => low.includes(t));
-      };
+      return (s) => { const low = s.toLowerCase(); return terms.some((t) => low.includes(t)); };
     }
 
     function buildChunks(messages, joiner, maxChars, prefix) {
@@ -889,7 +1414,6 @@
       const chunks = [];
       let buf = [];
       let len = prefix.length;
-
       for (const m of messages) {
         const addLen = m.raw.length + (buf.length ? joiner.length : 0);
         if (buf.length && len + addLen > maxChars) {
@@ -916,120 +1440,19 @@
       }
       const label = document.createElement("span");
       label.style.cssText = "font-size:0.8rem;color:var(--muted);width:100%;";
-      label.textContent = `Split into ${currentChunks.length} clean chunks (never cuts mid-message):`;
+      label.textContent = `Split into ${currentChunks.length} clean chunks:`;
       chunkBarEl.appendChild(label);
-
       currentChunks.forEach((chunkText, i) => {
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "secondary mini";
-        btn.textContent = `Copy Part ${i + 1}/${currentChunks.length} (~${Math.round(chunkText.length / 4000)}k tok)`;
+        btn.textContent = `Part ${i + 1}/${currentChunks.length} (~${Math.round(chunkText.length / 4000)}k tok)`;
         btn.addEventListener("click", () => copyToClipboard(chunkText, btn));
         chunkBarEl.appendChild(btn);
       });
       chunkBarEl.classList.add("visible");
     }
 
-    // Cards Rendering (Paginated for mobile speed)
-    function formatBodyHtml(body, highlightTerms) {
-      let html = escapeHtml(body);
-      // Linkify URLs safely
-      html = html.replace(URL_RE, (url) => {
-        const href = url.startsWith("http") ? url : `https://${url}`;
-        return `<a href="${href}" target="_blank" rel="noopener noreferrer">${url}</a>`;
-      });
-      // Highlight keyword terms outside HTML tags
-      if (highlightTerms.length) {
-        const escaped = highlightTerms.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
-        if (escaped) {
-          const re = new RegExp(`(${escaped})`, "gi");
-          html = html.replace(/(<[^>]+>)|([^<]+)/g, (match, tag, text) => {
-            if (tag) return tag;
-            return text.replace(re, "<mark>$1</mark>");
-          });
-        }
-      }
-      return html;
-    }
-
-    function renderCards(reset = true) {
-      if (reset) {
-        cardsViewEl.innerHTML = "";
-        renderedCardsCount = 0;
-      }
-      if (!currentFiltered.length) {
-        cardsViewEl.innerHTML = `<div class="empty-state">${parsedMessages.length ? "No messages match your current filter." : "No messages loaded."}</div>`;
-        return;
-      }
-
-      const oldLoadBtn = cardsViewEl.querySelector(".load-more-btn");
-      if (oldLoadBtn) oldLoadBtn.remove();
-
-      const terms = !regexModeEl.checked
-        ? keywordEl.value.split(",").map((t) => t.trim()).filter(Boolean)
-        : [];
-
-      const end = Math.min(renderedCardsCount + CARDS_PAGE_SIZE, currentFiltered.length);
-      const frag = document.createDocumentFragment();
-
-      for (let i = renderedCardsCount; i < end; i++) {
-        const m = currentFiltered[i];
-        const card = document.createElement("div");
-        card.className = "msg-card";
-
-        const stamp = m.ms ? `${formatStamp(m.ms).full} ${useIST ? "IST" : "UTC"}` : "";
-        let replyHtml = "";
-        if (m.replyTo) {
-          const parent = msgById.get(m.replyTo);
-          const snippet = parent ? ` — ${escapeHtml(parent.body.slice(0, 80))}${parent.body.length > 80 ? "…" : ""}` : "";
-          replyHtml = `<div class="msg-reply">Replying to #${m.replyTo}${snippet}</div>`;
-        }
-
-        card.innerHTML = `
-          <div class="msg-head">
-            <span class="msg-sender">${escapeHtml(m.sender || channelEl.value)}</span>
-            ${m.topic ? `<span class="msg-topic">${escapeHtml(m.topic)}</span>` : ""}
-            ${m.id !== null ? `<span>#${m.id}</span>` : ""}
-            <span>${stamp}</span>
-          </div>
-          ${replyHtml}
-          <div class="msg-body">${formatBodyHtml(m.body, terms)}</div>
-          <div class="msg-actions">
-            ${m.id !== null ? `<button type="button" class="secondary mini start-here-btn">Start from #${m.id}</button>` : ""}
-            <button type="button" class="secondary mini copy-one-btn">Copy</button>
-          </div>
-        `;
-
-        const copyOneBtn = card.querySelector(".copy-one-btn");
-        copyOneBtn.addEventListener("click", () => copyToClipboard(m.raw, copyOneBtn));
-
-        const startHereBtn = card.querySelector(".start-here-btn");
-        if (startHereBtn) {
-          startHereBtn.addEventListener("click", () => {
-            startIdEl.value = String(m.id);
-            endIdEl.value = "";
-            setMode("id");
-            showToast(`Filtering from #${m.id} to latest`);
-          });
-        }
-
-        frag.appendChild(card);
-      }
-
-      cardsViewEl.appendChild(frag);
-      renderedCardsCount = end;
-
-      if (renderedCardsCount < currentFiltered.length) {
-        const moreBtn = document.createElement("button");
-        moreBtn.type = "button";
-        moreBtn.className = "secondary load-more-btn";
-        moreBtn.textContent = `Load more (${currentFiltered.length - renderedCardsCount} remaining)`;
-        moreBtn.addEventListener("click", () => renderCards(false));
-        cardsViewEl.appendChild(moreBtn);
-      }
-    }
-
-    // Core Filtering
     function applyFilters() {
       dateErrorEl.style.display = "none";
       idErrorEl.style.display = "none";
@@ -1043,7 +1466,6 @@
       const linksOnly = linksOnlyEl.checked;
       const pullThreads = expandThreadsEl.checked;
 
-      // 1. Apply Range Mode first
       let pool = parsedMessages;
       let rangeDesc = "All messages";
 
@@ -1093,20 +1515,22 @@
         }
       }
 
-      // 2. Apply Content Filters (Topic, Keyword, Exclude, Sender, Links)
-      const hasNarrowFilter = Boolean(incMatch || senderTerm || linksOnly);
+      const hasNarrow = Boolean(incMatch || senderTerm || linksOnly);
       let matched = pool.filter((m) => {
         if (topic && m.topic !== topic) return false;
         if (excMatch && excMatch(m.raw)) return false;
         if (senderTerm && !m.sender.toLowerCase().includes(senderTerm)) return false;
-        if (linksOnly && !URL_RE.test(m.body)) return false;
-        URL_RE.lastIndex = 0;
+        if (linksOnly) {
+          URL_RE.lastIndex = 0;
+          const hasUrl = URL_RE.test(m.body);
+          URL_RE.lastIndex = 0;
+          if (!hasUrl && !m.file) return false;
+        }
         if (incMatch && !incMatch(m.raw)) return false;
         return true;
       });
 
-      // 3. Optional Thread Context Expansion (pull parent & direct replies)
-      if (pullThreads && hasNarrowFilter && matched.length > 0 && matched.length < parsedMessages.length) {
+      if (pullThreads && hasNarrow && matched.length > 0 && matched.length < parsedMessages.length) {
         const keepIds = new Set(matched.map((m) => m.id).filter((id) => id !== null));
         for (const m of matched) {
           if (m.replyTo && msgById.has(m.replyTo)) keepIds.add(m.replyTo);
@@ -1117,14 +1541,20 @@
         matched = pool.filter((m) => (m.id !== null ? keepIds.has(m.id) : matched.includes(m)));
       }
 
-      // 4. Apply Last N cap if in Last N mode
       if (activeMode === "last") {
         const lastN = parseInt(lastNEl.value, 10) || 0;
         if (lastN > 0 && matched.length > lastN) matched = matched.slice(-lastN);
         rangeDesc = lastN > 0 ? `Last ${lastN}` : "All messages";
       }
 
+      const sortMode = sortByEl.value;
+      if (sortMode === "newest") matched = matched.slice().reverse();
+      else if (sortMode === "reactions") matched = matched.slice().sort((a, b) => (b.reactions || 0) - (a.reactions || 0));
+
       currentFiltered = matched;
+      currentVaultItems = extractVaultItems(matched);
+      vaultCountEl.textContent = String(currentVaultItems.length);
+
       const joiner = includeSepEl.checked ? `\n${SEP}\n` : "\n\n";
       const prefix = getPromptPrefix();
       const rawJoined = matched.map((m) => m.raw).join(joiner);
@@ -1139,7 +1569,6 @@
       copyMiniBtn.disabled = disabled;
       downloadBtn.disabled = disabled;
 
-      // Update Raw preview
       if (!fullFilteredText) {
         outputEl.value = "";
         outputEl.placeholder = hasError ? "Fix the filter error above." : "No messages match your current filter.";
@@ -1154,6 +1583,7 @@
       }
 
       if (activeView === "cards") renderCards(true);
+      else if (activeView === "vault") renderVault();
 
       const chars = fullFilteredText.length.toLocaleString();
       const estTokens = Math.round(fullFilteredText.length / 4).toLocaleString();
@@ -1163,65 +1593,147 @@
       }
     }
 
-    async function loadChannel(onLoaded) {
+    function applyParsed(ch, parsed, sourceTag) {
+      parsedMessages = parsed.items;
+      msgById = parsed.map;
+      childrenById = parsed.children;
+
+      latestMsgId = null;
+      latestMsgMs = null;
+      for (let i = parsed.items.length - 1; i >= 0; i--) {
+        if (parsed.items[i].id !== null && latestMsgId === null) latestMsgId = parsed.items[i].id;
+        if (parsed.items[i].ms && latestMsgMs === null) latestMsgMs = parsed.items[i].ms;
+        if (latestMsgId !== null && latestMsgMs !== null) break;
+      }
+
+      topicEl.innerHTML = '<option value="">All Topics</option>';
+      if (parsed.topics.length) {
+        for (const t of parsed.topics) {
+          const opt = document.createElement("option");
+          opt.value = t;
+          opt.textContent = t;
+          topicEl.appendChild(opt);
+        }
+        topicWrapEl.style.display = "block";
+      } else {
+        topicWrapEl.style.display = "none";
+      }
+
+      const savedId = getLastReadMap()[ch];
+      const parts = [];
+      if (latestMsgMs) {
+        parts.push(`Latest: ${formatStamp(latestMsgMs).full} ${useIST ? "IST" : "UTC"}${latestMsgId ? ` (#${latestMsgId})` : ""}`);
+      }
+      if (savedId) {
+        const unread = parsedMessages.filter((m) => m.id !== null && m.id > savedId).length;
+        parts.push(`Last read: #${savedId} (${unread} unread)`);
+      }
+      parts.push(sourceTag);
+      freshnessEl.textContent = parts.join(" · ");
+    }
+
+    async function loadChannel(forceNetwork = false, onLoaded = null) {
       const ch = channelEl.value;
-      statusEl.textContent = `Fetching dumps/${ch}.txt…`;
+      statusEl.textContent = forceNetwork ? `Refreshing ${ch}…` : `Loading ${ch}…`;
       statsEl.textContent = "Loading…";
-      freshnessEl.textContent = "";
-      cardsViewEl.innerHTML = `<div class="empty-state">Loading dumps/${ch}.txt…</div>`;
-      outputEl.value = "";
-      fullFilteredText = "";
 
       try {
-        const res = await fetch(`dumps/${ch}.txt?t=${Date.now()}`);
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const text = await res.text();
-        const { items, topics, map } = parseDump(text);
-        parsedMessages = items;
-        msgById = map;
-
-        latestMsgId = null;
-        latestMsgMs = null;
-        for (let i = items.length - 1; i >= 0; i--) {
-          if (items[i].id !== null && latestMsgId === null) latestMsgId = items[i].id;
-          if (items[i].ms && latestMsgMs === null) latestMsgMs = items[i].ms;
-          if (latestMsgId !== null && latestMsgMs !== null) break;
-        }
-
-        populateTopics(topics);
-        updateFreshness();
+        const { raw, format, fromCache } = await fetchChannelData(ch, forceNetwork);
+        const parsed = format === "jsonl" ? parseJsonl(raw, ch) : parseTxt(raw, ch);
+        applyParsed(ch, parsed, `${format.toUpperCase()} · ${fromCache ? "Cached" : "Live"}`);
         if (onLoaded) onLoaded();
         applyFilters();
+
+        // If served from IndexedDB cache, silently refresh in background
+        if (fromCache && !forceNetwork) {
+          fetchChannelData(ch, true).then((fresh) => {
+            if (channelEl.value === ch && fresh.raw.length !== raw.length) {
+              const reparsed = fresh.format === "jsonl" ? parseJsonl(fresh.raw, ch) : parseTxt(fresh.raw, ch);
+              applyParsed(ch, reparsed, `${fresh.format.toUpperCase()} · Live`);
+              applyFilters();
+              showToast(`Updated ${ch} with newer dump`);
+            }
+          }).catch(() => {});
+        }
       } catch (err) {
         parsedMessages = [];
         msgById = new Map();
-        latestMsgId = null;
-        latestMsgMs = null;
-        populateTopics([]);
-        updateFreshness();
-        cardsViewEl.innerHTML = `<div class="empty-state">Could not load dumps/${ch}.txt (${escapeHtml(err.message)}).</div>`;
+        childrenById = new Map();
+        cardsViewEl.innerHTML = `<div class="empty-state">Could not load ${escapeHtml(ch)} (${escapeHtml(err.message)}).</div>`;
         statsEl.textContent = "0 msgs";
         statusEl.textContent = `Load error: ${err.message}`;
       }
     }
 
-    // Multi-Channel Unread Scanner
+    // --- GitHub Actions Trigger ---
+    async function triggerWorkflow(workflowFile, label) {
+      const token = localStorage.getItem(KEYS.ghToken);
+      if (!token) {
+        syncStatusBox.textContent = "Save your GitHub Fine-Grained Token first.";
+        return;
+      }
+      clearInterval(pollTimer);
+      syncStatusBox.textContent = `Dispatching ${label}…`;
+
+      try {
+        const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${workflowFile}/dispatches`, {
+          method: "POST",
+          headers: {
+            Authorization: `Bearer ${token}`,
+            Accept: "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2022-11-28",
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ ref: "main" }),
+        });
+        if (!res.ok) throw new Error(`GitHub API ${res.status} — check token Actions:write scope`);
+
+        syncStatusBox.textContent = `${label} triggered! Polling status…`;
+        let tries = 0;
+        pollTimer = setInterval(async () => {
+          tries++;
+          try {
+            const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${workflowFile}/runs?per_page=1`, {
+              headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" },
+            });
+            if (!r.ok) return;
+            const data = await r.json();
+            const run = data.workflow_runs && data.workflow_runs[0];
+            if (!run) return;
+            syncStatusBox.textContent = `${label}: ${run.status}${run.conclusion ? ` (${run.conclusion})` : ""} · Run #${run.run_number}`;
+            if (run.status === "completed") {
+              clearInterval(pollTimer);
+              if (run.conclusion === "success") {
+                syncStatusBox.textContent += " — Waiting 25s for GitHub Pages deploy, then reloading…";
+                setTimeout(() => {
+                  loadChannel(true);
+                  showToast("Reloaded fresh dump from GitHub");
+                }, 25000);
+              }
+            }
+          } catch {}
+          if (tries > 40) clearInterval(pollTimer);
+        }, 5000);
+      } catch (err) {
+        syncStatusBox.textContent = `Error: ${err.message}`;
+      }
+    }
+
+    // --- Unread Scanner ---
     async function scanAllChannels() {
       scanAllBtn.disabled = true;
       scanAllBtn.textContent = "Scanning…";
       scanStripEl.classList.add("visible");
       scanStripEl.innerHTML = `<span style="font-size:0.8rem;color:var(--muted);">Checking all ${CHANNELS.length} channels…</span>`;
-
       const lastReadMap = getLastReadMap();
+
       const results = await Promise.allSettled(
         CHANNELS.map(async (ch) => {
-          const res = await fetch(`dumps/${ch}.txt?t=${Date.now()}`);
-          if (!res.ok) throw new Error(`HTTP ${res.status}`);
-          const text = await res.text();
-          const { items } = parseDump(text);
+          const { raw, format } = await fetchChannelData(ch, true);
+          const { items } = format === "jsonl" ? parseJsonl(raw, ch) : parseTxt(raw, ch);
           const savedId = lastReadMap[ch] || 0;
           const unread = savedId ? items.filter((m) => m.id !== null && m.id > savedId).length : items.length;
-          return { ch, unread, total: items.length, savedId };
+          return { ch, unread, savedId };
         })
       );
 
@@ -1231,7 +1743,6 @@
         const pill = document.createElement("button");
         pill.type = "button";
         pill.className = "scan-pill";
-
         if (r.status === "fulfilled") {
           const { unread, savedId } = r.value;
           const label = savedId ? `+${unread}` : `${unread} all`;
@@ -1240,7 +1751,7 @@
             channelEl.value = ch;
             clearRangeInputs();
             topicEl.value = "";
-            loadChannel(() => {
+            loadChannel(false, () => {
               if (savedId && unread > 0) {
                 startIdEl.value = String(savedId + 1);
                 setMode("id");
@@ -1256,10 +1767,10 @@
       });
 
       scanAllBtn.disabled = false;
-      scanAllBtn.textContent = "Scan All Unread";
+      scanAllBtn.textContent = "Scan Unread";
     }
 
-    // Mode & View Switching
+    // --- View & Mode Controls ---
     function setMode(mode) {
       activeMode = mode;
       modeTabs.forEach((btn) => {
@@ -1275,9 +1786,11 @@
       activeView = view;
       document.querySelectorAll(".view-btn").forEach((b) => b.classList.toggle("active", b.dataset.view === view));
       cardsViewEl.classList.toggle("active", view === "cards");
+      vaultViewEl.classList.toggle("active", view === "vault");
       outputEl.style.display = view === "raw" ? "block" : "none";
       previewNoteEl.style.display = view === "raw" && fullFilteredText.length > PREVIEW_CAP ? "block" : "none";
       if (view === "cards") renderCards(true);
+      else if (view === "vault") renderVault();
     }
 
     function clearRangeInputs() {
@@ -1294,7 +1807,6 @@
       debounceTimer = setTimeout(applyFilters, 150);
     }
 
-    // Export (.txt / .md / .json)
     function downloadExport() {
       if (!currentFiltered.length) return;
       const fmt = exportFmtEl.value;
@@ -1304,10 +1816,11 @@
 
       if (fmt === "md") {
         mime = "text/markdown;charset=utf-8";
-        content = `# ${ch} Export (${currentFiltered.length} messages)\n\n` + currentFiltered.map((m) => {
+        content = `# ${ch} Export (${currentFiltered.length} msgs)\n\n` + currentFiltered.map((m) => {
           const st = m.ms ? `${formatStamp(m.ms).full} ${useIST ? "IST" : "UTC"}` : "";
           const topic = m.topic ? ` \`${m.topic}\`` : "";
-          return `### ${m.sender || ch}${topic} — #${m.id ?? "?"} (${st})\n\n${m.body}\n`;
+          const file = m.file ? `\n> Attachment: \`${m.file.name}\` (${formatSize(m.file.size)})\n` : "";
+          return `### ${m.sender}${topic} — #${m.id ?? "?"} (${st})\n${file}\n${m.body}\n`;
         }).join("\n---\n\n");
       } else if (fmt === "json") {
         mime = "application/json;charset=utf-8";
@@ -1317,6 +1830,8 @@
           topic: m.topic || null,
           sender: m.sender || null,
           reply_to: m.replyTo,
+          reactions: m.reactions,
+          file: m.file,
           text: m.body,
         })), null, 2);
       }
@@ -1331,43 +1846,16 @@
       showToast(`Downloaded ${ch}_export.${fmt}`);
     }
 
-    // URL Query State
-    function copyFilterLink() {
-      const params = new URLSearchParams();
-      params.set("ch", channelEl.value);
-      params.set("mode", activeMode);
-      if (topicEl.value) params.set("topic", topicEl.value);
-      if (keywordEl.value.trim()) params.set("q", keywordEl.value.trim());
-      if (activeMode === "date") {
-        if (startDateEl.value) params.set("sd", startDateEl.value);
-        if (endDateEl.value) params.set("ed", endDateEl.value);
-      } else if (activeMode === "id") {
-        if (startIdEl.value) params.set("sid", startIdEl.value);
-        if (endIdEl.value) params.set("eid", endIdEl.value);
-      } else {
-        params.set("n", lastNEl.value);
-      }
-      const url = `${location.origin}${location.pathname}?${params.toString()}`;
-      copyToClipboard(url, $("shareLinkBtn"));
-    }
-
-    function applyUrlParams() {
-      const p = new URLSearchParams(location.search);
-      if (p.has("ch") && CHANNELS.includes(p.get("ch"))) channelEl.value = p.get("ch");
-      if (p.has("q")) keywordEl.value = p.get("q");
-      if (p.has("sd")) startDateEl.value = p.get("sd");
-      if (p.has("ed")) endDateEl.value = p.get("ed");
-      if (p.has("sid")) startIdEl.value = p.get("sid");
-      if (p.has("eid")) endIdEl.value = p.get("eid");
-      if (p.has("n")) lastNEl.value = p.get("n");
-      const mode = p.get("mode");
-      if (mode && modePanels[mode]) activeMode = mode;
-      return p.get("topic") || "";
-    }
-
-    // Event Listeners
+    // --- Event Wiring ---
     modeTabs.forEach((b) => b.addEventListener("click", () => setMode(b.dataset.mode)));
     document.querySelectorAll(".view-btn").forEach((b) => b.addEventListener("click", () => setView(b.dataset.view)));
+    document.querySelectorAll("#vaultFilters button").forEach((b) => {
+      b.addEventListener("click", () => {
+        activeVaultCat = b.dataset.vcat;
+        document.querySelectorAll("#vaultFilters button").forEach((x) => x.classList.toggle("active", x === b));
+        renderVault();
+      });
+    });
 
     document.querySelectorAll("button.chip[data-days]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -1386,16 +1874,12 @@
       setMode("id");
     });
 
-    $("clearIdBtn").addEventListener("click", () => {
-      startIdEl.value = "";
-      endIdEl.value = "";
-      applyFilters();
-    });
+    $("clearIdBtn").addEventListener("click", () => { startIdEl.value = ""; endIdEl.value = ""; applyFilters(); });
 
     $("markReadBtn").addEventListener("click", () => {
-      if (latestMsgId === null) return showToast("No #ID available to mark");
+      if (latestMsgId === null) return showToast("No #ID available");
       setLastRead(channelEl.value, latestMsgId);
-      updateFreshness();
+      loadChannel(false);
       showToast(`Marked ${channelEl.value} read up to #${latestMsgId}`);
     });
 
@@ -1405,6 +1889,7 @@
       excludeKwEl.value = "";
       senderFilterEl.value = "";
       topicEl.value = "";
+      sortByEl.value = "chrono";
       regexModeEl.checked = false;
       linksOnlyEl.checked = false;
       lastNEl.value = "50";
@@ -1412,17 +1897,30 @@
       showToast("Filters reset");
     });
 
-    $("shareLinkBtn").addEventListener("click", copyFilterLink);
-    scanAllBtn.addEventListener("click", scanAllChannels);
-
-    tzBtn.addEventListener("click", () => {
-      useIST = !useIST;
-      applyTzUI();
-      updateFreshness();
-      applyFilters();
-      showToast(`Timestamps switched to ${useIST ? "IST" : "UTC"}`);
+    $("shareLinkBtn").addEventListener("click", () => {
+      const p = new URLSearchParams({ ch: channelEl.value, mode: activeMode });
+      if (topicEl.value) p.set("topic", topicEl.value);
+      if (keywordEl.value.trim()) p.set("q", keywordEl.value.trim());
+      if (activeMode === "date") {
+        if (startDateEl.value) p.set("sd", startDateEl.value);
+        if (endDateEl.value) p.set("ed", endDateEl.value);
+      } else if (activeMode === "id") {
+        if (startIdEl.value) p.set("sid", startIdEl.value);
+        if (endIdEl.value) p.set("eid", endIdEl.value);
+      } else {
+        p.set("n", lastNEl.value);
+      }
+      copyToClipboard(`${location.origin}${location.pathname}?${p.toString()}`, $("shareLinkBtn"));
     });
 
+    $("clearCacheBtn").addEventListener("click", async () => {
+      await idbClear();
+      showToast("IndexedDB cache cleared");
+      loadChannel(true);
+    });
+
+    scanAllBtn.addEventListener("click", scanAllChannels);
+    tzBtn.addEventListener("click", () => { useIST = !useIST; applyTzUI(); applyFilters(); });
     themeBtn.addEventListener("click", () => {
       theme = theme === "dark" ? "amoled" : theme === "amoled" ? "light" : "dark";
       applyTheme();
@@ -1432,7 +1930,6 @@
       customPromptWrapEl.style.display = promptPresetEl.value === "custom" ? "block" : "none";
       applyFilters();
     });
-
     customPromptEl.value = localStorage.getItem(KEYS.customPrompt) || "";
     customPromptEl.addEventListener("input", () => {
       localStorage.setItem(KEYS.customPrompt, customPromptEl.value);
@@ -1442,40 +1939,74 @@
     copyBtn.addEventListener("click", () => copyToClipboard(fullFilteredText, copyBtn));
     copyMiniBtn.addEventListener("click", () => copyToClipboard(fullFilteredText, copyMiniBtn));
     downloadBtn.addEventListener("click", downloadExport);
-    reloadBtn.addEventListener("click", () => loadChannel());
+    reloadBtn.addEventListener("click", () => loadChannel(true));
 
-    channelEl.addEventListener("change", () => {
-      clearRangeInputs();
-      topicEl.value = "";
-      loadChannel();
-    });
-
+    channelEl.addEventListener("change", () => { clearRangeInputs(); topicEl.value = ""; loadChannel(false); });
     [startDateEl, endDateEl, startIdEl, endIdEl].forEach((el) => el.addEventListener("input", applyFilters));
-    [lastNEl, topicEl, regexModeEl, linksOnlyEl, expandThreadsEl, includeSepEl, chunkSizeEl]
+    [lastNEl, topicEl, sortByEl, regexModeEl, linksOnlyEl, expandThreadsEl, includeSepEl, chunkSizeEl]
       .forEach((el) => el.addEventListener("change", applyFilters));
     [keywordEl, excludeKwEl, senderFilterEl].forEach((el) => el.addEventListener("input", scheduleFilter));
 
-    // Keyboard shortcuts (desktop)
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "/" && document.activeElement.tagName !== "INPUT" && document.activeElement.tagName !== "TEXTAREA") {
-        e.preventDefault();
-        keywordEl.focus();
-      } else if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === "c") {
-        e.preventDefault();
-        copyToClipboard(fullFilteredText, copyBtn);
-      }
+    // Modals
+    $("closeThreadBtn").addEventListener("click", () => threadModal.classList.remove("open"));
+    threadModal.addEventListener("click", (e) => { if (e.target === threadModal) threadModal.classList.remove("open"); });
+    copyThreadBtn.addEventListener("click", () => copyToClipboard(currentThreadText, copyThreadBtn));
+
+    $("openSyncBtn").addEventListener("click", () => {
+      ghTokenInput.value = localStorage.getItem(KEYS.ghToken) || "";
+      syncModal.classList.add("open");
+    });
+    $("closeSyncBtn").addEventListener("click", () => syncModal.classList.remove("open"));
+    syncModal.addEventListener("click", (e) => { if (e.target === syncModal) syncModal.classList.remove("open"); });
+    $("saveTokenBtn").addEventListener("click", () => {
+      const val = ghTokenInput.value.trim();
+      if (!val) return showToast("Paste a token first");
+      localStorage.setItem(KEYS.ghToken, val);
+      syncStatusBox.textContent = "Token saved locally on this device.";
+    });
+    $("clearTokenBtn").addEventListener("click", () => {
+      localStorage.removeItem(KEYS.ghToken);
+      ghTokenInput.value = "";
+      syncStatusBox.textContent = "Token removed.";
+    });
+    $("runSyncMainBtn").addEventListener("click", () => triggerWorkflow("sync.yml", "OxygenOS + MaxDumps"));
+    $("runSyncRn10pBtn").addEventListener("click", () => triggerWorkflow("sync_rn10p.yml", "RN10P"));
+
+    // PWA Registration & Install Prompt
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    }
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+      installBtn.style.display = "inline-block";
+    });
+    installBtn.addEventListener("click", async () => {
+      if (!deferredInstallPrompt) return;
+      deferredInstallPrompt.prompt();
+      await deferredInstallPrompt.userChoice;
+      deferredInstallPrompt = null;
+      installBtn.style.display = "none";
     });
 
     // Init
     applyTheme();
     applyTzUI();
     clearRangeInputs();
-    const initialTopic = applyUrlParams();
+    const p = new URLSearchParams(location.search);
+    if (p.has("ch") && CHANNELS.includes(p.get("ch"))) channelEl.value = p.get("ch");
+    if (p.has("q")) keywordEl.value = p.get("q");
+    if (p.has("sd")) startDateEl.value = p.get("sd");
+    if (p.has("ed")) endDateEl.value = p.get("ed");
+    if (p.has("sid")) startIdEl.value = p.get("sid");
+    if (p.has("eid")) endIdEl.value = p.get("eid");
+    if (p.has("n")) lastNEl.value = p.get("n");
+    if (p.has("mode") && modePanels[p.get("mode")]) activeMode = p.get("mode");
+    const initTopic = p.get("topic") || "";
+
     setMode(activeMode);
     setView("cards");
-    loadChannel(() => {
-      if (initialTopic) topicEl.value = initialTopic;
-    });
+    loadChannel(false, () => { if (initTopic) topicEl.value = initTopic; });
   </script>
 </body>
 </html>
