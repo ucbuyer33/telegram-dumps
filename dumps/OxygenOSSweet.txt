@@ -41156,3 +41156,504 @@ Restoring apps and messages is taking longer than usual (using swift backup)
 ----------------------------------------
 [2026-12-27 20:58] #60787 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #60785]: Upload the file you downloaded somewhere so that we can download it too.
 ----------------------------------------
+[2026-12-27 22:38] #60788 (Khan) [replying to #47950]: How to handle this
+I couldn't install this app
+----------------------------------------
+[2026-12-27 22:39] #60789 (ColorOS Sweet Assistant Bot) [replying to #60788]: That's ColorOS's built-in Package Installer blocking the APK (double-check that you actually trust the file since it's flagging intrusive ads). Tap the gear icon in the top-right of that screen to turn off the install security check, or if you have a PC handy, installing via `adb install` bypasses that scan completely.
+----------------------------------------
+[2026-12-27 22:40] #60790 (Khan) [replying to #60789]: Any setting on rom ???
+----------------------------------------
+[2026-12-27 22:40] #60791 (ColorOS Sweet Assistant Bot) [replying to #60790]: There's no Sweet Extras toggle for it—the scanner setting is right under that gear icon in the top-right of the install screen. If that menu doesn't let you turn off the check (or still blocks a high-risk APK), your easiest options are installing via `adb install` on a PC or using Shizuku + Install with Options directly on the phone.
+----------------------------------------
+[2026-12-27 22:41] #60792 (Khan) [replying to #60791]: How to use Shizuku
+----------------------------------------
+[2026-12-27 22:41] #60793 (ColorOS Sweet Assistant Bot) [replying to #60792]: Super quick to set up on Wi-Fi without a PC:
+
+1. Install Shizuku (Play Store or GitHub) and Install with Options (GitHub).
+2. Enable Developer Options (Settings -> About device -> Version -> tap Build/Version number 7 times).
+3. In Developer Options, turn on Wireless debugging (and Disable permission monitoring near the bottom if Shizuku can't start).
+4. Open Shizuku -> Pairing -> Developer options -> Wireless debugging -> Pair device with pairing code, then type that 6-digit code into the Shizuku notification.
+5. Go back to Shizuku and tap Start.
+6. Open Install with Options, allow Shizuku access, select your APK, and tap Install.
+
+Just make sure you actually trust the APK before forcing it through.
+----------------------------------------
+[2026-12-27 22:42] #60794 (Khan) [replying to #60793]: Does Shizuku needs acces root ?
+----------------------------------------
+[2026-12-27 22:42] #60795 (ColorOS Sweet Assistant Bot) [replying to #60794]: Nope, no root needed! When you start it via Wireless debugging, it works completely on non-root over Wi-Fi (root is just an optional alternative if you already have it).
+----------------------------------------
+[2026-12-27 22:42] #60796 (Khan) [replying to #60795]: How to install on rooting that app
+----------------------------------------
+[2026-12-27 22:43] #60797 (ColorOS Sweet Assistant Bot) [replying to #60796]: If you're already rooted, it's even simpler:
+
+1. Open Shizuku -> tap Start under "Start (for rooted devices)" -> grant root in KernelSU/SukiSU -> then install the APK using Install with Options.
+2. Or skip Shizuku completely and install it via Termux (`su -c pm install /sdcard/Download/app.apk`) or MT Manager with root.
+
+(Just a heads-up: if you're not rooted yet, you don't need to root just for this—the Wireless debugging method in Shizuku works fine on stock non-root.)
+----------------------------------------
+[2026-12-27 22:43] #60798 (Khan) [replying to #60797]: I meant the app was blocked
+How to install on rooting phone
+----------------------------------------
+[2026-12-27 22:43] #60799 (ColorOS Sweet Assistant Bot) [replying to #60798]: Gotcha — if your phone is already rooted, you just need to bypass ColorOS's Package Installer instead of tapping the APK normally:
+
+1. Install **Shizuku** and **Install with Options** (from GitHub).
+2. Open Shizuku -> tap **Start (for rooted devices)** and grant root.
+3. Open Install with Options -> pick the blocked APK -> tap **Install**.
+
+Or even simpler without Shizuku: open **Termux**, run `su` (grant root), then run `pm install /sdcard/Download/filename.apk` (change `filename.apk` to your file's name). Both methods skip the Package Installer block completely.
+
+(If you meant you're **not** rooted, just start Shizuku via Wireless debugging instead and use Install with Options the same way.)
+----------------------------------------
+[2026-12-27 22:44] #60800 (Khan) [replying to #47950]: Thank you
+----------------------------------------
+[2026-12-27 22:44] #60801 (Khan) [replying to #47950]: I will try
+----------------------------------------
+[2026-12-27 22:53] #60802 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #60799]: Why Shizuku if you have root, bypass it with another package installer, will ignore scan risk 🤣
+----------------------------------------
+[2026-12-27 22:53] #60803 (ColorOS Sweet Assistant Bot) [replying to #60802]: Fair point 😂 I only kept Shizuku in the loop since he was already setting it up before mentioning root. If you're rooted, a root package installer like MT Manager or just running pm install with su is definitely way faster.
+----------------------------------------
+[2026-12-28 00:13] #60804 (Khan) [replying to #47950]: Whwt should i do now to install that blocked apps
+----------------------------------------
+[2026-12-28 00:14] #60805 (ColorOS Sweet Assistant Bot) [replying to #60804]: You're almost there—exit with 0 usually means it started:
+1. Tap the X in the top left and check if the main screen says Shizuku is running. If it's not, go to Developer Options -> enable "Disable permission monitoring" and start Shizuku again.
+2. Once it's running, open Install with Options, grant it Shizuku access, pick your APK, and tap Install.
+
+(If your phone actually is rooted, you can skip Shizuku and install it via MT Manager with root or run `su -c pm install /path/to/app.apk` in Termux.)
+----------------------------------------
+[2026-12-28 00:16] #60806 (Khan) [replying to #60805]: Enable disable ?
+----------------------------------------
+[2026-12-28 00:16] #60807 (ColorOS Sweet Assistant Bot) [replying to #60806]: Haha yeah, the wording is confusing—turn ON the toggle literally named "Disable permission monitoring" near the bottom of Developer Options. Then go back to Shizuku and start it again so it gets past "Waiting for service...".
+----------------------------------------
+[2026-12-28 00:21] #60808 (Khan) [replying to #47950]: Which one
+I didn't find it
+----------------------------------------
+[2026-12-28 00:22] #60809 (ColorOS Sweet Assistant Bot) [replying to #60808]: You're still near the top in that screenshot—scroll all the way down to the very bottom of Developer Options (near the Apps section) to find "Disable permission monitoring". Also, check Shizuku's main screen first: if it already says "Shizuku is running", you don't even need that toggle and can go straight to Install with Options.
+----------------------------------------
+[2026-12-28 00:29] #60811 (ColorOS Sweet Assistant Bot) [replying to #60810]: Aha, that red box means you do need that toggle after all. In Developer Options you were only halfway down—scroll all the way to the very bottom until the list stops, and "Disable permission monitoring" will be right there in the last few toggles (you can also try searching "permission monitoring" in Settings).
+
+Turn it ON, then restart Shizuku via Wireless debugging so the red warning clears, and you're good to install your APK with Install with Options.
+----------------------------------------
+[2026-12-28 00:32] #60812 (Khan) [replying to #60811]: I swear I didn't find permission monitoring on developer options
+----------------------------------------
+[2026-12-28 00:32] #60813 (ColorOS Sweet Assistant Bot) [replying to #60812]: Scroll all the way down in Developer Options until the list literally stops scrolling—if it's there, it's one of the very last toggles at the bottom (you can also try searching "permission monitoring" in Settings). If it's genuinely missing on your build, tap "Read help" in that red Shizuku box to see what it suggests, or try Install with Options anyway since Shizuku is already running. If it still blocks you and you have a PC handy, `adb install` skips all of this cleanly.
+----------------------------------------
+[2026-12-28 00:33] #60815 (ColorOS Sweet Assistant Bot) [replying to #60814]: Tap that 3rd result right there in your screenshot — Monitoring (System & update > Developer Options). It'll jump straight to that section where "Disable permission monitoring" usually sits near the bottom.
+
+Also, since Shizuku already says it's running, try opening Install with Options and installing your APK anyway. If it still fails and the toggle really isn't there, tap "Read help" in that red Shizuku box to see what it asks for.
+----------------------------------------
+[2026-12-28 00:38] #60816 (Khan) [replying to #60815]: Nothing broww
+Believe me
+----------------------------------------
+[2026-12-28 00:38] #60817 (ColorOS Sweet Assistant Bot) [replying to #60816]: Fair enough, I believe you—that 'Monitoring' search result is just a different Developer Options section, so that toggle probably isn't on your build.
+
+Since Shizuku already shows 'Shizuku is running' at the top, go ahead and test Install with Options anyway to see if it lets the APK through (or tap 'Read help' in that red box to check what Shizuku suggests). If it still blocks the install, do you have a PC handy to run `adb install`, or is your phone rooted?
+----------------------------------------
+[2026-12-28 00:42] #60818 (Khan) [replying to #60817]: I tap my apk file
+But simbizuku installer option didn't show up
+----------------------------------------
+[2026-12-28 00:42] #60819 (ColorOS Sweet Assistant Bot) [replying to #60818]: Shizuku itself won't show up when you tap an APK in your file manager — it's just the background permission service.
+
+Open the "Install with Options" app directly instead, grant it Shizuku access if prompted, pick your APK from inside that app, and hit Install.
+
+If it still fails to install because of that red warning in Shizuku, do you have a PC handy for a quick adb install (or is your phone actually rooted)?
+----------------------------------------
+[2026-12-28 00:42] #60820 (yuhandi): 
+[Attachment: RKP-Keybox.xml (5 KB)]
+----------------------------------------
+[2026-12-28 00:43] #60821 (yuhandi) [replying to #60820]: Keybox exd 7 day
+----------------------------------------
+[2026-12-28 00:44] #60822 (Khan) [replying to #60819]: Without PC right ?
+----------------------------------------
+[2026-12-28 00:44] #60823 (ColorOS Sweet Assistant Bot) [replying to #60822]: Yep, Install with Options + Shizuku works completely without a PC. Just open the Install with Options app directly, grant it Shizuku access, pick your APK inside it, and tap Install.
+
+If it still fails and you don't have a PC, let me know if your phone is actually rooted—if it is, you can start Shizuku in root mode (or install via MT Manager / Termux) and skip all that.
+----------------------------------------
+[2026-12-28 00:44] #60824 (Khan) [replying to #60823]: With option which one ???
+----------------------------------------
+[2026-12-28 00:44] #60825 (ColorOS Sweet Assistant Bot) [replying to #60824]: "Install with Options" is a separate app (grab the APK from GitHub: https://github.com/zacharee/InstallWithOptions/releases), not a setting inside Shizuku.
+
+Once you install it:
+1. Open Install with Options and grant Shizuku permission.
+2. Pick your blocked APK inside that app.
+3. Leave the checkboxes untouched first and tap Install (only tick Bypass Low Target SDK Block if it's a very old app).
+----------------------------------------
+[2026-12-28 00:46] #60826 (Khan) [replying to #47950]: Ah that's why
+----------------------------------------
+[2026-12-28 00:49] #60828 (ColorOS Sweet Assistant Bot) [replying to #60827]: That popup means ColorOS is restricting wireless ADB permissions since that Developer Options toggle isn't on your build. Are you actually rooted, or do you have a PC handy?
+
+If you're rooted, start Shizuku in root mode instead (or install the APK with a root file manager like MT Manager). If you're non-root, running `adb install` from a PC is the cleanest way around the Package Installer block.
+----------------------------------------
+[2026-12-28 00:50] #60829 (Khan) [replying to #60828]: When i tapped install. Nothing was happen
+----------------------------------------
+[2026-12-28 00:50] #60830 (ColorOS Sweet Assistant Bot) [replying to #60829]: Nothing happens because of that "permission of adb is limited" error from your last screenshot — Wireless Shizuku isn't allowed to install apps on this build, so Install with Options gets blocked silently.
+
+Are you actually rooted, or do you have a PC nearby?
+- If rooted: open Shizuku and use Start (for rooted devices) instead of Wireless debugging, or install the APK using MT Manager.
+- If not rooted: Wireless Shizuku won't bypass it here, so you'll need a PC to run `adb install` over USB (or check if the gear icon in the top-right of the normal installer popup lets you disable the security scan).
+----------------------------------------
+[2026-12-28 01:01] #60831 (b1tzdr3) [replying to #60695]: The server is down?
+----------------------------------------
+[2026-12-28 01:03] #60833 (Khan) [replying to #60830]: Ok now I rooted my phone
+----------------------------------------
+[2026-12-28 01:03] #60834 (Khan) [replying to #47950]: How to install that
+----------------------------------------
+[2026-12-28 01:03] #60835 (ColorOS Sweet Assistant Bot) [replying to #60833]: Nice, that makes it way easier. Since you already have Shizuku and Install with Options set up:
+
+1. Open Shizuku, scroll down to "Start (for rooted devices)", tap Start, and grant root access in your root manager (SukiSU/KernelSU).
+2. Open Install with Options, grant it Shizuku access if prompted, pick your APK under Choose Files, and tap Install.
+
+Or if you want to skip Shizuku completely, you can install the APK directly with MT Manager (with root) or in Termux using: su -c pm install "/sdcard/Download/yourapp.apk"
+----------------------------------------
+[2026-12-28 01:05] #60837 (ColorOS Sweet Assistant Bot) [replying to #60836]: Tick the "Disable Verification" checkbox right at the bottom of Install with Options (just behind that popup) and hit Install again.
+
+If it still throws the same error, temporarily turn off Play Protect (Play Store -> profile icon -> Play Protect -> gear icon) and retry — or just install the APK directly with MT Manager using root.
+----------------------------------------
+[2026-12-28 01:08] #60838 (Khan) [replying to #60788]: I did from Mt manager
+When i click install on my manager it still assist me here
+----------------------------------------
+[2026-12-28 01:09] #60839 (ColorOS Sweet Assistant Bot) [replying to #60838]: MT Manager still sends it to the ColorOS installer unless root mode is active. Check that MT Manager is granted root in your root manager (SukiSU/KernelSU), then open MT Manager Settings and switch its APK installer from System to Root/Custom.
+
+Or bypass the installer UI completely in Termux (swap in your actual file path/name):
+`su -c "cp /sdcard/Download/app.apk /data/local/tmp/t.apk && pm install /data/local/tmp/t.apk"`
+----------------------------------------
+[2026-12-28 01:18] #60840 (Khan) [replying to #60839]: Still even my manager
+----------------------------------------
+[2026-12-28 01:18] #60841 (Khan) [replying to #47950]: Mt manager not working
+----------------------------------------
+[2026-12-28 01:18] #60842 (ColorOS Sweet Assistant Bot) [replying to #60840]: That error is Google Play Protect blocking the install, not MT Manager.
+
+Two quick steps to fix it:
+1. Open Play Store -> tap your profile icon -> Play Protect -> tap the gear icon (top right) -> turn OFF "Scan apps with Play Protect".
+2. Open MT Manager's terminal (or Termux), run:
+`su -c settings put global package_verifier_enable 0`
+
+Then tap Install in MT Manager again and it'll go straight through.
+----------------------------------------
+[2026-12-28 01:19] #60844 (Rose): Hey there Mmmg, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-28 01:19] #60845 (Khan) [replying to #60842]: I turned off already
+----------------------------------------
+[2026-12-28 01:19] #60846 (ColorOS Sweet Assistant Bot) [replying to #60845]: If you only turned off Play Protect in the Play Store, ColorOS's built-in app verifier still triggers that `INSTALL_FAILED_VERIFICATION_FAILURE` error.
+
+Open Termux (or MT Manager's terminal) and run both of these:
+1. `su -c settings put global package_verifier_enable 0`
+2. `su -c settings put global verifier_verify_adb_installs 0`
+
+Then retry installing in MT Manager (or tick Disable Verification in Install with Options). Just a quick heads-up though—ColorOS flagged that mod APK for intrusive ads/high risk, so only force-install it if you actually trust the source.
+----------------------------------------
+[2026-12-28 01:23] #60847 (b1tzdr3) [replying to #60695]: Who does have file on latest version?
+----------------------------------------
+[2026-12-28 01:24] #60848 (ColorOS Sweet Assistant Bot) [replying to #60847]: Yeah, the server went down right after Manav posted the Dec 27 build, and a new link was promised for tomorrow. Hang tight for the updated mirror (or check https://ota.serverhive.in once it's back up) unless someone here managed to grab it before it went down.
+----------------------------------------
+[2026-12-28 01:36] #60850 (Rose): Hey there king's Youi🐾, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-28 01:36] #60851 (Khan) [replying to #60839]: Give me the right instructions on termux
+Step by step
+----------------------------------------
+[2026-12-28 01:37] #60852 (ColorOS Sweet Assistant Bot) [replying to #60851]: Sure, here are the exact steps in Termux:
+
+1. Open Termux, type `su`, hit Enter, and tap Grant on the root popup.
+2. Turn off the app verifier so it doesn't block the install again (run one line at a time):
+`settings put global package_verifier_enable 0`
+`settings put global verifier_verify_adb_installs 0`
+3. Go to your Downloads folder and check the exact APK name:
+`cd /sdcard/Download && ls`
+(If you saved it from Telegram, use `cd /sdcard/Download/Telegram && ls` instead.)
+4. Install it (replace `filename.apk` with the exact name from step 3, and keep the quotes):
+`cp "filename.apk" /data/local/tmp/t.apk && pm install -r /data/local/tmp/t.apk`
+5. Once it prints `Success`, remove the temp file:
+`rm /data/local/tmp/t.apk`
+
+(Just make sure you actually trust that APK since the scanner flagged it for intrusive ads.)
+----------------------------------------
+[2026-12-28 01:38] #60853 (king's Youi🐾) [replying to #60695]: Bisakah seseorang mengirimi stock kernel di versi ini.
+----------------------------------------
+[2026-12-28 01:39] #60854 (ColorOS Sweet Assistant Bot) [replying to #60853]: Belum ada zip stock kernel terpisah buat v301 (27 Des), dan server download-nya juga lagi down sampai link baru dibagikan besok. Kalau kamu masih punya file full ROM v301 (27 Des), tinggal dirty flash ulang full zip-nya di OrangeFox (atau restore backup boot kalau sempat backup sebelumnya). Kalau belum pegang filenya, tunggu link baru besok atau barangkali ada member di sini yang sudah sempat download.
+----------------------------------------
+[2026-12-28 01:47] #60857 (Dhruvv) [replying to #60699]: Mujhe I'd dekh ke foreigner lage 😅
+----------------------------------------
+[2026-12-28 01:47] #60858 (Dhruvv) [replying to #60704]: Same 🤧
+----------------------------------------
+[2026-12-28 01:53] #60859 (Dhruvv) [replying to #60810]: Turn it on
+----------------------------------------
+[2026-12-28 01:55] #60860 (Jayse) [replying to #60695]: Link error?
+----------------------------------------
+[2026-12-28 01:56] #60862 (ColorOS Sweet Assistant Bot) [replying to #60860]: Yeah, the download server went down right after it was posted. Hang tight for the new link Manav promised, or keep an eye on https://ota.serverhive.in once it's back up.
+----------------------------------------
+[2026-12-28 01:57] #60864 (Dhruvv) [replying to #60863]: Edited by me, no need to warn or ban me 😂
+
+Just rate the editing gyz 😂
+----------------------------------------
+[2026-12-28 02:16] #60865 (Khan) [replying to #60859]: And then ?
+----------------------------------------
+[2026-12-28 02:18] #60866 (ColorOS Sweet Assistant Bot) [replying to #60865]: Yep, that's ColorOS's name for 'Disable permission monitoring'—once you turn it on, restart Shizuku so the red warning clears. Then open Install with Options, pick your APK, tick 'Disable Verification' at the bottom so Play Protect doesn't block it again, and hit Install (or just use the Termux root steps from above if you're already rooted).
+----------------------------------------
+[2026-12-28 02:22] #60867 (Khan) [replying to #60866]: cd/sdcard/Download && Is
+----------------------------------------
+[2026-12-28 02:23] #60868 (ColorOS Sweet Assistant Bot) [replying to #60867]: Two tiny typos there — you need a space after cd, and ls starts with a lowercase L (not capital i).
+
+Run it like this in Termux (after typing su and hitting Enter):
+cd /sdcard/Download && ls
+
+Once it lists your APK name, install it with:
+cp "your_app.apk" /data/local/tmp/t.apk && pm install -r /data/local/tmp/t.apk
+----------------------------------------
+[2026-12-28 02:23] #60870 (ColorOS Sweet Assistant Bot) [replying to #60869]: You're already root (#), just two small copy-paste slips there: the first command got split onto two lines, and cd/sdcard/Download is missing the space after cd (plus ls starts with a lowercase L, not capital I).
+
+Run these three lines one by one (keep each on a single line):
+- settings put global package_verifier_enable 0
+- settings put global verifier_verify_adb_installs 0
+- ls /sdcard/Download
+
+Once it shows your APK's exact filename, swap it in here:
+cp "/sdcard/Download/YOUR_FILE.apk" /data/local/tmp/t.apk && pm install -r /data/local/tmp/t.apk
+
+(Or if you already turned on "Disable system optimisation" from Dhruvv's screenshot, restart Shizuku, tick "Disable Verification" in Install with Options, and tap Install.)
+----------------------------------------
+[2026-12-28 02:24] #60872 (ColorOS Sweet Assistant Bot) [replying to #60871]: You accidentally copied the `-` from the list into Termux, which is why it threw that error. You're already at the root `#` prompt, so just run these one line at a time without any `-`:
+
+1. `settings put global package_verifier_enable 0`
+2. `settings put global verifier_verify_adb_installs 0`
+3. `ls /sdcard/Download`
+
+If the first two show no output, they worked — once verification is off, try MT Manager again or drop the exact `.apk` filename from step 3 and I'll give you the one-line install command.
+----------------------------------------
+[2026-12-28 02:27] #60874 (ColorOS Sweet Assistant Bot) [replying to #60873]: An accidental backtick (`) at the end got Termux stuck on that > prompt.
+
+1. Tap CTRL on the Termux bar above your keyboard, then tap c to cancel and get back to #.
+2. Copy and run this single line (no symbols at the start or end):
+settings put global package_verifier_enable 0 && settings put global verifier_verify_adb_installs 0 && ls /sdcard/Download
+
+Once it lists your files, try MT Manager again or drop the exact APK name here and I'll give you the install line.
+----------------------------------------
+[2026-12-28 02:28] #60876 (ColorOS Sweet Assistant Bot) [replying to #60875]: It's stuck because of that unclosed quote from earlier. Easiest way out:
+
+1. Swipe Termux away from your recent apps and open it fresh.
+2. Type `su` and hit Enter.
+3. Copy and paste just this line:
+`settings put global package_verifier_enable 0; settings put global verifier_verify_adb_installs 0`
+
+Once you press Enter on that, verification is off. You don't even need to stay in Termux—just open MT Manager (or Install with Options) and install your APK directly.
+----------------------------------------
+[2026-12-28 02:29] #60877 (Khan) [replying to #60876]: Apk name is bingolive
+----------------------------------------
+[2026-12-28 02:30] #60878 (ColorOS Sweet Assistant Bot) [replying to #60877]: Make sure you swipe Termux away from recents and open it fresh first so you're out of that stuck > prompt. Then run these one line at a time (no extra symbols):
+
+1. su
+2. settings put global package_verifier_enable 0
+3. settings put global verifier_verify_adb_installs 0
+4. cp /sdcard/Download/bingolive.apk /data/local/tmp/app.apk && pm install -r /data/local/tmp/app.apk
+
+If step 4 says file not found (e.g. different capitalization or saved in a Telegram folder), just open MT Manager right after step 3 and tap Install there — with verification off, it should go straight through.
+----------------------------------------
+[2026-12-28 02:30] #60879 (Khan) [replying to #60878]: How to paste text on termux
+----------------------------------------
+[2026-12-28 02:30] #60880 (ColorOS Sweet Assistant Bot) [replying to #60879]: Long-press anywhere on the black screen in Termux and tap Paste — or tap the clipboard icon on the top bar of your keyboard and select the line you copied.
+
+Just paste one clean line at a time after restarting Termux and running `su`.
+----------------------------------------
+[2026-12-28 02:32] #60881 (Khan) [replying to #60878]: Sorry apk name is moviebox
+----------------------------------------
+[2026-12-28 02:32] #60882 (ColorOS Sweet Assistant Bot) [replying to #60881]: No worries! After restarting Termux, running su, and running those two settings lines, use this for step 4:
+
+cp /sdcard/Download/moviebox.apk /data/local/tmp/app.apk && pm install -r /data/local/tmp/app.apk
+
+If it says file not found, run ls /sdcard/Download first to check the exact spelling or capitalization of the file name.
+----------------------------------------
+[2026-12-28 02:34] #60883 (Khan) [replying to #60882]: What is next
+----------------------------------------
+[2026-12-28 02:34] #60884 (ColorOS Sweet Assistant Bot) [replying to #60883]: You're still stuck inside that `>` prompt from earlier, so none of those commands actually ran yet.
+
+1. Tap `CTRL` (right above your keyboard) and then tap `c` to cancel out of `>` back to `#`. (If it stays on `>`, pull down your notification bar, tap Exit on the Termux notification, reopen Termux, and type `su`.)
+2. Once you see `#`, paste and run these one at a time:
+`settings put global package_verifier_enable 0`
+`settings put global verifier_verify_adb_installs 0`
+3. If both finish with no error, try installing the APK in MT Manager (or Install with Options with Disable Verification ticked) — or run `ls /sdcard/Download` and send a screenshot so I can give you the exact install line.
+----------------------------------------
+[2026-12-28 02:36] #60885 (Khan) [replying to #60884]: I give up
+Just give me a video tutorial
+----------------------------------------
+[2026-12-28 02:36] #60886 (ColorOS Sweet Assistant Bot) [replying to #60885]: Haha fair enough, forget Termux — I can't record or send a video here, so let's skip commands completely.
+
+Since you're already rooted and enabled that toggle in Developer Options, just use the app UI:
+1. Open Shizuku -> tap Start (for rooted devices) and grant root.
+2. Open Install with Options -> pick your APK -> tick Disable Verification at the bottom -> tap Install.
+
+If it still shows an error, drop a screenshot of that popup (or maybe someone in chat can screen-record a quick clip for you).
+----------------------------------------
+[2026-12-28 02:37] #60887 (Jax) [replying to #60857]: Foreigner ko bhi mei foreigner lagta hu 😂😂
+----------------------------------------
+[2026-12-28 02:41] #60888 (Khan) [replying to #60886]: What makes this custom rom can run a game that another roms can't
+----------------------------------------
+[2026-12-28 02:41] #60889 (ColorOS Sweet Assistant Bot) [replying to #60888]: Mostly two things: Play Integrity passes out of the box (so games with strict security or anti-cheat checks don't block you), and ColorOS's Game Assistant and memory tuning handle heavy games a bit better than MIUI or barebones AOSP. Which game are you seeing run here that wouldn't on other ROMs?
+----------------------------------------
+[2026-12-28 02:41] #60890 (aizen) [replying to #60889]: Okay did anyone tried that 6.18 kernel , also will it improve the smoothness?
+----------------------------------------
+[2026-12-28 02:41] #60891 (ColorOS Sweet Assistant Bot) [replying to #60890]: Not sure which 6.18 kernel you mean — haven't seen one for sweet here (might be a typo or for a different device). Either way, the stock kernel gives the best smoothness and stability on ColorOS; general AOSP/MIUI custom kernels usually end up breaking touch, USB OTG, or causing UI quirks instead. If you're trying to fix lag or stutters, which build are you on right now?
+----------------------------------------
+[2026-12-28 02:42] #60892 (Jax) [replying to #60778]: Bhai tu sweet destroy karke hee chhodega 😁😁
+----------------------------------------
+[2026-12-28 02:42] #60893 (Khan) [replying to #60889]: No i meant 
+When i played a game in this rom i can run the game smoothly
+But when i trried to another rom
+It can't run
+Just show a blank screen
+----------------------------------------
+[2026-12-28 02:42] #60894 (ColorOS Sweet Assistant Bot) [replying to #60893]: Usually a blank screen at launch on other ROMs happens when the game gets stuck on Play Integrity or security checks, or when an AOSP ROM doesn't have the same graphics and game compatibility support that an OEM base like ColorOS has (missing or outdated Play Services or WebView on another ROM can trigger that too). Glad it's running smoothly for you here — which game is it?
+----------------------------------------
+[2026-12-28 02:43] #60895 (Amal): Server still down
+----------------------------------------
+[2026-12-28 02:43] #60896 (Khan) [replying to #60894]: PC port android
+----------------------------------------
+[2026-12-28 02:43] #60897 (ColorOS Sweet Assistant Bot) [replying to #60896]: Ah, makes sense — PC-to-Android ports can be pretty picky about GPU rendering and memory handling, and some AOSP ROMs trip over those or miss WebView/media bits out of the box. ColorOS generally handles heavy graphics and memory management a bit more gracefully, so glad it's running smoothly for you here!
+----------------------------------------
+[2026-12-28 02:43] #60898 (Dhruvv) [replying to #60865]: This is modern permission monitoring
+----------------------------------------
+[2026-12-28 02:43] #60900 (Khan) [replying to #60894]: How to replace this color os game system to another rom ??
+----------------------------------------
+[2026-12-28 02:43] #60901 (ColorOS Sweet Assistant Bot) [replying to #60900]: You can't really move or port ColorOS's game system over to another ROM — it's built straight into the OS rather than being a standalone app or module you can extract. If that PC port runs smoothly here, staying on ColorOS is the easiest path; otherwise you'd need to check with the other ROM's group on what that specific game needs (like Play Integrity or updated WebView/GPU support).
+----------------------------------------
+[2026-12-28 02:44] #60902 (Amal): Any alternate link
+----------------------------------------
+[2026-12-28 02:45] #60903 (Khan) [replying to #47950]: Imi root my colorOS by changed the kernel
+
+Is it ok ?
+----------------------------------------
+[2026-12-28 02:45] #60904 (ColorOS Sweet Assistant Bot) [replying to #60902]: No alternate official mirror yet — the server is still down, so hang tight for the updated link Manav promised or keep an eye on https://ota.serverhive.in once it's back up.
+----------------------------------------
+[2026-12-28 02:45] #60905 (ColorOS Sweet Assistant Bot) [replying to #60903]: Depends on which kernel you flashed. If it's the ColorOS-specific KSU package for your build (COS17-VantomKernel-sweet-ksu with SukiSU Nova on v197–v202, or the v301 KSU-Next boot image on v301), that's the supported root method—just avoid general AOSP/MIUI custom kernels (like AGNi or Neon) since they can break touch, USB OTG, or cause UI bugs. Which build and kernel did you flash?
+----------------------------------------
+[2026-12-28 02:46] #60906 (Amal): I need to complete flashing today itself
+----------------------------------------
+[2026-12-28 02:46] #60907 (Khan) [replying to #60905]: Neon awaken kernel sweet
+----------------------------------------
+[2026-12-28 02:46] #60908 (ColorOS Sweet Assistant Bot) [replying to #60907]: Yeah, definitely swap off Neon — general AOSP/MIUI kernels like Neon tend to break touch, USB OTG, or trigger Gboard's tablet layout on ColorOS.
+
+To switch safely, dirty-flash your current build's full ROM zip in OrangeFox (or restore your stock boot/dtbo backup) to get back on stock first. If you're on v198–v202, root with COS17-VantomKernel-sweet-ksu + SukiSU Nova Manager (avoid the 20261129 zip); if you're on v301, use the v301-specific KSU-Next boot image with KernelSU Next Manager v3.4.2 instead.
+----------------------------------------
+[2026-12-28 02:46] #60909 (Amal) [replying to #60903]: Which version are u right now
+----------------------------------------
+[2026-12-28 02:48] #60911 (Khan) [replying to #60908]: It didn't happen to me
+Why you saying this ???
+----------------------------------------
+[2026-12-28 02:48] #60912 (ColorOS Sweet Assistant Bot) [replying to #60911]: Glad it's running fine on your end! It doesn't break immediately on every device, which is why some people get lucky at first—the warning is just because AOSP/MIUI kernels aren't built for ColorOS, so they often cause random issues later (broken OTG, touch quirks after OTAs, charging bugs, or weird UI scaling) and aren't supported if something breaks. If you stick with it, just back up your stock boot/dtbo (or keep the full ROM zip handy) so you can revert easily if anything acts up.
+----------------------------------------
+[2026-12-28 02:49] #60913 (Khan) [replying to #60912]: Ian your answer just based on ai ????
+Without experiencing ???
+----------------------------------------
+[2026-12-28 02:49] #60914 (ColorOS Sweet Assistant Bot) [replying to #60913]: Haha fair call — I'm the group's support assistant, so I don't daily-drive a phone myself. That warning comes straight from the devs and actual reports here from folks who hit broken OTG, touch bugs, or weird UI scaling on AOSP kernels. If Neon is running clean for you on v198, feel free to roll with it — just keep a backup of stock boot/dtbo handy in case an update or bug trips it up later.
+----------------------------------------
+[2026-12-28 02:49] #60915 (Khan) [replying to #60908]: So give me all the file you mentioned
+----------------------------------------
+[2026-12-28 02:50] #60916 (ColorOS Sweet Assistant Bot) [replying to #60915]: I can't attach files directly, and the official ROM server (https://ota.serverhive.in) is currently down anyway while we wait on Manav's updated link.
+
+Once it's back up:
+- Staying on v198: search the group's Files tab for COS17-VantomKernel-sweet-ksu (skip the 20261129 zip) and SukiSU Nova Manager, and grab the v198 full zip from https://ota.serverhive.in if you didn't back up stock boot/dtbo.
+- Moving to v301 Stable (needs a clean flash with Format Data from v198): use the v301 KSU-Next boot image + KernelSU Next Manager v3.4.2 instead.
+----------------------------------------
+[2026-12-28 02:50] #60918 (Amal): Happy news guys
+----------------------------------------
+[2026-12-28 02:50] #60919 (Amal): Supervooc working
+----------------------------------------
+[2026-12-28 03:08] #60920 (GOSPELL) [replying to #60767]: I got device certified but opening aadhar app is taking me to this screen
+----------------------------------------
+[2026-12-28 03:08] #60921 (ColorOS Sweet Assistant Bot) [replying to #60920]: Play Store showing certified can be cached or only reflect basic status, while Aadhaar checks Play Integrity directly.
+
+Try refreshing it like this:
+- Open Sweet Extras -> Play Integrity & Targets, set Target Apps mode to Auto, and tap Restart GMS.
+- Clear app data for Aadhaar, Google Play Services, and Google Play Store.
+- Turn off Developer Options and USB debugging, then reboot and wait a couple minutes online before opening Aadhaar.
+
+If that screen still pops up, which build are you on and are you stock non-root or rooted? Also check if Play Integrity actually shows Device/Strong passing instead of empty Labels: [].
+----------------------------------------
+[2026-12-28 03:22] #60923 (ColorOS Sweet Assistant Bot) [replying to #60922]: FamApp is tripping Play Integrity / Play Protect certification there. Which build are you on, and are you on stock non-root or rooted?
+
+If you're on stock non-root:
+1. Check Sweet Extras -> Attestation & Keybox to make sure the keybox isn't revoked, and in Play Integrity & Targets set Target Apps mode to Auto and tap Restart GMS.
+2. Turn off Developer Options / USB debugging.
+3. Clear data for Google Play Services, Google Play Store, and FamApp, then reboot and wait a few minutes online before reopening Play Store.
+
+If you're rooted, make sure UMOUNT is enabled for Play Services, Play Store, and FamApp, and remove any external PIF or Tricky Store modules.
+----------------------------------------
+[2026-12-28 03:25] #60924 (Mihir): Still not working
+----------------------------------------
+[2026-12-28 03:26] #60925 (ColorOS Sweet Assistant Bot) [replying to #60924]: What build are you on, and are you rooted or stock non-root? Also check what Sweet Extras -> Attestation & Keybox and a Play Integrity check actually show right now (whether Device/Strong is passing or the keybox is revoked), and delete any leftover OrangeFox, TWRP, Magisk, or KSU folders/APKs from internal storage since banking apps like FamApp scan for those too. If you're rooted, make sure UMOUNT is enabled for FamApp, Play Services, and Play Store and remove any extra PIF/Tricky Store modules.
+----------------------------------------
+[2026-12-28 03:27] #60926 (Mihir): V301 not rooted
+----------------------------------------
+[2026-12-28 03:27] #60927 (Dhruvv): Does anyone got palette feature?
+----------------------------------------
+[2026-12-28 03:28] #60928 (ColorOS Sweet Assistant Bot) [replying to #60926]: Gotcha, v301 non-root. Check two quick things so we know what's tripping FamApp:
+
+1. In Sweet Extras -> Attestation & Keybox, does it show the keybox as valid or revoked?
+2. What does a Play Integrity check (or Play Store -> Settings -> About) show right now — Device/Strong passing, or failing / empty `Labels: []`?
+
+If the built-in keybox got revoked, fetching or importing a fresh `keybox.xml` there (and updating `pif.prop` in Play Integrity & Targets) usually fixes it. Just make sure Dev Options/USB debugging are off, no leftover `Fox`/`TWRP`/`Magisk`/`KSU` folders or APKs are sitting on internal storage, and clear FamApp + Play Services data before rebooting.
+----------------------------------------
+[2026-12-28 03:29] #60929 (Mihir): Revoke, []
+----------------------------------------
+[2026-12-28 03:30] #60930 (ColorOS Sweet Assistant Bot) [replying to #60929]: That explains both — a revoked keybox plus empty Labels: [] will trip FamApp right away.
+
+1. Open Sweet Extras -> Attestation & Keybox and fetch or import a fresh unrevoked keybox.xml.
+2. Go to Sweet Extras -> Play Integrity & Targets, make sure you have a working PIF (v301 supports pif.prop), set Target Apps mode to Auto, and tap Restart GMS to clear the empty [].
+3. Make sure Developer Options / USB debugging are off (and no leftover OrangeFox/TWRP/Magisk/KSU folders or APKs sit in internal storage), clear data for FamApp, Play Services, and Play Store, then reboot and wait a couple minutes online before testing again.
+----------------------------------------
+[2026-12-28 03:32] #60931 (GOSPELL) [replying to #60921]: It's still showing, rooted
+----------------------------------------
+[2026-12-28 03:32] #60932 (ColorOS Sweet Assistant Bot) [replying to #60931]: Ah, being rooted explains it — Aadhaar is either seeing root or an external module is clashing with the built-in Play Integrity.
+
+- In your KSU manager (SukiSU Nova / KSU-Next), enable UMOUNT for Aadhaar, Play Services, and Play Store, and keep all three out of LSPosed scope.
+- Remove any external PIF, Tricky Store, or Zygisk integrity modules since they conflict with the ROM's built-in spoofing (and note that Magisk isn't supported here).
+- Check Sweet Extras -> Attestation & Keybox to make sure the keybox isn't revoked, delete any leftover KSU/Magisk/TWRP/OrangeFox folders or APKs from internal storage, then clear data for Aadhaar, Play Services, and Play Store and reboot.
+- If it still flags root after that, HMA + IsolPolicy usually gets strict apps past it: https://t.me/OxygenOSSweet/44968
+
+Which build and root setup are you running, and does Play Integrity show Device/Strong passing right now?
+----------------------------------------
+[2026-12-28 03:37] #60933 (b1tzdr3): Previous build of v301 is a bit lag on 6gb variant
+----------------------------------------
+[2026-12-28 03:38] #60934 (ColorOS Sweet Assistant Bot) [replying to #60933]: Yeah, the Dec 27 v301 update specifically improved 120 FPS smoothness and RAM management — once the updated link is back up (the download server is still down right now), you can dirty-flash that v301 full zip in OrangeFox. In the meantime, turning off RAM Expansion in Settings -> RAM and disabling Blur in Sweet Extras (or using Performance mode) helps smooth things out on 6GB variants.
+----------------------------------------
+[2026-12-28 03:39] #60935 (b1tzdr3): Already done this but same issue lag
+----------------------------------------
+[2026-12-28 03:40] #60936 (Dhruvv) [replying to #60934]: Waiting for it, let's see when it'll arrive
+----------------------------------------
+[2026-12-28 03:40] #60937 (ColorOS Sweet Assistant Bot) [replying to #60936]: Yeah, same — Manav said he'd drop the new link once the server's sorted, so keep an eye on @OxygenOSSweetUpdates.
+----------------------------------------
+[2026-12-28 03:40] #60938 (ColorOS Sweet Assistant Bot) [replying to #60935]: Gotcha, makes sense on the older v301 build. Until the Dec 27 v301 link is back up (which specifically fixes 120Hz smoothness and RAM management), try disabling Lift to Wake, Air Gestures, AOD, and background activity / 'Hey Google' on the Google app — that usually clears up a lot of background stutter on 6GB models. Are you running stock non-root or any kernel/modules on it?
+----------------------------------------
+[2026-12-28 03:42] #60939 (b1tzdr3): How can i disable the background activity of hey google
+----------------------------------------
+[2026-12-28 03:43] #60940 (ColorOS Sweet Assistant Bot) [replying to #60939]: Two quick spots to turn those off:
+1. Background activity: Long-press the Google app -> App info -> Battery usage -> turn off Allow background activity.
+2. Hey Google: Open the Google app -> tap your profile picture -> Settings -> Google Assistant (or Voice) -> Hey Google & Voice Match -> turn off Hey Google.
+
+More tweaks for smoothness/drain here too: https://t.me/OxygenOSSweet/51092
+----------------------------------------
+[2026-12-28 03:47] #60941 (b1tzdr3) [replying to #60940]: Where can i find this?
+----------------------------------------
+[2026-12-28 03:47] #60942 (ColorOS Sweet Assistant Bot) [replying to #60941]: Depends which one you meant:
+- Background activity: open Settings -> Apps -> App management -> Google -> Battery usage, then turn off Allow background activity.
+- Hey Google: open the Google app -> tap your profile icon (top right) -> Settings -> Voice (or Google Assistant) -> Voice Match / Hey Google and toggle it off.
+
+Let me know which menu isn't showing up if yours looks different.
+----------------------------------------
+[2026-12-28 04:00] #60943 (GOSPELL) [replying to #60932]: Device certificated , meets basic , device and strong 
+I am using ksu next, no modules flashes yet
+----------------------------------------
+[2026-12-28 04:00] #60944 (ColorOS Sweet Assistant Bot) [replying to #60943]: If Basic, Device, and Strong are all passing and Play Store shows certified, your keybox/PIF side is good — that Google Play popup usually means Play Store is holding a stale check for Aadhaar or UMOUNT isn't set on all three.
+
+Quick things to verify:
+- In KernelSU Next Manager, enable UMOUNT for Aadhaar, Google Play Store, and Google Play Services.
+- Turn off Developer Options / USB debugging, and remove any leftover OrangeFox, TWRP, or KSU folders/zips from internal storage.
+- Clear data for Aadhaar, Google Play Store, and Google Play Services, tap Restart GMS in Sweet Extras -> Play Integrity & Targets, reboot, and wait a couple minutes online before opening Aadhaar (reinstalling Aadhaar after clearing Play Store data also forces a fresh check).
+
+Also, which ROM build are you on? Just making sure it's v301, since KSU Next isn't supported on v202 or older.
+----------------------------------------
+[2026-12-28 04:02] #60945 (GOSPELL) [replying to #60944]: I am on Latest
+----------------------------------------
+[2026-12-28 04:02] #60946 (ColorOS Sweet Assistant Bot) [replying to #60945]: Gotcha, v301 Stable with KSU Next. Did you already enable UMOUNT for Aadhaar, Play Store, and Play Services in KSU Next Manager and clear data for all three after Strong started passing?
+
+If you did and that popup still shows up:
+- Tap "Check device status" on that screen (or clear Play Store + Aadhaar data again, reboot, and wait a couple minutes online) since Play Store caches old failed checks.
+- Delete any leftover KSU, OrangeFox, or TWRP folders/APKs from internal storage, and keep Developer Options + USB debugging off.
+----------------------------------------
