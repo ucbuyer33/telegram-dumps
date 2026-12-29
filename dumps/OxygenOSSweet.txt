@@ -44031,3 +44031,700 @@ Also, did you clean-flash the Dec 29 v301 build with Format Data, or dirty-flash
 ----------------------------------------
 [2026-12-29 14:17] #62015 (ColorOS Sweet Assistant Bot) [replying to #62014]: Gotcha, clean flash rules out any leftover mess from the earlier build. Give those Spotify background/lock tweaks and turning off RAM Expansion a shot first—let me know if it still cuts out while actively playing with the screen off or only gets killed when you open heavier apps.
 ----------------------------------------
+[2026-12-29 14:24] #62017 (ABK-RESELL) [replying to #61804]: Ohh ..I will do it
+----------------------------------------
+[2026-12-29 14:26] #62020 (Jax) [replying to #61997]: Bhai sabki gand jala raha hei pr dhire dhire 😂😂
+----------------------------------------
+[2026-12-29 14:27] #62021 (Jax) [replying to #62010]: For extra battery 😉
+----------------------------------------
+[2026-12-29 14:27] #62022 (Jax) [replying to #62000]: Mod dede bhai konsa use kar rahe hoo
+----------------------------------------
+[2026-12-29 14:35] #62023 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62021]: Hao bc 🤣
+----------------------------------------
+[2026-12-29 14:41] #62025 (Rose): Hey there Mr.​, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-29 14:48] #62026 (Sweet _Destroyer) [replying to #62004]: Modi nalayak
+----------------------------------------
+[2026-12-29 14:49] #62027 (Sweet _Destroyer) [replying to #62007]: Something
+----------------------------------------
+[2026-12-29 14:49] #62028 (Sweet _Destroyer) [replying to #62010]: Already did I just installed new version
+----------------------------------------
+[2026-12-29 14:50] #62029 (Sweet _Destroyer): Nhi gaand jala ne de Teri phele
+----------------------------------------
+[2026-12-29 14:50] #62030 (Bulan Sutena) [replying to #62027]: Is the 301 version good for performance? I plan to try it for gaming. Which root manager do you use for root access?
+----------------------------------------
+[2026-12-29 14:50] #62031 (Sweet _Destroyer) [replying to #62030]: I use basic ksun
+----------------------------------------
+[2026-12-29 14:50] #62032 (Ŧàķàŧò): 4h 57 min
+----------------------------------------
+[2026-12-29 14:51] #62033 (Sweet _Destroyer): U try new gKi kernel v6
+----------------------------------------
+[2026-12-29 14:51] #62034 (Bulan Sutena) [replying to #62031]: With a replaced kernel?
+----------------------------------------
+[2026-12-29 14:51] #62035 (Sweet _Destroyer) [replying to #62034]: I use provided root kernel
+----------------------------------------
+[2026-12-29 14:51] #62036 (Sweet _Destroyer): 🙏 La 1.0-beta12 se avanzó con muy pocos reportes. ¡Gracias a quienes los mandaron!
+Las llamadas mudas de la SIM 2 y los colores a 120 Hz se encontraron gracias a ustedes.
+
+Con más reportes llegamos antes a la versión estable. Si algo falla, manda el .txt en «Bug reports» con el nombre de tu ROM.
+¿Te va todo bien? Dilo también, con tu ROM: así sabemos dónde funciona.
+
+🙏 1.0-beta12 was made with only a few reports. Thanks to everyone who sent one!
+The silent calls on SIM 2 and the colours at 120 Hz were found thanks to you.
+
+More reports mean a stable version sooner. If something fails, send the .txt in "Bug reports" with your ROM name.
+Everything working? Tell us too, with your ROM, so we know where it works.
+----------------------------------------
+[2026-12-29 14:51] #62037 (Sweet _Destroyer) [replying to #62036]: Use this
+----------------------------------------
+[2026-12-29 14:52] #62039 (Bulan Sutena) [replying to #62035]: Okay, thank you. I used version 202 because the performance was very smooth there and I could also customize the kernel.
+----------------------------------------
+[2026-12-29 14:52] #62040 (Sweet _Destroyer) [replying to #62039]: Okay girl pfp
+----------------------------------------
+[2026-12-29 14:53] #62042 (Ŧàķàŧò): My battery 85 capacity
+----------------------------------------
+[2026-12-29 14:53] #62043 (Sweet _Destroyer) [replying to #62042]: I replaced yesterday
+----------------------------------------
+[2026-12-29 14:53] #62044 (Sweet _Destroyer): New b
+----------------------------------------
+[2026-12-29 14:53] #62045 (Bulan Sutena) [replying to #61707]: You are using this kernel with the latest version of ksun.
+----------------------------------------
+[2026-12-29 14:53] #62046 (Sweet _Destroyer) [replying to #61707]: This yep
+----------------------------------------
+[2026-12-29 14:54] #62047 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #61707]: I could add the Tidal Music app in the next update (com.aspiro.tidal)
+----------------------------------------
+[2026-12-29 14:55] #62048 (Nino) [replying to #62044]: Good
+----------------------------------------
+[2026-12-29 14:55] #62049 (Ŧàķàŧò): I am use sukisu but what difference with new 6.18 gki
+----------------------------------------
+[2026-12-29 14:56] #62051 (Nino) [replying to #62050]: Starlight
+----------------------------------------
+[2026-12-29 14:56] #62053 (Sweet _Destroyer) [replying to #62051]: Yahh
+----------------------------------------
+[2026-12-29 14:57] #62054 (! DARK) [replying to #62053]: Cam?
+----------------------------------------
+[2026-12-29 14:57] #62056 (Sweet _Destroyer) [replying to #62054]: De dunga ruk na
+----------------------------------------
+[2026-12-29 14:58] #62059 (adii.) [replying to #62046]: any link for ksu manager?
+----------------------------------------
+[2026-12-29 14:59] #62062 (ColorOS Sweet Assistant Bot) [replying to #62059]: For the v301 KSU-Next boot image, you'll want KernelSU Next Manager v3.4.2 (API 6) from the official KernelSU-Next GitHub releases—avoid SukiSU or newer API 7+ manager builds. You can also check the v301 release post (https://t.me/OxygenOSSweet/61707) or the group Files tab in case it's already uploaded there.
+----------------------------------------
+[2026-12-29 15:00] #62063 (Sweet _Destroyer) [replying to #62059]: Easy GitHub
+----------------------------------------
+[2026-12-29 15:00] #62064 (Sweet _Destroyer): **Dev Manager Build (Spoofed)**
+#ci_3755
+```
+kernel: susfs (LKM): sus_path: switch hot-path rule lookups to lockless RCU dual hash indexes
+
+Replace the global sus_path_lock spinlock and O(N) linear sus_path_list scans in sus_path_rule_facts_inode(), sus_path_rule_facts_dirent(), and sus_path_rule_match() with lockless RCU reads backed by 512-bucket hash tables and a dedicated pending list:
+
+- Add pure D-layer indexing/matching helpers in kernel/sus_path_index.h and differential oracle tests in tools/sus_path_index_test.c (comparing against PR 1 linear semantics).
+- Maintain two 512-bucket RCU hlist tables (sus_path_ptr_ht keyed by inode pointer for O(1) exact pointer hits including ino==0 and FUSE i_ino updates, plus sus_path_ino_ht keyed by non-zero ino) and sus_path_pending_list for absent create-gate targets.
+...
+```
+[Commit](https://github.com/KernelSU-Next/KernelSU-Next/commit/9859d98e3eca18ef2b55dcffbad09a79f0067ac1)
+[Workflow run](https://github.com/KernelSU-Next/KernelSU-Next/actions/runs/46900769881)
+[Attachment: KernelSU_Next_v3.4.2-400-g9859d98e-spoofed_33755-release.apk (17.3 MB)]
+----------------------------------------
+[2026-12-29 15:00] #62065 (Bulan Sutena) [replying to #62064]: Use this version of Ksun.
+----------------------------------------
+[2026-12-29 15:07] #62066 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #62055]: Wen share apk? Xd
+----------------------------------------
+[2026-12-29 15:09] #62067 (Jax) [replying to #62050]: Bro changed the battery icon
+----------------------------------------
+[2026-12-29 15:10] #62068 (Sweet _Destroyer) [replying to #62066]: It's buggy
+----------------------------------------
+[2026-12-29 15:11] #62070 (Sweet _Destroyer): I don't want to listen ppls replies so use stock os
+----------------------------------------
+[2026-12-29 15:12] #62072 (Sweet _Destroyer) [replying to #62066]: R u the og hos developer max ?
+----------------------------------------
+[2026-12-29 15:13] #62073 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #62072]: Dev of what?
+----------------------------------------
+[2026-12-29 15:13] #62074 (Sweet _Destroyer) [replying to #62073]: Of hyper os
+----------------------------------------
+[2026-12-29 15:14] #62075 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #62074]: Up to 4.0.0.9
+----------------------------------------
+[2026-12-29 15:14] #62076 (Sweet _Destroyer) [replying to #62075]: Where is new v4.0..9?
+----------------------------------------
+[2026-12-29 15:15] #62077 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #62076]: Link re-uploaded to my channel
+----------------------------------------
+[2026-12-29 15:18] #62079 (Sweet _Destroyer) [replying to #62077]: Hows it
+----------------------------------------
+[2026-12-29 15:18] #62080 (Sweet _Destroyer): Make origin os 7 port
+----------------------------------------
+[2026-12-29 15:21] #62082 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #62080]: Naa.. I'm already retired
+----------------------------------------
+[2026-12-29 15:28] #62083 (Sweet _Destroyer) [replying to #62082]: Naaaaaaaaa
+----------------------------------------
+[2026-12-29 15:28] #62084 (Sweet _Destroyer): Aaaaaaaaaaaaaah
+----------------------------------------
+[2026-12-29 15:28] #62085 (Sweet _Destroyer): Aaaaaaaaaaaaaah
+----------------------------------------
+[2026-12-29 15:28] #62086 (Sweet _Destroyer): Whiii
+----------------------------------------
+[2026-12-29 15:29] #62090 (Va1bhv) [replying to #62080]: Make IOS 67 port besttt
+----------------------------------------
+[2026-12-29 15:30] #62091 (Sweet _Destroyer) [replying to #62090]: Chup nalayak
+----------------------------------------
+[2026-12-29 15:30] #62092 (Sweet _Destroyer): Aaya bada ios
+----------------------------------------
+[2026-12-29 15:30] #62093 (Jax) [replying to #62077]: Where is your channel bro
+----------------------------------------
+[2026-12-29 15:32] #62094 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #62093]: [https://t.me/maxDumpsSupport](https://t.me/maxDumpsSupport)
+----------------------------------------
+[2026-12-29 16:04] #62096 (Jax): Battery Mod Oplus
+
+Works for all oplus roms Android 17.
+
+[Screenshot](https://t.me/maxDumpsSupport/14825/14827?single)
+
+╭ Changelog: 
+• Added battery health & battery info section & reset BMS
+
+╭ Note:
+• Dsv must be there to install the apk !!
+
+By: @maxmaxim59
+Thank you so much for the inspiration: @getthefckoutofheree
+[Attachment: Battery.apk (23.7 MB)]
+----------------------------------------
+[2026-12-29 16:04] #62097 (Jax) [replying to #62096]: Did it work here ??
+----------------------------------------
+[2026-12-29 16:04] #62098 (Jax): @maxmaxim59
+----------------------------------------
+[2026-12-29 16:06] #62099 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #62097]: IDK. I didn't test it in this build.
+----------------------------------------
+[2026-12-29 16:34] #62102 (🅼🅰🆇🅼🅰🆇🅸🅼): Oplus Gallery CN (AI features unlocked)
+
+Instructions:
+- NoMount
+- Disables unmoun modules for Photos app
+[Attachment: Oplus_GalleryCN_AI_FullPort_OP15_v4.zip (357.1 MB)]
+----------------------------------------
+[2026-12-29 16:35] #62104 (Bulan Sutena): How to overcome integrity
+----------------------------------------
+[2026-12-29 16:36] #62105 (ColorOS Sweet Assistant Bot) [replying to #62104]: The built-in keybox is currently revoked, so you just need a fresh one:
+1. Grab a working keybox.xml (check group Files or Telegram keybox channels) and import it under Settings -> Accessibility -> Sweet Extras -> Attestation & Keybox.
+2. If needed, update your PIF profile under Play Integrity & Targets (pif.json on v202, or pif.prop on v301), tap Restart GMS, and reboot.
+
+Are you running stock non-root or rooted right now? If rooted, make sure UMOUNT is enabled for Play Services/Play Store, keep them out of LSPosed scope, and remove any extra PIF or Tricky Store modules so they don't clash with the built-in setup.
+----------------------------------------
+[2026-12-29 16:43] #62106 (Dhruvv) [replying to #62105]: Too low 😭
+V202 provided more than 7 hours of sot with similar usage or even more heavier usage very easily 🥲
+----------------------------------------
+[2026-12-29 16:43] #62108 (M O D I) [replying to #62105]: Show all the bugs found in the latest version
+----------------------------------------
+[2026-12-29 16:43] #62109 (ColorOS Sweet Assistant Bot) [replying to #62106]: Yeah, ~4h 46m total today from a ~90% charge is definitely on the lower side compared to v202. A few things to check first:
+- Scroll down on that Battery usage page—which apps or services are sitting at the top?
+- Are you on the Dec 29 v301 clean flash, and are you running stock non-root or KSU/modules?
+
+If you just flashed v301, give it 1–2 full cycles charging all the way to 100% (+20–30 min extra plugged in) so the battery stats calibrate, and make sure RAM Expansion, Lift to Wake, Air Gestures, and Sweet Extras blur are turned off.
+----------------------------------------
+[2026-12-29 16:43] #62110 (ColorOS Sweet Assistant Bot) [replying to #62107]: Ah, seeing the app breakdown now — your idle/standby actually looks pretty clean (only 22m screen-off active across 12+ hours), and most of the drop is heavy active streaming and browsing (YouTube, Telegram, Opera, MovieBox). One thing that does stand out is Google pulling ~5.5% with just 1 min of foreground time, so try restricting its background activity and turning off 'Hey Google' voice match if you don't use it. Let me know your exact build and root/flash setup from the earlier message too.
+----------------------------------------
+[2026-12-29 16:43] #62111 (ColorOS Sweet Assistant Bot) [replying to #62108]: On the latest ColorOS 17.0.2.301 build (Dec 29), there aren't many widespread bugs so far. Here's the breakdown right now:
+
+Confirmed / multi-user:
+- Built-in Play Integrity keybox is expired/revoked, so you'll need to import a working keybox.xml in Sweet Extras -> Attestation & Keybox.
+
+Isolated / single-user reports on v301 Stable (not affecting everyone):
+- 33W charging popup loop and slow charging on sweetin (one logged report; 18-20W PD charger or replugging is the usual workaround).
+- Stock camera 1080p 60fps preview freezing/blurring on sweetin (one report; 1080p 30fps and GCam work normally).
+- Screen flickering (two isolated reports—one on Dec 27, one on Dec 29 with KSU—while most users report no flicker).
+- Visual Blur toggle resetting after reboot (one dirty-flashed report) and an unverified report of random shutdowns on KSU.
+
+Open from earlier v301 Betas (not yet confirmed on Dec 29 Stable):
+- Screen-off gestures not working, FM radio having no speaker output, and a brief 1-2s black screen after ending calls.
+
+Just make sure to clean flash Dec 29 v301 with Format Data ('yes') even if you're on an earlier v301 build—dirty flashing causes quirks.
+----------------------------------------
+[2026-12-29 16:46] #62112 (Jax) [replying to #62109]: Ram explanation is on by default??
+----------------------------------------
+[2026-12-29 16:46] #62113 (ColorOS Sweet Assistant Bot) [replying to #62112]: Yeah, ColorOS usually enables RAM Expansion out of the box. Check Settings -> About device -> RAM to toggle it off (it'll ask for a reboot to apply).
+----------------------------------------
+[2026-12-29 16:46] #62114 (GOSPELL) [replying to #62111]: It looks a bit odd, don't u think  ? 
+It's not easily readable
+----------------------------------------
+[2026-12-29 16:46] #62115 (ColorOS Sweet Assistant Bot) [replying to #62114]: Yeah, that contrast looks rough — dark text on those translucent notification cards makes the subtext really hard to read. Are you on the Dec 29 v301 build with Dark Mode on, or using a custom theme/blur setting? Try toggling Dark Mode off and back on (or toggling Blur in Sweet Extras) to see if the card colors reset properly.
+----------------------------------------
+[2026-12-29 16:47] #62116 (Jax) [replying to #62114]: You can disabled this in spoofing
+----------------------------------------
+[2026-12-29 16:47] #62117 (GOSPELL) [replying to #62116]: Where ?
+----------------------------------------
+[2026-12-29 16:47] #62118 (M O D I) [replying to #62114]: Fix coming
+----------------------------------------
+[2026-12-29 16:48] #62119 (GOSPELL) [replying to #62118]: I hope I can dirty flash it
+----------------------------------------
+[2026-12-29 16:48] #62121 (M O D I) [replying to #62119]: Yes u can if u r on 301 v
+----------------------------------------
+[2026-12-29 16:49] #62122 (Jax) [replying to #62119]: If dirty flash didn't fix bug try clean flash
+----------------------------------------
+[2026-12-29 16:51] #62123 (Dhruvv) [replying to #62110]: V301 latest 29 dec 
+where to find hey google
+----------------------------------------
+[2026-12-29 16:51] #62124 (ColorOS Sweet Assistant Bot) [replying to #62123]: Open the Google app -> tap your profile icon (top right) -> Settings -> Google Assistant (or Voice) -> Hey Google & Voice Match, then toggle off "Hey Google".
+
+You can also tap Google right from that Battery usage screen and turn off background activity, plus disable RAM Expansion (Settings -> About device -> RAM) and give the Dec 29 build 1-2 full 100% charge cycles to settle.
+----------------------------------------
+[2026-12-29 16:52] #62125 (M O D I): Rate my setup 🥀
+----------------------------------------
+[2026-12-29 16:52] #62126 (Dhruvv) [replying to #62124]: If it still stays below 7 hrs after 2 days 
+
+It'll be disappointing
+----------------------------------------
+[2026-12-29 16:52] #62127 (ColorOS Sweet Assistant Bot) [replying to #62126]: Fair enough—v301 is still a fresh base, so it definitely needs a couple of full cycles to finish settling before comparing it straight against v202. Along with those Google and RAM Expansion tweaks, turning off Blur in Sweet Extras and Lift to Wake (plus dropping to 60Hz if you don't need 120Hz) usually claws back a noticeable chunk of SoT too. See how it holds up over the next couple of days and share an updated battery screen if it's still falling short.
+----------------------------------------
+[2026-12-29 16:52] #62128 (Jax) [replying to #62125]: Bhai ye ku6 or hee heii 😂😂😂
+----------------------------------------
+[2026-12-29 16:54] #62131 (Dhruvv) [replying to #62127]: I'm using the same settings as v202 
+Nothing changed
+----------------------------------------
+[2026-12-29 16:54] #62132 (ColorOS Sweet Assistant Bot) [replying to #62131]: Gotcha, fair point. v301 is still a brand-new base compared to v202 (which already had several rounds of battery tuning), and fresh clean flashes usually run heavier for the first day or two while background optimization and battery calibration settle. Double-check that RAM Expansion didn't re-enable itself after the clean flash, give it a couple of full 100% cycles, and see where SoT lands after that.
+----------------------------------------
+[2026-12-29 16:54] #62133 (M O D I) [replying to #62128]: Actually I applied lucia's wallpaper before my friends told me u can't attract girls this way . So I changed to this
+----------------------------------------
+[2026-12-29 16:54] #62134 (Dhruvv) [replying to #62125]: Why didn't you put any app in the mouth?
+----------------------------------------
+[2026-12-29 16:54] #62135 (Jax) [replying to #62133]: 😂😂😂😂
+----------------------------------------
+[2026-12-29 16:54] #62137 (GOSPELL) [replying to #62120]: R u guys experiencing slow backup restore compared to other roms ? 
+Or am I the only one 😕
+----------------------------------------
+[2026-12-29 16:55] #62138 (Jax) [replying to #62133]: Bhai iisee koch orr attract na ho jaye dekhiyoo 😂😂
+----------------------------------------
+[2026-12-29 16:55] #62139 (M O D I) [replying to #62134]: actually I'm unable to find any suitable application
+----------------------------------------
+[2026-12-29 16:55] #62140 (Jax) [replying to #62137]: Like copy takes time ?
+----------------------------------------
+[2026-12-29 16:55] #62142 (Dhruvv) [replying to #62139]: Ohh let me think and suggest something 🌝
+----------------------------------------
+[2026-12-29 16:56] #62143 (Jax) [replying to #62141]: Bhai leptop bachake abhi gand tod price hei,
+
+Mera jal gaya IdeaPad gamming 🥲
+----------------------------------------
+[2026-12-29 16:56] #62144 (ᐯEᑎOᗰ) [replying to #62102]: photo agent working or not
+----------------------------------------
+[2026-12-29 16:56] #62145 (M O D I) [replying to #62143]: Good to know ☺️
+----------------------------------------
+[2026-12-29 16:56] #62146 (GOSPELL) [replying to #62140]: Like Swiftbackup , restoring takes a bit more time 
+
+ is it because it's harder to setup permissions on cos
+----------------------------------------
+[2026-12-29 16:57] #62148 (M O D I): I purchased second hand 💀
+----------------------------------------
+[2026-12-29 16:57] #62149 (Dhruvv) [replying to #62143]: Mene 2021 price hike me liya tha laptop 😂
+----------------------------------------
+[2026-12-29 16:57] #62151 (Jax) [replying to #62146]: I didn't try backup bruh, i use pendrive and hard drive
+
+Usme bhi 2 TB harddrive fail ho gai 🥲
+----------------------------------------
+[2026-12-29 16:57] #62152 (ColorOS Sweet Assistant Bot) [replying to #62146]: Yeah, that's normal on ColorOS compared to AOSP — it does extra app verification and permission checks on each install, so Swift Backup restores feel slower. If you're rooted, using root mode instead of Shizuku and pausing Play Protect scanning during the restore can speed it up a bit.
+----------------------------------------
+[2026-12-29 16:58] #62154 (Jax) [replying to #62151]: Ye dukh kahe khatam nahi hota 😶‍🌫️
+----------------------------------------
+[2026-12-29 16:58] #62155 (GOSPELL) [replying to #62152]: How to pause
+----------------------------------------
+[2026-12-29 16:58] #62156 (ColorOS Sweet Assistant Bot) [replying to #62155]: Open Google Play Store -> tap your profile icon (top right) -> Play Protect -> tap the gear icon (top right) -> toggle off "Scan apps with Play Protect".
+
+Just flip it back on once Swift Backup finishes restoring.
+----------------------------------------
+[2026-12-29 17:01] #62157 (M O D I) [replying to #62153]: It's okay bro. 
+Condolences for ur laptop
+----------------------------------------
+[2026-12-29 17:05] #62159 (kudo.) [replying to #62144]: try first and later check -_-
+----------------------------------------
+[2026-12-29 17:06] #62160 (Jax) [replying to #62159]: Bro are you doing both hyperOS and Coloros
+----------------------------------------
+[2026-12-29 17:07] #62161 (kudo.) [replying to #62160]: only coloros
+----------------------------------------
+[2026-12-29 17:18] #62162 (Mihir): how to make google play verified
+----------------------------------------
+[2026-12-29 17:19] #62163 (ColorOS Sweet Assistant Bot) [replying to #62162]: The built-in keybox is currently revoked, so you'll need to import a fresh working keybox.xml in Settings -> Accessibility -> Sweet Extras -> Attestation & Keybox (and update your PIF under Play Integrity & Targets if needed — pif.prop on v301, pif.json on older builds). Once that's set, clear data for Google Play Store and Google Play Services, then reboot so Play Store refreshes its certification status.
+
+Are you on stock non-root or rooted, and which build are you running?
+----------------------------------------
+[2026-12-29 17:19] #62164 (Mihir): i dont have file
+----------------------------------------
+[2026-12-29 17:20] #62165 (ColorOS Sweet Assistant Bot) [replying to #62164]: Check the group's Files tab (tap the group name -> Files) or Telegram keybox channels for a recent keybox.xml, or try the fetch option right inside Sweet Extras -> Attestation & Keybox. Which build are you on (v202 or v301) in case you need a PIF file too?
+----------------------------------------
+[2026-12-29 17:31] #62166 (Mihir): V301
+----------------------------------------
+[2026-12-29 17:33] #62167 (ColorOS Sweet Assistant Bot) [replying to #62166]: Gotcha, on v301 try fetching/updating the PIF right inside Sweet Extras -> Play Integrity & Targets (v301 uses `pif.prop`) and grab a fresh `keybox.xml` from the group's Files tab if the built-in fetch doesn't pass. Once imported, turn off Developer Options / USB debugging, clear data for Google Play Store and Google Play Services, and reboot — it should switch to certified after a minute or two. (Let me know if you're rooted with KSU-Next instead of stock.)
+----------------------------------------
+[2026-12-29 17:36] #62168 (M O D I) [replying to #62167]: Today I did a clean flash 😁. Again I made strong integrity 😉
+----------------------------------------
+[2026-12-29 17:36] #62169 (ColorOS Sweet Assistant Bot) [replying to #62168]: Nice, clean flash and straight to Strong Integrity 🔥 Did you just fetch in Sweet Extras or drop in a keybox from group Files?
+----------------------------------------
+[2026-12-29 17:36] #62170 (M O D I) [replying to #62169]: keybox bro u just need a keybox
+----------------------------------------
+[2026-12-29 17:37] #62171 (ColorOS Sweet Assistant Bot) [replying to #62170]: Haha fair, good to know the stock PIF on v301 is already solid and just dropping in a fresh keybox.xml gets Strong right away 👍
+----------------------------------------
+[2026-12-29 17:38] #62172 (M O D I) [replying to #62159]: Kudo
+----------------------------------------
+[2026-12-29 17:38] #62173 (Mihir) [replying to #62170]: can u send
+----------------------------------------
+[2026-12-29 17:39] #62175 (Mihir): keybox
+----------------------------------------
+[2026-12-29 17:39] #62176 (M O D I) [replying to #62175]: It's already in the group I shared multiple times
+----------------------------------------
+[2026-12-29 17:40] #62177 (Mihir) [replying to #61535]: this?
+----------------------------------------
+[2026-12-29 17:46] #62179 (kudo.) [replying to #62178]: it only works with the 6.18 kernel i think
+----------------------------------------
+[2026-12-29 17:48] #62181 (Mihir) [replying to #62176]: thanks man
+----------------------------------------
+[2026-12-29 17:50] #62183 (ᐯEᑎOᗰ) [replying to #62182]: I did it, it didn't work.
+----------------------------------------
+[2026-12-29 17:53] #62184 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #62183]: Enter these commands in Termux and give me the output:
+
+```su -c '
+echo "== modulo =="
+grep -E "^(id|version|versionCode)=" /data/adb/modules/oplus_gallery_cn_ai_full/module.prop
+ls -l /data/adb/modules/oplus_gallery_cn_ai_full/update 2>/dev/null || echo "sin update pendiente OK"
+echo "== paquete =="
+pm path com.coloros.gallery3d
+dumpsys package com.coloros.gallery3d | grep -m2 -E "versionCode|versionName"
+echo "== runtime =="
+ls -laZ /data/local/gallery_cn_ai_runtime
+echo "== oat (debe dar 0/0) =="
+echo "prod=(ls -A /product/priv-app/OppoGallery2/oat 2>/dev/null | wc -l) stock=(ls -A /my_stock/priv-app/OppoGallery2/oat 2>/dev/null | wc -l)"
+echo "== hashes (deben coincidir con c0939ad2...) =="
+sha256sum /product/priv-app/OppoGallery2/OppoGallery2.apk /my_stock/priv-app/OppoGallery2/OppoGallery2.apk /data/local/gallery_cn_ai_runtime/OppoGallery2.apk
+echo "== binds =="
+grep gallery_cn_ai_runtime /proc/1/mountinfo | sed "s/ rw,.*//"
+echo "== XML =="
+ls -l /my_product/etc/extension/com.oplus.app-features-ext-gallerymod.xml /my_stock/etc/extension/com.oplus.app-features-ext-gallerymod.xml
+echo "== logs =="
+tail -20 /data/local/tmp/gallery_cn_ai_postfs.log
+tail -25 /data/local/tmp/gallery_cn_ai.log
+echo "== proceso Galeria =="
+p=$(pidof com.coloros.gallery3d)
+echo "pid=$p"
+[ -n "p" ] && nsenter -t "p" -m -- sha256sum /product/priv-app/OppoGallery2/OppoGallery2.apk
+[ -n "p" ] && nsenter -t "p" -m -- ls -A /product/priv-app/OppoGallery2/oat
+'```
+
+```su -c '
+for d in /product/priv-app/OppoGallery2/oat /my_stock/priv-app/OppoGallery2/oat; do
+  echo "$d -> (ls -A "d" 2>/dev/null | wc -l) entradas"
+done
+'```
+
+```p=$(pidof com.coloros.gallery3d)
+echo "pid=${p:-Galeria no abierta}"
+if [ -n "$p" ]; then
+  nsenter -t "$p" -m -- sha256sum /product/priv-app/OppoGallery2/OppoGallery2.apk
+  echo "oat prod: (nsenter -t "p" -m -- sh -c "ls -A /product/priv-app/OppoGallery2/oat 2>/dev/null | wc -l")"
+  echo "oat stock: (nsenter -t "p" -m -- sh -c "ls -A /my_stock/priv-app/OppoGallery2/oat 2>/dev/null | wc -l")"
+fi
+'```
+----------------------------------------
+[2026-12-29 18:02] #62185 (Im_not): @ColorOSSweetBot What's the new comer
+----------------------------------------
+[2026-12-29 18:03] #62186 (ColorOS Sweet Assistant Bot) [replying to #62185]: Latest release is ColorOS 17.0.2.301 (Dec 29 build on the new OnePlus 12 base with the Dec 2026 security patch): https://t.me/OxygenOSSweet/61641 (downloads at https://ota.serverhive.in).
+
+Since you're coming from v181, you'll need a full clean flash in official OrangeFox—flash your region's MIUI 14 firmware first, flash the v301 zip, and Format Data ('yes').
+----------------------------------------
+[2026-12-29 18:03] #62187 (Im_not): I'm in 202 @ColorOSSweetBot
+----------------------------------------
+[2026-12-29 18:04] #62188 (GOSPELL) [replying to #62184]: Can u give a guide or tutorial on how to make it work
+----------------------------------------
+[2026-12-29 18:06] #62189 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #62188]: Download Termux, give it root access, open Termux, enter those commands and send the output
+----------------------------------------
+[2026-12-29 18:06] #62190 (GOSPELL) [replying to #62186]: Charging disconnect issue on latest build 
+Using the given ksu kernel
+----------------------------------------
+[2026-12-29 18:07] #62191 (ColorOS Sweet Assistant Bot) [replying to #62190]: Is it repeatedly disconnecting and reconnecting with the 33W charging popup, or just cutting out completely?
+
+If you're on the 33W brick, try an 18-20W PD charger or PC USB to see if it holds steady (another user on v301 ran into a 33W popup/disconnect quirk too). Also let me know if you clean-flashed Dec 29 v301, which KSU-Next boot image and modules you're running, and whether it still happens on the stock boot image.
+----------------------------------------
+[2026-12-29 18:08] #62192 (GOSPELL) [replying to #62191]: Clean flash, with latest given not image, no modules 
+And it keeps reconnecting
+----------------------------------------
+[2026-12-29 18:09] #62193 (GOSPELL) [replying to #62191]: Where to check if I  flashed the proper ksu kernel
+----------------------------------------
+[2026-12-29 18:09] #62194 (ColorOS Sweet Assistant Bot) [replying to #62193]: Open KernelSU Next Manager (make sure it's v3.4.2) to see if KSU shows active, and double-check you grabbed the Dec 29 v301 KSU-Next enforcing boot image from the release post (https://t.me/OxygenOSSweet/61641).
+
+That 33W reconnect loop is already a known quirk on v301 — try an 18-20W PD charger or PC USB to see if it holds steady, or test the stock non-root boot image if you want to rule out the KSU image.
+----------------------------------------
+[2026-12-29 18:10] #62195 (! DARK): @starlightmii bhai tera GitHub channel kha gya
+----------------------------------------
+[2026-12-29 18:10] #62197 (ColorOS Sweet Assistant Bot) [replying to #62196]: That screenshot shows SukiSU Nova (35102-6 with SuSFS), not KernelSU Next. For Dec 29 v301, SukiSU and older/third-party kernels aren't recommended — grab the stock non-root boot image or the v301-specific KSU-Next enforcing boot image (API 6) with KernelSU Next Manager v3.4.2 from the release post (https://t.me/OxygenOSSweet/61641).
+
+Try flashing the stock boot image first to see if the charging reconnect stops; if the 33W loop still happens on stock, that's a known v301 quirk where an 18-20W PD charger or PC USB usually holds steady.
+----------------------------------------
+[2026-12-29 18:16] #62198 (Mihir): 6.18.68-android17-6-VORTEX-1.0-beta12
+
+
+Does anyone have this kernel
+----------------------------------------
+[2026-12-29 18:16] #62199 (Jax) [replying to #62198]: Is that good ?
+----------------------------------------
+[2026-12-29 18:17] #62200 (Mihir) [replying to #62180]: dont know he  is using
+----------------------------------------
+[2026-12-29 18:20] #62201 (GOSPELL) [replying to #62197]: I just flashed the latest one but
+----------------------------------------
+[2026-12-29 18:20] #62202 (ColorOS Sweet Assistant Bot) [replying to #62201]: Your KernelSU-Next Manager (v3.4.2) is the right one, so "Unsupported | Not integrated" just means the boot image you're on right now doesn't have KernelSU-Next built in—either you flashed the stock non-root boot image by mistake instead of the KSU-Next one from https://t.me/OxygenOSSweet/61641, or it wasn't flashed to the Boot partition.
+
+What's the exact filename of the image you just flashed? Also, while you're booted on this one, did the 33W charging disconnect stop or is it still happening?
+----------------------------------------
+[2026-12-29 18:21] #62203 (GOSPELL) [replying to #62202]: The link you provided in this message is not working
+----------------------------------------
+[2026-12-29 18:21] #62204 (ColorOS Sweet Assistant Bot) [replying to #62203]: My bad if that Telegram link isn't loading — the post may have been moved or deleted. Try grabbing the latest Dec 29 v301 files directly from https://ota.serverhive.in or check the group's Pinned Messages / @OxygenOSSweetUpdates for the current release post and its KSU-Next enforcing boot image.
+
+Also, is the t.me link itself failing to open, or is a download link inside the post broken? And if you still have the filename of the boot image you flashed in #62201, drop it here so we can check if it's the stock one.
+----------------------------------------
+[2026-12-29 18:22] #62206 (GOSPELL) [replying to #62204]: Where is the kernel link
+----------------------------------------
+[2026-12-29 18:22] #62207 (ColorOS Sweet Assistant Bot) [replying to #62206]: I don't have a separate direct link for the v301 KSU-Next boot image on hand since that post link isn't loading for you. Check the group's Pinned Messages, tap the group name -> Files (or search `KSU-Next` in chat), and check @OxygenOSSweetUpdates or https://ota.serverhive.in to see if it's listed alongside the v301 build — otherwise ask in chat if someone has the updated file/mirror.
+----------------------------------------
+[2026-12-29 18:23] #62208 (kudo.): zammn
+----------------------------------------
+[2026-12-29 18:24] #62211 (GOSPELL) [replying to #62207]: How to know which date build I am on
+----------------------------------------
+[2026-12-29 18:24] #62212 (ColorOS Sweet Assistant Bot) [replying to #62211]: Easiest way is checking the filename of the ROM zip you flashed—the build date is right in the name (like 20261229 for Dec 29). On the phone itself, you can also check Settings -> About device -> Version for the build number, or run uname -a in Termux to see the kernel build date.
+----------------------------------------
+[2026-12-29 18:26] #62214 (ᐯEᑎOᗰ) [replying to #62184]: echo "== modulo =="                                            grep -E "^(id|version|versionCode)=" /data/adb/modules/oplus_gallery_cn_ai_full/module.prop                                   ls -l /data/adb/modules/oplus_gallery_cn_ai_full/update 2>/dev/null || echo "sin update pendiente OK"                         echo "== paquete =="
+pm path com.coloros.gallery3d                                  dumpsys package com.coloros.gallery3d | grep -m2 -E "versionCode|versionName"                                                 echo "== runtime =="
+ls -laZ /data/local/gallery_cn_ai_runtime
+echo "== oat (debe dar 0/0) =="                                echo "prod=$(ls -A /product/priv-app/OppoGallery2/oat 2>/dev/null | wc -l) stock=$(ls -A /my_stock/priv-app/OppoGallery2/oat 2>/dev/null | wc -l)"                                           echo "== hashes (deben coincidir con c0939ad2...) =="          sha256sum /product/priv-app/OppoGallery2/OppoGallery2.apk /my_stock/priv-app/OppoGallery2/OppoGallery2.apk /data/local/gallery_cn_ai_runtime/OppoGallery2.apk                                echo "== binds =="                                             grep gallery_cn_ai_runtime /proc/1/mountinfo | sed "s/ rw,.*//"
+echo "== XML =="                                               ls -l /my_product/etc/extension/com.oplus.app-features-ext-gallerymod.xml /my_stock/etc/extension/com.oplus.app-features-ext-gallerymod.xml
+echo "== logs =="
+tail -20 /data/local/tmp/gallery_cn_ai_postfs.log
+tail -25 /data/local/tmp/gallery_cn_ai.log
+echo "== proceso Galeria =="                                   p=$(pidof com.coloros.gallery3d)
+echo "pid=$p"                                                  [ -n "$p" ] && nsenter -t "$p" -m -- sha256sum /product/priv-app/OppoGallery2/OppoGallery2.apk                                [ -n "$p" ] && nsenter -t "$p" -m -- ls -A /product/priv-app/OppoGallery2/oat
+'
+== modulo ==
+id=oplus_gallery_cn_ai_full
+version=v4
+versionCode=4
+sin update pendiente OK
+== paquete ==
+== runtime ==
+total 366045
+drwxr-xr-x 3 root root u:object_r:system_file:s0            3452 1974-07-04 16:20 .
+drwxr-x--x 6 root root u:object_r:system_data_file:s0       3452 1974-07-04 16:20 ..
+-rw-r--r-- 2 root root u:object_r:system_file:s0       374446194 2026-12-30 00:17 OppoGallery2.apk
+drwxr-xr-x 2 root root u:object_r:system_file:s0            3452 1974-07-04 16:20 empty_oat
+== oat (debe dar 0/0) ==
+prod=0 stock=0
+== hashes (deben coincidir con c0939ad2...) ==
+c0939ad2dba4be8b3e6aabf542531dcf188b99721865d81df2de641a2fe2c1f8  /product/priv-app/OppoGallery2/OppoGallery2.apk
+c0939ad2dba4be8b3e6aabf542531dcf188b99721865d81df2de641a2fe2c1f8  /my_stock/priv-app/OppoGallery2/OppoGallery2.apk
+c0939ad2dba4be8b3e6aabf542531dcf188b99721865d81df2de641a2fe2c1f8  /data/local/gallery_cn_ai_runtime/OppoGallery2.apk
+== binds ==
+2000000000 141 253:52 /local/gallery_cn_ai_runtime/OppoGallery2.apk /product/priv-app/OppoGallery2/OppoGallery2.apk
+2000000002 66 253:52 /local/gallery_cn_ai_runtime/OppoGallery2.apk /my_stock/priv-app/OppoGallery2/OppoGallery2.apk
+2000000004 141 253:52 /local/gallery_cn_ai_runtime/empty_oat /product/priv-app/OppoGallery2/oat
+2000000006 66 253:52 /local/gallery_cn_ai_runtime/empty_oat /my_stock/priv-app/OppoGallery2/oat
+2000000032 2000000028 253:52 /local/gallery_cn_ai_runtime/empty_oat /my_stock/priv-app/OppoGallery2/oat
+== XML ==
+-rw-r--r-- 1 root root 629 1974-07-04 16:20 /my_product/etc/extension/com.oplus.app-features-ext-gallerymod.xml
+-rw-r--r-- 1 root root 629 1974-07-04 16:20 /my_stock/etc/extension/com.oplus.app-features-ext-gallerymod.xml
+== logs ==
+runtime OK: 219684 2 374446194 /data/adb/modules/oplus_gallery_cn_ai_full/my_stock/priv-app/OppoGallery2/OppoGallery2.apk 219684 2 374446194 /data/local/gallery_cn_ai_runtime/OppoGallery2.apk
+----------------------------------------
+[2026-12-29 18:26] #62215 (ᐯEᑎOᗰ) [replying to #62184]: APK targets: /product/priv-app/OppoGallery2/OppoGallery2.apk /my_stock/priv-app/OppoGallery2/OppoGallery2.apk
+OAT targets: /product/priv-app/OppoGallery2/oat /my_stock/priv-app/OppoGallery2/oat
+bind current APK OK: /product/priv-app/OppoGallery2/OppoGallery2.apk
+bind current APK OK: /my_stock/priv-app/OppoGallery2/OppoGallery2.apk
+bind current OAT OK: /product/priv-app/OppoGallery2/oat
+bind current OAT OK: /my_stock/priv-app/OppoGallery2/oat
+--- verificacion post-fs-data ---
+apk /product/priv-app/OppoGallery2/OppoGallery2.apk size=374446194 sha=c0939ad2dba4
+apk /my_stock/priv-app/OppoGallery2/OppoGallery2.apk size=374446194 sha=c0939ad2dba4
+oat /product/priv-app/OppoGallery2/oat entries=0
+oat /my_stock/priv-app/OppoGallery2/oat entries=0
+--- mounts OppoGallery2 (post-fs-data ns) ---
+2000000000 141 253:52 /local/gallery_cn_ai_runtime/OppoGallery2.apk /product/priv-app/OppoGallery2/OppoGallery2.apk
+2000000002 66 253:52 /local/gallery_cn_ai_runtime/OppoGallery2.apk /my_stock/priv-app/OppoGallery2/OppoGallery2.apk
+2000000004 141 253:52 /local/gallery_cn_ai_runtime/empty_oat /product/priv-app/OppoGallery2/oat
+2000000006 66 253:52 /local/gallery_cn_ai_runtime/empty_oat /my_stock/priv-app/OppoGallery2/oat
+overlayfs fallo en /my_product/etc/extension
+overlayfs fallo en /my_stock/etc/extension
+=== fin post-fs-data ===
+pid 1 (init): mounts=4 apk=c0939ad2dba4 oat_entries=3
+pid 1551 (main): mounts=4 apk=c0939ad2dba4 oat_entries=3
+pid 1832 (zygote_next): mounts=4 apk=c0939ad2dba4 oat_entries=3
+pid 2905 (system_server): mounts=4 apk=c0939ad2dba4 oat_entries=3
+=== fin service ===
+=== gallery_cn_ai service v4 Wed Dec 30 00:11:05 +06 2026 ===
+runtime OK: 213226 2 374446194 /data/adb/modules/oplus_gallery_cn_ai_full/my_stock/priv-app/OppoGallery2/OppoGallery2.apk 213226 2 374446194 /data/local/gallery_cn_ai_runtime/OppoGallery2.apk
+APK targets: /product/priv-app/OppoGallery2/OppoGallery2.apk /my_stock/priv-app/OppoGallery2/OppoGallery2.apk
+OAT targets: /product/priv-app/OppoGallery2/oat /my_stock/priv-app/OppoGallery2/oat
+boot_completed=1 tras 15 esperas
+com.coloros.gallery3d path: NINGUNO
+WARN: CN no instalada en PMS; revisar post-fs-data log.
+=== gallery_cn_ai service v4 Wed Dec 30 00:18:19 +06 2026 ===
+runtime OK: 219684 2 374446194 /data/adb/modules/oplus_gallery_cn_ai_full/my_stock/priv-app/OppoGallery2/OppoGallery2.apk 219684 2 374446194 /data/local/gallery_cn_ai_runtime/OppoGallery2.apk
+APK targets: /product/priv-app/OppoGallery2/OppoGallery2.apk /my_stock/priv-app/OppoGallery2/OppoGallery2.apk
+OAT targets: /product/priv-app/OppoGallery2/oat /my_stock/priv-app/OppoGallery2/oat
+boot_completed=1 tras 15 esperas
+com.coloros.gallery3d path: NINGUNO
+WARN: CN no instalada en PMS; revisar post-fs-data log.
+--- estado final service ---
+pid 1 (init): mounts=5 apk=c0939ad2dba4 oat_entries=3
+pid 1533 (main): mounts=5 apk=c0939ad2dba4 oat_entries=3
+pid 1817 (zygote_next): mounts=5 apk=c0939ad2dba4 oat_entries=3
+pid 2589 (system_server): mounts=5 apk=c0939ad2dba4 oat_entries=3
+=== fin service ===
+== proceso Galeria ==
+pid=
+----------------------------------------
+[2026-12-29 18:27] #62216 (ColorOS Sweet Assistant Bot) [replying to #62213]: You're on the Dec 27 build (kernel built Sun Dec 27). And since su wasn't found, you're currently booted on the completely stock, non-rooted kernel.
+
+Now that you're on stock, is the charging still disconnecting repeatedly? Also, if you plan to update to the newer Dec 29 v301 build, just keep in mind that one needs a clean flash with Format Data ('yes').
+----------------------------------------
+[2026-12-29 18:40] #62218 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #62180]: why need to change photos: 3 it's working with one plus gallery though
+----------------------------------------
+[2026-12-29 18:40] #62219 (kudo.) [replying to #62218]: because i said
+----------------------------------------
+[2026-12-29 18:40] #62221 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #62219]: lol 🦜
+----------------------------------------
+[2026-12-29 18:41] #62222 (kudo.) [replying to #62221]: honestly, i just flashed to test it
+----------------------------------------
+[2026-12-29 18:41] #62223 (kudo.): but too lazy to uninstall now
+----------------------------------------
+[2026-12-29 18:41] #62225 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #62223]: very ez to make it work with cn version
+----------------------------------------
+[2026-12-29 18:44] #62226 (ᐯEᑎOᗰ) [replying to #62218]: If you could tell me how you did this, it would be a great help.
+----------------------------------------
+[2026-12-29 18:45] #62227 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #62226]: nope, someone piss me off.
+----------------------------------------
+[2026-12-29 18:46] #62228 (ᐯEᑎOᗰ) [replying to #62227]: No bro plz
+----------------------------------------
+[2026-12-29 19:05] #62229 (ᐯEᑎOᗰ) [replying to #62227]: Check your inbox
+----------------------------------------
+[2026-12-29 19:12] #62232 (Rose) [replying to #62231]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-29 19:13] #62233 (Shaqline): #bakasu-manager
+----------------------------------------
+[2026-12-29 19:13] #62234 (Rose) [replying to #62233]: 
+[Attachment: BakaSU_v4.2.0-rc3_35262-arm64-v8a-release.apk (9.8 MB)]
+----------------------------------------
+[2026-12-29 19:15] #62235 (GOSPELL) [replying to #62202]: Kernel build date is 27 and rom build date is 29 ?
+----------------------------------------
+[2026-12-29 19:15] #62236 (ColorOS Sweet Assistant Bot) [replying to #62235]: Yeah, that can happen—either the Dec 29 ROM still uses the Dec 27 kernel, or you flashed a Dec 27 boot image on top of the Dec 29 ROM. Going by the ROM zip filename you flashed is the surest way to know which ROM date you're actually on.
+
+Now that you're booted on the stock non-root kernel, is the charging still disconnecting? And if you're still trying to set up KSU-Next, share the exact filename of the boot image you flashed so we can see whether it's the stock one or the KSU-Next one.
+----------------------------------------
+[2026-12-29 19:17] #62237 (GOSPELL) [replying to #62236]: ColorOS17-sweet-v301-KSU-Next-Enforcing-boot-20261227
+
+
+
+ColorOS17-sweet-v301-Stable-20261229
+
+
+
+File name correct?
+----------------------------------------
+[2026-12-29 19:17] #62238 (ColorOS Sweet Assistant Bot) [replying to #62237]: Yep, ColorOS17-sweet-v301-Stable-20261229 is the Dec 29 Stable ROM, and ColorOS17-sweet-v301-KSU-Next-Enforcing-boot-20261227 is the Dec 27 KSU-Next boot image.
+
+If KSU-Next Manager still shows "Not integrated", either the ROM zip was flashed after the boot image (overwriting boot back to stock) or the .img wasn't flashed to the Boot partition in OrangeFox/fastboot.
+
+Since you're on stock right now, check if the charging disconnect still happens before rooting again. If you want KSU-Next back, check @OxygenOSSweetUpdates or the Dec 29 download page to see if there's a 20261229 KSU-Next boot image first, and make sure to flash the boot .img to Boot after the ROM is already installed.
+----------------------------------------
+[2026-12-29 19:24] #62240 (Rose): Hey there Afjal, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-29 19:46] #62242 (𝐊𝐢𝐚𝐫𝐚𝐬𝐡) [replying to #61707]: The ROM has some lag, and the Control Center is very laggy.
+When you turn off the phone, a green line appears on the LCD; this bug has persisted since the very first version of ColorOS 17.
+----------------------------------------
+[2026-12-29 19:48] #62243 (ColorOS Sweet Assistant Bot) [replying to #62242]: For the Control Center lag, make sure Battery Saver isn't on, turn off RAM Expansion, and try disabling Blur in Sweet Extras—that usually smooths it right out (if you just flashed Dec 29 v301, give it a little time for background optimization to finish too).
+
+For the green line when turning off, a few others on v301 have seen a brief screen-off flicker/line as well, and keeping 120Hz on with AOD off helped mitigate it for one user. Did you clean-flash with Format Data, and are you on the original display or a replacement panel?
+----------------------------------------
+[2026-12-29 19:50] #62244 (𝐊𝐢𝐚𝐫𝐚𝐬𝐡) [replying to #62243]: The LCD is original (stock) and has never been replaced. I’ve been using this ROM for a while now; I performed a clean flash.
+----------------------------------------
+[2026-12-29 19:50] #62245 (ColorOS Sweet Assistant Bot) [replying to #62244]: Gotcha, thanks for confirming it's an original panel and a clean flash. That brief green/horizontal line when turning the screen off is a known quirk a few other stock-panel users on v301 are seeing too—did keeping 120Hz on with AOD off help at all? Also for the Control Center lag, let me know if disabling Blur in Sweet Extras and RAM Expansion smooths it out, and whether you're completely stock or running KSU/modules.
+----------------------------------------
+[2026-12-29 19:58] #62246 (𝐊𝐢𝐚𝐫𝐚𝐬𝐡) [replying to #62245]: Disabling RAM Plus helped a bit, but turning off the other features you mentioned had no effect on the green line issue; the Control Center is still lagging, though.
+----------------------------------------
+[2026-12-29 19:58] #62247 (ColorOS Sweet Assistant Bot) [replying to #62246]: Yeah, that green line when turning the screen off is a known quirk on v301 for some panels — if 120Hz + AOD off didn't stop it, there isn't a reliable workaround for it yet.
+
+For the Control Center lag, did you reboot after turning off RAM Expansion and Sweet Extras blur? RAM Expansion changes need a reboot to actually apply, and switching to 120Hz or Performance mode in Battery settings can smooth things out too. Also let me know if you're on the 6GB or 8GB variant and completely stock.
+----------------------------------------
+[2026-12-29 19:59] #62248 (𝐊𝐢𝐚𝐫𝐚𝐬𝐡) [replying to #62247]: Yeah, I restarted it; it’s a bit better now.
+The 6GB RAM version.
+----------------------------------------
+[2026-12-29 19:59] #62249 (ColorOS Sweet Assistant Bot) [replying to #62248]: Ah, on the 6GB variant turning off RAM Expansion and Sweet Extras blur definitely makes a difference after a reboot. If the Control Center still feels a bit heavy, Performance mode in Battery settings and restricting Google's background activity / Voice Match can free up a bit more headroom.
+----------------------------------------
+[2026-12-29 20:06] #62250 (Ŧàķàŧò): Where can find launcher mod?
+----------------------------------------
+[2026-12-29 20:06] #62251 (Ŧàķàŧò): I want resize icon more bigger
+LuckyTool Reborn not working
+----------------------------------------
+[2026-12-29 20:07] #62252 (ColorOS Sweet Assistant Bot) [replying to #62251]: We don't ship or host modded launchers here, and third-party LSPosed modules like LuckyTool Reborn can break on newer ColorOS 17 builds. If the stock icon size options aren't big enough for you, double-check that you're rooted with LSPosed actually active and hooking the system launcher—otherwise ask in chat if anyone has a working launcher mod for the build you're on.
+----------------------------------------
+[2026-12-29 20:08] #62253 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #62252]: tell him to ask module dev to make it support, not here
+----------------------------------------
+[2026-12-29 20:08] #62254 (ColorOS Sweet Assistant Bot) [replying to #62253]: Fair point — @komu_ya_nahuj_nuzhen, LuckyTool Reborn compatibility is on the module dev's side, so you'll need to hit up their repo or support chat for ColorOS 17 support.
+----------------------------------------
+[2026-12-29 20:09] #62255 (𝐊𝐢𝐚𝐫𝐚𝐬𝐡) [replying to #62249]: okay thanks
+----------------------------------------
+[2026-12-29 20:10] #62256 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #62254]: he want bigger like this🤣
+----------------------------------------
+[2026-12-29 20:10] #62257 (ColorOS Sweet Assistant Bot) [replying to #62256]: Haha straight up filling the whole dock with four giant icons 😂
+----------------------------------------
+[2026-12-29 20:44] #62258 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #61707]: @ColorOSSweetBot can you tell still anyone facing the charge disconnect and connect issue ? 
+On this latest build ?
+----------------------------------------
+[2026-12-29 20:44] #62259 (ColorOS Sweet Assistant Bot) [replying to #62258]: Yeah, at least one clean-flashed stock user on v301 Stable has still run into the 33W charging popup connect/disconnect loop (logs are already filed for it), though it doesn't seem to hit everyone. If you end up seeing it on 33W, an 18–20W PD charger, PC USB, or charging powered-off usually avoids the loop.
+----------------------------------------
+[2026-12-29 20:45] #62260 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62259]: Yeah I am using the ksu boot image I am facing same issue on stock charger, but powered from pc usb ita totally fine
+----------------------------------------
+[2026-12-29 20:45] #62261 (ColorOS Sweet Assistant Bot) [replying to #62260]: Yeah, that lines up with what's been seen on Dec 29 v301 — it happens on both stock and KSU-Next boot images with the 33W brick, while PC USB stays stable. If you're running any KSU modules, double-check none are touching charging or thermals just in case; otherwise PC USB, an 18–20W PD charger, or charging powered-off is the cleanest workaround for now.
+----------------------------------------
+[2026-12-29 20:46] #62262 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62261]: Nha no modules yet I think it's an bug still there
+----------------------------------------
+[2026-12-29 20:46] #62263 (ColorOS Sweet Assistant Bot) [replying to #62262]: Yeah, with no modules on v301 that definitely lines up with the same 33W charging bug another stock user already ran into. If you have a minute while it's looping on the 33W brick, grabbing a quick `dmesg` (`adb shell dmesg > dmesg.txt` or via Termux with root) and dropping it here or in DM to @ColorOSSweetBot would give another helpful data point—otherwise PC USB, an 18–20W PD charger, or charging powered-off is the best workaround for now.
+----------------------------------------
+[2026-12-29 20:47] #62264 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62263]: Yeah sure man
+----------------------------------------
+[2026-12-29 20:47] #62265 (ColorOS Sweet Assistant Bot) [replying to #62264]: Awesome, appreciate it! No rush 👍
+----------------------------------------
+[2026-12-29 20:58] #62267 (Ŧàķàŧò) [replying to #62256]: 😭 small icon size for me
+----------------------------------------
+[2026-12-29 21:01] #62268 (S): Expected, try reducing dpi
+----------------------------------------
+[2026-12-29 21:01] #62269 (S): It will make whole interface small tho
+----------------------------------------
+[2026-12-29 21:02] #62270 (S): Or try root modules, I can send boot.img, kernelsu root app, zygisk, lsposed
+----------------------------------------
+[2026-12-29 21:02] #62271 (S): In dms
+----------------------------------------
+[2026-12-29 21:06] #62272 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #61707]: Idle battery drain is very horrible for me...
+----------------------------------------
+[2026-12-29 21:07] #62273 (ColorOS Sweet Assistant Bot) [replying to #62272]: If you just clean-flashed Dec 29 v301, give it 1–2 full charge cycles to settle first. Otherwise, check Battery usage in Settings to see what's keeping it awake—disabling Air Gestures, Lift to Wake, AOD, RAM Expansion, and Google's background activity / "Hey Google" Voice Match usually cuts idle drain down a lot. Are you on stock non-root or running any KSU modules? Drop a screenshot of your battery stats if it keeps draining.
+----------------------------------------
+[2026-12-29 21:10] #62274 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #62267]: Some switches have no effect: features are branched per ColorOS version, so after a major system upgrade you have to wait for the module to adapt. A switch that is not shown in the app is not supported on your version yet.
+
+it's written on page, u need downgrade the launcher or use CN build, or ask dev lucky tool to make it support
+----------------------------------------
+[2026-12-29 22:30] #62275 (i̸n̸n̸a̸r̸a̸) [replying to #59255]: Iyeu buat apa wa @Bulansutenaaa
+----------------------------------------
+[2026-12-29 22:33] #62276 (Baraa#404): @ColorOSSweetBot any news about any coming update?
+----------------------------------------
+[2026-12-29 22:34] #62277 (ColorOS Sweet Assistant Bot) [replying to #62276]: No news or ETA on the next build yet — ColorOS 17.0.2.301 Stable (Dec 29) just came out (https://t.me/OxygenOSSweet/61641). Keep an eye on @OxygenOSSweetUpdates for whenever the next one drops.
+----------------------------------------
+[2026-12-29 22:35] #62278 (Baraa#404): @ColorOSSweetBot what are the bugs on latest release
+----------------------------------------
+[2026-12-29 22:35] #62279 (ColorOS Sweet Assistant Bot) [replying to #62278]: On the Dec 29 v301 Stable build, here's what's corroborated/logged so far:
+- Revoked built-in keybox: banking and strict Play Integrity apps need a working keybox.xml (and pif.prop if needed) imported in Sweet Extras -> Attestation & Keybox.
+- 33W charging connect/disconnect loop: a couple of users (both stock and KSU) are hitting repeated 33W popups/slow charging; using an 18-20W PD charger, PC USB, or charging powered-off works around it.
+- Brief screen-off flicker/line: multiple users see a quick green or CRT-style line when locking the screen on some panels.
+
+There are also a few isolated reports (not affecting everyone): stock camera 1080p 60fps preview freezing (30fps or GCam works fine), Sweet Extras blur resetting on reboot, sticky status bar notifications, and Control Center lag / idle drain (mostly helped by disabling RAM Expansion, Blur, and Lift to Wake).
+----------------------------------------
