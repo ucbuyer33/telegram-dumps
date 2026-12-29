@@ -826210,3 +826210,319 @@ Bot
 check log for "Unsupported synthetic password version 4"
 im on latest official orangefox and have same issue
 ----------------------------------------
+[2026-12-29 02:45] #2931302 (Navjeet): Are there any modules for fast charging?
+----------------------------------------
+[2026-12-29 03:04] #2931303 (Николай) [replying to #2930174]: Interesting kernel—I hadn't seen anything beyond version 4 before, but this one is version 6. Is it possible to change things like the mobile network signal icons on this ROM?
+----------------------------------------
+[2026-12-29 03:05] #2931304 (Rajendra): Evolution-X 12.5 - MINKAN (Android 17)
+12/28/2026
+by @therealmharc | [DONATE WEN?](https://t.me/donjohanliebert_uc/81)
+
+Download: [HERE](https://sourceforge.net/projects/thenamelessmonster/files/sweet/Evolution-X/EvolutionX-17.0-20261228-sweet-12.5-MINKAN.zip/download)
+Source Changelogs: [HERE](https://github.com/Evolution-X/changelog)
+Device Changelogs:
+- audio: register misoundfx and vendor props
+- sepolicy: allow audioserver misound props
+- switched to MiuiCamera 6.7.000500.0 Mod by @HemalTheWise
+
+Notes:
+- GMS + EROFS build
+- Enforcing + user + signed build
+- MiuiCamera Mod + ViPER4AndroidFX + Sony Dolby w/ LunarisDolby UI included
+- Use Official OrangeFox Recovery or Aryans OrangeFox Recovery
+
+Credits:
+- @aryannn999 for device sources
+- @vbajs for spiteful kernel
+- @MasMasBertelur for fixes
+- @paulblazer15 bossing
+- HZMHNK Testers and RANDOMSCAPE members/supporters for the server and help
+----------------------------------------
+[2026-12-29 03:05] #2931305 (uvergigi) [replying to #2930174]: Beta 10 is more stable than beta 11
+----------------------------------------
+[2026-12-29 03:05] #2931306 (uvergigi) [replying to #2931304]: Bro I just flashed evox 9.6 and now you release this 😭
+----------------------------------------
+[2026-12-29 03:07] #2931307 (Николай) [replying to #2931305]: Could I have a download link, please?
+----------------------------------------
+[2026-12-29 03:07] #2931308 (uvergigi) [replying to #2931307]: Sure
+----------------------------------------
+[2026-12-29 03:11] #2931311 (H) [replying to #2931304]: Best 👍
+----------------------------------------
+[2026-12-29 03:23] #2931312 (yama) [replying to #2930174]: sweet now have 6.18 kernel?
+----------------------------------------
+[2026-12-29 03:24] #2931313 (~rudra© ™ (remind for study)) [replying to #2931312]: Yes in beta
+----------------------------------------
+[2026-12-29 04:17] #2931315 (uvergigi): Hello guys i need help please
+----------------------------------------
+[2026-12-29 04:17] #2931316 (uvergigi): Im using this kernel 4.14.357-reforge it has built in ksu
+----------------------------------------
+[2026-12-29 04:18] #2931317 (uvergigi): But i can't get it to work when i installed ksu manager
+----------------------------------------
+[2026-12-29 04:20] #2931319 (Aravind) [replying to #2931318]: Kitty
+----------------------------------------
+[2026-12-29 04:20] #2931320 (uvergigi) [replying to #2931319]: Meow?
+----------------------------------------
+[2026-12-29 04:20] #2931321 (Aravind) [replying to #2931320]: Pspspsps
+----------------------------------------
+[2026-12-29 04:21] #2931322 (uvergigi) [replying to #2931321]: Can you help for another meow? 🥺
+----------------------------------------
+[2026-12-29 04:25] #2931323 (DART) [replying to #2930668]: Fkin hell mate what happened here
+----------------------------------------
+[2026-12-29 04:43] #2931324 (Aravind) [replying to #2931322]: I wish I could but this is beyond my skill
+----------------------------------------
+[2026-12-29 04:47] #2931325 (Ale) [replying to #2931323]: Ma sweet had a fight with the floor
+----------------------------------------
+[2026-12-29 04:47] #2931326 (Ale): Sadly the floor won
+----------------------------------------
+[2026-12-29 04:48] #2931327 (Ale): At least it was like new for 2 entire years
+----------------------------------------
+[2026-12-29 04:48] #2931328 (DART) [replying to #2931326]: Noooo :(
+----------------------------------------
+[2026-12-29 04:48] #2931329 (Ale): I mean, 2 years without case and no cracks
+----------------------------------------
+[2026-12-29 04:48] #2931330 (DART) [replying to #2931329]: Damn
+----------------------------------------
+[2026-12-29 04:48] #2931331 (DART): Mine got cracked within a month of me replacing it's back panel
+----------------------------------------
+[2026-12-29 04:49] #2931332 (DART): Bro fell from like pocket height
+----------------------------------------
+[2026-12-29 04:53] #2931333 (Ale) [replying to #2931332]: Mine too
+----------------------------------------
+[2026-12-29 04:53] #2931335 (Ale): That's bs
+----------------------------------------
+[2026-12-29 04:53] #2931336 (Ale): I don't see how a device can crack at that height
+----------------------------------------
+[2026-12-29 04:54] #2931337 (Ale): Like my sweet fell on rocks after playing on a swing
+----------------------------------------
+[2026-12-29 04:55] #2931338 (Ale): And that shit were like new (Except for the sideframes)
+----------------------------------------
+[2026-12-29 04:55] #2931339 (Ale): But that was just acceptable
+----------------------------------------
+[2026-12-29 04:56] #2931340 (DART): Nah honestly glass be glass
+----------------------------------------
+[2026-12-29 04:56] #2931341 (DART): It breaks
+----------------------------------------
+[2026-12-29 04:57] #2931342 (DART): I've seen my friend with broken plastic back and ive been confused ever since lmao
+----------------------------------------
+[2026-12-29 05:07] #2931343 (RedmiNote10ProDiscussion): #EvolutionX #minkan #unofficial #OSS #C #ROM #sweet
+**EvolutionX v12.5 - MINKAN - UNOFFICIAL | Android 17.**
+**Updated: **__28/12/‘26__
+
+▪[️️](https://sourceforge.net/projects/sweet-buildss/files/axion-2.7-beta/axion-2.7-PROXIMA_BETA-20260605-UNOFFICIAL-CORE-sweet.zip/download)[Download](https://sourceforge.net/projects/thenamelessmonster/files/sweet/Evolution-X/EvolutionX-17.0-20261228-sweet-12.5-MINKAN.zip/download)
+▪️️Changelogs: [Source](https://github.com/Evolution-X/changelog) | [Device](https://telegra.ph/EvolutionX-v125---MINKAN---UNOFFICIAL--Android-17-12-29) 
+▪[️Channel](https://t.me/donjohanliebert_uc) | [Support](https://t.me/donjohanliebert_sg)
+▪[️](https://t.me/EvolutionXOfficial/2678?single)[Screenshots](https://t.me/donjohanliebert_sc)
+
+**Notes:**
+• GMS + EROFS build
+• Enforcing + user + signed build
+• MIUICamera Mod + ViPER4AndroidFX + Sony Dolby w/ LunarisDolby UI included
+• Use Official OrangeFox Recovery or Aryans OrangeFox Recovery
+• Can be dirty flashed from previous November build
+
+**Credits:**
+• ar`yannn999` for device sources
+• `vbajs` for spiteful kernel
+• `paulblazer15` for helping
+• `MasMasBertelur` for fixes
+• `HemalTheWise` for MIUICamera Mod
+• HZMHNK Testers and RANDOMSCAPE members/supporters for the server and help
+• `Shemywifee` for cover art banner
+
+**By** @therealmharc | [Donate](https://t.me/donjohanliebert_uc/81)
+**Follow** @RedmiNote10ProChannel
+**Join** @RedmiNote10ProDiscussion
+----------------------------------------
+[2026-12-29 05:25] #2931345 (therealmharc) [replying to #2931343]: thanks @FireFistDAce @hyperterminal
+----------------------------------------
+[2026-12-29 07:09] #2931350 (Someone) [replying to #2931345]: wow!
+what a combination: therealmharc and hyperterminal him self 🫡
+----------------------------------------
+[2026-12-29 07:42] #2931352 (pkbt) [replying to #2931343]: Bank apps work?
+----------------------------------------
+[2026-12-29 08:00] #2931353 (~rudra© ™ (remind for study)): Instagram ads
+----------------------------------------
+[2026-12-29 08:09] #2931354 (NotAshor, ♱) [replying to #2931353]: ngl this is kinda sick, i'd wanna try footlong banana too lmao
+----------------------------------------
+[2026-12-29 08:11] #2931355 (حسين) [replying to #2931353]: I was eating and saw the ad, I'm going to throw up
+----------------------------------------
+[2026-12-29 08:23] #2931359 (Neko): Hello anyone
+----------------------------------------
+[2026-12-29 08:23] #2931360 (Neko): Thank for having me join the group
+----------------------------------------
+[2026-12-29 08:23] #2931361 (Neko): Just want to ask about the play intregity on evox 12.4 A17
+----------------------------------------
+[2026-12-29 08:24] #2931362 (Neko): Anyone know how to make pass the intregity ?
+----------------------------------------
+[2026-12-29 08:50] #2931363 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2931361]: Clean flash the latest update 12.5 
+Go to inbuilt spoofing and configure it properly to get play integrity, along with all Google services, Framework, PlayStore, baking apps in target list
+Only then install and open any banking app, not before that 
+You should get them working
+
+Don't flash any KSU kernel before getting your banking apps working
+----------------------------------------
+[2026-12-29 08:52] #2931364 (Neko) [replying to #2931363]: Thank you so much, apreciate it🙏
+----------------------------------------
+[2026-12-29 09:04] #2931365 (b1tzdr3) [replying to #2931343]: Does have volume slider on quick settings?
+----------------------------------------
+[2026-12-29 09:57] #2931367 (b1tzdr3): What A14 or A15 custom rom have volume slide on quick settings?
+----------------------------------------
+[2026-12-29 10:04] #2931368 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2931365]: Yes
+It has many QS styles like ColorOS, MyUI or whatever its name is, idk
+----------------------------------------
+[2026-12-29 10:26] #2931369 (Kamilek🇵🇱) [replying to #2931343]: Mi bomboclat
+----------------------------------------
+[2026-12-29 10:49] #2931374 (Destaster): This is POS default kernel
+----------------------------------------
+[2026-12-29 10:50] #2931375 (DART) [replying to #2931374]: damn nice
+----------------------------------------
+[2026-12-29 11:03] #2931376 (هيثم) [replying to #2931343]: Why don't the maintainers submit an application for maintaining the official version?
+----------------------------------------
+[2026-12-29 11:04] #2931377 (Destaster): Guys sweet running GTA 6 in PC
+----------------------------------------
+[2026-12-29 11:05] #2931378 (Kamilek🇵🇱): Sweet doesn't have 13gb of ram
+----------------------------------------
+[2026-12-29 11:05] #2931379 (Kamilek🇵🇱): Also 3.9Ghz cpu
+----------------------------------------
+[2026-12-29 11:07] #2931380 (Imranpopz) [replying to #2931378]: Perooo admeme
+----------------------------------------
+[2026-12-29 11:10] #2931381 (Destaster) [replying to #2931378]: Storage as memory
+----------------------------------------
+[2026-12-29 11:11] #2931383 (هيثم) [replying to #2931381]: The cpu ?
+----------------------------------------
+[2026-12-29 11:11] #2931384 (Destaster) [replying to #2931383]: Overclocking
+----------------------------------------
+[2026-12-29 11:16] #2931385 (هيثم) [replying to #2931384]: From 2.3 to 3.9 ??
+----------------------------------------
+[2026-12-29 11:16] #2931386 (Destaster) [replying to #2931385]: Yes 🙂‍↕️
+----------------------------------------
+[2026-12-29 11:16] #2931388 (Destaster): In my dreams 😪
+----------------------------------------
+[2026-12-29 11:26] #2931390 (t): Ada yg punya ini?
+----------------------------------------
+[2026-12-29 11:26] #2931391 (t): #LineageOS #FanEdition #OSS #ROM #R #Sweet
+**LineageOS Fan Edition v11.69 | Android 11.**
+**Released**: __23/09/'21__
+
+▪️[Download
+](https://drive.google.com/file/d/19wci1MQcBWXsaD88xtkBANd_BWOj1Vre/view?usp=sharing)▪️[Changelog](https://t.me/lineagefe_releases/68)
+▪️[Support](https://t.me/lineagefe)
+
+**Notes**:
+• Initial build based on OSS vendor
+• Gapps are not included. FlameGapps is recommended
+• Proton clang & VantomKernel by default
+
+**Credits**:
+• Thanks @daniml3 for tree
+• Thanks @Vantom for kernel
+• Thanks BMW for server & helping
+
+**By** @killu4_zoldyck
+**Follow** @RedmiNote10ProChannel
+**Join** @RedmiNote10ProDiscussion
+----------------------------------------
+[2026-12-29 11:26] #2931392 (Kamilek🇵🇱) [replying to #2931390]: English only
+----------------------------------------
+[2026-12-29 11:27] #2931393 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #2931391]: Almost 6 year old rom 🥀
+----------------------------------------
+[2026-12-29 11:27] #2931394 (t) [replying to #2931392]: Does anyone have this?
+----------------------------------------
+[2026-12-29 11:28] #2931395 (t) [replying to #2931393]: I like A11
+----------------------------------------
+[2026-12-29 11:39] #2931396 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2931376]: because OFFICIAL is just a tag, nothing else
+It doesn't make a difference as EvoX getting monthly updates from that dev already
+----------------------------------------
+[2026-12-29 11:42] #2931397 (Destaster) [replying to #2931376]: It's maintainer is sick I heard. Don't know where he went but what you are currently seeing are different maintainers. Plus evolution project work weirdly
+----------------------------------------
+[2026-12-29 12:35] #2931398 (Kamilek🇵🇱) [replying to #2931397]: Literally the evox owner left the project
+----------------------------------------
+[2026-12-29 12:35] #2931399 (Kamilek🇵🇱): Cuz of hate on him
+----------------------------------------
+[2026-12-29 12:35] #2931400 (Kamilek🇵🇱): Reasonable tho
+----------------------------------------
+[2026-12-29 12:42] #2931401 (⸙Comic Dan⸙) [replying to #2931399]: What hate bruv
+----------------------------------------
+[2026-12-29 12:47] #2931402 (Rudransh) [replying to #2931343]: can anyone share more ss of it
+----------------------------------------
+[2026-12-29 12:54] #2931404 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2931402]: It's not in the post itself ?
+----------------------------------------
+[2026-12-29 13:07] #2931407 (Aarav): Hello fellas
+----------------------------------------
+[2026-12-29 13:07] #2931408 (Aarav): Sup @hyperterminal man
+----------------------------------------
+[2026-12-29 13:18] #2931409 (Rudransh) [replying to #2931404]: it's less
+----------------------------------------
+[2026-12-29 13:29] #2931411 (Destaster) [replying to #2931399]: Most hate came from skill issues people
+----------------------------------------
+[2026-12-29 13:31] #2931412 (Destaster): People used to complain till this day not able to get three check marks plus flashing kernel which breaks initial build
+----------------------------------------
+[2026-12-29 13:32] #2931413 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2931409]: Ask users in support group
+They might give you any specific settings screenshot
+----------------------------------------
+[2026-12-29 13:46] #2931415 (هيثم) [replying to #2931402]: Im downloading it
+----------------------------------------
+[2026-12-29 13:54] #2931417 (Rose) [replying to #2931416]: List of notes in Redmi Note 10 Pro | Discussion:
+ - `about_erofs_or_ext4_and_recoveries`
+ - `battery_health`
+ - `best_rom`
+ - `camera_tint_fix`
+ - `codename_confusion`
+ - `custom_dns`
+ - `faq`
+ - `fix_cant_install_apps`
+ - `fix_storage_corrupted_miui`
+ - `fix_this_device_is_locked_message`
+ - `flashing`
+ - `gapps`
+ - `improve_audio_aosp`
+ - `integrity_fix`
+ - `magisk`
+ - `playstore_for_cn_roms`
+ - `recoveries`
+ - `region_groups`
+ - `rn10pro_extras`
+ - `windows_driver`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-29 14:11] #2931418 (Akash): -magisk
+----------------------------------------
+[2026-12-29 14:11] #2931420 (Akash): magisk
+----------------------------------------
+[2026-12-29 14:12] #2931422 (Rose) [replying to #2931418]: Read Carefully Before asking, Thanks.
+----------------------------------------
+[2026-12-29 14:12] #2931423 (⫷⊰♛ ＡＣＥ ♛⊱⫸): But nowadays, it's not recommended to use magisk 
+We got better option, KSU
+----------------------------------------
+[2026-12-29 14:18] #2931424 (~rudra© ™ (remind for study)) [replying to #2931411]: Most people hate because he's generally a piece of shit has bad history, doxxed people who criticized his rom back in 2021-2022, used ai slop code recently, evox has huge amount of bugs atleast in android 16 evox
+----------------------------------------
+[2026-12-29 14:21] #2931425 (Aarav) [replying to #2931424]: Yo sup man
+----------------------------------------
+[2026-12-29 14:22] #2931427 (M Shan) [replying to #2931399]: Count me
+----------------------------------------
+[2026-12-29 14:22] #2931428 (Kamilek🇵🇱): What
+----------------------------------------
+[2026-12-29 14:22] #2931429 (Aarav) [replying to #2931426]: Got into clg and shi?
+----------------------------------------
+[2026-12-29 14:22] #2931431 (M Shan) [replying to #2931428]: I am also hater
+----------------------------------------
+[2026-12-29 14:22] #2931432 (Kamilek🇵🇱): Kinda same here
+----------------------------------------
+[2026-12-29 14:22] #2931433 (Kamilek🇵🇱): He's weird ngl
+----------------------------------------
+[2026-12-29 14:23] #2931434 (~rudra© ™ (remind for study)) [replying to #2931429]: Nah drop sir
+----------------------------------------
+[2026-12-29 14:39] #2931436 (Xiaomi Geeks Bot) [replying to #2931435]: **Redmi Note 12 4G NFC (topaz) Models:**
+
+23021RAA2Y: Redmi Note 12 Global (NFC)
+----------------------------------------
+[2026-12-29 14:40] #2931438 (M Shan) [replying to #2931435]: Topa z
+----------------------------------------
+[2026-12-29 14:49] #2931440 (galihwikuu): How to fix a kernel/GeForce issue where the 90Hz refresh rate cannot be used
+----------------------------------------
+[2026-12-29 14:51] #2931441 (Dedi): bang rom enak buat daily , dan banking aman tanpa root rom apa ya, masih make hos 1 , tapi sekarang udh gak bisa banking lagi
+----------------------------------------
+[2026-12-29 14:54] #2931442 (Kamilek🇵🇱) [replying to #2931441]: English only
+----------------------------------------
+[2026-12-29 14:55] #2931443 (⸙Comic Dan⸙) [replying to #2931440]: What does nvidia geforce have to do with this
+----------------------------------------
