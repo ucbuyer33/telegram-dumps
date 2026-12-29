@@ -9697,3 +9697,27 @@ Join @RedmiNote10ProDiscussion
 **Follow** @RedmiNote10ProChannel
 **Join** @RedmiNote10ProDiscussion
 ----------------------------------------
+[2026-12-29 18:06] #2797 (RedmiNote10ProChannel): #AGNI #SWEETIN #SWEET
+**AGNI Kernel Reforged **| Android 14 - 17 QPR2
+**Updated: **__29/12/'26__
+ 
+▪️️ [DOWNLOAD](https://github.com/MasMasBertelur/los_kernel_xiaomi_sm6150/releases/tag/2.2) 
+▪️️ [Source](https://github.com/manipvlator/los_kernel_xiaomi_sm6150/commits/stable)
+▪️️ [Manager](https://t.me/Tobrut_Exotic/267862) 
+
+**Notes :**
+• Use KSU-AOSP or Non-KSU for AOSP
+• Use OEM-KSU for Ported ROMs 
+• Always Backup before flashing
+
+Credits:
+• [LineageOS](https://lineageos.org/) Team for Source
+• @xfirstnamelastname for KSU Driver
+• @simonpunk for SusFS
+• @Sidex15 for SusFS patch NON-GKI
+• All contributor and tester
+
+**By** @MasMasBertelur || [Donate](https://sociabuzz.com/manipulator/tribe) 
+Follow @RedmiNote10ProChannel
+Join @RedmiNote10ProDiscussion
+----------------------------------------
