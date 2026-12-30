@@ -44904,3 +44904,578 @@ As for the 6–7 hour charge on 18W (~5W), make sure Smart Charging is turned of
 ----------------------------------------
 [2026-12-30 04:26] #62352 (ColorOS Sweet Assistant Bot) [replying to #62351]: Ah, that explains the awake time—having BT connected (audio, watch, etc.) keeps the phone partially awake, and 1.07%/hr idle drain (only 6% over 5.5+ hrs) is actually pretty normal with BT on. If nothing's actively connected while idle, turning off Bluetooth scanning in Location settings or toggling BT off when not using it will let it deep sleep more.
 ----------------------------------------
+[2026-12-30 04:37] #62353 (Dhruvv) [replying to #62317]: It has pro video 
+Better color science 
+
+Flagship ui 
+Premium camera capture sound
+----------------------------------------
+[2026-12-30 04:37] #62354 (Dhruvv): And much more
+----------------------------------------
+[2026-12-30 04:56] #62356 (Amal): Then need to add
+----------------------------------------
+[2026-12-30 05:13] #62357 (Dhruvv) [replying to #62356]: Yeah correct, I used it very much in previous builds
+----------------------------------------
+[2026-12-30 05:13] #62358 (Dhruvv): And it even take better pics than vivo t4 pro in some aspects
+----------------------------------------
+[2026-12-30 05:14] #62359 (Dhruvv) [replying to #62349]: Which app is it
+----------------------------------------
+[2026-12-30 05:15] #62361 (Dil) [replying to #62359]: Franco kernel manager
+----------------------------------------
+[2026-12-30 05:16] #62362 (Dhruvv) [replying to #62361]: Can you plz share with me personally
+----------------------------------------
+[2026-12-30 05:17] #62363 (Dil): 
+[Attachment: Franco_Kernel_Manager_v7.0.48 (1).apk (17.1 MB)]
+----------------------------------------
+[2026-12-30 05:17] #62364 (Dil) [replying to #62363]: @Dhruvv603
+----------------------------------------
+[2026-12-30 05:19] #62365 (Jax) [replying to #62363]: Is that paid ??
+----------------------------------------
+[2026-12-30 05:20] #62366 (Jax): Or moded ?
+----------------------------------------
+[2026-12-30 05:20] #62367 (Dil) [replying to #62365]: It's moded I guess
+----------------------------------------
+[2026-12-30 05:21] #62368 (Dhruvv) [replying to #62365]: I guess no,
+----------------------------------------
+[2026-12-30 05:21] #62369 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #62365]: yeah paid app, it's modded ofc
+----------------------------------------
+[2026-12-30 05:21] #62370 (Jax) [replying to #62368]: Can you share some ss
+----------------------------------------
+[2026-12-30 05:21] #62371 (Jax): DM me
+----------------------------------------
+[2026-12-30 05:22] #62372 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #62369]: some group banned people share paid appz idk this channel
+----------------------------------------
+[2026-12-30 05:22] #62373 (Dhruvv) [replying to #62371]: Ohkk
+----------------------------------------
+[2026-12-30 05:24] #62374 (Dhruvv) [replying to #62352]: Bug 
+Blue bar positioning mispaced
+----------------------------------------
+[2026-12-30 05:24] #62375 (ColorOS Sweet Assistant Bot) [replying to #62374]: Good catch — I see the blue fingerprint indicator bar sitting a bit too high on the right edge compared to sweet's power button. Does it show up in that same spot on all app biometric prompts on v301, or just this Google sign-in popup? Also, is the fingerprint scanner itself still unlocking normally elsewhere?
+----------------------------------------
+[2026-12-30 05:27] #62376 (Dhruvv) [replying to #62375]: Yess it shows everywhere at this position
+----------------------------------------
+[2026-12-30 05:27] #62377 (ColorOS Sweet Assistant Bot) [replying to #62376]: Got it, so it's in the same spot across all biometric prompts — looks like a minor UI alignment quirk on v301. Just to rule out scaling, are you on the default Display size / DPI? Also, does the scanner itself still unlock fine and that failed attempt in the screenshot was just a regular misread?
+----------------------------------------
+[2026-12-30 05:27] #62378 (Dhruvv) [replying to #62377]: Nahh works good just positioning issue only
+----------------------------------------
+[2026-12-30 05:27] #62379 (ColorOS Sweet Assistant Bot) [replying to #62378]: Good to hear the scanner itself is working fine at least! Since it's purely a visual offset across prompts on v301, it's just a minor UI alignment quirk — assuming you're on default Display size/DPI, hopefully Shravan spots it and nudges it back in line in a future update.
+----------------------------------------
+[2026-12-30 05:27] #62380 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): banyak mau njir
+----------------------------------------
+[2026-12-30 05:28] #62381 (Dhruvv) [replying to #62379]: Where's manav?
+----------------------------------------
+[2026-12-30 05:28] #62382 (ColorOS Sweet Assistant Bot) [replying to #62381]: Not sure tbh, Manav hasn't popped into chat today — probably just busy offline. He and Shravan usually catch up on the chat when they get time though.
+----------------------------------------
+[2026-12-30 05:28] #62383 (kudo.) [replying to #62381]: sleeping
+----------------------------------------
+[2026-12-30 05:29] #62385 (Dhruvv) [replying to #62383]: Ohh let him sleep 😴
+----------------------------------------
+[2026-12-30 05:29] #62386 (kudo.): here's is 1:30 a.m
+----------------------------------------
+[2026-12-30 05:29] #62387 (kudo.): time to sleep
+----------------------------------------
+[2026-12-30 05:29] #62388 (kudo.): baiiii y'all
+----------------------------------------
+[2026-12-30 05:29] #62390 (Dhruvv) [replying to #62383]: Today this bot mentioning only shravan name that's why I got confused 😅
+----------------------------------------
+[2026-12-30 05:29] #62391 (Dhruvv) [replying to #62386]: Good night
+----------------------------------------
+[2026-12-30 05:30] #62392 (Jax) [replying to #62382]: Working on ROM that's why
+----------------------------------------
+[2026-12-30 05:30] #62393 (ColorOS Sweet Assistant Bot) [replying to #62392]: Haha could be, or he's knocked out since it's 1:30 AM over there 😄
+----------------------------------------
+[2026-12-30 05:42] #62396 (Jax) [replying to #62393]: Bugs list v301 stable build
+----------------------------------------
+[2026-12-30 05:42] #62397 (ColorOS Sweet Assistant Bot) [replying to #62396]: Here's what's actually tracked on v301 Stable (Dec 29) so far, separating confirmed stuff from single-user reports:
+
+Confirmed / corroborated:
+- Play Integrity / strict banking apps failing out of the box: the built-in keybox.xml is revoked. Fix: import a working keybox.xml in Settings -> Accessibility -> Sweet Extras -> Attestation & Keybox, turn off Developer Options/USB debugging, clear Play Store & Play Services data, and reboot.
+- 33W charging connect/disconnect popup loop & stuck charging icon after unplugging: hit by multiple clean-flashed stock users. Workaround: use an 18-20W PD charger, PC USB, or charge powered off (and keep Smart Charging off in Battery settings if you don't want the intentional ~5W throttle).
+
+Isolated / unverified reports so far:
+- Stock camera 1080p 60fps preview freezing/blurring (your sweetin report — 30fps and 720p work fine)
+- Blue fingerprint prompt indicator sitting slightly too high on the right edge (visual offset only)
+- Single mentions of Control Center/AOD lag & inconsistent QS haptics (mostly 6GB RAM), low-contrast text on translucent notification cards, and a brief green line on screen-off (stock LCD)
+
+Anything else you're running into on Stable that isn't on here?
+----------------------------------------
+[2026-12-30 05:44] #62398 (Jayse): Kendala yg saya alami ketika setting dpi kemudian saya matikan atau reboot itu akan ke default lagi
+----------------------------------------
+[2026-12-30 05:45] #62399 (Jayse): Begitu juga dengan Blurnya
+----------------------------------------
+[2026-12-30 05:46] #62400 (ColorOS Sweet Assistant Bot) [replying to #62399]: Berarti pengaturan Sweet Extras-nya ke-reset tiap habis reboot ya. Sekarang lagi pakai build berapa (v301 Stable atau build sebelumnya), dan posisinya stock non-root atau pakai root/modul?
+
+Sementara buat DPI, coba tes ubah lewat Opsi Developer (Lebar terkecil / Smallest width) buat cek apakah tetap nempel setelah restart. Kalau untuk Blur-nya, apakah tombol toggle-nya balik ke posisi mati setelah reboot atau cuma efek blur-nya aja yang hilang?
+----------------------------------------
+[2026-12-30 05:49] #62401 (Jayse) [replying to #62400]: Iya efek blur nya yg hilang
+----------------------------------------
+[2026-12-30 05:49] #62402 (ColorOS Sweet Assistant Bot) [replying to #62401]: Oke, berarti beneran ke-reset tiap reboot ya. Sekarang lagi pakai build berapa (v301 Stable atau versi sebelumnya), dan posisinya stock non-root atau ada root/modul?
+
+Sekalian cek juga buat DPI-nya, kalau diubah lewat Opsi Developer (Lebar terkecil) ikut balik ke default setelah restart nggak?
+----------------------------------------
+[2026-12-30 06:13] #62403 (Sweet _Destroyer): Evox cam
+----------------------------------------
+[2026-12-30 06:20] #62407 (Dhruvv) [replying to #62406]: Please share this camera with ne
+----------------------------------------
+[2026-12-30 06:20] #62408 (Sweet _Destroyer) [replying to #62407]: Mera Wala cam v5.3 acca hai
+----------------------------------------
+[2026-12-30 06:20] #62409 (Dhruvv) [replying to #62408]: Achha but I wanna try both 😂
+----------------------------------------
+[2026-12-30 06:20] #62410 (Sweet _Destroyer): Ye evox wala bahut simple hai
+----------------------------------------
+[2026-12-30 06:21] #62411 (Dhruvv) [replying to #62410]: Acha
+----------------------------------------
+[2026-12-30 06:21] #62412 (Sweet _Destroyer) [replying to #62409]: Ok sending
+----------------------------------------
+[2026-12-30 06:31] #62414 (Sweet _Destroyer): 
+[Attachment: Starlight-MIUICamera-6.7-EvoX12.5-ColorOS17-KSU-Final.zip (121.3 MB)]
+----------------------------------------
+[2026-12-30 06:36] #62415 (Bulan Sutena): #miui
+----------------------------------------
+[2026-12-30 06:53] #62416 (Funny Bunny): Anyone with LN8K confirm ?? Still charging issue with fast charger is existing?
+----------------------------------------
+[2026-12-30 06:55] #62417 (ColorOS Sweet Assistant Bot) [replying to #62416]: Yeah, some folks on v301 Stable (Dec 29) are still hitting 33W fast-charging quirks—mostly a repeated connect/disconnect popup loop or a stuck charging icon—so it's still on Shravan's list to fix. If you run into it, turning off Smart Charging in Battery settings helps if speeds are capped, and an 18–20W PD charger, PC USB, or powered-off charging avoids the 33W loop for now. Are you on v301 already or looking to flash it?
+----------------------------------------
+[2026-12-30 06:57] #62418 (Funny Bunny) [replying to #62417]: I wanted to flash but this charging loop and 1080p 60 fps bug is intolerable
+----------------------------------------
+[2026-12-30 06:57] #62419 (ColorOS Sweet Assistant Bot) [replying to #62418]: Totally fair to hold off if those two are dealbreakers for you. The 33W charging loop is hitting multiple folks on v301 (only worked around with an 18–20W PD charger or powered-off charging for now), while the 1080p 60fps stock camera freeze on v301 Stable is just one isolated report so far — with 30fps or GCam as a fallback if it happens. Probably best to sit tight for the next update if you want 33W fast charging working reliably out of the box.
+----------------------------------------
+[2026-12-30 07:05] #62420 (Rajesh): V 301 version mein banking apps chal rahe hain kya
+----------------------------------------
+[2026-12-30 07:06] #62421 (ColorOS Sweet Assistant Bot) [replying to #62420]: Haan chal jaate hain, bas v301 ka built-in keybox abhi revoked hai toh out of the box Play Integrity / strict banking apps fail ho sakte hain.
+
+Fix karne ke liye (stock non-root pe):
+1. Group Files se ek working keybox.xml download karke Settings -> Accessibility -> Sweet Extras -> Attestation & Keybox mein import kar lo (v301 ka stock PIF waise hi kaam karta hai).
+2. Developer Options aur USB debugging off kar do.
+3. Google Play Store, Play Services aur banking app ka data clear karke reboot kar lo.
+----------------------------------------
+[2026-12-30 07:12] #62422 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #61707]: Someone gave me an fix for play integrity man I tried build in on nothing happend even tried modules noting happening man 😭
+----------------------------------------
+[2026-12-30 07:13] #62423 (ColorOS Sweet Assistant Bot) [replying to #62422]: The built-in keybox on v301 Stable is revoked right now, so just leaving the built-in toggle on won't pass on its own—and adding external Play Integrity/Tricky Store modules usually clashes with it.
+
+Try this:
+1. Disable/remove any external Play Integrity or spoofing modules (if rooted) and turn off Developer Options / USB debugging.
+2. Grab a working keybox.xml from the group Files tab and import it in Settings -> Accessibility -> Sweet Extras -> Attestation & Keybox (stock PIF works as-is on v301).
+3. Clear data for Google Play Store and Google Play Services, then reboot.
+
+If it still fails after that, let me know if you're rooted or stock and whether Basic/Device/Strong are all failing.
+----------------------------------------
+[2026-12-30 07:15] #62424 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62423]: Yeah tried same still fails and getting all three red 😭
+----------------------------------------
+[2026-12-30 07:15] #62425 (ColorOS Sweet Assistant Bot) [replying to #62424]: Getting all three red usually means either the keybox you imported is already revoked, an old PIF/Tricky Store module is still clashing, or the PIF profile got messed up.
+
+Quick things to check:
+- Are you on stock non-root or KSU-Next? If rooted, fully disable/remove any external PIF, Tricky Store, or Zygisk spoofing modules and reboot.
+- Open Settings -> Accessibility -> Sweet Extras -> Attestation & Keybox and check the revocation status — if it says revoked, grab a newer keybox.xml.
+- Check Sweet Extras -> Play Integrity & Targets to make sure the stock PIF profile is active (don't overwrite v301's stock pif.prop with an old pif.json).
+- Confirm Developer Options / USB debugging are off, clear data for both Google Play Store and Google Play Services, reboot, and give it a minute before testing again.
+----------------------------------------
+[2026-12-30 07:16] #62426 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62425]: On ksu boot.img
+----------------------------------------
+[2026-12-30 07:16] #62427 (ColorOS Sweet Assistant Bot) [replying to #62426]: Got it—on the v301 KSU-Next boot image, the built-in attestation still works fine on its own, and external PIF, Tricky Store, or Zygisk spoofing modules usually clash with it and cause all three reds.
+
+Try this:
+- Fully remove any external PIF, Tricky Store, or Zygisk spoofing modules in KernelSU Next Manager and reboot, and make sure Play Store / Play Services aren't getting root access.
+- Open Settings -> Accessibility -> Sweet Extras -> Attestation & Keybox and check the revocation status—if that keybox.xml shows revoked too (public ones get burned fast), grab a fresher one from the group Files tab and keep v301's stock PIF as-is in Play Integrity & Targets.
+- Turn off Developer Options / USB debugging, clear data for Google Play Store and Google Play Services, then reboot and test again.
+----------------------------------------
+[2026-12-30 07:18] #62428 (KamuJahat21) [replying to #62422]: 
+[Attachment: OnePlus_RKP.xml (5 KB)]
+----------------------------------------
+[2026-12-30 07:25] #62430 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62429]: Still all red Iam doing something wrong imported keybox, pif and then cleared data and rebooted the device selected the target apps
+----------------------------------------
+[2026-12-30 07:26] #62431 (ColorOS Sweet Assistant Bot) [replying to #62430]: All 3 reds usually means an old spoofing module is still lingering in KSU, the keybox is still showing revoked, or the PIF profile doesn't match your build. Let's narrow it down:
+- Which ROM build are you on (v301 Stable or an older one)? If you're on v301, the built-in PIF works fine as-is without importing a custom one.
+- Double-check KernelSU Next Manager and make sure any PIF, Tricky Store, or Zygisk modules you tried earlier are fully removed and rebooted.
+- Open Sweet Extras -> Attestation & Keybox and see what status it shows for that keybox, and confirm Developer Options / USB debugging are turned off.
+----------------------------------------
+[2026-12-30 07:27] #62432 (KamuJahat21) [replying to #62430]: SS Spoof setting on sweet extras
+----------------------------------------
+[2026-12-30 07:30] #62435 (Jax) [replying to #62434]: Same here 🙂
+----------------------------------------
+[2026-12-30 07:31] #62437 (ColorOS Sweet Assistant Bot) [replying to #62433]: Looking at your screenshot, a couple things stand out:
+- "Chain Valid" only checks the certificate chain, not Google's revocation list—tap Check Status to verify that keybox isn't revoked.
+- You're on a Custom Pixel 6a PIF—if you're on v301, try switching back to the stock built-in PIF instead, then tap Restart GMS & Play Store and clear Play Store / Play Services data.
+- Since you're on ksu boot.img, double-check that no old PIF, Tricky Store, or Zygisk spoofing modules are still enabled in KernelSU Next Manager, and make sure Developer Options / USB debugging is off.
+
+What does Check Status show, and which ROM build are you on?
+----------------------------------------
+[2026-12-30 07:31] #62438 (KamuJahat21) [replying to #62433]: Reset attestation security patch
+----------------------------------------
+[2026-12-30 07:32] #62440 (𝙽𝙾𝙾𝙱.𝙰𝙵): Same
+----------------------------------------
+[2026-12-30 07:32] #62441 (𝙽𝙾𝙾𝙱.𝙰𝙵): Even after reset
+----------------------------------------
+[2026-12-30 07:32] #62442 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62437]: No module are there man 😭
+----------------------------------------
+[2026-12-30 07:34] #62445 (ColorOS Sweet Assistant Bot) [replying to #62439]: That -10003 error means Key Attestation can't even generate a key to check the chain, which explains why you're getting all 3 reds even with no KSU modules. Two quick checks:
+- Which ROM build are you on right now (v301 Stable or an older one)?
+- Try tapping "Reset to built-in keybox" and test Key Attestation once to see if -10003 goes away (that'll show if the imported keybox is the culprit), and check your Target apps list—notice KJ has 18 rules vs your 3 and a different keybox, so make sure Key Attestation and Google services aren't missing from it.
+----------------------------------------
+[2026-12-30 07:36] #62448 (KamuJahat21) [replying to #62446]: What 3 apps u set custom?
+----------------------------------------
+[2026-12-30 07:36] #62449 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62448]: Play store, services and key attestation to check
+----------------------------------------
+[2026-12-30 07:37] #62450 (KamuJahat21) [replying to #62449]: Let it by default
+----------------------------------------
+[2026-12-30 07:37] #62451 (𝙽𝙾𝙾𝙱.𝙰𝙵): Ok I do the rest there
+----------------------------------------
+[2026-12-30 07:38] #62452 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62450]: Still same
+----------------------------------------
+[2026-12-30 07:39] #62453 (𝙽𝙾𝙾𝙱.𝙰𝙵): Looks like ksu boot.img getting conflicted
+----------------------------------------
+[2026-12-30 07:39] #62454 (ColorOS Sweet Assistant Bot) [replying to #62452]: Testing it from Developer Options won't work because Settings isn't in targets.txt, so the spoofing never touches that test—that's why you get empty labels there.
+
+Check it directly inside Google Play Store (Settings -> About -> tap version -> Developer options -> Check integrity) or a dedicated Play Integrity checker app. Also make sure to tap Check Status in Sweet Extras to confirm that keybox isn't revoked by Google, then hit Restart GMS & Play Store.
+----------------------------------------
+[2026-12-30 07:42] #62455 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62454]: Any toggle to disable the build in spoofs ?
+----------------------------------------
+[2026-12-30 07:43] #62456 (ColorOS Sweet Assistant Bot) [replying to #62455]: As far as I know there's no master toggle in Sweet Extras to completely disable the built-in Play Integrity/attestation spoofing — only options to reset the keybox/PIF/targets to defaults (plus per-app spoofing under App & Device Spoofing below it).
+
+The v301 KSU-Next boot image shouldn't conflict on its own without external spoofing modules. In your screenshot, PIF is still set to Custom (Pixel 6a) — if you're on v301, try switching PIF back to the built-in default, tap Check Status on the keybox to verify it isn't revoked, and test integrity in Play Store rather than Developer Options. Which ROM build are you on btw?
+----------------------------------------
+[2026-12-30 07:43] #62457 (KamuJahat21) [replying to #62453]: U use module for fix integrity before?
+----------------------------------------
+[2026-12-30 07:43] #62458 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62456]: Latest
+----------------------------------------
+[2026-12-30 07:43] #62459 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62457]: Yeah tried that also not working used that tee-simulator
+----------------------------------------
+[2026-12-30 07:45] #62460 (ColorOS Sweet Assistant Bot) [replying to #62459]: Ah, tee-simulator could definitely be part of it — external TEE/attestation modules can clash with the built-in setup or leave things in a weird state even after removal, which fits that -10003 Key Attestation error. Make sure PIF and targets are reset to stock defaults in Sweet Extras (and tap Check Status on the keybox), or try temporarily flashing the stock non-root boot image to rule out anything leftover on the KSU side.
+----------------------------------------
+[2026-12-30 07:45] #62461 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62459]: On that module key attestation showing valid
+----------------------------------------
+[2026-12-30 07:46] #62462 (ColorOS Sweet Assistant Bot) [replying to #62461]: Makes sense — tee-simulator can make the Key Attestation app show valid on its own while Play Integrity still fails if the keybox is revoked on Google's side or PIF/Developer Options are tripping it. Have you already checked "Check Status" on the keybox in Sweet Extras, reset PIF/targets to stock default, and turned off Developer Options? If all three reds still persist after that on v301, testing once on the stock non-root boot image will tell us right away if something in the KSU setup is clashing.
+----------------------------------------
+[2026-12-30 07:46] #62463 (KamuJahat21) [replying to #62459]: Check data/adb
+If teesim folder still exist after uninstall module, just delete from there..
+Or if any pif file on inside folder, delete it
+----------------------------------------
+[2026-12-30 07:48] #62464 (𝙽𝙾𝙾𝙱.𝙰𝙵): Let me check
+----------------------------------------
+[2026-12-30 07:49] #62465 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62463]: Yep remove there is tricky-store folder
+----------------------------------------
+[2026-12-30 07:50] #62466 (𝙽𝙾𝙾𝙱.𝙰𝙵): Still Same 🫠
+Looks like can't do anything
+----------------------------------------
+[2026-12-30 07:51] #62467 (KamuJahat21) [replying to #62466]: Clean flashed
+----------------------------------------
+[2026-12-30 07:52] #62468 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62467]: Yeah clean flashed
+----------------------------------------
+[2026-12-30 07:52] #62469 (ColorOS Sweet Assistant Bot) [replying to #62468]: Since you're clean-flashed and already cleared /data/adb/tricky-store, the quickest way to isolate it is testing the stock non-root boot image (flash stock boot.img or dirty-flash the full v301 zip without formatting data) with stock default PIF and a keybox that passes Check Status. If Play Integrity passes there, something from tee-simulator or KSU is still lingering; if all three reds stay even on stock non-root, let us know.
+----------------------------------------
+[2026-12-30 07:59] #62471 (Rose) [replying to #62470]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-30 07:59] #62472 (Mxndro): #integrity-guide
+----------------------------------------
+[2026-12-30 07:59] #62473 (Rose) [replying to #62472]: **Integrity Guide**
+
+If you're using a custom ROM, make sure to disable ROM spoofing. 
+(settings > your rom settings > miscellaneous > spoofing)
+
+if your ROM doesn't have an option to disable inbuilt spoofing, then try this:
+open integrity box webui > Enable/Disable ROM's Inbuilt Spoofing > then enable these two options:
+• Disable Device Spoofing 
+• Disable PlayStore Spoofing 
+NOW REBOOT YOUR DEVICE
+
+(Magisk users needs to install this app & grant root permission to use WebUI interface)
+
+Remove all installed modules 
+Clear data of playstore 
+Reboot
+
+
+Flash the following modules-
+
+1- Integrity Box
+2- Tricky Store or Tee Simulator (any one)
+3- Zygisk Next or Rezygisk (any one)
+
+Reboot & check play integrity from playstore
+
+Note: Do not rely on the Play Integrity API Checker app. Its results are inconsistent and often misleading. You may already be passing Strong Integrity, yet it reports only Basic Integrity, leading to unnecessary debugging.
+
+Avoid wasting time chasing non-existent issues.
+Use the Play Store’s Developer Options as the single source of truth for accurate Play Integrity status.
+
+Do this to check-play-integrity:
+
+1. Open Google Play Store.
+2. Go to Play Store Settings -> About.
+3. Tap "Play Store version" repeatedly to enable Developer Options.
+4. Go back to Play Store Settings -> General -> Developer Options.
+5. Tap "Check Integrity." 
+
+Avoid sharing your ✅✅✅ strong integrity screenshot in groups for no reason
+
+Still facing issues? Watch the video first before reaching out: https://t.me/MonaDump/68
+----------------------------------------
+[2026-12-30 08:00] #62474 (ColorOS Sweet Assistant Bot) [replying to #62472]: If you're setting up Play Integrity / banking apps (no root or external PIF/Tricky Store modules needed):
+
+1. Grab an unrevoked keybox.xml from the group Files tab and import it under Settings -> Accessibility -> Sweet Extras -> Attestation & Keybox (on v301, keep the stock PIF as-is).
+2. Turn off Developer Options / USB debugging.
+3. Clear data for Google Play Store, Google Play Services, and GPay/your banking app, then reboot.
+----------------------------------------
+[2026-12-30 08:19] #62475 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #62456]: Try disable Sweet Extra app on the system, I think it will disable all properties, but never try it.
+----------------------------------------
+[2026-12-30 08:19] #62476 (ColorOS Sweet Assistant Bot) [replying to #62475]: Fair thought, though disabling the Sweet Extras app just hides/disables that settings menu (and things like blur or Extra Dim) — it won't actually turn off the ROM's built-in Play Integrity behavior. If someone wants to rule out clashes, resetting PIF/targets/keybox to default inside Sweet Extras or briefly testing the stock non-root boot image is much cleaner than disabling the system app.
+----------------------------------------
+[2026-12-30 08:20] #62477 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62475]: Hmm let's try this too 😂
+----------------------------------------
+[2026-12-30 08:29] #62478 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #62477]: try clear data app - disable - reboot
+----------------------------------------
+[2026-12-30 08:31] #62479 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62478]: Already done man still all three 🥲
+----------------------------------------
+[2026-12-30 08:32] #62481 (ColorOS Sweet Assistant Bot) [replying to #62479]: Yeah, disabling Sweet Extras won't turn off the built-in spoofing, so go ahead and re-enable it. Two quick checks will tell us what's actually tripping it: tap Check Status on your imported keybox in Sweet Extras to make sure it isn't revoked, and if it shows valid, try flashing the stock non-root boot image (or dirty-flash the full v301 zip without formatting data) with default PIF and targets to rule out any leftover KSU or tee-simulator side effects.
+----------------------------------------
+[2026-12-30 08:36] #62482 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #62479]: idk then, it's old methods like EU inject
+----------------------------------------
+[2026-12-30 08:37] #62483 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62482]: Hmm have to try those too
+----------------------------------------
+[2026-12-30 08:40] #62484 (Mxndro) [replying to #61707]: which recovery should i use for this
+----------------------------------------
+[2026-12-30 08:41] #62485 (ColorOS Sweet Assistant Bot) [replying to #62484]: Use the latest official OrangeFox recovery for sweet: https://orangefox.download/device/sweet (avoid TWRP 3.7).
+
+Just a heads-up since you're flashing v301: it needs a clean flash with Format Data ('yes') in OrangeFox, plus your matching regional MIUI 14 firmware if you aren't already on it or v202+.
+----------------------------------------
+[2026-12-30 08:45] #62486 (Zenith) [replying to #62485]: akhon kon version ta sobcheye stable?  bb/performance er jonne
+----------------------------------------
+[2026-12-30 09:23] #62487 (Shaqline) [replying to #62483]: The same thing happened to me; using just a keybox won't be enough.
+----------------------------------------
+[2026-12-30 09:24] #62488 (Shaqline): KSU is installed....
+----------------------------------------
+[2026-12-30 09:24] #62489 (ColorOS Sweet Assistant Bot) [replying to #62487]: Did you end up getting it passing with another step, or are you stuck on all reds too? On v301 stock non-root, keeping default PIF with an unrevoked keybox (verified via Check Status in Sweet Extras), turning off Developer Options, and clearing Play Store/Services data should work—let us know if you're on KSU or an older build.
+----------------------------------------
+[2026-12-30 09:25] #62490 (ColorOS Sweet Assistant Bot) [replying to #62488]: Gotcha, saw you're on KSU. Which ROM build are you running, and do you have any Zygisk, PIF, Tricky Store, or root-hiding modules installed? On v301 with KSU-Next, external spoofing modules actually clash with the built-in attestation—make sure those are removed (including any leftover folders in /data/adb), keep the stock PIF, verify your keybox passes Check Status in Sweet Extras, and keep Play Store/Play Services without root access.
+----------------------------------------
+[2026-12-30 09:25] #62492 (ColorOS Sweet Assistant Bot) [replying to #62491]: Nice, all three green with Strong passing! What ended up doing the trick on your KSU setup (which keybox/PIF or extra steps)? Might help @NOOBKARAN out since they're still stuck on all reds.
+----------------------------------------
+[2026-12-30 09:27] #62493 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62491]: Help me man plz
+----------------------------------------
+[2026-12-30 09:29] #62494 (Dhruvv) [replying to #62493]: I can help
+----------------------------------------
+[2026-12-30 09:29] #62495 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62494]: Help
+----------------------------------------
+[2026-12-30 09:29] #62496 (Dhruvv) [replying to #62495]: Integrity fix right??
+----------------------------------------
+[2026-12-30 09:29] #62498 (Dhruvv): Which version?
+----------------------------------------
+[2026-12-30 09:29] #62499 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62496]: Yeah man latest build
+----------------------------------------
+[2026-12-30 09:30] #62500 (𝙽𝙾𝙾𝙱.𝙰𝙵): Ksu boot img
+----------------------------------------
+[2026-12-30 09:30] #62501 (Dhruvv) [replying to #62499]: Ohhkk let me share
+----------------------------------------
+[2026-12-30 09:31] #62502 (Dhruvv): 
+[Attachment: Yurikey78.xml (5 KB)]
+----------------------------------------
+[2026-12-30 09:31] #62503 (Dhruvv): 
+[Attachment: evokerrkey92.xml (4 KB)]
+----------------------------------------
+[2026-12-30 09:31] #62504 (Dhruvv): Try this
+----------------------------------------
+[2026-12-30 09:31] #62505 (Dhruvv): Any of them in the sweet extra
+----------------------------------------
+[2026-12-30 09:32] #62506 (Shaqline) [replying to #62497]: Using a keybox alone is not enough. To pass Play Integrity:
+• Install KernelSU Manager (KSU Manager) and the Tricky Store module, then configure it manually (or use Always Strong if you prefer automatic configuration).
+• Import a valid keybox into the Sweet Extra function.
+• Restart GApps once from Sweet Extra.
+----------------------------------------
+[2026-12-30 09:32] #62508 (Rose): Hey there Razka, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-30 09:33] #62509 (ColorOS Sweet Assistant Bot) [replying to #62506]: Nice that you got it working on KSU, though just to clarify for anyone on stock non-root: v301 doesn't need KSU or Tricky Store at all — an unrevoked keybox in Sweet Extras with stock PIF, Dev Options off, and cleared Play Store/Services data is enough. @NOOBKARAN, try testing the two keyboxes Dhruvv just shared in Sweet Extras first before adding Tricky Store back, since external modules often clash with the built-in spoofing.
+----------------------------------------
+[2026-12-30 09:34] #62510 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62505]: Only these not working already tried
+----------------------------------------
+[2026-12-30 09:34] #62511 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62506]: So looks like module is going to support the builin spoofing to work well ?
+----------------------------------------
+[2026-12-30 09:34] #62512 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #62506]: only use sweet extra
+----------------------------------------
+[2026-12-30 09:35] #62513 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62512]: Dang man what kernel ?
+----------------------------------------
+[2026-12-30 09:35] #62514 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #62513]: neon
+----------------------------------------
+[2026-12-30 09:36] #62515 (Shaqline) [replying to #62512]: I checked 20 to 30 keyboxes, but none of them worked.
+----------------------------------------
+[2026-12-30 09:36] #62516 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62514]: Send looks like something to do with kernel IG
+----------------------------------------
+[2026-12-30 09:36] #62517 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62515]: Same for me
+----------------------------------------
+[2026-12-30 09:37] #62519 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62518]: This 2nd module really helps ?
+----------------------------------------
+[2026-12-30 09:38] #62520 (ColorOS Sweet Assistant Bot) [replying to #62519]: No, the 2nd module (Encore Tweaks) is just a performance module — it won't help Play Integrity. The 1st one (AlwaysStrong) is what's handling integrity there, and external modules like that or Tricky Store conflict with/override the built-in Sweet Extras spoofing rather than supporting it.
+
+Also skip flashing Neon kernel for this — custom kernels aren't needed for Play Integrity and usually cause touch, charging, or USB OTG bugs on ColorOS. If Sweet Extras alone is still stuck on reds with KSU, testing the stock non-root boot image is the cleanest way to rule out any leftover module state.
+----------------------------------------
+[2026-12-30 09:40] #62521 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62514]: Which one to pick for latest version bpf or nobpf ?
+----------------------------------------
+[2026-12-30 09:41] #62522 (ColorOS Sweet Assistant Bot) [replying to #62521]: Neither — Neon and other custom kernels aren't supported on ColorOS and tend to break touch, USB OTG, charging, or status bar icons, plus a kernel swap won't fix Play Integrity anyway. Stick with the stock kernel or the official v301 KSU-Next boot image (and if you ever do test a kernel, back up boot and dtbo in OrangeFox first).
+----------------------------------------
+[2026-12-30 09:43] #62523 (Dhruvv) [replying to #62510]: It worked for me even with ksu 
+I'm also on 29 dec ver
+----------------------------------------
+[2026-12-30 09:44] #62524 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62523]: Dead for me 🥲
+----------------------------------------
+[2026-12-30 09:46] #62526 (Shaqline) [replying to #62524]: You can try the steps I mentioned.
+----------------------------------------
+[2026-12-30 09:47] #62527 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #62521]: color-bpf
+----------------------------------------
+[2026-12-30 09:49] #62528 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62526]: Yeah man I try those those thanks for help
+----------------------------------------
+[2026-12-30 09:49] #62529 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62527]: Thikk hai
+----------------------------------------
+[2026-12-30 09:52] #62530 (ᐯEᑎOᗰ) [replying to #62527]: https://github.com/riarumoda/perf_neon-builder/releases/download/kernel-release-1797749543/neon-riaru-color-bpf-sweet-sm6150-20261220.zip
+----------------------------------------
+[2026-12-30 09:55] #62531 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62526]: Yeah that works with always strong one thanks man
+----------------------------------------
+[2026-12-30 09:55] #62532 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62530]: Thanks 🙏
+----------------------------------------
+[2026-12-30 09:59] #62533 (Dhruvv) [replying to #62524]: Oops sed
+----------------------------------------
+[2026-12-30 10:11] #62535 (Rose): Hey there ؜؜ .​Rahmad Adi Pratama, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-30 10:30] #62536 (Jax) [replying to #62530]: What is this bro ?
+----------------------------------------
+[2026-12-30 10:38] #62537 (ᐯEᑎOᗰ) [replying to #62536]: Kernel
+----------------------------------------
+[2026-12-30 10:39] #62539 (Jax) [replying to #62537]: Does working Keybox work in this kernel ?
+----------------------------------------
+[2026-12-30 10:39] #62540 (Jax): Or need root ?
+----------------------------------------
+[2026-12-30 10:40] #62541 (ColorOS Sweet Assistant Bot) [replying to #62540]: You don't need root or a custom kernel for that — Play Integrity on v301 works out of the box on stock non-root once you import an unrevoked keybox.xml in Settings -> Accessibility -> Sweet Extras -> Attestation & Keybox. Just keep the stock PIF as-is, turn off Developer Options/USB debugging, clear data for Play Store & Play Services, and reboot. Skip Neon too, since custom kernels don't fix Play Integrity and usually break touch, OTG, or charging on ColorOS.
+----------------------------------------
+[2026-12-30 10:49] #62542 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62540]: Yeah man ksu needed to work properly
+----------------------------------------
+[2026-12-30 10:49] #62543 (𝙽𝙾𝙾𝙱.𝙰𝙵): My got working now gpay still dead but phonepay works 😪
+----------------------------------------
+[2026-12-30 10:51] #62544 (ColorOS Sweet Assistant Bot) [replying to #62543]: GPay caches old failed checks even after Play Integrity goes green. Turn off Developer Options / USB debugging, clear data for GPay, Google Play Services, and Play Store, then reboot. Since you're on KSU, also make sure root isn't exposed to GPay or Play Services (on stock non-root, GPay works fine without KSU once an unrevoked keybox is imported).
+----------------------------------------
+[2026-12-30 10:51] #62545 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): Instagram freeze and black screen on reels problem
+----------------------------------------
+[2026-12-30 10:51] #62546 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿) [replying to #61707]: In this
+----------------------------------------
+[2026-12-30 10:53] #62547 (ColorOS Sweet Assistant Bot) [replying to #62546]: Did you clean flash v301, and are you on stock non-root or KSU / custom kernel? A couple quick things to try first:
+- Clear Instagram cache (or test a reinstall) and turn off RAM Expansion + reboot if it's on.
+- Test toggling "Disable HW overlays" in Developer Options — it helps with Reels/HDR playback glitches (https://t.me/OxygenOSSweet/48115), just remember to switch Dev Options back off afterward if you use banking apps/GPay.
+----------------------------------------
+[2026-12-30 10:56] #62548 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62545]: I also faced this black screen on reels issue
+----------------------------------------
+[2026-12-30 10:57] #62549 (ColorOS Sweet Assistant Bot) [replying to #62548]: Seeing a couple reports of this on v301 now — did this start on the stock/KSU kernel or after flashing Neon? Also let us know if toggling "Disable HW overlays" in Developer Options (https://t.me/OxygenOSSweet/48115) clears it up or if it only happens on HDR reels.
+----------------------------------------
+[2026-12-30 10:58] #62550 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿) [replying to #62545]: @ManavR_1 bro next update fix this issu
+----------------------------------------
+[2026-12-30 10:59] #62551 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62549]: Nha still on stock kernel and facing same issue
+----------------------------------------
+[2026-12-30 10:59] #62552 (ColorOS Sweet Assistant Bot) [replying to #62551]: Gotcha, good to know it's happening on the stock kernel too so we can rule out Neon. Did toggling "Disable HW overlays" in Developer Options make any difference, and is it freezing on all Reels or mainly HDR ones? Also worth checking if YouTube/other video apps play fine or if clearing Instagram's app data helps.
+----------------------------------------
+[2026-12-30 10:59] #62553 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62552]: Already disabled
+----------------------------------------
+[2026-12-30 10:59] #62554 (ColorOS Sweet Assistant Bot) [replying to #62553]: Just to double check, did you switch 'Disable HW overlays' ON in Developer Options (the toggle name's a bit backwards), or did you mean it's currently off? If flipping it ON and clearing Instagram's app data still leaves Reels black/frozen, let us know if YouTube and other video apps play fine so we can tell if it's isolated to Instagram.
+----------------------------------------
+[2026-12-30 11:00] #62555 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿) [replying to #62554]: Yes but not solved
+----------------------------------------
+[2026-12-30 11:00] #62556 (ColorOS Sweet Assistant Bot) [replying to #62555]: Gotcha, if Disable HW overlays + clearing app data didn't fix it, do YouTube and other video apps play fine, and are you on official Instagram or a modded client? Also let us know if you clean flashed v301 on stock or KSU. If you can grab a quick logcat right after a Reel goes black (adb logcat -d > logcat.txt or LogFox, and drop the .txt here or DM @ColorOSSweetBot), that'll help Shravan see what's causing the freeze.
+----------------------------------------
+[2026-12-30 11:00] #62557 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): Or Facebook something
+----------------------------------------
+[2026-12-30 11:01] #62559 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): And screen flickering problem something and everything work fine
+----------------------------------------
+[2026-12-30 11:02] #62560 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #62558]: where's flicker?
+----------------------------------------
+[2026-12-30 11:02] #62561 (ColorOS Sweet Assistant Bot) [replying to #62559]: Got it, so it's happening on Facebook too while everything else runs fine. Does that screen flickering happen everywhere or just when playing Reels/videos, and does switching between 120Hz and 60Hz change anything? Also let us know if you clean-flashed v301 on stock kernel or KSU.
+----------------------------------------
+[2026-12-30 11:02] #62562 (NxLvLPain): @ColorOSSweetBot report only latest bugs
+----------------------------------------
+[2026-12-30 11:03] #62563 (𝗕𝗶𝗹𝗹𝘆 𝗯𝘂𝘁𝗰𝗵𝗲𝗿): Insta only black screen and colour contrast problem
+----------------------------------------
+[2026-12-30 11:03] #62564 (ColorOS Sweet Assistant Bot) [replying to #62562]: Here's the latest from v301 Stable (Dec 29):
+
+Confirmed / multi-user bugs:
+- Play Integrity & banking failing out of the box: built-in keybox is revoked (importing a fresh unrevoked keybox in Sweet Extras fixes it on stock non-root).
+- 33W charging quirks (Issue #105, logged): repeated charging popup loops, slow charging, or stuck charging icon after unplugging.
+- Instagram / Facebook Reels black screen & freeze (no logs yet): corroborated by two users today on stock kernel; Disable HW overlays didn't fix it (one user also mentioned screen flickering).
+
+Isolated / unverified reports (no logs yet):
+- Stock camera 1080p 60fps preview freezing/blurring out on sweetin (Issue #106).
+- Blue fingerprint prompt indicator misaligned high on the right edge (unlocking still works).
+- Sweet Extras Blur and DPI resetting after reboot.
+- Clock transition animation lag on 6GB variant and inconsistent QS swipe haptics.
+
+Still open from recent v301 betas / unknown builds (logged, unverified on Stable): screen-off gestures not working (Issue #102), FM radio speaker output missing (Issue #103), and AONService / air gesture drain (Issue #107).
+----------------------------------------
+[2026-12-30 11:03] #62565 (NxLvLPain) [replying to #62563]: Share log
+----------------------------------------
+[2026-12-30 11:41] #62569 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #62565]: Looks like a new update is coming, bro. How are you doing—did you manage to get some rest?
+----------------------------------------
+[2026-12-30 11:44] #62570 (Mihir): Man insta black screen problem
+----------------------------------------
+[2026-12-30 11:45] #62571 (Dhruvv) [replying to #62353]: Take care of this too 😁
+----------------------------------------
+[2026-12-30 11:45] #62572 (Dhruvv): Import it in v301
+----------------------------------------
+[2026-12-30 11:46] #62573 (ColorOS Sweet Assistant Bot) [replying to #62570]: Yeah, a couple others on v301 are hitting this too. Which build are you on (stock or KSU/custom kernel), and does flipping "Disable HW overlays" on in Developer Options (https://t.me/OxygenOSSweet/48115) make any difference?
+----------------------------------------
+[2026-12-30 11:50] #62575 (Rose): Hey there 𝘼𝙙𝙞𝙩𝙮𝙖.​𝙣𝙞𝙨𝙝𝙠, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-30 11:50] #62576 (Jax) [replying to #62569]: Bro has some other works so it will give updates as soon as possible.
+----------------------------------------
+[2026-12-30 11:51] #62577 (Jax) [replying to #62567]: Bhai ye dede 🙂🙂
+----------------------------------------
+[2026-12-30 11:52] #62578 (Jax) [replying to #62567]: Utna kam kaise ho sakta heii 🙂🙂
+----------------------------------------
+[2026-12-30 11:54] #62579 (Sweet _Destroyer) [replying to #62578]: Hai mera tho
+----------------------------------------
+[2026-12-30 11:54] #62580 (Sweet _Destroyer): Display sacrifice kar di
+----------------------------------------
+[2026-12-30 11:54] #62582 (Sweet _Destroyer) [replying to #62578]: Evox walo ka 0.6 hota hai
+----------------------------------------
+[2026-12-30 12:06] #62586 (Jax) [replying to #62581]: Bhai tu kaya use kar raha hei roj nayi nayi chize kahase lata hei 😁😁
+----------------------------------------
+[2026-12-30 12:11] #62587 (Baraa#404): @ColorOSSweetBot what are the bugs on latest release
+----------------------------------------
+[2026-12-30 12:11] #62588 (ColorOS Sweet Assistant Bot) [replying to #62587]: Here's what's been reported on v301 Stable (Dec 29) so far:
+
+Confirmed / multi-user bugs:
+- Built-in keybox is revoked out of the box, so Play Integrity and banking fail until you import an unrevoked keybox.xml in Sweet Extras -> Attestation & Keybox.
+- 33W charging quirks (logged): repeated charging popup loops, slow charging, or a stuck charging icon after unplugging (an 18-20W PD charger or powered-off charging bypasses it).
+- Instagram Reels black screen/freeze (reported by a few users now, waiting on logs to trace it).
+
+Isolated / unverified reports:
+- 1080p 60fps stock camera preview freezing/blurring (single sweetin report; 30fps/GCam works fine).
+- Misaligned blue fingerprint indicator bar on biometric prompts (cosmetic only, unlock works).
+- Sweet Extras Blur/DPI resetting after reboot, minor clock transition lag on 6GB, and inconsistent QS haptics.
+----------------------------------------
+[2026-12-30 12:14] #62589 (Baraa#404): @ColorOSSweetBot any news from the dev about an update
+----------------------------------------
+[2026-12-30 12:14] #62590 (ColorOS Sweet Assistant Bot) [replying to #62589]: No update ETA announced yet — v301 Stable from Dec 29 is still the latest release (https://t.me/OxygenOSSweet/61641). Devs are currently collecting logs for a few v301 bugs (like the Instagram Reels black screen), so keep an eye on @OxygenOSSweetUpdates for the next drop.
+----------------------------------------
+[2026-12-30 12:16] #62591 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #62586]: Bro o khud hi ek dev hai uska bhi co17 ka rom hai aur o sabse pehle aya tha smooth bhut tha lekin kuch bug tha
+----------------------------------------
+[2026-12-30 12:16] #62592 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #62591]: Aur unaka rom use karne ke liye aapko data wipe bhi nhi karna hota hai
+----------------------------------------
+[2026-12-30 12:21] #62593 (Jax) [replying to #62591]: O bhaii
+----------------------------------------
+[2026-12-30 12:22] #62594 (Sweet _Destroyer) [replying to #62586]: it auto updates
+----------------------------------------
+[2026-12-30 12:22] #62596 (Jax) [replying to #62594]: Hame bhi bhejo aaisi updates
+----------------------------------------
+[2026-12-30 12:23] #62597 (Sweet _Destroyer) [replying to #62596]: it's buggy
+----------------------------------------
+[2026-12-30 12:23] #62598 (Sweet _Destroyer): not usable fr
+----------------------------------------
+[2026-12-30 12:23] #62600 (Jax): Omke bro
+----------------------------------------
+[2026-12-30 13:05] #62602 (Rose): Hey there cade, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
