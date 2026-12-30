@@ -827201,3 +827201,131 @@ Which developer is this port for? Does anyone have this port now?
 ----------------------------------------
 [2026-12-29 22:34] #2931844 (𝐊𝐢𝐚𝐫𝐚𝐬𝐡) [replying to #2931839]: Thanks bro
 ----------------------------------------
+[2026-12-30 00:33] #2931846 (JL) [replying to #2931592]: Can be flash in COS 17?
+----------------------------------------
+[2026-12-30 01:24] #2931847 (Destaster) [replying to #2931343]: Can someone check this ROM out. Make a review.
+----------------------------------------
+[2026-12-30 01:59] #2931849 (Neko) [replying to #2931848]: How was the color os ? Is it smooth for daily?
+----------------------------------------
+[2026-12-30 02:01] #2931850 (Navjeet) [replying to #2931849]: Best for daily use
+----------------------------------------
+[2026-12-30 02:02] #2931851 (Navjeet): I m shifting from hos4 to evolution X now
+----------------------------------------
+[2026-12-30 02:05] #2931852 (Destaster) [replying to #2931848]: Get a new internet 😔
+----------------------------------------
+[2026-12-30 02:07] #2931853 (Navjeet) [replying to #2931852]: Bro it actually downloaded 🕺
+----------------------------------------
+[2026-12-30 02:07] #2931854 (Navjeet): 9 mins 😻
+----------------------------------------
+[2026-12-30 02:11] #2931855 (Navjeet) [replying to #2931343]: How do I root this rom?
+----------------------------------------
+[2026-12-30 02:12] #2931856 (Navjeet) [replying to #2931847]: Ask @Haithamhabta
+----------------------------------------
+[2026-12-30 02:14] #2931858 (حسين) [replying to #2931852]: Do u think that is slow?
+----------------------------------------
+[2026-12-30 02:14] #2931859 (Neko) [replying to #2931851]: I'm on evox now but version 12.4
+----------------------------------------
+[2026-12-30 02:15] #2931860 (Navjeet) [replying to #2931859]: It's good?
+----------------------------------------
+[2026-12-30 02:15] #2931861 (Neko): It quite stable, But i want to try color os
+----------------------------------------
+[2026-12-30 02:15] #2931862 (Neko) [replying to #2931860]: Instagram little bit slow
+----------------------------------------
+[2026-12-30 02:15] #2931863 (Neko): Also tiktok
+----------------------------------------
+[2026-12-30 02:15] #2931864 (Neko): Anything else os working fine
+----------------------------------------
+[2026-12-30 02:15] #2931865 (Navjeet): Uhmh kk
+----------------------------------------
+[2026-12-30 02:42] #2931866 (Neko) [replying to #2931865]: Is there that problem on color os?
+----------------------------------------
+[2026-12-30 02:43] #2931867 (rasyid): #kernel
+----------------------------------------
+[2026-12-30 02:43] #2931869 (Rose) [replying to #2931868]: List of notes in Redmi Note 10 Pro | Discussion:
+ - `about_erofs_or_ext4_and_recoveries`
+ - `battery_health`
+ - `best_rom`
+ - `camera_tint_fix`
+ - `codename_confusion`
+ - `custom_dns`
+ - `faq`
+ - `fix_cant_install_apps`
+ - `fix_storage_corrupted_miui`
+ - `fix_this_device_is_locked_message`
+ - `flashing`
+ - `gapps`
+ - `improve_audio_aosp`
+ - `integrity_fix`
+ - `magisk`
+ - `playstore_for_cn_roms`
+ - `recoveries`
+ - `region_groups`
+ - `rn10pro_extras`
+ - `windows_driver`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-30 02:43] #2931870 (rasyid): #rn10pro_extras
+----------------------------------------
+[2026-12-30 02:43] #2931871 (Rose) [replying to #2931870]: rn10pro_extras
+----------------------------------------
+[2026-12-30 02:43] #2931872 (velvet): #battery_health
+----------------------------------------
+[2026-12-30 02:43] #2931873 (Rose) [replying to #2931872]: **How to find out the estimated battery capacity and charge cycles completed.**
+
+**You will need to** 
+• Be rooted
+• Install [Termux](https://play.google.com/store/apps/details?id=com.termux)
+
+Open Termux, and grant root access by typing `su.` Now to find the
+
+**Estimated Battery Capacity Left, type**
+`cat /sys/devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-00/c440000.qcom,spmi:qcom,pm6150@0:qcom,qpnp-smb5/power_supply/battery/charge_full`
+
+**Estimated number of charge cycles completed, type**
+`cat /sys/devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-00/c440000.qcom,spmi:qcom,pm6150@0:qcom,qpnp-smb5/power_supply/battery/cycle_count`
+
+**Note that these values are estimates and can differ from the true value.**
+----------------------------------------
+[2026-12-30 02:44] #2931874 (velvet): #codename_confusion
+----------------------------------------
+[2026-12-30 02:44] #2931875 (Rose) [replying to #2931874]: **Redmi Note 10 Pro (Global Variant):**
+`sweet`
+
+**Redmi Note 10 Pro & Pro Max (Indian Variants):**
+`sweetin`
+
+For simplification, a common codename '`sweet`' is used for all these devices.
+
+For more info check below:
+----------------------------------------
+[2026-12-30 02:49] #2931876 (Navjeet) [replying to #2931866]: I didn't use it much, I only used it for one day.
+----------------------------------------
+[2026-12-30 03:19] #2931880 (uvergigi) [replying to #2931859]: Try 9.6 its the best one
+----------------------------------------
+[2026-12-30 03:31] #2931881 (Jesus): The latest POS is very smooth with Blur enabled 😍
+----------------------------------------
+[2026-12-30 04:16] #2931883 (اسماعيل): #integrity_fix
+----------------------------------------
+[2026-12-30 04:16] #2931884 (Rose) [replying to #2931883]: **Integrity Fix**
+1. Install these modules:
+• Install [NoMount](https://github.com/maxsteeel/nomount) (optional)
+• Install [Zygisk next](https://github.com/Dr-TSNG/ZygiskNext)
+• Install [Integrity Box](https://github.com/MeowDump/Integrity-Box)
+
+2. Do this:
+• Click action button on integrity box,
+• Done
+
+Notes:
+• **Not guaranteed that it will work on every rom**
+
+Credits: @Robcodemax
+----------------------------------------
+[2026-12-30 04:57] #2931885 (Gobi): Any upi apps working?
+----------------------------------------
+[2026-12-30 05:57] #2931889 (~rudra© ™ (remind for study)) [replying to #2931696]: If u fix pif
+----------------------------------------
+[2026-12-30 05:57] #2931890 (~rudra© ™ (remind for study)): Then yes
+----------------------------------------
+[2026-12-30 05:57] #2931891 (~rudra© ™ (remind for study)): By default no
+----------------------------------------
