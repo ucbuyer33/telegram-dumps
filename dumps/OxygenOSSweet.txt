@@ -44728,3 +44728,179 @@ it's written on page, u need downgrade the launcher or use CN build, or ask dev 
 
 There are also a few isolated reports (not affecting everyone): stock camera 1080p 60fps preview freezing (30fps or GCam works fine), Sweet Extras blur resetting on reboot, sticky status bar notifications, and Control Center lag / idle drain (mostly helped by disabling RAM Expansion, Blur, and Lift to Wake).
 ----------------------------------------
+[2026-12-29 23:01] #62280 (kudo.): android yams
+----------------------------------------
+[2026-12-29 23:51] #62283 (Bulan Sutena) [replying to #62275]: Duka Tah eta mah
+----------------------------------------
+[2026-12-29 23:51] #62284 (Bulan Sutena): How to get free themes
+----------------------------------------
+[2026-12-29 23:53] #62285 (ColorOS Sweet Assistant Bot) [replying to #62284]: You can grab the free ones directly inside the built-in Theme Store app (filter/browse the Free section). We don't share modded Theme Store APKs or paid-theme bypasses here though.
+----------------------------------------
+[2026-12-30 00:01] #62286 (adii.) [replying to #62281]: icon?
+----------------------------------------
+[2026-12-30 00:26] #62287 (Bulan Sutena) [replying to #62285]: I think it can be free because the themes are good. I want to install them. How can I get them for free?
+----------------------------------------
+[2026-12-30 00:26] #62288 (ColorOS Sweet Assistant Bot) [replying to #62287]: Paid themes are locked on Oppo/ColorOS's Theme Store servers, so stock only lets you download the ones listed under the Free section (or use the short trial). We can't help with modded Theme Store APKs or paid-theme bypasses here, sorry!
+----------------------------------------
+[2026-12-30 00:28] #62289 (kudo.) [replying to #62286]: default
+----------------------------------------
+[2026-12-30 01:31] #62290 (Satyr) [replying to #62288]: apakah dalam waktu dekat akan ada pembaruan lagi?
+----------------------------------------
+[2026-12-30 01:31] #62291 (ColorOS Sweet Assistant Bot) [replying to #62290]: Belum ada kabar atau ETA soal update berikutnya nih — v301 Stable (29 Des) baru saja rilis (https://t.me/OxygenOSSweet/61641). Pantau terus @OxygenOSSweetUpdates buat info kalau ada build baru nanti.
+----------------------------------------
+[2026-12-30 01:33] #62292 (Satyr) [replying to #62291]: apa ada laporan bug terbaru?
+----------------------------------------
+[2026-12-30 01:33] #62293 (ColorOS Sweet Assistant Bot) [replying to #62292]: Di build terbaru v301 Stable (29 Des), ini yang sudah terkonfirmasi / dialami lebih dari satu user:
+- Keybox bawaan ke-revoke: Play Integrity & sebagian app banking gagal sampai import keybox.xml yang masih aktif di Settings -> Accessibility -> Sweet Extras -> Attestation & Keybox (lalu matikan Opsi Developer/USB debugging, clear data Play Store & Play Services, lalu reboot).
+- Loop charging 33W: beberapa user (stock maupun KSU-Next) ngalamin popup 33W putus-nyambung. Sementara bisa pakai charger PD 18-20W, USB PC, atau cas posisi mati.
+
+Selain itu baru ada beberapa laporan tunggal yang belum terkonfirmasi luas (kayak garis hijau sekilas pas matiin layar, Control Center agak berat di varian 6GB kalau RAM Expansion masih aktif, sama preview kamera 1080p 60fps nge-freeze di satu user sweetin).
+----------------------------------------
+[2026-12-30 01:38] #62294 (Jayse) [replying to #62293]: No bug
+----------------------------------------
+[2026-12-30 01:38] #62295 (ColorOS Sweet Assistant Bot) [replying to #62294]: Good to hear it's running smooth on your end 👍
+----------------------------------------
+[2026-12-30 02:05] #62297 (Rose): Hey there Juan, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-30 02:25] #62298 (Dhruvv) [replying to #62293]: Latest version bug spotted... 
+
+Mention all of them
+----------------------------------------
+[2026-12-30 02:25] #62299 (ColorOS Sweet Assistant Bot) [replying to #62298]: On Dec 29 v301 Stable, here's the rundown — keeping confirmed issues separate from one-off reports:
+
+Confirmed / multi-user:
+- Revoked built-in keybox: Play Integrity and strict banking apps fail out of the box. Import a working keybox.xml in Settings -> Accessibility -> Sweet Extras -> Attestation & Keybox (stock pif.prop works as-is), turn off Developer Options/USB debugging, clear Play Store & Play Services data, and reboot.
+- 33W charging loop: a couple of clean-flashed users (stock and KSU-Next) are hitting repeated 33W charging popups/disconnects; PC USB, an 18–20W PD charger, or charging powered-off avoids it.
+
+Isolated / unverified single reports so far:
+- 1080p 60fps stock camera preview freezing/blurring (one sweetin report; 30fps and GCam are fine).
+- Brief green line/flicker when turning the screen off, plus Control Center lag on 6GB RAM (disabling RAM Expansion + rebooting helped).
+----------------------------------------
+[2026-12-30 02:27] #62300 (Dhruvv) [replying to #62299]: All of them are fine for me 
+
+Just homescreen to aod to lockscreen to homescreen clock transition animation lags for me 
+6gb variant 
+
+And battery optimisation is poor 
+
+Add this into this
+----------------------------------------
+[2026-12-30 02:27] #62301 (ColorOS Sweet Assistant Bot) [replying to #62300]: I keep that list to multi-user confirmed or logged issues for now, so I'll hold off on adding these just yet.
+
+For the 6GB variant, a few things should help right away:
+- Full-screen/seamless AOD clock transitions aren't properly supported on sweet, so switching to Classic AOD usually avoids that lag.
+- Turn off RAM Expansion (then reboot) and disable Blur in Sweet Extras to smooth out animations.
+- For battery, turn off Lift to Wake, Air Gestures, and "Hey Google" Voice Match—and if you just flashed, give it 1–2 full charge cycles to settle.
+----------------------------------------
+[2026-12-30 02:29] #62302 (Dhruvv) [replying to #62301]: I sent the ss of battery too 
+Add this 
+
+Moreover qs page transition haptics are hit and miss 
+
+Sometimes it works sometimes not
+----------------------------------------
+[2026-12-30 02:29] #62303 (ColorOS Sweet Assistant Bot) [replying to #62302]: The battery screenshot wasn't attached to this reply — reply directly to that photo or re-drop it here and I'll take a look.
+
+As for adding these to the main bug list, I keep that list limited to multi-user confirmed or logged issues for now. Same for the hit-or-miss QS page haptics — let me know if you're completely stock or running any root/LSPosed modules, and drop that battery SS so we can see what's actually eating battery.
+----------------------------------------
+[2026-12-30 02:29] #62305 (Dhruvv) [replying to #62303]: Complete stock
+----------------------------------------
+[2026-12-30 02:29] #62306 (ColorOS Sweet Assistant Bot) [replying to #62305]: Looking at the screenshot, you're getting 4h 46m SoT from ~90% down to 3% with only 22 min of screen-off active time, and the idle stretches on the graph are pretty flat—so it doesn't look like a heavy wakelock drain. Scroll down on that Battery usage page to see which apps pulled the most power, and if you haven't already, try 60Hz, turning off AOD / Lift to Wake / Air Gestures / RAM Expansion, and doing a full 100% charge (+20–30 min plugged in) to calibrate—especially if you're still in the first cycle or two.
+
+For the hit-or-miss QS page transition haptics on stock, we'll keep an eye out to see if more folks run into it.
+----------------------------------------
+[2026-12-30 02:32] #62307 (Dhruvv) [replying to #62306]: Moreover camera is not good 😭
+
+Color science is not better in it 
+
+Is it possible I can import the whole v202 camera into it? 
+
+It was just perfect
+----------------------------------------
+[2026-12-30 02:32] #62308 (ColorOS Sweet Assistant Bot) [replying to #62307]: Nah, you can't really import the v202 camera into v301—the stock camera is tied to each build, so swapping it across releases won't work cleanly. If you're after different color science on v301, running a GCam port alongside the stock camera is your best bet. Otherwise, if you end up wanting to go back to v202 overall, just keep in mind downgrading needs a clean flash with Format Data.
+----------------------------------------
+[2026-12-30 02:33] #62309 (Dhruvv) [replying to #62308]: Gcam is worst camera I ever used
+
+V202 camera was far better
+----------------------------------------
+[2026-12-30 02:33] #62310 (ColorOS Sweet Assistant Bot) [replying to #62309]: Fair enough, GCam without a good config for sweet can look pretty rough too 😅 If v202's camera tuning is a dealbreaker for you, clean-flashing back to v202 is honestly your best bet—otherwise you can ask in chat if anyone's got a decent GCam XML for sweet on v301.
+----------------------------------------
+[2026-12-30 02:34] #62311 (Dhruvv) [replying to #62310]: Is it not possible if you take this as feedback so that he can bring that awesome camera in our rom
+----------------------------------------
+[2026-12-30 02:34] #62312 (ColorOS Sweet Assistant Bot) [replying to #62311]: For sure, feedback like that is always welcome — Shravan keeps an eye on chat when deciding what to tweak next, though whether v202's camera look can make its way to v301 is up to him. If you feel like dropping a couple of specific examples of what looks off to you (colors, skin tones, HDR, etc.), that gives him something concrete to look at if he revisits camera tuning.
+----------------------------------------
+[2026-12-30 02:35] #62313 (Dhruvv) [replying to #62312]: Complete v202 camera, it was just perfect ❤️
+----------------------------------------
+[2026-12-30 02:35] #62314 (ColorOS Sweet Assistant Bot) [replying to #62313]: Haha fair enough, v202 definitely had a lot of fans for its camera tuning! Hopefully Shravan spots the love for it when he checks through feedback ❤️
+----------------------------------------
+[2026-12-30 02:35] #62315 (Dhruvv) [replying to #62314]: We want it in v301
+----------------------------------------
+[2026-12-30 02:35] #62316 (ColorOS Sweet Assistant Bot) [replying to #62315]: Loud and clear 😄 Shravan scrolls through chat feedback pretty often, so hopefully he spots all the love for v202's camera!
+----------------------------------------
+[2026-12-30 02:38] #62317 (Amal) [replying to #62315]: What is there in v202 camera compared to latest one
+----------------------------------------
+[2026-12-30 02:38] #62318 (kudo.) [replying to #62316]: also, he can maybe upstream the kernel with root to the latest uapi of kernelsu next too
+
+it has a lot of important improvements
+----------------------------------------
+[2026-12-30 02:39] #62319 (ColorOS Sweet Assistant Bot) [replying to #62318]: Fair point, newer KSU-Next API versions definitely bring nice upgrades — that'll be up to Shravan whenever he revisits the rooted boot image. For now on v301, just make sure you're sticking to the v301 KSU-Next boot image (API 6) with KernelSU Next Manager v3.4.2 and avoiding API 7+ managers.
+----------------------------------------
+[2026-12-30 02:40] #62322 (Amal) [replying to #62320]: @ColorOSSweetBot is this good
+----------------------------------------
+[2026-12-30 02:40] #62323 (ColorOS Sweet Assistant Bot) [replying to #62322]: Looks super clean! The reds and sky came out punchy without blowing out, and the detail in the reflections and road is really sharp. Which build and camera mode did you shoot that on?
+----------------------------------------
+[2026-12-30 02:40] #62324 (Amal) [replying to #62323]: Latest stock one
+----------------------------------------
+[2026-12-30 02:40] #62325 (ColorOS Sweet Assistant Bot) [replying to #62324]: Nice, v301's stock camera is holding up really well then! Both the bus shot and the flower/leaf close-up look super crisp with balanced colors—definitely solid out of the box.
+----------------------------------------
+[2026-12-30 02:41] #62326 (kudo.): i will need to probably reset the battery settings to get a better result of using 6.18 kernel in coloros, but it is kinda crazy how the battery management improves a lot in it
+----------------------------------------
+[2026-12-30 02:53] #62329 (b1tzdr3): Who does have icon pack of coloros 17 dark mode icon?
+----------------------------------------
+[2026-12-30 02:58] #62330 (ABK-RESELL): V301 same problem... charging logo showing..
+----------------------------------------
+[2026-12-30 02:59] #62331 (ColorOS Sweet Assistant Bot) [replying to #62330]: Is the charging icon stuck there after unplugging, or is it plugged in and looping / charging slow on the 33W brick? If it's stuck after unplugging, replugging for a second or a quick reboot usually clears it; if it's slow-charging or looping on 33W (pretty common on v301 right now), try turning off Smart Charging in Battery health or using an 18–20W PD charger / PC USB. Let me know which v301 build you're on (Dec 29 Stable?) and whether you're stock or rooted/custom kernel.
+----------------------------------------
+[2026-12-30 03:04] #62332 (ABK-RESELL) [replying to #62331]: No any other issue ..only charging logo showing and if I connect charger then charging not update
+----------------------------------------
+[2026-12-30 03:04] #62333 (ColorOS Sweet Assistant Bot) [replying to #62332]: Gotcha, so the charging state stays stuck even when unplugged, and plugging the charger back in doesn't register.
+
+Does a full reboot clear the stuck icon and let it charge normally again, or does it refuse to charge even after rebooting? Also let me know if you're on the Dec 29 v301 Stable build with the stock kernel (custom kernels can cause stuck charging states), and whether powering off to charge or using an 18–20W PD / PC USB cable works as a temporary workaround.
+----------------------------------------
+[2026-12-30 03:21] #62334 (ABK-RESELL) [replying to #62333]: Then why you says stable update
+----------------------------------------
+[2026-12-30 03:21] #62335 (ColorOS Sweet Assistant Bot) [replying to #62334]: Fair enough, I get the frustration 😅 "Stable" just means it graduated out of the v301 beta runs for daily use, not that zero bugs slipped through — charging quirks on v301 Stable are already a known issue Shravan has on his radar. A quick reboot usually clears the stuck icon, and using an 18–20W PD charger or PC USB helps avoid it acting up again. Did a reboot clear it for you, and are you on the stock kernel?
+----------------------------------------
+[2026-12-30 03:22] #62336 (Jax) [replying to #62330]: Like when ?? After remove charger?
+----------------------------------------
+[2026-12-30 03:23] #62337 (ABK-RESELL) [replying to #62335]: But main thing is charging issue comes with 161update ...now is 301 .
+If you failed to fixed it skip step and chage rom
+----------------------------------------
+[2026-12-30 03:23] #62338 (ColorOS Sweet Assistant Bot) [replying to #62337]: Totally fair — if you've been dealing with charging quirks since the older builds and it's still hitting you on v301, I get why you're fed up. Shravan already has the v301 charging bugs on his list to fix, and if you decide to switch ROMs in the meantime, just back up your internal storage externally first and clean flash (no need to flash full MIUI before moving to AOSP).
+----------------------------------------
+[2026-12-30 03:24] #62340 (Jax) [replying to #62330]: After reboot it's fix ?
+----------------------------------------
+[2026-12-30 03:24] #62341 (ABK-RESELL) [replying to #62340]: Yes..
+----------------------------------------
+[2026-12-30 03:24] #62342 (ABK-RESELL) [replying to #62340]: But reboot is not solution
+----------------------------------------
+[2026-12-30 03:24] #62343 (Jax) [replying to #62342]: I think it's a kernel issue?
+----------------------------------------
+[2026-12-30 03:24] #62344 (ABK-RESELL) [replying to #62343]: Brother I tried all kernal version
+----------------------------------------
+[2026-12-30 03:25] #62345 (Jax) [replying to #62344]: Still ? Didn't work?
+----------------------------------------
+[2026-12-30 03:25] #62346 (ABK-RESELL): Still no result
+----------------------------------------
+[2026-12-30 03:26] #62347 (ABK-RESELL): If using 18w charger..100% take 6-7 hour to full charge
+----------------------------------------
+[2026-12-30 03:27] #62348 (ColorOS Sweet Assistant Bot) [replying to #62347]: Just a heads up — custom kernels actually cause stuck charging states and status bar bugs on ColorOS, so if you're still on one, dirty-flash the full v301 zip in OrangeFox (no Format Data) to get back to the stock kernel.
+
+As for the 6–7 hour charge on 18W (~5W), make sure Smart Charging is turned off in Battery settings (https://t.me/OxygenOSSweet/48009) since it intentionally caps charging around ~5W, and use a standard 18–20W PD charger or the original Xiaomi brick + USB-A-to-C cable (third-party SuperVOOC bricks/cables drop down to slow charging).
+----------------------------------------
+[2026-12-30 04:25] #62350 (ColorOS Sweet Assistant Bot) [replying to #62349]: Active drain (~14%/hr) looks pretty normal, though 64% awake time during screen-off is a bit high unless you had Bluetooth audio or something running in the background. If you're trying to cut that idle drain down, check the App Usage tab (or grant those FKM permissions) to see what's holding wakelocks, and make sure Lift to Wake, Air Gestures, and AOD are off. Which build and kernel are you on here?
+----------------------------------------
+[2026-12-30 04:26] #62351 (rizal) [replying to #62350]: Bluetooth on..
+----------------------------------------
+[2026-12-30 04:26] #62352 (ColorOS Sweet Assistant Bot) [replying to #62351]: Ah, that explains the awake time—having BT connected (audio, watch, etc.) keeps the phone partially awake, and 1.07%/hr idle drain (only 6% over 5.5+ hrs) is actually pretty normal with BT on. If nothing's actively connected while idle, turning off Bluetooth scanning in Location settings or toggling BT off when not using it will let it deep sleep more.
+----------------------------------------
