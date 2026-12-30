@@ -827686,3 +827686,772 @@ You can retrieve these notes by using `/get notename`, or `#notename`
 ----------------------------------------
 [2026-12-30 14:10] #2932093 (Navjeet): First one?
 ----------------------------------------
+[2026-12-30 14:12] #2932098 (~rudra© ™ (remind for study)) [replying to #2932096]: Use first apk where it says recommend for most devices
+----------------------------------------
+[2026-12-30 14:38] #2932102 (Navjeet): Will i need a metamodule? @Stolen_mido
+----------------------------------------
+[2026-12-30 14:40] #2932103 (tangi) [replying to #2839679]: info kernelsu rom ini bg??
+----------------------------------------
+[2026-12-30 14:48] #2932104 (Ale) [replying to #2931940]: Good rom but it's battery hungry
+----------------------------------------
+[2026-12-30 14:48] #2932105 (Ale): At least it was on my experience
+----------------------------------------
+[2026-12-30 14:49] #2932108 (Ale) [replying to #2932106]: Garnet is both 13 pro 5g and x6 5g
+----------------------------------------
+[2026-12-30 14:49] #2932111 (Xiaomi Geeks Bot) [replying to #2932110]: **Redmi Note 13 Pro 5G (garnet) Models:**
+
+XIG05: Redmi Note 13 Pro 5G Japan (KDDI)
+23122PCD1G: POCO X6 5G Global
+23122PCD1I: POCO X6 5G India
+2312CRAD3C: Redmi Note 13 Pro 5G China (LPDDR5 + UFS 3.1)
+2312DRA50C: Redmi Note 13 Pro 5G China (LPDDR4x + UFS 2.2)
+2312DRA50G: Redmi Note 13 Pro 5G Global
+2312DRA50I: Redmi Note 13 Pro 5G India
+----------------------------------------
+[2026-12-30 14:49] #2932112 (Ale) [replying to #2932109]: Kernelsu thing
+----------------------------------------
+[2026-12-30 14:49] #2932113 (Ale): After 3.0 update it requires you to install a meta module
+----------------------------------------
+[2026-12-30 14:49] #2932114 (Navjeet) [replying to #2932096]: In this
+----------------------------------------
+[2026-12-30 14:50] #2932115 (Ale): Just use mountify
+----------------------------------------
+[2026-12-30 14:50] #2932116 (Ale): Works good
+----------------------------------------
+[2026-12-30 15:01] #2932117 (zoro) [replying to #2932115]: dev nuked it
+----------------------------------------
+[2026-12-30 15:01] #2932118 (zoro): and he made all his repos private
+----------------------------------------
+[2026-12-30 15:06] #2932121 (Rose) [replying to #2932120]: List of notes in Redmi Note 10 Pro | Discussion:
+ - `about_erofs_or_ext4_and_recoveries`
+ - `battery_health`
+ - `best_rom`
+ - `camera_tint_fix`
+ - `codename_confusion`
+ - `custom_dns`
+ - `faq`
+ - `fix_cant_install_apps`
+ - `fix_storage_corrupted_miui`
+ - `fix_this_device_is_locked_message`
+ - `flashing`
+ - `gapps`
+ - `improve_audio_aosp`
+ - `integrity_fix`
+ - `magisk`
+ - `playstore_for_cn_roms`
+ - `recoveries`
+ - `region_groups`
+ - `rn10pro_extras`
+ - `windows_driver`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-30 15:07] #2932122 (NIAMUL HASAN): #region_groups
+----------------------------------------
+[2026-12-30 15:07] #2932123 (Rose) [replying to #2932122]: Region/Language specific groups:
+----------------------------------------
+[2026-12-30 15:08] #2932124 (~rudra© ™ (remind for study)) [replying to #2932115]: Which device u using now
+----------------------------------------
+[2026-12-30 15:08] #2932125 (NIAMUL HASAN): #flashing
+----------------------------------------
+[2026-12-30 15:08] #2932126 (Rose) [replying to #2932125]: Here's a guide on how to unlock your bootloader, flashing Custom ROMs, Magisk, and GSIs
+----------------------------------------
+[2026-12-30 15:08] #2932127 (~rudra© ™ (remind for study)) [replying to #2932109]: Just use nomount
+----------------------------------------
+[2026-12-30 15:12] #2932128 (NIAMUL HASAN): #rn10pro_extras
+----------------------------------------
+[2026-12-30 15:12] #2932129 (Rose) [replying to #2932128]: rn10pro_extras
+----------------------------------------
+[2026-12-30 15:13] #2932130 (NIAMUL HASAN): #about_erofs_or_ext4_and_recoveries
+----------------------------------------
+[2026-12-30 15:13] #2932131 (Rose) [replying to #2932130]: "EROFS (Enhanced Read-Only File System) is a modern immutable (read-only) file system for the Linux kernel."
+
+"ext4 (fourth extended filesystem) is a journaling file system for Linux."
+
+As they're both different types of file system, you shouldn't install wrong types of recoveries if the rom requires a certain one.
+For A16/17, most roms requires the new OrangeFox 12.X official recovery, while A15 or older may require OrangeFox 11.7 (By aryan) or TWRP (A13 or lower, or if the rom specifies it).
+NOTE: Roms made by stahed requires OrangeFox 11.7
+
+Now, keep in mind that you can't modify system partitions with EROFS, while you can do it freely with ext4. If you're going to use OrangeFox 11.7, you will see there's two versions, EROFS COMPRESSION and NON EROFS. If the roms specifies it's EROFS. install the EROFS COMPRESSION one, if the rom specifies it's NON EROFS, or EXT4, install the NON EROFS one so you don't have weird bugs like "There's no enough space to install this app." "App not installed" "You can't download this video" etc. You can use OrangeFox with Android 16 and even 17, but if you want to use TWRP, make sure to use it on A13 or A14 at max, or you can brick your phone.
+----------------------------------------
+[2026-12-30 15:18] #2932132 (Ale) [replying to #2932124]: Klee
+----------------------------------------
+[2026-12-30 15:21] #2932133 (Ale) [replying to #2932132]: Gud phone
+----------------------------------------
+[2026-12-30 15:21] #2932134 (Ale): But I feel trapped with no root and locked bl
+----------------------------------------
+[2026-12-30 15:21] #2932136 (Ale): I'm just waiting to unlock it
+----------------------------------------
+[2026-12-30 15:22] #2932137 (Kamilek🇵🇱): Temp root sarr
+----------------------------------------
+[2026-12-30 15:22] #2932138 (velvet): Hi guys
+----------------------------------------
+[2026-12-30 15:22] #2932139 (velvet): i LOWK need help
+----------------------------------------
+[2026-12-30 15:22] #2932140 (velvet): Can someone make me a module to nuke ril blobs?
+----------------------------------------
+[2026-12-30 15:22] #2932141 (Kamilek🇵🇱): What
+----------------------------------------
+[2026-12-30 15:23] #2932142 (velvet) [replying to #2932141]: I got a Poco X6 with dead baseband
+----------------------------------------
+[2026-12-30 15:23] #2932143 (velvet): and idk how to make one
+----------------------------------------
+[2026-12-30 15:23] #2932144 (Kamilek🇵🇱): Ask ai to make it
+----------------------------------------
+[2026-12-30 15:23] #2932146 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #2932143]: Ask claude bro
+----------------------------------------
+[2026-12-30 15:24] #2932148 (velvet) [replying to #2932146]: I'm banned there
+----------------------------------------
+[2026-12-30 15:24] #2932149 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #2932148]: Tf? 🫥
+----------------------------------------
+[2026-12-30 15:24] #2932150 (Kamilek🇵🇱) [replying to #2932148]: Make new account
+----------------------------------------
+[2026-12-30 15:24] #2932152 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): I wonder why you got banned lol
+----------------------------------------
+[2026-12-30 15:25] #2932154 (Kamilek🇵🇱): Maybe under 18
+----------------------------------------
+[2026-12-30 15:25] #2932155 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): Bro why my stickers are getting deleted 😭🥀
+----------------------------------------
+[2026-12-30 15:25] #2932156 (Kamilek🇵🇱): U could send gifs before?
+----------------------------------------
+[2026-12-30 15:26] #2932157 (Kamilek🇵🇱): Rose deletes gifs
+----------------------------------------
+[2026-12-30 15:26] #2932158 (Kamilek🇵🇱): For no reason
+----------------------------------------
+[2026-12-30 15:26] #2932159 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #2932157]: Rose is High
+----------------------------------------
+[2026-12-30 15:26] #2932164 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛): Bro what the fah 🫥
+----------------------------------------
+[2026-12-30 15:27] #2932167 (Kamilek🇵🇱): @NawlePapu fix dis
+----------------------------------------
+[2026-12-30 15:27] #2932169 (Kamilek🇵🇱): Rose doesn't allow sending gifs
+----------------------------------------
+[2026-12-30 15:28] #2932170 (zoro) [replying to #2932169]: just unlock gif - /unlock gif
+----------------------------------------
+[2026-12-30 15:28] #2932172 (Kamilek🇵🇱): !locks
+----------------------------------------
+[2026-12-30 15:28] #2932173 (Rose) [replying to #2932172]: These are the currently locked values:
+- `anonchannel`
+- `audio`
+- `cashtag`
+- `checklist`
+- `cjk`
+- `comment`
+- `contact`
+- `cyrillic`
+- `emojicustom`
+- `emojigame`
+- `externalreply`
+- `forwardstory`
+- `game`
+- `guestbot` __{mute}__
+- `poll`
+- `rtl`
+- `stickeranimated`
+- `videonote`
+- `voice`
+To see which other locks are available, check /locktypes.
+----------------------------------------
+[2026-12-30 15:29] #2932175 (DART): Stickeranimated
+----------------------------------------
+[2026-12-30 15:29] #2932176 (Kamilek🇵🇱): Was it locked before
+----------------------------------------
+[2026-12-30 15:29] #2932178 (DART) [replying to #2932176]: Ig yes. No memori
+----------------------------------------
+[2026-12-30 15:30] #2932179 (Kamilek🇵🇱): Then im not unlocking
+----------------------------------------
+[2026-12-30 15:30] #2932180 (Kamilek🇵🇱): Fed admemes gonna kill me
+----------------------------------------
+[2026-12-30 15:30] #2932181 (DART): Oh igues it's locked cuz those horni bots
+----------------------------------------
+[2026-12-30 15:30] #2932183 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2931514]: That's why I always recommend to use a download manager like 1DM or ADM
+----------------------------------------
+[2026-12-30 15:30] #2932184 (DART) [replying to #2932180]: Krill
+----------------------------------------
+[2026-12-30 15:30] #2932186 (Xyzzy): Why lock?
+----------------------------------------
+[2026-12-30 15:31] #2932187 (Kamilek🇵🇱): It was locked long time ago
+----------------------------------------
+[2026-12-30 15:31] #2932188 (oleg): There is a translation module for Lunaris 3.15 into Russian.
+----------------------------------------
+[2026-12-30 15:31] #2932189 (zoro) [replying to #2932181]: ouu shii
+----------------------------------------
+[2026-12-30 15:32] #2932190 (Xyzzy) [replying to #2932187]: But I'm able to send
+----------------------------------------
+[2026-12-30 15:32] #2932192 (DART) [replying to #2932190]: Nga you admin
+----------------------------------------
+[2026-12-30 15:32] #2932193 (Kamilek🇵🇱): Not animated sticker
+----------------------------------------
+[2026-12-30 15:32] #2932194 (Kamilek🇵🇱): Also u admin
+----------------------------------------
+[2026-12-30 15:32] #2932196 (Xyzzy) [replying to #2932194]: You also
+----------------------------------------
+[2026-12-30 15:33] #2932197 (Xyzzy) [replying to #2932192]: Not for long tho
+----------------------------------------
+[2026-12-30 15:33] #2932200 (Kamilek🇵🇱) [replying to #2932192]: U were admin too
+----------------------------------------
+[2026-12-30 15:33] #2932201 (Kamilek🇵🇱): Before u depleted account
+----------------------------------------
+[2026-12-30 15:33] #2932202 (DART) [replying to #2932201]: Indeed
+----------------------------------------
+[2026-12-30 15:33] #2932203 (Xyzzy) [replying to #2932200]: He got betrayed
+----------------------------------------
+[2026-12-30 15:33] #2932204 (Ale) [replying to #2932137]: I'm nub sar
+----------------------------------------
+[2026-12-30 15:33] #2932205 (DART): In channel aswell
+----------------------------------------
+[2026-12-30 15:33] #2932206 (Ale): I will brick my klee
+----------------------------------------
+[2026-12-30 15:33] #2932207 (Ale) [replying to #2932206]: And be on the wall of shame
+----------------------------------------
+[2026-12-30 15:33] #2932210 (Rose) [replying to #2932208]: **User info**:
+**ID**: `8788022289`
+**First Name**: DART
+**Username**: @Da_r_t
+**User link**: [link](tg://user?id=8788022289)
+**Status**: `member`
+
+This user is not fbanned in the current federation.
+----------------------------------------
+[2026-12-30 15:34] #2932212 (Kamilek🇵🇱) [replying to #2932205]: !approve da peak
+----------------------------------------
+[2026-12-30 15:34] #2932213 (Rose) [replying to #2932212]: [DART](tg://user?id=8788022289) has been approved in Redmi Note 10 Pro | Discussion! They will now be ignored by automated admin actions like locks, blocklists, and antiflood.
+
+Reason: da peak
+----------------------------------------
+[2026-12-30 15:34] #2932214 (Ale): !locks
+----------------------------------------
+[2026-12-30 15:34] #2932216 (DART): Hellye 🔥
+----------------------------------------
+[2026-12-30 15:34] #2932219 (Kamilek🇵🇱) [replying to #2932216]: Can't promote
+----------------------------------------
+[2026-12-30 15:34] #2932221 (Ale): !connect
+----------------------------------------
+[2026-12-30 15:34] #2932222 (Rose) [replying to #2932221]: Tap the following button to connect to this chat in PM
+----------------------------------------
+[2026-12-30 15:34] #2932223 (Kamilek🇵🇱): Since no permissions
+----------------------------------------
+[2026-12-30 15:34] #2932224 (DART) [replying to #2932219]: No issue tankss
+----------------------------------------
+[2026-12-30 15:34] #2932227 (Rose) [replying to #2932225]: **User info**:
+**ID**: `8788022289`
+**First Name**: DART
+**Username**: @Da_r_t
+**User link**: [link](tg://user?id=8788022289)
+**Status**: `member, approved`
+
+This user is not fbanned in the current federation.
+----------------------------------------
+[2026-12-30 15:34] #2932228 (DART) [replying to #2932226]: 188 wao
+----------------------------------------
+[2026-12-30 15:34] #2932229 (Ale): Should be done now
+----------------------------------------
+[2026-12-30 15:35] #2932230 (Kamilek🇵🇱): !info
+----------------------------------------
+[2026-12-30 15:35] #2932231 (Rose) [replying to #2932230]: **User info**:
+**ID**: `5745975356`
+**First Name**: Kamilek🇵🇱
+**Username**: @Kamilek655
+**User link**: [link](tg://user?id=5745975356)
+**Status**: `admin, approved`
+
+This user is not fbanned in the current federation.
+----------------------------------------
+[2026-12-30 15:35] #2932232 (Xyzzy) [replying to #2932226]: How to do this?
+----------------------------------------
+[2026-12-30 15:35] #2932233 (Kamilek🇵🇱): Someone info me
+----------------------------------------
+[2026-12-30 15:35] #2932236 (Rose) [replying to #2932234]: **User info**:
+**ID**: `5745975356`
+**First Name**: Kamilek🇵🇱
+**Username**: @Kamilek655
+**User link**: [link](tg://user?id=5745975356)
+**Status**: `admin, approved`
+
+This user is not fbanned in the current federation.
+----------------------------------------
+[2026-12-30 15:35] #2932239 (Rose) [replying to #2932237]: **User info**:
+**ID**: `930590317`
+**First Name**: Xyzzy
+**Username**: @Xyzzy12345
+**User link**: [link](tg://user?id=930590317)
+**Status**: `admin`
+
+This user is not fbanned in the current federation.
+----------------------------------------
+[2026-12-30 15:35] #2932240 (DART) [replying to #2932233]: !info
+----------------------------------------
+[2026-12-30 15:35] #2932241 (Rose) [replying to #2932240]: **User info**:
+**ID**: `5745975356`
+**First Name**: Kamilek🇵🇱
+**Username**: @Kamilek655
+**User link**: [link](tg://user?id=5745975356)
+
+This user is not fbanned in the current federation.
+----------------------------------------
+[2026-12-30 15:35] #2932243 (DART): Cumbot not laik yu
+----------------------------------------
+[2026-12-30 15:35] #2932244 (Kamilek🇵🇱): Combot refused
+----------------------------------------
+[2026-12-30 15:36] #2932245 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2931848]: Wen use 1DM ?
+----------------------------------------
+[2026-12-30 15:36] #2932246 (DART) [replying to #2932244]: Sed :(
+----------------------------------------
+[2026-12-30 15:36] #2932247 (Ale): !info
+----------------------------------------
+[2026-12-30 15:36] #2932248 (Rose) [replying to #2932247]: **User info**:
+**ID**: `6268373511`
+**First Name**: Ale
+**Username**: @NawlePapu
+**User link**: [link](tg://user?id=6268373511)
+**Status**: `admin, approved`
+
+This user is not fbanned in the current federation.
+----------------------------------------
+[2026-12-30 15:36] #2932250 (Kamilek🇵🇱) [replying to #2932246]: It made purge
+----------------------------------------
+[2026-12-30 15:36] #2932251 (Kamilek🇵🇱): Lfmao
+----------------------------------------
+[2026-12-30 15:36] #2932252 (Ale): I want my combot info
+----------------------------------------
+[2026-12-30 15:36] #2932253 (DART) [replying to #2932251]: Lmao
+----------------------------------------
+[2026-12-30 15:36] #2932255 (Rose) [replying to #2932254]: **User info**:
+**ID**: `6268373511`
+**First Name**: Ale
+**Username**: @NawlePapu
+**User link**: [link](tg://user?id=6268373511)
+**Status**: `admin, approved`
+
+This user is not fbanned in the current federation.
+----------------------------------------
+[2026-12-30 15:36] #2932257 (DART) [replying to #2932256]: Holymoly
+----------------------------------------
+[2026-12-30 15:36] #2932258 (Ale) [replying to #2932256]: Zamn 522
+----------------------------------------
+[2026-12-30 15:36] #2932262 (Rose) [replying to #2932259]: User [Xyzzy](tg://user?id=930590317) has 2/3 warmings; be careful!
+----------------------------------------
+[2026-12-30 15:37] #2932263 (Kamilek🇵🇱): I have 542
+----------------------------------------
+[2026-12-30 15:37] #2932264 (Ale) [replying to #2932263]: Mega og
+----------------------------------------
+[2026-12-30 15:37] #2932265 (DART) [replying to #2932263]: Check haldiramkibhujiya
+----------------------------------------
+[2026-12-30 15:37] #2932266 (DART): He's not here anymore f
+----------------------------------------
+[2026-12-30 15:38] #2932267 (Xyzzy) [replying to #2932263]: Me around 880 smth
+----------------------------------------
+[2026-12-30 15:39] #2932270 (Ale): They gonna kill me now
+----------------------------------------
+[2026-12-30 15:39] #2932272 (Xyzzy) [replying to #2932266]: Now feel like eating aloo bhujiya
+----------------------------------------
+[2026-12-30 15:39] #2932274 (Kamilek🇵🇱) [replying to #2932270]: They gonna kill both of us cuz i told u to change that
+----------------------------------------
+[2026-12-30 15:40] #2932278 (Ale) [replying to #2932274]: Reverted
+----------------------------------------
+[2026-12-30 15:40] #2932280 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2932024]: Which app is that ?
+Works without root ?
+I gotta check mine
+----------------------------------------
+[2026-12-30 15:40] #2932281 (Xyzzy) [replying to #2932278]: Retarded*
+----------------------------------------
+[2026-12-30 15:40] #2932282 (Kamilek🇵🇱) [replying to #2932280]: Root
+----------------------------------------
+[2026-12-30 15:40] #2932283 (Kamilek🇵🇱): Need
+----------------------------------------
+[2026-12-30 15:40] #2932284 (Ale) [replying to #2932024]: Zamn
+----------------------------------------
+[2026-12-30 15:40] #2932285 (Ale): Rip ufs
+----------------------------------------
+[2026-12-30 15:41] #2932286 (Xyzzy) [replying to #2932281]: !info
+----------------------------------------
+[2026-12-30 15:41] #2932287 (Ale): I wouldn't expect that of you, since you don't change roms at all
+----------------------------------------
+[2026-12-30 15:41] #2932288 (Combot) [replying to #2932281]: 👤 [Xyzzy](tg://user?id=930590317)
+Reputation: 0
+Level: 0
+Warns: 0
+Joined: 2024-07-31 21:16:57
+Days since joined: 881
+----------------------------------------
+[2026-12-30 15:41] #2932289 (Rose) [replying to #2932286]: **User info**:
+**ID**: `930590317`
+**First Name**: Xyzzy
+**Username**: @Xyzzy12345
+**User link**: [link](tg://user?id=930590317)
+**Status**: `admin`
+
+This user is not fbanned in the current federation.
+----------------------------------------
+[2026-12-30 15:41] #2932290 (DART) [replying to #2932287]: We are the retired players
+----------------------------------------
+[2026-12-30 15:41] #2932291 (Ale) [replying to #2932290]: Zamn
+----------------------------------------
+[2026-12-30 15:41] #2932292 (Xyzzy) [replying to #2932287]: What is rom?
+----------------------------------------
+[2026-12-30 15:41] #2932293 (Ale): Survivors of the brick era
+----------------------------------------
+[2026-12-30 15:42] #2932295 (Ale) [replying to #2932292]: Is like room but cuter
+----------------------------------------
+[2026-12-30 15:42] #2932296 (DART): Russian pixel os momento
+----------------------------------------
+[2026-12-30 15:42] #2932298 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2932282]: Ohh
+What if I'm looking for a old device to buy and I need to check it's storage wear and tear health 
+Is there any way I can do that ?
+----------------------------------------
+[2026-12-30 15:42] #2932299 (Ale) [replying to #2932296]: Did aosp roms bricked devices?
+----------------------------------------
+[2026-12-30 15:42] #2932300 (Xyzzy) [replying to #2932295]: That's what she said
+----------------------------------------
+[2026-12-30 15:42] #2932301 (Ale): Zamn
+----------------------------------------
+[2026-12-30 15:42] #2932302 (Ale) [replying to #2932298]: Temp root maybe
+----------------------------------------
+[2026-12-30 15:43] #2932303 (DART) [replying to #2932299]: there was a russian group very offended by something and they kept returning with different roms in sweet group to hardbrick
+----------------------------------------
+[2026-12-30 15:43] #2932304 (DART): after roms they returned with integrityfix
+----------------------------------------
+[2026-12-30 15:43] #2932305 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2932302]: Like that shopkeeper will allow me to do that
+----------------------------------------
+[2026-12-30 15:43] #2932307 (Ale) [replying to #2932304]: I REMEMBER THAT
+----------------------------------------
+[2026-12-30 15:43] #2932308 (DART) [replying to #2932307]: nicee. so you were there in the 2nd wave
+----------------------------------------
+[2026-12-30 15:43] #2932309 (Ale) [replying to #2932305]: He won't even know what is ufs
+----------------------------------------
+[2026-12-30 15:44] #2932310 (Ale): I mean
+----------------------------------------
+[2026-12-30 15:44] #2932311 (DART) [replying to #2932309]: bros not gonna allow temproot process lmao
+----------------------------------------
+[2026-12-30 15:44] #2932312 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2932311]: Exactly 😂
+----------------------------------------
+[2026-12-30 15:44] #2932313 (Ale) [replying to #2932311]: I think the whole process is installing an apk
+----------------------------------------
+[2026-12-30 15:44] #2932314 (Ale): And done
+----------------------------------------
+[2026-12-30 15:44] #2932315 (Ale): U have root
+----------------------------------------
+[2026-12-30 15:44] #2932317 (DART): kingoroot moment
+----------------------------------------
+[2026-12-30 15:44] #2932318 (Ale): At least for klee apparently it id like that
+----------------------------------------
+[2026-12-30 15:44] #2932319 (Ale) [replying to #2932318]: With ghostlock
+----------------------------------------
+[2026-12-30 15:44] #2932320 (Ale): But idk
+----------------------------------------
+[2026-12-30 15:45] #2932321 (Ale) [replying to #2932308]: Naaaah
+----------------------------------------
+[2026-12-30 15:45] #2932322 (DART) [replying to #2932320]: yea idk either i thought itll at minimim require laptop
+----------------------------------------
+[2026-12-30 15:45] #2932323 (⫷⊰♛ ＡＣＥ ♛⊱⫸): And if I'm buying an old Poco phone. I must check for it's UFS health, because Poco phones are most abused in games
+----------------------------------------
+[2026-12-30 15:45] #2932324 (Ale): It was maybe maybe later
+----------------------------------------
+[2026-12-30 15:45] #2932325 (DART) [replying to #2932324]: 3rd wave then
+----------------------------------------
+[2026-12-30 15:45] #2932326 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2932323]: I don't want a melted or slowed af motherboard
+----------------------------------------
+[2026-12-30 15:45] #2932327 (Ale) [replying to #2932325]: 3rd? Zamn
+----------------------------------------
+[2026-12-30 15:45] #2932328 (Ale) [replying to #2932323]: Which poco?
+----------------------------------------
+[2026-12-30 15:45] #2932329 (DART): there were only 3 iirc then things were locked down
+----------------------------------------
+[2026-12-30 15:46] #2932330 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2932328]: F5 or F6
+----------------------------------------
+[2026-12-30 15:46] #2932331 (⫷⊰♛ ＡＣＥ ♛⊱⫸): Can only afford that
+----------------------------------------
+[2026-12-30 15:46] #2932333 (Xyzzy) [replying to #2932326]: Buy new fone
+----------------------------------------
+[2026-12-30 15:46] #2932334 (Ale): F6 is much goater
+----------------------------------------
+[2026-12-30 15:46] #2932335 (DART) [replying to #2932331]: honestly if phone isn't unlocked you can probably be fine on the storage health part
+----------------------------------------
+[2026-12-30 15:46] #2932336 (Ale): I think it still has lithium instead of si/po
+----------------------------------------
+[2026-12-30 15:46] #2932338 (Xiaomi Geeks Bot) [replying to #2932337]: [Xiaomi Poco F6](https://www.gsmarena.com/xiaomi_poco_f6-13000.php) - **peridot**
+**Status**: Available. Released 2024, May 23
+**Network**: GSM / HSPA / LTE / 5G
+**Weight**: 179 g (6.31 oz)
+**Display**: AMOLED, 68B colors, 120Hz, 1920Hz PWM, HDR10+, Dolby Vision, 500 nits (typ), 1200 nits (HBM), 2400 nits (peak)
+6.67 inches, 107.4 cm 2 (~89.8% screen-to-body ratio)
+1220 x 2712 pixels, 20:9 ratio (~446 ppi density)
+**Chipset**: Qualcomm SM8635 Snapdragon 8s Gen 3 (4 nm)
+Octa-core (1x3.0 GHz Cortex-X4 & 4x2.8 GHz Cortex-A720 & 3x2.0 GHz Cortex-A520)
+Adreno 735
+**Memory**: 256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM
+**Rear Camera**: 50 MP, f/1.6, (wide), 1/1.95", 0.8µm, multi-directional PDAF, OIS 8 MP, (ultrawide), 1/4.0", 1.12µm
+**Front Camera**: 20 MP, f/2.2, (wide), 0.8µm
+**USB**: USB Type-C 2.0, OTG
+**Sensors**: Fingerprint (under display, optical), accelerometer, gyro, compass
+**Battery**: 5000 mAh
+
+[Xiaomi Redmi Turbo 3](https://www.gsmarena.com/xiaomi_redmi_turbo_3-12920.php) - **peridot**
+**Status**: Available. Released 2024, April 10
+**Network**: GSM / CDMA / HSPA / CDMA2000 / LTE / 5G
+**Weight**: 179 g (6.31 oz)
+**Display**: AMOLED, 68B colors, 120Hz, Dolby Vision, HDR10+, 2400 nits (peak)
+6.67 inches, 107.4 cm 2 (~89.9% screen-to-body ratio)
+1220 x 2712 pixels, 20:9 ratio (~446 ppi density)
+**Chipset**: Qualcomm SM8635 Snapdragon 8s Gen 3 (4 nm)
+Octa-core (1x3.0 GHz Cortex-X4 & 4x2.8 GHz Cortex-A720 & 3x2.0 GHz Cortex-A520)
+Adreno 735
+**Memory**: 256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM
+**Rear Camera**: 50 MP, f/1.6, (wide), 1/1.95", 0.8µm, PDAF, OIS 8 MP, (ultrawide), 1/4.0", 1.12µm
+**Front Camera**: 20 MP, f/2.2, (wide), 0.8µm
+**USB**: USB Type-C 2.0, OTG
+**Sensors**: Fingerprint (under display, optical), accelerometer, gyro, proximity, compass
+**Battery**: Li-Po 5000 mAh
+----------------------------------------
+[2026-12-30 15:46] #2932339 (DART): noone else is wiping their phones much
+----------------------------------------
+[2026-12-30 15:46] #2932340 (DART) [replying to #2932338]: what the fu
+----------------------------------------
+[2026-12-30 15:46] #2932341 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2932333]: Only a dead rich or dumbash would buy a new phone in this economy
+----------------------------------------
+[2026-12-30 15:47] #2932342 (DART) [replying to #2932341]: real
+----------------------------------------
+[2026-12-30 15:47] #2932343 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2932335]: Ohh is that so?
+----------------------------------------
+[2026-12-30 15:47] #2932344 (DART) [replying to #2932343]: yea. most of ours storage is fucked by flashing roms only
+----------------------------------------
+[2026-12-30 15:48] #2932345 (DART): wiping storage and flashing it a gazillion times
+----------------------------------------
+[2026-12-30 15:48] #2932346 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2932336]: I don't think 2024 got trend of si po etc
+It all started in end 2025
+----------------------------------------
+[2026-12-30 15:49] #2932347 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2932344]: Ohh
+I gotta check mine sweet health then
+Only it can prove it
+I have only flashed two ROMs till now, been 4 years I guess
+----------------------------------------
+[2026-12-30 15:49] #2932348 (DART) [replying to #2932347]: the fuck man are you a saint or something
+----------------------------------------
+[2026-12-30 15:49] #2932349 (DART): how tf
+----------------------------------------
+[2026-12-30 15:50] #2932350 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2932348]: I don't bother myself to change ROMs that frequently 
+I stick to one for longer time, until I get bored and find a better stable option
+----------------------------------------
+[2026-12-30 15:51] #2932351 (⫷⊰♛ ＡＣＥ ♛⊱⫸): It was my cousin's phone 
+He bought in 2021, flashed LOS in 2022
+
+Ohh, yeah sorry, 3 ROMs till now, not 2. I remember now
+He used Corvus for 2 years
+Then I got it in 2024, flashed LOS
+And now in March 2026 flashed Axion 1.6
+----------------------------------------
+[2026-12-30 15:51] #2932352 (DART) [replying to #2932351]: damn
+----------------------------------------
+[2026-12-30 15:52] #2932353 (⫷⊰♛ ＡＣＥ ♛⊱⫸): I hope I'll get next ROM be CLO
+Or I'm gonna switch device
+----------------------------------------
+[2026-12-30 15:54] #2932355 (DART) [replying to #2932353]: CLO i remember some android 11 were
+----------------------------------------
+[2026-12-30 15:54] #2932356 (~rudra© ™ (remind for study)) [replying to #2932134]: Obviously. Users like you and me want freedom
+----------------------------------------
+[2026-12-30 15:54] #2932357 (DART) [replying to #2932356]: city intimation is out go check date
+----------------------------------------
+[2026-12-30 15:55] #2932359 (~rudra© ™ (remind for study)) [replying to #2932285]: Eh 0x04 is okay
+----------------------------------------
+[2026-12-30 15:55] #2932360 (~rudra© ™ (remind for study)) [replying to #2932280]: Needs root
+----------------------------------------
+[2026-12-30 15:56] #2932361 (~rudra© ™ (remind for study)) [replying to #2932287]: This device is 5 years old lmfao
+----------------------------------------
+[2026-12-30 15:56] #2932362 (~rudra© ™ (remind for study)) [replying to #2932361]: I've changed less roms but everytime I change rom I flash fastboot rom
+----------------------------------------
+[2026-12-30 15:56] #2932363 (~rudra© ™ (remind for study)): A year ago it was 0x03 in 2025
+----------------------------------------
+[2026-12-30 15:56] #2932364 (~rudra© ™ (remind for study)): Now it's 0x04
+----------------------------------------
+[2026-12-30 15:57] #2932365 (DART) [replying to #2932362]: hellish ufs usage
+----------------------------------------
+[2026-12-30 15:57] #2932369 (DART) [replying to #2932366]: do tell the date tho. i got 23 jan
+----------------------------------------
+[2026-12-30 15:57] #2932370 (~rudra© ™ (remind for study)) [replying to #2932293]: Demn yes 2022 era I'm using roms since android 12.1 came out
+----------------------------------------
+[2026-12-30 15:57] #2932371 (~rudra© ™ (remind for study)) [replying to #2932369]: Shit ok soon I'll tell
+----------------------------------------
+[2026-12-30 15:58] #2932373 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2932360]: Send app
+I'll test mine now
+----------------------------------------
+[2026-12-30 15:58] #2932374 (~rudra© ™ (remind for study)) [replying to #2932373]: 
+[Attachment: Wear-Level-Insight-v4.0.1.apk (5.5 MB)]
+----------------------------------------
+[2026-12-30 15:59] #2932375 (⫷⊰♛ ＡＣＥ ♛⊱⫸): Wait for it
+----------------------------------------
+[2026-12-30 15:59] #2932378 (• HyperEDL™ •) [replying to #2932374]: which rum u using?
+----------------------------------------
+[2026-12-30 15:59] #2932379 (~rudra© ™ (remind for study)) [replying to #2932378]: Axion os
+----------------------------------------
+[2026-12-30 16:01] #2932381 (⫷⊰♛ ＡＣＥ ♛⊱⫸): It's 0x02
+I should be relieved or what ?
+----------------------------------------
+[2026-12-30 16:04] #2932384 (Ale): I think mine was 0x01
+----------------------------------------
+[2026-12-30 16:05] #2932385 (~rudra© ™ (remind for study)) [replying to #2932384]: How old was ur sweet
+----------------------------------------
+[2026-12-30 16:05] #2932387 (Ale): 0x03
+----------------------------------------
+[2026-12-30 16:06] #2932389 (Ale) [replying to #2932385]: At that time
+----------------------------------------
+[2026-12-30 16:06] #2932390 (Ale): Like 1 or 2
+----------------------------------------
+[2026-12-30 16:06] #2932391 (Ale): Close
+----------------------------------------
+[2026-12-30 16:06] #2932392 (حسين) [replying to #2932390]: 2 years??
+----------------------------------------
+[2026-12-30 16:06] #2932393 (حسين): Not 5 or 6
+----------------------------------------
+[2026-12-30 16:06] #2932394 (~rudra© ™ (remind for study)) [replying to #2932387]: Bruh
+----------------------------------------
+[2026-12-30 16:06] #2932396 (Ale) [replying to #2932392]: I don't remember correctly
+----------------------------------------
+[2026-12-30 16:06] #2932397 (Ale) [replying to #2932393]: Sweet came in 2021
+----------------------------------------
+[2026-12-30 16:07] #2932398 (~rudra© ™ (remind for study)) [replying to #2932397]: I'm using since 5 years 0x04 is good
+----------------------------------------
+[2026-12-30 16:07] #2932399 (حسين) [replying to #2932397]: It will be 6 years after 2 days
+----------------------------------------
+[2026-12-30 16:14] #2932400 (~rudra© ™ (remind for study)) [replying to #2932399]: Demn
+----------------------------------------
+[2026-12-30 16:15] #2932402 (Xiaomi Geeks Bot) [replying to #2932401]: **Xiaomi 11T Pro (vili) Models:**
+
+2107113SG: Xiaomi 11T Pro Global
+2107113SI: Xiaomi 11T Pro India
+2107113SR: Xiaomi 11T Pro Japan
+----------------------------------------
+[2026-12-30 16:16] #2932403 (Ale) [replying to #2932398]: Zamn
+----------------------------------------
+[2026-12-30 16:16] #2932404 (Ale): Very good
+----------------------------------------
+[2026-12-30 16:17] #2932405 (Kamilek🇵🇱): 
+[Attachment: UFSxBattery.sh (16 KB)]
+----------------------------------------
+[2026-12-30 16:17] #2932406 (Kamilek🇵🇱): Try this
+----------------------------------------
+[2026-12-30 16:17] #2932407 (Kamilek🇵🇱): It will show exact
+----------------------------------------
+[2026-12-30 16:17] #2932408 (~rudra© ™ (remind for study)) [replying to #2932405]: How to use
+----------------------------------------
+[2026-12-30 16:17] #2932409 (Kamilek🇵🇱) [replying to #2932405]: Run in mt manager with root privileges
+----------------------------------------
+[2026-12-30 16:19] #2932412 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2932405]: Any termux alternative ?
+----------------------------------------
+[2026-12-30 16:20] #2932414 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2932380]: Mine is 5 years old
+And have undergone harsh PUBG/BGMI for straight 2½ years
+----------------------------------------
+[2026-12-30 16:22] #2932415 (~rudra© ™ (remind for study)) [replying to #2932409]: Doesn't work
+----------------------------------------
+[2026-12-30 16:22] #2932417 (~rudra© ™ (remind for study)) [replying to #2932414]: Demn how many hours a day
+----------------------------------------
+[2026-12-30 16:23] #2932419 (Kamilek🇵🇱): Then idk
+----------------------------------------
+[2026-12-30 16:23] #2932420 (~rudra© ™ (remind for study)) [replying to #2932409]: Okok ok k
+----------------------------------------
+[2026-12-30 16:23] #2932421 (~rudra© ™ (remind for study)): Sorry
+----------------------------------------
+[2026-12-30 16:24] #2932423 (Kamilek🇵🇱): U got new bb?
+----------------------------------------
+[2026-12-30 16:25] #2932424 (~rudra© ™ (remind for study)) [replying to #2932423]: Nope old battery
+----------------------------------------
+[2026-12-30 16:25] #2932425 (~rudra© ™ (remind for study)): Showing wrong everywhere for some reason in every app
+----------------------------------------
+[2026-12-30 16:25] #2932426 (~rudra© ™ (remind for study)) [replying to #2932425]: It was showing correct in stock rom
+----------------------------------------
+[2026-12-30 16:25] #2932427 (Kamilek🇵🇱): Did u reconnect the battery
+----------------------------------------
+[2026-12-30 16:25] #2932428 (Kamilek🇵🇱): Sometime
+----------------------------------------
+[2026-12-30 16:26] #2932429 (~rudra© ™ (remind for study)) [replying to #2932427]: Oh yeah when I gave to repair display
+----------------------------------------
+[2026-12-30 16:26] #2932431 (~rudra© ™ (remind for study)): The guy disconnected
+----------------------------------------
+[2026-12-30 16:26] #2932432 (Kamilek🇵🇱): That's why
+----------------------------------------
+[2026-12-30 16:26] #2932433 (~rudra© ™ (remind for study)) [replying to #2932432]: Oooo
+----------------------------------------
+[2026-12-30 16:26] #2932434 (Kamilek🇵🇱): Unconnecting and reconnecting bms resets cycles
+----------------------------------------
+[2026-12-30 16:26] #2932435 (Kamilek🇵🇱): On some phones
+----------------------------------------
+[2026-12-30 16:26] #2932436 (~rudra© ™ (remind for study)): Oooo
+----------------------------------------
+[2026-12-30 16:26] #2932437 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2932380]: Mine result from MT manager script
+----------------------------------------
+[2026-12-30 16:27] #2932438 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2932417]: 3-4hrs average
+----------------------------------------
+[2026-12-30 16:27] #2932439 (~rudra© ™ (remind for study)) [replying to #2932438]: Demnnnn
+----------------------------------------
+[2026-12-30 16:27] #2932440 (~rudra© ™ (remind for study)) [replying to #2932438]: That's why ur battery fucced
+----------------------------------------
+[2026-12-30 16:32] #2932443 (Попугайчик): Hi guys
+----------------------------------------
+[2026-12-30 16:58] #2932444 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2932440]: Yeahh
+----------------------------------------
+[2026-12-30 17:17] #2932449 (Попугайчик) [replying to #2932447]: How are u
+----------------------------------------
+[2026-12-30 17:20] #2932450 (Aravind) [replying to #2932449]: Nonyranynk duck in a bathtub emoji
+----------------------------------------
+[2026-12-30 17:38] #2932451 (~rudra© ™ (remind for study)) [replying to #2932449]: Fine
+----------------------------------------
+[2026-12-30 17:57] #2932452 (velvet) [replying to #2932154]: I'm 18
+----------------------------------------
+[2026-12-30 17:57] #2932453 (offbot) [replying to #2932452]: fake
+----------------------------------------
+[2026-12-30 17:57] #2932454 (offbot): )))))
+----------------------------------------
+[2026-12-30 18:06] #2932455 (Aravind) [replying to #2932453]: I'm 16
+----------------------------------------
+[2026-12-30 18:09] #2932456 (offbot) [replying to #2932455]: fake
+----------------------------------------
+[2026-12-30 18:13] #2932457 (هيثم): Is that good or bad
+----------------------------------------
+[2026-12-30 18:14] #2932458 (~rudra© ™ (remind for study)) [replying to #2932453]: How tf r u admin
+----------------------------------------
+[2026-12-30 18:14] #2932459 (~rudra© ™ (remind for study)): U don't even have sweet
+----------------------------------------
+[2026-12-30 18:14] #2932460 (Kamilek🇵🇱) [replying to #2932459]: Same as me
+----------------------------------------
+[2026-12-30 18:15] #2932462 (~rudra© ™ (remind for study)) [replying to #2932460]: U atleast had sweet and have knowledge
+----------------------------------------
+[2026-12-30 18:15] #2932463 (~rudra© ™ (remind for study)) [replying to #2932460]: He never even had sweet
+----------------------------------------
+[2026-12-30 18:15] #2932464 (Kamilek🇵🇱): Im on F6, x3 pro admeme
+----------------------------------------
+[2026-12-30 18:15] #2932466 (~rudra© ™ (remind for study)) [replying to #2932464]: Did u have those devices
+----------------------------------------
+[2026-12-30 18:15] #2932468 (Kamilek🇵🇱): Only f5
+----------------------------------------
+[2026-12-30 18:15] #2932469 (~rudra© ™ (remind for study)) [replying to #2932467]: Demnnn
+----------------------------------------
+[2026-12-30 18:18] #2932470 (offbot) [replying to #2932459]: Owned one
+----------------------------------------
+[2026-12-30 18:19] #2932472 (Destaster) [replying to #2932457]: Run through full until it hit 15-20
+----------------------------------------
+[2026-12-30 18:19] #2932473 (~rudra© ™ (remind for study)) [replying to #2932470]: U did?
+----------------------------------------
+[2026-12-30 18:20] #2932475 (~rudra© ™ (remind for study)) [replying to #2932474]: Which rom
+----------------------------------------
+[2026-12-30 18:20] #2932477 (~rudra© ™ (remind for study)) [replying to #2932476]: Which rom did u use back then
+----------------------------------------
+[2026-12-30 18:20] #2932478 (offbot) [replying to #2932477]: None
+----------------------------------------
+[2026-12-30 18:20] #2932479 (offbot): It was stock
+----------------------------------------
+[2026-12-30 18:20] #2932480 (~rudra© ™ (remind for study)) [replying to #2932478]: Noob
+----------------------------------------
+[2026-12-30 18:20] #2932481 (offbot): Locked
+----------------------------------------
+[2026-12-30 18:20] #2932483 (~rudra© ™ (remind for study)) [replying to #2932482]: Sweet runs best with custom roms
+----------------------------------------
+[2026-12-30 18:21] #2932484 (~rudra© ™ (remind for study)): It's stock is the worst
+----------------------------------------
+[2026-12-30 18:23] #2932486 (Aravind) [replying to #2932456]: Aren't you bot?
+----------------------------------------
+[2026-12-30 19:22] #2932489 (Ale) [replying to #2932460]: And me
+----------------------------------------
+[2026-12-30 19:23] #2932491 (Ale) [replying to #2932466]: I'm admin on note 14 4g and x3 pro too
+----------------------------------------
+[2026-12-30 19:25] #2932493 (Xyzzy) [replying to #2932491]: Give me admin there
+----------------------------------------
+[2026-12-30 19:31] #2932494 (kudo.) [replying to #2932491]: i'm fbanned in the indonesia gayzanite
+----------------------------------------
