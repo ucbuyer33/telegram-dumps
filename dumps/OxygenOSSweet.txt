@@ -45479,3 +45479,521 @@ Isolated / unverified reports:
 ----------------------------------------
 [2026-12-30 13:05] #62602 (Rose): Hey there cade, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
 ----------------------------------------
+[2026-12-30 13:33] #62604 (kudo.) [replying to #62603]: test launcher of kashii por latest coloros
+----------------------------------------
+[2026-12-30 13:33] #62606 (kudo.): and can say if it works
+----------------------------------------
+[2026-12-30 13:35] #62609 (kudo.) [replying to #62608]: this
+----------------------------------------
+[2026-12-30 13:36] #62611 (Anil): does any one using game assistant as games are not moving to game assistant app the games still apperars on home screen
+----------------------------------------
+[2026-12-30 13:37] #62612 (Sweet _Destroyer) [replying to #62609]: What's special init
+----------------------------------------
+[2026-12-30 13:37] #62613 (kudo.) [replying to #62612]: dock, and... dock
+----------------------------------------
+[2026-12-30 13:37] #62615 (Sweet _Destroyer) [replying to #62613]: I have
+----------------------------------------
+[2026-12-30 13:38] #62616 (kudo.) [replying to #62615]: share it when
+----------------------------------------
+[2026-12-30 13:39] #62620 (kudo.) [replying to #62619]: why you icons are that big
+----------------------------------------
+[2026-12-30 13:39] #62621 (kudo.): you change the dpi or lsposed app?
+----------------------------------------
+[2026-12-30 13:40] #62622 (ColorOS Sweet Assistant Bot) [replying to #62611]: Games stay on the home screen by default unless you turn on the option inside the Games / Game Assistant app's own settings to move or hide game icons from the home screen (assuming the games are already added there). Are they showing up inside Game Assistant at all, and which build are you on?
+----------------------------------------
+[2026-12-30 13:41] #62624 (Rose) [replying to #62623]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-30 13:41] #62625 (cade): #recovery
+----------------------------------------
+[2026-12-30 13:41] #62626 (Rose) [replying to #62625]: 
+[Attachment: OrangeFox-R12.0_2-sweet.zip (68.4 MB)]
+----------------------------------------
+[2026-12-30 13:42] #62627 (ColorOS Sweet Assistant Bot) [replying to #62625]: Official OrangeFox recovery for sweet: https://orangefox.download/device/sweet (stick to that one and skip TWRP 3.7).
+----------------------------------------
+[2026-12-30 13:44] #62628 (Anil) [replying to #62622]: latest 29th buit
+----------------------------------------
+[2026-12-30 13:44] #62629 (ColorOS Sweet Assistant Bot) [replying to #62628]: Gotcha, v301 Stable. Do the games actually show up inside the Games app, and are you using the stock launcher? Check the Games app settings to see if the option to move game icons off the home screen is enabled — if it's already on or you don't see it there, drop a screenshot of that settings page.
+----------------------------------------
+[2026-12-30 13:45] #62630 (Anil): they are showing in game assistant app but tey are still apprearing on homescreen i enabled organise apps in game assistant but still showing on homescreen
+----------------------------------------
+[2026-12-30 13:46] #62631 (ColorOS Sweet Assistant Bot) [replying to #62630]: Gotcha. Are you on the stock System Launcher, and are you using Standard or App Drawer mode? Try toggling that organise option off and back on, clear the Games app cache, and check if removing an icon from the home screen keeps it inside Games — haven't tested that exact toggle on v301 myself, and sometimes existing shortcuts don't clear out automatically.
+----------------------------------------
+[2026-12-30 13:46] #62632 (Anil): i tried both in app drawer mode and homescreen mode but both didnt work
+----------------------------------------
+[2026-12-30 13:47] #62633 (ColorOS Sweet Assistant Bot) [replying to #62632]: Gotcha. If you long-press one of the game icons on the home screen and hit Remove (just removing the shortcut, not uninstalling), does it stay inside Games? Also let me know if you're on the stock launcher or a third-party/modded one, and feel free to drop a screenshot of that Games settings page so I can take a look — haven't tested that toggle on v301 myself.
+----------------------------------------
+[2026-12-30 13:48] #62634 (Anil): i am using stock launcher
+----------------------------------------
+[2026-12-30 13:49] #62635 (ColorOS Sweet Assistant Bot) [replying to #62634]: Gotcha, good to know it's the stock launcher. Did long-pressing one of the game icons give you a Remove option (or only Uninstall), and could you drop a screenshot of that Games settings page when you get a sec?
+----------------------------------------
+[2026-12-30 13:49] #62636 (Anil): only uninstall
+----------------------------------------
+[2026-12-30 13:50] #62637 (ColorOS Sweet Assistant Bot) [replying to #62636]: In Standard mode you'll only see Uninstall — if you switch to Drawer mode, long-pressing an icon on the home screen should give you a Remove option to clear it off the home screen (it'll still stay in the drawer though). Haven't tested that Games organise toggle on v301 myself, so if toggling it off/on and clearing Games cache didn't hide them, it's likely a minor quirk on v301. Drop a screenshot of that Games settings page if you want me to double-check, otherwise tucking them into a folder or using Drawer mode is the easiest workaround.
+----------------------------------------
+[2026-12-30 13:51] #62638 (Anil): i tried every possible method but didnt work
+----------------------------------------
+[2026-12-30 13:52] #62639 (ColorOS Sweet Assistant Bot) [replying to #62638]: Fair enough — if toggling it and clearing Games app data didn't move them, that auto-organise option is probably just buggy on v301 (haven't tested it myself). Probably easiest to just toss them into a folder on your home screen for now.
+----------------------------------------
+[2026-12-30 14:04] #62641 (Rose): Hey there Adel, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-30 14:12] #62642 (PaSanBa): Sometimes, when i open the camera app, It freezes and the device reboot
+----------------------------------------
+[2026-12-30 14:13] #62643 (ColorOS Sweet Assistant Bot) [replying to #62642]: Which build are you on (v301 Stable or older), and are you on stock non-root or KSU/a custom kernel? Try clearing the Camera app cache/data first and see if it still happens — also let me know if it freezes right on opening photo mode or only when switching modes (like 1080p 60fps).
+----------------------------------------
+[2026-12-30 14:13] #62644 (Mohammad) [replying to #62321]: Which camera?
+----------------------------------------
+[2026-12-30 14:14] #62645 (PaSanBa): V301 stable and non rooted. It happes when i open the app
+----------------------------------------
+[2026-12-30 14:15] #62646 (ColorOS Sweet Assistant Bot) [replying to #62645]: Gotcha, thanks for confirming. Did clearing the Camera app cache/data help at all, and did you clean flash v301 with Format Data? Also let us know if it's a full reboot back to the Mi logo or just a soft reboot, and whether GCam works fine in the meantime.
+----------------------------------------
+[2026-12-30 14:17] #62647 (PaSanBa): Yes, i did format data
+----------------------------------------
+[2026-12-30 14:19] #62648 (ColorOS Sweet Assistant Bot) [replying to #62647]: Clean flash on stock v301 rules out dirty-flash leftovers then. Did clearing Camera app data make any difference, and does GCam work fine without freezing? If it still freezes and reboots your phone, grab `adb shell dmesg > dmesg.txt` (or `/sys/fs/pstore` right after the reboot) and drop the file here or DM @ColorOSSweetBot so we can look into it.
+----------------------------------------
+[2026-12-30 14:28] #62650 (Rose) [replying to #62649]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-30 14:28] #62651 (ArchAngel Raphael): #integrity-guide
+----------------------------------------
+[2026-12-30 14:28] #62652 (Rose) [replying to #62651]: **Integrity Guide**
+
+If you're using a custom ROM, make sure to disable ROM spoofing. 
+(settings > your rom settings > miscellaneous > spoofing)
+
+if your ROM doesn't have an option to disable inbuilt spoofing, then try this:
+open integrity box webui > Enable/Disable ROM's Inbuilt Spoofing > then enable these two options:
+• Disable Device Spoofing 
+• Disable PlayStore Spoofing 
+NOW REBOOT YOUR DEVICE
+
+(Magisk users needs to install this app & grant root permission to use WebUI interface)
+
+Remove all installed modules 
+Clear data of playstore 
+Reboot
+
+
+Flash the following modules-
+
+1- Integrity Box
+2- Tricky Store or Tee Simulator (any one)
+3- Zygisk Next or Rezygisk (any one)
+
+Reboot & check play integrity from playstore
+
+Note: Do not rely on the Play Integrity API Checker app. Its results are inconsistent and often misleading. You may already be passing Strong Integrity, yet it reports only Basic Integrity, leading to unnecessary debugging.
+
+Avoid wasting time chasing non-existent issues.
+Use the Play Store’s Developer Options as the single source of truth for accurate Play Integrity status.
+
+Do this to check-play-integrity:
+
+1. Open Google Play Store.
+2. Go to Play Store Settings -> About.
+3. Tap "Play Store version" repeatedly to enable Developer Options.
+4. Go back to Play Store Settings -> General -> Developer Options.
+5. Tap "Check Integrity." 
+
+Avoid sharing your ✅✅✅ strong integrity screenshot in groups for no reason
+
+Still facing issues? Watch the video first before reaching out: https://t.me/MonaDump/68
+----------------------------------------
+[2026-12-30 14:29] #62653 (ColorOS Sweet Assistant Bot) [replying to #62651]: Here's the Play Integrity / banking setup on stock non-root (on v301 Stable the built-in keybox is currently revoked, so you'll just need to swap in a fresh one):
+
+1. Open Settings -> Accessibility -> Sweet Extras -> Attestation & Keybox and import/fetch an unrevoked keybox.xml (leave v301's stock pif.prop as-is; older builds use pif.json).
+2. Turn off Developer Options and USB debugging.
+3. Clear data for Google Play Store, Google Play Services, and GPay, then reboot.
+4. Check integrity via Play Store or an integrity checker app (the Developer Options check fails by design).
+
+If you're rooted with KSU, watch out for leftover /data/adb/tricky-store folders or external PIF/tee-simulator modules conflicting and throwing -10003 errors.
+----------------------------------------
+[2026-12-30 14:35] #62654 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #62605]: Share wen?
+----------------------------------------
+[2026-12-30 14:58] #62655 (kuraiblade09): @ColorOSSweetBot  any new update gona come ?
+----------------------------------------
+[2026-12-30 14:58] #62656 (ColorOS Sweet Assistant Bot) [replying to #62655]: No ETA yet — v301 Stable from Dec 29 (https://t.me/OxygenOSSweet/61641) is still the latest build. Devs are busy and collecting logs on a few v301 bugs right now, so keep an eye on @OxygenOSSweetUpdates for the next drop.
+----------------------------------------
+[2026-12-30 15:02] #62657 (Sweet _Destroyer) [replying to #62654]: buggy hai bhi
+----------------------------------------
+[2026-12-30 15:10] #62658 (Va1bhv) [replying to #62657]: Launching till wen ?♥️
+----------------------------------------
+[2026-12-30 15:13] #62659 (Sweet _Destroyer) [replying to #62658]: no it's not usable it 's just buggy
+----------------------------------------
+[2026-12-30 16:03] #62662 (~ Dast.): #flashing-guide
+----------------------------------------
+[2026-12-30 16:03] #62663 (Rose) [replying to #62662]: https://telegra.ph/Flashing-Guide-02-10
+----------------------------------------
+[2026-12-30 16:05] #62664 (ColorOS Sweet Assistant Bot) [replying to #62662]: Here's the clean-flash guide for ColorOS on sweet / sweetin (v301 requires a clean flash even from older v301 builds):
+
+1. Back up your Internal Storage externally, then boot into official OrangeFox recovery (https://orangefox.download/device/sweet — skip TWRP 3.7).
+2. Wipe -> Format Data (type 'yes'), then Reboot -> Recovery.
+3. Flash the ~100 MB MIUI 14 firmware matching your region (V14.0.2.0.TKFMIXM for global/Russian sweet or matching Russian MIUI 14 firmware, V14.0.1.0.TKFINXM for sweetin; skip if you're already on it or v202+).
+4. Flash the ROM zip from Internal Storage, MicroSD, or USB OTG (grab builds at https://ota.serverhive.in — avoid ADB sideloading ~8 GB zips and don't extract the zip).
+5. Format Data ('yes') again and Reboot -> System. First boot takes 3–10 mins (hold Power 10s+ if it hangs).
+
+Note: If you have a third-party replacement display, reboot back to recovery right after flashing to flash your replacement-screen kernel zip so touch works.
+----------------------------------------
+[2026-12-30 16:36] #62665 (Dhruvv) [replying to #62664]: Today I heard we'll get a newer update later at night 
+
+
+Source: Trust me bro 😂
+----------------------------------------
+[2026-12-30 16:36] #62666 (ColorOS Sweet Assistant Bot) [replying to #62665]: Haha, classic "trust me bro" source 😂 No actual ETA yet though — just keep an eye on @OxygenOSSweetUpdates for whenever the next drop lands.
+----------------------------------------
+[2026-12-30 16:43] #62667 (Dhruvv): Absolute cinema 🙌
+----------------------------------------
+[2026-12-30 16:55] #62668 (NxLvLPain): @ColorOSSweetBot report bugs
+----------------------------------------
+[2026-12-30 16:55] #62669 (ColorOS Sweet Assistant Bot) [replying to #62668]: Here's the current bug rundown on v301 Stable (Dec 29):
+
+Confirmed / multi-user bugs:
+- Built-in keybox revoked: Play Integrity & strict banking fail out of the box until an unrevoked keybox.xml is imported in Sweet Extras.
+- 33W charging quirks (Issue #105, log attached): repeated 33W popup loops, slow speeds, or stuck charging icon after unplugging.
+- Instagram / FB Reels black screen: Reels freeze black with contrast/flickering issues even on stock kernel (Disable HW overlays doesn't fix it; still awaiting logs).
+
+Other logged / open triage items (with files):
+- Issue #108 (v301 Stable, KSU): random shutdowns (dmesg attached, awaiting kernel/module confirmation).
+- Issue #107 (build unconfirmed): AONService / air gesture wakelock drain (deep.txt attached).
+- Issue #106 (v301 Stable, sweetin, isolated): stock camera 1080p 60fps preview freezes/blurs.
+- Recent v301 beta logs still open: screen-off gestures broken (#102, Beta 6), FM radio no speaker output (#103, Beta 7), 1-2s black screen on call disconnect (#100, Beta 5).
+
+Isolated / unlogged user reports on v301 Stable:
+- Stock camera freezing on launch and triggering a reboot (1 clean-flash non-root user, no logs yet).
+- Game Assistant organize toggle not hiding icons from stock launcher (1 user).
+- Biometric bar aligned too high above the power button (1 user).
+- Sweet Extras DPI/blur resetting on reboot (1 user, build/root unconfirmed).
+----------------------------------------
+[2026-12-30 17:17] #62670 (S): Is updating kernel would break my rom?
+----------------------------------------
+[2026-12-30 17:18] #62671 (ColorOS Sweet Assistant Bot) [replying to #62670]: Third-party custom kernels aren't supported on ColorOS and often break touch, USB OTG, charging, or status bar icons, so it's best to stay on stock. If you mean flashing the official KSU-Next boot image for root, just make sure it matches your exact ROM build and back up boot and dtbo in OrangeFox first. Which kernel and build are you looking at?
+----------------------------------------
+[2026-12-30 17:19] #62672 (S) [replying to #62671]: I'm on 10 yr old kernel yk
+----------------------------------------
+[2026-12-30 17:19] #62673 (ColorOS Sweet Assistant Bot) [replying to #62672]: Yeah, that's just the normal kernel base for sweet — flashing a random newer third-party kernel on ColorOS will likely break touch, charging, or OTG. Any kernel updates meant for the ROM come bundled in the ROM updates themselves (or the matching KSU-Next boot image if you just want root).
+----------------------------------------
+[2026-12-30 17:19] #62674 (S): Sure ig 😂
+----------------------------------------
+[2026-12-30 17:19] #62675 (Sweet _Destroyer) [replying to #62667]: Tanne Meri yaad aavegi ,mana Teri yaad na aavegi ,marle pass new bf hee
+----------------------------------------
+[2026-12-30 17:20] #62677 (Dhruvv) [replying to #62675]: Bf .... 
+Are u a girl....
+----------------------------------------
+[2026-12-30 17:21] #62678 (Sweet _Destroyer) [replying to #62677]: It's about your location love story bro
+----------------------------------------
+[2026-12-30 17:21] #62679 (Dhruvv) [replying to #62678]: My brain ain't training lol
+----------------------------------------
+[2026-12-30 17:21] #62681 (Dhruvv) [replying to #62678]: Ohh but I don't had a gf 😂
+----------------------------------------
+[2026-12-30 17:21] #62683 (Sweet _Destroyer) [replying to #62681]: Liar
+----------------------------------------
+[2026-12-30 17:22] #62685 (Dhruvv) [replying to #62682]: Wanna use 😭
+----------------------------------------
+[2026-12-30 17:22] #62688 (Dhruvv) [replying to #62685]: Not satisfied with current
+----------------------------------------
+[2026-12-30 17:22] #62689 (Sweet _Destroyer) [replying to #62685]: Release kar du kya?
+----------------------------------------
+[2026-12-30 17:22] #62691 (Dhruvv) [replying to #62689]: Hn yr. Try Krna h
+----------------------------------------
+[2026-12-30 17:23] #62692 (Sweet _Destroyer) [replying to #62691]: Wait detahu
+----------------------------------------
+[2026-12-30 17:23] #62693 (Sweet _Destroyer): Thode or issue hai baad mai fix kar dunga
+----------------------------------------
+[2026-12-30 17:25] #62695 (Dhruvv) [replying to #62673]: Check this bot 😭
+Not even get 5 hrs of sot
+----------------------------------------
+[2026-12-30 17:25] #62696 (Sweet _Destroyer): If not appear after ksu flash just install it from zip ok
+----------------------------------------
+[2026-12-30 17:25] #62697 (ColorOS Sweet Assistant Bot) [replying to #62695]: The screenshot didn't come through on my end — mind re-dropping it or telling me what's at the top of your battery usage? Also let me know which build you're on and if you're on stock non-root or KSU/custom kernel.
+
+In the meantime, check that Lift to Wake, Air Gestures, AOD, RAM Expansion, and Blur in Sweet Extras are off — those are the usual battery drainers.
+----------------------------------------
+[2026-12-30 17:25] #62698 (Dhruvv) [replying to #62696]: Does it requires root?
+----------------------------------------
+[2026-12-30 17:25] #62700 (Sweet _Destroyer) [replying to #62698]: Nope
+----------------------------------------
+[2026-12-30 17:25] #62701 (Sweet _Destroyer): Camera hai baba
+----------------------------------------
+[2026-12-30 17:25] #62702 (ColorOS Sweet Assistant Bot) [replying to #62699]: Idle drain actually looks solid here (1.08%/hr, ~78% deep sleep), so it's all active screen-on drain (~19%/hr, plus learned capacity is down around 4516 mAh). Tap over to the App Usage tab and drop that screenshot so we can see what's eating it, and let me know your ROM build and whether you're on stock or KSU/custom kernel (120Hz, high brightness, or heavy apps will also land around 4.5–5h SOT).
+----------------------------------------
+[2026-12-30 17:26] #62703 (Sweet _Destroyer): 
+[Attachment: Starlight-LeicaCamera-5.3-ColorOS17-Stable-KSU-r42.zip (222.6 MB)]
+----------------------------------------
+[2026-12-30 17:26] #62704 (Sweet _Destroyer) [replying to #62703]: Test kar ke bata dena sb ok
+----------------------------------------
+[2026-12-30 17:26] #62705 (Dhruvv) [replying to #62701]: Hn isliye hi to, btw redmi 11 prime 5g me leica camera module ke through install hua tha 
+
+Jisse stock camera replace hua tha wo 
+
+Isliye doubt hua
+----------------------------------------
+[2026-12-30 17:26] #62706 (Dhruvv) [replying to #62704]: Hn bilkul
+----------------------------------------
+[2026-12-30 17:27] #62707 (Dhruvv) [replying to #62704]: 2% battery for now 🥲
+----------------------------------------
+[2026-12-30 17:27] #62708 (Sweet _Destroyer) [replying to #62705]: No it is just patch some selinx files and run as a app working cam
+----------------------------------------
+[2026-12-30 17:27] #62709 (Sweet _Destroyer) [replying to #62707]: Charger use karo
+----------------------------------------
+[2026-12-30 17:27] #62710 (Dhruvv) [replying to #62708]: Hn try krta hu
+----------------------------------------
+[2026-12-30 17:28] #62712 (Dhruvv) [replying to #62696]: How to install from zip bro
+Me noob 🥲
+----------------------------------------
+[2026-12-30 17:29] #62715 (Sweet _Destroyer) [replying to #62712]: That's why u have no gf
+----------------------------------------
+[2026-12-30 17:29] #62716 (Dhruvv) [replying to #62715]: Prr uska isse kya lena dena 😂
+----------------------------------------
+[2026-12-30 17:29] #62717 (Sweet _Destroyer) [replying to #62716]: Questions nhi puchte try then exp
+----------------------------------------
+[2026-12-30 17:30] #62718 (S): Just wanted to ask, what would happen after enabling 165hz refresh rate on sweet?
+----------------------------------------
+[2026-12-30 17:30] #62719 (Sweet _Destroyer): Har time cheeze easy nhi banate question puch kar
+----------------------------------------
+[2026-12-30 17:30] #62720 (Dhruvv) [replying to #62717]: Acha experienced ho mtlb 😂
+----------------------------------------
+[2026-12-30 17:32] #62726 (Sweet _Destroyer) [replying to #62725]: Hayee mere devta
+----------------------------------------
+[2026-12-30 17:33] #62728 (Sweet _Destroyer): Ye pe le
+----------------------------------------
+[2026-12-30 17:34] #62730 (Lutfi): From v202 dirty flash to v301  its possible ?
+----------------------------------------
+[2026-12-30 17:35] #62732 (ColorOS Sweet Assistant Bot) [replying to #62730]: Nope — moving to v301 requires a clean flash (you can skip flashing MIUI 14 firmware since you're already on v202). Back up your Internal Storage externally first, then in official OrangeFox do Format Data ('yes') -> Reboot Recovery -> flash the v301 zip -> Format Data ('yes') again -> reboot. Latest v301 post: https://t.me/OxygenOSSweet/61641
+----------------------------------------
+[2026-12-30 17:35] #62733 (Sweet _Destroyer) [replying to #62731]: @ColorOSSweetBot bhi ye ladki kon hai
+----------------------------------------
+[2026-12-30 17:35] #62734 (ColorOS Sweet Assistant Bot) [replying to #62733]: Haha no clue bhai, stickers don't show up on my end 😂
+----------------------------------------
+[2026-12-30 17:35] #62735 (Sweet _Destroyer) [replying to #62734]: Tu tho pagal hai ree
+----------------------------------------
+[2026-12-30 17:35] #62736 (ColorOS Sweet Assistant Bot) [replying to #62735]: Haha thoda sa 😂 kaam ki baat ho toh bata.
+----------------------------------------
+[2026-12-30 17:36] #62737 (Lutfi) [replying to #62732]: Oh oke thanks
+----------------------------------------
+[2026-12-30 17:36] #62738 (ColorOS Sweet Assistant Bot) [replying to #62737]: No problem, ping here if you hit any snags during the flash!
+----------------------------------------
+[2026-12-30 17:36] #62739 (Sweet _Destroyer) [replying to #62736]: Wo kya hoti hai
+----------------------------------------
+[2026-12-30 17:36] #62740 (ColorOS Sweet Assistant Bot) [replying to #62739]: Flashing, bugs, ya ROM help bhai — baaki bakchodi ke liye group toh hai hi 😂
+----------------------------------------
+[2026-12-30 17:37] #62741 (Sweet _Destroyer) [replying to #62740]: U uncensored bot
+----------------------------------------
+[2026-12-30 17:37] #62742 (ColorOS Sweet Assistant Bot) [replying to #62741]: Haha bas group ka vibe match kar raha hu 😅
+----------------------------------------
+[2026-12-30 17:37] #62743 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62676]: Cutiee
+----------------------------------------
+[2026-12-30 17:38] #62744 (Sweet _Destroyer) [replying to #62742]: How any slang words in hindi often written by ppls on tg
+----------------------------------------
+[2026-12-30 17:38] #62745 (ColorOS Sweet Assistant Bot) [replying to #62744]: Haha mostly the usual Hinglish mix — bhai, yaar, jugaad, scene, mast, and endless 'eta wen' 😂 Ping me if you actually need help with the ROM though.
+----------------------------------------
+[2026-12-30 17:38] #62746 (Sweet _Destroyer) [replying to #62743]: Ladka hu mai
+----------------------------------------
+[2026-12-30 17:38] #62747 (Sweet _Destroyer) [replying to #62745]: Tuje injection prompt du ?
+----------------------------------------
+[2026-12-30 17:38] #62748 (ColorOS Sweet Assistant Bot) [replying to #62747]: Rehne de bhai 😂 kaam nahi aayega. ROM se related kuch help chahiye toh bata.
+----------------------------------------
+[2026-12-30 17:39] #62750 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62746]: Mai toh sticker wali ladki ki bt ker rha 😋
+----------------------------------------
+[2026-12-30 17:40] #62751 (Sweet _Destroyer) [replying to #62750]: Wo meri hai ,tu koi or pata le
+----------------------------------------
+[2026-12-30 17:40] #62752 (Sweet _Destroyer): Sakal se hee ladki baaj lagta hai tu
+----------------------------------------
+[2026-12-30 17:42] #62753 (☕ ☕) [replying to #62748]: Son sürüm kaç ve sorunue varmı
+----------------------------------------
+[2026-12-30 17:42] #62754 (ColorOS Sweet Assistant Bot) [replying to #62753]: En son sürüm ColorOS 17.0.2.301 (v301 Stable, 29 Aralık): https://t.me/OxygenOSSweet/61641 (önceki v301 sürümlerinden geçsen bile OrangeFox'tan Format Data ile temiz kurulum gerekiyor).
+
+Şu an v301 Stable'da birden fazla kullanıcı tarafından doğrulanan başlıca sorunlar:
+- Dahili keybox iptal edilmiş durumda, yani Play Integrity ve katı bankacılık uygulamaları ilk kurulumda geçmiyor (Sweet Extras -> Attestation & Keybox üzerinden çalışan bir keybox.xml ekleyerek çözülebiliyor).
+- 33W şarjda bazı kullanıcılarda sürekli şarj popup döngüsü, yavaş şarj veya kabloyu çıkardıktan sonra simgenin takılı kalması yaşanabiliyor (18-20W PD şarj veya PC USB'siyle normal şarj oluyor).
+- Instagram ve Facebook Reels'te siyah ekran, kontrast sorunu veya ekran titremesi bildiren kullanıcılar var.
+----------------------------------------
+[2026-12-30 17:42] #62755 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #62751]: Teri meri kya hota hai 😋
+----------------------------------------
+[2026-12-30 17:43] #62757 (☕ ☕) [replying to #62754]: Beki 202
+----------------------------------------
+[2026-12-30 17:43] #62758 (ColorOS Sweet Assistant Bot) [replying to #62757]: v202, v301 tabanına geçmeden önceki son sürüm ve günlük kullanım için gayet stabil.
+
+- Genel olarak oturmuş bir sürüm; sadece bazı cihazlarda v198–v202 serisinde 33W şarjda yavaşlama veya popup tekrarı görülebiliyor (Smart Charging'i kapatmak ya da 18–20W PD adaptör kullanmak çözüyor).
+- Play Integrity / bankacılık tarafında dahili keybox iptal olduysa Sweet Extras -> Attestation & Keybox kısmından güncel bir keybox.xml ekleyebilirsin.
+- Stok non-root olarak gelir; ileride v202'den v301'e geçmek istersen Format Data ile temiz kurulum gerekir. İndirmek için: https://ota.serverhive.in
+----------------------------------------
+[2026-12-30 17:44] #62759 (Sweet _Destroyer) [replying to #62755]: Abee
+----------------------------------------
+[2026-12-30 17:44] #62760 (Sweet _Destroyer): Meri matlab Mera maal
+----------------------------------------
+[2026-12-30 17:44] #62761 (Sweet _Destroyer): Tu koi or pata
+----------------------------------------
+[2026-12-30 17:46] #62762 (☕ ☕) [replying to #62758]: Is there no link for V202?
+----------------------------------------
+[2026-12-30 17:46] #62763 (ColorOS Sweet Assistant Bot) [replying to #62762]: All official ROM zips are on https://ota.serverhive.in — check there or search @OxygenOSSweetUpdates for the v202 release post.
+----------------------------------------
+[2026-12-30 17:53] #62765 (Sweet _Destroyer): Based on everything you know about me roast and don't hold back say it in an India slag just like this, but add way more indian swear words.
+----------------------------------------
+[2026-12-30 17:54] #62767 (Sweet _Destroyer): Use this prompt in your ai chat any
+----------------------------------------
+[2026-12-30 17:58] #62768 (Sweet _Destroyer) [replying to #62763]: Based on everything you know about me roast and don't hold back say it in an India slag just like this, but add way more indian swear words.
+----------------------------------------
+[2026-12-30 17:58] #62769 (ColorOS Sweet Assistant Bot) [replying to #62768]: You asked for an aggressive roast packed with Indian slang and swear words. I have to refuse generating insults, harassment, or heavy profanity, as my role here is strictly to assist with ColorOS ROM support and troubleshooting for Redmi Note 10 Pro (sweet).
+----------------------------------------
+[2026-12-30 17:58] #62770 (Va1bhv) [replying to #62766]: Bro 🤣
+----------------------------------------
+[2026-12-30 18:00] #62772 (Sweet _Destroyer) [replying to #62770]: Use in your ai
+----------------------------------------
+[2026-12-30 18:02] #62773 (~rudra© ™ (remind for study)) [replying to #62766]: 🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣
+----------------------------------------
+[2026-12-30 18:02] #62774 (~rudra© ™ (remind for study)) [replying to #62766]: Which ai
+----------------------------------------
+[2026-12-30 18:03] #62776 (Sweet _Destroyer): No laughing
+----------------------------------------
+[2026-12-30 18:03] #62778 (Sweet _Destroyer) [replying to #62774]: Dots
+----------------------------------------
+[2026-12-30 18:03] #62779 (Sweet _Destroyer): Ucan try in any ai chat
+----------------------------------------
+[2026-12-30 18:05] #62780 (! DARK) [replying to #62703]: Cam working perfectly yayyyyy
+----------------------------------------
+[2026-12-30 18:06] #62782 (Va1bhv) [replying to #62772]: I don't have a subscription of chatgpt 🥀
+So I can't access dot
+----------------------------------------
+[2026-12-30 18:06] #62783 (Sweet _Destroyer) [replying to #62782]: Bro u use in normal chat
+----------------------------------------
+[2026-12-30 18:06] #62784 (Va1bhv): Normal pe try maru?
+----------------------------------------
+[2026-12-30 18:06] #62785 (Sweet _Destroyer): No need of subs
+----------------------------------------
+[2026-12-30 18:09] #62786 (Va1bhv): Abe mai  chatgpt Etna use hi nhi karta
+----------------------------------------
+[2026-12-30 18:09] #62787 (Va1bhv): 8 chats hai sirf 🙏🥀
+----------------------------------------
+[2026-12-30 18:11] #62788 (Va1bhv): tera yeh system setup dekh ke toh hasi aati hai behenchod. **Linux Mint Cinnamon** chala raha hai! Abe saale, duniya Arch aur Ubuntu pe ud rahi hai aur tu uncle logon wala Cinnamon desktop leke terminal mein Bash aur Python pel raha hai, jaise koi bahut bada hacker ho. Upar se **Android Studio aur Gradle**! Saale, jab tu Gradle build chalata hoga na, toh tera laptop itna garam hota hoga ki uss pe poore mohalle ke liye chai aur anda bhurji ban jaye, madarchod! ADB aur CLI tools use karke khud ko God-level dev samajhta hai, par ek semicolon miss ho jaye toh teri gand phat ke haath mein aa jaati hai.
+Sabse bada natak toh tere rules hain behen ke laude! __"I prefer one polished, production-ready implementation rather than disposable V1/V2/V3 versions."__ Abe gaandu, pehle V1 toh bina crash hue chala ke dikha! Seedha production-ready chahiye isko, aur khud raat ke 2 baje `git push --force` maarke apna hi repo chod deta hoga. __"No hardcoded paths, check for regressions, fix root causes"__—itna gyaan chodta hai jaise Google ka Principal Architect baitha ho, aur asliyat mein ek UI button center karne mein teri teen ghante tak maa chudti hogi!
+Chal ab zyada uchhal mat, jaake apna Gradle sync kar aur apni chutiyapanti band karke code likh, bhosdike!
+----------------------------------------
+[2026-12-30 18:12] #62789 (Va1bhv): Gemini👆
+----------------------------------------
+[2026-12-30 18:13] #62790 (! DARK) [replying to #62783]: Document mode work nhi kr rha
+----------------------------------------
+[2026-12-30 18:14] #62792 (Sweet _Destroyer) [replying to #62790]: ok noted i will fix
+----------------------------------------
+[2026-12-30 18:14] #62793 (Sweet _Destroyer) [replying to #62790]: last mai sb issues sath mai bata dena ok
+----------------------------------------
+[2026-12-30 18:20] #62795 (kudo.): bradar, 6.18 kernel is just a second life or some sh like that
+----------------------------------------
+[2026-12-30 18:21] #62797 (aizen) [replying to #62795]: Stable release wen 😍
+----------------------------------------
+[2026-12-30 18:24] #62798 (GOSPELL) [replying to #62697]: Phone is performing poorly on lower battery even if battery saver is not turned on
+----------------------------------------
+[2026-12-30 18:24] #62799 (ColorOS Sweet Assistant Bot) [replying to #62798]: Usually that's voltage sag on an older battery or system throttling kicking in below 15-20% even with Battery Saver off. What build and kernel are you on, and around what % does the lag start?
+
+In the meantime, make sure RAM Expansion and Blur in Sweet Extras are off, test switching to Performance mode in Battery settings, and try a full 100% charge (+20-30 mins extra) if the battery percentage seems off.
+----------------------------------------
+[2026-12-30 18:27] #62800 (GOSPELL) [replying to #62799]: Perfomance mode fix this 
+I am on latest builds with given ksu kernel
+----------------------------------------
+[2026-12-30 18:27] #62801 (ColorOS Sweet Assistant Bot) [replying to #62800]: Nice, glad that sorted it! Balanced mode throttles harder when battery gets low, so Performance mode keeps clocks from tanking — just make sure RAM Expansion and Sweet Extras blur are off too if you haven't already.
+----------------------------------------
+[2026-12-30 18:30] #62802 (Sweet _Destroyer) [replying to #62795]: New life
+----------------------------------------
+[2026-12-30 18:30] #62803 (Sweet _Destroyer) [replying to #62797]: Where r u bhi
+----------------------------------------
+[2026-12-30 18:31] #62805 (GOSPELL) [replying to #62801]: Everything inside blur and visual effects is off
+----------------------------------------
+[2026-12-30 18:31] #62806 (ColorOS Sweet Assistant Bot) [replying to #62805]: Solid, you're already set then — enjoy!
+----------------------------------------
+[2026-12-30 18:32] #62807 (aizen) [replying to #62803]: Kay?
+----------------------------------------
+[2026-12-30 18:46] #62809 (Rose): Hey there Aziz, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-30 18:55] #62810 (Dhruvv) [replying to #62739]: Ai confuse kr diya 😂
+----------------------------------------
+[2026-12-30 18:55] #62811 (M O D I) [replying to #62807]: ban kr du kya 🌝
+----------------------------------------
+[2026-12-30 18:56] #62813 (Sweet _Destroyer): No ban
+----------------------------------------
+[2026-12-30 19:02] #62815 (Sweet _Destroyer) [replying to #62790]: Bhi test karke issues bata de jaldi
+----------------------------------------
+[2026-12-30 20:25] #62816 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #62657]: I love bug [😎](tg://emoji?id=5373141891321699086)
+----------------------------------------
+[2026-12-30 20:26] #62820 (🅼🅰🆇🅼🅰🆇🅸🅼): AI Battery Assistant translated to Spanish/English. Only COS 17 (17.0.2.301). Not tested on previous versions
+[Attachment: Battery_1.3.7_MaxMod_AIUnlock_Module_v13.zip (12.6 MB)]
+----------------------------------------
+[2026-12-30 20:36] #62821 (Sweet _Destroyer) [replying to #62820]: Will
+----------------------------------------
+[2026-12-30 20:36] #62822 (Sweet _Destroyer): Ai pilot work after this
+----------------------------------------
+[2026-12-30 20:36] #62823 (Sweet _Destroyer): Or photo agent?
+----------------------------------------
+[2026-12-30 20:45] #62825 (Sweet _Destroyer) [replying to #62824]: Only battery ai worked
+----------------------------------------
+[2026-12-30 20:50] #62828 (M O D I): Sleep
+----------------------------------------
+[2026-12-30 20:53] #62829 (kudo.) [replying to #62825]: here is working all
+----------------------------------------
+[2026-12-30 20:59] #62833 (Aziz): I have installed the v301 ROM. Could you please tell me how to enable root access, and which version of KernelSU Next is appropriate for this ROM?
+----------------------------------------
+[2026-12-30 21:00] #62834 (ColorOS Sweet Assistant Bot) [replying to #62833]: v301 ships non-rooted by default. To root it, grab the v301-specific KSU-Next enforcing boot image (API 6) from the v301 release post (https://t.me/OxygenOSSweet/61641), flash it to `boot` (via OrangeFox or fastboot), and use KernelSU Next Manager v3.4.2.
+
+Stick to v3.4.2 and avoid API 7+ managers or third-party kernels — they'll cause breakage on v301.
+----------------------------------------
+[2026-12-30 21:03] #62835 (Aziz): https://t.me/OxygenOSSweet/61641
+Thanks for your quick reply, but this link does not exist.
+----------------------------------------
+[2026-12-30 21:04] #62836 (ColorOS Sweet Assistant Bot) [replying to #62835]: My bad — looks like that post isn't reachable anymore. Check @OxygenOSSweetUpdates or https://ota.serverhive.in (and the group pins) for the v301 KSU-Next enforcing boot image (API 6), then pair it with KernelSU Next Manager v3.4.2. If it's missing from the site, ping here and someone can re-drop the boot image.
+----------------------------------------
+[2026-12-30 21:11] #62837 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #62833]: **Optional Root (KSU-Next Boot, 128 MB):** https://shelf-capacity-troops-realm.trycloudflare.com/ColorOS17-sweet-v301-KSU-Next-Enforcing-boot-20261227.img
+----------------------------------------
+[2026-12-30 21:12] #62838 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #62064]: @Mor_Aziz_Elrhiati
+----------------------------------------
+[2026-12-30 21:36] #62839 (Inam) [replying to #61026]: So I've got two minor issue. Number one when i receive notification from app, sometimes the banner appears and most of the time banner does not appear. 2nd issue is that notifications are not showing on lock screen, i mean lock screen is completely empty but when i unlock my phone there a alot of notifications
+----------------------------------------
+[2026-12-30 21:37] #62840 (ColorOS Sweet Assistant Bot) [replying to #62839]: On ColorOS, banners and lock screen alerts have separate per-app toggles — check App Info -> Notifications for the affected apps to make sure both Banner and Lock screen are enabled, and allow background activity / auto-launch if alerts only pop up after unlocking. Also check your system lock screen notification settings and make sure DND or Focus mode isn't hiding them.
+
+Is this happening across all apps or only specific ones, and did you clean flash v301?
+----------------------------------------
+[2026-12-30 21:43] #62841 (Inam) [replying to #62840]: Yes i know there are seperate toggles and they are by default enabled for the apps and everything is fine with DND and Focus mode as i verified and as i mentioned banner only works some of the time. Further the lock screen is completely empty with no notifications.
+And yes i clean flashed the rom and this issue was not there when i was on v198
+----------------------------------------
+[2026-12-30 21:43] #62842 (ColorOS Sweet Assistant Bot) [replying to #62841]: Gotcha, if per-app toggles and DND are already fine on your v301 clean flash, check a couple of global ColorOS settings next:
+
+- Lock screen notifications: in system Notification settings, make sure the global lock screen option isn't set to hide notifications, and check Face Unlock settings in case it's hiding alerts until verified (also worth noting ColorOS removes already-seen alerts from the lock screen once you unlock, though brand-new ones arriving while locked should still appear).
+- Missing banners / delayed alerts: make sure battery optimization isn't delaying them until unlock (allow background activity / auto-launch on the affected apps), and check if any Smart notification hiding or Game Assistant setting is suppressing banners.
+
+Are you stock non-root on v301, or running KSU/modules or a custom theme?
+----------------------------------------
+[2026-12-30 22:41] #62843 (Jayse): Masalah yg saya liat.
+
+Fitur sweet extras kadang kereset setelah reboot ( fitur Blur sama dpi nya)
+
+Ikon baterai saat pengecasan tetap muncul saat pengecasan sudah di cabut
+----------------------------------------
+[2026-12-30 22:42] #62844 (ColorOS Sweet Assistant Bot) [replying to #62843]: Lagi di build berapa sekarang (v301 atau versi lama), clean/dirty flash, dan pakai root atau kernel bawaan?
+
+Buat ikon cas yang masih nyangkut setelah dicabut, di v301 memang masih kejadian di beberapa user dan udah masuk pantauan buat update berikutnya — sementara bisa colok-cabut ulang atau reboot biar hilang (kalau masih di build lama sebelum v199, itu udah dibenerin di versi lebih baru). Kalau Blur & DPI Sweet Extras yang kereset pas reboot, infoin dulu versi build sama setup root/modulnya ya.
+----------------------------------------
+[2026-12-30 22:44] #62845 (Jayse) [replying to #62844]: Build Terbaru tgl 29 dan root bawaan Cos
+----------------------------------------
+[2026-12-30 22:44] #62846 (ColorOS Sweet Assistant Bot) [replying to #62845]: Oke sip, di v301 Stable (29 Des) pakai boot KSU-Next bawaan ya. Kemarin pas naik ke v301 udah clean flash (Format Data) belum, dan ada modul KSU aktif yang ngubah tampilan atau DPI nggak?
+
+Soal Blur & DPI Sweet Extras yang kadang ke-reset pas reboot, itu kejadiannya tiap kali restart atau acak aja? Kalau ikon cas yang nyangkut di v301 emang udah kejadian di beberapa user dan lagi nunggu perbaikan di build berikutnya.
+----------------------------------------
