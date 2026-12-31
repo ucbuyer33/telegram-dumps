@@ -828554,3 +828554,608 @@ Credits: @Robcodemax
 ----------------------------------------
 [2026-12-31 14:16] #2932562 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #2932561]: cos17
 ----------------------------------------
+[2026-12-31 14:31] #2932563 (b1tzdr3) [replying to #2932562]: What version?
+----------------------------------------
+[2026-12-31 14:33] #2932564 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #2932563]: idk v301 may be
+----------------------------------------
+[2026-12-31 14:34] #2932565 (b1tzdr3) [replying to #2932564]: Do you have full installer of v202?
+----------------------------------------
+[2026-12-31 14:35] #2932566 (Neko): Quite smooth
+----------------------------------------
+[2026-12-31 14:35] #2932567 (Neko): But i prefer evox
+----------------------------------------
+[2026-12-31 14:35] #2932568 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #2932565]: nope
+----------------------------------------
+[2026-12-31 14:35] #2932569 (b1tzdr3) [replying to #2932567]: Evox latest?
+----------------------------------------
+[2026-12-31 14:59] #2932570 (.): Downloaded crdroid 13 sweet (Android 17) in my sweetin everything works except whenever i try to reboot it stucks on mi logo and i have to go to recovery (orange fox) to boot in system
+----------------------------------------
+[2026-12-31 15:40] #2932572 (tangi): help masterr??
+----------------------------------------
+[2026-12-31 15:42] #2932573 (Попугайчик) [replying to #2932571]: Fastboot -w
+----------------------------------------
+[2026-12-31 15:44] #2932574 (tangi) [replying to #2932573]: help plisss??
+----------------------------------------
+[2026-12-31 15:46] #2932577 (Rose) [replying to #2932576]: That's 2/2 warnings; [tangi](tg://user?id=6104279139) is banned!
+**Reasons**:
+1: English Only
+2: english only
+----------------------------------------
+[2026-12-31 15:55] #2932582 (~rudra© ™ (remind for study)) [replying to #2932580]: Msm8953 on kernel 7.4 @Kamilek655 @NawlePapu @aeronruless @Da_r_t @onbotuhh
+----------------------------------------
+[2026-12-31 15:55] #2932583 (~rudra© ™ (remind for study)): Device is moto g5S+
+----------------------------------------
+[2026-12-31 15:56] #2932584 (DART) [replying to #2932583]: Devs Cooking
+----------------------------------------
+[2026-12-31 15:56] #2932585 (Kamilek🇵🇱): Mainline kernel
+----------------------------------------
+[2026-12-31 15:56] #2932587 (Destaster): This is the redmi note 10 pro group sar
+----------------------------------------
+[2026-12-31 15:56] #2932589 (Kamilek🇵🇱): @mikoker did same on sweet
+----------------------------------------
+[2026-12-31 15:56] #2932590 (~rudra© ™ (remind for study)) [replying to #2932589]: Demnn, used ai??
+----------------------------------------
+[2026-12-31 15:57] #2932592 (Mikołaj): when u gonna study
+----------------------------------------
+[2026-12-31 15:58] #2932593 (Destaster) [replying to #2932590]: AI has break encryption what do you think it cannot do those things
+----------------------------------------
+[2026-12-31 15:58] #2932594 (~rudra© ™ (remind for study)) [replying to #2932592]: Soon
+----------------------------------------
+[2026-12-31 15:58] #2932595 (Ale) [replying to #2932582]: Zamn
+----------------------------------------
+[2026-12-31 15:58] #2932596 (~rudra© ™ (remind for study)) [replying to #2932593]: Demnn
+----------------------------------------
+[2026-12-31 15:58] #2932597 (Aeron) [replying to #2932582]: damn
+----------------------------------------
+[2026-12-31 15:59] #2932598 (Aeron): i did something similar on ruby as well, but not 7.4 lmao
+----------------------------------------
+[2026-12-31 15:59] #2932600 (Aeron): 7.3.2
+----------------------------------------
+[2026-12-31 15:59] #2932602 (~rudra© ™ (remind for study)) [replying to #2932599]: Used ai?
+----------------------------------------
+[2026-12-31 15:59] #2932603 (Aeron): wiring
+----------------------------------------
+[2026-12-31 15:59] #2932605 (Aeron): marked as assisted by llm
+----------------------------------------
+[2026-12-31 16:00] #2932606 (Aeron) [replying to #2932604]: i did upstreaming before
+----------------------------------------
+[2026-12-31 16:00] #2932607 (Aeron): i put those commits here
+----------------------------------------
+[2026-12-31 16:00] #2932608 (~rudra© ™ (remind for study)) [replying to #2932606]: Oooooo
+----------------------------------------
+[2026-12-31 16:00] #2932609 (Aeron): and to properly make them work with upstream used, AI
+----------------------------------------
+[2026-12-31 16:00] #2932610 (~rudra© ™ (remind for study)): U pro sir
+----------------------------------------
+[2026-12-31 16:00] #2932611 (Aeron): so, upstreamed upstream
+----------------------------------------
+[2026-12-31 16:00] #2932613 (Aeron): it says assisted by llm on those commits
+----------------------------------------
+[2026-12-31 16:01] #2932615 (~rudra© ™ (remind for study)) [replying to #2932599]: Do newer kernels improve performance and battery vs default kernel
+----------------------------------------
+[2026-12-31 16:01] #2932616 (Aeron) [replying to #2932615]: not as you'd hope for
+----------------------------------------
+[2026-12-31 16:02] #2932617 (Aeron): it's not automatically better
+----------------------------------------
+[2026-12-31 16:02] #2932618 (Destaster) [replying to #2932615]: Technically yes raw Linux kernel is designed to be more efficient
+----------------------------------------
+[2026-12-31 16:02] #2932619 (Aeron): but linux is kinda getting good for now
+for example, mediatek drivers are more newer and in-built in linux source now and it's a lot helpful
+----------------------------------------
+[2026-12-31 16:02] #2932620 (Destaster): Problems arise with sensors.
+----------------------------------------
+[2026-12-31 16:02] #2932621 (Aeron): i still get approx 2% jank but overall, good
+----------------------------------------
+[2026-12-31 16:02] #2932623 (Aeron): need to make do with older vendors or you can swap out with newer vendors from relevant devices
+----------------------------------------
+[2026-12-31 16:03] #2932624 (Ericka): Happy New Year Guys
+----------------------------------------
+[2026-12-31 16:03] #2932625 (Ericka): especially to all admins and custom rom devs 
+stay healthy
+----------------------------------------
+[2026-12-31 16:03] #2932627 (~rudra© ™ (remind for study)) [replying to #2932625]: Thanks bro same to u, may this year bless u with everything
+----------------------------------------
+[2026-12-31 16:04] #2932628 (Destaster) [replying to #2932625]: Get a life mate and spend that time with ur gf or family 😉
+----------------------------------------
+[2026-12-31 16:14] #2932629 (Попугайчик) [replying to #2932574]: Just reboot to fastboot and type in cmd fastboot -W
+----------------------------------------
+[2026-12-31 16:14] #2932630 (Попугайчик): Merry Christmas guys
+----------------------------------------
+[2026-12-31 16:15] #2932631 (Попугайчик): 2027 will be amazing
+----------------------------------------
+[2026-12-31 16:15] #2932632 (Aeron) [replying to #2932630]: microsoft edge?
+----------------------------------------
+[2026-12-31 16:15] #2932633 (Попугайчик) [replying to #2932632]: Wdym
+----------------------------------------
+[2026-12-31 16:15] #2932634 (Aeron) [replying to #2932633]: you saying christmas on new year's eve
+----------------------------------------
+[2026-12-31 16:15] #2932636 (Aeron): so, reminded me of internet explorer
+----------------------------------------
+[2026-12-31 16:16] #2932637 (Xyzzy) [replying to #2932525]: Happy new year to you too bot🎆🎉
+----------------------------------------
+[2026-12-31 16:16] #2932638 (Xyzzy) [replying to #2932631]: Yeah probably not
+----------------------------------------
+[2026-12-31 16:17] #2932639 (Попугайчик) [replying to #2932638]: Why?
+----------------------------------------
+[2026-12-31 16:17] #2932640 (𝑶𝒏𝒚𝒙) [replying to #2932555]: space technology
+----------------------------------------
+[2026-12-31 16:17] #2932641 (Kamilek🇵🇱): Happy new year y'all
+----------------------------------------
+[2026-12-31 16:17] #2932642 (Попугайчик) [replying to #2932641]: Thank you
+----------------------------------------
+[2026-12-31 16:17] #2932643 (Jesus) [replying to #2932641]: Happy New Year 🎊
+----------------------------------------
+[2026-12-31 16:18] #2932644 (velvet): happy new year guys
+----------------------------------------
+[2026-12-31 16:18] #2932645 (Попугайчик) [replying to #2932644]: Thank you
+----------------------------------------
+[2026-12-31 16:19] #2932646 (Xyzzy) [replying to #2932639]: Globally things bad
+----------------------------------------
+[2026-12-31 16:19] #2932648 (velvet): im waiting for windows to update
+----------------------------------------
+[2026-12-31 16:19] #2932649 (velvet): then ill crom sweet
+----------------------------------------
+[2026-12-31 16:19] #2932650 (velvet): im sad that garnet died
+----------------------------------------
+[2026-12-31 16:20] #2932651 (Kamilek🇵🇱): Gib better wifi
+----------------------------------------
+[2026-12-31 16:20] #2932653 (velvet) [replying to #2932651]: i have 300 mbps
+----------------------------------------
+[2026-12-31 16:20] #2932654 (velvet): or like 30mb/s
+----------------------------------------
+[2026-12-31 16:20] #2932655 (Kamilek🇵🇱): Im installing w11 pro with atlasos
+----------------------------------------
+[2026-12-31 16:20] #2932656 (velvet) [replying to #2932655]: im team revi os
+----------------------------------------
+[2026-12-31 16:20] #2932657 (Kamilek🇵🇱) [replying to #2932654]: 37,5Mb/s
+----------------------------------------
+[2026-12-31 16:21] #2932658 (Xyzzy) [replying to #2932651]: I'm leaving tg
+I'll rejoin soon hopefully
+Make me admin again after that
+----------------------------------------
+[2026-12-31 16:21] #2932659 (Kamilek🇵🇱) [replying to #2932656]: Any different between both of them
+----------------------------------------
+[2026-12-31 16:21] #2932660 (velvet) [replying to #2932657]: it sometimes goes up to 40 but usually 20-30
+----------------------------------------
+[2026-12-31 16:21] #2932661 (Kamilek🇵🇱) [replying to #2932658]: Why u leaving
+----------------------------------------
+[2026-12-31 16:21] #2932662 (Xyzzy) [replying to #2932661]: Long story
+----------------------------------------
+[2026-12-31 16:21] #2932663 (Kamilek🇵🇱) [replying to #2932658]: Also can't since im not fed admeme
+----------------------------------------
+[2026-12-31 16:21] #2932664 (Kamilek🇵🇱): Ask @MeHighG
+----------------------------------------
+[2026-12-31 16:22] #2932666 (MeHighG) [replying to #2932658]: Huh why?
+----------------------------------------
+[2026-12-31 16:22] #2932667 (MeHighG) [replying to #2932662]: Not the same old sorry
+----------------------------------------
+[2026-12-31 16:22] #2932668 (Xyzzy) [replying to #2932666]: https://www.hindustantimes.com/business/simbinding-takes-effect-on-jan-1-2027-what-changes-for-whatsapp-telegram-users-in-india-101792739006248.html
+----------------------------------------
+[2026-12-31 16:23] #2932669 (Xyzzy): Tl;dr I'll need to join from my own number
+----------------------------------------
+[2026-12-31 16:23] #2932670 (MeHighG) [replying to #2932669]: So?
+Just change numbers in this account
+----------------------------------------
+[2026-12-31 16:24] #2932671 (Xyzzy) [replying to #2932670]: You can? I'll look into it
+----------------------------------------
+[2026-12-31 16:24] #2932672 (Aeron) [replying to #2932671]: yeah ofc can bruh
+----------------------------------------
+[2026-12-31 16:24] #2932673 (Kamilek🇵🇱): U can change number
+----------------------------------------
+[2026-12-31 16:24] #2932674 (Kamilek🇵🇱): Normally
+----------------------------------------
+[2026-12-31 16:25] #2932675 (Kamilek🇵🇱) [replying to #2932656]: U mean fsosx?
+----------------------------------------
+[2026-12-31 16:25] #2932677 (Kamilek🇵🇱): I searched and it's fsos
+----------------------------------------
+[2026-12-31 16:25] #2932678 (Kamilek🇵🇱): Revi
+----------------------------------------
+[2026-12-31 16:26] #2932680 (Kamilek🇵🇱): Cuz im using rn on my w10
+----------------------------------------
+[2026-12-31 16:26] #2932681 (velvet): anyways
+----------------------------------------
+[2026-12-31 16:26] #2932682 (velvet): hopefully in 2027
+----------------------------------------
+[2026-12-31 16:26] #2932683 (velvet): ill buy new board for poco x6
+----------------------------------------
+[2026-12-31 16:43] #2932684 (Xyzzy) [replying to #2932670]: Man that process is so shit
+I'll need to use og tf client and wait a few hours
+----------------------------------------
+[2026-12-31 16:48] #2932686 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #2932685]: Hmmm Noice wallpaper
+----------------------------------------
+[2026-12-31 16:59] #2932688 (Bhepka): Any miui 13 roms for daily usage?
+----------------------------------------
+[2026-12-31 17:02] #2932689 (Destaster) [replying to #2932688]: Miui 13 Xiaomi eu
+----------------------------------------
+[2026-12-31 17:03] #2932690 (Bhepka) [replying to #2932689]: Link?
+----------------------------------------
+[2026-12-31 17:05] #2932691 (Destaster) [replying to #2932690]: Search multilang here
+----------------------------------------
+[2026-12-31 17:23] #2932692 (Ale) [replying to #2932629]: He's banned anyway
+----------------------------------------
+[2026-12-31 17:25] #2932694 (Ale) [replying to #2932653]: Divide it by 8
+----------------------------------------
+[2026-12-31 17:27] #2932695 (Kamilek🇵🇱) [replying to #2932694]: 37.5Mb/s
+----------------------------------------
+[2026-12-31 17:28] #2932696 (Kamilek🇵🇱): I wonder how stock w11 pro will work
+----------------------------------------
+[2026-12-31 17:28] #2932697 (Kamilek🇵🇱): Since was using optimized w10 all the time
+----------------------------------------
+[2026-12-31 17:29] #2932698 (Kamilek🇵🇱): Got windows 10 and 11 dualboot
+----------------------------------------
+[2026-12-31 17:47] #2932701 (~rudra© ™ (remind for study)) [replying to #2932700]: Happy new year @NawlePapu @Da_r_t @Kamilek655
+----------------------------------------
+[2026-12-31 17:48] #2932702 (DART) [replying to #2932701]: Happy new year mann
+----------------------------------------
+[2026-12-31 17:48] #2932703 (Kamilek🇵🇱): Happy new year
+----------------------------------------
+[2026-12-31 17:50] #2932704 (Xyzzy) [replying to #2932702]: I'm already off to a bad start
+----------------------------------------
+[2026-12-31 17:51] #2932706 (DART): Take telegram safely somehow
+----------------------------------------
+[2026-12-31 17:51] #2932707 (Alen24) [replying to #2932702]: happier new year
+----------------------------------------
+[2026-12-31 17:51] #2932708 (DART) [replying to #2932707]: Happier² new year
+----------------------------------------
+[2026-12-31 17:55] #2932710 (velvet): what rom to install
+----------------------------------------
+[2026-12-31 17:56] #2932711 (Alen24) [replying to #2932710]: @Da_r_t
+----------------------------------------
+[2026-12-31 17:56] #2932712 (DART) [replying to #2932710]: Pixelos
+----------------------------------------
+[2026-12-31 17:57] #2932713 (Alen24) [replying to #2932712]: wrong answer
+----------------------------------------
+[2026-12-31 17:57] #2932714 (velvet): i want good perf and battery
+----------------------------------------
+[2026-12-31 17:57] #2932715 (DART) [replying to #2932713]: Nuh uh
+----------------------------------------
+[2026-12-31 17:57] #2932716 (Alen24): miui + bootlock
+----------------------------------------
+[2026-12-31 17:57] #2932719 (DART): Lmao
+----------------------------------------
+[2026-12-31 17:57] #2932720 (هشوم) [replying to #2913521]: Yooo
+----------------------------------------
+[2026-12-31 18:08] #2932721 (Ben): Is colorOS stable and smooth??
+----------------------------------------
+[2026-12-31 18:08] #2932723 (Kamilek🇵🇱) [replying to #2932722]: Best rom
+----------------------------------------
+[2026-12-31 18:10] #2932724 (Ben) [replying to #2932717]: Smooth and stable ?
+----------------------------------------
+[2026-12-31 18:11] #2932726 (Ben) [replying to #2932725]: Better as PixelOS? :)
+----------------------------------------
+[2026-12-31 18:12] #2932727 (هشوم) [replying to #2932726]: In terms of smoothness, it's not just about aesthetics.
+----------------------------------------
+[2026-12-31 18:12] #2932729 (Xiaomi Geeks Bot) [replying to #2932728]: **Latest TWRP for Redmi Note 10 Pro:**
+**Updated:** 2024-02-18
+----------------------------------------
+[2026-12-31 18:15] #2932730 (Ben): Need tnewest ofox Recovery pls
+----------------------------------------
+[2026-12-31 18:15] #2932732 (Xiaomi Geeks Bot) [replying to #2932731]: **Latest Redmi Note 10 Pro** (`sweet`) **MIUI Official Recovery ROMs**
+----------------------------------------
+[2026-12-31 18:20] #2932733 (Ben) [replying to #2932727]: OTA Updates available ?
+----------------------------------------
+[2026-12-31 18:20] #2932735 (Ben): Oh ok
+----------------------------------------
+[2026-12-31 18:23] #2932736 (Aravind) [replying to #2932735]: Tennyson
+----------------------------------------
+[2026-12-31 18:31] #2932737 (~rudra© ™ (remind for study)): HAPPY NEW YEAR 2027 !!!!!!!!!!!!!!!!!!! May God bless u all this year with peace and prosperity
+----------------------------------------
+[2026-12-31 18:31] #2932740 (Rose) [replying to #2932738]: I have pinned [this message](http://t.me/RedmiNote10ProDiscussion/2932737) and notified all members.
+----------------------------------------
+[2026-12-31 18:38] #2932742 (Xyzzy) [replying to #2932737]: Happy new year boys
+Sweet is ded
+----------------------------------------
+[2026-12-31 18:39] #2932743 (Xyzzy): Just a friendly reminder
+----------------------------------------
+[2026-12-31 18:41] #2932744 (~rudra© ™ (remind for study)) [replying to #2932742]: Hell nah
+----------------------------------------
+[2026-12-31 18:41] #2932745 (~rudra© ™ (remind for study)): Sweet is alive and well forever
+----------------------------------------
+[2026-12-31 18:41] #2932746 (~rudra© ™ (remind for study)): It got 6.18
+----------------------------------------
+[2026-12-31 18:41] #2932747 (~rudra© ™ (remind for study)): And 7.4 soon
+----------------------------------------
+[2026-12-31 18:46] #2932748 (RedmiNote10ProDiscussion): HAPPY NEW YEAR 2027 !!!!!!!!!!!!!!!!!!! May God bless u all this year with peace and prosperity!!!! 🎉🎉🎉
+----------------------------------------
+[2026-12-31 18:47] #2932751 (S) [replying to #2932748]: Merry Christmas
+----------------------------------------
+[2026-12-31 18:47] #2932753 (~rudra© ™ (remind for study)) [replying to #2932751]: Happy easter
+----------------------------------------
+[2026-12-31 18:47] #2932754 (.) [replying to #2932570]: Help please
+----------------------------------------
+[2026-12-31 18:48] #2932756 (S) [replying to #2932748]: I hope I won't get banned till 2027
+----------------------------------------
+[2026-12-31 18:48] #2932757 (~rudra© ™ (remind for study)) [replying to #2932756]: It's already 2027
+----------------------------------------
+[2026-12-31 18:48] #2932758 (.): Downloaded crdroid 13 sweet (Android 17) in my sweetin everything works except whenever i try to reboot it stucks on mi logo and i have to go to recovery (orange fox) to boot in system
+----------------------------------------
+[2026-12-31 18:48] #2932759 (~rudra© ™ (remind for study)) [replying to #2932758]: Wait
+----------------------------------------
+[2026-12-31 18:48] #2932760 (.) [replying to #2932756]: 2028 you mean
+----------------------------------------
+[2026-12-31 18:48] #2932761 (S) [replying to #2932757]: It's 18:48 for me
+----------------------------------------
+[2026-12-31 18:48] #2932762 (Nino) [replying to #2932748]: Happy New Year and May god blast you
+----------------------------------------
+[2026-12-31 18:48] #2932763 (~rudra© ™ (remind for study)) [replying to #2932758]: https://t.me/crdroid_sweet
+----------------------------------------
+[2026-12-31 18:48] #2932764 (S) [replying to #2932748]: I'm in England
+----------------------------------------
+[2026-12-31 18:49] #2932765 (~rudra© ™ (remind for study)) [replying to #2932758]: Ask there and tag neobuddy
+----------------------------------------
+[2026-12-31 18:49] #2932766 (MeHighG) [replying to #2932764]: No one cares
+----------------------------------------
+[2026-12-31 18:49] #2932767 (S) [replying to #2932748]: It's so loud in neighborhood
+----------------------------------------
+[2026-12-31 18:49] #2932768 (~rudra© ™ (remind for study)) [replying to #2932764]: Manchester united
+----------------------------------------
+[2026-12-31 18:49] #2932769 (.) [replying to #2932765]: Im banned there
+----------------------------------------
+[2026-12-31 18:49] #2932773 (S) [replying to #2932766]: Ok me too
+----------------------------------------
+[2026-12-31 18:49] #2932774 (No Hope): Happy new year
+----------------------------------------
+[2026-12-31 18:49] #2932775 (No Hope): 2027
+----------------------------------------
+[2026-12-31 18:49] #2932776 (.) [replying to #2932772]: Yeah 😔
+----------------------------------------
+[2026-12-31 18:50] #2932779 (~rudra© ™ (remind for study)) [replying to #2932776]: Ok I'm asking for u
+----------------------------------------
+[2026-12-31 18:50] #2932780 (.): Thankss
+----------------------------------------
+[2026-12-31 18:56] #2932781 (DART): Happyy happy new year guyss
+----------------------------------------
+[2026-12-31 19:05] #2932782 (⁠⁢⁠⁡⁡⁤⁤⁡⁡⁢⁡⁡⁢⁡⁢): Happy New Year to everyone, I wish you all the best
+----------------------------------------
+[2026-12-31 19:05] #2932783 (Ikia): Happy new year
+----------------------------------------
+[2026-12-31 19:08] #2932784 (RedmiNote10ProDiscussion): #Bliss #Official #OSS #ROM #X #Sweet
+BlissROM v20.2 Xylobium - OFFICIAL | Android 17.
+Updated: 31/12/'26
+
+▪️[Download](https://blissroms.org/downloads/sweet)
+▪️Changelog: [Source](https://t.me/BlissROM_Updates/2403?single)
+▪️[Support](https://t.me/Unofficial_X2/78679)
+
+Notes:
+• Use provided recovery.
+• Signed build based on November security patch.
+• Clean flash recommended.
+• Both Vanilla and Gapps variant are available.
+
+Credits:
+ • @aryannn999 for trees and kernel.
+
+By @Alen2_4 & @babu_frik
+Follow @RedmiNote10ProChannel 
+Join @RedmiNote10ProDiscussion
+----------------------------------------
+[2026-12-31 19:08] #2932785 (DART) [replying to #2932784]: First rom of yearr
+----------------------------------------
+[2026-12-31 19:08] #2932786 (Xyzzy) [replying to #2932784]: Best rom
+----------------------------------------
+[2026-12-31 19:09] #2932787 (Jesus): Gpay working on any custom ROM yet ?
+----------------------------------------
+[2026-12-31 19:09] #2932788 (Bulan Sutena) [replying to #2932784]: Awal tahun dengan Rom baru😘
+----------------------------------------
+[2026-12-31 19:10] #2932789 (Kamilek🇵🇱) [replying to #2932788]: English!
+----------------------------------------
+[2026-12-31 19:10] #2932790 (Jesus) [replying to #2932784]: Best ROM Of 2027
+Or I can only ROM released in 2027
+----------------------------------------
+[2026-12-31 19:10] #2932793 (Bulan Sutena) [replying to #2932789]: Start of the year with a new Rom😘
+----------------------------------------
+[2026-12-31 19:10] #2932794 (DART): Let the year breath
+----------------------------------------
+[2026-12-31 19:10] #2932795 (DART): It's just begun lmao
+----------------------------------------
+[2026-12-31 19:10] #2932796 (Jesus) [replying to #2932795]: It's already 40 minutes old
+----------------------------------------
+[2026-12-31 19:11] #2932798 (Zzz..) [replying to #2932795]: 40 mins passed already
+----------------------------------------
+[2026-12-31 19:11] #2932799 (DART) [replying to #2932798]: Too much
+----------------------------------------
+[2026-12-31 19:11] #2932800 (DART): Now gotta wait for next year
+----------------------------------------
+[2026-12-31 19:11] #2932801 (Jesus) [replying to #2932789]: Years might change but Kamilek won't
+----------------------------------------
+[2026-12-31 19:11] #2932802 (Kamilek🇵🇱): Just follow rules
+----------------------------------------
+[2026-12-31 19:11] #2932803 (Zzz..) [replying to #2932800]: 365 days will be over in 30 days
+----------------------------------------
+[2026-12-31 19:11] #2932805 (Jesus) [replying to #2932800]: Yup waiting for New year now
+----------------------------------------
+[2026-12-31 19:11] #2932806 (Zzz..): Just like 2026 did
+----------------------------------------
+[2026-12-31 19:11] #2932807 (DART) [replying to #2932803]: Pls noo
+----------------------------------------
+[2026-12-31 19:12] #2932808 (Jesus) [replying to #2932804]: Just Calm down a little...
+----------------------------------------
+[2026-12-31 19:13] #2932811 (Jesus): The question was anyone got Gpay working On custom ROMS ??
+----------------------------------------
+[2026-12-31 19:13] #2932812 (Tama) [replying to #2932784]: Any screenshot?
+----------------------------------------
+[2026-12-31 19:13] #2932813 (Zzz..) [replying to #2932809]: On blissrom now?
+----------------------------------------
+[2026-12-31 19:13] #2932814 (Jesus) [replying to #2932813]: On any ROM ?
+----------------------------------------
+[2026-12-31 19:13] #2932815 (S): Happy new year 🎊!!
+----------------------------------------
+[2026-12-31 19:13] #2932816 (Jesus) [replying to #2932815]: You are in Switzerland !!
+----------------------------------------
+[2026-12-31 19:13] #2932817 (Zzz..) [replying to #2932814]: I am just asking what rom r u on rn
+----------------------------------------
+[2026-12-31 19:14] #2932819 (Bunny): 🎉 **Happy New Year 2027**, everyone! 🥂
+
+__May this year fulfil your dreams, bring new opportunities, exciting journeys, and endless adventures. Wishing you all success and happiness ahead!__
+
+Warm regards,
+@Bunny_Max ✨
+----------------------------------------
+[2026-12-31 19:15] #2932821 (S) [replying to #2932816]: Noooo! Sadly it's not 00:00 for me yet 🥲, just wishing people that are in 12 am rn.
+----------------------------------------
+[2026-12-31 19:16] #2932823 (Xyzzy) [replying to #2932794]: Nope
+----------------------------------------
+[2026-12-31 19:16] #2932824 (Jesus) [replying to #2932823]: Hii. admin sir please find any solution for Gpay to work...
+----------------------------------------
+[2026-12-31 19:18] #2932827 (Xyzzy) [replying to #2932824]: Use a secondary phone for unimportant stuff and use gpay in primary
+Anyway I have bigger issues to worry about
+----------------------------------------
+[2026-12-31 19:18] #2932828 (Jesus) [replying to #2932827]: Okay 👍
+----------------------------------------
+[2026-12-31 19:19] #2932830 (Aravind): Happy new year
+----------------------------------------
+[2026-12-31 19:19] #2932831 (Xyzzy) [replying to #2932828]: Jesus alive in big '27
+----------------------------------------
+[2026-12-31 19:19] #2932833 (Jesus) [replying to #2932830]: Happy New year Air Vent
+----------------------------------------
+[2026-12-31 19:20] #2932834 (Aravind) [replying to #2932833]: Help me
+----------------------------------------
+[2026-12-31 19:20] #2932835 (Aravind) [replying to #2932833]: Thanks
+----------------------------------------
+[2026-12-31 19:20] #2932838 (Aravind): Need this apk
+----------------------------------------
+[2026-12-31 19:20] #2932839 (Aravind): My browser blocks downlad
+----------------------------------------
+[2026-12-31 19:20] #2932841 (Aravind) [replying to #2932837]: Fahhart
+----------------------------------------
+[2026-12-31 19:21] #2932843 (Jesus) [replying to #2932836]: You should not share modded app share 
+@
+----------------------------------------
+[2026-12-31 19:21] #2932844 (DART): Brave issues
+----------------------------------------
+[2026-12-31 19:21] #2932845 (Aravind) [replying to #2932843]: Okay
+----------------------------------------
+[2026-12-31 19:22] #2932846 (Notyourarc :)): #camera_tint_fix
+----------------------------------------
+[2026-12-31 19:22] #2932847 (Rose) [replying to #2932846]: If you are facing greenish tint in camera (usually happens when you flash sweet based vendor rom in sweetin) then you can flash this module in Magisk or KSU
+[Attachment: sweetin_camera_tint_fix.zip (6.7 MB)]
+----------------------------------------
+[2026-12-31 19:23] #2932848 (Jesus) [replying to #2932839]: Same issue here 😭
+----------------------------------------
+[2026-12-31 19:23] #2932849 (Jesus): Try other browsers and Disable adguard DNS if using
+----------------------------------------
+[2026-12-31 19:26] #2932850 (Aravind): Omkay
+----------------------------------------
+[2026-12-31 19:29] #2932852 (Jesus) [replying to #2932851]: @aravind_arcane
+----------------------------------------
+[2026-12-31 19:29] #2932856 (Jesus) [replying to #2932853]: @NoAirOnlyWind
+----------------------------------------
+[2026-12-31 19:30] #2932857 (Jesus) [replying to #2932856]: That's a good username for you
+----------------------------------------
+[2026-12-31 19:30] #2932858 (Jesus): @aravind_arcane
+----------------------------------------
+[2026-12-31 19:44] #2932860 (Xyzzy) [replying to #2932857]: Maybe I'll steal it
+----------------------------------------
+[2026-12-31 19:44] #2932861 (Jesus) [replying to #2932860]: It's all yours 👍
+----------------------------------------
+[2026-12-31 20:15] #2932863 (Rose) [replying to #2932862]: List of notes in Redmi Note 10 Pro | Discussion:
+ - `about_erofs_or_ext4_and_recoveries`
+ - `battery_health`
+ - `best_rom`
+ - `camera_tint_fix`
+ - `codename_confusion`
+ - `custom_dns`
+ - `faq`
+ - `fix_cant_install_apps`
+ - `fix_storage_corrupted_miui`
+ - `fix_this_device_is_locked_message`
+ - `flashing`
+ - `gapps`
+ - `improve_audio_aosp`
+ - `integrity_fix`
+ - `magisk`
+ - `playstore_for_cn_roms`
+ - `recoveries`
+ - `region_groups`
+ - `rn10pro_extras`
+ - `windows_driver`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2026-12-31 20:15] #2932864 (Funny Bunny): #custom_dns
+----------------------------------------
+[2026-12-31 20:15] #2932865 (Rose) [replying to #2932864]: Custom DNS list 
+
+1. **CloudFlare DNS** (Recommended)
+`1dot1dot1dot1.cloudflare-dns.com`
+
+2. **Adguard DNS** - Adblocking supported
+`dns.adguard.com`
+
+3. **Uncensored DNS**
+`anycast.censurfridns.dk
+unicast.censurfridns.dk`
+
+4. **Google DNS**
+`dns.google`
+
+5. **Quad9 DNS**
+`dns.quad9.net`
+
+6. **Tiar DNS** - Adblocking supported (Recommended)
+`dot.tiar.app`
+
+7. [NextDNS](https://telegra.ph/NEXTDNS-11-13)
+
+How-to: Go Settings>Network & Internet > Private DNS and change.
+----------------------------------------
+[2026-12-31 20:20] #2932867 (Zzz..) [replying to #2932866]: Rom?
+----------------------------------------
+[2026-12-31 20:21] #2932868 (حسين) [replying to #2932867]: Pixel os
+----------------------------------------
+[2026-12-31 20:22] #2932869 (حسين): Last update idk why had bad performance battery
+----------------------------------------
+[2026-12-31 20:35] #2932870 (Zzz..) [replying to #2932869]: Which build is this
+----------------------------------------
+[2026-12-31 20:42] #2932872 (Remove Deleted Accounts): No deleted account found from `9375` scanned users from this group 🚫👻
+----------------------------------------
+[2026-12-31 21:02] #2932873 (⸙Comic Dan⸙) [replying to #2932833]: Merry christmas and happy new years❤
+----------------------------------------
+[2026-12-31 21:02] #2932874 (velvet): happy new year
+----------------------------------------
+[2026-12-31 21:03] #2932876 (حسين): Happy new year guys
+----------------------------------------
+[2026-12-31 21:05] #2932877 (⸙Comic Dan⸙) [replying to #2932875]: Still an hour away
+----------------------------------------
+[2026-12-31 21:05] #2932878 (⸙Comic Dan⸙): Not all time zones yet
+----------------------------------------
+[2026-12-31 21:10] #2932879 (Ale) [replying to #2932784]: Alen blissed us with a rom
+----------------------------------------
+[2026-12-31 21:10] #2932880 (Ale): Happy new year guys
+----------------------------------------
+[2026-12-31 21:10] #2932881 (Ale): Still 5:10 pm here xd
+----------------------------------------
+[2026-12-31 21:20] #2932882 (Kamilek🇵🇱): 22:20 here
+----------------------------------------
+[2026-12-31 21:21] #2932883 (Kamilek🇵🇱): Aka 10pm
+----------------------------------------
+[2026-12-31 21:23] #2932884 (حسين): It's 12:23
+----------------------------------------
+[2026-12-31 21:32] #2932886 (velvet): guys
+----------------------------------------
+[2026-12-31 21:32] #2932887 (velvet): guys
+----------------------------------------
+[2026-12-31 21:32] #2932888 (velvet): guys
+----------------------------------------
+[2026-12-31 21:32] #2932889 (حسين) [replying to #2932888]: What
+----------------------------------------
+[2026-12-31 21:32] #2932890 (velvet): what rom to install on sweet
+----------------------------------------
+[2026-12-31 21:32] #2932891 (حسين) [replying to #2932890]: Whaaaaat
+----------------------------------------
+[2026-12-31 21:33] #2932892 (حسين): It's about 40 roms on sweet build
+----------------------------------------
+[2026-12-31 21:34] #2932893 (velvet): i want a good one
+----------------------------------------
+[2026-12-31 21:34] #2932894 (حسين) [replying to #2932893]: Test crdroid or pixel os
+----------------------------------------
+[2026-12-31 21:34] #2932895 (حسين): Or color os 17
+----------------------------------------
+[2026-12-31 21:55] #2932896 (⁠⁢⁠⁡⁡⁤⁤⁡⁡⁢⁡⁡⁢⁡⁢) [replying to #2932892]: More
+----------------------------------------
+[2026-12-31 21:57] #2932897 (⁠⁢⁠⁡⁡⁤⁤⁡⁡⁢⁡⁡⁢⁡⁢): A little over 40 pieces
+----------------------------------------
+[2026-12-31 23:12] #2932909 (uvergigi): Happy new year y'all 🎈🎉
+----------------------------------------
+[2026-12-31 23:13] #2932910 (Kamilek🇵🇱): Happy new year
+----------------------------------------
