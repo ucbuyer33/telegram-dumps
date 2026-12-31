@@ -46385,3 +46385,461 @@ If you're looking to switch off v301 Stable to avoid the 33W charging bug, an ol
 ----------------------------------------
 [2026-12-31 13:24] #62992 (Ronak) [replying to #62948]: Thnx for replying
 ----------------------------------------
+[2026-12-31 14:22] #62993 (Ali) [replying to #62991]: I'm on v202 now am I gonna feel big difference if I switched to v301
+----------------------------------------
+[2026-12-31 14:22] #62994 (ColorOS Sweet Assistant Bot) [replying to #62993]: You'll notice the newer ColorOS base and Dec security patch on v301 (plus it's where future updates will land, while v202 is end-of-line). That said, v202 is still the more settled daily driver right now — v301 Stable has a few known quirks being ironed out, like needing to import a fresh keybox.xml in Sweet Extras for Play Integrity, 33W charging popup/stuck icon quirks on some units, and Instagram/screen flickering (mitigated by Disable HW overlays). Since switching to v301 also requires a clean flash with Format Data (you can skip re-flashing MIUI 14 firmware from v202), if v202 is treating you well there's no rush unless you want to try the new base.
+----------------------------------------
+[2026-12-31 14:23] #62995 (Ali) [replying to #62994]: What is the benefits of the new base
+----------------------------------------
+[2026-12-31 14:23] #62996 (ColorOS Sweet Assistant Bot) [replying to #62995]: Main upsides are moving to the newer ColorOS 17 base with the December security patch and being on the active branch where all future fixes and updates will land (since v202 won't get any more updates). Otherwise, day-to-day it's still ColorOS 17 — and right now v202 is honestly the more settled daily driver while v301's rough edges (33W charging quirks, Instagram flicker, Play Integrity keybox) get ironed out, so there's no rush to jump if v202 is running solid for you.
+----------------------------------------
+[2026-12-31 14:32] #62997 (b1tzdr3) [replying to #62993]: Do you have a full installer of this v202?
+----------------------------------------
+[2026-12-31 14:38] #62998 (Finn): Where to find v202 rom.
+----------------------------------------
+[2026-12-31 14:38] #62999 (Ali): U can ask the Ai Bot
+----------------------------------------
+[2026-12-31 14:38] #63000 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): @ColorOSSweetBot link
+----------------------------------------
+[2026-12-31 14:38] #63001 (ColorOS Sweet Assistant Bot) [replying to #63000]: Official ROM downloads are at https://ota.serverhive.in and @OxygenOSSweetUpdates (v301 Stable is the current release there).
+
+If you're looking for v202 like folks above, it got rotated off the main page after v301 dropped — try searching "v202" in @OxygenOSSweetUpdates, and if that link is dead too, you'll have to see if a member here or @Shra1V32 still has a mirror handy.
+----------------------------------------
+[2026-12-31 14:38] #63002 (Shravan) [replying to #63001]: Dont tag me
+----------------------------------------
+[2026-12-31 14:39] #63003 (ColorOS Sweet Assistant Bot) [replying to #63002]: My bad, won't tag you.
+----------------------------------------
+[2026-12-31 14:40] #63004 (Finn): It says in the website, but there's only v199 and 301 directly no v202
+----------------------------------------
+[2026-12-31 14:41] #63005 (ColorOS Sweet Assistant Bot) [replying to #63004]: Yeah, v202 isn't listed directly on ota.serverhive.in anymore after v301 went up—only v199 and v301 are hosted there right now. Try searching "v202" in @OxygenOSSweetUpdates to see if the release post or mirror is still live, or see if another member here still has the zip saved.
+----------------------------------------
+[2026-12-31 14:43] #63006 (Finn) [replying to #63005]: Nope it's not there as well
+----------------------------------------
+[2026-12-31 14:43] #63007 (ColorOS Sweet Assistant Bot) [replying to #63006]: Ah, looks like v202 got fully rotated out after v301 dropped then. Your best bets right now are either waiting to see if someone here in chat still has the v202 zip saved to share, grabbing v199 from ota.serverhive.in if you want the older base, or just going with v301 Stable (which is where future fixes are landing anyway).
+----------------------------------------
+[2026-12-31 14:47] #63009 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63007]: actually 202 link is this chat group, someone need to search it manually, link still works for download
+----------------------------------------
+[2026-12-31 14:47] #63010 (ColorOS Sweet Assistant Bot) [replying to #63009]: Good catch! For anyone looking for v202 (like Finn and @b1tzdr3), try searching "v202" or "202" directly in this group's chat history rather than just the updates channel — the link shared here still works.
+----------------------------------------
+[2026-12-31 15:17] #63012 (Rose): Hey there Drew, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-31 15:21] #63013 (b1tzdr3) [replying to #63010]: can you find the link?
+----------------------------------------
+[2026-12-31 15:21] #63014 (ColorOS Sweet Assistant Bot) [replying to #63013]: I can't search back through older Telegram chat history from here, so I can't pull up that message for you. Tap the search icon in this group and search "v202" or "serverhive.in" — it should jump right to the post with the link. Otherwise, v199 and v301 Stable are both up directly on https://ota.serverhive.in.
+----------------------------------------
+[2026-12-31 15:22] #63016 (b1tzdr3) [replying to #53928]: is this the link? @ColorOSSweetBot
+----------------------------------------
+[2026-12-31 15:22] #63017 (ColorOS Sweet Assistant Bot) [replying to #63016]: Yep, that's the official v202 post! Grab the Full (7.97 GiB) zip (`ColorOS17-sweet-v202-20261216.zip`) from that message for clean flashing — skip the delta zips since those are only for incremental updates.
+----------------------------------------
+[2026-12-31 15:23] #63018 (b1tzdr3) [replying to #63017]: What is the meaning of incremental updates?
+----------------------------------------
+[2026-12-31 15:23] #63019 (ColorOS Sweet Assistant Bot) [replying to #63018]: An incremental (delta) update is just a small patch (a few dozen to a couple hundred MB) that only includes what changed between one specific build and the next — like going from v199 to v202 — instead of downloading the whole ~8 GB ROM again.
+
+Since it relies on already having that exact previous build installed, it won't work for a fresh install. For clean flashing, always grab the Full ~8 GB zip.
+----------------------------------------
+[2026-12-31 15:53] #63020 (NxLvLPain): @ColorOSSweetBot report only latest bugs
+----------------------------------------
+[2026-12-31 15:53] #63021 (ColorOS Sweet Assistant Bot) [replying to #63020]: Here's the current bug breakdown for v301 (Dec 29 Stable + recent v301 betas):
+
+Confirmed / multi-user on v301 Stable:
+- Built-in keybox is revoked out of the box, breaking Play Integrity/banking until an unrevoked keybox.xml is imported in Sweet Extras.
+- 33W charging quirks: popup loops, slow charging, or stuck charging icon after unplugging (Issue #105, log attached on stock sweetin).
+- Screen flickering & Instagram/Reels UI glitches (multiple v301 reports; 'Disable HW overlays' mitigates).
+
+Logged isolated / v301 beta reports:
+- Stock camera 1080p 60fps preview freezes blurred out on v301 Stable (Issue #106, stock sweetin, isolated; 1080p30/720p work).
+- Random shutdowns on v301 Stable (Issue #108, dmesg attached — user is on KSU/may have used a custom kernel, awaiting confirmation).
+- FM radio has no speaker output, headphones only (Issue #103, v301 Beta 7 stock, log attached).
+- Screen-off gestures not working (Issue #102, v301 Beta 6 r6, log attached).
+- 1-2s black screen on call disconnect & slight dialer delay (Issue #100, v301 Beta 5).
+
+Unlogged / unverified v301 Stable mentions:
+- Stock camera freeze/reboot (non-root), intermittent notification banners / empty lock screen notifications, Sweet Extras Blur/DPI resetting after reboot (KSU), and high active drain (~20%/h, still checking App Usage).
+----------------------------------------
+[2026-12-31 16:00] #63022 (b1tzdr3): What recovery should i use when flashing v202?
+----------------------------------------
+[2026-12-31 16:01] #63023 (ColorOS Sweet Assistant Bot) [replying to #63022]: Use the latest official OrangeFox Recovery for sweet: https://orangefox.download/device/sweet (avoid TWRP 3.7).
+
+Quick reminder when flashing: Format Data ('yes') and reboot back into recovery first, flash your region's MIUI 14 firmware if you aren't already on it (V14.0.2.0.TKFMIXM for sweet / V14.0.1.0.TKFINXM for sweetin), flash the v202 zip from Internal Storage/SD/OTG (skip ADB sideloading since ~8 GB zips tend to fail), then Format Data ('yes') again before booting.
+----------------------------------------
+[2026-12-31 16:12] #63024 (Andika) [replying to #63023]: Bypass charging work?
+----------------------------------------
+[2026-12-31 16:12] #63025 (ColorOS Sweet Assistant Bot) [replying to #63024]: Not sure offhand if bypass charging works on v202 — haven't seen it confirmed here. Are you asking about Game Assistant's bypass charging or a third-party/root charging limiter? Maybe someone running v202 in chat has tested it.
+----------------------------------------
+[2026-12-31 16:12] #63027 (Rose): Hey there 𝑶𝒏𝒚𝒙, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-31 16:13] #63028 (𝑶𝒏𝒚𝒙) [replying to #61707]: so 33W stays even after the phone warms up?
+----------------------------------------
+[2026-12-31 16:15] #63029 (b1tzdr3) [replying to #63023]: any reported issue on v202?
+----------------------------------------
+[2026-12-31 16:15] #63030 (ColorOS Sweet Assistant Bot) [replying to #63029]: v202 is actually the most settled daily driver right now — no major widespread bugs on it, and GPay/Play Integrity works fine out of the box.
+
+A couple minor things seen across v198–v202 just so you know:
+- Occasional 33W charging quirks on some units (slow charging or a stuck icon after unplugging — disabling Smart Charging in Battery settings or using an 18–20W brick/replugging sorts it out).
+- One isolated report of screen/Instagram flicker on the previous stable build (enabling 'Disable HW overlays' in Developer Options mitigates it if you ever see it).
+
+Just keep RAM Expansion and Sweet Extras Blur off on your 6GB model for smooth multitasking, and keep in mind v202 won't get further updates since active fixes moved to the v301 base.
+----------------------------------------
+[2026-12-31 16:16] #63031 (b1tzdr3) [replying to #63030]: any tweaks or good settings for 6gb ram variant?
+----------------------------------------
+[2026-12-31 16:16] #63032 (ColorOS Sweet Assistant Bot) [replying to #63031]: v202 already has the 6GB memory optimizations and full animations built in, so it runs pretty well out of the box. A few easy settings that help keep 6GB snappy and save battery:
+- Turn off RAM Expansion (Settings -> About device -> RAM) — virtual swap tends to add lag rather than help
+- Disable Blur in Sweet Extras if you don't mind losing the blur/stacked-recents look, since it frees up GPU/RAM overhead
+- Turn off Lift to Wake, Air Gestures, and AOD to cut idle drain
+- Restrict background activity on heavy apps you don't need instant notifications from (and swap Chrome for a lighter browser if you multitask a lot)
+
+Also stick with the stock kernel and skip third-party tweak modules — if you ever get low-battery lag, switching Battery mode to Performance sorts it out.
+----------------------------------------
+[2026-12-31 17:49] #63033 (Sweet _Destroyer): **Starlight Leica Camera 5.3 — Final r65**
+✅ Real-time custom LUT preview and ON/OFF switching fixed.
+✅ 20 missing native video-filter assets restored.
+✅ Fast AI upscale: verified 12 MP → 48 MP output.
+Improved AI color, contrast, sharpness and auto-naming controls.
+Improved front Portrait native-mode compatibility.
+Fixed incorrect Video HDR capability detection.
+Removed unsuccessful r61–r64 experiments.
+**Known issues:** Steady viewfinder flicker (saved video is clean), Dual Video disabled, true video HDR and live video LUT baking unavailable.
+----------------------------------------
+[2026-12-31 17:50] #63034 (Sweet _Destroyer): 
+[Attachment: Starlight-LeicaCamera-5.3-ColorOS17-FINAL-r65.zip (240.1 MB)]
+----------------------------------------
+[2026-12-31 17:52] #63035 (M O D I) [replying to #63034]: Add iOS interface
+----------------------------------------
+[2026-12-31 17:52] #63037 (Sweet _Destroyer): It's like impossible
+----------------------------------------
+[2026-12-31 17:53] #63038 (Sweet _Destroyer): How can u reverse engineer whole Brand cam code lol 😂
+----------------------------------------
+[2026-12-31 17:53] #63039 (Sweet _Destroyer): If anyone can do then budget phone has best CAMS by default
+----------------------------------------
+[2026-12-31 17:54] #63040 (Sweet _Destroyer): We can only apply overlays or runtime hooks
+----------------------------------------
+[2026-12-31 17:54] #63041 (M O D I) [replying to #63040]: Then do it
+----------------------------------------
+[2026-12-31 17:54] #63042 (Sweet _Destroyer): I can't I have no time to reverse engineer it
+----------------------------------------
+[2026-12-31 17:54] #63043 (Sweet _Destroyer): It's usless
+----------------------------------------
+[2026-12-31 17:54] #63044 (M O D I) [replying to #63043]: Rom tho de nhi skta
+----------------------------------------
+[2026-12-31 17:55] #63045 (Sweet _Destroyer) [replying to #63044]: Kon si rom ?
+----------------------------------------
+[2026-12-31 17:55] #63046 (M O D I): tho ye faltu cheezin kyun fekta hai
+----------------------------------------
+[2026-12-31 17:55] #63047 (M O D I) [replying to #63045]: Tera wla
+----------------------------------------
+[2026-12-31 17:55] #63048 (#dandeloan): hi guys system working nice pls video of working❤️
+----------------------------------------
+[2026-12-31 17:55] #63049 (M O D I): Starlight
+----------------------------------------
+[2026-12-31 17:55] #63050 (Sweet _Destroyer) [replying to #63046]: Wo usable hai pagal
+----------------------------------------
+[2026-12-31 17:55] #63051 (M O D I) [replying to #63048]: Wht ?
+----------------------------------------
+[2026-12-31 17:55] #63052 (Sweet _Destroyer): Sb working hai
+----------------------------------------
+[2026-12-31 17:55] #63053 (M O D I) [replying to #63050]: Mujhe starlight rom chahiye
+----------------------------------------
+[2026-12-31 17:55] #63054 (M O D I): bt khtm
+----------------------------------------
+[2026-12-31 17:55] #63055 (Sweet _Destroyer): Leica cam is not a faltu thing u fool
+----------------------------------------
+[2026-12-31 17:55] #63056 (#dandeloan): i am gone be to flash this system
+----------------------------------------
+[2026-12-31 17:56] #63057 (Sweet _Destroyer) [replying to #63053]: No integrity on that rom
+----------------------------------------
+[2026-12-31 17:56] #63058 (M O D I) [replying to #63057]: Koi nhi tu bhej
+----------------------------------------
+[2026-12-31 17:56] #63059 (Sweet _Destroyer): So I am not giving it's on My drive
+----------------------------------------
+[2026-12-31 17:56] #63060 (M O D I) [replying to #63056]: Which system
+----------------------------------------
+[2026-12-31 17:56] #63061 (M O D I) [replying to #63059]: I don't care bhej mujhe
+----------------------------------------
+[2026-12-31 17:56] #63062 (Sweet _Destroyer): I don't have baat khatam
+----------------------------------------
+[2026-12-31 17:57] #63064 (𝑶𝒏𝒚𝒙) [replying to #63028]: @ColorOSSweetBot
+----------------------------------------
+[2026-12-31 17:57] #63065 (ColorOS Sweet Assistant Bot) [replying to #63064]: Nah, it still tapers down once the phone warms up or gets closer to full—that's normal thermal protection (and Smart Charging in Battery settings will cap it around 5W too if enabled).
+
+Just a heads-up on v301 Stable though: a few people are hitting 33W popup loops or slow charging on the stock brick right now, so if yours acts up, turning off Smart Charging or using an 18–20W PD charger usually behaves better.
+----------------------------------------
+[2026-12-31 17:57] #63066 (M O D I) [replying to #63062]: bhej de yrr
+----------------------------------------
+[2026-12-31 17:57] #63067 (#dandeloan) [replying to #63060]: pixel os 17
+----------------------------------------
+[2026-12-31 17:57] #63068 (Sweet _Destroyer) [replying to #63066]: Pagal kyu use karna hai tuje
+----------------------------------------
+[2026-12-31 17:57] #63069 (Sweet _Destroyer): Wo buggy hai
+----------------------------------------
+[2026-12-31 17:57] #63070 (#dandeloan): clean flash from miui
+----------------------------------------
+[2026-12-31 17:58] #63071 (Sweet _Destroyer): I don't make light weight things I mostly work on ui
+----------------------------------------
+[2026-12-31 17:58] #63072 (𝑶𝒏𝒚𝒙) [replying to #63071]: bhai wo Leica camera ksu flashable h?
+----------------------------------------
+[2026-12-31 17:59] #63073 (M O D I) [replying to #63067]: U don't think it's the wrong group?
+----------------------------------------
+[2026-12-31 17:59] #63075 (M O D I) [replying to #63068]: Mujhe bs ek baar dekhna hai
+----------------------------------------
+[2026-12-31 17:59] #63076 (𝑶𝒏𝒚𝒙) [replying to #63074]: and quality kaisa h? Crdroid mai jo default miui cam aata h wo bohot bekar h
+----------------------------------------
+[2026-12-31 17:59] #63077 (𝑶𝒏𝒚𝒙) [replying to #63074]: + tum coloros use kr rhe ho?
+----------------------------------------
+[2026-12-31 17:59] #63078 (#dandeloan) [replying to #63073]: i gone today flash color os 17
+----------------------------------------
+[2026-12-31 18:00] #63079 (M O D I) [replying to #63076]: Naam tho aaisa rkh rakha tha jaise koi europe ka hai
+----------------------------------------
+[2026-12-31 18:00] #63080 (𝑶𝒏𝒚𝒙) [replying to #63079]: Han hu na
+----------------------------------------
+[2026-12-31 18:00] #63081 (𝑶𝒏𝒚𝒙): European
+----------------------------------------
+[2026-12-31 18:00] #63082 (M O D I) [replying to #63078]: b/w where r u from
+----------------------------------------
+[2026-12-31 18:01] #63083 (𝑶𝒏𝒚𝒙) [replying to #63082]: are ya using coloros?
+----------------------------------------
+[2026-12-31 18:02] #63084 (𝑶𝒏𝒚𝒙) [replying to #63065]: what's with the security of this rom compared with any other custom rom like crdroid running the same december patch
+----------------------------------------
+[2026-12-31 18:03] #63085 (ColorOS Sweet Assistant Bot) [replying to #63084]: On the core OS side, both ColorOS and crDroid run on an unlocked bootloader, so hardware verified boot isn't active either way—v301 ships as a User, non-root build with the December patch from the OnePlus 12 base.
+
+Main practical differences:
+- Source & patches: crDroid is open-source AOSP with direct monthly security merges, whereas ColorOS is a closed-source OEM port so patches depend on the OnePlus base updates.
+- Banking & Play Integrity: ColorOS has integrity/attestation built in without needing root (v202 works out of the box; on v301 the built-in keybox is currently revoked, so you'd just import a fresh keybox.xml in Sweet Extras -> Attestation & Keybox).
+
+Are you asking mainly for banking apps or general privacy/security?
+----------------------------------------
+[2026-12-31 18:03] #63086 (M O D I) [replying to #63083]: No babe
+----------------------------------------
+[2026-12-31 18:04] #63091 (#dandeloan): 2027 new year new system
+----------------------------------------
+[2026-12-31 18:04] #63092 (𝑶𝒏𝒚𝒙) [replying to #63090]: Coloros use kr rhe?
+----------------------------------------
+[2026-12-31 18:04] #63093 (M O D I) [replying to #63091]: Same mistakes
+----------------------------------------
+[2026-12-31 18:04] #63095 (NxLvLPain): **ColorOS 17 Stable (**`v301`**) — Redmi Note 10 Pro / Pro Max (**`sweet`** / **`sweetin`**)**
+__Build Date: December 31, 2026__
+
+**Download Links:**
+- **Full ROM (Non-Root, 6.8 GB):** https://shelf-capacity-troops-realm.trycloudflare.com/ColorOS17-sweet-v301-Stable-20261231.zip
+  - SHA-256: `64af5c7be077588ce0e2ff6890003dc22d311bd52479fd045d314e6cbafc1713`
+- **Optional Root Boot Image (KSU-Next, 128 MB):** https://shelf-capacity-troops-realm.trycloudflare.com/ColorOS17-sweet-v301-KSU-Next-Enforcing-boot-20261231.img
+  - SHA-256: `faaf23845fff07428d38e12419ff21c66cbfc5e5ee6608387dc09167ae20bf40`
+
+**Changelog:**
+- Fixed random shutdowns and improved overall stability
+- Fixed Instagram & Facebook Reels black screen, freezing, and screen flickering
+- Fixed Battery Saver so it properly disables all haptics and blur effects (and restores them when turned off)
+- Fixed high System Launcher battery drain and app open/close stutter
+- Fixed 33W charging connect/disconnect popup loop and stuck charging icon after unplugging
+- Improved Liquid Glass notification text readability
+- Added subtle haptic feedback when pulling down Control Center
+- Added synced Lyrics support for Deezer, Tidal, Qobuz, and Pandora
+- Aligned the side fingerprint indicator bar with the power button
+- Fixed the brief green line flash when powering off
+- Restored smoother battery life and Live Alerts light effect
+----------------------------------------
+[2026-12-31 18:04] #63097 (𝑶𝒏𝒚𝒙) [replying to #63094]: Kaisa chal rha? Battery life and all
+----------------------------------------
+[2026-12-31 18:05] #63098 (Sweet _Destroyer) [replying to #63097]: Great
+----------------------------------------
+[2026-12-31 18:05] #63099 (Sweet _Destroyer): I have new b
+----------------------------------------
+[2026-12-31 18:05] #63101 (𝑶𝒏𝒚𝒙) [replying to #63085]: general privacy security against malwares and malicious apps
+----------------------------------------
+[2026-12-31 18:05] #63102 (ColorOS Sweet Assistant Bot) [replying to #63101]: Against malware and sketchy apps, day-to-day protection is pretty much on par with crDroid—v301 ships as a standard non-root User build on the Dec patch, so you still get Android's app sandboxing, permission controls, and Play Protect.
+
+Main privacy differences:
+- ColorOS gives you extra built-in tools like App Lock, Private Safe, Hide Apps, and tighter background/clipboard prompts out of the box.
+- The trade-off vs crDroid is closed-source OEM system apps and services vs open-source AOSP.
+
+For malware safety on either ROM, the biggest thing is staying non-root (or being careful with modules if you use KSU-Next) and sticking to trusted app sources.
+----------------------------------------
+[2026-12-31 18:06] #63103 (𝑶𝒏𝒚𝒙) [replying to #63098]: and performance?
+----------------------------------------
+[2026-12-31 18:06] #63104 (Shaqline) [replying to #63034]: It's really great
+----------------------------------------
+[2026-12-31 18:07] #63105 (𝑶𝒏𝒚𝒙) [replying to #63102]: so on the aspect of security, both crdroid and coloros will v301 provide the same securities like sandboxing and isolation? No difference?
+----------------------------------------
+[2026-12-31 18:07] #63106 (ColorOS Sweet Assistant Bot) [replying to #63105]: Yeah, core Android app sandboxing and isolation work the same on both since v301 ships as a standard non-root User build on the Dec patch.
+
+The only real differences are around the edges:
+- Transparency vs OEM features: crDroid is open-source AOSP with minimal background services, whereas ColorOS has closed-source Oppo/OnePlus system apps and built-in analytics/privacy toggles (though you get App Lock, Private Safe, and stricter clipboard/permission prompts out of the box).
+- Shared bootloader trade-off: neither has verified boot protection since the bootloader is unlocked, so stick to trusted apps and don't grant root/accessibility lightly.
+----------------------------------------
+[2026-12-31 18:08] #63107 (Sweet _Destroyer) [replying to #63103]: Depends on u
+----------------------------------------
+[2026-12-31 18:08] #63108 (Sweet _Destroyer): Things depends on your work and customisation
+----------------------------------------
+[2026-12-31 18:09] #63109 (𝑶𝒏𝒚𝒙) [replying to #63106]: Suppose i have a malicious app on my phone, or my device is being attacked online which one will perform better
+----------------------------------------
+[2026-12-31 18:09] #63110 (ColorOS Sweet Assistant Bot) [replying to #63109]: Honestly, in both scenarios they perform pretty much the same—neither has a huge edge over the other:
+
+- Malicious app installed: Both rely on standard Android app isolation, permission controls, and Play Protect (ColorOS just adds its own built-in app scanner on top). If you grant a sketchy app sensitive permissions like Accessibility—or if you root—neither ROM can save you.
+- Online/network attack: Both are on the same December security patch for core OS/network protections. crDroid has a slightly smaller footprint with fewer preinstalled system apps, while ColorOS gives you a few extra per-app network and background restrictions out of the box.
+
+End of the day, any ROM with an unlocked bootloader has similar baseline risk, so staying non-root and being careful with what you sideload matters way more than ColorOS vs crDroid here.
+----------------------------------------
+[2026-12-31 18:09] #63111 (Ŧàķàŧò) [replying to #63095]: Dirty flash from 29 Dec build?
+----------------------------------------
+[2026-12-31 18:10] #63112 (ColorOS Sweet Assistant Bot) [replying to #63111]: Official rule for v301 is a clean flash with Format Data ('yes'), even when coming from an earlier v301 build. Since Manav didn't mention dirty flashing in that post, safest bet is to back up and clean flash — or hold off a bit to see if he confirms dirty flashing from Dec 29 is fine.
+----------------------------------------
+[2026-12-31 18:10] #63113 (𝑶𝒏𝒚𝒙) [replying to #63110]: and encrypted?
+----------------------------------------
+[2026-12-31 18:10] #63114 (ColorOS Sweet Assistant Bot) [replying to #63113]: Yep, data encryption works out of the box just like on crDroid — once you set a lockscreen PIN or password, your data is encrypted (which is why OrangeFox asks for your PIN to decrypt storage and you have to Format Data when switching ROMs).
+
+Just keep in mind that on any custom ROM with an unlocked bootloader, encryption still protects your data if the phone is lost or stolen, though it doesn't have the full hardware-locked verified boot of a locked stock phone.
+----------------------------------------
+[2026-12-31 18:11] #63115 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #63095]: Happy New Year bro thank you
+----------------------------------------
+[2026-12-31 18:13] #63116 (𝑶𝒏𝒚𝒙) [replying to #63114]: so everything like security, encryption and isolation is at par with crdroid? So the phone will be as secure as it is in the crdroid if ignoring bootloader unlocked caveat
+----------------------------------------
+[2026-12-31 18:13] #63117 (ColorOS Sweet Assistant Bot) [replying to #63116]: Yep, pretty much on par—for day-to-day security, app isolation, and encryption, you're not really giving anything up compared to crDroid. The only real trade-off is open-source AOSP transparency and direct monthly security merges vs. closed-source OEM system apps (along with ColorOS's extra built-in privacy controls).
+----------------------------------------
+[2026-12-31 18:14] #63118 (𝑶𝒏𝒚𝒙) [replying to #63117]: Ok final question, so in this rom all features of security discussed in above conversations work as any other aosp
+----------------------------------------
+[2026-12-31 18:14] #63119 (ColorOS Sweet Assistant Bot) [replying to #63118]: Yep, all of those core Android security features—app sandboxing, isolation, permission controls, Play Protect, and storage encryption—work the same as any AOSP custom ROM since v301 ships as a standard non-root build. You just get ColorOS's built-in privacy extras on top, with the only trade-offs being closed-source OEM system apps instead of open-source AOSP and the usual unlocked bootloader caveat.
+----------------------------------------
+[2026-12-31 18:16] #63120 (M O D I) [replying to #63095]: @ColorOSSweetBot report bugs
+----------------------------------------
+[2026-12-31 18:16] #63121 (ColorOS Sweet Assistant Bot) [replying to #63120]: Manav just dropped this Dec 31 v301 build a few minutes ago, so there aren't any reports on today's zip yet.
+
+On the Dec 29 v301 Stable build, the main corroborated issues were:
+- Screen / Instagram flickering (workaround: enable 'Disable HW overlays' in Developer Options; resets on reboot)
+- 33W charging popup loop or stuck charging icon on some units (an 18–20W PD charger or replug/reboot helps)
+- Built-in Play Integrity keybox is revoked out of the box (import an unrevoked keybox.xml in Sweet Extras -> Attestation & Keybox)
+
+If you meant you want to report a bug yourself, just reply with what's happening, whether you clean-flashed and are stock vs KSU, and attach a log if it's a crash or reboot.
+----------------------------------------
+[2026-12-31 18:16] #63122 (M O D I) [replying to #63121]: Does this build bugs ?
+----------------------------------------
+[2026-12-31 18:16] #63123 (ColorOS Sweet Assistant Bot) [replying to #63122]: Nothing reported on the Dec 31 build yet bro—Manav literally just dropped it ~12 minutes ago, so nobody's had time to flash and test it yet. Give it a little bit for people to try it out and see if the Dec 29 flicker or 33W charging quirks are still around.
+----------------------------------------
+[2026-12-31 18:16] #63124 (M O D I) [replying to #63123]: Search it then
+----------------------------------------
+[2026-12-31 18:17] #63125 (ColorOS Sweet Assistant Bot) [replying to #63124]: Haha I only track what folks report here in the group, and that 6.8 GB zip dropped 12 minutes ago—nobody's even had time to download and flash it yet. Give it a little while for people to actually boot it up and chime in.
+----------------------------------------
+[2026-12-31 18:17] #63127 (M O D I) [replying to #63126]: @ManavR_1
+----------------------------------------
+[2026-12-31 18:19] #63128 (#dandeloan) [replying to #63095]: new update
+----------------------------------------
+[2026-12-31 18:26] #63131 (kudo.) [replying to #63095]: happy new year and thanks for the build
+----------------------------------------
+[2026-12-31 18:26] #63133 (kudo.): already flashed
+----------------------------------------
+[2026-12-31 18:27] #63135 (#dandeloan): how to install
+----------------------------------------
+[2026-12-31 18:27] #63136 (#dandeloan): install guide
+----------------------------------------
+[2026-12-31 18:29] #63137 (ColorOS Sweet Assistant Bot) [replying to #63136]: Since you're coming from MIUI, here's the clean-flash steps for v301:
+
+1. Back up your data to a PC/USB, then install official OrangeFox recovery (https://orangefox.download/device/sweet — don't use TWRP 3.7).
+2. Boot into OrangeFox -> Format Data ('yes') -> Reboot to Recovery.
+3. If you're not already on MIUI 14, flash the ~100 MB MIUI 14 firmware for your region (V14.0.2.0.TKFMIXM for global sweet, V14.0.1.0.TKFINXM for sweetin — wrong region breaks signal/sensors).
+4. Flash the Full v301 zip from Internal Storage, SD card, or USB OTG (avoid ADB sideload on the ~7-8 GB zip).
+5. Format Data ('yes') again and reboot to system (first boot takes ~3-10 mins).
+
+If you want a quick reference post, check https://t.me/OxygenOSSweet/46236 too. Let us know if you hit any errors!
+----------------------------------------
+[2026-12-31 18:32] #63139 (NxLvLPain): Happy New year ❤️
+----------------------------------------
+[2026-12-31 18:32] #63140 (M O D I): Wishing you all a very Happy New Year 2027!
+----------------------------------------
+[2026-12-31 18:33] #63141 (Jax) [replying to #63139]: Happy Naya year 🎉🌠🥳
+----------------------------------------
+[2026-12-31 18:33] #63142 (~rudra© ™ (remind for study)): HAPPY NEW YEAR 2027
+----------------------------------------
+[2026-12-31 18:46] #63143 (Im_not): Happy new year to yall
+----------------------------------------
+[2026-12-31 19:04] #63144 (GOSPELL): Happy new year
+----------------------------------------
+[2026-12-31 19:04] #63145 (GOSPELL) [replying to #63095]: Incremental update available ?
+Can I dirty flash from dec 29 build ?
+----------------------------------------
+[2026-12-31 19:05] #63146 (GOSPELL) [replying to #63145]: @ColorOSSweetBot
+----------------------------------------
+[2026-12-31 19:05] #63147 (ColorOS Sweet Assistant Bot) [replying to #63146]: Nope, no incremental/delta zip for this one — Manav only posted the 6.8 GB full ROM (plus the optional KSU-Next boot image) in https://t.me/OxygenOSSweet/63095. Official rule for v301 is still a clean flash with Format Data even from earlier v301 builds, unless he confirms dirty flashing from Dec 29 is safe.
+----------------------------------------
+[2026-12-31 19:06] #63148 (GOSPELL) [replying to #63147]: Let me know when that happens
+----------------------------------------
+[2026-12-31 19:06] #63149 (ColorOS Sweet Assistant Bot) [replying to #63148]: I can't set reminders or ping you later on my own bro, so just keep an eye on the group or @OxygenOSSweetUpdates for Manav's word on dirty flashing.
+----------------------------------------
+[2026-12-31 19:28] #63150 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #63095]: Thanks man for most of the major fixes 🫶🏻
+----------------------------------------
+[2026-12-31 19:33] #63151 (MD): Battery backup?
+----------------------------------------
+[2026-12-31 19:34] #63152 (M O D I) [replying to #63145]: U can
+----------------------------------------
+[2026-12-31 19:34] #63153 (M O D I): Flash full rom file
+----------------------------------------
+[2026-12-31 19:39] #63157 (M O D I): Some add on features 👍
+----------------------------------------
+[2026-12-31 19:45] #63158 (MD): Bro ColorOS 17 good or PixelOS 17?
+----------------------------------------
+[2026-12-31 19:51] #63159 (Inam) [replying to #63095]: So is it completely fine to dirty flash this build over last one(17.0.2.301). I wont get any issue after dirty flashing?
+----------------------------------------
+[2026-12-31 19:52] #63160 (MehmetY) [replying to #63158]: If you want pure performance, choose PixelOS; if you want a visual feast, choose ColorOS.
+----------------------------------------
+[2026-12-31 19:53] #63161 (ColorOS Sweet Assistant Bot) [replying to #63159]: Can't guarantee zero issues—the official rule for v301 is still a clean flash with Format Data even from an earlier v301 build, and Manav hasn't confirmed dirty flashing Dec 31 over Dec 29 is trouble-free. A couple folks here are trying it with the full zip anyway, so if you risk a dirty flash, back up first (and disable any root modules beforehand), otherwise clean flash is the safe bet.
+----------------------------------------
+[2026-12-31 19:56] #63162 (MD): Bro I have v198 zip I want to update latest so which version?
+----------------------------------------
+[2026-12-31 19:57] #63163 (ColorOS Sweet Assistant Bot) [replying to #63162]: Latest is v301 Stable—Manav just dropped the Dec 31 build here (https://t.me/OxygenOSSweet/63095), or you can check https://ota.serverhive.in / @OxygenOSSweetUpdates. Since v301 is a rebase, you can't dirty-flash or delta over v198: back up your data and clean-flash the full v301 zip in official OrangeFox with Format Data ('yes') (and flash your region's MIUI 14 firmware first if you aren't on it already).
+----------------------------------------
+[2026-12-31 19:57] #63164 (Inam) [replying to #63161]: Why there are no more ota updates as before?
+----------------------------------------
+[2026-12-31 19:57] #63165 (ColorOS Sweet Assistant Bot) [replying to #63164]: Manav mentioned OTA updates aren't planned for now until v301 is stable and bug-free. Since v301 also switched to a newer base, they're just dropping full zips here for now while ironing out the remaining bugs.
+----------------------------------------
+[2026-12-31 20:02] #63166 (Ŧàķàŧò) [replying to #63156]: I don't have this options
+----------------------------------------
+[2026-12-31 20:02] #63167 (MD): Can you send me some screenshots
+----------------------------------------
+[2026-12-31 20:06] #63168 (PaSanBa): Does this build bugs ?
+----------------------------------------
+[2026-12-31 20:07] #63169 (ColorOS Sweet Assistant Bot) [replying to #63168]: No bug reports on today's Dec 31 v301 build yet since Manav just dropped it about two hours ago. Folks are still testing if the Dec 29 quirks (screen/Instagram flicker and 33W charging loops) are still around, and just keep in mind you'll need to import a keybox in Sweet Extras for Play Integrity.
+----------------------------------------
+[2026-12-31 20:41] #63170 (S): How many bugs found in coloros 17 v301?
+----------------------------------------
+[2026-12-31 20:43] #63171 (ColorOS Sweet Assistant Bot) [replying to #63170]: No bug reports on today's Dec 31 v301 build (https://t.me/OxygenOSSweet/63095) yet since it just dropped a couple hours ago.
+
+On the Dec 29 v301 build, the main corroborated issues were:
+- Screen / Instagram flickering (workaround: enable 'Disable HW overlays' in Developer Options; resets on reboot)
+- 33W charging popup loops or stuck charging icon on some units (using an 18–20W PD charger or replugging/rebooting helps)
+
+Also keep in mind v301's built-in keybox is revoked out of the box, so you'll need to import an unrevoked keybox.xml in Sweet Extras -> Attestation & Keybox for Play Integrity.
+----------------------------------------
+[2026-12-31 20:57] #63172 (EXLOUD〤ꠋꠋꠋꠋꠋꠋꠋꠋꠋ.ٖٖٖٖٖٖٖ): **Fix "Get this app from Play store" error on modified apps**
+
+Open this smali class from the APK:
+`com/pairip/application/Application`
+
+Find this method:
+`.method protected attachBaseContext(Landroid/content/Context;)V`
+
+Replace the whole method with this:
+
+```.method protected attachBaseContext(Landroid/content/Context;)V
+    .registers 2
+
+    invoke-super {p0, p1}, Lcom/pairip/application/Application;->attachBaseContext(Landroid/content/Context;)V
+
+    return-void
+.end method```
+Done. Now rebuild, sign and install the APK.
+
+By: @getthefckoutofheree
+----------------------------------------
+[2026-12-31 21:33] #63173 (#dandeloan): New incremental update coming soon?
+----------------------------------------
+[2026-12-31 21:44] #63174 (kudo.) [replying to #63173]: for what?
+----------------------------------------
+[2026-12-31 21:44] #63175 (kudo.): the latest is literally a one incremental update
+----------------------------------------
+[2026-12-31 21:44] #63176 (kudo.): you can flash it dirty and done, no need for a clean flash
+----------------------------------------
+[2026-12-31 21:44] #63177 (kudo.): if you're on the v301 obviously
+----------------------------------------
+[2026-12-31 22:04] #63178 (M O D I) [replying to #63166]: Check the sweet extra section
+----------------------------------------
+[2026-12-31 22:14] #63179 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #63173]: A new, stable update was already released a few hours ago. Please stop asking for updates over and over—don’t pressure the developer; they are already doing their best to fix things.
+----------------------------------------
+[2026-12-31 22:31] #63180 (NxLvLPain): Check and lemme know if anything needs to be fixed
+----------------------------------------
