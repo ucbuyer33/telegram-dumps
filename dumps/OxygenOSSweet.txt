@@ -45997,3 +45997,16 @@ Buat ikon cas yang masih nyangkut setelah dicabut, di v301 memang masih kejadian
 
 Soal Blur & DPI Sweet Extras yang kadang ke-reset pas reboot, itu kejadiannya tiap kali restart atau acak aja? Kalau ikon cas yang nyangkut di v301 emang udah kejadian di beberapa user dan lagi nunggu perbaikan di build berikutnya.
 ----------------------------------------
+[2026-12-31 00:07] #62847 (Aziz): What is the problem here?
+----------------------------------------
+[2026-12-31 00:09] #62848 (ColorOS Sweet Assistant Bot) [replying to #62847]: Nothing's broken — the top card already says Working, so root is active. That 'Kernel update required' banner only shows up because your Manager build (v3.4.2-400) is slightly newer than the KSU version in the v301 boot image (v3.4.0). Just ignore the warning (don't flash a third-party kernel to clear it) — are su prompts and modules working fine for you?
+----------------------------------------
+[2026-12-31 00:12] #62849 (Aziz): But I want to download some models, and there's no "Models" section or even a "Root Permissions" section.
+----------------------------------------
+[2026-12-31 00:12] #62850 (Aziz): Moduls
+----------------------------------------
+[2026-12-31 00:13] #62851 (ColorOS Sweet Assistant Bot) [replying to #62849]: Ah, that's why — when KernelSU Next throws that 'Kernel update required' banner, it hides the Superuser and Modules tabs because the Manager APK is newer than the KSU version in the v301 boot image (v3.4.0). Uninstall that v3.4.2-400 build and install the standard stable v3.4.2 (or v3.4.0) KernelSU Next Manager APK instead — avoid newer CI builds or API 7+ managers, and both tabs will show up.
+----------------------------------------
+[2026-12-31 00:24] #62852 (Aziz): Thank you very much; the process was successful after installing the 3.4.0 version of KernelSU Next.
+👍👍
+----------------------------------------
