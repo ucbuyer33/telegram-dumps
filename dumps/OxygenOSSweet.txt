@@ -46010,3 +46010,378 @@ Soal Blur & DPI Sweet Extras yang kadang ke-reset pas reboot, itu kejadiannya ti
 [2026-12-31 00:24] #62852 (Aziz): Thank you very much; the process was successful after installing the 3.4.0 version of KernelSU Next.
 👍👍
 ----------------------------------------
+[2026-12-31 05:00] #62853 (GOSPELL) [replying to #62851]: Ui bug on insta , everything else seems to work fine , I have tried mods and orginal insta as well 
+Also screen flickering happens sometimes
+----------------------------------------
+[2026-12-31 05:00] #62854 (ColorOS Sweet Assistant Bot) [replying to #62853]: Yeah, a few other folks on v301 are hitting Insta UI/Reels glitches and random flickering too. Does the flicker happen system-wide or only in Insta/video apps, and does enabling 'Disable HW overlays' in Developer Options (https://t.me/OxygenOSSweet/48115) or switching to 60Hz change anything?
+
+Devs are actively looking into the v301 Insta bug, so if it keeps happening, grab a logcat (`adb logcat -d > logcat.txt` or LogFox with root) right as it glitches and drop the `.txt` here or via `@ColorOSSweetBot` DM.
+----------------------------------------
+[2026-12-31 05:06] #62855 (GOSPELL) [replying to #62854]: System wide
+----------------------------------------
+[2026-12-31 05:06] #62856 (ColorOS Sweet Assistant Bot) [replying to #62855]: Gotcha. Did toggling 'Disable HW overlays' in Developer Options or locking the display to 60Hz stop the flicker at all? Also check if it mostly happens at low brightness or when refresh rates switch, and whether you have any KSU modules active.
+----------------------------------------
+[2026-12-31 05:06] #62857 (GOSPELL) [replying to #62854]: How to turn off hdr in insta
+----------------------------------------
+[2026-12-31 05:07] #62858 (ColorOS Sweet Assistant Bot) [replying to #62857]: Official Instagram on Android usually doesn't have a toggle to turn off HDR playback (if your version has it, it'd be under IG Settings -> Media quality, otherwise only some IG mods expose it in dev options). On the ROM side there's no per-app HDR switch either — toggling 'Disable HW overlays' in Developer Options is the main thing to test, though on v301 a few others mentioned it didn't fix the Insta glitch.
+----------------------------------------
+[2026-12-31 05:11] #62859 (KamuJahat21) [replying to #62853]: Stock kernel or custom?
+----------------------------------------
+[2026-12-31 05:12] #62860 (Va1bhv): Yeah, I have also faced issues on Instagram. Whenever I try to send a reel to anyone, the screen flickers, and the people I can tap to send the reel are missing. I am on the previous stable version, not on the latest one.
+----------------------------------------
+[2026-12-31 05:14] #62861 (ColorOS Sweet Assistant Bot) [replying to #62860]: Missing people in the share sheet is usually an Instagram app bug rather than the ROM, though for the flicker try turning on 'Disable HW overlays' in Developer Options (https://t.me/OxygenOSSweet/48115) and clearing IG cache or trying another IG version. Heads-up if you were thinking of jumping to v301 Stable just for this: folks on v301 are still hitting Insta UI/flicker quirks too while devs look into it. Are you on stock kernel or running any mods?
+----------------------------------------
+[2026-12-31 05:15] #62862 (Va1bhv) [replying to #62861]: Stock
+----------------------------------------
+[2026-12-31 05:15] #62863 (ColorOS Sweet Assistant Bot) [replying to #62862]: Gotcha, stock setup. Try toggling 'Disable HW overlays' in Developer Options to see if the flicker stops, and clear IG cache or test another Instagram version for the missing share-sheet contacts — let us know if that sorts it.
+----------------------------------------
+[2026-12-31 05:17] #62864 (GOSPELL) [replying to #62859]: The ksu kernel mentioned in the pinned message
+----------------------------------------
+[2026-12-31 05:18] #62866 (Rose): Hey there Jogi, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2026-12-31 05:18] #62867 (KamuJahat21) [replying to #62864]: Okay, i also faced same issue on spiteful kernel
+----------------------------------------
+[2026-12-31 05:19] #62868 (GOSPELL) [replying to #62863]: I Did that and it seems it's fixed now 
+But does it messup with brightness or colours  ? I feel like it does ,
+----------------------------------------
+[2026-12-31 05:19] #62869 (ColorOS Sweet Assistant Bot) [replying to #62868]: Yeah, it can — disabling HW overlays changes how the screen handles colors and HDR, so contrast can look a bit flatter or HDR videos won't boost brightness like usual. It can also use slightly more battery, and keep in mind the toggle resets itself whenever you reboot.
+----------------------------------------
+[2026-12-31 05:56] #62870 (Im_not): @ColorOSSweetBot facing too much of charging issue
+----------------------------------------
+[2026-12-31 05:56] #62871 (ColorOS Sweet Assistant Bot) [replying to #62870]: What's happening exactly—slow charging (~5W), 33W disconnect/popup loop, stuck charging icon, or not charging at all?
+
+If you're still on v181, updating to v301 Stable (clean flash with Format Data) is worth doing first since newer builds improved charging stability. For now, try turning off Smart Charging in Battery settings (https://t.me/OxygenOSSweet/48009) and let me know what charger/cable you're using (stock 33W Xiaomi brick or third-party).
+----------------------------------------
+[2026-12-31 05:57] #62872 (Im_not): @ColorOSSweetBot 33 w popups and in the lockscreen and shows battery level while the battery bar shows charging
+----------------------------------------
+[2026-12-31 05:57] #62873 (ColorOS Sweet Assistant Bot) [replying to #62872]: That 33W popup loop and mismatched lockscreen/status bar indicator happens when the 33W handshake keeps resetting — a reboot or replug usually clears the stuck state.
+
+A few quick things to try:
+- Use the original Xiaomi brick + USB-A-to-C cable (and check the USB-C port for lint), or switch to an 18–20W PD charger / powered-off charging if 33W keeps looping
+- Turn off Smart Charging in Battery settings (https://t.me/OxygenOSSweet/48530)
+- Since you're on v181, clean-flashing v301 Stable from https://ota.serverhive.in is worth doing too since charging detection got several fixes in newer builds (though a few folks on v301 still use an 18–20W PD brick if 33W acts up)
+----------------------------------------
+[2026-12-31 05:59] #62874 (Im_not): @ColorOSSweetBot I'm in v301 *update chat context memory*
+----------------------------------------
+[2026-12-31 05:59] #62875 (ColorOS Sweet Assistant Bot) [replying to #62874]: Got it, v301! That 33W popup loop and stuck charging icon is something a few other folks on v301 are hitting too. Did you clean flash v301, and are you on stock kernel or KSU/any modules? Also let me know if the 18-20W PD charger or turning off Smart Charging changes anything for you.
+----------------------------------------
+[2026-12-31 06:00] #62876 (Im_not): @ColorOSSweetBot using a 10w motorola brick rn and it charges normally
+----------------------------------------
+[2026-12-31 06:00] #62877 (ColorOS Sweet Assistant Bot) [replying to #62876]: Yeah that makes sense — 10W or an 18-20W PD brick (or charging powered off) skips the 33W handshake loop hitting v301 right now. That bug is already tracked, though just to rule out anything extra on your setup, are you on stock kernel or using KSU/modules?
+----------------------------------------
+[2026-12-31 06:00] #62878 (Im_not): @ColorOSSweetBot stock kernel
+----------------------------------------
+[2026-12-31 06:00] #62879 (ColorOS Sweet Assistant Bot) [replying to #62878]: gotcha, stock setup then. stick with that 10W brick (or an 18-20W PD / powered-off charge) for now — the v301 33W popup loop and stuck charging icon are already tracked. if the icon ever stays stuck after unplugging, a quick replug or reboot clears it.
+----------------------------------------
+[2026-12-31 06:02] #62880 (Im_not): @ColorOSSweetBot I do faced it formerly in v198 and v199 later I was fixed as 18w and then the loop continues
+----------------------------------------
+[2026-12-31 06:02] #62881 (ColorOS Sweet Assistant Bot) [replying to #62880]: yeah, that 33W quirk has been off-and-on since v198–v202 and popped back up on v301. sticking with the 10W or an 18–20W PD brick (or charging powered off) is the best workaround for now until a future update sorts out 33W charging.
+----------------------------------------
+[2026-12-31 06:06] #62882 (kuraiblade09): @ColorOSSweetBot  any update
+----------------------------------------
+[2026-12-31 06:06] #62883 (ColorOS Sweet Assistant Bot) [replying to #62882]: v301 Stable (Dec 29) is still the latest release, and there's no ETA for the next update yet. You can grab it from @OxygenOSSweetUpdates or https://ota.serverhive.in — just keep in mind moving to v301 requires a clean flash with Format Data.
+----------------------------------------
+[2026-12-31 06:11] #62884 (Jayse) [replying to #62883]: Admin, menurut mu yg mana bagus versi stabil 202 atau 301
+----------------------------------------
+[2026-12-31 06:11] #62885 (ColorOS Sweet Assistant Bot) [replying to #62884]: Tergantung prioritasmu aja bro:
+- v202 lebih matang di base lama dan bebas dari bug baru v301 (kayak Insta Reels black screen/flicker), tapi udah mentok di situ dan nggak dapat update lanjutan.
+- v301 versi resmi terbaru dengan base baru, cuma memang masih ada beberapa bug yang lagi diberesin dev (Insta Reels/flicker, loop 33W / ikon cas nyangkut di sebagian user, plus perlu import keybox.xml baru di Sweet Extras buat Play Integrity).
+
+Kalau di v301 sekarang masih aman dipakai harian, mending stay aja sambil nunggu update berikutnya—lagian turun ke v202 juga tetap wajib clean flash (Format Data).
+----------------------------------------
+[2026-12-31 06:21] #62886 (NxLvLPain): please attach logs when u face any issue
+----------------------------------------
+[2026-12-31 06:25] #62888 (Baraa#404) [replying to #62886]: bro will you interduce ota updates to this rom or it's not possible
+----------------------------------------
+[2026-12-31 06:25] #62889 (NxLvLPain) [replying to #62888]: I can give ota but I want the rom to be bug free
+----------------------------------------
+[2026-12-31 06:26] #62890 (NxLvLPain) [replying to #62889]: Ota is not planned for now
+----------------------------------------
+[2026-12-31 06:26] #62891 (Baraa#404) [replying to #62889]: ok thanks for you hard effort fixing it
+----------------------------------------
+[2026-12-31 06:28] #62892 (Alan) [replying to #62885]: Can you tell me where I can get version 202? I'd like to be on a stable version while v301 becomes more mature.
+----------------------------------------
+[2026-12-31 06:28] #62893 (ColorOS Sweet Assistant Bot) [replying to #62892]: You can check https://ota.serverhive.in or scroll back in @OxygenOSSweetUpdates for the v202 package. Just a heads-up: if you're already on v301 and downgrading to v202, make sure to clean flash with Format Data ('yes') in OrangeFox since dirty flashing an older version will bootloop.
+----------------------------------------
+[2026-12-31 06:35] #62894 (M O D I) [replying to #62889]: A new update resolves the old bug but contains new bug 🌝
+----------------------------------------
+[2026-12-31 06:43] #62896 (Mohammad): latest stable v301 link please?
+----------------------------------------
+[2026-12-31 06:44] #62897 (ABNV) [replying to #62896]: Look at pinned message.
+----------------------------------------
+[2026-12-31 06:44] #62898 (Mohammad): 29 dec ?
+----------------------------------------
+[2026-12-31 06:45] #62899 (ABNV) [replying to #62898]: Sure
+----------------------------------------
+[2026-12-31 06:49] #62900 (Shawon): Which one is most stable version? Now I am in v202
+----------------------------------------
+[2026-12-31 06:50] #62901 (ColorOS Sweet Assistant Bot) [replying to #62900]: If v202 is running well for you, stay put — it's the most mature/stable build on the older base. v301 Stable (Dec 29) is the latest release on the newer base, though some folks are still hitting Insta Reels/flicker quirks, 33W charging popup/stuck icon issues, and needing a fresh keybox.xml import for Play Integrity (plus jumping to v301 requires a clean flash with Format Data).
+----------------------------------------
+[2026-12-31 06:50] #62902 (~rudra© ™ (remind for study)) [replying to #62901]: Which base does v301 use
+----------------------------------------
+[2026-12-31 06:51] #62903 (ColorOS Sweet Assistant Bot) [replying to #62902]: v300 was rebased on OnePlus 12 (ColorOS 17, Dec 2026 patch) and v301 betas tested an OP15 base, though I don't have the Dec 29 v301 Stable changelog in front of me to confirm which one it settled on. Check the v301 post in @OxygenOSSweetUpdates or Settings -> About device to see the exact base.
+----------------------------------------
+[2026-12-31 06:51] #62904 (~rudra© ™ (remind for study)) [replying to #62903]: Which base did v202 use
+----------------------------------------
+[2026-12-31 06:52] #62905 (ColorOS Sweet Assistant Bot) [replying to #62904]: Don't have the exact base version for v202 in my notes — since you're already on v202, check Settings -> About device or the v202 release post in @OxygenOSSweetUpdates. All that's in recent dev posts is that v300 rebased onto the newer OnePlus 12 CPH2573_17.0.2.300 base.
+----------------------------------------
+[2026-12-31 06:52] #62906 (~rudra© ™ (remind for study)) [replying to #62905]: Ok, how does a port from a device with 8 series cpu run so well on snapdragon 732g? What fixes or features were removed to make this port so smooth
+----------------------------------------
+[2026-12-31 06:53] #62907 (ColorOS Sweet Assistant Bot) [replying to #62906]: Can't really share the under-the-hood porting details or what was tweaked to make it run like that, sorry! Just glad it's running smooth for you on v202 — let me know if you ever run into any bugs or need help with anything on the ROM.
+----------------------------------------
+[2026-12-31 06:53] #62908 (~rudra© ™ (remind for study)) [replying to #62907]: Were there any features removed from the oneplus 12 rom to make it smooth on a snapdragon 732g
+----------------------------------------
+[2026-12-31 06:53] #62909 (ColorOS Sweet Assistant Bot) [replying to #62908]: We don't share internal implementation details or repo specifics here, sorry! If you're running into a bug on the ROM, drop your build version and what's happening and I'll help you out.
+----------------------------------------
+[2026-12-31 07:20] #62910 (kuraiblade09): Could you please add a feature that allows live alerts to remain permanently displayed on the screen?
+----------------------------------------
+[2026-12-31 07:20] #62911 (kuraiblade09): Asking if possible
+----------------------------------------
+[2026-12-31 07:43] #62913 (GOSPELL) [replying to #62909]: How to get logs for that screen flickering and insta bug ?
+----------------------------------------
+[2026-12-31 07:44] #62914 (ColorOS Sweet Assistant Bot) [replying to #62913]: Keep "Disable HW overlays" turned off so the Insta bug/flicker actually triggers while you capture, then grab it either on-device (since you're on KSU) or via PC:
+- On-device: use LogFox/MatLog and grant it root in KSU Manager so it captures system logs, reproduce the bug, and save the log — or run `su -c "logcat -d > /sdcard/logcat.txt"` and `su -c "dmesg > /sdcard/dmesg.txt"` in Termux right after it happens.
+- Via PC: run `adb logcat -d > logcat.txt` right after reproducing it.
+
+Drop the `.txt`/`.log` file here (or DM `@ColorOSSweetBot`) and mention your exact build + any active KSU modules.
+----------------------------------------
+[2026-12-31 07:47] #62915 (Sweet _Destroyer): 
+[Attachment: Starlight-LeicaCamera-5.3-ColorOS17-Stable-KSU-r52.zip (240.0 MB)]
+----------------------------------------
+[2026-12-31 07:50] #62916 (Jayse) [replying to #57975]: How do I turn off this animation, bro?
+----------------------------------------
+[2026-12-31 07:51] #62917 (ColorOS Sweet Assistant Bot) [replying to #62916]: Can't see that older post from here — which animation is it (or can you re-drop the screenshot/clip)? Let me know what build you're on too so I can tell you where the toggle is, if there is one.
+----------------------------------------
+[2026-12-31 07:51] #62918 (Mihir) [replying to #62915]: Module or apk
+----------------------------------------
+[2026-12-31 07:51] #62919 (Sweet _Destroyer) [replying to #62918]: Module hai
+----------------------------------------
+[2026-12-31 07:57] #62920 (Mihir): What is this
+----------------------------------------
+[2026-12-31 07:58] #62921 (Nino) [replying to #62920]: Clear data of camera app
+----------------------------------------
+[2026-12-31 07:59] #62922 (Mihir) [replying to #62921]: Still same
+----------------------------------------
+[2026-12-31 07:59] #62925 (Nino) [replying to #62920]: @ManavR_1 you need to see this
+----------------------------------------
+[2026-12-31 08:01] #62926 (ColorOS Sweet Assistant Bot) [replying to #62922]: Can't view videos from here — what's happening in the camera? Also, did you flash that Starlight Leica module from earlier or is this on the stock camera? Third-party Leica ports aren't supported on ColorOS and can break things, so let us know your build and whether that module is active.
+----------------------------------------
+[2026-12-31 08:02] #62927 (Sweet _Destroyer) [replying to #62920]: Ksu flash kar
+----------------------------------------
+[2026-12-31 08:06] #62933 (Sweet _Destroyer): Working fine all things
+----------------------------------------
+[2026-12-31 08:10] #62935 (Sweet _Destroyer) [replying to #62934]: Oh steady mode one issue 😭
+----------------------------------------
+[2026-12-31 08:38] #62936 (Va1bhv) [replying to #62934]: GPU 99 %🙆
+----------------------------------------
+[2026-12-31 08:41] #62937 (Sweet _Destroyer) [replying to #62936]: Real ai upscaling
+----------------------------------------
+[2026-12-31 08:45] #62938 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #62920]: do you change the kernel?
+----------------------------------------
+[2026-12-31 08:48] #62939 (Mihir): Kernel su
+----------------------------------------
+[2026-12-31 08:56] #62940 (Sweet _Destroyer) [replying to #62926]: ColorOS 17 Stable (.301) — sweet/sweetin
+Starlight Leica Camera 5.3 r52 — Live HAL Bug Report
+Android 17 | KernelSU root | SELinux Enforcing
+
+P0-1: STEADY EIS FLICKER
+Pipeline: VideoSuperEIS3PreviewEIS2, 30 FPS, EIS ON
+Normal video, EIS OFF: zero sensor/timeout errors in 3s.
+Steady ON: 101 acceleration errors, 101 gravity errors, 7 recording timeouts in 3s.
+During actual flicker: 154 acceleration errors, 154 gravity errors, 11 recording timeouts in 5s. Graphics errors: 0.
+
+HAL logs:
+[VIDHANCE] No Acceleration found at 35681323364
+[VIDHANCE] Unexpected gravity vector: norm=0
+[VIDHANCE] Process timeout for stream RECORDING
+[VIDHANCE] getEvents(): Returned 0 sensor samples: Sample history too old
+
+Both LSM6DSO gyro and accelerometer provide valid ~100 Hz readings. Camera timestampSource=REALTIME. Evidence suggests VIDHANCE timestamp conversion mismatch (~3.4s, inferred units; exact root cause not yet proven).
+Please check VIDHANCE sensor timebase conversion, timestamp offset, sample buffering, and EIS HAL synchronization. Preserve existing working orientation/horizon behavior.
+
+P0-2: DUAL VIDEO BLACK SCREEN / AUTO CLOSE
+Rear ID0 and front ID1 both open. Rear frames arrive. Front device remains UNCONFIGURED:
+Request ID counter: 0
+No output streams configured
+No input stream configured
+Latest frame metadata: Not allocated
+
+13:59:21 CameraService: Client for camera ID 0 evicted due to device status change from HAL
+13:59:21 CameraService: Client for camera ID 1 evicted due to device status change from HAL
+13:59:21 All 9 camera IDs disappear
+13:59:31 CameraProviderManager: Camera provider legacy/0 ready with 9 camera devices
+
+Please investigate front+rear concurrent stream support, session configuration, native provider shutdown/watchdog and recovery. This ~10s provider outage also explains intermittent Can't connect to camera. App-side handling requires separate fix.
+
+P1-3: FRONT PORTRAIT BLUR / BEAUTY
+getBokehFrontCameraId(): #init() failed, roleId=81
+xiaomi.bokeh.enabled=1
+xiaomi.beauty.skinSmoothRatio=98
+Front camera ID1 opmode NORMAL(0), live blur effect absent. Beauty visually uncertain.
+Rear portrait works. Please inspect capability/role mapping and front segmentation/bokeh pipeline. Do not touch working rear portrait.
+
+P1-4: NATIVE VIDEO FILTERS / SMEARING
+Leica BW HC filter ID 132 selected and read back:
+xiaomi.videofilter.filterApplied=132
+com.xiaomi.node.mifilter.SupportedFeature=1
+com.xiaomi.node.mifilter.CurrentMode=0
+com.xiaomi.node.mifilter.ProcessedFrameNumber=239
+com.xiaomi.node.mifilter.FrameDimension=[1920,1080]
+com.xiaomi.capabilities.MasterFilter.quality is not defined
+CAM_ComponentConfigVideoQuality: reset invalid value 8
+CamX: Fence failure for output port 9
+CamX: Reporting a buffer error to the framework
+CamX: Client trying to use after releasing the ImageBuffer
+
+Both preview and saved video lack filter effect; recorded image exhibits severe blur/ghosting/smearing. Buffer errors observed during mode changes/flush; exact clip correlation still pending. Verify native filter, resolution negotiation, stride/color format, temporal NR and buffer lifetime.
+
+P2-5: PHOTO HDR
+xiaomi.hdr.enabled=0
+xiaomi.hdr.hdrChecker.enabled=1
+xiaomi.hdr.hdrChecker.status=1
+isMultipleRawHdrSupported: hdrType=-1
+no supportMfHdrQuickShot
+Latest capture metadata: Hdr=normal
+HDR checker active but actual HDR fusion not confirmed. Please verify manual and auto HDR separately.
+
+P2-6: VIDEO HDR — FRONT AND REAR
+isVideoHDR10Supported: false, because tag undefined
+isCurrentDeviceSupportHdr10 AVAILABLE_CONFIGURATIONS is not defined
+com.xiaomi.capabilities.videoHdr.quality is not defined
+isVideoHdrModeSupported mSupportedArray {}
+Front HDR10VideoMode=0, SDR/sRGB.
+Please check genuine 10-bit sensor/HAL output and encoder profiles. Don't fake HDR capabilities or force unsupported tags.```
+----------------------------------------
+[2026-12-31 08:56] #62941 (Sweet _Destroyer) [replying to #62926]: ```WORKING / PRESERVE:
+Normal rear video, 0.6x actual ultrawide ID4 (1.65mm focal length), rear portrait, LOG (user observation), existing Steady orientation behavior, AI scene enhancement (user observation).
+
+APK-side work (our next build, not ROM developer's responsibility):
+- Custom LUT live preview and independent Apply LUT to Capture switch, no compulsory duplicate outputs.
+- AI photo enhance: adaptive contrast, natural color, crisp sharpness.
+- Auto-renaming settings with collision-safe names.
+
+No HAL/ROM patches were applied during diagnostics.```
+----------------------------------------
+[2026-12-31 08:56] #62942 (ColorOS Sweet Assistant Bot) [replying to #62940]: Third-party Leica/MIUI camera ports aren't supported on ColorOS, so we can't forward bugs from the Starlight Leica module to the dev — Shravan only maintains the stock Oplus camera (https://t.me/OxygenOSSweet/50881) and recommends GCam alongside it. If you run into any issues on the stock camera without the module active, let us know.
+----------------------------------------
+[2026-12-31 08:58] #62943 (Sweet _Destroyer) [replying to #62942]: No hal things so I can't fix cam
+----------------------------------------
+[2026-12-31 08:58] #62944 (ColorOS Sweet Assistant Bot) [replying to #62943]: Gotcha, yeah — the ROM isn't going to be adjusted for third-party Leica/MIUI camera ports since only the stock Oplus camera and GCam are supported here. For steady video, best bet is just sticking to stock cam or GCam.
+----------------------------------------
+[2026-12-31 09:12] #62946 (Va1bhv) [replying to #62937]: Ohh daim
+----------------------------------------
+[2026-12-31 09:53] #62947 (Ronak) [replying to #62915]: Can you share steps or small video for installing this can?
+----------------------------------------
+[2026-12-31 11:11] #62948 (Shaqline) [replying to #62947]: Ksu module bro, just flash
+----------------------------------------
+[2026-12-31 11:54] #62949 (Dhruvv) [replying to #62886]: Bro battery saver won't turn off haptics
+----------------------------------------
+[2026-12-31 11:55] #62950 (ColorOS Sweet Assistant Bot) [replying to #62949]: ColorOS battery saver doesn't always cut off haptics or disable blur across every part of the UI (especially if Blur is enabled in Sweet Extras), so part of that is just normal Power Saving Mode behavior. Which build are you on (v301 or v202), and are you using regular Power Saving Mode? If you want to save extra battery in the meantime, try disabling Blur in Sweet Extras and turning off touch vibration manually.
+----------------------------------------
+[2026-12-31 11:57] #62951 (Dhruvv) [replying to #62950]: V301 latest 
+It turns off blur at several aspects which is kinda good...
+----------------------------------------
+[2026-12-31 11:57] #62952 (ColorOS Sweet Assistant Bot) [replying to #62951]: Gotcha, yeah — partial blur removal is just normal Power Saving Mode behavior on v301, which is actually a nice balance. If you want haptics completely off while on battery saver though, you'll just have to toggle touch vibration off manually in Sound settings.
+----------------------------------------
+[2026-12-31 11:57] #62953 (Jayse) [replying to #62820]: @ColorOSSweetBot apakah ini aman untuk dipasang, dan pasang lewat apa?
+----------------------------------------
+[2026-12-31 11:57] #62954 (ColorOS Sweet Assistant Bot) [replying to #62953]: Itu modul root, jadi pasangnya lewat KernelSU Next Manager (tab Modules), bukan lewat OrangeFox — dan khusus buat v301 aja.
+
+Soal aman atau nggaknya: itu mod pihak ketiga buatan member, jadi nggak resmi dan nggak didukung dev (use at your own risk). Kalau kamu masih stock non-root di v301 atau pengen sistem tetap stabil tanpa risiko bug baterai/aplikasi sistem, mending skip aja.
+----------------------------------------
+[2026-12-31 11:57] #62955 (Dhruvv) [replying to #62952]: I have to do this every time?? 
+Haptics are automatically turned off in official coloros
+----------------------------------------
+[2026-12-31 11:58] #62956 (ColorOS Sweet Assistant Bot) [replying to #62955]: Yeah, unfortunately if v301's Power Saving Mode isn't cutting haptics automatically like official ColorOS does, toggling touch vibration off manually is the only workaround right now. Haven't seen anyone else bring this one up yet, so it looks like a small quirk on the v301 base—annoying to do manually every time, I know.
+----------------------------------------
+[2026-12-31 11:58] #62957 (Dhruvv) [replying to #62956]: Yeah because not everyone noticed that
+----------------------------------------
+[2026-12-31 11:58] #62958 (ColorOS Sweet Assistant Bot) [replying to #62957]: True, it's a subtle one—most people probably just overlook it or already keep touch vibration off.
+----------------------------------------
+[2026-12-31 12:04] #62959 (🅼🅰🆇🅼🅰🆇🅸🅼) [replying to #62953]: It's secure and it's a module ksu
+----------------------------------------
+[2026-12-31 12:19] #62960 (Sweet _Destroyer) [replying to #62947]: Noob ?
+----------------------------------------
+[2026-12-31 12:19] #62961 (Sweet _Destroyer): What step ?? Flash in ksun or use miui
+----------------------------------------
+[2026-12-31 12:28] #62962 (Mihir): I have not rooted
+----------------------------------------
+[2026-12-31 12:28] #62963 (b1tzdr3): Does v202 more bug free than v301 latest?
+----------------------------------------
+[2026-12-31 12:29] #62964 (ColorOS Sweet Assistant Bot) [replying to #62962]: Even without root, apps like FamApp can trigger that if Developer Options / USB debugging are turned on or if Play Integrity is failing (on v301 Stable, the built-in keybox is currently revoked out of the box).
+
+Try this first:
+1. Turn off Developer Options and USB debugging.
+2. Open Settings -> Accessibility -> Sweet Extras -> Attestation & Keybox and import an unrevoked keybox.xml (leave pif.prop as-is if you're on v301).
+3. Clear data for FamApp, Google Play Store, and Play Services, then reboot.
+
+Also, you mentioned "Kernel su" earlier — if you flashed a KSU boot image or still have KSU Manager/traces around, FamApp will catch that too. Which build are you on?
+----------------------------------------
+[2026-12-31 12:29] #62965 (ColorOS Sweet Assistant Bot) [replying to #62963]: Yeah, v202 is currently the more settled, bug-free option on the older base — though it's end-of-line and won't get further updates.
+
+v301 Stable (Dec 29) brings the newer base, but still has a few known bugs being worked on (Instagram/Reels glitches & screen flickering, 33W charging popup/stuck icon quirks on some units, plus needing a fresh keybox.xml import for Play Integrity). If you just want maximum stability right now, stick to v202.
+----------------------------------------
+[2026-12-31 12:33] #62966 (Mihir) [replying to #62964]: Still nit working
+----------------------------------------
+[2026-12-31 12:33] #62967 (ColorOS Sweet Assistant Bot) [replying to #62966]: Which build are you on (v301 or v202), and is Play Integrity actually passing in an integrity checker right now?
+
+A couple quick things to check:
+- Make sure you imported an unrevoked keybox.xml in Sweet Extras -> Attestation & Keybox (if on v301), cleared data for FamApp, Play Store, and Play Services, and rebooted.
+- Saw you mention "Kernel su" earlier — if you do have a KSU boot image flashed (even without granting root), FamApp can still detect it unless you're on the stock non-root boot or hiding it properly.
+----------------------------------------
+[2026-12-31 12:33] #62968 (Mihir): V301
+----------------------------------------
+[2026-12-31 12:34] #62969 (ColorOS Sweet Assistant Bot) [replying to #62968]: Got it, v301. Since v301's built-in keybox is revoked right now, check what a Play Integrity checker app shows (Basic/Device/Strong) and confirm you imported an unrevoked keybox.xml in Sweet Extras -> Attestation & Keybox, cleared data for FamApp/Play Store/Play Services, and turned off Developer Options. Also saw you mention KernelSU earlier — are you on the stock non-root boot image, or did you flash a KSU boot?
+----------------------------------------
+[2026-12-31 12:35] #62970 (Mihir): Dev is off
+----------------------------------------
+[2026-12-31 12:36] #62971 (ColorOS Sweet Assistant Bot) [replying to #62970]: Strong Integrity is passing and Dev Options is off, so Play Integrity isn't the blocker. Did you flash a KSU boot image or have KernelSU Manager installed (saw you mention KernelSU earlier)? Apps like FamApp scan for manager APKs, leftover root/recovery folders in Internal Storage, or cache the old failure—try clearing FamApp's data (or reinstalling it), removing any KSU/root manager apps if you're non-root, and check if it lets you in.
+----------------------------------------
+[2026-12-31 12:36] #62972 (Mihir): No root i have reforge kernel
+----------------------------------------
+[2026-12-31 12:37] #62973 (b1tzdr3) [replying to #62965]: Okay, does v202 have good ram management? I only have 6gb ram variant
+----------------------------------------
+[2026-12-31 12:37] #62974 (ColorOS Sweet Assistant Bot) [replying to #62973]: Yeah, v202 handles 6GB models pretty well — v198 specifically added memory management optimizations for 6GB variants and v199 unlocked full animations on them. Just keep RAM Expansion turned off and go easy on Blur in Sweet Extras if you want the smoothest multitasking with minimal background kills.
+----------------------------------------
+[2026-12-31 12:37] #62975 (b1tzdr3) [replying to #62974]: Do you have link for v202 so i can clean flash?
+----------------------------------------
+[2026-12-31 12:38] #62976 (ColorOS Sweet Assistant Bot) [replying to #62975]: You can check https://ota.serverhive.in or @OxygenOSSweetUpdates for the v202 package.
+
+When you clean flash, use official OrangeFox (https://orangefox.download/device/sweet): Format Data ('yes') -> Reboot Recovery -> flash your region's MIUI 14 firmware (V14.0.2.0.TKFMIXM for sweet or V14.0.1.0.TKFINXM for sweetin; skip if you're already on v202+) -> flash the v202 zip -> Format Data ('yes') again -> reboot and give first boot 3-10 mins.
+----------------------------------------
+[2026-12-31 12:38] #62977 (ColorOS Sweet Assistant Bot) [replying to #62972]: Reforge isn't supported on ColorOS, and custom kernels often trip strict apps like FamApp even without root enabled (plus they can cause other bugs). Dirty-flash the full v301 ROM zip in OrangeFox to revert to the stock kernel, uninstall any KSU manager app if it's still there, clear FamApp's data, and test again.
+----------------------------------------
+[2026-12-31 12:38] #62978 (Dhruvv): Around 20% is too high... 
+It should be around 12% with similar settings.
+----------------------------------------
+[2026-12-31 12:39] #62979 (Mihir): Then which kernel, stock kernel has cjarging issur
+I have refore oem kernel
+----------------------------------------
+[2026-12-31 12:39] #62980 (ColorOS Sweet Assistant Bot) [replying to #62978]: Deep sleep looks solid at ~98% (1.36%/h idle), so nothing's keeping it awake off-screen — ~20%/h active drain on Wi-Fi/airplane mode is definitely steep though. What's topping the App Usage tab there, and are you on stock kernel or running KSU/any modules on v301? Also if it's a fresh v301 flash, try turning off RAM Expansion, Sweet Extras Blur, Lift to Wake, and Air Gestures, and give it a full 100% charge (+20–30 min plugged in) to settle/calibrate.
+----------------------------------------
+[2026-12-31 12:39] #62981 (M O D I): @ManavR_1 push it 🥀
+----------------------------------------
+[2026-12-31 12:40] #62982 (Dhruvv) [replying to #62980]: Stock
+----------------------------------------
+[2026-12-31 12:40] #62983 (ColorOS Sweet Assistant Bot) [replying to #62982]: Gotcha, stock v301. Check that App Usage tab right next to Stats (or drop a screenshot of it) so we can see what's actually pulling ~20%/h — stuff like Chrome, Instagram/Reels, or 120Hz at high brightness can easily push active drain up there. Also seeing 4516 mAh learned capacity there, so if you haven't calibrated since flashing, try charging to 100% and leaving it plugged in for an extra 20–30 mins alongside disabling RAM Expansion, Blur in Sweet Extras, and Lift to Wake.
+----------------------------------------
+[2026-12-31 12:40] #62984 (ColorOS Sweet Assistant Bot) [replying to #62979]: There's no supported third-party kernel for ColorOS — only the stock kernel (or the official v301 KSU-Next boot image if you root) is supported, and custom kernels like Reforge are exactly what trip strict apps like FamApp. For the v301 charging issue on stock, try turning off Smart Charging in Battery settings if it's stuck slow, or use a lower-wattage brick (10W or 18-20W PD) / charge powered off if you're hitting the 33W popup loop while Shravan works on fixing it.
+----------------------------------------
+[2026-12-31 12:45] #62985 (b1tzdr3) [replying to #62976]: Can't find v202 version
+----------------------------------------
+[2026-12-31 12:45] #62986 (ColorOS Sweet Assistant Bot) [replying to #62985]: If ota.serverhive.in is only showing v301 right now, try searching @OxygenOSSweetUpdates for "v202" or "202" to pull up the older release post. Some older links got cycled out after v301 dropped though — if that post's link is dead too, drop a quick ping in chat to see if someone or @Shra1V32 still has a working v202 link handy (I don't have a direct mirror on me).
+----------------------------------------
+[2026-12-31 12:47] #62987 (b1tzdr3): Can anyone share v202 full install?
+----------------------------------------
+[2026-12-31 12:57] #62988 (Mihir): @ColorOSSweetBot where there any bugs on 25th december build
+----------------------------------------
+[2026-12-31 12:57] #62989 (ColorOS Sweet Assistant Bot) [replying to #62988]: I don't have exact notes for a Dec 25 build specifically—right around then were the early v300 alpha (Dec 23) and the v301 betas before v301 Stable dropped on Dec 29. Those v301 betas had rough edges like screen-off gestures not working, FM radio speaker mode missing, brief black screen/dialer lag on call end, plus the same 33W charging quirks.
+
+If you're looking to switch off v301 Stable to avoid the 33W charging bug, an older v301 beta won't really solve it (and downgrading requires a clean flash with Format Data anyway). The most settled bug-free option is v202 on the older base, though older download links have mostly cycled out.
+----------------------------------------
+[2026-12-31 13:11] #62990 (b1tzdr3): What version before v202?
+----------------------------------------
+[2026-12-31 13:12] #62991 (ColorOS Sweet Assistant Bot) [replying to #62990]: Right before v202 were v200, v199, and v198 — v198/v199 brought the 6GB RAM and animation optimizations, and v200 updated Play Integrity. Try searching @OxygenOSSweetUpdates for those if you can't find v202, though some older download links got rotated out after v301 dropped.
+----------------------------------------
+[2026-12-31 13:24] #62992 (Ronak) [replying to #62948]: Thnx for replying
+----------------------------------------

@@ -15987,3 +15987,50 @@ stop spamming ai projects
 ----------------------------------------
 [2026-12-31 00:32] [General] #17376 (walking) [replying to #17333]: this kernel suitable for hyperos 4 global v1
 ----------------------------------------
+[2026-12-31 04:54] [General] #17377 (Roshan): Calling not working please help
+----------------------------------------
+[2026-12-31 12:42] [General] #17379 (💢Rusher___aadi_07💢) [replying to #17378]: Bro give its features screenshot please
+----------------------------------------
+[2026-12-31 13:06] [General] #17380 (Νικ): https://t.me/hyperos_updatess
+----------------------------------------
+[2026-12-31 13:06] [General] #17381 (Νικ): 🚀 **HyperOS 4.1 R8 | Android 17 (Stable)**
+📱 **Device:** Redmi Note 10 Pro (`sweet` / `sweetin`)
+👤 **Port by:** nik
+📦 **File:** `hyper_os_4.0.100.1_stable_r8.zip`
+📏 **Size:** 4.14 GB (`4,141,782,417` bytes)
+🔐 **SHA-256:** `93460ec4e588b1bdefd31b57f25d37c03ae73f0f0f6f346325d933d6c16fd8ec`
+🔄 **How to Update:**
+• Coming from **R7**: Just flash the ZIP in recovery (**no wipe** needed). Always back up your data first!
+• Clean install: Format Data (`yes`) after flashing.
+🔧 **WHAT'S FIXED**
+• **Auto-Brightness:** Fixed brightness jumping to wrong levels after exiting Always-On Display; the slider now works reliably at all times.
+• **Super Wallpapers & AOD:** Downloading, installing, and applying Super Wallpapers works properly—and the planet now stays visible on Always-On Display!
+• **Themes (Dynamic Video Wallpapers):** Fixed the __"Couldn't export"__ error when setting your own video as live wallpaper (works with 4K videos too).
+• **Camera in 3rd-Party Apps:** Fixed camera crashes when recording video inside messengers, browsers, and other third-party apps.
+• **Sound Settings:** Fixed crash when opening Headphones, Dolby Atmos, and Equalizer settings.
+• `sweetin`** (Indian Variant) Battery Drain:** Stopped the system from searching 19 times/sec for the missing NFC chip.
+• **Connectivity & Wakelocks:** Fixed Bluetooth, mobile data, and Wi-Fi calling wakelock permissions so connections stay reliable in standby.
+• **Settings & System:** Restored **Google** and **Xiaomi HyperAI** in Settings, and cleaned up log errors in About Phone, Charging Animation, and Notifications.
+⚡️ **PERFORMANCE & SMOOTHNESS**
+• **Smoother Unlock:** Cut skipped frames in the first 8 seconds after unlocking in half (`30` vs `64`).
+• **Ultra-Fast First Boot & Updates:** Pre-compiled **52 system apps**, cutting first-boot app optimization from `54s` down to `~10s`, update boot from `47s` to `34s`, and eliminating post-update background compilation lag.
+• **Fast Normal Boot:** Cold boot animation finishes in `~28s`.
+• **Silky Control Center & Notifications:** Reduced delayed frames to just `0–2%` (down from `8–38%`).
+• **Debloated:** Removed **397 MB** of unused duplicate system apps.
+🆕 **NEW & CHANGED**
+• **GetApps Integrated:** Restored Xiaomi's app store as a system app (required for Super Wallpapers to download/install). Auto-updates are disabled by default.
+• **Expanded On-Device AI:** Added CPU-compatible HyperAI components (privacy mosaic/blocking in Screenshot Editor, Calendar AI, and AI app).
+• **Removed Bloat:** Stripped Wallpaper Carousel, PowerInsight, and unused newer-chip Bluetooth services.
+✋ **UNTOUCHED**
+• Launcher and all blur effects remain identical to R7.
+• **SELinux:** Enforcing (R7 kernel & vendor).
+• **4K 30fps Video:** Works as before (no 4K EIS, as `sweet` camera HAL supports EIS up to 1080p).
+🧪 **PLEASE TEST & REPORT**
+• **SIM / Calls / Mobile Data / VoLTE**
+• `sweetin`** Users:** Standby battery life & please share a screenshot if you still see green tint in the camera viewfinder.
+• **"Tap to block out private information"** inside the Screenshot Editor.
+• **Double Tap to Wake.**
+• **APK Install from Downloads App:** One user reported tapping an APK inside the built-in Downloads app does nothing (works fine via file managers)—let us know if you reproduce it and which app you used!
+⚠️ **IMPORTANT WARNING:**
+Do **NOT** update **Camera, Security, Themes, or SystemUI / System Interface** through GetApps! Store updates are meant for newer devices and will overwrite the custom fixes made for `sweet`.
+----------------------------------------
