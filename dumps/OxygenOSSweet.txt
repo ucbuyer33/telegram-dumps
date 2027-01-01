@@ -46843,3 +46843,93 @@ By: @getthefckoutofheree
 ----------------------------------------
 [2026-12-31 22:31] #63180 (NxLvLPain): Check and lemme know if anything needs to be fixed
 ----------------------------------------
+[2026-12-31 23:26] #63181 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63180]: fps meter doesn't work after update, but system meter work, it's doesn't work b4
+----------------------------------------
+[2026-12-31 23:27] #63183 (ColorOS Sweet Assistant Bot) [replying to #63181]: Yeah, both the Game Assistant dial and the floating pill are reading 0 fps there while CPU/GPU % look normal. Quick checks so we can narrow it down:
+- Did you clean flash today's Dec 31 v301 build or dirty flash over Dec 29, and are you on stock non-root?
+- Does it stay stuck at 0 once you're actually in-match too (not just the loading screen)?
+----------------------------------------
+[2026-12-31 23:27] #63184 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63183]: over 29 date
+----------------------------------------
+[2026-12-31 23:27] #63185 (ColorOS Sweet Assistant Bot) [replying to #63184]: Gotcha, dirty-flashed over Dec 29. Dirty flashing between v301 builds isn't officially guaranteed trouble-free yet, though try clearing app data for Games / Game Assistant first and test once you're actually in a match (not just the loading screen). If it still stays stuck at 0 fps in-game, let us know if you're on stock non-root or running KSU/modules.
+----------------------------------------
+[2026-12-31 23:54] #63186 (اسماعيل) [replying to #63095]: what is compatible ksu build for latest build
+----------------------------------------
+[2026-12-31 23:56] #63187 (ColorOS Sweet Assistant Bot) [replying to #63186]: Use the 128 MB KSU-Next boot image from Manav's Dec 31 post (https://t.me/OxygenOSSweet/63095) — don't use third-party kernels or older boot images. Pair it with KernelSU Next Manager v3.4.0 or standard v3.4.2 (skip newer v3.4.2-400 or CI builds, as those throw a 'Kernel update required' banner and hide the Superuser/Modules tabs).
+----------------------------------------
+[2026-12-31 23:59] #63188 (NEBULOSO): Has karnelsu for ROM Resurrected Remix
+----------------------------------------
+[2027-01-01 02:01] #63189 (Ufone) [replying to #63095]: Dirty flash on 301 previous version?
+----------------------------------------
+[2027-01-01 02:02] #63190 (ColorOS Sweet Assistant Bot) [replying to #63189]: Official rule for v301 is still a clean flash with Format Data ('yes'), even from an earlier v301 build, since Manav hasn't confirmed dirty flashing Dec 31 over Dec 29 is trouble-free. A couple of folks here have dirty-flashed the full zip over Dec 29 anyway, so if you risk it, back up first (and disable any root modules beforehand), otherwise clean flash is the safe bet.
+----------------------------------------
+[2027-01-01 02:25] #63192 (Rose): Hey there Tedd, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2027-01-01 03:10] #63195 (Jax) [replying to #63190]: After right swipe in QS for control centre haptic work ??
+
+It works on the left side swipe for notification that works.
+----------------------------------------
+[2027-01-01 03:10] #63196 (ColorOS Sweet Assistant Bot) [replying to #63195]: Haven't seen anyone else bring that up yet—not sure if ColorOS just skips haptics on the Control Centre pull-down or if it's actually missing on v301. Are you on today's Dec 31 build or still on Dec 29? Curious if other folks on Dec 31 see the same thing on the right swipe.
+----------------------------------------
+[2027-01-01 03:24] #63197 (Dhruvv) [replying to #63195]: That too sometimes only 😅
+----------------------------------------
+[2027-01-01 03:24] #63198 (Dhruvv) [replying to #63196]: I reported it too 
+You forgot
+----------------------------------------
+[2027-01-01 03:24] #63199 (ColorOS Sweet Assistant Bot) [replying to #63198]: Haha my bad, slipped past me! Good to know it's not just Jax then—and interesting that even the left-side notification swipe only triggers haptics intermittently for you. Are you seeing that on today's Dec 31 build too, or still on Dec 29?
+----------------------------------------
+[2027-01-01 03:25] #63200 (Dhruvv) [replying to #63199]: I'm on 29 dec, 
+Not on latest
+----------------------------------------
+[2027-01-01 03:25] #63201 (ColorOS Sweet Assistant Bot) [replying to #63200]: Gotcha, still on the Dec 29 build. If you end up moving to the Dec 31 v301 build (https://t.me/OxygenOSSweet/63095), let us know if the Control Centre swipe haptic is still missing there—curious to see if folks on Dec 31 notice the same.
+----------------------------------------
+[2027-01-01 03:28] #63202 (Dhruvv) [replying to #63095]: @ColorOSSweetBot  does he means at screen off??
+----------------------------------------
+[2027-01-01 03:28] #63203 (ColorOS Sweet Assistant Bot) [replying to #63202]: Which line in Manav's post are you referring to? Quote or paste that part here so I don't guess wrong.
+----------------------------------------
+[2027-01-01 03:28] #63204 (Dhruvv) [replying to #63203]: Fixed the brief green line flash when powering off
+----------------------------------------
+[2027-01-01 03:28] #63205 (ColorOS Sweet Assistant Bot) [replying to #63204]: Hard to say for sure from the wording alone — literally it says powering off the phone, though folks sometimes mean screen-off too (there's been that brief line flash when locking the screen on older builds). Haven't seen anyone confirm yet on the Dec 31 build whether the screen-off flash is gone too, so if you flash it, let us know.
+----------------------------------------
+[2027-01-01 03:28] #63206 (Ronak) [replying to #63193]: How till 2030?
+----------------------------------------
+[2027-01-01 03:31] #63207 (Jayse): @ColorOSSweetBot saat cas di cabut ikon batre masih terdeteksi cas
+----------------------------------------
+[2027-01-01 03:31] #63208 (ColorOS Sweet Assistant Bot) [replying to #63207]: Coba colok-cabut sebentar atau reboot dulu buat ngilangin ikon cas yang nyangkut. Sekarang di build versi berapa, pakai charger 33W bawaan, dan masih pakai kernel bawaan? Di bawah v199 itu bug lama yang udah diperbaiki di build lebih baru, sedangkan di v301 (29 Des) masih sempat kejadian di beberapa unit—Manav juga baru drop build 31 Des di https://t.me/OxygenOSSweet/63095.
+----------------------------------------
+[2027-01-01 03:32] #63209 (Jayse) [replying to #63208]: Saya pake build terbaru
+----------------------------------------
+[2027-01-01 03:32] #63210 (ColorOS Sweet Assistant Bot) [replying to #63209]: Oke, v301 yang build 31 Des barusan atau masih yang 29 Des? Sekalian pastiin masih pakai kernel bawaan dan charger 33W ori ya—terus setelah dicoba colok-cabut atau reboot, ikon cas-nya langsung ilang atau masih tetap nyangkut?
+----------------------------------------
+[2027-01-01 03:33] #63211 (Jayse): Build 31 cas bawaan. Kernel ksu yg direkomendasikan
+----------------------------------------
+[2027-01-01 03:34] #63212 (ColorOS Sweet Assistant Bot) [replying to #63211]: Oke, catat ya—build v301 31 Des pakai KSU-Next resmi dan cas 33W bawaan. Itu ikonnya hilang nggak setelah coba colok-cabut sebentar atau reboot? Terus pas pasang build 31 Des kemarin clean flash atau dirty flash, dan ada modul KSU yang lagi aktif nggak? Sementara kalau masih sering nyangkut di cas 33W, coba akalin pakai charger PD 18–20W kalau ada.
+----------------------------------------
+[2027-01-01 03:45] #63213 (Jax) [replying to #63197]: Check and verify bro i am on the latest build
+----------------------------------------
+[2027-01-01 04:21] #63214 (Nour): @ColorOSSweetBot what are the bugs on latest release
+----------------------------------------
+[2027-01-01 04:21] #63215 (ColorOS Sweet Assistant Bot) [replying to #63214]: The latest Dec 31 v301 build (https://t.me/OxygenOSSweet/63095) only dropped a few hours ago, so it's still early for solid feedback. Here's where things stand:
+
+- Confirmed on v301 out of the box: the built-in Play Integrity keybox is revoked, so you'll need to import a working keybox.xml in Sweet Extras -> Attestation & Keybox for banking apps.
+- Corroborated on the Dec 29 v301 build (still waiting on enough Dec 31 feedback to confirm if fixed): screen/Instagram flickering (workaround: enable 'Disable HW overlays' in Developer Options) and 33W charging quirks on some units (popup loops, slow charging, or stuck charging icon).
+- Isolated early mentions on Dec 31 so far (not confirmed widespread yet): one user still saw the stuck charging icon after unplugging on 33W, one reported Game Assistant FPS reading 0 after dirty-flashing over Dec 29, and a couple of folks noticed missing haptics on the Control Centre swipe.
+
+If you want something more settled for daily use, v202 is still the safer pick.
+----------------------------------------
+[2027-01-01 04:24] #63216 (Jax) [replying to #63215]: Latest build is released 31 december
+----------------------------------------
+[2027-01-01 04:25] #63217 (ColorOS Sweet Assistant Bot) [replying to #63216]: Yep, Dec 31 is the latest—same one I linked above. Good to know you're already on it too, so sounds like that missing right-swipe Control Centre haptic is still around on the Dec 31 build.
+----------------------------------------
+[2027-01-01 04:25] #63218 (Jax) [replying to #63195]: Can anyone check and verify
+----------------------------------------
+[2027-01-01 04:25] #63219 (Jayse) [replying to #63215]: Masalah lama yaitu pada Dpi  sering kereset pada build terbaru
+----------------------------------------
+[2027-01-01 04:26] #63220 (ColorOS Sweet Assistant Bot) [replying to #63219]: Wah, DPI di build 31 Des masih suka ke-reset juga ya. Itu ubahnya lewat Opsi Developer (Smallest width) kan, terus ke-reset-nya tiap habis reboot, habis buka game, atau tiba-tiba sendiri? Di ColorOS emang kadang balik ke default lagi kalau ubah dari Opsi Developer, sekalian pastiin juga nggak ada modul KSU yang ikut ngubah skala layar.
+----------------------------------------
+[2027-01-01 04:26] #63221 (Jayse) [replying to #63220]: Saya aktifkan di extra sweet dan di opsi tampilan
+----------------------------------------
+[2027-01-01 04:26] #63222 (Jayse): Suka kereset
+----------------------------------------
+[2027-01-01 04:26] #63223 (ColorOS Sweet Assistant Bot) [replying to #63221]: Oh, kalau ngatur dari dua tempat gitu, preset ukuran layar di Opsi Tampilan emang suka nimpa balik DPI kustom ke bawaan. Coba atur di satu tempat aja dulu (misalnya lewat Smallest width di Opsi Developer tanpa nyentuh Opsi Tampilan, atau sebaliknya) buat lihat masih ke-reset nggak—biasanya itu ke-resetnya habis reboot, habis buka game, atau tiba-tiba sendiri?
+----------------------------------------
