@@ -47496,3 +47496,697 @@ If you're coming from v202, also keep in mind v301's camera UI and color tuning 
 ----------------------------------------
 [2027-01-01 14:14] #63440 (Jax) [replying to #63436]: Which build?? KSu ??
 ----------------------------------------
+[2027-01-01 14:20] #63441 (Finn) [replying to #63348]: In my device the keybox was expired I had to export it.
+----------------------------------------
+[2027-01-01 14:20] #63442 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63440]: bakasu
+----------------------------------------
+[2027-01-01 14:22] #63444 (Jax) [replying to #63436]: For this need root ??
+----------------------------------------
+[2027-01-01 14:22] #63445 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63444]: i think not
+----------------------------------------
+[2027-01-01 14:24] #63446 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): those feature from game assistant, check on tools tab
+----------------------------------------
+[2027-01-01 14:25] #63447 (Jax) [replying to #63446]: Like previously it didn't work
+
+Are you on the least build(31 Dec)??
+----------------------------------------
+[2027-01-01 14:25] #63448 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63447]: yeah
+----------------------------------------
+[2027-01-01 14:26] #63449 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): old build only showing this
+----------------------------------------
+[2027-01-01 14:28] #63450 (Jax) [replying to #63449]: Correct
+----------------------------------------
+[2027-01-01 14:30] #63452 (Finn): Whenever playing cod on mobile data the game says no Internet or unable to connect retry again.
+
+Anyone experiencing this ??
+----------------------------------------
+[2027-01-01 14:31] #63453 (ColorOS Sweet Assistant Bot) [replying to #63452]: Haven't seen other reports of that yet. A couple quick checks: try turning off Private DNS in Settings if you have one set, check your SIM's APN protocol (IPv4 vs IPv4/IPv6), and make sure COD has mobile data access allowed without a VPN blocking it. Which build are you on, and does COD work fine on Wi-Fi / do other apps work on mobile data?
+----------------------------------------
+[2027-01-01 14:31] #63454 (Finn) [replying to #63436]: On latest build the fps for me is still 0
+----------------------------------------
+[2027-01-01 14:32] #63455 (ColorOS Sweet Assistant Bot) [replying to #63454]: Interesting — it's working on Dec 31 for @tmeupai above, while someone else who dirty-flashed Dec 31 over Dec 29 also got 0 fps (with CPU/GPU % still reading fine). Did you clean flash Dec 31 or dirty flash it, and are you on stock non-root or KSU?
+----------------------------------------
+[2027-01-01 14:35] #63456 (Finn) [replying to #63455]: Yes I did clean flash it and no it's stock
+----------------------------------------
+[2027-01-01 14:35] #63457 (ColorOS Sweet Assistant Bot) [replying to #63456]: Gotcha, thanks for confirming — so it's not just a dirty-flash quirk after all. Notice @tmeupai who got it working above was on KSU, so Game Assistant's FPS readout might just be hitting a permission limit on stock non-root.
+
+Try clearing the Games / Game Assistant app data and toggling the system status widget off and back on in its Tools tab. Also, are CPU/GPU % still reading normally with just FPS stuck at 0, and does it happen in all games or just COD?
+----------------------------------------
+[2027-01-01 14:36] #63458 (Finn): This is what I'm facing
+----------------------------------------
+[2027-01-01 14:36] #63460 (Finn) [replying to #63453]: No I have no vpn and it's on ipv4/ipv6.
+----------------------------------------
+[2027-01-01 14:36] #63461 (ColorOS Sweet Assistant Bot) [replying to #63460]: Try switching that SIM's APN protocol from IPv4/IPv6 to IPv4 only, and turn off Private DNS in Connection & sharing if it's on—CODM is pretty picky about IPv6 routing on mobile data. Also check COD's App info -> Data usage to make sure mobile data isn't restricted, and let me know if it connects fine on Wi-Fi or if other games/apps have trouble on data too.
+
+(Also spotted the Game Assistant pill in your screenshots—good confirmation that CPU/GPU % read fine with just FPS stuck at 0 on stock non-root Dec 31.)
+----------------------------------------
+[2027-01-01 14:37] #63462 (Finn): On ipv4 the game is not even entering the lobby
+----------------------------------------
+[2027-01-01 14:38] #63463 (Finn): But it didn't happen on v199 it was running just fine.
+----------------------------------------
+[2027-01-01 14:38] #63464 (ColorOS Sweet Assistant Bot) [replying to #63462]: Ah, your carrier probably runs IPv6-only with 464XLAT, so forcing IPv4 cuts off data completely — switch the APN back to IPv4/IPv6. Does CODM connect fine on Wi-Fi, and do other online games work on mobile data? Also worth toggling Private DNS off (or testing a quick VPN like Cloudflare 1.1.1.1) just to see if it's carrier routing vs the ROM.
+----------------------------------------
+[2027-01-01 14:39] #63465 (Finn) [replying to #63464]: On wifi sometimes it does.
+----------------------------------------
+[2027-01-01 14:39] #63466 (ColorOS Sweet Assistant Bot) [replying to #63465]: If it's acting up on Wi-Fi sometimes too while other apps like Telegram work fine, that points more toward DNS/routing or something throttling the game's connection rather than just mobile data. Did turning Private DNS off or testing with a quick VPN like 1.1.1.1 make any difference? Also check if other online games do the same thing, try clearing CODM's cache, and make sure background activity/data isn't restricted in CODM's App info (or test with Game Assistant's network tweaks off).
+----------------------------------------
+[2027-01-01 14:43] #63467 (Finn) [replying to #63466]: It isn't working
+----------------------------------------
+[2027-01-01 14:43] #63468 (ColorOS Sweet Assistant Bot) [replying to #63467]: Damn, even with 1.1.1.1 VPN and cache cleared it's still dropping on both data and Wi-Fi? Check two quick things to narrow it down:
+- Do other online games connect fine on mobile data, or is it only CODM?
+- Try taking CODM out of the Games app (or disabling any network/boost toggles there) and turn off Wi-Fi auto-switch / dual-channel acceleration if it's on, just to rule out ColorOS's network switching.
+----------------------------------------
+[2027-01-01 14:46] #63469 (Finn) [replying to #63468]: Other games work I took cod out of game assistant even though its doing the same thing
+----------------------------------------
+[2027-01-01 14:46] #63470 (ColorOS Sweet Assistant Bot) [replying to #63469]: That's a weird one if other games work fine and even 1.1.1.1 + pulling it out of Games didn't touch it. Double-check CODM's App info -> Data usage (make sure Mobile data, Wi-Fi, and Background data are all allowed) and Battery usage (allow background activity), and turn off Wi-Fi assistant / Dual-channel acceleration in Wi-Fi settings if enabled. If it still keeps dropping on v301, grab a quick logcat right after the error (`adb logcat -d > logcat.txt` or LogFox) and drop the .txt here or DM @ColorOSSweetBot so we can see what's blocking the connection.
+----------------------------------------
+[2027-01-01 14:47] #63471 (Dhruvv): I forgot to wish 
+
+Happy new year gyz...
+----------------------------------------
+[2027-01-01 14:48] #63472 (Finn) [replying to #63470]: At first I thought I flashed the rom wrong because I sideloaded it now I formatted everything and did a clean flash just for the game even then it's the same.
+----------------------------------------
+[2027-01-01 14:48] #63473 (ColorOS Sweet Assistant Bot) [replying to #63472]: Yeah, if you formatted and clean flashed it's definitely not a bad flash, so no need to wipe again. Did checking CODM's App info -> Data usage (mobile, Wi-Fi, and background data) or turning off Dual-channel acceleration in Wi-Fi settings make any difference on the fresh install? If not, let's see if anyone else here on the Dec 31 v301 build plays CODM and hits the same thing, since other games are working fine for you.
+----------------------------------------
+[2027-01-01 14:50] #63474 (Finn) [replying to #63473]: It's off
+----------------------------------------
+[2027-01-01 14:50] #63475 (ColorOS Sweet Assistant Bot) [replying to #63474]: Gotcha, so Dual-channel's already off and even a clean flash didn't change it. Since other games work fine on mobile data, it's narrowed down to something specific with CODM on Dec 31 v301 — let's see if anyone else here playing CODM on the Dec 31 build hits the same thing on data.
+----------------------------------------
+[2027-01-01 14:59] #63476 (Jax) [replying to #63436]: It's working for me also
+----------------------------------------
+[2027-01-01 14:59] #63477 (Jax): But after some time FPS shoe only Zero
+----------------------------------------
+[2027-01-01 15:01] #63478 (ColorOS Sweet Assistant Bot) [replying to #63477]: Interesting—Finn Mayer also hit 0 fps on a clean-flashed Dec 31 stock build earlier, while @tmeupai who had it holding steady was on Dec 31 with KSU. Are you on the Dec 31 v301 build now (and still stock non-root), and do CPU/GPU % keep reading normally when FPS drops to 0? You can also try clearing Games / Game Assistant app data and toggling the widget off and back on in its Tools tab to see if it sticks.
+----------------------------------------
+[2027-01-01 15:02] #63479 (Finn) [replying to #63468]: I just played free fire it works perfectly fine on ultra it's just cod that's doing it
+----------------------------------------
+[2027-01-01 15:03] #63480 (ColorOS Sweet Assistant Bot) [replying to #63479]: Gotcha, that rules out a general mobile data issue and isolates it straight to CODM on v301. If you haven't already checked CODM's App info -> Data usage on this fresh flash (to make sure mobile data and background data are allowed), give that a quick look — otherwise let's see if another CODM player on the Dec 31 build can confirm if it connects fine for them.
+----------------------------------------
+[2027-01-01 15:04] #63481 (Finn) [replying to #63480]: I checked everything it's all as you mentioned no issues in app info
+----------------------------------------
+[2027-01-01 15:04] #63482 (ColorOS Sweet Assistant Bot) [replying to #63481]: Alright, with a fresh clean flash and all the data/network toggles ruled out, there's not much left on the settings side to tweak. Since Free Fire works fine and it's only acting up in CODM on Dec 31 v301, let's see if anyone else here playing CODM on the Dec 31 build runs into the same thing.
+----------------------------------------
+[2027-01-01 15:04] #63483 (Finn): And the game assistant tool shows fps for two seconds  then shows zero again
+----------------------------------------
+[2027-01-01 15:06] #63484 (ColorOS Sweet Assistant Bot) [replying to #63483]: Matches what Jax just saw too — reads FPS briefly then drops straight to 0. When it drops, do CPU/GPU % still update normally or does the whole meter freeze? Clearing Games app data is worth a quick try if you haven't yet.
+----------------------------------------
+[2027-01-01 15:07] #63485 (Sweet) [replying to #63482]: Bugs that come without you predicting them can happen because the flash is not clean or the recovery is not suitable. In my experience, I got a different bug from what other people experienced.
+----------------------------------------
+[2027-01-01 15:07] #63486 (ColorOS Sweet Assistant Bot) [replying to #63485]: True, using the wrong recovery (like TWRP 3.7 instead of official OrangeFox) or an unclean flash definitely causes weird one-off bugs. Finn already moved off sideloading to a full format + clean flash here, though confirming which recovery he used isn't a bad sanity check either.
+----------------------------------------
+[2027-01-01 15:09] #63487 (Sweet) [replying to #63486]: After installing the ROM, format the data, reboot recovery, format the data again, and then reboot the system.
+----------------------------------------
+[2027-01-01 15:09] #63488 (ColorOS Sweet Assistant Bot) [replying to #63487]: Yeah, rebooting recovery before that final Format Data is a solid habit — makes sure everything mounts cleanly without encryption or ERROR 255 hiccups. As long as it's in official OrangeFox, that's as clean as a flash gets.
+----------------------------------------
+[2027-01-01 15:15] #63490 (Finn) [replying to #63489]: Check this out.
+----------------------------------------
+[2027-01-01 15:16] #63491 (ColorOS Sweet Assistant Bot) [replying to #63490]: Can't watch video clips directly from here, man — is that showing the CODM connection error or the Game Assistant FPS dropping to 0? Drop a quick screenshot or let me know what happens in the clip.
+----------------------------------------
+[2027-01-01 15:16] #63492 (Finn) [replying to #63485]: Should we not use twrp because I used v6.2.
+----------------------------------------
+[2027-01-01 15:16] #63493 (Finn) [replying to #63491]: I played both free fire I did and cod free fire worked but cod says Internet connection error
+----------------------------------------
+[2027-01-01 15:17] #63494 (ColorOS Sweet Assistant Bot) [replying to #63493]: Yeah, since Free Fire connects fine, mobile data itself is good and it's isolated to CODM on v301. Saw your reply about TWRP v6.2 too — avoid TWRP here and use official OrangeFox (https://orangefox.download/device/sweet), since TWRP can cause weird one-off partition or encryption quirks. If you end up re-flashing clean through OrangeFox, let us know if CODM still throws that error (and if anyone else on Dec 31 v301 plays CODM, chime in).
+----------------------------------------
+[2027-01-01 15:19] #63495 (Sweet) [replying to #63492]: In my experience, use Orangefox v12. It is more suitable for sweet/sweetening.
+----------------------------------------
+[2027-01-01 15:19] #63496 (Finn) [replying to #63489]: You can also see in the video that there is distortion of pixels happening only in cod when ever I tap anything where as in free fire nothing like that is happening.
+----------------------------------------
+[2027-01-01 15:19] #63497 (Finn) [replying to #63495]: I'll try this once
+----------------------------------------
+[2027-01-01 15:20] #63498 (PaSanBa): Sometimes the camera app freezes when starts
+----------------------------------------
+[2027-01-01 15:21] #63499 (ColorOS Sweet Assistant Bot) [replying to #63496]: Gotcha, saw you're already planning to re-flash cleanly with official OrangeFox—if that pixel distortion still shows up in CODM after the fresh flash, try toggling 'Disable HW overlays' on in Developer Options as a quick check and let us know how it behaves.
+----------------------------------------
+[2027-01-01 15:21] #63500 (ColorOS Sweet Assistant Bot) [replying to #63498]: Which build are you on (v202 or Dec 31 v301), and is it clean-flashed stock or rooted/KSU? Also worth clearing the Camera app's cache/data first and checking if it only freezes when opening into a specific mode like 60fps video.
+----------------------------------------
+[2027-01-01 15:21] #63501 (Sweet) [replying to #63497]: Try my suggestion first,Later, if the results are the same, you can discuss it again with the developer. I only give suggestions based on experience.
+----------------------------------------
+[2027-01-01 15:23] #63503 (Finn) [replying to #63502]: The qs panel lags only on home screen not anywhere else only on mild liquid glass on
+----------------------------------------
+[2027-01-01 15:24] #63504 (Finn) [replying to #63501]: Ok .
+----------------------------------------
+[2027-01-01 15:25] #63505 (ColorOS Sweet Assistant Bot) [replying to #63503]: Yeah, liquid glass blur over the home screen is pretty heavy on sweet, so some QS lag there with Mild Liquid Glass enabled is expected. Turning Blur off in Sweet Extras (or trying Performance battery mode) will smooth it right out — you can also see how it feels once you finish that clean OrangeFox flash.
+----------------------------------------
+[2027-01-01 15:25] #63506 (Finn) [replying to #63505]: But it lags only on homescreen not anywhere else it's very smooth actually
+----------------------------------------
+[2027-01-01 15:25] #63507 (Sweet) [replying to #63503]: Are you using 120hz fps and enabling the full blur/glass feature in the "SWEET EXTRA" menu?
+----------------------------------------
+[2027-01-01 15:26] #63508 (ColorOS Sweet Assistant Bot) [replying to #63506]: Makes sense honestly—pulling the QS panel down over the home screen (wallpaper, icons, and widgets together) is heavier for live blur than doing it inside a normal app. If you want to keep Mild Liquid Glass on, try a static wallpaper or cutting down heavy widgets on the main page, and see how it behaves after your clean OrangeFox flash too.
+----------------------------------------
+[2027-01-01 15:33] #63509 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63477]: yeah, need report to dev about it, because it's working fine on other build
+----------------------------------------
+[2027-01-01 15:34] #63510 (Shravan) [replying to #63462]: From termux, try running curl
+----------------------------------------
+[2027-01-01 15:34] #63511 (Shravan): curl ipinfo.io
+----------------------------------------
+[2027-01-01 15:35] #63512 (Shravan): Even I faced this on PixelOS
+----------------------------------------
+[2027-01-01 15:36] #63513 (M O D I) [replying to #63512]: Doomsday dekh liaa kya
+----------------------------------------
+[2027-01-01 15:36] #63514 (M O D I): Jldi bta
+----------------------------------------
+[2027-01-01 15:58] #63516 (Rose): Hey there ATSIZ, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2027-01-01 15:58] #63518 (Rose) [replying to #63517]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2027-01-01 15:59] #63519 (ATSIZ): #recovery
+----------------------------------------
+[2027-01-01 15:59] #63520 (Rose) [replying to #63519]: 
+[Attachment: OrangeFox-R12.0_2-sweet.zip (68.4 MB)]
+----------------------------------------
+[2027-01-01 15:59] #63521 (ATSIZ): integrity-guide
+----------------------------------------
+[2027-01-01 15:59] #63522 (ATSIZ): #integrity-guide
+----------------------------------------
+[2027-01-01 15:59] #63523 (Rose) [replying to #63522]: **Integrity Guide**
+
+If you're using a custom ROM, make sure to disable ROM spoofing. 
+(settings > your rom settings > miscellaneous > spoofing)
+
+if your ROM doesn't have an option to disable inbuilt spoofing, then try this:
+open integrity box webui > Enable/Disable ROM's Inbuilt Spoofing > then enable these two options:
+• Disable Device Spoofing 
+• Disable PlayStore Spoofing 
+NOW REBOOT YOUR DEVICE
+
+(Magisk users needs to install this app & grant root permission to use WebUI interface)
+
+Remove all installed modules 
+Clear data of playstore 
+Reboot
+
+
+Flash the following modules-
+
+1- Integrity Box
+2- Tricky Store or Tee Simulator (any one)
+3- Zygisk Next or Rezygisk (any one)
+
+Reboot & check play integrity from playstore
+
+Note: Do not rely on the Play Integrity API Checker app. Its results are inconsistent and often misleading. You may already be passing Strong Integrity, yet it reports only Basic Integrity, leading to unnecessary debugging.
+
+Avoid wasting time chasing non-existent issues.
+Use the Play Store’s Developer Options as the single source of truth for accurate Play Integrity status.
+
+Do this to check-play-integrity:
+
+1. Open Google Play Store.
+2. Go to Play Store Settings -> About.
+3. Tap "Play Store version" repeatedly to enable Developer Options.
+4. Go back to Play Store Settings -> General -> Developer Options.
+5. Tap "Check Integrity." 
+
+Avoid sharing your ✅✅✅ strong integrity screenshot in groups for no reason
+
+Still facing issues? Watch the video first before reaching out: https://t.me/MonaDump/68
+----------------------------------------
+[2027-01-01 16:00] #63524 (ColorOS Sweet Assistant Bot) [replying to #63522]: Looks like the notes bot didn't trigger — here are both quick guides:
+
+Recovery:
+• Use official OrangeFox for sweet/sweetin (avoid TWRP): https://orangefox.download/device/sweet
+• If flashing via fastboot, run `fastboot reboot recovery` right after.
+
+Play Integrity (stock non-root):
+1. Play Integrity is built in out of the box. On v301, the default keybox is revoked — keep v301's stock `pif.prop` as-is and import an unrevoked `keybox.xml` under Settings -> Accessibility -> Sweet Extras -> Attestation & Keybox.
+2. Turn off Developer Options / USB debugging.
+3. Clear data for Google Play Store, Google Play Services, and GPay/banking apps, then reboot.
+4. Verify via Play Store or an integrity checker app (the Developer Options test fails by design).
+
+(If you're on KSU-Next, hide root from GPay/Play Services, clear any leftover tee-simulator/PIF configs if hitting -10003, or pair Tricky Store + AlwaysStrong with a valid keybox.)
+----------------------------------------
+[2027-01-01 16:01] #63525 (ATSIZ): #flashing-guide
+----------------------------------------
+[2027-01-01 16:01] #63526 (Rose) [replying to #63525]: https://telegra.ph/Flashing-Guide-02-10
+----------------------------------------
+[2027-01-01 16:02] #63527 (ColorOS Sweet Assistant Bot) [replying to #63525]: Here's the clean flash guide for sweet/sweetin (since the notes bot is quiet):
+
+Downloads: https://ota.serverhive.in (or @OxygenOSSweetUpdates)
+Recovery: Official OrangeFox (https://orangefox.download/device/sweet — avoid TWRP)
+
+1. Back up your data externally and copy the ROM zip (plus regional MIUI 14 firmware if coming from MIUI or below v202) to Internal Storage, SD card, or USB OTG (avoid ADB sideloading the full zip).
+2. Boot into OrangeFox -> Format Data (type 'yes') -> Reboot Recovery.
+3. Flash matching MIUI 14 firmware (~100 MB: V14.0.2.0.TKFMIXM for global sweet / V14.0.1.0.TKFINXM for sweetin; skip if already on v202+).
+4. Flash the full ROM zip.
+5. Format Data ('yes') again and reboot to system (first boot takes 3-10 mins).
+
+(Note: If you have a third-party replacement screen, flash your display kernel zip in recovery before booting system. Upgrading to v301 also requires this full clean flash.)
+----------------------------------------
+[2027-01-01 16:16] #63529 (Rose): Hey there ahla, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2027-01-01 16:17] #63530 (ahla): hey im about to flash it hope the performence  and battery life is good
+----------------------------------------
+[2027-01-01 16:29] #63531 (kuraiblade09): @ColorOSSweetBot  any new updates
+----------------------------------------
+[2027-01-01 16:29] #63532 (ColorOS Sweet Assistant Bot) [replying to #63531]: The latest release is v301 Stable (Dec 31), up on https://ota.serverhive.in and @OxygenOSSweetUpdates. OTA updates are paused with no ETA until v301 stabilizes, and jumping to v301 requires a clean flash of the full zip with Format Data in official OrangeFox.
+----------------------------------------
+[2027-01-01 16:30] #63533 (kuraiblade09): @ColorOSSweetBot  also the camera app takes night pictures the images look more choppy and pixelated
+----------------------------------------
+[2027-01-01 16:30] #63534 (ColorOS Sweet Assistant Bot) [replying to #63533]: Which build are you on right now, and is that happening in Night mode or normal Photo mode on the stock camera? Low-light shots on the stock camera can look pretty rough on sweet, so clearing the Camera app's cache or using GCam for night shots usually gives much cleaner results (just avoid MIUI/Leica ports since those aren't supported). Let me know your build version too in case you're on an older release.
+----------------------------------------
+[2027-01-01 16:31] #63535 (kuraiblade09): @ColorOSSweetBot  latest dec 31
+----------------------------------------
+[2027-01-01 16:31] #63536 (Jax) [replying to #63509]: Yes already Noted
+----------------------------------------
+[2027-01-01 16:31] #63537 (ColorOS Sweet Assistant Bot) [replying to #63535]: Gotcha, Dec 31 v301 Stable. Is that happening specifically in Night mode or regular Photo mode, and was it a clean flash? Low-light shots on the stock camera can look pretty noisy on sweet, so clearing the Camera app cache/data is worth a quick try—and for cleaner night photos, GCam alongside stock usually handles low light way better (just skip MIUI/Leica ports). If Night mode itself is glitching out on a clean flash, drop a sample shot here so we can take a look.
+----------------------------------------
+[2027-01-01 16:31] #63538 (Jax) [replying to #63513]: Bhai ku6 nahi hei issmei
+----------------------------------------
+[2027-01-01 16:32] #63539 (kuraiblade09): @ColorOSSweetBot  normal photo mode
+----------------------------------------
+[2027-01-01 16:32] #63540 (ColorOS Sweet Assistant Bot) [replying to #63539]: Ah, normal Photo mode doesn't do heavy low-light stacking on the stock camera port, so night shots on sweet tend to look pretty grainy and pixelated there. Try switching to Night mode on the main 1x lens for dark scenes, or run GCam alongside stock since it handles night shots way cleaner. If it looks unusually blocky even in Night mode (after clearing Camera app cache/data), drop a sample photo here so we can take a look.
+----------------------------------------
+[2027-01-01 16:32] #63541 (kuraiblade09): @ColorOSSweetBot  which version of gcam
+----------------------------------------
+[2027-01-01 16:33] #63542 (ColorOS Sweet Assistant Bot) [replying to #63541]: There's no single pinned GCam build here, man — most people on sweet run LMC 8.4, AGC, or BSG (paired with a sweet XML config) from Celso Azevedo or by searching "gcam" in the group chat. Just make sure it's a normal GCam port rather than a MIUI/Leica camera port, and feel free to ask the chat which XML folks are liking best on v301.
+----------------------------------------
+[2027-01-01 16:44] #63543 (NxLvLPain): @ColorOSSweetBot report bugs of the latest build
+----------------------------------------
+[2027-01-01 16:44] #63544 (ColorOS Sweet Assistant Bot) [replying to #63543]: Here's the current bug roundup for v301 Stable (Dec 31):
+
+Corroborated / Logged:
+- Play Integrity keybox: Built-in keybox is revoked out of the box (importing a fresh keybox.xml in Sweet Extras + turning off Dev Options fixes it for most, though one non-root user still had GPay detect root while PhonePe worked).
+- Control Centre haptics: Right-side Control Centre pull-down haptics are missing (same as Dec 29; left-side notification swipe works).
+- 33W charging quirks (Issue #105, @DevilMayCry_69, log.txt attached): Clean-flashed stock non-root sweetin hit 33W popup loops, stuck charging icon, and slow charging. On Dec 31, another non-root user said the popup loop is fixed, while one KSU-Next user still saw a stuck charging icon after unplugging.
+- Stock camera 1080p 60fps freeze (Issue #106, @DevilMayCry_69): Preview freezes/blurs out on clean-flashed stock non-root sweetin when switching to 1080p 60fps (30fps works).
+- Game Assistant FPS meter: @DevilMayCry_69 and Finn Mayer both see FPS read for ~2s then drop to 0 (Finn flashed via TWRP 6.2 and is re-flashing with OrangeFox; @tmeupai on KSU didn't hit it).
+
+Isolated / Unverified:
+- Random shutdowns (Issue #108, @veeeenommmm, KSU, dmesg.txt attached): Awaiting kernel/module confirmation since they also shared a third-party Neon kernel earlier.
+- Animated wallpaper preview tint: Single clean-flash stock report of default animated wallpaper previews turning green/yellow (applies fine; Disable HW overlays fixes the preview).
+- Custom DPI resetting: Single KSU-Next user reported Display Size / Sweet Extras and wm density resetting on reboot (Dev Options Smallest width persists).
+- CODM network error & tap pixel distortion: Single report from Finn Mayer on TWRP 6.2 (Free Fire works fine; waiting on his clean OrangeFox re-flash check).
+----------------------------------------
+[2027-01-01 16:45] #63545 (NxLvLPain) [replying to #63544]: Just list out the bugs of 31st dec
+----------------------------------------
+[2027-01-01 16:45] #63546 (ColorOS Sweet Assistant Bot) [replying to #63545]: v301 Stable (Dec 31) bug list:
+
+Corroborated / Logged:
+- Built-in Play Integrity keybox is revoked out of the box (importing a fresh keybox.xml + disabling Dev Options fixes it for most; one non-root user still had GPay flag root).
+- Control Centre right-swipe pull-down haptics are missing.
+- 33W charging quirks (Issue #105, logged on clean stock sweetin): repeated 33W charging popup loop, stuck charging icon after unplugging (also seen on KSU-Next), slow charging, and fast discharge.
+- Stock camera 1080p 60fps preview freezes/blurs out (Issue #106, logged on clean stock sweetin).
+
+Isolated / Unverified (no logs or unclean setup):
+- Animated wallpaper selection previews tint green/yellow (renders fine once applied; Disable HW overlays fixes preview).
+- Game Assistant FPS overlay drops to 0 fps (reported on dirty flash over Dec 29 and a TWRP 6.2 flash).
+- Custom DPI via Sweet Extras / Display Size / wm density resets on reboot (KSU-Next; Dev Options Smallest width persists).
+- Random power-offs (Issue #108, dmesg attached on KSU, awaiting kernel/module confirmation).
+- CODM connection error + tap pixel distortion & home screen QS lag with Mild Liquid Glass (single user on TWRP 6.2, re-flashing clean via OrangeFox).
+----------------------------------------
+[2027-01-01 17:28] #63547 (Ŧàķàŧò): Installed latest 6.18 beta14 kernel and bank app not working showing message your phone not safe
+----------------------------------------
+[2027-01-01 17:29] #63548 (ColorOS Sweet Assistant Bot) [replying to #63547]: Third-party/custom kernels aren't supported here (stock sweet runs on 4.14) and usually trip banking security checks. Which ROM build are you on, and did you flash a rooted/KSU kernel? If you want banking working reliably, revert to stock non-root (flash your build's full ROM zip in OrangeFox), import an unrevoked keybox.xml in Sweet Extras -> Attestation & Keybox, turn off Developer Options/USB debugging, then clear the banking app's data and reboot — or if you're intentionally staying rooted with KSU-Next, make sure root is hidden from that app and remove any conflicting PIF/tee-simulator modules.
+----------------------------------------
+[2027-01-01 18:10] #63549 (Sweet): Maybe the DPI needs to be fixed, the display feels small, especially in the notification and control center sections.
+----------------------------------------
+[2027-01-01 18:11] #63550 (ColorOS Sweet Assistant Bot) [replying to #63549]: Yeah, the default scaling can feel a bit tight/small in notifications and Control Center. You can try bumping up Display size in Settings (or lowering Smallest width a bit in Developer Options) to make those cards bigger—are you seeing that on v301 now, or still on v198?
+----------------------------------------
+[2027-01-01 18:12] #63551 (Sweet): View in version 301
+----------------------------------------
+[2027-01-01 18:13] #63552 (ColorOS Sweet Assistant Bot) [replying to #63551]: Gotcha, good to know it's on v301. Try bumping Display size up in Settings (or lowering Smallest width slightly in Developer Options) and see if the notifications and Control Center scale more comfortably for you.
+----------------------------------------
+[2027-01-01 18:14] #63553 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #63552]: Which is most stable and bugs version
+----------------------------------------
+[2027-01-01 18:14] #63554 (ColorOS Sweet Assistant Bot) [replying to #63553]: Right now it comes down to two choices depending on what matters most to you:
+- v202 (previous base): Most settled for daily use and banking/GPay reliability right now (you may just need to import an updated keybox/pif in Sweet Extras if Play Integrity only shows Basic).
+- v301 Stable (Dec 31): Latest release on the newer base, but it still has a few corroborated quirks — the built-in keybox is revoked out of the box (needs a fresh keybox.xml in Sweet Extras, and GPay/some bank apps still flag root for some users), Control Centre right-swipe haptics are missing, and Game Assistant FPS reads 0 on stock non-root.
+
+If you want the safest daily driver for banking, stick with v202; if you want the newest build, clean-flash Dec 31 v301 from https://ota.serverhive.in using official OrangeFox.
+----------------------------------------
+[2027-01-01 18:17] #63555 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #63554]: V202 post link please
+----------------------------------------
+[2027-01-01 18:17] #63556 (ColorOS Sweet Assistant Bot) [replying to #63555]: I don't have the exact Telegram post link for v202 handy right here, sorry! You can grab the v202 zip directly from https://ota.serverhive.in or search "v202" in @OxygenOSSweetUpdates to jump straight to the release post.
+----------------------------------------
+[2027-01-01 18:18] #63557 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #63556]: There is no v202
+----------------------------------------
+[2027-01-01 18:18] #63558 (ColorOS Sweet Assistant Bot) [replying to #63557]: Ah, looks like v202 may have been removed from the OTA site/channel after v301 went up, and I don't have an old mirror or post link saved. Try searching "v202" or "202" in the group chat or asking if anyone here still has the full zip link — just keep in mind that if you're rolling back from v301, you'll need a clean flash with Format Data.
+----------------------------------------
+[2027-01-01 18:24] #63559 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): @ManavR_1 changing the base was the most worst decision.
+OP12 base more stable and had more smoothness and also global based is worst choice alaways.
+----------------------------------------
+[2027-01-01 18:24] #63560 (Sweet) [replying to #63557]: Ini v 202
+----------------------------------------
+[2027-01-01 18:25] #63561 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #63560]: This is not v202
+----------------------------------------
+[2027-01-01 18:26] #63563 (Pranay) [replying to #53928]: Are you perhaps looking for this? I don't have much context about that staged tag
+----------------------------------------
+[2027-01-01 18:27] #63564 (Sweet): Yes, that's it, that's a gradual update, read the tail
+----------------------------------------
+[2027-01-01 18:39] #63565 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #63545]: Bro, as far as I can tell, you’re working on a new update—is that right?
+----------------------------------------
+[2027-01-01 18:39] #63566 (NxLvLPain) [replying to #63565]: not yet
+----------------------------------------
+[2027-01-01 18:40] #63567 (NxLvLPain) [replying to #63559]: u can always use v202 if u face any issue on this version , Thank You
+----------------------------------------
+[2027-01-01 18:41] #63568 (NxLvLPain) [replying to #63565]: any new issues u faced?
+----------------------------------------
+[2027-01-01 18:48] #63569 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #63568]: Yes, it’s confirmed: the DPI setting in Sweet Extras isn’t working. For example, when I set it to 480, it reverts back to 432 after I restart the phone.
+----------------------------------------
+[2027-01-01 18:49] #63570 (ColorOS Sweet Assistant Bot) [replying to #63569]: Are you on the Dec 31 v301 build (clean flash or dirty, stock or rooted)? Also see if changing Smallest width in Developer Options sticks after a reboot or snaps back to 432 too — helps narrow down whether it's just that toggle or DPI persistence overall.
+----------------------------------------
+[2027-01-01 18:50] #63571 (NxLvLPain) [replying to #63569]: okay
+----------------------------------------
+[2027-01-01 19:02] #63572 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #63571]: Also, the "liquid glass" effect looks great everywhere on the phone—except for the toast notifications. Well done, and thank you! Could you perhaps apply the "liquid glass" effect to the toast notifications as well in the next update?
+----------------------------------------
+[2027-01-01 19:03] #63573 (NxLvLPain): will try to add
+----------------------------------------
+[2027-01-01 19:04] #63574 (Inam) [replying to #61707]: The issue I am facing is in Instagram, while I am scrolling, the Insta suddenly gets stuck and after a little while, the scrolling becomes fine but the screen starts flickering while scrolling
+----------------------------------------
+[2027-01-01 19:04] #63575 (NxLvLPain): i already pushed an update for that bro check
+----------------------------------------
+[2027-01-01 19:06] #63576 (Inam) [replying to #63575]: December 31 update?
+----------------------------------------
+[2027-01-01 19:07] #63577 (ColorOS Sweet Assistant Bot) [replying to #63576]: Yep, the Dec 31 v301 Stable build — users already confirmed it fixes the Instagram scrolling flicker. Just keep in mind moving to v301 needs a clean flash with Format Data in official OrangeFox (zip is on https://ota.serverhive.in).
+----------------------------------------
+[2027-01-01 19:09] #63578 (Inam) [replying to #63577]: Another clean flash? Looks like I need to bypass this for now because it is too hectic to clean flash everytime and setting up the phoen
+----------------------------------------
+[2027-01-01 19:09] #63579 (ColorOS Sweet Assistant Bot) [replying to #63578]: Totally fair, setting everything back up gets exhausting fast. If you'd rather skip clean-flashing for now, try enabling 'Disable HW overlays' in Developer Options as a temporary workaround for the Instagram flicker — just keep in mind it resets on reboot and can slightly alter HDR colors/brightness.
+----------------------------------------
+[2027-01-01 19:10] #63580 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): ColorOS 17 sweet v202 staged packages:
+- Full (7.97 GiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v202-20261216.zip
+- Delta (201.76 MiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v198-to-v202-delta.zip
+- Delta (74.91 MiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v199-4070-to-v202-delta.zip
+- Delta (19.14 MiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v199-4076-to-v202-delta.zip
+- Delta (73.20 MiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v199-to-v202-delta.zip
+- Delta (18.73 MiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v200-to-v202-delta.zip
+- Delta (18.67 MiB): https://ferrari.serverhive.in/shravan/ColorOS17-sweet-v201-to-v202-delta.zip
+----------------------------------------
+[2027-01-01 19:11] #63581 (NxLvLPain) [replying to #63578]: u dont have to clean flash
+----------------------------------------
+[2027-01-01 19:11] #63583 (Rose): Hey there K, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2027-01-01 19:12] #63584 (Inam) [replying to #63581]: I wont get any issue with dirtly flash. Please confirm?
+----------------------------------------
+[2027-01-01 19:12] #63586 (Rose) [replying to #63585]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2027-01-01 19:13] #63587 (NxLvLPain) [replying to #63584]: no if flashing from the latest build
+----------------------------------------
+[2027-01-01 19:13] #63588 (K): #integrity-guide
+----------------------------------------
+[2027-01-01 19:13] #63589 (Rose) [replying to #63588]: **Integrity Guide**
+
+If you're using a custom ROM, make sure to disable ROM spoofing. 
+(settings > your rom settings > miscellaneous > spoofing)
+
+if your ROM doesn't have an option to disable inbuilt spoofing, then try this:
+open integrity box webui > Enable/Disable ROM's Inbuilt Spoofing > then enable these two options:
+• Disable Device Spoofing 
+• Disable PlayStore Spoofing 
+NOW REBOOT YOUR DEVICE
+
+(Magisk users needs to install this app & grant root permission to use WebUI interface)
+
+Remove all installed modules 
+Clear data of playstore 
+Reboot
+
+
+Flash the following modules-
+
+1- Integrity Box
+2- Tricky Store or Tee Simulator (any one)
+3- Zygisk Next or Rezygisk (any one)
+
+Reboot & check play integrity from playstore
+
+Note: Do not rely on the Play Integrity API Checker app. Its results are inconsistent and often misleading. You may already be passing Strong Integrity, yet it reports only Basic Integrity, leading to unnecessary debugging.
+
+Avoid wasting time chasing non-existent issues.
+Use the Play Store’s Developer Options as the single source of truth for accurate Play Integrity status.
+
+Do this to check-play-integrity:
+
+1. Open Google Play Store.
+2. Go to Play Store Settings -> About.
+3. Tap "Play Store version" repeatedly to enable Developer Options.
+4. Go back to Play Store Settings -> General -> Developer Options.
+5. Tap "Check Integrity." 
+
+Avoid sharing your ✅✅✅ strong integrity screenshot in groups for no reason
+
+Still facing issues? Watch the video first before reaching out: https://t.me/MonaDump/68
+----------------------------------------
+[2027-01-01 19:13] #63590 (Inam) [replying to #63587]: Yes i am on December 29 build currently
+----------------------------------------
+[2027-01-01 19:14] #63591 (NxLvLPain): then u can flash not an issue
+----------------------------------------
+[2027-01-01 19:15] #63592 (Inam) [replying to #63591]: Thanks for that. I will try
+----------------------------------------
+[2027-01-01 19:15] #63593 (ColorOS Sweet Assistant Bot) [replying to #63588]: Play Integrity is built in out of the box (no Zygisk/PIF/Tricky Store modules needed on stock). Here's the quick setup:
+
+Stock non-root (v301 / v202):
+1. Open Sweet Extras -> Attestation & Keybox and import an unrevoked keybox.xml (the default one on v301 is revoked), then tap Check Status.
+2. If you're on v202 and stuck on Basic, also import an updated pif.json / pif.prop under Sweet Extras -> Play Integrity & Targets.
+3. Turn off Developer Options / USB debugging.
+4. Clear data for Google Play Store, Google Play Services, and GPay/your banking apps, then reboot.
+
+If you're rooted with KSU-Next:
+Hide root from your banking apps and remove any conflicting PIF or tee-simulator modules.
+----------------------------------------
+[2027-01-01 19:41] #63594 (𝑶𝒏𝒚𝒙) [replying to #63593]: bugs on latest build with ksu
+----------------------------------------
+[2027-01-01 19:41] #63595 (ColorOS Sweet Assistant Bot) [replying to #63594]: On Dec 31 v301 with KSU, here's what to watch out for:
+- KSU setup: pair the v301-specific KSU-Next Enforcing boot image with KernelSU Next Manager v3.4.0 or standard v3.4.2 (newer v3.4.2-400 or CI builds trigger a 'Kernel update required' banner and hide Superuser/Modules tabs). Stick to that instead of third-party custom kernels.
+- Banking / Play Integrity: the built-in keybox is revoked out of the box, so import an unrevoked keybox.xml in Sweet Extras -> Attestation & Keybox, hide root from banking apps, turn off Developer Options, and remove any conflicting tee-simulator/PIF modules (a few users still saw GPay or strict banking apps flag root on Dec 31).
+- General Dec 31 quirks: right-swipe Control Centre pull-down haptics are missing. (On the plus side, Game Assistant FPS actually works with KSU even though it's broken on stock non-root.)
+
+Are you hitting a specific bug right now, or just checking before you flash?
+----------------------------------------
+[2027-01-01 19:42] #63596 (𝑶𝒏𝒚𝒙) [replying to #63595]: just checking, always strong working with this rom?
+----------------------------------------
+[2027-01-01 19:42] #63597 (ColorOS Sweet Assistant Bot) [replying to #63596]: Strong Integrity passes fine as long as you have an unrevoked keybox. On Dec 31 v301 the built-in one is already revoked by Google, so you just import a fresh keybox.xml in Sweet Extras -> Attestation & Keybox (and update PIF under Play Integrity & Targets if needed). If Google revokes a keybox down the line you'll just swap in a new one—and on KSU, make sure root is hidden from banking apps without conflicting PIF/tee-simulator modules.
+----------------------------------------
+[2027-01-01 20:39] #63598 (Pratyaksh) [replying to #63597]: Hi what's new since 198?
+----------------------------------------
+[2027-01-01 20:39] #63599 (ColorOS Sweet Assistant Bot) [replying to #63598]: Quite a bit has changed since v198! Here's the quick rundown:
+
+v199 - v202 (same base):
+- Display & UI: Unlocked full system animations on 6GB models, smoother Double-Tap to Wake, refined vibration/haptics, and added a dynamic front camera ring + cutout protection.
+- Camera & Audio: Fixed portrait mode, watermarks, and shooting modes, plus improved speaker/earpiece stability and freeze prevention.
+- Battery & Fixes: Better battery/thermals, fixed stuck charging state on unplug, updated Play Integrity, and fixed Microsoft Authenticator compatibility.
+
+v301 Stable (Dec 31 - latest release):
+- Moved to a newer ColorOS 17 base with the Dec 2026 security patch, along with display, charging, and connectivity updates (fixes Instagram scroll flicker and the 33W charging popup loop).
+- Keep in mind v301 requires a clean flash with Format Data in official OrangeFox, and its built-in Play Integrity keybox is currently revoked so you'll need to import a fresh keybox.xml in Sweet Extras for banking apps.
+
+If you want v301, grab it from https://ota.serverhive.in. If you'd rather stick to v202 for now without wiping, someone posted the v198-to-v202 delta link up in chat: https://t.me/OxygenOSSweet/63580
+----------------------------------------
+[2027-01-01 20:42] #63601 (ColorOS Sweet Assistant Bot): Check Settings -> About device -> Version (or Build number) to see your exact build tag/sub-version. That said, if you're currently on v198 you can use the v198-to-v202 delta—or if you're unsure which v199 sub-build you have (or if you're rooted), just dirty-flash the Full v202 zip in OrangeFox instead since it skips delta version mismatches.
+----------------------------------------
+[2027-01-01 22:29] #63602 (K) [replying to #63595]: Is there a video tutorial for how to do it? WhatsApp isn't opening.
+----------------------------------------
+[2027-01-01 22:30] #63603 (ColorOS Sweet Assistant Bot) [replying to #63602]: No video tutorial pinned here, sorry! Are you on stock non-root or rooted with KSU, and which build are you running? Also, is WhatsApp crashing immediately or showing the 'official WhatsApp' / integrity block?
+
+If you're on stock non-root and just need Play Integrity sorted, it's pretty quick:
+- Open Sweet Extras -> Attestation & Keybox, import an unrevoked keybox.xml (the built-in one on v301 is revoked), and tap Check Status.
+- Turn off Developer Options / USB debugging, clear data for Google Play Store and Play Services, then reboot.
+
+If you're on KSU instead, make sure root is hidden from WhatsApp and Play Services—let me know your setup and what exact error you're seeing.
+----------------------------------------
+[2027-01-01 22:31] #63604 (K) [replying to #63603]: Official WhatsApp error: My device is rooted with KSU boot.
+----------------------------------------
+[2027-01-01 22:31] #63605 (ColorOS Sweet Assistant Bot) [replying to #63604]: Gotcha — that 'official WhatsApp' error usually hits when WhatsApp sees root or Play Integrity isn't passing (for example on v301 where the default keybox is revoked out of the box).
+
+Try this setup:
+- In KernelSU Manager, make sure root/modules are hidden (unmounted) for WhatsApp, and remove any conflicting external PIF, Tricky Store, or tee-simulator modules since attestation is already built in.
+- Open Sweet Extras -> Attestation & Keybox to import an unrevoked keybox.xml (and check Sweet Extras -> Play Integrity & Targets if WhatsApp needs to be included), then verify status.
+- Disable Developer Options / USB debugging, clear data for Google Play Store, Play Services, and WhatsApp, then reboot.
+
+If it still blocks you after that, let me know which ROM build you're on and what Play Integrity check shows.
+----------------------------------------
+[2027-01-01 22:31] #63606 (K): Sweet extras Where can I find it?
+----------------------------------------
+[2027-01-01 22:31] #63607 (K) [replying to #63605]: Where can I find Sweet Extras?
+----------------------------------------
+[2027-01-01 22:32] #63608 (ColorOS Sweet Assistant Bot) [replying to #63607]: Open the Settings app and either look for Sweet Extras in System Settings or just search "Sweet Extras" in the Settings search bar at the top.
+----------------------------------------
+[2027-01-01 22:40] #63609 (☕ ☕) [replying to #63608]: Bu karnel nasıl 
+#Neon #Kernel #MIUI #AOSP #ColorOS
+Perf Neon Kernel | Android 13 - 17.
+Updated: 19/12/26
+
+▪️Download
+▪️Featuresets
+▪️Compatibility lists
+
+Notes
+• Please read the installation steps before proceeding.
+• The builder repository can be seen in here.
+• You can find the KernelSU Manager in here or here.
+• You can find the recommended metamodule in here or in here.
+• Built-in NoMount drivers is currently in sync with dev branch.
+• Guide when picking the kernel can be seen in here.
+
+Credits
+• Additional credits can be read in here.
+
+By @TheRealModder
+Follow @RedmiNote10ProChannel
+Join @RedmiNote10ProDiscussion
+----------------------------------------
+[2027-01-01 22:40] #63610 (ColorOS Sweet Assistant Bot) [replying to #63609]: ColorOS'ta Neon dahil üçüncü parti custom kernelleri kurmanı önermem — genelde dokunmatik, USB OTG, durum çubuğu simgeleri veya şarj/arayüz sorunlarına yol açıyor. Root (KSU) için bakıyorsan v301'e özel KSU-Next Enforcing boot imajını KernelSU Next Manager v3.4.0 veya standart v3.4.2 ile kullanmak en sorunsuz yol. Yine de test edeceksen mutlaka önce boot/dtbo yedeği al; stok kernele dönmek için tam ROM zipini flaşlaman gerekir.
+----------------------------------------
+[2027-01-01 22:41] #63611 (☕ ☕) [replying to #63610]: Nasıl yani
+----------------------------------------
+[2027-01-01 22:41] #63612 (ColorOS Sweet Assistant Bot) [replying to #63611]: Kısaca şöyle: ColorOS kendi stok kerneliyle uyumlu çalışıyor, Neon gibi harici kerneller genelde dokunmatik, USB OTG, durum çubuğu veya şarj sorunları çıkarabiliyor.
+
+Amacın sadece root (KSU) atmaksa Neon yerine kullandığın ROM sürümüne uygun KSU-Next Enforcing boot imajını KernelSU Next Manager v3.4.0 veya v3.4.2 ile kullanman çok daha sorunsuz olur. İlla Neon'u deneyeceğim dersen de kurmadan önce OrangeFox'tan boot ve dtbo yedeği al ki sorun çıkarsa geri dönebilesin (ya da tam ROM zip'ini dirty flash yapman gerekir). Sen root için mi bakıyordun yoksa performans için mi?
+----------------------------------------
+[2027-01-01 22:42] #63613 (☕ ☕) [replying to #63612]: Performans için
+----------------------------------------
+[2027-01-01 22:42] #63614 (ColorOS Sweet Assistant Bot) [replying to #63613]: Performans için de stok kernelde kalıp sistemdeki yükü azaltmak çok daha sorunsuz oluyor. RAM Genişletme'yi kapatıp Sweet Extras içinden Blur'u kapatmayı (veya pil ayarlarından Yüksek Performans modunu açmayı) deneyebilirsin; Neon gibi kerneller dokunmatik, şarj ya da durum çubuğu buglarına yol açabiliyor. İlla deneyeceksen öncesinde mutlaka OrangeFox'tan boot ve dtbo yedeği al, beğenmezsen tam ROM zipini flashlayarak stoka dönersin.
+----------------------------------------
+[2027-01-01 22:42] #63615 (☕ ☕) [replying to #63614]: Beki hangisi indirmem lazim
+----------------------------------------
+[2027-01-01 22:42] #63616 (ColorOS Sweet Assistant Bot) [replying to #63615]: Bunların hiçbirini indirmeni önermem — ekranda görünenler zaten ya Samsung (a52sxq/a73xq) ya da AOSP ROM'lar (awaken/crdroid) için, kurarsan cihaz açılmayabilir.
+
+ColorOS'ta Neon dahil hiçbir custom kernel önerilmiyor; dokunmatik, OTG veya şarj sorunlarına yol açıyor. Performans için stok kernelde kalman en sağlıklısı, amacın sadece root ise de ROM sürümüne uygun KSU-Next Enforcing boot imajını kullanabilirsin.
+----------------------------------------
+[2027-01-01 22:43] #63617 (☕ ☕) [replying to #63616]: Dokunmatik ekran için indirecektim
+----------------------------------------
+[2027-01-01 22:44] #63618 (ColorOS Sweet Assistant Bot) [replying to #63617]: Eğer ekranın değişmiş (yan sanayi) olduğu için dokunmatik çalışmıyorsa o listedeki dosyalar uymaz — oradakiler AOSP ya da Samsung cihazlar için, ColorOS'ta çalışmaz. Orijinal ekranda gecikme/takılma gibi bir sorun yaşıyorsan da Neon kernel ColorOS'ta dokunmatiği iyileştirmek yerine genelde yeni dokunmatik veya şarj bugları çıkarıyor.
+
+Tam olarak nasıl bir dokunmatik sorunu yaşıyorsun (değişmiş ekran mı yoksa algılama/gecikme mi) ve şu an hangi ColorOS sürümündesin?
+----------------------------------------
+[2027-01-01 22:45] #63619 (☕ ☕) [replying to #63618]: Orjinal ekran olmadığı için bu ColorOS 17 romu dokunmatik ekran okumuyor
+----------------------------------------
+[2027-01-01 22:45] #63620 (ColorOS Sweet Assistant Bot) [replying to #63619]: Anladım — maalesef stok ColorOS kerneli yalnızca orijinal ekran panellerini destekliyor, bu yüzden yan sanayi (değişmiş) ekranlarda OrangeFox'ta dokunmatik çalışsa bile ROM içinde çalışmıyor. Attığın listedeki Neon dosyaları da AOSP veya Samsung cihazlar için olduğundan ColorOS'ta çalışmaz.
+
+Yan sanayi ekranla ColorOS kullanmak için yalnızca kendi ekran paneline uygun ve ColorOS ile uyumlu bir ekran kerneli (bulabiliyorsan) ROM'dan veya her OTA güncellemesinden hemen sonra OrangeFox'tan flaşlaman gerekir — öncesinde mutlaka boot/dtbo yedeği al. Grupta aynı yan sanayi paneli kullanan birinin paylaştığı uyumlu bir dosya yoksa stok ColorOS'ta dokunmatik çalışmayacaktır.
+----------------------------------------
+[2027-01-01 22:45] #63621 (☕ ☕) [replying to #63620]: Anladım teşekkürler
+----------------------------------------
+[2027-01-01 22:45] #63622 (ColorOS Sweet Assistant Bot) [replying to #63621]: Rica ederim, kolay gelsin! Başka bir sorun olursa yazabilirsin.
+----------------------------------------
+[2027-01-01 22:46] #63623 (☕ ☕) [replying to #63622]: Son sürüm son durumu nedir
+----------------------------------------
+[2027-01-01 22:46] #63624 (ColorOS Sweet Assistant Bot) [replying to #63623]: Şu anki en güncel sürüm 31 Aralık tarihli v301 Stable (~6.8 GB tam paket, https://ota.serverhive.in). Şimdilik OTA/delta güncellemeleri durdurulmuş durumda ve geçiş için OrangeFox üzerinden Format Data ile temiz kurulum gerekiyor.
+
+31 Aralık v301 için son durum özetle şöyle:
+- Çözülenler: 33W şarj bildirim döngüsü, pil tasarrufu titreşimi ve Instagram Reels ekran titremesi (kontrast sorunu hariç) düzeltildi.
+- Bilinen sorunlar: Dahili Play Integrity keybox'ı şu an geçersiz (revoked), Sweet Extras -> Attestation & Keybox kısmından güncel keybox.xml eklemek gerekiyor; buna rağmen birkaç kullanıcıda GPay ve bazı bankacılık uygulamaları hâlâ uyarı verebiliyor. Kontrol Merkezi'ni aşağı çekerken titreşim eksik ve rootsuz kullanımda Game Assistant FPS sayacı 0 gösterebiliyor.
+- Senin durumun için not: Stok kernel bu sürümde de yalnızca orijinal ekran panellerini destekliyor.
+----------------------------------------
+[2027-01-01 22:48] #63625 (☕ ☕) [replying to #63624]: Beki bu şarj bildirim döngüsü ne
+----------------------------------------
+[2027-01-01 22:48] #63626 (ColorOS Sweet Assistant Bot) [replying to #63625]: Önceki sürümlerde 33W hızlı şarj aleti takılıyken şarj bildiriminin ve animasyonunun sanki kabloyu çıkarıp takıyormuşsun gibi sürekli baştan tetiklenmesi sorunuydu. 31 Aralık tarihli v301 güncellemesinde kullanıcılar bu sorunun çözüldüğünü doğruladı.
+----------------------------------------
+[2027-01-01 22:48] #63627 (☕ ☕) [replying to #63626]: Beki şarj nasıl iyimi
+----------------------------------------
+[2027-01-01 22:48] #63628 (ColorOS Sweet Assistant Bot) [replying to #63627]: Şarj tarafı genel olarak sorunsuz: 31 Aralık v301'de 33W bildirim döngüsü çözüldü, orijinal Xiaomi adaptör ve USB-A-to-C kabloyla normal hızda şarj oluyor. Eğer hız 5W civarına düşerse Pil ayarlarından Akıllı Şarj'ı kapatman yeterli.
+
+Pil ömrü de çoğu kullanıcıda stabil gidiyor; daha iyi ekran süresi için RAM Genişletme'yi ve Sweet Extras içindeki Blur'u kapatıp kurulum sonrası bataryayı %100'de 20-30 dk tutarak kalibre edebilirsin.
+----------------------------------------
+[2027-01-01 22:49] #63629 (☕ ☕) [replying to #63628]: Beki neden 8 GB değil 6 gb
+----------------------------------------
+[2027-01-01 22:49] #63630 (ColorOS Sweet Assistant Bot) [replying to #63629]: Hangisini kastettiğine göre iki ihtimal var:
+- ROM dosyasıysa: v301 paketi eski ~8 GB'lık sürümlere göre daha derli toplu ve gereksiz yüklerden arındırılmış şekilde paketlendi, yani ~6.8 GB olması tamamen normal ve eksik bir şey yok.
+- RAM ise: Telefonun 6 GB RAM modeliyse RAM Genişletme kapatıldığında gerçek 6 GB fiziksel RAM görünür — +2 GB'lık sanal RAM ColorOS'ta takılma yaptığı için kapalı tutmak daha akıcı oluyor.
+----------------------------------------
+[2027-01-01 22:50] #63631 (☕ ☕) [replying to #63630]: Beki bug varmı
+----------------------------------------
+[2027-01-01 22:50] #63632 (ColorOS Sweet Assistant Bot) [replying to #63631]: 31 Aralık v301 Stable'da birden fazla kullanıcının doğruladığı başlıca bilinen buglar şunlar:
+- Play Integrity ve bankacılık: Dahili keybox iptal edildiği için ilk kurulumda Integrity geçmiyor. Sweet Extras -> Attestation & Keybox'tan güncel bir keybox.xml ekleyip Geliştirici Seçenekleri'ni kapatarak çözülüyor ama buna rağmen GPay ve bazı banka uygulamalarının uyarı verdiği durumlar hâlâ var.
+- Kontrol Merkezi titreşimi: Sağdan Kontrol Merkezi'ni çekerken haptik titreşim çalışmıyor.
+- Game Assistant FPS sayacı: Stock (rootsuz) kurulumda FPS göstergesi 0 gösteriyor (KSU rootlu cihazlarda normal çalışıyor).
+
+Bunlar dışında tek tük bildirilen ufak şeyler var (canlı duvar kağıdı önizlemesinde sarı/yeşil renk bozulması — Geliştirici Seçenekleri'nden 'HW katmanlarını devre dışı bırak' ile düzeliyor, veya düşük ışık normal modda grenlenme gibi) ama günlük kullanımda genel olarak gayet stabil.
+----------------------------------------
+[2027-01-01 22:51] #63633 (☕ ☕) [replying to #63632]: Orjinal kamera sisteme dahilmi
+----------------------------------------
+[2027-01-01 22:52] #63634 (ColorOS Sweet Assistant Bot) [replying to #63633]: Evet, ColorOS'un kendi stok kamerası (Oplus kamera) ROM'un içinde hazır olarak geliyor (https://t.me/OxygenOSSweet/50881). Eğer MIUI veya Leica kamerayı kastediyorsan onlar dahil değil ve ColorOS'ta desteklenmiyor; istersen stok kameranın yanına standart bir GCam (LMC 8.4, AGC veya BSG gibi) kurabilirsin.
+----------------------------------------
+[2027-01-01 22:55] #63635 (☕ ☕) [replying to #63634]: **ColorOS 17 Stable (**
+```v301```
+**) — Redmi Note 10 Pro / Pro Max (**
+```sweet```
+**/**
+```sweetin```
+**)**
+__Build Date: December 31, 2026__
+
+**Download Links:**
+- **Full ROM (Non-Root, 6.8 GB):** https://shelf-capacity-troops-realm.trycloudflare.com/ColorOS17-sweet-v301-Stable-20261231.zip
+  - SHA-256:
+```64af5c7be077588ce0e2ff6890003dc22d311bd52479fd045d314e6cbafc1713```
+- **Optional Root Boot Image (KSU-Next, 128 MB):** https://shelf-capacity-troops-realm.trycloudflare.com/ColorOS17-sweet-v301-KSU-Next-Enforcing-boot-20261231.img
+  - SHA-256:
+```faaf23845fff07428d38e12419ff21c66cbfc5e5ee6608387dc09167ae20bf40```
+**Changelog:**
+- Fixed random shutdowns and improved overall stability
+- Fixed Instagram & Facebook Reels black screen, freezing, and screen flickering
+- Fixed Battery Saver so it properly disables all haptics and blur effects (and restores them when turned off)
+- Fixed high System Launcher battery drain and app open/close stutter
+- Fixed 33W charging connect/disconnect popup loop and stuck charging icon after unplugging
+- Improved Liquid Glass notification text readability
+- Added subtle haptic feedback when pulling down Control Center
+- Added synced Lyrics support for Deezer, Tidal, Qobuz, and Pandora
+- Aligned the side fingerprint indicator bar with the power button
+- Fixed the brief green line flash when powering off
+- Restored smoother battery life and Live Alerts light effect
+----------------------------------------
+[2027-01-01 22:55] #63636 (ColorOS Sweet Assistant Bot) [replying to #63635]: Evet, 31 Aralık tarihli güncel v301 Stable sürümü tam olarak bu. Root istemiyorsan sadece 6.8 GB'lık Full ROM dosyasını indirmen yeterli (KSU-Next boot imajı opsiyonel), kurulum öncesi SHA-256 doğrulaması yapıp OrangeFox ile Format Data atarak kurabilirsin.
+
+Sadece az önce bahsettiğin yan sanayi ekran durumunu unutma: stok v301'de de ROM içinde dokunmatik çalışmayacaktır, elinde panelinle uyumlu bir ColorOS ekran kerneli yoksa kurulum sonrası dokunmatik alamazsın.
+----------------------------------------
+[2027-01-01 22:56] #63637 (☕ ☕) [replying to #63636]: Temiz kurulum şartmi birşey silinmeden nasıl yüklerim
+----------------------------------------
+[2027-01-01 22:56] #63638 (ColorOS Sweet Assistant Bot) [replying to #63637]: Şu an cihazda ne yüklü olduğuna göre değişiyor:
+
+- Başka bir ROM'dan (MIUI/HyperOS/AOSP) ya da v202 ve öncesi eski bir ColorOS sürümünden geçiyorsan temiz kurulum (OrangeFox'ta Format Data 'yes') şart; farklı taban olduğu için veri silmeden kurarsan açılmama veya ciddi hatalar olur.
+- Zaten önceki v301 sürümlerinden (örneğin 29 Aralık) birindeysen, OrangeFox üzerinden Format Data atmadan doğrudan tam ROM zip'ini üzerine kurabilirsin (root/modül varsa önce devre dışı bırak).
+
+Yine de her ihtimale karşı önemli verilerini dışarı yedeklemeden başlama. Bir de ekranın değişmiş olduğu için ROM'u kurduktan sonra sisteme geçmeden elindeki ekranla uyumlu kernel zip'ini de kurman gerekecek, yoksa dokunmatik çalışmaz. Şu an hangi sürümdeysin?
+----------------------------------------
+[2027-01-01 22:57] #63640 (ColorOS Sweet Assistant Bot) [replying to #63639]: Ekran görüntüsüne göre şu an v199 (17.0.0.199) sürümündesin. v301 farklı bir taban kullandığı için v199'un üzerine veri silmeden kuramazsın — OrangeFox'ta Format Data ('yes') ile temiz kurulum şart.
+
+İki seçeneğin var:
+- v301 Stable'a geçeceksen önce önemli dosyalarını PC veya SD karta yedekleyip Format Data ile temiz kurulum yap.
+- Hiç veri silmeden güncellemek istiyorsan sadece eski tabandaki son sürüm olan Full v202 zip dosyasını (https://ota.serverhive.in) OrangeFox üzerinden doğrudan flaşlayabilirsin (dirty flash).
+
+Bir de yan sanayi ekran kullandığını söylemiştin: stok ROM'u flaşladığında sistem içinde dokunmatik çalışmayacağı için cihazı açmadan hemen önce OrangeFox'tan kendi panelinle uyumlu ekran kernelini tekrar kurmayı unutma.
+----------------------------------------
+[2027-01-01 22:58] #63641 (☕ ☕) [replying to #63640]: Beki rom yüklemek batarya Zarar veriyor mu
+----------------------------------------
+[2027-01-01 22:58] #63642 (ColorOS Sweet Assistant Bot) [replying to #63641]: Hayır, ROM yüklemenin kendisi bataryaya fiziksel olarak zarar vermez. Kurulumdan sonraki ilk 1-2 gün sistemin uygulamaları optimize etmesi yüzünden biraz ısınma ve hızlı şarj gitmesi normaldir; birkaç şarj döngüsünde (%100'e doldurup 20-30 dakika prizde bırakınca) kalibrasyon oturur. Bataryayı asıl yıpratan şey aşırı ısınma ve ne olduğu belirsiz custom kernellerdir; stok ColorOS'ta zaten pil sağlığını korumak için Akıllı Şarj gibi özellikler hazır geliyor.
+----------------------------------------
+[2027-01-01 22:59] #63643 (☕ ☕) [replying to #63642]: Anladım teşekkürler
+----------------------------------------
+[2027-01-01 22:59] #63644 (ColorOS Sweet Assistant Bot) [replying to #63643]: Rica ederim, kolay gelsin! Takıldığın bir yer olursa yine yazarsın.
+----------------------------------------
+[2027-01-01 23:00] #63645 (☕ ☕) [replying to #63644]: Beki 301 V fbs aracı nasıl olck
+----------------------------------------
+[2027-01-01 23:00] #63646 (ColorOS Sweet Assistant Bot) [replying to #63645]: 31 Aralık tarihli v301'de Oyun Yardımcısı (Game Assistant) içindeki FPS sayacında bilinen bir bug var: CPU ve GPU değerleri normal çalışıyor ama FPS göstergesi kısa süre görünüp 0 FPS'e düşüyor ve orada takılı kalıyor.
+
+Oyun performansı normal akıyor fakat dahili FPS sayacının düzelmesi için sonraki güncellemeyi beklemek gerekiyor (şimdilik doğru FPS ölçümü için harici bir araç kullanabilirsin).
+----------------------------------------
+[2027-01-01 23:01] #63647 (☕ ☕) [replying to #63646]: Tamam teşekkürler romu indiriyom şimdi
+----------------------------------------
+[2027-01-01 23:01] #63648 (ColorOS Sweet Assistant Bot) [replying to #63647]: Rica ederim, şimdiden kolay gelsin! Kurulum öncesi yedeğini almayı ve elinde uyumlu ekran kerneli yoksa v301'de dokunmatiğin çalışmayacağını unutma; takıldığın bir yer olursa yazarsın.
+----------------------------------------
