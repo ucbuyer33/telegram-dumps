@@ -46933,3 +46933,566 @@ If you want something more settled for daily use, v202 is still the safer pick.
 ----------------------------------------
 [2027-01-01 04:26] #63223 (ColorOS Sweet Assistant Bot) [replying to #63221]: Oh, kalau ngatur dari dua tempat gitu, preset ukuran layar di Opsi Tampilan emang suka nimpa balik DPI kustom ke bawaan. Coba atur di satu tempat aja dulu (misalnya lewat Smallest width di Opsi Developer tanpa nyentuh Opsi Tampilan, atau sebaliknya) buat lihat masih ke-reset nggak—biasanya itu ke-resetnya habis reboot, habis buka game, atau tiba-tiba sendiri?
 ----------------------------------------
+[2027-01-01 04:56] #63224 (dav) [replying to #63034]: how do I use this?
+----------------------------------------
+[2027-01-01 04:58] #63225 (ColorOS Sweet Assistant Bot) [replying to #63224]: Third-party Leica camera ports aren't officially supported on ColorOS here—most folks stick to the stock camera or use GCam alongside it. If you still want to test that zip, check with @starlightmii first on whether it's a KSU/Magisk module or a recovery zip before flashing.
+----------------------------------------
+[2027-01-01 05:31] #63226 (Sweet _Destroyer) [replying to #63224]: Ksun flash
+----------------------------------------
+[2027-01-01 05:52] #63227 (Jayse) [replying to #63223]: Tetap begitu semua modul saya hapus masih ke reset
+----------------------------------------
+[2027-01-01 05:52] #63228 (ColorOS Sweet Assistant Bot) [replying to #63227]: Sip, berarti bukan dari modul KSU. Kalau settingan di Sweet Extras dimatiin dulu terus cuma ubah Smallest width di Opsi Developer aja (tanpa sentuh ukuran tampilan), masih ke-reset juga nggak? Sekalian, ke-resetnya itu pas habis reboot, habis buka game, atau tiba-tiba pas lagi dipakai biasa?
+----------------------------------------
+[2027-01-01 06:16] #63247 (Mihir) [replying to #63095]: Do i need to clean flash, and will banking app work
+----------------------------------------
+[2027-01-01 06:17] #63248 (ColorOS Sweet Assistant Bot) [replying to #63247]: Yes, a clean flash with Format Data (yes) in OrangeFox is officially required for v301—especially if you're coming from v202 or another ROM (a few people risked dirty-flashing over the Dec 29 v301 build, though clean flash is still the safe bet).
+
+Banking apps work once you swap the revoked built-in keybox: import an unrevoked keybox.xml under Settings -> Accessibility -> Sweet Extras -> Attestation & Keybox (leave pif.prop as-is), turn off Developer Options/USB debugging, clear data for Play Store, Play Services, and your banking apps, then reboot.
+----------------------------------------
+[2027-01-01 06:18] #63249 (Mihir): No from v301
+----------------------------------------
+[2027-01-01 06:19] #63250 (ColorOS Sweet Assistant Bot) [replying to #63249]: Even coming from an earlier v301 build, clean flash with Format Data (yes) in OrangeFox is still officially recommended since dirty-flashing Dec 31 over Dec 29 isn't officially confirmed trouble-free. A couple folks have dirty-flashed the full zip over Dec 29 anyway, so if you risk it, back up your data and disable any root/KSU modules first.
+----------------------------------------
+[2027-01-01 06:35] #63251 (Jayse) [replying to #63228]: Kalo ubah dpi di opsi pengembang aman dan tidak ke reset, tapi sayang saya punya Aplikasi wajib dan tidak boleh mengaktifkan opsi pengembang. Semoga ini bisa di atasi
+----------------------------------------
+[2027-01-01 06:35] #63252 (ColorOS Sweet Assistant Bot) [replying to #63251]: Berarti Smallest width di Opsi Developer aman ya, yang masih bermasalah pas ubah dari Sweet Extras. Kalau sebelumnya belum sempat coba pakai Sweet Extras aja tanpa nyentuh Ukuran Tampilan di Setelan, boleh dites itu dulu. Kalau tetap ke-reset juga, karena kamu sudah pakai KSU, sementara bisa akalin lewat terminal root dengan perintah su -c wm density <angka> (cek nilai bawaannya dulu pakai wm density karena satuannya bukan dp, dan bisa dibalikin pakai wm density reset) biar Opsi Developer tetap bisa dimatiin buat aplikasi wajibnya.
+----------------------------------------
+[2027-01-01 06:38] #63253 (Jayse) [replying to #63252]: Caranya?
+----------------------------------------
+[2027-01-01 06:38] #63254 (ColorOS Sweet Assistant Bot) [replying to #63253]: Gampang kok, tinggal jalanin lewat aplikasi terminal (misal Termux) pakai root KSU:
+
+1. Matikan dulu Opsi Pengembang biar aplikasi wajibmu aman.
+2. Buka Termux, ketik su lalu Enter (kasih izin root di KernelSU Next kalau muncul pop-up).
+3. Cek nilai bawaan dulu pakai perintah: wm density (catat angkanya).
+4. Ubah ukurannya pakai: wm density <angka> — catatan, makin kecil angkanya, tampilan makin kecil/lega (kebalikan dari Smallest width, misal coba 400 atau 380).
+5. Kalau mau balikin ke bawaan, tinggal ketik: wm density reset
+----------------------------------------
+[2027-01-01 06:40] #63255 (Rajesh): Automatic phone band ho jata hai is update mein
+----------------------------------------
+[2027-01-01 06:40] #63256 (Rajesh): Ye kyon ho raha hai?
+----------------------------------------
+[2027-01-01 06:41] #63257 (M O D I) [replying to #63255]: Send logs
+----------------------------------------
+[2027-01-01 06:43] #63259 (ColorOS Sweet Assistant Bot) [replying to #63258]: Screenshot se dikh raha hai aap v301 pe ho — exact reason samajhne ke liye ye 3 cheezein batao:
+- Dec 31 wala latest build hai ya Dec 29 wala, aur clean flash kiya tha ya dirty flash?
+- Stock non-root/stock kernel pe ho ya KSU, custom kernel, ya koi modules use kar rahe ho?
+- Phone kab band hota hai (idle pe, charging ke time, ya use karte waqt) aur poora power off hota hai ya khud reboot?
+----------------------------------------
+[2027-01-01 06:43] #63260 (Rajesh): Power off ho jata hai. Phir button se chalu karna padta hai.
+----------------------------------------
+[2027-01-01 06:44] #63261 (ColorOS Sweet Assistant Bot) [replying to #63260]: Samajh gaya, poora power off ho raha hai. Bas ye aur bata do — Dec 31 wala build hai ya Dec 29, clean flash kiya tha ya dirty, aur stock non-root pe ho ya KSU/custom kernel use kar rahe ho? Aur ye idle pe, charging ke time, ya chalate waqt band hota hai?
+----------------------------------------
+[2027-01-01 06:46] #63263 (ColorOS Sweet Assistant Bot) [replying to #63262]: Screenshot se v301 dikh raha hai, par is page se build date ya setup details pata nahi chalti. Bas ye 3 cheezein bata do:
+- 29 Dec wala zip flash kiya tha ya 31 Dec wala, aur clean flash (Format Data ke saath) kiya tha ya dirty?
+- Bilkul stock non-root pe ho ya KSU, custom kernel, ya koi modules use kar rahe ho?
+- Phone kab power off hota hai (idle/screen off pe, charging ke time, ya chalate waqt)?
+----------------------------------------
+[2027-01-01 06:48] #63265 (ColorOS Sweet Assistant Bot) [replying to #63264]: Yang pertama tadi error karena belum masuk root (`su`), sedangkan yang di bawah itu kamu sudah di shell root (tanda `#`), cuma huruf `w`-nya kepotong pas `su` lagi loading jadi perintahnya belum jalan.
+
+Di baris `#` yang sekarang itu langsung ketik aja:
+- `wm density` lalu Enter (buat cek angka bawaannya)
+- `wm density <angka>` lalu Enter (makin kecil angkanya, tampilan makin kecil; misalnya coba `400` atau `420`)
+
+Kalau nanti mau balikin ke normal, tinggal jalanin `wm density reset`.
+----------------------------------------
+[2027-01-01 06:48] #63266 (Rajesh): Automatic chalate chalate band ho jata hai
+----------------------------------------
+[2027-01-01 06:49] #63267 (Rajesh): Automatic brightness bhi badh jaati hai
+----------------------------------------
+[2027-01-01 06:50] #63268 (Jayse) [replying to #63265]: Harus kasi tanda <450> juga?
+----------------------------------------
+[2027-01-01 06:50] #63269 (ColorOS Sweet Assistant Bot) [replying to #63268]: Nggak usah pakai tanda < >, langsung ketik angkanya aja, misalnya: wm density 384
+
+Info dikit: angka di wm density itu satuan DPI (bawaan sweet biasanya 440), kebalikan dari Smallest Width di Opsi Developer—makin kecil angkanya, tampilan makin kecil. Jadi kalau di Opsi Developer biasanya pakai 450, di sini setaranya sekitar 384 (kalau isi 450 malah jadi sedikit lebih besar). Buat balikin ke bawaan tinggal ketik: wm density reset
+----------------------------------------
+[2027-01-01 06:50] #63270 (ColorOS Sweet Assistant Bot) [replying to #63267]: Brightness apne aap badh rahi hai toh ek baar Auto/Adaptive Brightness off karke dekho. Power-off wale issue ke liye bas ek line mein bata do—Dec 31 wala build hai ya Dec 29, clean flash kiya tha ya dirty, aur bilkul stock non-root pe ho ya KSU/custom kernel use kar rahe ho? Agar stock Dec 31 pe hi chalate waqt band ho raha hai toh phone on karne ke baad dmesg (`adb shell dmesg > dmesg.txt` ya `/sys/fs/pstore` se file) yahan ya @ColorOSSweetBot pe DM kar dena taaki exact crash dikh sake.
+----------------------------------------
+[2027-01-01 06:56] #63271 (A): @ColorOSSweetBot I'm on the 6GB sweetin variant. Which one should I use?
+----------------------------------------
+[2027-01-01 06:56] #63272 (ColorOS Sweet Assistant Bot) [replying to #63271]: Which file or version are you deciding between? Depending on what you're picking for a 6GB sweetin:
+
+- ROM build: Both sweet and sweetin use the same ROM zip—latest is v301 Stable (Dec 31 build) on https://ota.serverhive.in (v199 is also listed there if you want an older build). After flashing on 6GB, turning off RAM Expansion and Sweet Extras Blur helps keep things snappy.
+- Firmware: Use Indian MIUI 14 firmware (V14.0.1.0.TKFINXM) for sweetin—don't flash Global (TKFMIXM) or it'll break signal/sensors. Skip firmware if you're already on MIUI 14 or v202+.
+- Recovery: Official OrangeFox for sweet (https://orangefox.download/device/sweet) works for sweetin too.
+
+Let me know if you meant something else (like root vs non-root)!
+----------------------------------------
+[2027-01-01 07:02] #63273 (A) [replying to #63272]: For daily driving on 6GB variant which version would be good?
+----------------------------------------
+[2027-01-01 07:02] #63274 (ColorOS Sweet Assistant Bot) [replying to #63273]: If you want a proven, low-hassle daily driver on 6GB, go with v202—it's the most mature build of the previous base, has the 6GB RAM optimizations and full animations out of the box, and skips the early quirks on v301. Since it was rotated off the site, search the group for ColorOS17-sweet-v202-20261216.zip (or grab v199 straight from https://ota.serverhive.in if you want a direct site download).
+
+If you'd rather run the latest release, v301 Stable (Dec 31) is up on https://ota.serverhive.in—just expect to import a working keybox.xml in Sweet Extras for banking apps, plus a few early quirks like 33W charging popups/slowdowns and missing Control Centre swipe haptics.
+
+Whichever you pick, turning off RAM Expansion, Sweet Extras Blur, and Lift to Wake keeps 6GB running smooth.
+----------------------------------------
+[2027-01-01 07:02] #63276 (ColorOS Sweet Assistant Bot) [replying to #63275]: Itu belum masuk root dulu (tandanya masih `$`, bukan `#`), makanya muncul `Can't find service: window`.
+
+Ketik `su` dulu lalu Enter sampai muncul tanda `#`, baru jalanin `wm density` atau langsung:
+- Cek bawaan: `su -c wm density`
+- Ubah DPI: `su -c wm density 384` (angka lebih kecil = tampilan makin kecil; kalau isi 450 malah lebih besar dari bawaan ~440)
+- Balikin ke awal: `su -c wm density reset`
+----------------------------------------
+[2027-01-01 07:04] #63277 (Jayse) [replying to #63276]: Apakah kalo sudah termux nya bisa di hapus?
+----------------------------------------
+[2027-01-01 07:05] #63278 (ColorOS Sweet Assistant Bot) [replying to #63277]: Bisa banget, hapus aja Termux-nya kalau ukuran layar sudah beneran berubah (pastikan tadi perintahnya sudah jalan pakai `su` ya, soalnya di screenshot sebelumnya masih di `$`). Settingan `wm density` tetap kesimpan di sistem walau Termux dihapus atau HP di-reboot—cuma kalau nanti suatu saat mau ubah lagi atau balikin ke bawaan (`wm density reset`) tanpa Opsi Developer, tinggal install ulang Termux atau lewat ADB di PC aja.
+----------------------------------------
+[2027-01-01 07:08] #63279 (A) [replying to #63274]: Does v301 keep the same 6GB RAM optimizations as v202, or  can we get better results with a few manual steps on v301?
+----------------------------------------
+[2027-01-01 07:08] #63280 (ColorOS Sweet Assistant Bot) [replying to #63279]: v301 is a fresh rebase rather than a direct build on top of v202, so while it carries over most of the fixes, 6GB behavior isn't guaranteed to feel identical out of the box. If you want to run v301 on 6GB, a few quick tweaks help keep it snappy:
+- Turn off RAM Expansion
+- Disable Blur in Sweet Extras (and use Performance battery mode if you notice lag on low battery)
+- Turn off Lift to Wake, Air Gestures, and AOD, and restrict background activity for heavy apps
+
+If you'd rather have a proven flash-and-forget setup without tweaking or dealing with early v301 quirks (like importing a fresh keybox for banking), v202 is still the easier pick.
+----------------------------------------
+[2027-01-01 07:11] #63281 (Jayse) [replying to #63278]: Walaupun pake termux tetap kereset min
+----------------------------------------
+[2027-01-01 07:11] #63282 (Jayse): Setelah reboot
+----------------------------------------
+[2027-01-01 07:11] #63283 (ColorOS Sweet Assistant Bot) [replying to #63281]: Waduh, masih ke-reset juga ya. Biar ketahuan yang nimpa balik yang mana, cek 3 hal ini dulu:
+- Pengaturan DPI di Sweet Extras sama Ukuran Tampilan di Setelan sudah dibalikin ke bawaan/dimatiin semua belum? Kalau masih aktif, biasanya nimpa balik.
+- Pas di Termux tadi layarnya sempat beneran berubah pakai `su -c wm density <angka>` (bukan error `Can't find service`)?
+- Ke-resetnya pas kapan—habis reboot, setelah matiin Opsi Pengembang, atau tiba-tiba pas lagi dipakai biasa?
+----------------------------------------
+[2027-01-01 07:12] #63284 (Jayse) [replying to #63283]: Habis reboot mi
+----------------------------------------
+[2027-01-01 07:13] #63285 (ColorOS Sweet Assistant Bot) [replying to #63284]: Oh, ke-resetnya pas habis reboot ya. Cek dua hal ini dulu:
+- Pastikan settingan DPI di Sweet Extras sudah dimatikan/balik ke bawaan, dan Ukuran Tampilan di Setelan tidak diubah (kalau masih aktif, sistem sering menimpa balik pas boot).
+- Pastikan juga tadi di Termux layarnya memang sempat berubah setelah pakai `su`.
+
+Kalau di Sweet Extras sudah bersih tapi tetap balik ke bawaan tiap reboot, karena kamu sudah pakai KSU, kita bisa bikin skrip kecil di KSU biar `wm density` otomatis jalan tiap habis nyala (tanpa perlu nyalain Opsi Developer). Mau ku-kasih perintahnya?
+----------------------------------------
+[2027-01-01 07:14] #63287 (ColorOS Sweet Assistant Bot) [replying to #63286]: Oke, berarti memang ketimpa lagi tiap boot. Karena sudah pakai KSU, kamu bisa pasang skrip kecil biar otomatis jalan tiap HP nyala—jadi Opsi Developer tetap mati dan DPI aman.
+
+Buka Termux lalu jalanin ini:
+1. Ketik su lalu Enter (pastikan sudah muncul tanda #)
+2. Copy-paste baris ini (ganti 384 sesuai angka DPI yang kamu mau):
+mkdir -p /data/adb/service.d && printf '#!/system/bin/sh\nwhile [ "$(getprop sys.boot_completed)" != "1" ]; do sleep 2; done\nsleep 10\nwm density 384\n' > /data/adb/service.d/dpi.sh && chmod 755 /data/adb/service.d/dpi.sh
+
+Habis itu coba reboot dan tunggu sekitar 10 detik setelah masuk home screen. Kalau suatu saat mau dibalikin ke bawaan, tinggal hapus /data/adb/service.d/dpi.sh terus reboot (atau su -c wm density reset).
+----------------------------------------
+[2027-01-01 07:15] #63288 (Jayse) [replying to #63287]: Saya mau ubah ke dpi 411
+----------------------------------------
+[2027-01-01 07:15] #63289 (ColorOS Sweet Assistant Bot) [replying to #63288]: Kalau maksudmu angka 411 di Opsi Pengembang (Smallest width), di `wm density` setaranya 420 ya (kalau memang mau nilai `wm density` 411 langsung, tinggal ganti angka 420 di bawah jadi 411).
+
+Buka Termux, ketik `su` lalu Enter sampai muncul tanda `#`, terus copy-paste perintah ini sekaligus:
+
+mkdir -p /data/adb/service.d && printf '#!/system/bin/sh\nwhile [ "$(getprop sys.boot_completed)" != "1" ]; do sleep 2; done\nsleep 5\nwm density 420\n' > /data/adb/service.d/dpi.sh && chmod 755 /data/adb/service.d/dpi.sh && wm density 420
+
+Ukuran layar bakal langsung berubah sekarang dan otomatis kepasang lagi tiap habis reboot. Coba reboot dulu buat mastiin nggak ke-reset, setelah aman Termux-nya boleh dihapus.
+----------------------------------------
+[2027-01-01 07:18] #63292 (ColorOS Sweet Assistant Bot) [replying to #63291]: Kelihatannya perintahnya sudah masuk tanpa error tuh (tanda `<` di kanan cuma karena barisnya kepanjangan di layar). Biar yakin 100% DPI-nya sudah berubah dan skripnya tersimpan, cek pakai dua perintah ini di baris `#` itu:
+
+wm density
+cat /data/adb/service.d/dpi.sh
+
+Kalau sudah muncul `Override density: 420` dan isi file `dpi.sh`-nya tampil lengkap, coba langsung reboot buat mastiin nggak ke-reset lagi.
+----------------------------------------
+[2027-01-01 07:19] #63294 (ColorOS Sweet Assistant Bot) [replying to #63293]: Sip, Override density: 420 sudah aktif tuh. Di baris paling bawah itu huruf c-nya kepotong jadi "at /data/adb/service.d/dpi.sh" dan belum di-Enter — hapus dulu atau tambahin huruf c di depan jadi:
+
+cat /data/adb/service.d/dpi.sh
+
+lalu Enter. Kalau isi skripnya sudah muncul lengkap (ada baris wm density 420), langsung reboot aja buat tes apakah tetap nempel setelah restart.
+----------------------------------------
+[2027-01-01 07:20] #63295 (Aarif) [replying to #63095]: Is ota update available?
+----------------------------------------
+[2027-01-01 07:21] #63296 (ColorOS Sweet Assistant Bot) [replying to #63295]: No delta/OTA package for v301 — OTA updates are paused until v301 is stable, so only the Full ROM zip is available (also listed on https://ota.serverhive.in). Moving to v301 requires a clean flash with Format Data (yes) in OrangeFox.
+----------------------------------------
+[2027-01-01 07:22] #63298 (ColorOS Sweet Assistant Bot) [replying to #63297]: Di baris paling bawah itu `cat` sama `/data/...` masih nempel tanpa spasi dan belum di-Enter. Tambahin spasi setelah `cat` biar jadi:
+
+cat /data/adb/service.d/dpi.sh
+
+lalu tekan Enter. Kalau isi skripnya sudah muncul lengkap, langsung reboot aja buat tes DPI-nya tetap nempel.
+----------------------------------------
+[2027-01-01 07:27] #63300 (Aarif): I am on it so any way to update without format data?
+----------------------------------------
+[2027-01-01 07:28] #63301 (ColorOS Sweet Assistant Bot) [replying to #63300]: No, unfortunately not from v202 — since v301 is a major rebase, dirty-flashing over v202 isn't supported and will likely break things or bootloop. You'll need to back up your internal storage/apps first and do a clean flash with Format Data ('yes') in OrangeFox. Honestly, if you don't feel like wiping right now, v202 is already very stable for daily use while v301's early quirks get ironed out.
+----------------------------------------
+[2027-01-01 07:30] #63302 (Aarif) [replying to #63301]: Yes i am happy with 202 but charging connect disconnect problem
+----------------------------------------
+[2027-01-01 07:30] #63303 (ColorOS Sweet Assistant Bot) [replying to #63302]: Gotcha — honestly, v301 still has some 33W charging popup quirks too, so don't wipe just for that.
+
+A few things to try on v202:
+- Make sure you're on the stock kernel (custom kernels are known to trigger charging bugs) and check the USB-C port for lint.
+- Turn off Smart Charging in Battery settings (https://t.me/OxygenOSSweet/48530) and stick to the original Xiaomi brick + USB-A-to-C cable.
+- If it's still looping with the 33W brick, try an 18–20W charger, PC USB, or charging powered off — 33W adapters can trigger connect/disconnect loops on v198–v202.
+
+Does it happen on all chargers or only the 33W one, and are you on stock kernel?
+----------------------------------------
+[2027-01-01 07:30] #63304 (adii.) [replying to #63302]: try to change kernel
+----------------------------------------
+[2027-01-01 07:31] #63305 (Aarif) [replying to #63303]: Yes stock kernel without root
+----------------------------------------
+[2027-01-01 07:31] #63306 (ColorOS Sweet Assistant Bot) [replying to #63305]: Good that you're on stock non-root—skip custom kernels since they usually cause more charging and touch bugs on this ROM. For the connect/disconnect loop on v202, check these:
+- Turn off Smart Charging in Battery settings and make sure the USB-C port/cable aren't loose or dusty.
+- Which charger/cable are you using? The 33W Xiaomi brick can trigger popup loops on v202, so test with an 18–20W PD charger, PC USB, or try charging powered off to see if it stays steady.
+----------------------------------------
+[2027-01-01 07:32] #63307 (Aarif) [replying to #63306]: Orginal charger and cable which come with note 10 pro
+----------------------------------------
+[2027-01-01 07:32] #63308 (ColorOS Sweet Assistant Bot) [replying to #63307]: Yeah, the stock 33W Xiaomi brick is the main one that triggers that connect/disconnect popup loop on v198–v202.
+
+A few quick things that usually settle it:
+- Turn off Smart Charging in Battery settings if it's still on
+- Test with an 18–20W PD charger, a PC USB port, or charge while powered off for a steady charge
+- Give the phone's USB-C port and cable tip a quick clean/check for lint just in case
+----------------------------------------
+[2027-01-01 07:34] #63310 (ColorOS Sweet Assistant Bot) [replying to #63309]: Isi `dpi.sh`-nya sudah kebaca rapi tuh, tinggal cek dua hal ini:
+- Di dalam `dpi.sh` angkanya tertulis `420` (setara Smallest Width `411`), sedangkan di ujung perintahmu tadi `411`. Kalau memang mau pakai `420`, sudah pas; kalau maunya nilai `wm density` `411`, samain dulu isinya: `sed -i 's/420/411/' /data/adb/service.d/dpi.sh`
+- Pastikan izinnya sudah aktif (`chmod +x /data/adb/service.d/dpi.sh`), lalu reboot buat tes.
+
+Kalau setelah reboot dicek pakai `wm density` masih balik ke `440` juga, ubah jedanya jadi 15 detik (`sed -i 's/sleep 5/sleep 15/' /data/adb/service.d/dpi.sh`) soalnya kadang sistem belum siap nerima perintah `wm` di detik ke-5.
+----------------------------------------
+[2027-01-01 07:36] #63312 (Jax) [replying to #63311]: Not ohh bro Tell me
+----------------------------------------
+[2027-01-01 07:46] #63313 (Jayse) [replying to #63310]: Terima kasih atas bantuannya namun masih begitu
+----------------------------------------
+[2027-01-01 07:46] #63314 (Dhruvv) [replying to #63312]: I didn't even tried lol
+----------------------------------------
+[2027-01-01 07:46] #63315 (ColorOS Sweet Assistant Bot) [replying to #63313]: Sama-sama! Biar ketahuan skripnya yang belum jalan atau masih ketimpa sistem pas boot, coba cek dulu di Termux habis `su`:
+- Jalanin `wm density` sama `ls -l /data/adb/service.d/dpi.sh` — lihat apakah `Override density` tetap kosong setelah reboot dan izin filenya sudah `-rwxr-xr-x`.
+- Kalau izinnya belum aktif atau ColorOS masih sempat nimpa pas awal nyala, copy-paste ulang perintah ini sekaligus di `#` buat naikin jedanya ke 20 detik + set izinnya:
+printf '#!/system/bin/sh\nwhile [ "$(getprop sys.boot_completed)" != "1" ]; do sleep 2; done\nsleep 20\nwm density 420\n' > /data/adb/service.d/dpi.sh && chmod 755 /data/adb/service.d/dpi.sh
+
+Info dikit juga: `420` bedanya tipis banget sama bawaan `440`, jadi cek lewat `wm density` aja setelah reboot ~25 detik buat mastiin `Override density: 420` beneran nempel atau masih balik ke 440.
+----------------------------------------
+[2027-01-01 07:47] #63316 (Jax) [replying to #63314]: Then try it bro
+----------------------------------------
+[2027-01-01 07:48] #63317 (Dhruvv) [replying to #63316]: I'll try as soon as I get some time
+----------------------------------------
+[2027-01-01 07:48] #63318 (Jax) [replying to #63317]: Ohk biro
+----------------------------------------
+[2027-01-01 08:18] #63319 (NxLvLPain): @ColorOSSweetBot report bugs on the latest build
+----------------------------------------
+[2027-01-01 08:18] #63320 (ColorOS Sweet Assistant Bot) [replying to #63319]: Here is the current bug rundown for v301 Stable (Dec 31 build), separating corroborated issues from single-user reports:
+
+Confirmed / corroborated on v301:
+- Play Integrity & banking: Built-in keybox is revoked out of the box. Importing an unrevoked keybox.xml in Sweet Extras -> Attestation & Keybox, turning off Developer Options, and clearing Play Store/Services/app data fixes it.
+- 33W charging quirks: Repeated 33W charging popup loop, stuck charging icon after unplugging, and slow charging (corroborated Dec 29 and Dec 31 on stock non-root with logs attached).
+- Control Centre haptics: Missing haptic feedback on the right-side Control Centre swipe (reported Dec 29, confirmed Dec 31; left-side notification swipe haptics also intermittent on Dec 29).
+- Screen / Instagram Reels flicker: Corroborated on Dec 29 (Dec 31 status still unconfirmed; enabling Disable HW overlays in Developer Options mitigates it until reboot).
+
+Isolated / unverified reports on v301 Stable:
+- Stock camera 1080p 60fps preview freezing/blurring (1 sweetin clean-flash stock report).
+- Random shutdowns on a KSU setup (1 report with dmesg attached, awaiting kernel/module confirmation).
+- Game Assistant FPS pill stuck at 0 fps (1 report, dirty-flashed Dec 31 over Dec 29).
+- Custom DPI resetting when set in both Sweet Extras and Display settings (1 report on Dec 31).
+----------------------------------------
+[2027-01-01 09:18] #63323 (Rose): Hey there Sweet, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2027-01-01 09:19] #63324 (ColorOS Sweet Assistant Bot): Whoa, yeah—that lockscreen preview turned completely bright green in your screenshot. A couple quick checks to narrow it down:
+- Are you on the Dec 31 v301 build (clean flashed) with stock kernel/non-root?
+- Does it happen on built-in animated wallpapers too or just a custom one, and does it stay green after applying?
+- Try toggling "Disable HW overlays" in Developer Options to see if it renders normally with that on.
+----------------------------------------
+[2027-01-01 09:40] #63325 (Sweet): -Yes, I'm using build 31 December,With clean flash and stock kernel
+-This happens on the default wallpaper. After applying it, the green color doesn't appear. Only a preview when selecting the wallpaper.
+-I enabled the hardware overlay and the problem immediately went away.
+----------------------------------------
+[2027-01-01 09:42] #63326 (ColorOS Sweet Assistant Bot) [replying to #63325]: Got it, thanks for checking—good to know it renders normally once applied and only affects the preview. Since Disable HW overlays clears it right up, that's an easy workaround whenever you're switching animated wallpapers (just keep in mind that toggle resets after a reboot).
+----------------------------------------
+[2027-01-01 09:46] #63327 (Sweet) [replying to #63326]: That's right, maybe in the next update it could be used as material for improvement.
+----------------------------------------
+[2027-01-01 09:46] #63328 (ColorOS Sweet Assistant Bot) [replying to #63327]: Yeah, definitely something worth smoothing out in a future build — glad the toggle gets you past it for now!
+----------------------------------------
+[2027-01-01 09:47] #63329 (Sweet) [replying to #63328]: Okay, thank you for taking my suggestion into account.
+----------------------------------------
+[2027-01-01 09:47] #63330 (ColorOS Sweet Assistant Bot) [replying to #63329]: Anytime! Enjoy v301 👍
+----------------------------------------
+[2027-01-01 09:48] #63331 (Sweet) [replying to #63330]: Thank You😊
+----------------------------------------
+[2027-01-01 10:05] #63332 (A) [replying to #63280]: Well, I installed v301 and imported the keybox, but some banking apps are still detecting root. What do I do now?
+----------------------------------------
+[2027-01-01 10:05] #63333 (ColorOS Sweet Assistant Bot) [replying to #63332]: Are you on stock non-root or rooted with KSU-Next, and which banking apps are flagging it?
+
+If you're on stock v301 after importing an unrevoked keybox:
+- Turn off Developer Options and USB debugging — plenty of banking apps flag those directly as root.
+- Leave v301's stock pif.prop as-is, clear data for Google Play Store, Google Play Services, and the affected banking apps, then reboot.
+- Check status via Play Store or an integrity checker app (the Developer Options integrity test fails by design).
+
+If you're on KSU-Next, make sure root is hidden from Play Services and those banking apps, and clear out any leftover external PIF/tee-simulator modules or custom kernels.
+----------------------------------------
+[2027-01-01 10:07] #63334 (Amal) [replying to #63332]: Mm known issue
+----------------------------------------
+[2027-01-01 10:07] #63335 (Amal): Happy Newyear friends
+----------------------------------------
+[2027-01-01 10:08] #63336 (A) [replying to #63333]: stock non-root. And all the settings kept as you stated. Now what to do?
+----------------------------------------
+[2027-01-01 10:08] #63337 (A) [replying to #63334]: Any workaround?
+----------------------------------------
+[2027-01-01 10:08] #63338 (ColorOS Sweet Assistant Bot) [replying to #63336]: First, double-check two things before assuming it's a dead end:
+- Check `Sweet Extras -> Attestation & Keybox` to make sure the keybox you imported isn't already showing as revoked, and verify Play Integrity passes in Play Store (Play Protect certification) or an integrity checker app (not the Developer Options check).
+- Check `Sweet Extras -> Play Integrity & Targets` to see if those banking apps are added to target apps (keep v301's stock pif.prop as-is).
+
+Which banking apps are still flagging it? Some strict ones check for unlocked bootloader/custom ROM traits even without root.
+----------------------------------------
+[2027-01-01 10:08] #63339 (A) [replying to #63335]: Happy new year 🎊
+----------------------------------------
+[2027-01-01 10:08] #63340 (Amal) [replying to #63337]: For me gpay  not working but phonepe working
+----------------------------------------
+[2027-01-01 10:08] #63341 (Amal): Just Using whatever working
+----------------------------------------
+[2027-01-01 10:09] #63343 (Amal): But I really love this port I feel it's better than Aosp roms
+----------------------------------------
+[2027-01-01 10:09] #63344 (Amal): Feels premium
+----------------------------------------
+[2027-01-01 10:12] #63345 (A) [replying to #63344]: Yepp. Switched from lineageos and it's good.
+----------------------------------------
+[2027-01-01 10:12] #63346 (Amal) [replying to #63345]: Yeah I like the animation and overall visual quality of color os
+----------------------------------------
+[2027-01-01 10:22] #63347 (Finn) [replying to #63344]: Yep it's  very nice. 👍
+----------------------------------------
+[2027-01-01 10:42] #63348 (Krishna) [replying to #63320]: 31 dec build fixed lots of bugs in my non rooted phone,
+- built in keybox expired
+- 33w popup loop fixed 
+- control centre hapitics not working
+- instagram reels flicker fixed but contrast issue still remains
+
+others issue i did not face
+----------------------------------------
+[2027-01-01 10:42] #63349 (ColorOS Sweet Assistant Bot) [replying to #63348]: Really helpful feedback on the Dec 31 build — glad to hear the 33W popup loop and Reels flicker are behaving on your non-root setup.
+
+The expired built-in keybox and missing Control Centre haptics definitely line up with what others are seeing on Dec 31 too. If you need Play Integrity or banking apps working in the meantime, dropping a fresh keybox.xml into Sweet Extras -> Attestation & Keybox should sort that part out.
+----------------------------------------
+[2027-01-01 10:44] #63350 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐): ✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐:
+Avengers Doomsday (2026) 1080p 10bit DCPRip x265 HEVC [Hindi (Clean) + English] - Anup.mkv
+
+Avengers.Doomsday.2026.1080p.H264.AC3.part004.mkv
+----------------------------------------
+[2027-01-01 10:45] #63351 (Krishna) [replying to #63319]: @ManavR_1  Can we extend ram to 6 gb like previous?
+
+System used 4.5 to 5 gb ram, and after open chrome, whatsapp and insta the reels slightly slow.
+----------------------------------------
+[2027-01-01 10:47] #63352 (ColorOS Sweet Assistant Bot) [replying to #63351]: 4.5–5 GB used is normal ColorOS RAM caching, and pushing RAM Expansion higher usually adds micro-stutters from slower storage swapping rather than helping. For smoother Reels with Chrome and WhatsApp open, try turning RAM Expansion off, disabling Blur in Sweet Extras, and restricting Chrome's background activity (or trying a lighter browser). Are you on the 6GB variant, and is the RAM Expansion slider capped lower on Dec 31 v301?
+----------------------------------------
+[2027-01-01 11:07] #63354 (ColorOS Sweet Assistant Bot) [replying to #63353]: Gotcha — on the 6GB variant, v301 runs pretty tight on memory, and cranking RAM Expansion up to 6 GB actually makes Reels stutter more since storage swap is much slower than real RAM. Try turning RAM Expansion off, disabling Blur in Sweet Extras, and restricting Chrome's background activity (turning off Lift to Wake and Air Gestures helps free up headroom too). Honestly, if it still feels heavy after that, v202 is still the smoothest daily driver for 6GB units right now.
+----------------------------------------
+[2027-01-01 11:10] #63355 (Ronak): @ColorOSSweetBot any issues in 31st dec build?
+----------------------------------------
+[2027-01-01 11:10] #63356 (ColorOS Sweet Assistant Bot) [replying to #63355]: Here's where the Dec 31 v301 Stable build stands based on group feedback so far:
+
+Confirmed / corroborated:
+- Built-in Play Integrity keybox is expired out of the box. Importing an unrevoked keybox.xml in Sweet Extras -> Attestation & Keybox, turning off Developer Options, and clearing Play Store/Services/app data works for most (though a couple non-root users still saw GPay flag root).
+- Control Centre right-swipe haptics are missing.
+- 33W charging: one non-root user confirmed the popup loop is fixed, while a KSU-Next user still got a stuck charging icon after unplugging.
+
+Isolated / single-user reports:
+- Animated wallpaper preview turns green/yellow while picking it (renders fine once applied; Disable HW overlays fixes the preview).
+- One user still saw washed-out/contrast issues on Instagram Reels (though flicker was fixed for them).
+- Game Assistant FPS meter showing 0 fps (only seen on a dirty flash over Dec 29).
+- Custom DPI via Sweet Extras resetting (Developer Options Smallest width sticks).
+- Random shutdowns (unverified single/KSU reports without full stock confirmation).
+
+Just make sure to clean flash with Format Data ('yes') in OrangeFox + your regional MIUI 14 firmware if you jump to it—and if you're on a 6GB unit, v202 is still a bit lighter for daily use.
+----------------------------------------
+[2027-01-01 11:13] #63357 (Sou..l) [replying to #47950]: how to update to a new version? why is there no OTA updates?
+----------------------------------------
+[2027-01-01 11:14] #63358 (ColorOS Sweet Assistant Bot) [replying to #63357]: You're on v202, and OTA updates are paused right now while the newer v301 Stable release settles — plus v301 is on a newer base so there's no incremental OTA from v202 anyway.
+
+If you want to move to v301:
+1. Back up your internal storage/apps first (a clean flash is required from v202).
+2. Grab the v301 Full ROM zip from https://ota.serverhive.in (or @OxygenOSSweetUpdates) and use official OrangeFox (https://orangefox.download/device/sweet).
+3. Format Data ('yes'), flash the v301 zip, Format Data ('yes') again, then reboot.
+
+If you don't feel like wiping right now, v202 is already super solid for daily use.
+----------------------------------------
+[2027-01-01 11:16] #63359 (Sou..l) [replying to #47950]: does v301 have December security Patch?
+----------------------------------------
+[2027-01-01 11:17] #63360 (ColorOS Sweet Assistant Bot) [replying to #63359]: Yep, the v300/v301 rebase includes the December 2026 security patch.
+----------------------------------------
+[2027-01-01 11:30] #63361 (Jayse) [replying to #63356]: Yes, hopefully it will be fixed soon 🤗🤗
+----------------------------------------
+[2027-01-01 11:31] #63362 (ColorOS Sweet Assistant Bot) [replying to #63361]: Fingers crossed! Now that everyone's sharing solid feedback on the Dec 31 build, those remaining quirks should get smoothed out soon 👍
+----------------------------------------
+[2027-01-01 11:39] #63364 (Rose): Hey there Kang Anggi, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2027-01-01 11:46] #63365 (Dhruvv) [replying to #63095]: 1. Battery saver haptics fixed.
+2. Control centre haptics still weren't fixed.
+3. Notifications are still the same.
+4. Battery life needs to be tested. I just flashed 😅
+----------------------------------------
+[2027-01-01 11:47] #63366 (ColorOS Sweet Assistant Bot) [replying to #63365]: Good to hear battery saver haptics are fixed — Control Centre haptics are definitely still missing for others on the Dec 31 build too. What's still off with notifications, and let us know how battery holds up after a cycle or two!
+----------------------------------------
+[2027-01-01 11:49] #63367 (Jayse) [replying to #63365]: Try setting the dpi and then rebooting. Did you experience a dpi reset too?
+----------------------------------------
+[2027-01-01 11:49] #63368 (Dhruvv) [replying to #63095]: Please improve the in-camera experience and colour science because I loved how it was so perfect previously and I don't want to switch to previous builds because it's almost perfect now 
+
+@ManavR_1 @Shra1V32 
+@ColorOSSweetBot
+----------------------------------------
+[2027-01-01 11:49] #63369 (ColorOS Sweet Assistant Bot) [replying to #63368]: Glad v301 is feeling almost spot-on overall! What specifically feels like a step back in the camera compared to the older build—is it the color tuning/HDR, shutter responsiveness, or missing UI toggles? Let us know what stood out so Manav and Shravan have concrete feedback to go on, and in the meantime using GCam alongside the stock camera is your best bet for cleaner color science.
+----------------------------------------
+[2027-01-01 11:49] #63370 (Dhruvv) [replying to #63367]: Now I fixed control centre padding through changing the DPI, but it's still good.
+----------------------------------------
+[2027-01-01 11:50] #63371 (Dhruvv) [replying to #63369]: I hate GMS. Stop recommending this to me. The camera in V202 and previous versions have the best in-app experience.
+----------------------------------------
+[2027-01-01 11:50] #63372 (ColorOS Sweet Assistant Bot) [replying to #63371]: Fair enough, my bad — won't bring up GCam again. Looking at your screenshot, the v301 camera UI definitely looks more stripped-back up top compared to v202, on top of the color science difference. Is it mostly those missing quick toggles/features or the actual photo processing (like HDR and skin tones/colors) that feels like the biggest step back?
+----------------------------------------
+[2027-01-01 11:51] #63373 (Dhruvv) [replying to #63372]: Every single thing is toned down. Previously, colour science was better than Vivo T4 Pro. The camera UI is top of the line and I had the best experience with it.
+----------------------------------------
+[2027-01-01 11:51] #63374 (ColorOS Sweet Assistant Bot) [replying to #63373]: Gotcha, totally hear you on that — both the stripped-back UI toggles in your screenshot and the flatter color tuning are a noticeable step back from v202. You've already got Manav and Shravan tagged in the thread, so they'll see this comparison when looking at polishing the v301 camera.
+----------------------------------------
+[2027-01-01 12:03] #63375 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #63365]: Notification looks fine
+----------------------------------------
+[2027-01-01 12:06] #63376 (Dhruvv) [replying to #63375]: Same as before
+----------------------------------------
+[2027-01-01 12:06] #63377 (Dhruvv): No changes notices
+----------------------------------------
+[2027-01-01 12:08] #63378 (Dhruvv) [replying to #63365]: Only this is remaining 😅
+----------------------------------------
+[2027-01-01 12:09] #63379 (ColorOS Sweet Assistant Bot) [replying to #63378]: Haha yeah, that toast sitting right over the bottom QS tiles (and the clipped labels) looks pretty cramped 😅 Does it still overlap like that on stock DPI too, or only after tweaking DPI for the Control Centre padding?
+----------------------------------------
+[2027-01-01 12:16] #63381 (Rose): Hey there 𐤏𐤁𐤃 𐤀𐤋𐤒𐤃𐤀𐤓, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2027-01-01 12:18] #63383 (Rose): Hey there hiu terbang, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2027-01-01 12:22] #63384 (Millenium) [replying to #63365]: for now. simple.
+if you want a more stunning liquid glass effect, use 202. If you prefer smoother performance with zero lag, use 301.
+----------------------------------------
+[2027-01-01 12:28] #63385 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #63376]: Text is clear though
+----------------------------------------
+[2027-01-01 12:29] #63386 (MD): I'm using this version
+----------------------------------------
+[2027-01-01 12:29] #63387 (S) [replying to #63171]: Okay thanks 👍
+----------------------------------------
+[2027-01-01 12:29] #63388 (ColorOS Sweet Assistant Bot) [replying to #63387]: Anytime! 👍
+----------------------------------------
+[2027-01-01 12:33] #63389 (MD): Bro need json file
+----------------------------------------
+[2027-01-01 12:34] #63390 (ColorOS Sweet Assistant Bot) [replying to #63389]: We don't have a separate pif.json file pinned here — usually the ROM's built-in one (`Reset to ROM built-in profile`) works fine as long as your keybox is valid like in your screenshot. Try tapping `Restart GMS & Play Store` at the bottom, turning off Developer Options/USB debugging, and clearing Play Store + Play Services data (don't test inside Developer Options since that check fails by design). Are Play Integrity or specific banking apps still failing for you, and which build are you on?
+----------------------------------------
+[2027-01-01 12:35] #63391 (MD) [replying to #63390]: Play integrity
+----------------------------------------
+[2027-01-01 12:35] #63392 (ColorOS Sweet Assistant Bot) [replying to #63391]: Gotcha — if Play Integrity isn't passing, we don't have a standalone pif.json file pinned here, and `Reset to ROM built-in profile` is usually all you need for PIF.
+
+A couple quick checks from your screenshot:
+- Tap `Check Status` next to `Import keybox.xml` first to make sure Google hasn't revoked that keybox (`Chain Valid` alone doesn't mean it's unrevoked).
+- Check which level is failing (Basic / Device / Strong) in Play Store (Settings -> About) or a Play Integrity checker app, not Developer Options.
+
+Which build are you on and are you stock non-root or rooted? (If you meant to show your version in that earlier screenshot, feel free to re-drop it or just type the build number.)
+----------------------------------------
+[2027-01-01 12:37] #63395 (MD): Device not certified
+----------------------------------------
+[2027-01-01 12:37] #63396 (ColorOS Sweet Assistant Bot) [replying to #63393]: Yeah, Play Store showing 'Device is not certified' means Play Integrity is still failing (or Play Store hasn't refreshed its cache yet).
+
+Quick checks to narrow it down:
+- Tap Check Status next to Import keybox.xml in Sweet Extras — 'Chain Valid' alone doesn't mean it isn't revoked by Google. If it shows revoked, you'll need an unrevoked keybox.xml first.
+- If Check Status is clean, tap Reset to ROM built-in profile -> Restart GMS & Play Store, turn off Developer Options/USB debugging, clear data for Play Store + Play Services, then reboot.
+- Also let me know which ROM build you're on (your earlier screenshot didn't come through here) and whether you're stock non-root or rooted.
+----------------------------------------
+[2027-01-01 12:37] #63398 (ColorOS Sweet Assistant Bot) [replying to #63394]: Yeah, that screenshot explains why Play Store shows uncertified — it's only passing MEETS_BASIC_INTEGRITY, not Device/Strong.
+
+Two things from your screens:
+- Tap Check Status next to your active keybox in Sweet Extras first. Even if it says Chain Valid, Google can still have that keybox revoked (which drops you to Basic only).
+- That bluejay_beta canary fingerprint in PIF can also go stale on builds using pif.json — if Check Status says the keybox isn't revoked, try Fetch PIF JSON from HTTPS URL (or Reset to ROM built-in profile), hit Restart GMS & Play Store, turn off Developer Options, clear Play Store/Services data, and check with a Play Integrity Checker app instead of the Developer Options test (that built-in button isn't reliable).
+
+Which build version are you on, and are you stock non-root or rooted?
+----------------------------------------
+[2027-01-01 12:38] #63399 (MD): Bakasu rooted
+----------------------------------------
+[2027-01-01 12:39] #63400 (ColorOS Sweet Assistant Bot) [replying to #63399]: Do you mean your phone is actually rooted, or is bKash / Play Store flagging root on a stock non-root setup? Also let us know which build you're on. If you're stock non-root, turning off Developer Options and USB debugging alongside an unrevoked keybox in Sweet Extras -> Attestation & Keybox usually sorts it; if you're rooted on KSU-Next, make sure root is hidden from Play Services and the banking app (and remove any conflicting PIF or tee-simulator modules).
+----------------------------------------
+[2027-01-01 12:48] #63401 (MD) [replying to #63400]: I want to fix play certification
+----------------------------------------
+[2027-01-01 12:48] #63402 (ColorOS Sweet Assistant Bot) [replying to #63401]: To get Play Store certified (passing Device/Strong instead of just Basic), run through these in order:
+
+- Check your keybox: open Settings -> Accessibility -> Sweet Extras -> Attestation & Keybox and tap Check Status. If it shows revoked, you'll need to import an unrevoked keybox.xml first (v301's built-in one is revoked out of the box).
+- Reset PIF: in Sweet Extras -> Play Integrity & Targets, reset back to the ROM's built-in profile so you aren't stuck on that stale bluejay_beta fingerprint.
+- If your phone is actually rooted (KSU-Next/SukiSU): make sure root is hidden from Google Play Services and Play Store, and remove any leftover external PIF or tee-simulator modules so they don't clash with Sweet Extras.
+- Turn off Developer Options / USB debugging, clear data for Google Play Store and Google Play Services, then reboot and check Play Store again.
+
+Which build are you on right now, and what does Check Status say on your keybox?
+----------------------------------------
+[2027-01-01 12:48] #63403 (MD): Need pixel6a configuration
+----------------------------------------
+[2027-01-01 12:49] #63404 (ColorOS Sweet Assistant Bot) [replying to #63403]: We don't have a standalone Pixel 6a (bluejay) config file shared here — if you're on Sweet Extras -> Play Integrity & Targets, just tap Reset to ROM built-in profile (or leave the stock pif.prop as-is if you're on v301). Passing only Basic integrity usually comes down to a revoked keybox or root detection rather than the Pixel 6a PIF itself — did Check Status under Attestation & Keybox come back clean, and which build + root setup are you on?
+----------------------------------------
+[2027-01-01 12:50] #63405 (MD) [replying to #63404]: I'm using 202
+----------------------------------------
+[2027-01-01 12:50] #63406 (ColorOS Sweet Assistant Bot) [replying to #63405]: Gotcha, v202 uses pif.json so Reset to ROM built-in profile is all you need on the PIF side — no separate Pixel 6a file needed. To narrow down why you're still only getting Basic integrity, two quick things: what does Check Status say under Sweet Extras -> Attestation & Keybox (clean or revoked?), and earlier when you said 'Bakasu rooted', are you actually rooted or on stock non-root?
+----------------------------------------
+[2027-01-01 12:51] #63407 (MD) [replying to #63406]: give me pif.json
+----------------------------------------
+[2027-01-01 12:51] #63408 (ColorOS Sweet Assistant Bot) [replying to #63407]: I can't attach files here and there's no standalone pif.json pinned in the group—v202 already includes the default one via 'Reset to ROM built-in profile' in Sweet Extras. Swapping pif.json won't get you past Basic integrity if your keybox is revoked or root isn't hidden anyway, so check what 'Check Status' says under Attestation & Keybox and let us know if your phone is actually rooted (or see if anyone in chat has a fresh Pixel beta JSON handy).
+----------------------------------------
+[2027-01-01 12:51] #63409 (MD) [replying to #63408]: Not working after reset
+----------------------------------------
+[2027-01-01 12:51] #63410 (ColorOS Sweet Assistant Bot) [replying to #63409]: Resetting PIF alone won't get you past Basic integrity if your keybox is revoked by Google or root is leaking.
+
+Just check two things for me:
+- Are you actually rooted (KSU/Magisk) or on stock non-root?
+- Under Sweet Extras -> Attestation & Keybox, what does Check Status say (clean or revoked)?
+
+If it shows revoked, you'll need to import/fetch an unrevoked keybox.xml there first, turn off Developer Options/USB debugging, clear Play Store + Play Services data, and reboot.
+----------------------------------------
+[2027-01-01 12:53] #63411 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ): 
+[Attachment: keybox.xml (4 KB)]
+----------------------------------------
+[2027-01-01 12:55] #63413 (∞ P⋆r⋆o⋆f⋆e⋆s⋆o⋆r ∞ ツ) [replying to #63407]: First, select the Pif.Prop file using the "import pif.json from storage" option, then select the Keybox.xml file using the "import keybox.xml" option, and finally click "Check Status" to perform the query.
+----------------------------------------
+[2027-01-01 12:55] #63414 (KamuJahat21) [replying to #63407]: 
+[Attachment: pixel6a.json (1 KB)]
+----------------------------------------
+[2027-01-01 13:33] #63415 (Amal) [replying to #63378]: Hey using latest one ?
+----------------------------------------
+[2027-01-01 13:33] #63416 (Amal): Dirty flashed or clean?
+----------------------------------------
+[2027-01-01 13:33] #63417 (Dhruvv) [replying to #63416]: Yes, dirty
+----------------------------------------
+[2027-01-01 13:34] #63418 (Uncle): @ColorOSSweetBot  Any new update for v301 ?
+----------------------------------------
+[2027-01-01 13:34] #63419 (Amal) [replying to #63417]: No problem right?
+----------------------------------------
+[2027-01-01 13:34] #63420 (ColorOS Sweet Assistant Bot) [replying to #63418]: The Dec 31 v301 Stable build is the latest one out right now (mirrored on https://ota.serverhive.in and @OxygenOSSweetUpdates). Nothing newer since then — OTA updates are paused with no ETA while the devs work through the remaining bug feedback.
+----------------------------------------
+[2027-01-01 13:34] #63421 (Uncle) [replying to #63420]: Different with dec 29 build?
+----------------------------------------
+[2027-01-01 13:35] #63422 (ColorOS Sweet Assistant Bot) [replying to #63421]: Yeah, Dec 31 is a newer v301 Stable build (6.8 GB full zip, with a matching KSU-Next boot image if you root). Users on Dec 31 are reporting that battery saver haptics, the screen/Instagram flicker, and the 33W charging popup loop are fixed on stock non-root, though Control Centre haptics are still missing and the built-in keybox still needs replacing in Sweet Extras. If you decide to move over from Dec 29, clean flashing with Format Data is still recommended since dirty flashing isn't officially guaranteed trouble-free.
+----------------------------------------
+[2027-01-01 13:36] #63423 (Uncle) [replying to #63422]: How the consequence if i'm only do dirty flash over dec 29 build?
+----------------------------------------
+[2027-01-01 13:37] #63424 (ColorOS Sweet Assistant Bot) [replying to #63423]: Officially, a clean flash with Format Data ('yes') in OrangeFox is recommended even between v301 builds, so dirty flashing Dec 31 over Dec 29 isn't guaranteed trouble-free. A couple of users have booted fine after dirty flashing it, though you risk carrying over random UI/system quirks or hitting a bootloop—especially if you're rooted without disabling modules first or using the matching Dec 31 KSU-Next boot image. Back up your important data first if you decide to try it, so you can clean flash cleanly if anything acts up.
+----------------------------------------
+[2027-01-01 13:38] #63425 (Dhruvv) [replying to #63419]: Yess, nothing
+----------------------------------------
+[2027-01-01 13:38] #63426 (Dhruvv): Till now
+----------------------------------------
+[2027-01-01 13:38] #63428 (Uncle) [replying to #63424]: So it Will be okay if i'm just using stock kernel on dirty flash to Dec 31 build?
+----------------------------------------
+[2027-01-01 13:38] #63429 (ColorOS Sweet Assistant Bot) [replying to #63428]: Stock non-root definitely gives you the best odds—a couple of folks here dirty-flashed Dec 31 over Dec 29 and booted fine. Just keep in mind it's still not officially supported (even between v301 builds), so back up anything important first in case you run into weird bugs or end up needing a Format Data anyway. If you were rooted on Dec 29, disable your modules before flashing the full zip in OrangeFox so it boots stock cleanly first.
+----------------------------------------
+[2027-01-01 13:39] #63430 (Uncle) [replying to #63429]: No delta update for Dec 31 build?
+----------------------------------------
+[2027-01-01 13:39] #63431 (ColorOS Sweet Assistant Bot) [replying to #63430]: Nope, no delta/incremental zip for Dec 31 — only the full ~6.8 GB ROM zip is out, since OTAs are paused for v301 right now.
+----------------------------------------
+[2027-01-01 14:03] #63432 (Dil) [replying to #63431]: List bugs on 31 Dec build
+----------------------------------------
+[2027-01-01 14:03] #63433 (ColorOS Sweet Assistant Bot) [replying to #63432]: Here's where the Dec 31 v301 build stands right now, separating confirmed stuff from one-off reports:
+
+Corroborated / known on Dec 31:
+- Built-in Play Integrity keybox is revoked out of the box (workaround: import a fresh keybox.xml in Sweet Extras -> Attestation & Keybox, turn off Developer Options/USB debugging, and clear Play Store/Services/banking data).
+- Control Centre right-swipe pull-down haptics are still missing.
+- 33W charging quirks (popup loops / stuck charging icon) are mixed—fixed for some non-root users, still reported by a couple of folks on sweetin / KSU-Next (disabling Smart Charging or using an 18-20W PD charger helps).
+
+Isolated / unverified single-user reports (not confirmed ROM-wide):
+- 1080p 60fps stock camera preview freezing/blurring on sweetin (1080p 30fps and GCam are fine).
+- Animated wallpaper previews tinting green/yellow until applied (fixed by enabling Disable HW overlays).
+- Game Assistant FPS overlay reading 0 fps (reported on a dirty flash over Dec 29, untested clean).
+- Sweet Extras custom DPI resetting on reboot (Developer Options Smallest width sticks).
+- Random shutdowns (single unverified KSU report, still awaiting clean stock confirmation).
+
+If you're coming from v202, also keep in mind v301's camera UI and color tuning feel a bit more stripped back, though performance is noticeably smoother.
+----------------------------------------
+[2027-01-01 14:06] #63434 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63433]: remove game assistant bug, it's working fine
+----------------------------------------
+[2027-01-01 14:06] #63435 (ColorOS Sweet Assistant Bot) [replying to #63434]: Good to know, thanks for confirming! That 0 fps report was an isolated dirty-flash case over Dec 29 anyway, so I'll drop it from the Dec 31 bug list.
+----------------------------------------
+[2027-01-01 14:07] #63436 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63435]: yeah it's working full now
+----------------------------------------
+[2027-01-01 14:07] #63437 (ColorOS Sweet Assistant Bot) [replying to #63436]: Nice, reads FPS, GPU, and CPU cleanly there 👌 Thanks for confirming!
+----------------------------------------
+[2027-01-01 14:08] #63438 (Mihir): @ColorOSSweetBot can we dirty flash v301 from older v301 version
+----------------------------------------
+[2027-01-01 14:08] #63439 (ColorOS Sweet Assistant Bot) [replying to #63438]: Officially no — clean flashing the full zip with Format Data ('yes') in OrangeFox is recommended even from older v301 builds. A couple of folks on stock non-root have dirty-flashed Dec 31 over Dec 29 and booted fine, though you still risk random quirks or a bootloop. If you try it anyway, back up your important data first (and if you're rooted, disable modules before flashing and only re-root with the matching Dec 31 KSU-Next boot image after booting stock once).
+----------------------------------------
+[2027-01-01 14:14] #63440 (Jax) [replying to #63436]: Which build?? KSu ??
+----------------------------------------
