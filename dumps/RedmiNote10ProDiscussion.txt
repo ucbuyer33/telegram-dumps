@@ -829266,3 +829266,1180 @@ I've only used 2-3 ROMs on my device
 [2027-01-01 06:15] #2932964 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2544697]: Here It is.... You can screenshots
 It has decent custs
 ----------------------------------------
+[2027-01-01 08:56] #2932965 (Jesus) [replying to #2932951]: I know I am the one who told this to everyone first..
+----------------------------------------
+[2027-01-01 08:57] #2932966 (Jesus): https://t.me/RedmiNote10ProDiscussion/2927518
+----------------------------------------
+[2027-01-01 09:20] #2932967 (Ben) [replying to #2932938]: But PixelOS  is better I think
+----------------------------------------
+[2027-01-01 09:20] #2932968 (⚡𝗠𝗗) [replying to #2932967]: Not good if you want performance
+----------------------------------------
+[2027-01-01 09:21] #2932969 (Ben) [replying to #2932968]: I need help. I was in recovery install a wrong image to recovery section and I reboot and now it shows all the time fastboot an not reboot in system.
+----------------------------------------
+[2027-01-01 09:23] #2932971 (⚡𝗠𝗗) [replying to #2932969]: You have pc??
+----------------------------------------
+[2027-01-01 09:23] #2932973 (~rudra© ™ (remind for study)) [replying to #2932968]: I used it it was good in performance
+----------------------------------------
+[2027-01-01 09:24] #2932974 (⚡𝗠𝗗) [replying to #2932969]: What do you flashed??
+----------------------------------------
+[2027-01-01 09:24] #2932975 (Ben) [replying to #2932974]: A img file
+----------------------------------------
+[2027-01-01 09:24] #2932976 (⚡𝗠𝗗) [replying to #2932975]: What
+----------------------------------------
+[2027-01-01 09:24] #2932977 (⚡𝗠𝗗): Recovery, boot,vendor
+----------------------------------------
+[2027-01-01 09:25] #2932978 (Ben): Recovery
+----------------------------------------
+[2027-01-01 09:25] #2932979 (⚡𝗠𝗗) [replying to #2932973]: What pixelos??
+----------------------------------------
+[2027-01-01 09:25] #2932980 (⚡𝗠𝗗) [replying to #2932978]: Just flash the stock recovery of current rom
+----------------------------------------
+[2027-01-01 09:25] #2932981 (⚡𝗠𝗗): Through fastboot
+----------------------------------------
+[2027-01-01 09:26] #2932983 (Ben) [replying to #2932980]: `fastboot flash recovery recovery.img`
+----------------------------------------
+[2027-01-01 09:26] #2932984 (⚡𝗠𝗗) [replying to #2932982]: Android 16 or 17
+----------------------------------------
+[2027-01-01 09:26] #2932986 (~rudra© ™ (remind for study)) [replying to #2932979]: I installed franco kernel manager and put performance governor
+----------------------------------------
+[2027-01-01 09:26] #2932987 (~rudra© ™ (remind for study)): Default kernel
+----------------------------------------
+[2027-01-01 09:26] #2932989 (⚡𝗠𝗗) [replying to #2932985]: You have pc??
+----------------------------------------
+[2027-01-01 09:26] #2932990 (Ben) [replying to #2932989]: Yes again
+----------------------------------------
+[2027-01-01 09:27] #2932991 (~rudra© ™ (remind for study)) [replying to #2932969]: Just install recovery in recovery partition now
+----------------------------------------
+[2027-01-01 09:28] #2932992 (⚡𝗠𝗗) [replying to #2932990]: first check
+`fastboot devices`
+Then 
+`fastboot flash recovery`
+Drag the img
+----------------------------------------
+[2027-01-01 09:28] #2932994 (~rudra© ™ (remind for study)) [replying to #2932992]: Follow this
+----------------------------------------
+[2027-01-01 09:30] #2932995 (⚡𝗠𝗗) [replying to #2932986]: Can you give me a screenshot of 1 minitue cpu throttle test
+----------------------------------------
+[2027-01-01 09:30] #2932996 (~rudra© ™ (remind for study)) [replying to #2932995]: I'm not in it anymore
+----------------------------------------
+[2027-01-01 09:30] #2932997 (Ben) [replying to #2932992]: What I need to download on pc?
+----------------------------------------
+[2027-01-01 09:31] #2932998 (Ben) [replying to #2932992]: Android platform tools I need?
+----------------------------------------
+[2027-01-01 09:32] #2933000 (⚡𝗠𝗗) [replying to #2932997]: You can also flash the latest orangefox recovery's img file
+----------------------------------------
+[2027-01-01 09:32] #2933001 (⚡𝗠𝗗): As a Recovery.img
+----------------------------------------
+[2027-01-01 09:33] #2933002 (حسين) [replying to #2932938]: Not that stable in the last build
+----------------------------------------
+[2027-01-01 09:33] #2933003 (⚡𝗠𝗗): Extract the Orangefox zip first
+----------------------------------------
+[2027-01-01 09:33] #2933004 (⚡𝗠𝗗) [replying to #2933002]: Im using bro
+----------------------------------------
+[2027-01-01 09:33] #2933005 (Ben) [replying to #2933000]: First I need to finde the android platform tools site haha
+----------------------------------------
+[2027-01-01 09:35] #2933006 (حسين) [replying to #2933004]: How long can the battery Endure?
+----------------------------------------
+[2027-01-01 09:36] #2933007 (⚡𝗠𝗗) [replying to #2933005]: https://developer.android.com/tools/releases/platform-tools#downloads
+----------------------------------------
+[2027-01-01 09:36] #2933009 (⚡𝗠𝗗) [replying to #2933008]: No device detect
+----------------------------------------
+[2027-01-01 09:36] #2933010 (⚡𝗠𝗗): Check the connection properly
+----------------------------------------
+[2027-01-01 09:37] #2933011 (⚡𝗠𝗗) [replying to #2933006]: Almost 5.30 hours at 80% battery health
+----------------------------------------
+[2027-01-01 09:38] #2933013 (حسين) [replying to #2933012]: Install it
+----------------------------------------
+[2027-01-01 09:38] #2933014 (Ben) [replying to #2933013]: Ok and how?
+----------------------------------------
+[2027-01-01 09:38] #2933015 (⚡𝗠𝗗) [replying to #2933008]: How you opend it
+----------------------------------------
+[2027-01-01 09:39] #2933016 (Ben): I open the order and right click in it and open in terminal
+----------------------------------------
+[2027-01-01 09:39] #2933017 (حسين) [replying to #2933011]: Damn
+It gave me 3 hours when I installed it without any apps x/
+----------------------------------------
+[2027-01-01 09:40] #2933018 (حسين) [replying to #2933014]: Right click
+----------------------------------------
+[2027-01-01 09:40] #2933019 (⚡𝗠𝗗): Extract the platform tool zip
+Then go inside and and left click at directory then type cmd and enter
+----------------------------------------
+[2027-01-01 09:40] #2933020 (⚡𝗠𝗗) [replying to #2933017]: Which rom??
+----------------------------------------
+[2027-01-01 09:41] #2933021 (حسين) [replying to #2933020]: Lineage os
+----------------------------------------
+[2027-01-01 09:41] #2933023 (⚡𝗠𝗗) [replying to #2933021]: You tried a15 version??
+----------------------------------------
+[2027-01-01 09:42] #2933024 (Ben) [replying to #2933019]: Not working
+----------------------------------------
+[2027-01-01 09:42] #2933025 (⚡𝗠𝗗) [replying to #2933024]: What happening
+----------------------------------------
+[2027-01-01 09:42] #2933027 (حسين): It's stable
+----------------------------------------
+[2027-01-01 09:43] #2933029 (⚡𝗠𝗗) [replying to #2933028]: You typed enter??
+----------------------------------------
+[2027-01-01 09:45] #2933032 (⚡𝗠𝗗) [replying to #2933031]: Check cable connection and reboot your phone to fastboot again
+----------------------------------------
+[2027-01-01 09:46] #2933034 (⚡𝗠𝗗) [replying to #2933033]: Reboot again to fastboot and try
+----------------------------------------
+[2027-01-01 09:47] #2933035 (Ben): It always show this again
+----------------------------------------
+[2027-01-01 09:48] #2933036 (⚡𝗠𝗗) [replying to #2933035]: Yes that will show this is necessary 
+Type command to your laptop
+----------------------------------------
+[2027-01-01 09:48] #2933037 (⚡𝗠𝗗): fastboot devices
+----------------------------------------
+[2027-01-01 09:48] #2933038 (Ben) [replying to #2933037]: Nothing happens
+----------------------------------------
+[2027-01-01 09:49] #2933039 (⚡𝗠𝗗): https://sourceforge.net/projects/adb-driver/files/adb-setup-1.4.3.exe/download
+----------------------------------------
+[2027-01-01 09:49] #2933040 (⚡𝗠𝗗) [replying to #2933039]: Download it and setup it
+----------------------------------------
+[2027-01-01 09:53] #2933041 (Ben) [replying to #2933040]: Need to reboot pc?
+----------------------------------------
+[2027-01-01 09:53] #2933043 (Ben) [replying to #2933042]: I install all and now?
+----------------------------------------
+[2027-01-01 09:54] #2933044 (⚡𝗠𝗗) [replying to #2933039]: Download it and run
+Then install and type y when asked
+----------------------------------------
+[2027-01-01 09:54] #2933045 (Ben): I have all done
+----------------------------------------
+[2027-01-01 09:55] #2933046 (⚡𝗠𝗗): Then run command
+----------------------------------------
+[2027-01-01 09:56] #2933047 (Ben): Not working
+----------------------------------------
+[2027-01-01 09:58] #2933049 (⚡𝗠𝗗): I thinks it problem of your cable
+----------------------------------------
+[2027-01-01 09:59] #2933050 (⚡𝗠𝗗): Try to change cable and try
+----------------------------------------
+[2027-01-01 10:01] #2933051 (Ben) [replying to #2933049]: I get it
+----------------------------------------
+[2027-01-01 10:01] #2933052 (Ben): I need to install drivers
+----------------------------------------
+[2027-01-01 10:03] #2933053 (Ben) [replying to #2933050]: This is the latest?
+----------------------------------------
+[2027-01-01 10:05] #2933054 (⚡𝗠𝗗) [replying to #2933053]: Yes download it and extract and flash recovery.img inside of folder
+----------------------------------------
+[2027-01-01 10:06] #2933055 (⚡𝗠𝗗) [replying to #2933053]: You run Command?? 
+It shows your device id??
+----------------------------------------
+[2027-01-01 10:06] #2933056 (Ben): I am in Jesus thanks haha
+----------------------------------------
+[2027-01-01 10:07] #2933057 (Jesus) [replying to #2933056]: I have done nothing thank him
+----------------------------------------
+[2027-01-01 10:07] #2933058 (Jesus): I was just watching
+----------------------------------------
+[2027-01-01 10:07] #2933059 (Ben) [replying to #2933055]: I try to install twrp this one
+----------------------------------------
+[2027-01-01 10:08] #2933060 (حسين) [replying to #2933059]: 4 roms??
+----------------------------------------
+[2027-01-01 10:08] #2933061 (حسين): U will install one and delete all the files
+----------------------------------------
+[2027-01-01 10:08] #2933062 (Ben) [replying to #2933060]: I want to try a lot of roms haha
+----------------------------------------
+[2027-01-01 10:09] #2933063 (⚡𝗠𝗗): Your device fixed??
+----------------------------------------
+[2027-01-01 10:11] #2933064 (Ben) [replying to #2933063]: Yes thank you
+----------------------------------------
+[2027-01-01 10:18] #2933066 (Ben): And what hast best Performance lineage, pixelos oder Bliss ?
+----------------------------------------
+[2027-01-01 10:50] #2933067 (⚡𝗠𝗗) [replying to #2933066]: I dont try that way
+----------------------------------------
+[2027-01-01 10:50] #2933068 (⚡𝗠𝗗): But lineage is stable it didn’t lag and sutter other do
+----------------------------------------
+[2027-01-01 10:51] #2933070 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2932965]: Owoo kek
+----------------------------------------
+[2027-01-01 10:51] #2933071 (⚡𝗠𝗗) [replying to #2933069]: Anybody know, how to update ota without data loss in lineageos
+----------------------------------------
+[2027-01-01 11:54] #2933072 (حسين) [replying to #2933071]: Dirty flash
+----------------------------------------
+[2027-01-01 11:56] #2933073 (⚡𝗠𝗗) [replying to #2933072]: Done
+----------------------------------------
+[2027-01-01 13:46] #2933074 (vino): Can i flash this kernel on lunaris 3.15 https://github.com/ELEMENT-vortex/VORTEX-6.18-sweet-beta/releases/tag/beta-20261230
+----------------------------------------
+[2027-01-01 13:48] #2933075 (Aravind) [replying to #2933071]: Acetone
+----------------------------------------
+[2027-01-01 13:53] #2933076 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2933075]: Whom did you tag ?
+----------------------------------------
+[2027-01-01 13:55] #2933077 (Aravind) [replying to #2933076]: Oh shit
+----------------------------------------
+[2027-01-01 13:55] #2933078 (Aravind) [replying to #2933076]: Acetone
+----------------------------------------
+[2027-01-01 14:32] #2933082 (~rudra© ™ (remind for study)) [replying to #2933074]: Use beta 14
+----------------------------------------
+[2027-01-01 14:35] #2933084 (vino): Beta 14 not released 🫪
+----------------------------------------
+[2027-01-01 14:36] #2933085 (3kz) [replying to #2933074]: ohh holy vibecode
+where is source code also
+----------------------------------------
+[2027-01-01 14:37] #2933086 (vino) [replying to #2933085]: https://github.com/ELEMENT-vortex/android_kernel_xiaomi_sweet
+----------------------------------------
+[2027-01-01 14:37] #2933087 (Kamilek🇵🇱) [replying to #2933085]: Yea try to make one for sweet without any ai
+----------------------------------------
+[2027-01-01 14:50] #2933094 (MD) [replying to #2932793]: scientist
+----------------------------------------
+[2027-01-01 14:52] #2933097 (Sweet _Destroyer): It's music player
+----------------------------------------
+[2027-01-01 14:52] #2933098 (Kamilek🇵🇱): And?
+----------------------------------------
+[2027-01-01 14:52] #2933099 (Kamilek🇵🇱): Genuinely we can take that as promotion
+----------------------------------------
+[2027-01-01 14:53] #2933100 (Sweet _Destroyer) [replying to #2933099]: Nope
+----------------------------------------
+[2027-01-01 14:54] #2933101 (Sweet _Destroyer): Promotion gone
+----------------------------------------
+[2027-01-01 14:54] #2933102 (Kamilek🇵🇱): Yes we can
+----------------------------------------
+[2027-01-01 14:54] #2933104 (Kamilek🇵🇱): Randomly sending screenshots of random music app is promotion
+----------------------------------------
+[2027-01-01 14:54] #2933105 (Kamilek🇵🇱): Forwarding*
+----------------------------------------
+[2027-01-01 14:55] #2933106 (Sweet _Destroyer) [replying to #2933105]: Review new cos is working great guys
+----------------------------------------
+[2027-01-01 14:55] #2933107 (Sweet _Destroyer): U have to try it
+----------------------------------------
+[2027-01-01 15:00] #2933109 (Sweet _Destroyer) [replying to #2933108]: What happened
+----------------------------------------
+[2027-01-01 15:00] #2933110 (Sweet _Destroyer): Call me
+----------------------------------------
+[2027-01-01 15:23] #2933113 (~rudra© ™ (remind for study)) [replying to #2933085]: Not really vibecoded
+----------------------------------------
+[2027-01-01 15:23] #2933114 (~rudra© ™ (remind for study)) [replying to #2933106]: 302?
+----------------------------------------
+[2027-01-01 15:23] #2933115 (Destaster) [replying to #2933087]: That will be old way in a few months
+----------------------------------------
+[2027-01-01 15:23] #2933116 (~rudra© ™ (remind for study)) [replying to #2933106]: Last version 202 vs latest cos 302
+----------------------------------------
+[2027-01-01 15:24] #2933117 (~rudra© ™ (remind for study)) [replying to #2933087]: I think they used ai for help, not full vibecode
+----------------------------------------
+[2027-01-01 15:24] #2933118 (Kamilek🇵🇱): It is vibecoded
+----------------------------------------
+[2027-01-01 15:24] #2933119 (Kamilek🇵🇱): Genuinely
+----------------------------------------
+[2027-01-01 15:24] #2933120 (Kamilek🇵🇱): U would need to work so much time
+----------------------------------------
+[2027-01-01 15:25] #2933121 (Destaster) [replying to #2933117]: ahahah yeah right
+----------------------------------------
+[2027-01-01 15:25] #2933122 (~rudra© ™ (remind for study)) [replying to #2933118]: There's no way u can fully vibecode a kernel for an old ass device like this
+----------------------------------------
+[2027-01-01 15:25] #2933123 (~rudra© ™ (remind for study)): No way
+----------------------------------------
+[2027-01-01 15:25] #2933124 (Kamilek🇵🇱): Bruh
+----------------------------------------
+[2027-01-01 15:25] #2933125 (~rudra© ™ (remind for study)) [replying to #2933124]: Can u????
+----------------------------------------
+[2027-01-01 15:25] #2933126 (Kamilek🇵🇱): Making new kernel for older device is harder
+----------------------------------------
+[2027-01-01 15:25] #2933127 (Kamilek🇵🇱): Ai can do this
+----------------------------------------
+[2027-01-01 15:25] #2933128 (Kamilek🇵🇱): If u use right one
+----------------------------------------
+[2027-01-01 15:25] #2933129 (kudo.) [replying to #2933118]: not really, vibe coding is simply doing everything without knowledge of something. element knows and has already done kernels for miui/aosp for sweet before.
+----------------------------------------
+[2027-01-01 15:26] #2933130 (~rudra© ™ (remind for study)) [replying to #2933124]: Like I can write claude make 6.18 for sweet make no mistakes?
+----------------------------------------
+[2027-01-01 15:26] #2933131 (Sweet _Destroyer) [replying to #2933114]: How's it
+----------------------------------------
+[2027-01-01 15:26] #2933132 (Sweet _Destroyer): I haven't installed
+----------------------------------------
+[2027-01-01 15:26] #2933133 (Kamilek🇵🇱) [replying to #2933130]: Kinda
+----------------------------------------
+[2027-01-01 15:26] #2933134 (~rudra© ™ (remind for study)) [replying to #2933132]: I haven't too
+----------------------------------------
+[2027-01-01 15:26] #2933135 (Destaster) [replying to #2933130]: You have not seen what AI currently doing
+----------------------------------------
+[2027-01-01 15:26] #2933136 (Kamilek🇵🇱): Even marble 6.6 kernel is vibecoded
+----------------------------------------
+[2027-01-01 15:26] #2933137 (~rudra© ™ (remind for study)) [replying to #2933132]: I think old one had oneplus 12 base new one has oneplus 15 base
+----------------------------------------
+[2027-01-01 15:27] #2933139 (~rudra© ™ (remind for study)) [replying to #2933136]: Fully????
+----------------------------------------
+[2027-01-01 15:27] #2933140 (Sweet _Destroyer): Also new v6 gki kernel
+----------------------------------------
+[2027-01-01 15:27] #2933141 (Lawliet ☄️): Hello guys can anyone tell me smoothest rom
+----------------------------------------
+[2027-01-01 15:27] #2933142 (~rudra© ™ (remind for study)) [replying to #2933138]: I like aosp
+----------------------------------------
+[2027-01-01 15:27] #2933143 (Kamilek🇵🇱): None of the devs here could normally write many thousands of lines
+----------------------------------------
+[2027-01-01 15:27] #2933144 (Sweet _Destroyer): Have u tried it
+----------------------------------------
+[2027-01-01 15:27] #2933145 (~rudra© ™ (remind for study)) [replying to #2933141]: Axion os
+----------------------------------------
+[2027-01-01 15:27] #2933146 (Kamilek🇵🇱) [replying to #2933139]: Probably
+----------------------------------------
+[2027-01-01 15:27] #2933148 (Lawliet ☄️) [replying to #2933145]: Latest?
+----------------------------------------
+[2027-01-01 15:27] #2933149 (~rudra© ™ (remind for study)) [replying to #2933144]: I'll try when @FoxHasX releases
+----------------------------------------
+[2027-01-01 15:27] #2933150 (⫷⊰♛ ＡＣＥ ♛⊱⫸): imo, there's no issues in taking help of AI until you know what you're doing
+It should be used as assistance, not your replacement
+----------------------------------------
+[2027-01-01 15:27] #2933152 (Kamilek🇵🇱) [replying to #2933143]: Modifying and everything
+----------------------------------------
+[2027-01-01 15:27] #2933153 (Kamilek🇵🇱): Even ai can make rons
+----------------------------------------
+[2027-01-01 15:28] #2933154 (kudo.) [replying to #2933143]: only if you're jobless 
+
+or furry
+----------------------------------------
+[2027-01-01 15:28] #2933158 (Destaster) [replying to #2933139]: AI can now build adobe software or reburnish it without leaving any copy of original. As well as building completely new DLSS support for 3 types of GPU
+----------------------------------------
+[2027-01-01 15:28] #2933159 (Sweet _Destroyer) [replying to #2933153]: Easily
+----------------------------------------
+[2027-01-01 15:28] #2933160 (~rudra© ™ (remind for study)) [replying to #2933158]: That's different
+----------------------------------------
+[2027-01-01 15:28] #2933161 (~rudra© ™ (remind for study)) [replying to #2933158]: New dlss is not entire vibecode
+----------------------------------------
+[2027-01-01 15:29] #2933162 (~rudra© ™ (remind for study)): It's done by people who know the stuff and used ai for speed
+----------------------------------------
+[2027-01-01 15:29] #2933163 (Destaster) [replying to #2933160]: Bro AI was able to decrypt bitlocker of old cpus
+----------------------------------------
+[2027-01-01 15:29] #2933164 (~rudra© ™ (remind for study)) [replying to #2933163]: That it can
+----------------------------------------
+[2027-01-01 15:29] #2933165 (Sweet _Destroyer): If claude can write a full aaa game in single c++ file in 1 lakh files then porting rom so easy
+----------------------------------------
+[2027-01-01 15:29] #2933166 (Rexau) [replying to #2923327]: this better or evoler or pixel
+----------------------------------------
+[2027-01-01 15:29] #2933167 (~rudra© ™ (remind for study)) [replying to #2933163]: Algorithm based things ai can
+----------------------------------------
+[2027-01-01 15:29] #2933168 (Destaster) [replying to #2933164]: ARM is not that great compare to x86
+----------------------------------------
+[2027-01-01 15:29] #2933169 (~rudra© ™ (remind for study)) [replying to #2933168]: Ehhh power efficiency
+----------------------------------------
+[2027-01-01 15:29] #2933170 (~rudra© ™ (remind for study)): Arm best
+----------------------------------------
+[2027-01-01 15:29] #2933171 (Sweet _Destroyer): Ai made game engine in c++
+----------------------------------------
+[2027-01-01 15:29] #2933172 (Ramadan Mubarakii): is ther a good fast charge zip/magisk moduke?
+----------------------------------------
+[2027-01-01 15:30] #2933173 (~rudra© ™ (remind for study)): Instructions sets of arm suck less power
+----------------------------------------
+[2027-01-01 15:30] #2933174 (Sweet _Destroyer): Even local qwen4 make
+----------------------------------------
+[2027-01-01 15:30] #2933175 (⫷⊰♛ ＡＣＥ ♛⊱⫸): @Kamilek655 I wanna know something
+Axion has its own blur implementation for QS, that has minimum lag on sweet
+Assume I'm building any other ROM, can I put that Axion implementation in that ROM instead of its own ?
+----------------------------------------
+[2027-01-01 15:30] #2933176 (~rudra© ™ (remind for study)) [replying to #2933171]: Demnnnnnnnnn
+----------------------------------------
+[2027-01-01 15:30] #2933177 (~rudra© ™ (remind for study)) [replying to #2933171]: I didn't know that
+----------------------------------------
+[2027-01-01 15:30] #2933178 (Rexau) [replying to #2923449]: Please answer my question as well.
+----------------------------------------
+[2027-01-01 15:30] #2933179 (~rudra© ™ (remind for study)): Very impressive
+----------------------------------------
+[2027-01-01 15:30] #2933180 (Destaster) [replying to #2933169]: lmao No
+----------------------------------------
+[2027-01-01 15:30] #2933181 (Sweet _Destroyer) [replying to #2933177]: It's really bad then
+----------------------------------------
+[2027-01-01 15:30] #2933182 (Destaster): processor + power + efficiency
+----------------------------------------
+[2027-01-01 15:30] #2933183 (~rudra© ™ (remind for study)) [replying to #2933182]: Arm sucks much less power
+----------------------------------------
+[2027-01-01 15:31] #2933184 (~rudra© ™ (remind for study)): And has better performance per watt
+----------------------------------------
+[2027-01-01 15:31] #2933185 (Destaster) [replying to #2933183]: sucks on process
+----------------------------------------
+[2027-01-01 15:31] #2933186 (~rudra© ™ (remind for study)) [replying to #2933185]: Who said
+----------------------------------------
+[2027-01-01 15:31] #2933187 (~rudra© ™ (remind for study)): See apple m4
+----------------------------------------
+[2027-01-01 15:31] #2933188 (Destaster): where did we train those giant models on ARM ?
+----------------------------------------
+[2027-01-01 15:32] #2933189 (Destaster) [replying to #2933187]: optimization nothing better. your linux is much faster than apple if play store works
+----------------------------------------
+[2027-01-01 15:32] #2933190 (~rudra© ™ (remind for study)) [replying to #2933189]: ??????
+----------------------------------------
+[2027-01-01 15:32] #2933191 (Sweet _Destroyer) [replying to #2933187]: Arm is deadly
+----------------------------------------
+[2027-01-01 15:32] #2933192 (~rudra© ™ (remind for study)) [replying to #2933189]: U can't optimise your way to raw tasks
+----------------------------------------
+[2027-01-01 15:32] #2933193 (Sweet _Destroyer): New nvidia cheap
+----------------------------------------
+[2027-01-01 15:32] #2933194 (~rudra© ™ (remind for study)): Raw performance run
+----------------------------------------
+[2027-01-01 15:32] #2933195 (Sweet _Destroyer): Rtx spark
+----------------------------------------
+[2027-01-01 15:33] #2933196 (Sweet _Destroyer): X86 dead
+----------------------------------------
+[2027-01-01 15:33] #2933198 (Destaster) [replying to #2933196]: Keep dreaming
+----------------------------------------
+[2027-01-01 15:33] #2933199 (Sweet _Destroyer) [replying to #2933198]: Dead bro
+----------------------------------------
+[2027-01-01 15:33] #2933200 (Sweet _Destroyer): U have less knowledge about tech
+----------------------------------------
+[2027-01-01 15:33] #2933201 (Sweet _Destroyer): Power is everything
+----------------------------------------
+[2027-01-01 15:33] #2933202 (Sweet _Destroyer): X86 waste all
+----------------------------------------
+[2027-01-01 15:34] #2933204 (Sweet _Destroyer): Parallel transistors under 2 nano meter new ibm tech chips are future
+----------------------------------------
+[2027-01-01 15:34] #2933205 (kudo.) [replying to #2933168]: not really, arm could get more efficient in the battery/usage of components how the mac's works, in generally x86 is the standar because arm is "newborn"
+----------------------------------------
+[2027-01-01 15:35] #2933206 (~rudra© ™ (remind for study)) [replying to #2933198]: Dude just run prime 95 on ARM
+----------------------------------------
+[2027-01-01 15:35] #2933207 (~rudra© ™ (remind for study)): You cannot optomise your way to more scores
+----------------------------------------
+[2027-01-01 15:35] #2933208 (therealmodder): lmao every architecture gonna always wins when someone wrote a translation of another architecture to the main chip architecture.
+----------------------------------------
+[2027-01-01 15:35] #2933209 (~rudra© ™ (remind for study)): See the performance per watt
+----------------------------------------
+[2027-01-01 15:35] #2933210 (~rudra© ™ (remind for study)): Much better in ARM
+----------------------------------------
+[2027-01-01 15:35] #2933212 (~rudra© ™ (remind for study)) [replying to #2933205]: Exactly
+----------------------------------------
+[2027-01-01 15:35] #2933213 (⫷⊰♛ ＡＣＥ ♛⊱⫸): therealmodder sar, wen kernel upstream for sweet
+----------------------------------------
+[2027-01-01 15:36] #2933215 (therealmodder) [replying to #2933213]: wdym
+----------------------------------------
+[2027-01-01 15:36] #2933216 (~rudra© ™ (remind for study)) [replying to #2933205]: ARM was used even in xbox 360, tri core IBM arm cpu, arm is not newborn it's just that x86 is more widespread
+----------------------------------------
+[2027-01-01 15:36] #2933217 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2933215]: Kernel upstream
+----------------------------------------
+[2027-01-01 15:36] #2933220 (~rudra© ™ (remind for study)) [replying to #2933208]: I don't understand
+----------------------------------------
+[2027-01-01 15:37] #2933221 (therealmodder) [replying to #2933217]: specify "upstream", fetching commits from lineageos qcom can be qualified as upstream
+----------------------------------------
+[2027-01-01 15:37] #2933222 (therealmodder) [replying to #2933220]: X86 to ARM translation tool for example, like FEX
+----------------------------------------
+[2027-01-01 15:38] #2933223 (~rudra© ™ (remind for study)) [replying to #2933222]: That will obviously reduce performance
+----------------------------------------
+[2027-01-01 15:38] #2933225 (Sweet _Destroyer) [replying to #2933223]: Wait till
+----------------------------------------
+[2027-01-01 15:38] #2933226 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2933221]: Ohh, is that so. I'm not of a tech guy 
+I was talking about Linux upstream, like 6.x.x kernel
+----------------------------------------
+[2027-01-01 15:38] #2933227 (Sweet _Destroyer): New another ai translator
+----------------------------------------
+[2027-01-01 15:38] #2933228 (Sweet _Destroyer): Or native build everyday
+----------------------------------------
+[2027-01-01 15:39] #2933229 (~rudra© ™ (remind for study)) [replying to #2933228]: Ye Im learning as much as possible to use ai to the fullest while knowing what I'm doing
+----------------------------------------
+[2027-01-01 15:39] #2933230 (~rudra© ™ (remind for study)): Many people use ai but don't know what ai is doing
+----------------------------------------
+[2027-01-01 15:39] #2933231 (~rudra© ™ (remind for study)) [replying to #2933230]: I don't wanna be that
+----------------------------------------
+[2027-01-01 15:39] #2933233 (~rudra© ™ (remind for study)) [replying to #2933232]: That's because better compatibility
+----------------------------------------
+[2027-01-01 15:39] #2933234 (Sweet _Destroyer) [replying to #2933231]: U can't
+----------------------------------------
+[2027-01-01 15:39] #2933235 (~rudra© ™ (remind for study)) [replying to #2933234]: What
+----------------------------------------
+[2027-01-01 15:40] #2933236 (Sweet _Destroyer) [replying to #2933232]: Lol 😂
+----------------------------------------
+[2027-01-01 15:40] #2933237 (~rudra© ™ (remind for study)) [replying to #2933234]: I'm just saying I won't use ai as a shortcut
+----------------------------------------
+[2027-01-01 15:40] #2933238 (therealmodder) [replying to #2933226]: Absolutely not, i'm not jumping that kind of trend until someone like aryan and their buddies jumped in with their PixelOS
+
+since there's high chance they are gonna ship new kernel with it, but i don't know when.
+----------------------------------------
+[2027-01-01 15:40] #2933239 (~rudra© ™ (remind for study)) [replying to #2933238]: Aryan probably won't
+----------------------------------------
+[2027-01-01 15:40] #2933240 (Sweet _Destroyer): U noob all new nvidia chips use arm in production and data centers
+----------------------------------------
+[2027-01-01 15:40] #2933241 (~rudra© ™ (remind for study)) [replying to #2933238]: He says 4.14 is fine and best
+----------------------------------------
+[2027-01-01 15:40] #2933243 (~rudra© ™ (remind for study)): Aryan definitely won't jump
+----------------------------------------
+[2027-01-01 15:40] #2933244 (Sweet _Destroyer) [replying to #2933237]: Great
+----------------------------------------
+[2027-01-01 15:41] #2933245 (DART) [replying to #2933243]: prolly fair  i guess. new kernel will at max give better safety
+----------------------------------------
+[2027-01-01 15:41] #2933246 (~rudra© ™ (remind for study)) [replying to #2933245]: It's better at smoothness and battery according to hasX
+----------------------------------------
+[2027-01-01 15:41] #2933247 (~rudra© ™ (remind for study)): He's developing 7.x
+----------------------------------------
+[2027-01-01 15:41] #2933248 (Destaster) [replying to #2933233]: For you dear visual understanding
+----------------------------------------
+[2027-01-01 15:41] #2933249 (~rudra© ™ (remind for study)) [replying to #2933248]: Dude for ai because of compatibility
+----------------------------------------
+[2027-01-01 15:42] #2933250 (~rudra© ™ (remind for study)) [replying to #2933248]: In terms of raw power arm is much better
+----------------------------------------
+[2027-01-01 15:42] #2933251 (DART) [replying to #2933247]: damn
+----------------------------------------
+[2027-01-01 15:42] #2933252 (~rudra© ™ (remind for study)) [replying to #2933250]: Power per watt, the raw silicon design is much better in ARM
+----------------------------------------
+[2027-01-01 15:42] #2933253 (~rudra© ™ (remind for study)): X86 works because it has years of support
+----------------------------------------
+[2027-01-01 15:42] #2933254 (DART) [replying to #2933248]: why the ai visuals gahdamn
+----------------------------------------
+[2027-01-01 15:42] #2933255 (~rudra© ™ (remind for study)) [replying to #2933253]: Give same to ARM and ARM will do it better
+----------------------------------------
+[2027-01-01 15:42] #2933256 (Sweet _Destroyer) [replying to #2933248]: New motherboards
+----------------------------------------
+[2027-01-01 15:42] #2933257 (Sweet _Destroyer): X86 dead
+----------------------------------------
+[2027-01-01 15:42] #2933258 (Destaster) [replying to #2933249]: We can not kick out C from linux. so does the x86
+----------------------------------------
+[2027-01-01 15:42] #2933259 (Sweet _Destroyer): I use loq i5 hx
+----------------------------------------
+[2027-01-01 15:43] #2933260 (Sweet _Destroyer): And I k how much power it eats
+----------------------------------------
+[2027-01-01 15:43] #2933261 (Sweet _Destroyer): It cook whole power line
+----------------------------------------
+[2027-01-01 15:43] #2933262 (Ramadan Mubarakii): is ther a good fast charge zip/magisk moduke?
+----------------------------------------
+[2027-01-01 15:43] #2933263 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2933238]: Ohh, I will consider it good news then
+----------------------------------------
+[2027-01-01 15:43] #2933264 (~rudra© ™ (remind for study)) [replying to #2933262]: Don't use them they're dangerous
+----------------------------------------
+[2027-01-01 15:43] #2933265 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2933239]: That's bad news
+----------------------------------------
+[2027-01-01 15:44] #2933267 (Sweet _Destroyer): C++ end coming
+----------------------------------------
+[2027-01-01 15:44] #2933268 (~rudra© ™ (remind for study)) [replying to #2933265]: Yeah aryan told myself
+----------------------------------------
+[2027-01-01 15:44] #2933269 (~rudra© ™ (remind for study)) [replying to #2933267]: Idk about that
+----------------------------------------
+[2027-01-01 15:44] #2933270 (Sweet _Destroyer): Whole pypurch is now re written in blood
+----------------------------------------
+[2027-01-01 15:45] #2933271 (Sweet _Destroyer): X6 multiplier
+----------------------------------------
+[2027-01-01 15:45] #2933272 (Destaster) [replying to #2933267]: I believe we need to kill java.
+----------------------------------------
+[2027-01-01 15:45] #2933273 (~rudra© ™ (remind for study)) [replying to #2933270]: Demnnn
+----------------------------------------
+[2027-01-01 15:45] #2933274 (~rudra© ™ (remind for study)) [replying to #2933272]: I agree
+----------------------------------------
+[2027-01-01 15:45] #2933275 (Sweet _Destroyer) [replying to #2933272]: Java is still sitting in web and cloud pipeline
+----------------------------------------
+[2027-01-01 15:45] #2933276 (⫷⊰♛ ＡＣＥ ♛⊱⫸): Sweet got any A17 QPR2 ROM yet ?
+----------------------------------------
+[2027-01-01 15:45] #2933277 (Sweet _Destroyer) [replying to #2933274]: No coding
+----------------------------------------
+[2027-01-01 15:46] #2933278 (Destaster) [replying to #2933275]: It will be replaced first.
+----------------------------------------
+[2027-01-01 15:46] #2933279 (Sweet _Destroyer): Humans code is not that great
+----------------------------------------
+[2027-01-01 15:46] #2933280 (Sweet _Destroyer): Like ai
+----------------------------------------
+[2027-01-01 15:47] #2933281 (Destaster): AI right now overthrowing gaming companies.
+----------------------------------------
+[2027-01-01 15:47] #2933282 (Sweet _Destroyer) [replying to #2933278]: A intermediate ai user right now converting his daily apps or things into more Faster frameworks and things automated
+----------------------------------------
+[2027-01-01 15:47] #2933283 (Sweet _Destroyer) [replying to #2933281]: Lol gta6
+----------------------------------------
+[2027-01-01 15:47] #2933285 (Sweet _Destroyer): Ported + ppls making better gta6 using ai or gpt ada
+----------------------------------------
+[2027-01-01 15:48] #2933287 (Destaster) [replying to #2933276]: POS ?
+----------------------------------------
+[2027-01-01 15:48] #2933288 (~rudra© ™ (remind for study)): U can't make such a detailed game using ai
+----------------------------------------
+[2027-01-01 15:48] #2933289 (Sweet _Destroyer) [replying to #2933286]: Almost port done u can say
+----------------------------------------
+[2027-01-01 15:48] #2933290 (~rudra© ™ (remind for study)) [replying to #2933288]: Ai cannot innovate
+----------------------------------------
+[2027-01-01 15:48] #2933291 (Sweet _Destroyer): 30fps is good
+----------------------------------------
+[2027-01-01 15:48] #2933292 (~rudra© ™ (remind for study)) [replying to #2933289]: Port is different making from scratch is different
+----------------------------------------
+[2027-01-01 15:48] #2933293 (Sweet _Destroyer) [replying to #2933292]: Port is done
+----------------------------------------
+[2027-01-01 15:48] #2933294 (Sweet _Destroyer): From scratch better done
+----------------------------------------
+[2027-01-01 15:48] #2933295 (Destaster) [replying to #2933288]: Back than I use to tell my self AI will never be able to create blender generated models. What happen now ?
+----------------------------------------
+[2027-01-01 15:49] #2933296 (Sweet _Destroyer): New game company made whole world model like gta6 using ada under 200mb
+----------------------------------------
+[2027-01-01 15:49] #2933297 (~rudra© ™ (remind for study)) [replying to #2933296]: Bullshit
+----------------------------------------
+[2027-01-01 15:49] #2933298 (Sweet _Destroyer): But classic games still use heavy texture packs
+----------------------------------------
+[2027-01-01 15:49] #2933299 (Sweet _Destroyer) [replying to #2933297]: Runtime processing
+----------------------------------------
+[2027-01-01 15:49] #2933300 (Sweet _Destroyer): Vs load from memory
+----------------------------------------
+[2027-01-01 15:50] #2933302 (~rudra© ™ (remind for study)) [replying to #2933296]: Ai can't make such detailed and innovative world
+----------------------------------------
+[2027-01-01 15:50] #2933303 (~rudra© ™ (remind for study)): It cant
+----------------------------------------
+[2027-01-01 15:50] #2933304 (~rudra© ™ (remind for study)): It can just copy existing worlds
+----------------------------------------
+[2027-01-01 15:50] #2933305 (Sweet _Destroyer) [replying to #2933302]: Oh really it can
+----------------------------------------
+[2027-01-01 15:50] #2933306 (~rudra© ™ (remind for study)) [replying to #2933305]: Innovative nevwr
+----------------------------------------
+[2027-01-01 15:50] #2933307 (Sweet _Destroyer): I think u haven't used new claude
+----------------------------------------
+[2027-01-01 15:50] #2933308 (~rudra© ™ (remind for study)) [replying to #2933307]: I have
+----------------------------------------
+[2027-01-01 15:50] #2933309 (Sweet _Destroyer) [replying to #2933308]: Which
+----------------------------------------
+[2027-01-01 15:51] #2933310 (~rudra© ™ (remind for study)) [replying to #2933307]: I have seen what people created and it either basically copies
+----------------------------------------
+[2027-01-01 15:51] #2933311 (~rudra© ™ (remind for study)): Or whatever it innovates looks like cheap clones
+----------------------------------------
+[2027-01-01 15:51] #2933312 (Sweet _Destroyer) [replying to #2933310]: Everything is copy bro
+----------------------------------------
+[2027-01-01 15:51] #2933313 (~rudra© ™ (remind for study)) [replying to #2933312]: Nope
+----------------------------------------
+[2027-01-01 15:51] #2933314 (Sweet _Destroyer): Invention is already done
+----------------------------------------
+[2027-01-01 15:51] #2933315 (~rudra© ™ (remind for study)) [replying to #2933312]: Gta 6 has innovation everywhere
+----------------------------------------
+[2027-01-01 15:51] #2933316 (Sweet _Destroyer) [replying to #2933315]: Nope
+----------------------------------------
+[2027-01-01 15:51] #2933317 (Sweet _Destroyer): Just new refined things from rdr2
+----------------------------------------
+[2027-01-01 15:51] #2933318 (~rudra© ™ (remind for study)) [replying to #2933316]: Wym nope? It does more than any game does in terms of design
+----------------------------------------
+[2027-01-01 15:52] #2933319 (~rudra© ™ (remind for study)) [replying to #2933317]: Nope it has many new things
+----------------------------------------
+[2027-01-01 15:52] #2933320 (~rudra© ™ (remind for study)): Many
+----------------------------------------
+[2027-01-01 15:52] #2933321 (~rudra© ™ (remind for study)): I have played rdr2
+----------------------------------------
+[2027-01-01 15:52] #2933322 (Sweet _Destroyer) [replying to #2933319]: What things?
+----------------------------------------
+[2027-01-01 15:52] #2933323 (Sweet _Destroyer): Like
+----------------------------------------
+[2027-01-01 15:52] #2933324 (~rudra© ™ (remind for study)) [replying to #2933323]: Actual modelled flies
+----------------------------------------
+[2027-01-01 15:52] #2933325 (~rudra© ™ (remind for study)) [replying to #2933322]: Tire inflation deflation
+----------------------------------------
+[2027-01-01 15:52] #2933326 (~rudra© ™ (remind for study)): Ground sounds
+----------------------------------------
+[2027-01-01 15:52] #2933327 (Sweet _Destroyer) [replying to #2933324]: Oh really 170gb models?
+----------------------------------------
+[2027-01-01 15:52] #2933328 (~rudra© ™ (remind for study)): Randomised bgm in police chases
+----------------------------------------
+[2027-01-01 15:52] #2933329 (DART): slight ot guys
+----------------------------------------
+[2027-01-01 15:53] #2933331 (Sweet _Destroyer): Or 200mb World?
+----------------------------------------
+[2027-01-01 15:53] #2933332 (Sweet _Destroyer): Which one better
+----------------------------------------
+[2027-01-01 15:53] #2933333 (~rudra© ™ (remind for study)) [replying to #2933332]: 170gb
+----------------------------------------
+[2027-01-01 15:53] #2933334 (~rudra© ™ (remind for study)): Quality is quality
+----------------------------------------
+[2027-01-01 15:53] #2933335 (~rudra© ™ (remind for study)): No compromise
+----------------------------------------
+[2027-01-01 15:53] #2933336 (Sweet _Destroyer) [replying to #2933326]: That's invention??
+----------------------------------------
+[2027-01-01 15:53] #2933337 (~rudra© ™ (remind for study)) [replying to #2933332]: Art direction
+----------------------------------------
+[2027-01-01 15:53] #2933338 (~rudra© ™ (remind for study)) [replying to #2933336]: Yeah, the way they have refined it is innovation
+----------------------------------------
+[2027-01-01 15:53] #2933339 (Rexau) [replying to #2931592]: Is this ROM better or the Pixel?
+----------------------------------------
+[2027-01-01 15:53] #2933340 (~rudra© ™ (remind for study)) [replying to #2933336]: The weather effects
+----------------------------------------
+[2027-01-01 15:53] #2933341 (Sweet _Destroyer) [replying to #2933335]: Lol it's not quality it's garbage collection
+----------------------------------------
+[2027-01-01 15:53] #2933342 (~rudra© ™ (remind for study)) [replying to #2933341]: Not really
+----------------------------------------
+[2027-01-01 15:53] #2933344 (~rudra© ™ (remind for study)): People notice in game
+----------------------------------------
+[2027-01-01 15:54] #2933347 (Sweet _Destroyer): What if u make all things in real-time using math
+----------------------------------------
+[2027-01-01 15:54] #2933348 (Rexau) [replying to #2933346]: Which ?
+----------------------------------------
+[2027-01-01 15:54] #2933349 (Sweet _Destroyer): Or just use designers made models
+----------------------------------------
+[2027-01-01 15:54] #2933350 (~rudra© ™ (remind for study)) [replying to #2933347]: Too much processing power required
+----------------------------------------
+[2027-01-01 15:54] #2933351 (Sweet _Destroyer) [replying to #2933350]: Not really
+----------------------------------------
+[2027-01-01 15:54] #2933352 (DART) [replying to #2933346]: lmao trying to simulate panda noises would be real interesting
+----------------------------------------
+[2027-01-01 15:54] #2933353 (Sweet _Destroyer): Chunk load
+----------------------------------------
+[2027-01-01 15:54] #2933355 (Sweet _Destroyer): Reload and destroy
+----------------------------------------
+[2027-01-01 15:54] #2933356 (Sweet _Destroyer): Minecraft cpu game
+----------------------------------------
+[2027-01-01 15:54] #2933357 (Sweet _Destroyer): Runtime processing
+----------------------------------------
+[2027-01-01 15:55] #2933358 (Destaster) [replying to #2933250]: As much as you tell me ARM has more performance. x86 was able to reach 9 GHz Record. Plus Zen 6 with 2nm will have 6 GHz base clock. ARM chip of 2nm reaches 5-6 GHz, lowest u can get 1 nm. In future we will have x86 which will draw 30 - 40 watt for whopping 9 GHz speed
+----------------------------------------
+[2027-01-01 15:55] #2933359 (Rexau) [replying to #2933352]: Please make your point clear.
+----------------------------------------
+[2027-01-01 15:55] #2933360 (Sweet _Destroyer): 200mb size that's called invention
+----------------------------------------
+[2027-01-01 15:55] #2933361 (Rexau) [replying to #2931592]: I don't understand what you mean.
+----------------------------------------
+[2027-01-01 15:55] #2933362 (~rudra© ™ (remind for study)) [replying to #2933353]: Which current cpu and gpu can handle tell, gta 6 can run in rtx 3050 and Ryzen 5 3600
+----------------------------------------
+[2027-01-01 15:55] #2933363 (DART) [replying to #2933359]: howtf will you simulate panda noises with maths only
+----------------------------------------
+[2027-01-01 15:55] #2933364 (Rexau) [replying to #2931592]: I need a very, very simple and incredibly light and smooth ROM.
+----------------------------------------
+[2027-01-01 15:55] #2933365 (Sweet _Destroyer) [replying to #2933362]: Ram ??
+----------------------------------------
+[2027-01-01 15:55] #2933366 (DART) [replying to #2933364]: carbonrom
+----------------------------------------
+[2027-01-01 15:55] #2933367 (~rudra© ™ (remind for study)) [replying to #2933364]: Pixel os is good
+----------------------------------------
+[2027-01-01 15:55] #2933368 (Sweet _Destroyer): U have to load that 200gb game on ram lol 😆
+----------------------------------------
+[2027-01-01 15:56] #2933369 (Rexau) [replying to #2931592]: Pixel or color ???
+----------------------------------------
+[2027-01-01 15:56] #2933370 (DART) [replying to #2933366]: android 11, no gapps, very simple
+----------------------------------------
+[2027-01-01 15:56] #2933371 (Sweet _Destroyer): Or at least lot's of file
+----------------------------------------
+[2027-01-01 15:56] #2933372 (DART) [replying to #2933369]: pixel
+----------------------------------------
+[2027-01-01 15:56] #2933373 (~rudra© ™ (remind for study)) [replying to #2933365]: Gta 6 runs on xbox series s it has shared 10gb ram both for video memory and cpu ram
+----------------------------------------
+[2027-01-01 15:56] #2933374 (Destaster) [replying to #2933369]: For bug free smoth Pixel
+----------------------------------------
+[2027-01-01 15:56] #2933375 (~rudra© ™ (remind for study)): That's called innovation
+----------------------------------------
+[2027-01-01 15:56] #2933376 (~rudra© ™ (remind for study)) [replying to #2933369]: Pixel
+----------------------------------------
+[2027-01-01 15:56] #2933377 (Sweet _Destroyer) [replying to #2933373]: It's arm base
+----------------------------------------
+[2027-01-01 15:56] #2933379 (Sweet _Destroyer): And not that great in quality
+----------------------------------------
+[2027-01-01 15:56] #2933380 (~rudra© ™ (remind for study)) [replying to #2933377]: It has x86 cpu dude
+----------------------------------------
+[2027-01-01 15:56] #2933381 (~rudra© ™ (remind for study)) [replying to #2933379]: It's really great
+----------------------------------------
+[2027-01-01 15:56] #2933382 (Sweet _Destroyer) [replying to #2933378]: It's arm base dynamic allocation
+----------------------------------------
+[2027-01-01 15:56] #2933383 (~rudra© ™ (remind for study)): Looks 2x better than other series s games
+----------------------------------------
+[2027-01-01 15:56] #2933384 (DART) [replying to #2933379]: its pretty good for the hardware
+----------------------------------------
+[2027-01-01 15:57] #2933385 (~rudra© ™ (remind for study)) [replying to #2933382]: Dude the cpu is x86
+----------------------------------------
+[2027-01-01 15:57] #2933386 (Sweet _Destroyer) [replying to #2933385]: Really?
+----------------------------------------
+[2027-01-01 15:57] #2933387 (~rudra© ™ (remind for study)): Xbox series s
+----------------------------------------
+[2027-01-01 15:57] #2933389 (~rudra© ™ (remind for study)) [replying to #2933386]: Yeah
+----------------------------------------
+[2027-01-01 15:57] #2933390 (Rexau) [replying to #2931592]: You are all very good friends
+----------------------------------------
+[2027-01-01 15:57] #2933391 (~rudra© ™ (remind for study)): Research more
+----------------------------------------
+[2027-01-01 15:57] #2933392 (~rudra© ™ (remind for study)) [replying to #2933390]: Thank you
+----------------------------------------
+[2027-01-01 15:57] #2933393 (Sweet _Destroyer): I thought arm cuz use game ram
+----------------------------------------
+[2027-01-01 15:57] #2933394 (DART) [replying to #2933386]: pretty much why its build was dropped on day 1 by cyberleeks
+----------------------------------------
+[2027-01-01 15:57] #2933395 (~rudra© ™ (remind for study)): Nah it's an APU x86
+----------------------------------------
+[2027-01-01 15:57] #2933396 (Sweet _Destroyer): But the future is runtime processing
+----------------------------------------
+[2027-01-01 15:57] #2933397 (Sweet _Destroyer): Then whole texture packs
+----------------------------------------
+[2027-01-01 15:58] #2933399 (Destaster) [replying to #2933396]: Future is more processing in less time
+----------------------------------------
+[2027-01-01 15:58] #2933401 (Sweet _Destroyer): Real time physics simulation
+----------------------------------------
+[2027-01-01 15:58] #2933402 (DART): future is future
+----------------------------------------
+[2027-01-01 15:58] #2933403 (~rudra© ™ (remind for study)) [replying to #2933402]: Future is N
+----------------------------------------
+[2027-01-01 15:58] #2933404 (Sweet _Destroyer) [replying to #2933399]: That's what we need arm
+----------------------------------------
+[2027-01-01 15:58] #2933410 (Sweet _Destroyer): Less processing less power great time boost
+----------------------------------------
+[2027-01-01 15:58] #2933411 (~rudra© ™ (remind for study)) [replying to #2933406]: Wym I just said future is N
+----------------------------------------
+[2027-01-01 15:58] #2933413 (Rexau) [replying to #2931592]: I absolutely don't play games on my phone.
+----------------------------------------
+[2027-01-01 15:59] #2933415 (Destaster) [replying to #2933404]: ARM will never pass 6 GHz speed. If they can it will be stack cube
+----------------------------------------
+[2027-01-01 15:59] #2933418 (Sweet _Destroyer) [replying to #2933414]: Have u played gta6
+----------------------------------------
+[2027-01-01 15:59] #2933421 (Rexau) [replying to #2931592]: Is there call recording in pixels?
+----------------------------------------
+[2027-01-01 15:59] #2933422 (DART) [replying to #2933413]: okay no issue but join group https://t.me/RedmiNote10ProDiscussion
+----------------------------------------
+[2027-01-01 15:59] #2933423 (Sweet _Destroyer) [replying to #2933415]: They can't now
+----------------------------------------
+[2027-01-01 15:59] #2933424 (~rudra© ™ (remind for study)) [replying to #2933421]: Yes but it announces
+----------------------------------------
+[2027-01-01 15:59] #2933425 (Destaster) [replying to #2933418]: Me did
+----------------------------------------
+[2027-01-01 15:59] #2933426 (Sweet _Destroyer): Cuz magnetic field intersection
+----------------------------------------
+[2027-01-01 15:59] #2933427 (~rudra© ™ (remind for study)): I hate N
+----------------------------------------
+[2027-01-01 15:59] #2933430 (DART): go on
+----------------------------------------
+[2027-01-01 16:00] #2933433 (Sweet _Destroyer): Getting more ghz is not upgrade more processing parallel is thing
+----------------------------------------
+[2027-01-01 16:01] #2933434 (Rexau) [replying to #2931592]: I downloaded the color ROM
+It was seven gigabytes.
+But the rest of the ROMs are three gigabytes.
+----------------------------------------
+[2027-01-01 16:01] #2933435 (Rexau) [replying to #2931592]: So I should definitely install the Pixel ROM and not change it anymore?
+----------------------------------------
+[2027-01-01 16:03] #2933438 (Kamilek🇵🇱) [replying to #2933434]: Blud
+----------------------------------------
+[2027-01-01 16:03] #2933439 (Kamilek🇵🇱): Ofc coloros will be heavy
+----------------------------------------
+[2027-01-01 16:04] #2933440 (Kamilek🇵🇱): It's OEM
+----------------------------------------
+[2027-01-01 16:04] #2933441 (Kamilek🇵🇱): Don't compare it to aosp
+----------------------------------------
+[2027-01-01 16:04] #2933442 (Rexau): How can I delete files and system programs that are unnecessary and do not allow deletion?
+----------------------------------------
+[2027-01-01 16:05] #2933443 (Rexau): To be faster,
+----------------------------------------
+[2027-01-01 16:06] #2933444 (Rexau): I want to have a rum that is incredibly light.
+Record conversations
+And no useless extras.
+----------------------------------------
+[2027-01-01 16:07] #2933445 (Kamilek🇵🇱): Just flash lineageos
+----------------------------------------
+[2027-01-01 16:08] #2933446 (Kamilek🇵🇱): If u want the most lightest rom
+----------------------------------------
+[2027-01-01 16:16] #2933447 (DART) [replying to #2933444]: if you want absolute lightest you can also try carbonrom. android 11 no google apps nothing
+----------------------------------------
+[2027-01-01 16:29] #2933449 (HasX): Yall
+----------------------------------------
+[2027-01-01 16:29] #2933450 (HasX): Thanks for all the encouragement
+----------------------------------------
+[2027-01-01 16:29] #2933451 (HasX): To give back
+----------------------------------------
+[2027-01-01 16:29] #2933452 (HasX): All fo yall will be listed as contributors
+----------------------------------------
+[2027-01-01 16:30] #2933453 (~rudra© ™ (remind for study)) [replying to #2933452]: Btw I'll test for u
+----------------------------------------
+[2027-01-01 16:30] #2933454 (~rudra© ™ (remind for study)) [replying to #2933452]: And I am ready to help as much as possible sur
+----------------------------------------
+[2027-01-01 16:30] #2933455 (Kr. Hitendra Singh) [replying to #2933453]: Study first 🥇
+----------------------------------------
+[2027-01-01 16:30] #2933456 (~rudra© ™ (remind for study)) [replying to #2933455]: Ye that almost done my syllabus over now just pain in revision
+----------------------------------------
+[2027-01-01 16:31] #2933458 (Kr. Hitendra Singh) [replying to #2933456]: What if brain goes blank in exam 
+Imagine
+----------------------------------------
+[2027-01-01 16:31] #2933459 (~rudra© ™ (remind for study)) [replying to #2933458]: If I stay cool that doesn't happen to me
+----------------------------------------
+[2027-01-01 16:31] #2933461 (~rudra© ™ (remind for study)) [replying to #2933460]: If I panic then blank
+----------------------------------------
+[2027-01-01 16:31] #2933463 (Kr. Hitendra Singh) [replying to #2933459]: You in school?
+----------------------------------------
+[2027-01-01 16:32] #2933464 (~rudra© ™ (remind for study)) [replying to #2933460]: I sleep very less around 5-6 hours, if I sleep more my mind goes blank for some reason
+----------------------------------------
+[2027-01-01 16:32] #2933465 (~rudra© ™ (remind for study)) [replying to #2933463]: Drop year jee
+----------------------------------------
+[2027-01-01 16:32] #2933466 (~rudra© ™ (remind for study)) [replying to #2933464]: I sleep at 12 and wake at 5:30 usually
+----------------------------------------
+[2027-01-01 16:32] #2933467 (Kr. Hitendra Singh) [replying to #2933465]: Study more than 🥺
+----------------------------------------
+[2027-01-01 16:32] #2933469 (~rudra© ™ (remind for study)) [replying to #2933467]: I wake at 5:30 to study
+----------------------------------------
+[2027-01-01 16:32] #2933470 (Kr. Hitendra Singh) [replying to #2933466]: Alone 
+Or coaching
+----------------------------------------
+[2027-01-01 16:32] #2933471 (~rudra© ™ (remind for study)): Then I don't sleep all day
+----------------------------------------
+[2027-01-01 16:32] #2933472 (~rudra© ™ (remind for study)) [replying to #2933470]: Coaching
+----------------------------------------
+[2027-01-01 16:33] #2933473 (Kr. Hitendra Singh) [replying to #2933472]: Alien 👾?
+----------------------------------------
+[2027-01-01 16:33] #2933474 (~rudra© ™ (remind for study)) [replying to #2933473]: Noo pw
+----------------------------------------
+[2027-01-01 16:33] #2933478 (Kr. Hitendra Singh): Good luck 
+Drop years are nightmare
+----------------------------------------
+[2027-01-01 16:34] #2933479 (~rudra© ™ (remind for study)) [replying to #2933478]: Thanks bro
+----------------------------------------
+[2027-01-01 16:42] #2933480 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2933287]: Not sure
+May be it's still QPR0 for sweet officially
+----------------------------------------
+[2027-01-01 16:43] #2933481 (Jesus): **New build available for Redmi Note 10 Pro/Max (sweet)**
+**by** [Aryan](https://github.com/basamaryan) && [Zohaib](https://github.com/lemezohaib)
+
+**Version:** seventeen-qpr2
+**File size:** 3.36G
+**Updated on:** 25 December 2026
+[Download now](https://pixelos.net/download/sweet)
+
+#sweet #seventeen_qpr2 #PixelOS
+----------------------------------------
+[2027-01-01 16:44] #2933482 (Jesus) [replying to #2933481]: @FireFistDAce
+----------------------------------------
+[2027-01-01 16:44] #2933483 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2933369]: ColorOS isn't simple and light ROM
+----------------------------------------
+[2027-01-01 16:44] #2933484 (Jesus): It's QPR 2
+----------------------------------------
+[2027-01-01 16:44] #2933485 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2933481]: Ohhh nice 
+It isn't posted on channel
+----------------------------------------
+[2027-01-01 16:44] #2933486 (Jesus) [replying to #2933485]: I don't know why they don't post any ROM now 
+Some posted some skipped
+----------------------------------------
+[2027-01-01 16:45] #2933487 (Jesus): Infinity also got updates recently but not posted
+----------------------------------------
+[2027-01-01 16:46] #2933489 (~rudra© ™ (remind for study)) [replying to #2933488]: They can damage battery and pmic
+----------------------------------------
+[2027-01-01 16:46] #2933490 (Jesus): **New Release of Project Infinity X v4.3 for Redmi Note 10 Pro / Pro Max (sweet) is Up!**
+
+By [Musafir1875](https://t.me/Musafir1875)
+
+▫️ Variants: GAPPS & Vanilla
+▫️ Size: 1.68 GB (Vanilla) | 2.40 GB (Gapps)
+▫️ Date: 12th December 2026
+▫️ Donate: Shaikh060@fam | [T](https://t.me/musafirstuff/290)
+
+⭐ Wanna have a look at some ROM Screenshots? - [Click Here](https://t.me/ProjectInfinityX/1909)  
+💬 Reach Support If have any queries - [Click Here](https://t.me/RoyalOSsupport)
+
+#Android17 #sweet @ProjectInfinityX
+----------------------------------------
+[2027-01-01 16:46] #2933491 (Ramadan Mubarakii) [replying to #2933489]: i want test
+----------------------------------------
+[2027-01-01 16:46] #2933492 (~rudra© ™ (remind for study)) [replying to #2933490]: I'll post for them
+----------------------------------------
+[2027-01-01 16:46] #2933493 (Jesus) [replying to #2933492]: Thanks Post POS too
+----------------------------------------
+[2027-01-01 16:46] #2933494 (~rudra© ™ (remind for study)) [replying to #2933486]: Pixel aryan will post himself later
+----------------------------------------
+[2027-01-01 16:46] #2933495 (Jesus) [replying to #2933494]: Okay 👍
+----------------------------------------
+[2027-01-01 16:47] #2933496 (⫷⊰♛ ＡＣＥ ♛⊱⫸) [replying to #2933487]: ohh
+Maybe devs lazy to make the post in format
+----------------------------------------
+[2027-01-01 16:47] #2933497 (~rudra© ™ (remind for study)) [replying to #2933493]: Send roms which are not posted which are released in November and December if u can bro
+----------------------------------------
+[2027-01-01 16:51] #2933498 (Jesus): #MistOS | #Android17 | #Stable | #Sweet
+**MistOS v5.2 Stable 
+OFFICIAL | Android 17 | Xiaomi Redmi Note 10 Pro** (`sweet`)
+
+‍ **Developer › ** [@stahed](https://t.me/RedmiNote10ProCHAT)
+**Release Date ›** `25 December 2026`
+
+**Variants ›** `Mini`
+**Screenshots › **[Here](https://projectmistos.in/screenshots)
+
+**Changelogs ⬎**
+• Device › [Here](https://raw.githubusercontent.com/MistOS-Devices/official_devices/17/changelogs/sweet.txt)
+• Source › [Here](https://projectmistos.in/changelog)
+
+
+**Channel › **[@MistOSUpdate](https://t.me/MistOSUpdate)
+**Group › **[@MistOSDiscussion](https://t.me/MistOSDiscussion)
+----------------------------------------
+[2027-01-01 16:51] #2933499 (~rudra© ™ (remind for study)) [replying to #2933498]: Ok I'll post this too
+----------------------------------------
+[2027-01-01 16:51] #2933500 (~rudra© ™ (remind for study)): Tomorrow
+----------------------------------------
+[2027-01-01 16:51] #2933501 (~rudra© ™ (remind for study)): Today I'll post infinity
+----------------------------------------
+[2027-01-01 16:51] #2933502 (Jesus) [replying to #2933497]: POS, infinity and Mist were only thats not posted
+----------------------------------------
+[2027-01-01 16:51] #2933504 (Jesus) [replying to #2933501]: ❤️❤️
+----------------------------------------
+[2027-01-01 16:54] #2933505 (Jesus): #SHINKAI #ROM #SWEET #SWEETIN
+ShinkaiPrjkt - Heptakaideka | Android 17
+Updated: __27/12/2026__
+
+▪️[Download](https://sourceforge.net/projects/dirty-project/files/ROM/Xiaomi-Sweet/ShinkaiProject/Shinkai-Project_sweet-heptakaideka-20261227-0258.zip/download)
+▪️[Screenshot](https://t.me/dirtyshowcase/310?single)
+▪️[Changelog](https://github.com/ShinkaiProject/Changelogs.git)
+
+Note:
+• Use Latest Firmware
+• [Default kernel support KSU](https://t.me/Tobrut_Exotic/264475)
+• Use latest official ofox to flash
+
+Credits:
+• LunarisAOSP for ROM Source
+• LineageOS Team for Tree
+• All Tester and contributor
+• @HemalTheWise for Miui Camera 6.7000500
+• @nekoshirro for new Dolby
+• @Shiroon3ko for server
+
+By @MasMasBertelur || [Donate](https://sociabuzz.com/manipulator/tribe) 
+Follow  @Tobrut_Eksotis
+Join  @Tobrut_Exotic
+----------------------------------------
+[2027-01-01 16:54] #2933506 (Jesus) [replying to #2933505]: @Stolen_mido
+----------------------------------------
+[2027-01-01 16:54] #2933507 (Jesus): This is also not posted
+----------------------------------------
+[2027-01-01 16:56] #2933508 (~rudra© ™ (remind for study)) [replying to #2933507]: Thanks, give all which are not posted
+----------------------------------------
+[2027-01-01 16:56] #2933509 (Jesus) [replying to #2933508]: Will send and tag you if I find any more
+----------------------------------------
+[2027-01-01 16:56] #2933511 (~rudra© ™ (remind for study)): Thanks
+----------------------------------------
+[2027-01-01 17:06] #2933513 (RedmiNote10ProDiscussion): #ProjectInfinity #official #OSS #ROM #B #Sweet
+Project Infinity X v4.3 - OFFICIAL | Android 17.
+Updated: 12/12/'26
+
+▪️[Download](https://projectinfinity-x.com/downloads/sweet) 
+▪️[Screenshots](https://t.me/ProjectInfinityX/1918?single)
+▪️[Channel](https://t.me/RoyalOSsweet)
+▪️[Support](https://t.me/RoyalOSsupport)
+
+Changelogs:
+• [Device](https://raw.githubusercontent.com/ProjectInfinity-X/official_devices/refs/heads/17/changelog/sweet.txt) | [source](https://t.me/ProjectInfinityX/2050)
+
+Notes:
+• Use this [Recovery](https://t.me/musafirstuff/289) 
+• Thank you all of you guys 
+
+By @Musafir1875 | [Donate](https://t.me/musafirstuff/290)
+Follow @RedmiNote10ProChannel
+Join @RedmiNote10ProDiscussion
+----------------------------------------
+[2027-01-01 17:06] #2933514 (Jesus) [replying to #2933513]: Best RUM ☺️
+----------------------------------------
+[2027-01-01 17:07] #2933516 (~rudra© ™ (remind for study)) [replying to #2933514]: Ur sweet broken??
+----------------------------------------
+[2027-01-01 17:08] #2933518 (~rudra© ™ (remind for study)) [replying to #2933481]: @lemezohaib @aryannn999  post pixel OS pls
+----------------------------------------
+[2027-01-01 17:10] #2933519 (Jesus) [replying to #2933516]: Yes half display is gone 😁
+----------------------------------------
+[2027-01-01 17:10] #2933520 (~rudra© ™ (remind for study)) [replying to #2933519]: Sed fix wen
+----------------------------------------
+[2027-01-01 17:10] #2933521 (~rudra© ™ (remind for study)): This device is goated
+----------------------------------------
+[2027-01-01 17:10] #2933522 (Jesus) [replying to #2933520]: Soon
+----------------------------------------
+[2027-01-01 17:10] #2933523 (Jesus): Confused btwn oled and LCD
+----------------------------------------
+[2027-01-01 17:10] #2933524 (حسين): Look at this
+----------------------------------------
+[2027-01-01 17:10] #2933525 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #2933520]: Study wen bradar?
+----------------------------------------
+[2027-01-01 17:11] #2933527 (~rudra© ™ (remind for study)) [replying to #2933523]: I have lcd 120hz shitass viewing angles
+----------------------------------------
+[2027-01-01 17:11] #2933528 (Jesus) [replying to #2933523]: Anyone can suggest whats better
+----------------------------------------
+[2027-01-01 17:11] #2933529 (~rudra© ™ (remind for study)) [replying to #2933525]: Soon
+----------------------------------------
+[2027-01-01 17:11] #2933530 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #2933529]: Soon = Never 
+LHS = RHS
+
+Hence Proved
+----------------------------------------
+[2027-01-01 17:12] #2933532 (Jesus) [replying to #2933527]: So should I go with Oled
+----------------------------------------
+[2027-01-01 17:12] #2933533 (𝙳𝚊𝚛𝚔𝚂𝚝𝚊𝚛) [replying to #2933524]: Using it on my primary phone, it's a GOAT shizuku fork
+----------------------------------------
+[2027-01-01 17:12] #2933534 (~rudra© ™ (remind for study)) [replying to #2933532]: If u want viewing angles then yes
+----------------------------------------
+[2027-01-01 17:12] #2933535 (~rudra© ™ (remind for study)): Otherwise lcd
+----------------------------------------
+[2027-01-01 17:12] #2933536 (Jesus) [replying to #2933534]: Hmmm ok 😁
+----------------------------------------
+[2027-01-01 17:12] #2933537 (حسين) [replying to #2933533]: I still use it
+----------------------------------------
+[2027-01-01 17:16] #2933538 (OG_Jhay) [replying to #2933074]: Will run on LOS Android 14?
+----------------------------------------
+[2027-01-01 17:20] #2933539 (Adnan) [replying to #2933513]: I'm using Axion OS. How to install Infinity X?
+----------------------------------------
+[2027-01-01 17:20] #2933540 (Adnan) [replying to #2933513]: Do I have to flash any firmwere or just wipe and install?
+----------------------------------------
+[2027-01-01 17:23] #2933542 (Jesus) [replying to #2933481]: @Rexauuu
+----------------------------------------
+[2027-01-01 17:25] #2933543 (Jesus) [replying to #2933540]: If coming from any port ROM then you must flash firmware.
+Otherwise Flash firmware is always recommended but optional
+----------------------------------------
+[2027-01-01 17:25] #2933546 (Rose) [replying to #2933545]: List of notes in Redmi Note 10 Pro | Discussion:
+ - `about_erofs_or_ext4_and_recoveries`
+ - `battery_health`
+ - `best_rom`
+ - `camera_tint_fix`
+ - `codename_confusion`
+ - `custom_dns`
+ - `faq`
+ - `fix_cant_install_apps`
+ - `fix_storage_corrupted_miui`
+ - `fix_this_device_is_locked_message`
+ - `flashing`
+ - `gapps`
+ - `improve_audio_aosp`
+ - `integrity_fix`
+ - `magisk`
+ - `playstore_for_cn_roms`
+ - `recoveries`
+ - `region_groups`
+ - `rn10pro_extras`
+ - `windows_driver`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2027-01-01 17:26] #2933548 (Xiaomi Geeks Bot) [replying to #2933547]: **Available firmware downloads for Redmi Note 10 Pro** (`sweet`)
+----------------------------------------
+[2027-01-01 17:26] #2933549 (Adnan): #flashing
+----------------------------------------
+[2027-01-01 17:26] #2933550 (Rose) [replying to #2933549]: Here's a guide on how to unlock your bootloader, flashing Custom ROMs, Magisk, and GSIs
+----------------------------------------
+[2027-01-01 17:28] #2933551 (OrkO) [replying to #2933513]: dirty flash doable? from 4.2?
+----------------------------------------
+[2027-01-01 17:52] #2933552 (Ale) [replying to #2933551]: Should be fine
+----------------------------------------
+[2027-01-01 17:52] #2933553 (~rudra© ™ (remind for study)): Greetings, everyone!
+
+This post is not to target anyone / any fellow respected project.
+
+This is just to clarify a few things for those in the community who were concerned about the shorter changelog for version 4.3. Some were also wondering why we aren't rolling out AI slop UI rewrites and mass prompt engineered features like some other respected projects seem to be doing these days.
+
+I'm fully aware that some project leads are running more AI prompts in a single minute in their projects than they probably breathe, introducing new slop every other second without even properly testing what they're adding, only to end up running into random issues.
+
+Don't get me wrong, using AI / vibecoding in project development isn't bad at all. In fact, it can lead to some genuinely great stuff. But when you're committed for serving a community of thousands of people who rely on your work as their daily-driver operating system, there's a certain level of responsibility that comes with it.
+
+At @ProjectInfinityX, I continue to believe in prioritizing stability and a smooth overall experience over blindly throwing more AI prompts at development just to introduce potentially useless untested features every other second resulting in overall system bugs, UI slowdowns or lags.
+
+Every new feature and implementation is thoroughly tested by me before being made publicly available. I make sure it is properly validated and stable enough for a public release. I don't intend to turn our users into testers for a bunch of unidentified, untrackable issues.
+
+I'm fully aware of when and where our project needs visual enhancements and meaningful new features, and I'll continue working on them. However, stability and a bug-free experience will always remain my top priorities.
+
+With the upcoming Android 17 QPR2 releases, @ProjectInfinityX will also be getting some visually enhanced UI's and exciting new additions!
+
+But not at the cost of stability. Because, I don't believe in spamming slop just for the sake of having a longer changelog.
+
+Thank you!
+----------------------------------------
+[2027-01-01 17:54] #2933554 (Ale) [replying to #2933553]: Basically said
+Human slop >>> AI slop (legit)
+----------------------------------------
+[2027-01-01 17:54] #2933555 (~rudra© ™ (remind for study)) [replying to #2933553]: @Kamilek655 goat rom dev. No ai slop
+----------------------------------------
+[2027-01-01 17:54] #2933557 (~rudra© ™ (remind for study)) [replying to #2933554]: Maybe I'll use infinity x now
+----------------------------------------
+[2027-01-01 17:57] #2933558 (Ale) [replying to #2933557]: Me too
+----------------------------------------
+[2027-01-01 17:57] #2933559 (Ale): Basically I have no option since it's the current rom with more customization available for klee
+----------------------------------------
+[2027-01-01 17:57] #2933560 (Ale) [replying to #2933559]: + stable + official
+----------------------------------------
+[2027-01-01 17:58] #2933561 (Ale): If lunaris official releases surely I'm using that
+----------------------------------------
+[2027-01-01 17:58] #2933562 (Ale): Or axion, I love axion's qs
+----------------------------------------
+[2027-01-01 17:59] #2933563 (~rudra© ™ (remind for study)) [replying to #2933562]: Axion qs new update I'll show wait they have improved animations
+----------------------------------------
+[2027-01-01 18:02] #2933565 (~rudra© ™ (remind for study)) [replying to #2933562]: They also added parallel animations like hyperos and coloros and one ui and iphone
+----------------------------------------
+[2027-01-01 18:04] #2933567 (~rudra© ™ (remind for study)) [replying to #2933566]: @NawlePapu see
+----------------------------------------
+[2027-01-01 18:11] #2933568 (N.E.O.P) [replying to #2933513]: It's Soo faast to update this channel 🫡
+----------------------------------------
+[2027-01-01 18:39] #2933569 (Navjeet) [replying to #2933513]: Can i flash this? I m currently on evox 12.5
+----------------------------------------
+[2027-01-01 18:40] #2933570 (Ben) [replying to #2933513]: This Rom? Or Bliss or ColorOS?
+----------------------------------------
+[2027-01-01 18:51] #2933571 (Nino) [replying to #2933513]: Damn I thought it was a new update 😂
+Anyway go study
+----------------------------------------
+[2027-01-01 19:28] #2933572 (Ale) [replying to #2933566]: Goat launcher
+----------------------------------------
+[2027-01-01 19:28] #2933573 (Ale): Finally
+----------------------------------------
+[2027-01-01 19:28] #2933574 (Ale) [replying to #2933569]: Depends on you
+----------------------------------------
+[2027-01-01 19:28] #2933575 (Ale) [replying to #2933570]: You decide
+----------------------------------------
+[2027-01-01 19:29] #2933576 (Funny Bunny) [replying to #2933566]: This one seems axion
+----------------------------------------
+[2027-01-01 19:46] #2933577 (𝑶𝒏𝒚𝒙) [replying to #2933566]: but the rom is poorly maintained
+----------------------------------------
+[2027-01-01 19:46] #2933578 (𝑶𝒏𝒚𝒙): it was good when it was being maintained by the original maintainern
+----------------------------------------
+[2027-01-01 19:46] #2933579 (Itz): Anybody tell me please how to certify
+----------------------------------------
