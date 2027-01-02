@@ -9764,3 +9764,34 @@ By @Musafir1875 | [Donate](https://t.me/musafirstuff/290)
 Follow @RedmiNote10ProChannel
 Join @RedmiNote10ProDiscussion
 ----------------------------------------
+[2027-01-02 13:31] #2801 (RedmiNote10ProChannel): MistOS 5.2 - OFFICIAL | Android 17 
+Updated: 25/12/2026
+
+▪️[Download](https://projectmistos.in/devices/sweet)
+▪️[Screenshots](https://t.me/RedmiNote10ProCHAT/405734?single) 
+▪️[Support](https://t.me/RedmiNote10ProCHAT) 
+
+Changelogs:
+• [Device](https://raw.githubusercontent.com/MistOS-Devices/official_devices/17/changelogs/sweet.txt) | [Source](https://projectmistos.in/changelog)
+
+Notes: 
+• No Erofs build (ext4)
+• Dolby 
+• ViPER4Android FX
+• Leica
+• OTA Support
+• Use this [Recovery](https://drive.google.com/file/d/1-En966byWm5e4qXBNKLoQm1ERy_rPwV7/view?usp=drivesdk)
+
+Credits:
+• MistOS Team
+• 6150-lab
+• Xiaomi SM6150 common contributors
+• Redmi Note 10 Pro device tree contributors
+• All contributors to the included camera and audio components.
+• vbajs For repo spiteful
+• aryannn999,neobuddy89 and Lineageos Team for continuing to support this fantastic device
+
+By stahed
+Follow @RedmiNote10ProChannel
+Join @RedmiNote10ProDiscussion
+----------------------------------------
