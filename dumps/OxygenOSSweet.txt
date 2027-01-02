@@ -48538,3 +48538,772 @@ Color science and clarity are 99.99% same
 ----------------------------------------
 [2027-01-02 04:21] #63783 (Dhruvv) [replying to #63782]: Come pm
 ----------------------------------------
+[2027-01-02 04:28] #63784 (dav) [replying to #63766]: haven't tried it but it does seem to have improvement from stock camera, but i think it keeps crashing my phone even when im not using it, it randomly freezes my screen and turns off
+----------------------------------------
+[2027-01-02 04:29] #63785 (ColorOS Sweet Assistant Bot) [replying to #63784]: Third-party Leica ports aren't supported on ColorOS and can definitely trigger background freezes or random shutdowns. Try disabling or removing that camera module (and reverting to the stock kernel if you're on a custom one) to see if the phone stays stable—GCam alongside the stock camera is the safer way to cut down on grainy photos. Which build are you on right now, and do the freezes stop once that mod is off?
+----------------------------------------
+[2027-01-02 04:30] #63786 (dav) [replying to #63785]: v301 and yeah it stops when i disable it
+----------------------------------------
+[2027-01-02 04:31] #63787 (ColorOS Sweet Assistant Bot) [replying to #63786]: That confirms it then—the Leica port is what's causing the freezes and shutdowns. Best to remove that module completely in KernelSU Next and reboot so your system stays clean. For grainy low-light shots on v301, Night mode or pairing GCam alongside the stock camera is the safest way to get cleaner photos without breaking stability.
+----------------------------------------
+[2027-01-02 04:31] #63788 (Jatin): How the gaming performance
+----------------------------------------
+[2027-01-02 04:32] #63789 (ColorOS Sweet Assistant Bot) [replying to #63788]: Pretty solid overall on v301 stock—casual and mid-tier games run smoothly, just keep RAM Expansion off (and disable Blur in Sweet Extras if you want extra headroom). One minor quirk on v301 right now is that the Game Assistant FPS overlay drops to 0 after a few seconds, though it's just a display bug and doesn't affect actual gameplay. Which games are you planning to play?
+----------------------------------------
+[2027-01-02 04:32] #63790 (Sweet _Destroyer) [replying to #63784]: Really?
+----------------------------------------
+[2027-01-02 04:32] #63791 (Sweet _Destroyer): Then don't use
+----------------------------------------
+[2027-01-02 04:35] #63793 (Dhruvv): #gcam
+----------------------------------------
+[2027-01-02 04:35] #63794 (Rose) [replying to #63793]: 
+[Attachment: Google Camera_8.1.101_DS.apk (71.7 MB)]
+----------------------------------------
+[2027-01-02 04:38] #63795 (M O D I): What's the actual reason for fps 0 @ColorOSSweetBot
+----------------------------------------
+[2027-01-02 04:38] #63796 (ColorOS Sweet Assistant Bot) [replying to #63795]: It's just a known bug with the Game Assistant overlay itself on v301 — it grabs the reading briefly, then stops updating and falls back to 0 even though CPU/GPU stats keep working and actual gameplay FPS isn't affected. We don't share internal system details here, though the devs are already aware of it as a known v301 issue.
+----------------------------------------
+[2027-01-02 04:46] #63797 (Dhruvv) [replying to #63796]: Not fixed
+----------------------------------------
+[2027-01-02 04:46] #63798 (ColorOS Sweet Assistant Bot) [replying to #63797]: Looks like that screenshot is from Play Protect while installing GCam (not the FPS 0 issue). For now you can just tap "Enter password" to get past that prompt, or pause Play Protect scanning in Play Store -> Play Protect -> Settings if it keeps blocking the APK.
+
+Does your fingerprint still work normally on the lockscreen and only fail on that Play Store prompt, or is it failing everywhere on v301?
+----------------------------------------
+[2027-01-02 04:47] #63799 (Dhruvv) [replying to #63798]: Icon is still misplaced 
+Check blue line and fingerprint position
+----------------------------------------
+[2027-01-02 04:47] #63800 (ColorOS Sweet Assistant Bot) [replying to #63799]: Ah, gotcha—I see what you mean now. The blue side-sensor line on the right edge sits right above 'Enter password' while the fingerprint graphic stays centered in the popup, so it doesn't line up cleanly with the physical power button.
+
+Does that blue edge indicator sit off-position on all biometric prompts on v301 (like App Lock or banking apps), or only on this Play Protect dialog? Also let me know if you're on stock DPI or changed it.
+----------------------------------------
+[2027-01-02 04:47] #63801 (Dhruvv) [replying to #63800]: Everywhere
+----------------------------------------
+[2027-01-02 04:47] #63802 (ColorOS Sweet Assistant Bot) [replying to #63801]: Gotcha—if it's off across all biometric prompts, that's a general UI alignment quirk on the popup rather than just Play Protect. Are you on v301 (Dec 31) with default display size and DPI, or did you tweak those? Also curious if anyone else on v301 sees the blue side-sensor bar sitting that high.
+----------------------------------------
+[2027-01-02 04:48] #63803 (Dhruvv) [replying to #63802]: Yes latest version
+----------------------------------------
+[2027-01-02 04:48] #63804 (ColorOS Sweet Assistant Bot) [replying to #63803]: Gotcha, thanks for confirming you're on v301 Dec 31. That looks like a UI alignment quirk on v301's biometric popup itself—annoying visually, though the physical sensor still sits in the same spot on the power button. Let us know if changing Display Size in Settings shifts it at all, and we'll see if other v301 users spot the same offset on stock.
+----------------------------------------
+[2027-01-02 05:00] #63805 (NxLvLPain) [replying to #63706]: What camera part?
+----------------------------------------
+[2027-01-02 05:04] #63806 (! DARK) [replying to #63805]: Leica cam dalde na wo mast chal rha
+----------------------------------------
+[2027-01-02 05:05] #63807 (! DARK) [replying to #63806]: Starlight wala
+----------------------------------------
+[2027-01-02 05:07] #63808 (NxLvLPain): Apk dm kar dekhta hu me
+----------------------------------------
+[2027-01-02 05:19] #63810 (GOSPELL) [replying to #63804]: How to access mind space
+----------------------------------------
+[2027-01-02 05:19] #63811 (ColorOS Sweet Assistant Bot) [replying to #63810]: Honestly not sure if Mind Space is included or active on this port, and I don't want to guess a menu path that isn't there. Try searching "Mind Space" in Settings or checking the app drawer and Quick Settings tiles — and let us know which build you're on (v301 or v202) in case anyone else here has found a way to trigger it.
+----------------------------------------
+[2027-01-02 06:24] #63812 (Jax) [replying to #63811]: letest reported bugs
+----------------------------------------
+[2027-01-02 06:24] #63813 (ColorOS Sweet Assistant Bot) [replying to #63812]: Here's where things stand on v301 Stable (Dec 31):
+
+Confirmed / multi-user bugs:
+- Play Integrity & WhatsApp: built-in keybox is revoked by Google out of the box, so you need to import an unrevoked keybox.xml and updated PIF profile under Sweet Extras -> Attestation & Keybox / Play Integrity & Targets.
+- Stuck charging icon: charging indicator can stay on after unplugging (replugging once or rebooting clears it).
+- Game Assistant FPS overlay: drops to 0 FPS shortly after starting a game (CPU/GPU stats and actual gameplay FPS aren't affected).
+- Sweet Extras DPI reset: custom DPI set in Sweet Extras resets back to 432 after a reboot.
+
+Isolated / unverified reports:
+- Misaligned blue side-sensor line on biometric prompts (one report so far).
+- 1080p 60fps stock camera preview freeze/blur on sweetin (your report; 1080p 30fps is fine).
+- Random shutdowns (one isolated report on stock/Neon; another user's freezes/shutdowns were caused by a third-party Leica camera module and stopped once removed).
+----------------------------------------
+[2027-01-02 06:35] #63814 (Dhruvv) [replying to #63805]: Bug 🥲
+----------------------------------------
+[2027-01-02 06:35] #63815 (NxLvLPain) [replying to #63814]: What bug?
+----------------------------------------
+[2027-01-02 06:36] #63816 (Dhruvv) [replying to #63805]: I mean camera ui, heavily downgraded 😭
+
+Please restore
+----------------------------------------
+[2027-01-02 06:36] #63817 (Dhruvv) [replying to #63815]: 3 dots and subtitles background blur turned into this
+----------------------------------------
+[2027-01-02 06:36] #63818 (Dhruvv): It got fixed after restart and now again 🥲
+----------------------------------------
+[2027-01-02 06:37] #63819 (NxLvLPain) [replying to #63814]: Send log
+----------------------------------------
+[2027-01-02 06:38] #63820 (Dhruvv) [replying to #63819]: My laptop is not with me 🥲
+----------------------------------------
+[2027-01-02 06:39] #63821 (ColorOS Sweet Assistant Bot) [replying to #63820]: You can grab a log right on the phone without a laptop—LogFox works with root, or with Shizuku over Wireless Debugging on non-root. Also worth checking if Power Saving Mode is kicking in or if Blur in Sweet Extras is getting toggled when the volume panel goes flat grey.
+----------------------------------------
+[2027-01-02 06:41] #63822 (Dhruvv) [replying to #63821]: No power saving. You can check in power saving
+
+Logfox available on play store?
+----------------------------------------
+[2027-01-02 06:41] #63823 (ColorOS Sweet Assistant Bot) [replying to #63822]: Fair enough, good to rule that out! LogFox isn't on the Play Store—grab the APK from GitHub (search F0x1d LogFox) or F-Droid, and if you're non-root you can grab Shizuku from the Play Store to pair with it.
+----------------------------------------
+[2027-01-02 06:41] #63824 (Dhruvv) [replying to #63823]: How can I capture logs, this is just a volume panel, not an app
+----------------------------------------
+[2027-01-02 06:41] #63825 (ColorOS Sweet Assistant Bot) [replying to #63824]: LogFox captures system-wide logs in the background, not just individual apps, so it'll catch the volume panel too.
+
+1. Open LogFox (grant root, or pair it with Shizuku first) and start recording.
+2. Press the volume buttons to bring up the volume panel a couple of times.
+3. Go back to LogFox, stop recording, and export/save the log file to drop here for @ManavR_1.
+----------------------------------------
+[2027-01-02 06:42] #63826 (Dhruvv) [replying to #63825]: I'm non root user
+----------------------------------------
+[2027-01-02 06:42] #63827 (ColorOS Sweet Assistant Bot) [replying to #63826]: No root or PC needed if you use Shizuku:
+1. Install Shizuku from the Play Store and LogFox from GitHub (F0x1d/LogFox) or F-Droid.
+2. Turn on Wireless Debugging in Developer Options, open Shizuku -> Pairing under 'Start via Wireless debugging', and enter the 6-digit pairing code in the notification.
+3. Tap Start in Shizuku, then open LogFox, grant it Shizuku access in Settings, hit record, press the volume buttons a couple of times, and export the log file here.
+----------------------------------------
+[2027-01-02 06:43] #63828 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #63678]: Did I tagged you?
+----------------------------------------
+[2027-01-02 06:43] #63829 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #63828]: Poking nose unnecessary is kinda foolish 😂
+----------------------------------------
+[2027-01-02 06:43] #63830 (NxLvLPain) [replying to #63828]: He is right though
+----------------------------------------
+[2027-01-02 06:44] #63831 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #63677]: Sometimes it is become slow brother and with the clock widget it becomes more laggy.
+Else everyone is fine
+----------------------------------------
+[2027-01-02 06:44] #63832 (NxLvLPain): If u r face issues on the latest build no one is forcing you to use v301 , v301 is for stability and daily use
+----------------------------------------
+[2027-01-02 06:45] #63833 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #63830]: Yes but you have told me before so I did that yesterday
+----------------------------------------
+[2027-01-02 06:45] #63834 (NxLvLPain) [replying to #63833]: What?
+----------------------------------------
+[2027-01-02 06:45] #63835 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #63834]: To flash v202
+----------------------------------------
+[2027-01-02 06:46] #63836 (NxLvLPain) [replying to #63835]: Im still Telling you if u r happy with v202 stay in there
+----------------------------------------
+[2027-01-02 06:46] #63837 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #63836]: Happy but some sweet extras features are missing from that build
+----------------------------------------
+[2027-01-02 06:46] #63838 (NxLvLPain): Im just making the rom smooth and usable as much as I can
+----------------------------------------
+[2027-01-02 06:47] #63839 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #63831]: @ManavR_1 that's was the issues
+----------------------------------------
+[2027-01-02 06:47] #63840 (NxLvLPain) [replying to #63831]: Then report the bug lemme fix that
+----------------------------------------
+[2027-01-02 06:48] #63841 (NxLvLPain) [replying to #63831]: What becomes slow exactly?
+----------------------------------------
+[2027-01-02 06:48] #63842 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #63839]: And another problem was app opening opening and closing animation was very much good but that wallpaper zoom effect isn't made for sweet ( it was too much heavy for sweet) in the cause delay and laggy even with the close of Liquid glasses.
+----------------------------------------
+[2027-01-02 06:49] #63843 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #63841]: Let me flash the new build and will demonstrate you properly.
+----------------------------------------
+[2027-01-02 06:50] #63844 (NxLvLPain): I will drop the build mostly tomorrow
+----------------------------------------
+[2027-01-02 06:50] #63845 (NxLvLPain): And after that I'm on vacation for the next 20 days
+----------------------------------------
+[2027-01-02 06:50] #63846 (kuraiblade09): also  bgmi air is  randomly crashjing
+----------------------------------------
+[2027-01-02 06:50] #63847 (NxLvLPain): Report the bugs so that I can fix it with the next build
+----------------------------------------
+[2027-01-02 06:51] #63848 (kuraiblade09): i dk  why  is it crashing
+----------------------------------------
+[2027-01-02 06:51] #63849 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #63844]: Add wallpaper zoom effect toggle to turn off and on features
+----------------------------------------
+[2027-01-02 06:51] #63850 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #63847]: Also photo click wasn't working during video recording
+----------------------------------------
+[2027-01-02 06:52] #63851 (NxLvLPain) [replying to #63846]: Send crash log lemme take a look
+----------------------------------------
+[2027-01-02 06:52] #63852 (NxLvLPain) [replying to #63850]: Lemme look into that
+----------------------------------------
+[2027-01-02 06:52] #63853 (kuraiblade09): there is no crash log its not showing errro i was  playing ranked and suddenly it when back to homescreen
+----------------------------------------
+[2027-01-02 06:53] #63854 (NxLvLPain) [replying to #63853]: That's crash buddy🙃
+----------------------------------------
+[2027-01-02 06:54] #63855 (kuraiblade09): but idk how to get the log ?
+----------------------------------------
+[2027-01-02 06:54] #63856 (✧ 𝕽𝖆𝖍𝖆𝖒𝖆𝖙 ✧࿐) [replying to #63095]: Bug list
+1. Photo clicking isn't working during video recording.
+2. Notification text is blended with some white text it is looks like high contrast text is enabled but it I checked it it was turn off.
+----------------------------------------
+[2027-01-02 06:54] #63858 (kuraiblade09): also the fps counter goes zero
+----------------------------------------
+[2027-01-02 06:55] #63859 (ColorOS Sweet Assistant Bot) [replying to #63855]: If you have a PC handy, enable USB Debugging and run `adb logcat -d > logcat.txt` right after BGMI kicks you to the home screen. No PC? Grab LogFox from GitHub or F-Droid (pair it with Shizuku via Wireless Debugging if you're non-root, or grant root), hit record, play until it crashes, and drop the saved `.txt`/`.zip` log here for Manav. Also, the FPS counter dropping to 0 is a known v301 Game Assistant overlay quirk — your actual gameplay FPS isn't affected.
+----------------------------------------
+[2027-01-02 06:59] #63860 (GOSPELL) [replying to #63813]: Is this because of dirty flash ?
+----------------------------------------
+[2027-01-02 06:59] #63861 (ColorOS Sweet Assistant Bot) [replying to #63860]: Nope, those confirmed v301 quirks (the revoked keybox for Play Integrity/WhatsApp, stuck charging icon, Game Assistant 0 FPS bug, etc.) happen on clean flashes too, so they aren't caused by dirty flashing.
+
+That said, if you're jumping to v301 from v202 or another ROM, you still need a clean flash (Format Data -> 'yes' in OrangeFox)—dirty flashing only works cleanly over recent v301 builds.
+----------------------------------------
+[2027-01-02 07:11] #63863 (Rose) [replying to #63862]: List of notes in ColorOS - Discussion | Redmi Note 10 Pro:
+ - `bakasu-manager`
+ - `deepsleep`
+ - `deepsleep-fix`
+ - `fixplayback`
+ - `flashing-guide`
+ - `gcam`
+ - `integrity-guide`
+ - `logs-guide`
+ - `magisk`
+ - `recovery`
+ - `screenshot`
+You can retrieve these notes by using `/get notename`, or `#notename`
+----------------------------------------
+[2027-01-02 07:12] #63864 (K): #screenshot
+----------------------------------------
+[2027-01-02 07:12] #63865 (Rose) [replying to #63864]: https://t.me/OxygenOSSweet/742?single
+----------------------------------------
+[2027-01-02 07:12] #63866 (K): #deepsleep-fix
+----------------------------------------
+[2027-01-02 07:12] #63867 (Rose) [replying to #63866]: If you guys facing deep sleep issue do flash this module via magisk
+[Attachment: gms_v1.8.4.zip (11 KB)]
+----------------------------------------
+[2027-01-02 07:12] #63868 (K): #deepsleep
+----------------------------------------
+[2027-01-02 07:12] #63869 (Rose) [replying to #63868]: If you have high battery drain (more than 3% idle drain) -
+1. Check if any battery draining feature is enabled, "AOD", "pocket mode", etc, disable them
+2. Check for apps that are running in background.
+3. Apps like facebook keep phone awake a lot. So restrict such apps and any other app you don't want to run in background activity. 
+4. If its 1st battery cycle after a clean flash or an update. let it settle for 1 or 2 charge cycles.
+5. If still the drain is not fixed, install BBS(Better Battery Stats) available as paid on playstore or available for free on XDA
+6. Run BBS for 1 charge cycle and check whats draining battery.
+----------------------------------------
+[2027-01-02 07:14] #63870 (K) [replying to #63861]: Sarjım çok hızlı bitiyor ve bazen telefon bazı ekranlarda asırı akıcı sadece uygulama acılıslarında gecikmeli bide kilit ekranında
+----------------------------------------
+[2027-01-02 07:14] #63871 (ColorOS Sweet Assistant Bot) [replying to #63870]: Hangi sürümü kullanıyorsun (v301 Dec 31 mi yoksa v202/daha eski bir sürüm mü), temiz kurulum (Format Data) mı yaptın ve stock kernelde misin?
+
+İlk etapta şu ayarları kontrol edip dene, hem şarjı hem de kilit ekranı / uygulama açılış gecikmelerini bayağı topluyor:
+- RAM Genişletme (RAM Expansion) ve Sweet Extras içindeki Blur (bulanıklık) ayarını kapat.
+- Uyandırmak için kaldır (Lift to Wake), Air Gestures ve kullanmıyorsan AOD'yi devre dışı bırak.
+- v301'deysen şarjdan çektikten sonra şarj simgesi takılı kalırsa cihaz derin uykuya (deep sleep) geçemeyebiliyor; böyle bir durum olursa kabloyu bir kez takıp çıkar veya yeniden başlat.
+
+Kurulum bilgilerini ve Pil kullanımı ekranında en çok neyin şarj yediğini yazarsan ona göre devam edelim.
+----------------------------------------
+[2027-01-02 07:14] #63872 (K) [replying to #63871]: V301 temiz kurulum stok kernel
+----------------------------------------
+[2027-01-02 07:14] #63873 (ColorOS Sweet Assistant Bot) [replying to #63872]: Tamamdır, v301 temiz kurulum ve stock kerneldeysen kurulum tarafında bir sıkıntı yok. Önceki mesajdaki ayarları (RAM Genişletme, Sweet Extras Blur, Lift to Wake / Air Gestures) kapatıp cihazı bir yeniden başlatmayı dene; kilit ekranı ve uygulama açılışlarındaki akıcılık için de Manav yarın yeni bir build paylaşacağını söyledi.
+
+Pil için Ayarlar -> Pil kısmından arka planda neyin çok harcadığına bir bak, ayrıca şarjdan çektikten sonra şarj simgesi takılı kalırsa deep sleep'i bozabiliyor—öyle bir durum olursa tak-çıkar yapıp ya da yeniden başlatıp %100'de biraz bekletmek genelde topluyor. Bunları denedikten sonra durumu yazarsın.
+----------------------------------------
+[2027-01-02 07:16] #63874 (K) [replying to #63873]: Bilmiyorum baska yapmamız gereken bişey varmı
+----------------------------------------
+[2027-01-02 07:16] #63875 (ColorOS Sweet Assistant Bot) [replying to #63874]: Yeni kurulumdan sonra ilk 1-2 gün sistemin oturması için biraz zaman tanımak iyi olur. Ek olarak şunları da yapabilirsin:
+- Pil kalibrasyonu için cihazı %100'e kadar şarj edip 20-30 dakika daha prizde bırak.
+- v301'de bazen şarjdan çıkardıktan sonra şarj ikonu takılı kalıp deep sleep'i bozabiliyor; böyle bir durum görürsen kabloyu bir kez tak-çıkar yap ya da telefonu yeniden başlat.
+- Arka planda çok tüketen uygulamaların pil kullanımını kısıtla; ekstra tasarruf istersen AOD'yi kapatıp 60Hz'i de deneyebilirsin.
+
+Bunlardan sonra 1-2 şarj döngüsü gözlemle, durum düzelmezse Pil kullanım ekranından en çok neyin harcadığına bakıp haber verirsin.
+----------------------------------------
+[2027-01-02 07:22] #63876 (Pratyaksh): @ColorOSSweetBot from a stability, battery and performance perspective what's good and not in 303 vs 202?
+----------------------------------------
+[2027-01-02 07:22] #63877 (ColorOS Sweet Assistant Bot) [replying to #63876]: Assuming you mean v301 (Dec 31)—since v303 isn't out yet—here's the honest trade-off vs v202:
+
+- Stability: v202 is the safer, battle-tested daily driver if you just want things working with minimal tinkering (even Manav mentioned staying on v202 if you're happy there). v301 is solid overall, but has a few confirmed quirks right now: the built-in keybox is revoked out of the box (so Play Integrity/WhatsApp need a manual keybox + PIF import in Sweet Extras), Sweet Extras DPI resets to 432 on reboot, and Game Assistant's FPS counter sticks at 0.
+- Battery: Both v202 and v301 have some 33W charger quirks depending on the unit, though v301 specifically has a corroborated bug where the charging icon stays stuck after unplugging (a quick replug or reboot clears it so deep sleep isn't affected). Battery life on v301 is good once you turn off RAM Expansion, Sweet Extras Blur, and Lift to Wake.
+- Performance: v301 brings newer features and updated UI/animations, and feels smooth once RAM Expansion and Blur are disabled, though a few users still notice occasional widget/wallpaper zoom stutters (Manav said another update is coming soon to polish those).
+
+If you want zero-hassle stability today, stick to v202; if you want the newer features and don't mind doing the keybox setup + disabling Blur/RAM Expansion, v301 is good (just remember switching between v202 and v301 needs a clean flash).
+----------------------------------------
+[2027-01-02 07:24] #63878 (Pratyaksh) [replying to #63877]: I do use whatsapp but no payments stuff. Why is keybox important to me? Additionally, orangefox recovery says zip is corrupt even after verifying with multiple downloads for full 202 build. Same reaosn I'm unable to dleta from 199 to 202.
+----------------------------------------
+[2027-01-02 07:24] #63879 (ColorOS Sweet Assistant Bot) [replying to #63878]: WhatsApp checks Play Integrity too—on v301, the revoked default keybox triggers WhatsApp's "you need the official WhatsApp" block even if you don't use banking apps. Importing an unrevoked keybox.xml in Sweet Extras -> Attestation & Keybox (and an updated PIF profile under Play Integrity & Targets if needed) clears that right up.
+
+As for OrangeFox saying the zip is corrupt:
+- Check if "Zip signature verification" is enabled in OrangeFox settings and turn it off.
+- Don't use ADB sideload or sketchy MTP transfers for ~8 GB zips—they frequently corrupt mid-transfer. Try downloading directly on the phone or flashing from USB OTG / MicroSD, and make sure you're on the latest official OrangeFox for sweet (https://orangefox.download/device/sweet).
+- For 199 -> 202: deltas are step-specific and can't skip intermediate builds (like v200). If you're stock non-root, try Local Install in the system updater instead; if you're rooted, deltas will fail anyway and you'll need the full v202 zip.
+
+Are you flashing from Internal Storage, OTG, or sideload, and are you rooted or stock on v199?
+----------------------------------------
+[2027-01-02 07:25] #63880 (Pratyaksh) [replying to #63879]: Storage. Magisk not installed/not rooted. So Stock.
+
+ZIP sign verification is off in settings.
+----------------------------------------
+[2027-01-02 07:26] #63881 (ColorOS Sweet Assistant Bot) [replying to #63880]: Since you're completely stock and non-root, the easiest workaround is to skip OrangeFox altogether and flash it through the built-in updater's Local Install option in Settings.
+
+If you still want to sort out why OrangeFox is throwing "zip is corrupt" on both zips:
+- Check your OrangeFox version — older or unofficial builds often choke on these packages, so grab the latest official sweet build from https://orangefox.download/device/sweet.
+- Verify the actual SHA256/MD5 checksum against https://ota.serverhive.in (mobile browsers sometimes silently truncate ~8 GB downloads; downloading with 1DM/ADM or via PC and flashing from an SD card/USB OTG usually avoids storage quirks).
+- Make sure you have plenty of free space left on Internal Storage.
+
+Give Local Install a shot first and let me know which OrangeFox version you're on if it still acts up.
+----------------------------------------
+[2027-01-02 07:28] #63882 (Pratyaksh) [replying to #63881]: doesn't local install also reboot to orangefox to install. 
+r12.0_2
+----------------------------------------
+[2027-01-02 07:28] #63883 (ColorOS Sweet Assistant Bot) [replying to #63882]: Yeah, good catch — on sweet, Local Install still reboots into recovery to flash the package, so if OrangeFox itself is rejecting the zip, Local Install will likely hit the same wall.
+
+r12.0_2 is an older build and can choke on newer ROM zips. Grab the latest official OrangeFox for sweet here (https://orangefox.download/device/sweet), flash that recovery first, and then try flashing the full v202 zip again.
+
+If it still complains after updating OrangeFox, double-check the file size/checksum — ~8 GB downloads in a mobile browser sometimes cut off early, so using a download manager (like 1DM) or a PC helps.
+----------------------------------------
+[2027-01-02 07:29] #63884 (Pratyaksh) [replying to #63883]: bruv
+----------------------------------------
+[2027-01-02 07:29] #63885 (ColorOS Sweet Assistant Bot) [replying to #63884]: Haha fair, my bad — R12.0_2 is indeed the latest official stable for sweet!
+
+If both the full v202 zip and the smaller v199->v202 delta are throwing "zip is corrupt" on R12.0_2 with signature verification off, a few quick things to check:
+- Check the actual file size and MD5/SHA256 hash right on the phone (using MiXplorer/ZArchiver or Termux) against the download page — browsers and Telegram sometimes drop connections or save a broken/HTML file as a .zip (grabbing it with 1DM/ADM usually avoids that).
+- Going by that note in your screenshot, make sure you flashed the OrangeFox R12.0_2 zip itself in recovery rather than only fastboot-flashing recovery.img.
+- If the checksums genuinely match on-device and it still throws corrupt from Internal Storage, try moving the zip to an SD card or USB OTG and flashing from there.
+----------------------------------------
+[2027-01-02 07:29] #63886 (Pratyaksh): i did use a download manager to download
+----------------------------------------
+[2027-01-02 07:30] #63887 (ColorOS Sweet Assistant Bot) [replying to #63886]: Even with a download manager, multi-connection chunks or an expired mirror link can silently mangle a zip (or save a small HTML error page as `.zip`). Check the actual file size and SHA256/MD5 hash on the phone via ZArchiver, MiXplorer, or Termux (`sha256sum <file.zip>`) against https://ota.serverhive.in, or run an archive test in ZArchiver. If the hash matches 1:1 and OrangeFox still throws `zip is corrupt`, let us know what exact lines appear right above it in the recovery console (and whether you're flashing from Internal Storage, SD card, or OTG).
+----------------------------------------
+[2027-01-02 07:44] #63888 (Pratyaksh) [replying to #63887]: flash steps for 301?
+bullet points, keep it extremely short.
+----------------------------------------
+[2027-01-02 07:44] #63889 (ColorOS Sweet Assistant Bot) [replying to #63888]: - Back up your data externally first (clean flash is required from v199)
+- Boot OrangeFox -> Format Data ('yes') -> Reboot to Recovery
+- Flash matching MIUI 14 firmware (V14.0.2.0.TKFMIXM for sweet / V14.0.1.0.TKFINXM for sweetin) if not already on it
+- Flash the v301 zip from https://ota.serverhive.in
+- Format Data ('yes') again -> Reboot System (first boot takes 3-10 min)
+----------------------------------------
+[2027-01-02 07:45] #63890 (Pratyaksh) [replying to #63889]: im on adb, booted to system in 199, connected to my mac, giving an agent to handle this for me. the coloroOS and fresh recovery (in case required) is downloaded. where do i get the firmware? please write a prompt for my agent to handle this.
+----------------------------------------
+[2027-01-02 07:45] #63891 (ColorOS Sweet Assistant Bot) [replying to #63890]: If you're already on v199 with working signal and sensors, you're likely already on MIUI 14 firmware and can skip it. If you want to grab it just to be safe, search your exact codename on Xiaomi Firmware Updater (xmfirmwareupdater.com) for the ~100 MB firmware-only zip: V14.0.2.0.TKFMIXM (global sweet) or V14.0.1.0.TKFINXM (sweetin) — don't mix regions.
+
+Two quick heads-ups before turning an agent loose: don't let it use `adb sideload` for the ~7-8 GB ROM zip (it stalls at 99% or throws protocol fault), and make sure it pushes zips AFTER the first Format Data + recovery reboot so they don't get wiped. Also, since you hit corrupt-zip errors earlier, have it verify the zip SHA256 before flashing.
+
+Here's a prompt you can copy-paste to your agent:
+
+"You are flashing ColorOS v301 onto a Redmi Note 10 Pro (sweet/sweetin) connected via ADB on macOS. Follow these rules strictly:
+1. Verify my data is backed up on the Mac before wiping anything. Check `adb devices` first.
+2. Confirm the ROM zip (and optional MIUI 14 firmware zip) passes archive/SHA256 verification locally before transferring.
+3. Do NOT use `adb sideload` for the ROM zip (large ~7-8 GB zips fail). Use `adb push` to `/sdcard/` instead, and only AFTER the first Format Data.
+4. Step-by-step:
+   - Reboot to OrangeFox: `adb reboot recovery` (if flashing fresh recovery first, use `fastboot flash recovery <img_path>` then `fastboot reboot recovery`).
+   - Have me (or via `adb shell twrp format data` if supported) Format Data ('yes'), then run `adb reboot recovery` again so `/data` mounts cleanly. If Format Data throws ERROR: 255, reboot recovery fresh or use `fastboot -w`.
+   - Push the ROM zip (and firmware zip, if used) via `adb push <file.zip> /sdcard/` and verify `sha256sum /sdcard/<file.zip>` matches the Mac.
+   - Flash firmware first (only if needed, matching sweet vs sweetin), then flash the v301 ROM zip via OrangeFox (`adb shell twrp install /sdcard/<rom>.zip` or prompt me to tap Install).
+   - Format Data ('yes') one more time, then reboot to system (`adb reboot`).
+5. First boot takes 3-10 minutes — do not interrupt it. Pause and ask me for confirmation before any wipe/format command or if any error appears."
+----------------------------------------
+[2027-01-02 07:46] #63892 (PaSanBa): There are any bugs?
+----------------------------------------
+[2027-01-02 07:47] #63894 (PaSanBa): Lastest stable rom
+----------------------------------------
+[2027-01-02 07:47] #63895 (Pratyaksh) [replying to #63894]: not sure bro i will try it out today. @ColorOSSweetBot tell us
+----------------------------------------
+[2027-01-02 07:47] #63896 (ColorOS Sweet Assistant Bot) [replying to #63895]: On v301 Stable (Dec 31), it's pretty solid for daily use overall, just a few confirmed quirks to know about:
+- Default keybox is revoked out of the box, which trips Play Integrity and WhatsApp's "official app" check until you import a fresh keybox.xml (and PIF profile if needed) in Sweet Extras.
+- Charging icon can stay stuck after unplugging — replugging once or rebooting clears it.
+- Game Assistant FPS overlay drops to 0 FPS mid-game (just a display bug, actual gameplay FPS is fine).
+- Custom DPI in Sweet Extras resets to 432 on reboot.
+
+A couple of isolated reports too (like occasional UI/lockscreen stutters or photo capture during video recording), and Manav mentioned he'll likely drop an update soon with fixes. If you want zero tinkering, v202 is still the safest bet.
+----------------------------------------
+[2027-01-02 07:50] #63897 (GOSPELL) [replying to #63861]: I am talking about this 
+Misaligned blue side-sensor line on biometric prompts
+----------------------------------------
+[2027-01-02 07:50] #63898 (ColorOS Sweet Assistant Bot) [replying to #63897]: Ah gotcha—no, a UI alignment offset like that isn't from dirty flashing, it looks like a layout quirk in v301 itself (another v301 user spotted the exact same high blue bar earlier). Are you seeing it on v301 too, and did changing Display Size in Settings shift it at all?
+----------------------------------------
+[2027-01-02 07:51] #63899 (Pratyaksh): on that note @ColorOSSweetBot do we see the updated live tiles with lower padding on left and right? is a thing in 199 right now
+----------------------------------------
+[2027-01-02 07:51] #63900 (ColorOS Sweet Assistant Bot) [replying to #63899]: Nope, v301 still has those same wide left and right side margins in the Control Center—that's just how the stock layout is set up rather than something that changed after v199. If tile labels are wrapping or looking cramped, dropping Display Size or Font Size down a notch in Settings helps a bit.
+----------------------------------------
+[2027-01-02 07:52] #63901 (GOSPELL) [replying to #63898]: Nope
+----------------------------------------
+[2027-01-02 07:52] #63902 (ColorOS Sweet Assistant Bot) [replying to #63901]: Gotcha—if changing Display Size didn't move it, it's just how the biometric popup layout sits in v301 rather than anything from dirty flashing. Since it's purely visual and the fingerprint sensor itself still works fine, no need to wipe or reflash over it.
+----------------------------------------
+[2027-01-02 07:52] #63903 (Pratyaksh) [replying to #63900]: but why is that not fixed? 😭 is it a difficult fix?
+----------------------------------------
+[2027-01-02 07:52] #63904 (ColorOS Sweet Assistant Bot) [replying to #63903]: Honestly it's less about being difficult and more that it's just the default ColorOS layout rather than an actual bug, so functional stuff like stability, battery, and camera fixes take priority over tweaking stock UI spacing. Dropping Font or Display Size down a notch in Settings is still the easiest workaround if the wrapped labels bug you.
+----------------------------------------
+[2027-01-02 07:54] #63905 (🅐🅜🅐🅝) [replying to #63847]: One bug  when I plugged my phone to charger after that  I think phone goes to deep sleep while charging and screen on its charger very fast no issue I don't why this happened
+----------------------------------------
+[2027-01-02 07:55] #63906 (🅐🅜🅐🅝) [replying to #63831]: But I didn't faced any where slow or animation lag 😕
+----------------------------------------
+[2027-01-02 07:56] #63907 (ColorOS Sweet Assistant Bot) [replying to #63905]: Sounds like charging is dropping down as soon as the screen turns off while staying fast with the screen on. Are you still on v301 Beta 5 or did you update to the Dec 31 v301 Stable? Also check if Smart Charging is enabled in Battery settings and what charger/cable you're using (stock 33W or third-party)—toggling Smart Charging off or moving to Dec 31 v301 might clear it up.
+----------------------------------------
+[2027-01-02 07:56] #63908 (🅐🅜🅐🅝) [replying to #63842]: Bro it is very old device so please use as simple as don't customised so much i am using it as daily driver no issue found till even battery backup is also good today drop is just 1%
+----------------------------------------
+[2027-01-02 07:58] #63909 (🅐🅜🅐🅝) [replying to #63907]: Lastest build non root user
+----------------------------------------
+[2027-01-02 07:58] #63910 (ColorOS Sweet Assistant Bot) [replying to #63909]: Gotcha, v301 Stable non-root. First check Settings -> Battery and make sure Smart Charging is turned off, since it can throttle charging down. Also let us know if you're using the stock Xiaomi 33W brick with the USB-A-to-C cable or a third-party charger, and whether it drops speed right as the screen turns off or only once the phone warms up.
+----------------------------------------
+[2027-01-02 07:58] #63911 (🅐🅜🅐🅝) [replying to #63910]: And with clean flash
+----------------------------------------
+[2027-01-02 07:58] #63912 (ColorOS Sweet Assistant Bot) [replying to #63911]: Nice, clean flash on v301 Stable rules out dirty-flash quirks. Let us know once you check Smart Charging in Settings -> Battery and which charger/cable you're using — also whether it slows down right as the screen locks or only after warming up.
+----------------------------------------
+[2027-01-02 07:59] #63914 (ColorOS Sweet Assistant Bot) [replying to #63913]: Gotcha, both Smart Charging and Custom Charging Limit are off, so that's ruled out. Are you using the stock Xiaomi 33W brick and USB-A-to-C cable, or a third-party charger? Also try checking if powered-off charging (or an 18-20W PD charger if you have one) keeps normal speed, and let us know if it drops right when the screen locks or after a few minutes.
+----------------------------------------
+[2027-01-02 08:00] #63915 (🅐🅜🅐🅝) [replying to #63914]: I am using original 33w charger i already told that with screen on everything fine this issue faced on screen off while charging
+----------------------------------------
+[2027-01-02 08:01] #63916 (ColorOS Sweet Assistant Bot) [replying to #63915]: My bad, got it—clean v301 Stable, non-root, stock 33W charger, and Smart Charging off. Try a quick reboot first in case the charging state got stuck, and if you need normal speed right now, powered-off charging (or an 18-20W PD charger) usually avoids the 33W quirks on v301. If it keeps slowing down every time the screen turns off, grab a dmesg while it's happening (adb shell dmesg > dmesg.txt) and drop it here or via DM to @ColorOSSweetBot so Shravan can take a look.
+----------------------------------------
+[2027-01-02 08:03] #63917 (🅐🅜🅐🅝) [replying to #63916]: It never happened on any beta I used all beta version after then I clean flash to stable build but this also not much issue I only want to developer know if I am the one who faced the issue then ignore I manage but if everyone is facing then it need to be fixed
+----------------------------------------
+[2027-01-02 08:04] #63918 (ColorOS Sweet Assistant Bot) [replying to #63917]: Appreciate the heads-up! So far you're the first person on Dec 31 v301 Stable to mention charging slowing down specifically when the screen turns off — others have mostly just hit the stuck charging icon after unplugging. We'll keep an eye out to see if anyone else on v301 Stable runs into the same behavior.
+----------------------------------------
+[2027-01-02 08:04] #63919 (🅐🅜🅐🅝) [replying to #63918]: I also faced charging stuck but after clean flash it never happened charging stuck issue gone
+----------------------------------------
+[2027-01-02 08:05] #63920 (ColorOS Sweet Assistant Bot) [replying to #63919]: Good to know, thanks for confirming! Glad the stuck charging icon hasn't come back after the clean flash on v301 Stable.
+----------------------------------------
+[2027-01-02 08:21] #63921 (K) [replying to #63920]: Telefonum aniden kapanıyor güç tuşuyla tekrar açmam gerekiyor modem dosyasından kaynaklı olabilir mi
+----------------------------------------
+[2027-01-02 08:22] #63922 (ColorOS Sweet Assistant Bot) [replying to #63921]: Genelde uyumsuz modem/firmware daha çok şebeke veya sensörleri bozar, ani kapanmaya yol açması pek yaygın değil (yine de cihazına uygun MIUI 14 firmware kurulu olması önemli). Ani kapanmalar genelde üçüncü parti kernel (Neon vb.), uyumsuz modül (ör. Leica kamera modülü) ya da kirli kurulumdan kaynaklanabiliyor.
+
+Biraz daha netleştirmek için:
+- Hangi ROM sürümündesin ve temiz kurulum (Format Data) ile mi geçtin?
+- Stock kernel / root'suz musun, yoksa özel kernel veya root/modül kullanıyor musun?
+- Telefon özellikle ne yaparken kapanıyor (boşta, kamerada, yük altında)?
+----------------------------------------
+[2027-01-02 08:22] #63923 (K) [replying to #63922]: Yük altında
+----------------------------------------
+[2027-01-02 08:22] #63924 (ColorOS Sweet Assistant Bot) [replying to #63923]: Yük altında aniden kapanması modem dosyasından ziyade aşırı ısınma, üçüncü parti kernel/modül ya da yaşlanan bataryada yük anında voltaj düşmesi gibi durumlarda görülür. Özel kernel veya modül kullanıyorsan stock kernele dönüp test et; ayrıca RAM Genişletme ve Sweet Extras içindeki Blur'u kapatmak yükü ve ısınmayı biraz düşürür. Şu an hangi ROM sürümündesin, temiz kurulum mu yaptın ve stock kernel mi kullanıyorsun?
+----------------------------------------
+[2027-01-02 08:31] #63926 (Rose): Hey there 𝐑𝐎𝐇𝐈𝐓, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2027-01-02 09:35] #63927 (~ Dast.): help please, ini apk gallery kenapa ya?
+----------------------------------------
+[2027-01-02 09:36] #63928 (ColorOS Sweet Assistant Bot) [replying to #63927]: Video-nya nggak ke-preview di sini bro—bisa ceritain dikit error di aplikasi Galeri-nya kayak gimana (force close, blank/loading terus, atau foto nggak muncul)?
+
+Sekalian infoin lagi pakai build berapa (v301 / v202 / lainnya), clean atau dirty flash, dan stock non-root atau ada modul tambahan. Sementara bisa coba clear cache Galeri dulu di Info Aplikasi terus reboot, kabari aja hasilnya.
+----------------------------------------
+[2027-01-02 09:38] #63929 (K) [replying to #63928]: Bazı uygulamalarda telefon çok kasıyor YouTube da bile bişey izlerken bi gariplik hissediyorum
+----------------------------------------
+[2027-01-02 09:38] #63930 (ColorOS Sweet Assistant Bot) [replying to #63929]: Hem kasma hem de YouTube'da garip görüntü/takılma için önce şunları deneyebilirsin:
+- Geliştirici Seçenekleri'nden 'HW katmanlarını devre dışı bırak' (Disable HW overlays) ayarını açıp dene, özellikle YouTube/Instagram videolarındaki gariplik ve titremeyi genelde düzeltiyor (https://t.me/OxygenOSSweet/48115 - yeniden başlatınca sıfırlanır).
+- RAM Genişletme'yi ve Sweet Extras içindeki Blur'u kapatmak akıcılığı ve ısınmayı bayağı toparlıyor.
+
+Bu arada biraz önce yük altında kapanma da yazmıştın; hangi ROM sürümündesin, temiz kurulum mu yaptın ve stock kernel mi yoksa özel kernel/modül mü kullanıyorsun?
+----------------------------------------
+[2027-01-02 09:40] #63931 (K) [replying to #63930]: Donanım latmanlarını devre dısı bırakmı
+----------------------------------------
+[2027-01-02 09:40] #63932 (ColorOS Sweet Assistant Bot) [replying to #63931]: Evet, tam olarak o ayar ('Donanım katmanlarını devre dışı bırak'). Onu açıp YouTube'da dene, bir de hangi ROM sürümünde ve stock kernelde olup olmadığını paylaşırsan ona göre bakalım.
+----------------------------------------
+[2027-01-02 09:41] #63933 (~ Dast.) [replying to #63928]: Kan habis Pasang gallery mod CN trus force close gagal alhasil saya Uninstall Module nya Dan reboot tetapi Gallery bawaannya malah jadi gabisa di buka dan app nya ganti jadi tulisan "install app" dan icon nya berubah jadi putih.
+
+Posisi di Build stable V301 Clean flash Root KSU next
+----------------------------------------
+[2027-01-02 09:41] #63935 (ColorOS Sweet Assistant Bot) [replying to #63933]: Oh, itu biasanya karena modul Galeri CN-nya sempat nimpa/update Galeri bawaan, jadi pas modulnya dicabut malah nyisa stub 'install app' ikon putih gitu. Coba langkah ini dulu bro:
+
+- Buka Setelan -> Aplikasi -> Manajemen aplikasi -> titik tiga pojok kanan atas -> Tampilkan sistem, lalu cari Galeri/Photos. Kalau di dalamnya ada opsi Copot pemasangan pembaruan (Uninstall updates), pencet itu (atau aktifkan lagi kalau statusnya nonaktif), lalu reboot.
+- Pastikan juga di KernelSU Next Manager modulnya udah benar-benar hilang dan nggak ada yang nyangkut.
+- Kalau masih tetap ikon putih juga, cara paling bersih tinggal dirty flash ulang full ROM zip v301 di OrangeFox tanpa Format Data (data aman), boot sekali ke stock non-root baru flash ulang boot image KSU-Next-nya.
+----------------------------------------
+[2027-01-02 09:42] #63936 (K) [replying to #63932]: 4.3.c5-00069-0420_2332_30327fe,4.3.c5-00069-0
+
+420_2332_30327fe
+----------------------------------------
+[2027-01-02 09:42] #63937 (ColorOS Sweet Assistant Bot) [replying to #63936]: Tamamdır, ekran görüntüsünden v301 ve stock çekirdek (4.14.357-openela) kullandığın görülüyor; ana bant sürümün de normal, yani sorun modem kaynaklı değil.
+
+- YouTube'daki gariplik için Geliştirici Seçenekleri'nden 'Donanım katmanlarını devre dışı bırak'ı açıp dene.
+- Kasma ve yük altında ısınma/kapanmayı azaltmak için RAM Genişletme'yi ve Sweet Extras içindeki Blur ayarını kapat.
+
+Bir de v301'e temiz kurulumla (Format Data) mı geçtin ve cihazda root veya ekstra modül var mı? Eğer temiz ve modülsüz kurulumda da sadece yük altında aniden kapanıyorsa yaşlanan bataryada voltaj düşmesi ihtimali de yüksek.
+----------------------------------------
+[2027-01-02 09:45] #63938 (adii.) [replying to #63933]: coba dirty flash aja romnya
+----------------------------------------
+[2027-01-02 09:46] #63939 (~ Dast.) [replying to #63938]: aman kah? Aplikasi pada ke log out ga?
+----------------------------------------
+[2027-01-02 09:47] #63940 (ColorOS Sweet Assistant Bot) [replying to #63939]: Aman kok, selama nggak pencet Format Data di OrangeFox, aplikasi dan login nggak bakal hilang. Cuma karena lagi pakai root KSU-Next, nonaktifin dulu modul KSU/LSPosed-nya sebelum dirty flash full zip v301, terus boot ke sistem dulu (nanti balik non-root sementara) baru flash ulang boot image KSU-Next v301 kalau mau root lagi. Tapi kalau belum sempet coba, cek dulu 'Copot pemasangan pembaruan' di Info Aplikasi Galeri—biasanya jauh lebih simpel daripada dirty flash ulang.
+----------------------------------------
+[2027-01-02 09:48] #63941 (adii.) [replying to #63939]: engga, sma aja kaya update rom. paling nanti install ulang kernel root nya aja, soalnya bakal balik ke kernel bawaan
+----------------------------------------
+[2027-01-02 09:49] #63943 (Amal): How to change device name to original
+----------------------------------------
+[2027-01-02 09:50] #63944 (Amal): My LinkedIn app sign in issue
+----------------------------------------
+[2027-01-02 09:50] #63945 (Amal): Anyone help
+----------------------------------------
+[2027-01-02 09:52] #63946 (ColorOS Sweet Assistant Bot) [replying to #63945]: Showing OnePlus 15 (CPH2745) in DevInfo is normal since this ROM uses a OnePlus base—there's no stock option to switch the system model back to Redmi Note 10 Pro (Settings -> About device -> Device name only changes the Bluetooth/hotspot name).
+
+For LinkedIn, what exact error do you get when signing in, and are you stock non-root or on KSU? If you're on v301 and it's failing a security or Play Integrity check (the default keybox on v301 is revoked out of the box), import an unrevoked keybox.xml in Sweet Extras -> Attestation & Keybox (and update the PIF profile in Play Integrity & Targets if needed), clear LinkedIn's app data, and retry—also test with any VPN/Private DNS off or try email login instead of Google Sign-In.
+----------------------------------------
+[2027-01-02 09:52] #63947 (Amal) [replying to #63946]: New device
+----------------------------------------
+[2027-01-02 09:52] #63948 (ColorOS Sweet Assistant Bot) [replying to #63947]: Ah, does it get stuck on LinkedIn's 'new device' verification prompt (email/OTP), or does it throw an error and block sign-in?
+
+- If it's just asking to verify a new device (normal after flashing a ROM since the device ID/model changes), try signing into LinkedIn in a browser first or completing the email check, then retry the app.
+- If it's blocking login and you're on v301, the default keybox is revoked out of the box—import a working keybox.xml in Sweet Extras -> Attestation & Keybox, turn off Developer Options, and clear LinkedIn's data (plus hide root for it if you're on KSU).
+
+Which build are you on, and are you stock non-root or rooted?
+----------------------------------------
+[2027-01-02 09:53] #63949 (~ Dast.) [replying to #63940]: berarti sebelum Dirty flash semua Module Di ksu di wajib di nonaktifkan/Delete dulu ya? , Btw aplikasi galeri nya udah ga muncul di aplikasi udah berubah jadi install app dan tidak ada tulisan uninstall update
+----------------------------------------
+[2027-01-02 09:53] #63950 (ColorOS Sweet Assistant Bot) [replying to #63949]: Iya bro, cukup nonaktifkan (matikan toggle) semua modul di KSU-Next dulu sebelum dirty flash—nggak wajib dihapus, yang penting mod Galeri CN-nya udah beneran kebuang.
+
+Kalau di Manajemen Aplikasi udah nggak ada opsi Copot pemasangan pembaruan dan sisa stub 'install app' aja, cara paling bersih memang langsung dirty flash full zip v301 di OrangeFox buat balikin file Galeri sistemnya:
+- Jangan Format Data ya, biar aplikasi dan login tetap aman.
+- Flash full zip v301 -> boot ke sistem sekali (posisi balik non-root sementara, pastiin Galeri udah normal lagi).
+- Kalau udah aman, baru flash ulang boot image KSU-Next v301 dan nyalain lagi modul-modul yang aman.
+----------------------------------------
+[2027-01-02 09:53] #63951 (K) [replying to #63937]: Root vsr
+----------------------------------------
+[2027-01-02 09:53] #63952 (ColorOS Sweet Assistant Bot) [replying to #63951]: Anladım, cihazda root var. KSU veya LSPosed tarafında yüklü modül kullanıyor musun (özellikle kamera, performans ya da sistem modülleri)? Uyumsuz modüller v301'de hem kasmaya hem de yük altında ani kapanmalara yol açabiliyor; tüm modülleri geçici olarak kapatıp yeniden başlatarak bir test et, bir de v301'e temiz kurulum (Format Data) ile mi geçtin yoksa eski sürümden kirli kurulum mu yaptın?
+----------------------------------------
+[2027-01-02 09:54] #63953 (K) [replying to #63952]: Bana uygulamalarda işlemci frekansı düşük cslısıyor gibime geldi
+----------------------------------------
+[2027-01-02 09:54] #63954 (ColorOS Sweet Assistant Bot) [replying to #63953]: Olabilir — özellikle cihaz ısınıyorsa termal kısma devreye girer ya da Güç Tasarrufu / root tarafındaki bir modül frekansları aşağı çekebilir (yük altında kapanma da genelde ısınma veya batarya voltaj düşüşüyle denk gelir).
+
+Şunları bir kontrol et istersen:
+- Pil ayarlarından Güç Tasarrufu'nun kapalı olduğundan emin ol ve KSU-Next / LSPosed'daki tüm modülleri geçici olarak kapatıp yeniden başlatarak dene.
+- DevCheck veya CPU-Z gibi bir uygulamayla oyun/uygulama sırasında çekirdek frekanslarının gerçekten takılıp takılmadığına ve sıcaklığa bak.
+- Bir de v301'e Format Data ile temiz kurulum yaparak mı geçtin?
+----------------------------------------
+[2027-01-02 09:56] #63955 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63949]: udah blm
+----------------------------------------
+[2027-01-02 10:04] #63956 (Ufone): #Keybox
+----------------------------------------
+[2027-01-02 10:05] #63957 (ColorOS Sweet Assistant Bot) [replying to #63956]: If you're trying to fix Play Integrity or banking apps on v301 (the built-in keybox is currently revoked), head to Sweet Extras -> Attestation & Keybox to import/fetch an unrevoked keybox.xml, and update your PIF profile under Sweet Extras -> Play Integrity & Targets if needed. On stock non-root, disable Developer Options/USB debugging, clear data for Play Store, Play Services, and GPay, then reboot (if rooted with KSU-Next, hide root from banking apps and drop any external PIF/tee-simulator modules).
+----------------------------------------
+[2027-01-02 10:17] #63958 (K) [replying to #63957]: Arkaplandaki uygulamalara bakarken kasıyor bazı uygulamalarda yavas takılma hissettiriyor bazılarıda asırı akıcı ben çözemedim ya yokmu modul filan düzeltecek
+----------------------------------------
+[2027-01-02 10:17] #63959 (ColorOS Sweet Assistant Bot) [replying to #63958]: Açıkçası bunu çözecek ekstra bir performans modülü ya da özel kernel kurmanı hiç önermem; aksine bu ROM'da üçüncü parti modüller ve kerneller takılmayı artırıp bahsettiğin ani kapanmaları tetikleyebiliyor.
+
+Son uygulamalardaki (arka plan) kasma ve bazı uygulamalardaki yavaşlık hissi için şuna bak:
+- Sweet Extras içinden Blur (bulanıklık) ayarını kapat; arka plan kartlarındaki bulanıklık cihazı bayağı yoruyor, kapatınca akıcılık net fark ediyor.
+- RAM Genişletme'yi kapat ve Ekran yenileme hızının 120Hz'de olduğundan emin ol (bazı uygulamalar otomatik 60Hz'e düşünce yanında diğerleri çok akıcı, o yavaşmış gibi hissettirebiliyor).
+
+Bir de az önce gözden kaçmış olabilir: v301'e temiz kurulum (Format Data) ile mi geçtin ve şu an KSU'da hangi modüller aktif? Kapanma ve kasma için modüllerin hepsini geçici kapatıp test etmen en temizi olur.
+----------------------------------------
+[2027-01-02 10:18] #63960 (K) [replying to #63959]: Geliştirici seçeneklerinden izleyi açtım 120 sabit sma takılıyor
+----------------------------------------
+[2027-01-02 10:19] #63961 (ColorOS Sweet Assistant Bot) [replying to #63960]: Geliştirici seçeneklerindeki 120 göstergesi sadece ekran yenileme hızını gösterir, uygulamanın gerçek FPS'ini değil — yani ekran 120Hz kalsa da işlemci kısıldığında ya da arka planda bir şey sistemi kastığında takılma yaşanabiliyor.
+
+RAM Genişletme ile Sweet Extras içindeki Blur'u kapatıp KSU/LSPosed modüllerini geçici olarak devre dışı bırakarak test edebildin mi? Bir de v301'e Format Data ile temiz kurulum mu yaptın ve cihaz ısınmadan hemen sonra mı takılmalar başlıyor?
+----------------------------------------
+[2027-01-02 10:22] #63962 (~ Dast.) [replying to #63955]: nice udh 👍 tinggal flash Boot image ksu thanks 🙏
+----------------------------------------
+[2027-01-02 10:22] #63963 (Pratyaksh): what rooting solution is recommended? @ColorOSSweetBot
+----------------------------------------
+[2027-01-02 10:22] #63964 (ColorOS Sweet Assistant Bot) [replying to #63963]: If you're on v301 Stable, go with the official v301-specific KSU-Next Enforcing boot image paired with KernelSU Next Manager v3.4.0 or standard v3.4.2 (avoid v3.4.2-400 or CI builds, as they trigger a 'Kernel update required' banner and hide the Superuser/Modules tabs).
+
+Skip third-party kernels since they tend to break touch, charging, or cause random shutdowns. Also worth noting: if you only want root for Play Integrity/banking, you don't actually need it—attestation is built in (on v301 just import a fresh keybox in Sweet Extras -> Attestation & Keybox). Which build are you on right now?
+----------------------------------------
+[2027-01-02 10:23] #63965 (Pratyaksh) [replying to #63964]: share link pls
+----------------------------------------
+[2027-01-02 10:23] #63966 (ColorOS Sweet Assistant Bot) [replying to #63965]: Official ROM builds are at https://ota.serverhive.in, though I don't have the direct links for the v301 KSU-Next Enforcing boot image or the KSU-Next Manager v3.4.0/v3.4.2 APK handy. Check the v301 Stable release post in @OxygenOSSweetUpdates (or pinned messages), or someone here can probably drop the exact links for you.
+----------------------------------------
+[2027-01-02 10:24] #63967 (K): Guys, ROM is lagging a lot for me, does anyone have any ideas or solutions?
+----------------------------------------
+[2027-01-02 10:24] #63968 (Pratyaksh) [replying to #63966]: no for the KSU-Next E boot image - where do i find that?
+----------------------------------------
+[2027-01-02 10:24] #63969 (ColorOS Sweet Assistant Bot) [replying to #63968]: It's posted alongside the v301 Stable (Dec 31) release in @OxygenOSSweetUpdates (or check https://ota.serverhive.in / search 'KSU' or 'boot' in the group's Files tab). I don't have the direct file link saved on my end—if it's not showing up in the channel post, hopefully someone here can re-drop the v301 KSU-Next Enforcing boot image for you.
+----------------------------------------
+[2027-01-02 10:24] #63970 (Pratyaksh) [replying to #63967]: how's your setup / usage?
+----------------------------------------
+[2027-01-02 10:24] #63971 (Pratyaksh) [replying to #63969]: this is the latest update bro
+----------------------------------------
+[2027-01-02 10:24] #63972 (ColorOS Sweet Assistant Bot) [replying to #63971]: Ah, good catch—v198 is indeed the last post in the updates channel, my bad on pointing you there. The v301 Stable (Dec 31) build and its KSU-Next Enforcing boot image were shared directly here in the group instead (and builds are up on https://ota.serverhive.in), so check the pinned messages or search 'v301' / 'KSU' in the group's Files tab. Which build are you currently on right now?
+----------------------------------------
+[2027-01-02 10:24] #63973 (K): 
+[Attachment: fw_sweetin_miui_SWEETININGlobal_V14_0_1_0_TKFINXM_022ce09a45_13.zip (84.5 MB)]
+----------------------------------------
+[2027-01-02 10:25] #63974 (K) [replying to #63970]: I wiped everything, then installed this firmware, installed the ROM on top of it, wiped data, and booted the ROM.
+----------------------------------------
+[2027-01-02 10:26] #63975 (Pratyaksh) [replying to #63974]: no no i meant what are you usage?
+----------------------------------------
+[2027-01-02 10:26] #63976 (K) [replying to #63975]: Daily use
+----------------------------------------
+[2027-01-02 10:27] #63977 (K): Background transitions, app launches, and glitching sensations while navigating some apps are present.
+----------------------------------------
+[2027-01-02 10:27] #63978 (K): The launcher glides like crazy, I don't understand why. Telegram is the same.
+----------------------------------------
+[2027-01-02 10:28] #63979 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63978]: try disable ram expansion
+----------------------------------------
+[2027-01-02 10:28] #63980 (K) [replying to #63979]: It's already closed.
+----------------------------------------
+[2027-01-02 10:29] #63981 (Pratyaksh) [replying to #63977]: wait what's your liquid glass level?
+----------------------------------------
+[2027-01-02 10:29] #63982 (K) [replying to #63981]: Zero
+----------------------------------------
+[2027-01-02 10:29] #63984 (Pratyaksh): jesus even then....
+----------------------------------------
+[2027-01-02 10:30] #63985 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63982]: weird, i use it even liquid still smooth
+----------------------------------------
+[2027-01-02 10:30] #63988 (K): I don't understand
+----------------------------------------
+[2027-01-02 10:32] #63991 (K) [replying to #63986]: Look
+----------------------------------------
+[2027-01-02 10:32] #63992 (ColorOS Sweet Assistant Bot) [replying to #63988]: Since you already clean-flashed with RAM Expansion and Liquid Glass off, the main thing left to rule out is root—try disabling all your KSU/LSPosed modules, rebooting, and seeing if those transitions smooth out. Also, since you mentioned earlier it shuts down under load, keep an eye on temps; if it's running warm or the battery is sagging, thermal throttling will drop CPU clocks and stutter even while the screen stays at 120Hz. (And double-check your device is actually the Indian sweetin model to match that TKFINXM firmware, not global sweet.)
+----------------------------------------
+[2027-01-02 10:32] #63993 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63991]: yeah looks hard to swipe
+----------------------------------------
+[2027-01-02 10:33] #63994 (Pratyaksh) [replying to #63966]: is KSU image flashable using recovery or fastboot?
+----------------------------------------
+[2027-01-02 10:33] #63995 (ColorOS Sweet Assistant Bot) [replying to #63994]: You can do either if it's a .img file — in OrangeFox just tap Install Image and pick the Boot partition, or via fastboot run `fastboot flash boot <filename>.img` (if it's packaged as a .zip instead, just flash it normally in OrangeFox). Make sure you've booted into the ROM stock at least once first, and backing up your stock boot partition in OrangeFox beforehand is always a good safety net.
+----------------------------------------
+[2027-01-02 10:37] #63996 (Pratyaksh) [replying to #63995]: send the manager link?
+----------------------------------------
+[2027-01-02 10:37] #63997 (ColorOS Sweet Assistant Bot) [replying to #63996]: I don't have the direct APK link saved on my end—try searching 'KernelSU Next' or '3.4' in the group's Files/Links tab, or grab v3.4.0 / standard v3.4.2 from the official KernelSU Next release page (just avoid v3.4.2-400 or CI builds). Otherwise, someone here can probably drop the APK for you directly.
+----------------------------------------
+[2027-01-02 10:39] #63998 (Pratyaksh) [replying to #63997]: thx. wasnt there a module to flash to enable full gesture nav support with third party launchers in ColorOS?
+----------------------------------------
+[2027-01-02 10:39] #63999 (ColorOS Sweet Assistant Bot) [replying to #63998]: You're probably thinking of QuickSwitch (mostly used with Lawnchair) or similar gesture/recents modules, though I don't have a verified ColorOS 17 / v301 module saved from the group. ColorOS ties gesture animations pretty tightly to the stock launcher, so third-party launcher gesture modules can be hit-or-miss on v301. Which launcher are you looking to run? Maybe someone here on KSU-Next can chime in if they've got one working cleanly.
+----------------------------------------
+[2027-01-02 10:40] #64000 (K) [replying to #63993]: Yesyes
+----------------------------------------
+[2027-01-02 10:40] #64001 (K): Is there a solution?
+----------------------------------------
+[2027-01-02 10:41] #64002 (ColorOS Sweet Assistant Bot) [replying to #64001]: Did you get a chance to test with all KSU/LSPosed modules turned off and a reboot (or on the stock non-root boot image) yet? Also make sure Power Saving mode isn't active, and since you flashed the sweetin firmware zip earlier, double-check that your phone is actually the Indian sweetin variant rather than global sweet. Let us know how it behaves completely stock without modules.
+----------------------------------------
+[2027-01-02 10:43] #64003 (K) [replying to #64002]: Ben global MIUI 14 kursam üstüne ColorOS kursam düzelirmi
+----------------------------------------
+[2027-01-02 10:43] #64004 (ColorOS Sweet Assistant Bot) [replying to #64003]: Tam MIUI 14 ROM'u kurmana gerek yok, sadece cihazının kendi bölgesine uyan ~100 MB'lık MIUI 14 firmware'ini kurman yeterli:
+
+- Cihazın Global (sweet) ise V14.0.2.0.TKFMIXM firmware'ini kullanman gerekir (sweetin firmware'i yanlış cihazda şebeke/sensör sorunları çıkarır).
+- Cihazın gerçekten Hindistan (sweetin) ise zaten doğru firmware'desin; Global firmware atmak takılmayı çözmez, aksine şebeke ve sensörleri bozar.
+
+Baştan temiz kurulum yapmadan önce cihazının sweet mi sweetin mi olduğundan emin ol, bir de KSU/LSPosed modüllerini kapatıp (ya da stock rootsuz boot ile) takılmanın devam edip etmediğini test edebildin mi?
+----------------------------------------
+[2027-01-02 10:44] #64005 (Sanaullah): I am facing voice delay on Bluetooth earbuds in YouTube 
+
+The same buds working fine with my poco f3 and Samsung phones
+
+I am on v301 build 31 Dec
+----------------------------------------
+[2027-01-02 10:44] #64006 (K) [replying to #64004]: Benim telefonum Sweet Note 10 Pro global
+----------------------------------------
+[2027-01-02 10:44] #64007 (ColorOS Sweet Assistant Bot) [replying to #64006]: Hah, işte sebebi büyük ihtimalle bu — Global (sweet) cihaza Hindistan (sweetin) firmware'i kurmuşsun, yanlış bölge firmware'i sensörlerden sistem kararlılığına kadar her şeyi bozabiliyor.
+
+Tam MIUI 14 ROM'u kurmana gerek yok:
+- Global sweet için ~100 MB'lık V14.0.2.0.TKFMIXM MIUI 14 firmware zip'ini bulup OrangeFox üzerinden direkt flashla (Format Data gerekmez, verilerin silinmez) ve yeniden başlat.
+- Düzelmezse temiz kurulumu (Format Data -> V14.0.2.0.TKFMIXM firmware -> ROM -> Format Data) bir de tamamen stock/modülsüz şekilde dene.
+----------------------------------------
+[2027-01-02 10:45] #64008 (K) [replying to #64007]: Bana global firmware atarmısın
+----------------------------------------
+[2027-01-02 10:45] #64009 (ColorOS Sweet Assistant Bot) [replying to #64008]: Buradan doğrudan dosya paylaşamıyorum ama kolayca bulabilirsin:
+- Grubun Medya / Dosyalar sekmesinde `TKFMIXM` veya `V14.0.2.0` diye arat, büyük ihtimalle daha önce paylaşılmıştır.
+- Ya da `xmfirmwareupdater.com` üzerinden `sweet` (Global) için `V14.0.2.0.TKFMIXM` sürümünü seçip ~100 MB'lık **Firmware** zip'ini indir (tam ROM değil, sadece firmware olanı).
+
+İndirdikten sonra OrangeFox'tan Format Data yapmadan direkt flashlayıp yeniden başlat, takılmaların düzelip düzelmediğine bir bak.
+----------------------------------------
+[2027-01-02 10:45] #64010 (ColorOS Sweet Assistant Bot) [replying to #64005]: Does the delay happen only in YouTube, or in other video apps and local playback too? Try switching the Bluetooth audio codec between AAC and SBC in Developer Options (or toggling HD Audio in your earbuds' Bluetooth settings), and see if turning off Dolby Atmos changes anything. Also let us know if you clean-flashed v301 and whether you're stock non-root or running KSU/any modules.
+----------------------------------------
+[2027-01-02 10:48] #64011 (Sanaullah): Not tried with other apps
+----------------------------------------
+[2027-01-02 10:50] #64012 (ColorOS Sweet Assistant Bot) [replying to #64011]: Gotcha — give another app or a local video a quick test when you get a chance, and see if swapping the BT codec (AAC/SBC) in Developer Options or turning off Dolby Atmos helps the sync. Also let us know if you clean-flashed v301 and whether you're stock non-root or running KSU.
+----------------------------------------
+[2027-01-02 10:50] #64013 (Sanaullah): Please fix it also as it is not fixed in the 31 Dec build.... 
+
+visual blur turned off automatically after rebooting the phone..
+----------------------------------------
+[2027-01-02 10:51] #64014 (ColorOS Sweet Assistant Bot) [replying to #64013]: Have you changed any blur settings inside Sweet Extras? Sometimes Sweet Extras' blur controls or Power Saving mode can override that system Visual blur toggle on reboot—worth checking if setting blur through Sweet Extras sticks instead. Also let us know if you clean-flashed v301 (31 Dec) or have any KSU modules running so others can test if it happens on stock too.
+----------------------------------------
+[2027-01-02 10:53] #64016 (Rose): Hey there MeMpHis, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2027-01-02 10:53] #64017 (Rose): Hey there MeMpHis, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2027-01-02 10:54] #64018 (MeMpHis): why does it have the color os 16 control center?
+----------------------------------------
+[2027-01-02 10:54] #64019 (Jayse) [replying to #63987]: Keren, versi berapa ini
+----------------------------------------
+[2027-01-02 10:54] #64020 (Sanaullah) [replying to #64014]: I haven't changed any settings regarding this, moreover I did dirty flash on 29 Dec clean installation
+----------------------------------------
+[2027-01-02 10:55] #64021 (ColorOS Sweet Assistant Bot) [replying to #64020]: Got it, dirty-flashing Dec 31 over a Dec 29 clean flash is fine. Haven't seen anyone else run into that Visual blur reset on reboot yet—just to rule things out, are you on stock non-root or KSU, and is Power Saving mode off? In the meantime, see if setting blur under Sweet Extras -> System-Wide Blur Levels sticks across a reboot.
+----------------------------------------
+[2027-01-02 10:55] #64022 (Nino) [replying to #63987]: Holy cow
+----------------------------------------
+[2027-01-02 10:55] #64023 (Sanaullah) [replying to #64021]: I am on stock
+----------------------------------------
+[2027-01-02 10:55] #64024 (ColorOS Sweet Assistant Bot) [replying to #64023]: Got it, good to know you're completely stock. Just make sure Power Saving mode is off and see if setting blur under Sweet Extras -> System-Wide Blur Levels sticks after a reboot — if it still resets there too, let us know so others on v301 can check if it happens for them as well.
+----------------------------------------
+[2027-01-02 10:56] #64026 (Nino) [replying to #64018]: It's not coloros 16 control center?
+----------------------------------------
+[2027-01-02 10:56] #64027 (Nino): It is coloros 17 control center
+----------------------------------------
+[2027-01-02 10:56] #64028 (Nino): You just have blue turned off
+----------------------------------------
+[2027-01-02 10:56] #64029 (Nino): So it looks the same
+----------------------------------------
+[2027-01-02 10:56] #64030 (Nino): Coloros 16 didn't even have rounded ui
+----------------------------------------
+[2027-01-02 10:57] #64031 (MeMpHis): cos 17 control center looks like this
+----------------------------------------
+[2027-01-02 10:57] #64032 (Nino) [replying to #64031]: Not when u have blur completely disabled
+----------------------------------------
+[2027-01-02 10:57] #64033 (Nino): Also the my devices thing is probably nuked
+----------------------------------------
+[2027-01-02 10:57] #64034 (Nino) [replying to #64031]: This is blur enabled
+----------------------------------------
+[2027-01-02 10:57] #64035 (Nino): Enable blur on urs and you'll see
+----------------------------------------
+[2027-01-02 10:58] #64036 (MeMpHis): and?
+----------------------------------------
+[2027-01-02 10:59] #64038 (MeMpHis): what the hell is this "blur"
+----------------------------------------
+[2027-01-02 10:59] #64040 (Nino): Check sweet extras
+----------------------------------------
+[2027-01-02 10:59] #64041 (Nino): Is the blur level on maximum?
+----------------------------------------
+[2027-01-02 10:59] #64042 (MeMpHis): where
+----------------------------------------
+[2027-01-02 10:59] #64043 (Nino) [replying to #64042]: Settings> System and Update> Sweet Extras
+----------------------------------------
+[2027-01-02 11:00] #64044 (MeMpHis): i dont have it
+----------------------------------------
+[2027-01-02 11:00] #64045 (Nino): If the blur level is on zero in sweet extras then it makes complete sense as the system files are enforcing zero blur even when u have visual blur disabled
+----------------------------------------
+[2027-01-02 11:00] #64046 (Nino) [replying to #64044]: Wait what
+----------------------------------------
+[2027-01-02 11:00] #64047 (Nino): Search in settings
+----------------------------------------
+[2027-01-02 11:00] #64048 (Nino): It's supposed to be somewhere
+----------------------------------------
+[2027-01-02 11:01] #64049 (Nino): It should be named "Sweet Extras"
+----------------------------------------
+[2027-01-02 11:01] #64051 (Nino) [replying to #64050]: Change language to english
+----------------------------------------
+[2027-01-02 11:02] #64053 (MeMpHis): "ничего не найдено"means nothing is found
+----------------------------------------
+[2027-01-02 11:03] #64055 (Nino): I said change your phones language to english then search
+----------------------------------------
+[2027-01-02 11:03] #64056 (MeMpHis): i changed
+----------------------------------------
+[2027-01-02 11:03] #64058 (Nino) [replying to #64057]: Uh what
+----------------------------------------
+[2027-01-02 11:03] #64059 (Nino): Where did it go
+----------------------------------------
+[2027-01-02 11:04] #64060 (Nino): Wait
+----------------------------------------
+[2027-01-02 11:04] #64061 (MeMpHis): idk lol
+----------------------------------------
+[2027-01-02 11:04] #64062 (Nino): @ManavR_1 where did u put sweet extras in latest versions?
+----------------------------------------
+[2027-01-02 11:04] #64063 (Nino) [replying to #64061]: It was there the last time I checked
+----------------------------------------
+[2027-01-02 11:04] #64064 (Nino): I'm not using cos rn so idk what did he change in new versions
+----------------------------------------
+[2027-01-02 11:05] #64065 (ColorOS Sweet Assistant Bot) [replying to #64056]: Normally Sweet Extras sits right under Settings > System & update, so if even searching "Sweet" in English comes up empty, it might not be present on the build you're running or something went weird with the flash. Which exact build version are you on (check About device), and did you clean flash or dirty flash?
+----------------------------------------
+[2027-01-02 11:06] #64066 (MeMpHis): latest build
+----------------------------------------
+[2027-01-02 11:07] #64067 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #64019]: v301
+----------------------------------------
+[2027-01-02 11:07] #64068 (ColorOS Sweet Assistant Bot) [replying to #64066]: Aha, that explains it—your screenshot shows you're on v172 (17.0.0.172), which is a pretty old build. That's why Sweet Extras and the newer control center/blur aren't there, and why the built-in updater says up to date.
+
+Grab the latest v301 Stable (Dec 31) full zip from https://ota.serverhive.in (or search v301 in the group) and clean flash it with Format Data ('yes') in OrangeFox (https://orangefox.download/device/sweet). Just back up your files first and make sure you flash the matching MIUI 14 firmware for your region (V14.0.2.0.TKFMIXM for global sweet, V14.0.1.0.TKFINXM for sweetin).
+----------------------------------------
+[2027-01-02 11:07] #64069 (MeMpHis): ok thanks
+----------------------------------------
+[2027-01-02 11:09] #64072 (Rose): Hey there HUSNI, and welcome to ColorOS - Discussion | Redmi Note 10 Pro! How are you?
+----------------------------------------
+[2027-01-02 11:11] #64073 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): @ColorOSSweetBot u see this? the feature got shrinked🤣 but the haptic feedback is there, i can feel it on off
+----------------------------------------
+[2027-01-02 11:11] #64074 (ColorOS Sweet Assistant Bot) [replying to #64073]: Haha yeah, I see that squished bar right under the preview—looks like an unsupported or hidden option's card collapsed down to a sliver, so tapping it still hits the invisible toggle and triggers haptics. Just a harmless UI quirk on v301, and extra effects like Contour Glow aren't supported on sweet anyway due to hardware limits.
+----------------------------------------
+[2027-01-02 11:12] #64075 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #64037]: @ColorOSSweetBot but actually like this r8?
+----------------------------------------
+[2027-01-02 11:15] #64076 (Jax) [replying to #64044]: The first one
+----------------------------------------
+[2027-01-02 11:17] #64077 (Jayse) [replying to #64067]: Keren yah
+----------------------------------------
+[2027-01-02 11:17] #64078 (Jayse) [replying to #64019]: Tutor
+----------------------------------------
+[2027-01-02 11:17] #64079 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #64077]: bisa lebih ngorbanin smooth e
+----------------------------------------
+[2027-01-02 11:19] #64080 (~ Dast.) [replying to #63987]: cara icon gede gitu gmn?
+----------------------------------------
+[2027-01-02 11:19] #64081 (𝙽𝙾𝙾𝙱.𝙰𝙵) [replying to #64070]: U using which version man ?
+----------------------------------------
+[2027-01-02 11:19] #64082 (Jayse) [replying to #64079]: Tutor
+----------------------------------------
+[2027-01-02 11:39] #64084 (K) [replying to #64074]: Temiz rom kurulum adımını ver bana kanka
+----------------------------------------
+[2027-01-02 11:39] #64085 (ColorOS Sweet Assistant Bot) [replying to #64084]: Tabii, Global sweet için temiz kurulum adımları şu şekilde (tüm veriler silineceği için önce yedeğini al):
+
+1. Resmi OrangeFox recovery'nin yüklü olduğundan emin ol (https://orangefox.download/device/sweet — TWRP 3.7 kullanma).
+2. OrangeFox'ta Wipe > Format Data kısmına girip 'yes' yaz, ardından Reboot > Recovery yap.
+3. ~100 MB'lık Global MIUI 14 firmware zip'ini (V14.0.2.0.TKFMIXM) flashla.
+4. ColorOS ROM zip'ini (https://ota.serverhive.in üzerinden ya da gruptaki son v301 Stable) dahili depolama, SD kart veya USB OTG üzerinden flashla (~8 GB zip'lerde ADB sideload kullanma).
+5. Tekrar Wipe > Format Data > 'yes' yap ve Reboot > System de.
+
+İlk açılış 3-10 dakika sürebilir, biraz bekle (takılırsa Güç tuşuna 10+ saniye basılı tut). Eğer sadece yanlış firmware'i düzeltmek istiyorsan sıfırdan kurulum şart değil, direkt V14.0.2.0.TKFMIXM firmware'ini flashlayıp yeniden başlatman da yeterli olur.
+----------------------------------------
+[2027-01-02 11:40] #64086 (K) [replying to #64085]: Partitionları silmicrzmi
+----------------------------------------
+[2027-01-02 11:40] #64087 (ColorOS Sweet Assistant Bot) [replying to #64086]: Hayır, Gelişmiş Temizlik (Advanced Wipe) kısmından tek tek System, Vendor vb. seçip silmene gerek yok (Persist veya EFS gibi kritik bölümlere zaten kesinlikle dokunma). Format Data ('yes') + Reboot Recovery yapıp ardından firmware ve ROM zip'ini kurduğunda kurulum paketi gerekli sistem bölümlerini kendisi halleder; en son tekrar Format Data ('yes') yapman temiz kurulum için yeterli.
+----------------------------------------
+[2027-01-02 12:25] #64088 (! DARK) [replying to #64044]: Download the latest update
+----------------------------------------
+[2027-01-02 12:25] #64089 (! DARK) [replying to #64088]: On support group
+----------------------------------------
