@@ -48190,3 +48190,351 @@ Oyun performansı normal akıyor fakat dahili FPS sayacının düzelmesi için s
 ----------------------------------------
 [2027-01-01 23:01] #63648 (ColorOS Sweet Assistant Bot) [replying to #63647]: Rica ederim, şimdiden kolay gelsin! Kurulum öncesi yedeğini almayı ve elinde uyumlu ekran kerneli yoksa v301'de dokunmatiğin çalışmayacağını unutma; takıldığın bir yer olursa yazarsın.
 ----------------------------------------
+[2027-01-01 23:11] #63649 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63648]: do you knwo SystemUi JIT crash?
+----------------------------------------
+[2027-01-01 23:11] #63650 (ColorOS Sweet Assistant Bot) [replying to #63649]: Not a known widespread issue on the latest v301 build. Are you running into that crash yourself? Let me know which build you're on, whether you clean or dirty flashed, any root/LSPosed modules or custom kernel, and what triggers it.
+----------------------------------------
+[2027-01-01 23:12] #63651 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63650]: it's not about kernel, it's the rom, systemui jit and art problem, if it's happening it'll be crash and loop to lock screen
+----------------------------------------
+[2027-01-01 23:12] #63652 (ColorOS Sweet Assistant Bot) [replying to #63651]: Gotcha, you mean SystemUI crashing and looping back to the lock screen. We haven't seen reports of that on v301 Stable (Dec 31) so far — are you actually running into it yourself on v301 right now, or on an older build? If you are hitting it on v301, let me know if it's a clean flash and whether you have any root or LSPosed modules active.
+----------------------------------------
+[2027-01-01 23:15] #63653 (Kang Anggi): This ROM seems to need this module https://github.com/ValanisZz/oxygenos-material-statusbar. Because the current condition is that the status bar can only use app icons, not material icons.
+----------------------------------------
+[2027-01-01 23:16] #63654 (ColorOS Sweet Assistant Bot) [replying to #63653]: Yeah, ColorOS uses app icons in the status bar by default. The ROM aims to stay close to stock out of the box, though if you're already rooted you can test that module on your end—just keep an eye out for any SystemUI quirks.
+----------------------------------------
+[2027-01-01 23:17] #63655 (Kang Anggi) [replying to #63654]: Is it possible to add the option in sweet extra?
+----------------------------------------
+[2027-01-01 23:17] #63656 (ColorOS Sweet Assistant Bot) [replying to #63655]: That's up to Shravan to decide, though right now the focus is on stabilizing v301 and squashing existing bugs rather than adding new UI toggles. Feel free to leave it as a suggestion—or if you're rooted, you can run the module on your own setup in the meantime.
+----------------------------------------
+[2027-01-01 23:18] #63657 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63655]: on cn base it's default feature
+----------------------------------------
+[2027-01-01 23:19] #63658 (Kang Anggi) [replying to #63657]: It's a bit annoying if there's no material 😅, just use modules for now
+----------------------------------------
+[2027-01-01 23:20] #63659 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63658]: Yeah, we need almost all modules to make it the style we want in IN base
+----------------------------------------
+[2027-01-01 23:29] #63660 (Kang Anggi) [replying to #63659]: Btw, what modules do you use?
+----------------------------------------
+[2027-01-01 23:29] #63661 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63660]: nothing for systemui
+----------------------------------------
+[2027-01-01 23:29] #63662 (道𝕚𝕒𝕟𝙤𝙣𝙚 •): it'll crash often
+----------------------------------------
+[2027-01-01 23:32] #63663 (K) [replying to #63605]: Güncel keybox nerden bulurum
+----------------------------------------
+[2027-01-01 23:33] #63664 (ColorOS Sweet Assistant Bot) [replying to #63663]: Buradan doğrudan üçüncü parti keybox dosyası veya linki paylaşmıyoruz çünkü açıkta paylaşılanlar Google tarafından çok hızlı iptal ediliyor. Sweet Extras -> Attestation & Keybox kısmından dahili çekme/güncelleme seçeneğini deneyebilir ya da güvenilir Play Integrity topluluklarından bulduğun güncel bir keybox.xml dosyasını oradan içe aktarabilirsin.
+
+Bu arada KSU'daki "resmi WhatsApp" hatası için keybox kadar root gizleme de belirleyici: KernelSU Manager'da WhatsApp için root/modülleri gizlediğinden (unmount), çakışan harici PIF/Tricky Store modüllerini kaldırdığından ve Geliştirici Seçenekleri'ni kapatıp yeniden başlattığından da emin ol.
+----------------------------------------
+[2027-01-01 23:41] #63665 (K) [replying to #63664]: Olmadı yükledim keybox sıfırladım verileri WhatsAppi yükledim sonra olmadi
+----------------------------------------
+[2027-01-01 23:41] #63666 (ColorOS Sweet Assistant Bot) [replying to #63665]: WhatsApp'ın "resmi uygulama" uyarısı genelde iki şeyden birine takılıyor: ya yüklediğin keybox iptal edilmiş olduğu için Play Integrity hâlâ geçmiyordur ya da WhatsApp arka planda root/modül izi görüyordur.
+
+Şunları tek tek kontrol et:
+- Integrity gerçekten geçiyor mu: Sweet Extras -> Attestation & Keybox kısmından durumu kontrol et; açıkta paylaşılan keybox'ların çoğu anında iptal edildiği için yüklesen bile Device/Strong geçmiyor olabilir.
+- KSU gizleme: KernelSU Next Manager içinde WhatsApp için "Unmount modules" (modülleri ayır/gizle) seçeneğini aç ve kesinlikle root yetkisi verme.
+- Çakışan modüller: Harici PIF, Tricky Store, tee-simulator veya Zygisk/LSPosed modülleri yüklüyse kaldır — ROM'un dahili sistemiyle çakışıp WhatsApp'a yakalanabiliyor.
+- Son temizlik: Geliştirici Seçenekleri ve USB Hata Ayıklama'yı kapat; Google Play Store, Google Play Hizmetleri ve WhatsApp verilerini temizleyip cihazı yeniden başlat (WhatsApp'ı Play Store'dan kur).
+
+Şu an hangi ROM sürümündesin (ör. v301?), Play Integrity testinde Device/Strong geçiyor mu ve KSU içinde yüklü modül var mı?
+----------------------------------------
+[2027-01-01 23:42] #63667 (K): Geçmiyor v301
+----------------------------------------
+[2027-01-01 23:44] #63668 (ColorOS Sweet Assistant Bot) [replying to #63667]: v301'in dahili keybox'ı Google tarafından iptal edilmiş durumda zaten, o yüzden ekstra olarak yüklediğin keybox'ın da iptal edilmemiş olması gerekiyor.
+
+Şunları kontrol edelim:
+1. Sweet Extras -> Attestation & Keybox ekranında yüklediğin keybox için iptal (revoked) uyarısı görünüyor mu? Açıkta paylaşılan keybox'ların çoğu anında banlanıyor.
+2. Geçerli bir keybox yükledikten sonra Geliştirici Seçenekleri / USB Hata Ayıklama'yı kapatıp Google Play Store ve Google Play Hizmetleri verilerini temizleyerek cihazı yeniden başlat (Sweet Extras -> Play Integrity & Targets altındaki PIF profilini de kontrol edebilirsin).
+3. Şu an stock non-root musun yoksa KSU-Next mi kullanıyorsun? KSU varsa harici PIF / Tricky Store / tee-simulator modüllerini kaldırıp WhatsApp ve Play Hizmetleri için root'u gizlemen (unmount) gerekir.
+----------------------------------------
+[2027-01-01 23:44] #63669 (K) [replying to #63668]: Not revoked yaziyor
+----------------------------------------
+[2027-01-01 23:44] #63670 (ColorOS Sweet Assistant Bot) [replying to #63669]: Not revoked yazıyorsa keybox tarafı temiz demektir, sorun başka bir katmanda takılıyor.
+
+Şunları kontrol edelim:
+- KSU-Next (root) veya harici PIF/Tricky Store/tee-simulator modülü kullanıyor musun? Varsa harici Integrity modüllerini kaldırıp KernelSU Next üzerinden WhatsApp (ve Google uygulamaları) için root'u gizle/unmount yap, yerleşik sistemle çakışabiliyorlar.
+- Sweet Extras -> Play Integrity & Targets kısmından güncel PIF profilini (pif.json) çekip güvenlik yaması/hedef ayarlarını kontrol et.
+- Geliştirici Seçenekleri ve USB Hata Ayıklama'yı kapat, Google Play Store ve Google Play Hizmetleri'nin verilerini temizleyip cihazı yeniden başlat.
+
+Cihaz stok non-root mu yoksa KSU'lu mu, bir de Play Integrity testinde Basic/Device/Strong hangileri kalıyor?
+----------------------------------------
+[2027-01-01 23:47] #63671 (K) [replying to #63670]: Ksulu kurulu hiçbir modül yok WhatsApp modül bağlantısıda kesik keybox kurulu pif.jsonda kurulu baska yok bide gmail hesabımda da çıkış atti
+----------------------------------------
+[2027-01-01 23:47] #63672 (ColorOS Sweet Assistant Bot) [replying to #63671]: Play Hizmetleri'nin verilerini sıfırlayınca Gmail hesabından çıkış yapması normal, tekrar giriş yapman gerekir.
+
+Keybox "Not revoked" görünmesine rağmen Play Integrity hâlâ geçmiyorsa sorun genelde PIF profili ya da KSU gizleme tarafındadır:
+- Sweet Extras -> Play Integrity & Targets kısmından güncel bir pif.json profili seçmeyi, hedef uygulamaları (target apps) ve security patch override ayarını kontrol et.
+- KernelSU Next'te sadece WhatsApp için değil, Google Play Hizmetleri, Play Store ve kullandığın Integrity test uygulaması için de root gizlemeyi (unmount) aç.
+- Geliştirici Seçenekleri / USB hata ayıklamayı kapatıp telefonu yeniden başlat.
+
+Bunları yaptıktan sonra Play Integrity'de Basic / Device / Strong durumları ne görünüyor?
+----------------------------------------
+[2027-01-01 23:48] #63673 (K) [replying to #63672]: Target appsi leafmi yapcaz
+----------------------------------------
+[2027-01-01 23:48] #63674 (ColorOS Sweet Assistant Bot) [replying to #63673]: Target Apps kısmında 'leaf' modunun v301'deki yerleşik sistemde tam olarak gerekip gerekmediğinden emin değilim, ezbere yanlış bir yönlendirme yapmayayım. Şimdilik Google Play Hizmetleri, Play Store ve WhatsApp'ı varsayılan şekilde hedef uygulamalara ekleyip denemek daha garanti.
+
+Bir de KSU-Next içinde sadece WhatsApp'ı değil, Google Play Hizmetleri ve Play Store'u da gizleyip (unmount) Geliştirici Seçenekleri'ni kapattığından emin ol; hâlâ geçmezse Target Apps ekranının görüntüsünü atabilirsin, bakalım.
+----------------------------------------
+[2027-01-01 23:51] #63675 (K) [replying to #63674]: Pifde 3 ise geçmiyor
+----------------------------------------
+[2027-01-01 23:51] #63676 (ColorOS Sweet Assistant Bot) [replying to #63675]: Üçünün birden (Basic dahil) geçmemesi genelde PIF profilinin patlamış olmasından ya da KSU'nun Play Hizmetleri tarafında yakalanmasından oluyor. Şunları bir kontrol et:
+- Play Hizmetleri sıfırlanınca Google hesabından çıkış yapmışsın; hesaba tekrar giriş yapıp Geliştirici Seçenekleri'ni kapattıktan sonra telefonu yeniden başlattın mı?
+- KSU-Next içinde WhatsApp'la birlikte Google Play Hizmetleri, Play Store ve testi yaptığın Integrity uygulamasını da gizle (unmount).
+- Bunlar tamamsa ve hâlâ 0/3 veriyorsa keybox 'Not revoked' görünse bile kullandığın `pif.json` veya keybox Google tarafında geçerliliğini yitirmiş olabilir; Sweet Extras -> Play Integrity & Targets kısmından başka bir güncel `pif.json` seçip/güncelleyip tekrar dene.
+----------------------------------------
+[2027-01-01 23:56] #63677 (🅐🅜🅐🅝) [replying to #63559]: What are the issued you faced on new base
+----------------------------------------
+[2027-01-01 23:57] #63678 (kudo.) [replying to #63559]: so don't use the latest and keep with the sharavan's builds
+----------------------------------------
+[2027-01-01 23:57] #63680 (K) [replying to #63676]: Hallettim tamam ben romu yeni kurdum arada çok akıcı bazen takılıyor 60 Hz e düşüyo yapmam gereken ayar varmı yeni kurdum
+----------------------------------------
+[2027-01-01 23:58] #63681 (ColorOS Sweet Assistant Bot) [replying to #63680]: Süper, eline sağlık. Yeni kurulumda ilk 1-2 gün sistem arka planda uygulamaları optimize ettiği için ara sıra takılma olması normal, bir-iki şarj döngüsünden sonra (özellikle %100'e doldurup 20-30 dakika prizde bırakınca) toparlıyor.
+
+Akıcılık ve 60 Hz'e düşme için şunları ayarlayabilirsin:
+- Ekran yenileme hızını Otomatik yerine Yüksek (120 Hz) yap, pil düşükken veya Güç Tasarrufu modundayken 60 Hz'e çekmesini istemiyorsan pil modunu Performans olarak dene.
+- RAM Genişletme'yi (RAM Expansion) kapat.
+- Sweet Extras içindeki Bulanıklık (Blur) efektini kapatmak özellikle ana ekran ve son uygulamalar tarafındaki takılmaları bayağı azaltır.
+- Kullanmıyorsan Uyandırmak için kaldır (Lift to Wake), Hava Hareketleri ve AOD'yi kapat.
+----------------------------------------
+[2027-01-02 00:07] #63682 (🅐🅜🅐🅝) [replying to #63678]: Using it since release it's  so smooth thanks to the developer @ManavR_1
+----------------------------------------
+[2027-01-02 00:11] #63683 (K) [replying to #63681]: WhatsApp mesajlar yükleniyordu kalıyor giriş yapmıyor neden ki
+----------------------------------------
+[2027-01-02 00:11] #63684 (ColorOS Sweet Assistant Bot) [replying to #63683]: Az önce Play Hizmetleri'ni sıfırladığın için Google hesabı senkronizasyonu veya WhatsApp'ın ilk başlatma bağlantısı takılmış olabilir.
+
+Şunları bir dene:
+- Play Store'u açıp Google hesabının sorunsuz bağlı olduğundan emin ol (Drive yedeği çekiyorsa orada takılabiliyor).
+- WhatsApp'ı durmaya zorla, sadece önbelleğini temizle (verileri silme) ve telefonu bir kez yeniden başlat.
+- Wi-Fi ve mobil veri arasında geçiş yap, varsa VPN veya Özel DNS'i geçici olarak kapat.
+- WhatsApp için pil kısıtlaması varsa 'Kısıtlanmamış' yap.
+
+Hâlâ aynı ekranda döngüde kalıyorsa genelde son çare olarak WhatsApp verilerini temizleyip yedek geri yüklemeyi atlayarak girmek doğrudan açıyor.
+----------------------------------------
+[2027-01-02 01:13] #63685 (Beck): Control center is too tight; how can this problem be resolved?
+----------------------------------------
+[2027-01-02 01:14] #63686 (ColorOS Sweet Assistant Bot) [replying to #63685]: Which build are you on, and do you mean the side padding/cramped tiles or overall UI scaling? If it's just scaling, try bumping Display size down in Display settings or increasing Smallest width (DPI) in Developer Options (note that on v301, custom DPI set via Sweet Extras currently resets back to 432 after a reboot). Also make sure you're on the stock kernel, since third-party kernels can cause layout quirks.
+----------------------------------------
+[2027-01-02 01:16] #63687 (Beck): I am using version 301
+----------------------------------------
+[2027-01-02 01:17] #63688 (ColorOS Sweet Assistant Bot) [replying to #63687]: Gotcha, v301. Did adjusting Display size or Smallest width in Developer Options help at all, or is it the Control Center side margins/tile spacing themselves that feel cramped? Feel free to drop a screenshot if it still looks off and let me know if you're on stock kernel or using any UI modules.
+----------------------------------------
+[2027-01-02 01:20] #63690 (Beck): I tried in developer mode, but the problem persists.
+----------------------------------------
+[2027-01-02 01:21] #63691 (ColorOS Sweet Assistant Bot) [replying to #63690]: Thanks for the screenshot — yeah, those wide side margins on the Control Center are baked into the ROM's layout right now, so changing DPI in Developer Options won't stretch the panel wider. If the wrapped labels are what's bugging you most, dropping Font size or Display size down a notch in Display settings can help the text fit a bit cleaner, though there's no built-in toggle to widen the margins themselves on v301.
+----------------------------------------
+[2027-01-02 01:31] #63692 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63690]: need patch system ui for that padding, ask @bobobob36 for the module
+----------------------------------------
+[2027-01-02 01:35] #63693 (Beck): Link for the module, please
+----------------------------------------
+[2027-01-02 01:35] #63694 (Beck) [replying to #63692]: Link for the module, please
+----------------------------------------
+[2027-01-02 01:36] #63695 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63694]: ask him, he make it support for v301
+----------------------------------------
+[2027-01-02 01:40] #63696 (Dhruvv): Crazy stats 🔥 
+Thanks @admins
+----------------------------------------
+[2027-01-02 01:40] #63697 (Rose) [replying to #63696]: Reported to admins.[​](tg://user?id=1275402089)[​](tg://user?id=992330243)​[​](tg://user?id=8788022289)​[​](tg://user?id=1263663104)[​](tg://user?id=958267111)[​](tg://user?id=1330655850)[​](tg://user?id=1639502324)[​](tg://user?id=678061066)[​](tg://user?id=1007264903)[​](tg://user?id=623303836)[​](tg://user?id=658048451)
+----------------------------------------
+[2027-01-02 01:41] #63699 (ColorOS Sweet Assistant Bot) [replying to #63698]: 98.88% deep sleep with 0% idle drain and ~6%/hr active is super clean 👌 Airplane mode definitely helps overnight, still awesome numbers!
+----------------------------------------
+[2027-01-02 01:42] #63700 (Dhruvv) [replying to #63699]: It was above 20% active drain 
+And more than 2% idle drain 
+
+This latest version definitely got better
+----------------------------------------
+[2027-01-02 01:42] #63701 (ColorOS Sweet Assistant Bot) [replying to #63700]: Oh yeah, going from 20%+ active and 2%+ idle down to ~6% and 0% is a huge jump. Glad the latest build is treating your battery well!
+----------------------------------------
+[2027-01-02 01:44] #63703 (ColorOS Sweet Assistant Bot) [replying to #63702]: Double-check Sound & vibration settings first to make sure system/charging sounds aren't off and your phone isn't on Silent/Vibrate or muted system volume. If everything's enabled and it's still silent on Dec 31 v301, did you clean or dirty flash? Curious if anyone else on the latest build is missing the plug-in sound too.
+----------------------------------------
+[2027-01-02 01:45] #63704 (Dhruvv) [replying to #63703]: My mistake
+----------------------------------------
+[2027-01-02 01:45] #63705 (ColorOS Sweet Assistant Bot) [replying to #63704]: Haha all good, happens to the best of us! Glad it was just a setting and not an actual bug—enjoy the build.
+----------------------------------------
+[2027-01-02 01:49] #63706 (Dhruvv) [replying to #63705]: Only the camera part is missing. Otherwise, this rom suits me well. 😁
+
+Let's see when it will be fixed.
+----------------------------------------
+[2027-01-02 01:50] #63707 (ColorOS Sweet Assistant Bot) [replying to #63706]: Yeah, the battery life on v301 has been solid. What's acting up on the camera side for you—video/60fps, portrait, or just overall photo processing? The dev is focusing on the stock Oplus camera (https://t.me/OxygenOSSweet/50881) with GCam as the best backup for low light and shots, and there's no ETA yet on the next update while feedback from v301 is still coming in.
+----------------------------------------
+[2027-01-02 01:59] #63708 (Dhruvv) [replying to #50881]: I tried this and got failed, maybe because camera and gallery system files are heavily modified 
+
+Don't know how ....
+V301
+----------------------------------------
+[2027-01-02 01:59] #63709 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63707]: what's drs things
+----------------------------------------
+[2027-01-02 01:59] #63710 (ColorOS Sweet Assistant Bot) [replying to #63709]: That's ColorOS's cellular power-saving feature (DRS = dynamic radio/resource switching, mainly meant on 5G phones to drop back to 4G or lower power when the screen is off). Since sweet is a 4G-only device anyway, having that and off-screen 4G fallback disabled is nothing to worry about—I'd leave it as-is rather than letting an optimizer app force hidden network flags, since messing with those can sometimes cause data drops.
+----------------------------------------
+[2027-01-02 02:00] #63711 (ColorOS Sweet Assistant Bot) [replying to #63708]: Yeah, OPCameraPro is a third-party LSPosed module built for native OnePlus/Oppo devices, so it's expected to fail reading defaults on a port like this. Third-party camera mods/ports aren't supported here—if the stock camera isn't cutting it for what you need, your best bet is pairing it with GCam. What specific issue or missing feature were you trying to fix on the stock camera?
+----------------------------------------
+[2027-01-02 02:01] #63712 (Dhruvv) [replying to #63711]: This stock camera is not good and don't mention gcam ever again
+----------------------------------------
+[2027-01-02 02:01] #63713 (ColorOS Sweet Assistant Bot) [replying to #63712]: Fair enough, won't bring it up again. What specifically feels off or missing in the stock camera on v301—photo quality, video/60fps, portrait, or certain modes? Let us know what's bugging you so we can see what can actually be improved on the stock app.
+----------------------------------------
+[2027-01-02 02:02] #63714 (Dhruvv) [replying to #63713]: I already mentioned previously 
+
+Check that out
+----------------------------------------
+[2027-01-02 02:02] #63715 (ColorOS Sweet Assistant Bot) [replying to #63714]: My bad, I don't have your older messages from earlier in chat visible on my end. Could you reply directly to that message or drop a quick recap of what's acting up or missing in the stock camera on v301?
+----------------------------------------
+[2027-01-02 02:02] #63716 (道𝕚𝕒𝕟𝙤𝙣𝙚 •) [replying to #63710]: how about this
+----------------------------------------
+[2027-01-02 02:02] #63717 (ColorOS Sweet Assistant Bot) [replying to #63716]: Be careful hitting 'Fix' blindly on those — third-party optimizer apps flag normal ColorOS/vendor background services and update/telemetry toggles (like SAU) as risks, and letting it disable or restrict them can break system features or cause weird glitches.
+
+If you want cleaner privacy safely, just set up Private DNS (like NextDNS or AdGuard) in Settings -> Connection & sharing -> Private DNS and turn off any optional User Experience/analytics toggles directly in Settings instead of letting that app touch system packages.
+----------------------------------------
+[2027-01-02 02:04] #63718 (Dhruvv) [replying to #63715]: Every single thing is toned down. Previously, colour science was better than Vivo T4 Pro. The camera UI is top of the line and I had the best experience with it.
+
+
+
+Compared to v202 
+
+Remember this and save it in bug list 
+
+I won't do this again
+----------------------------------------
+[2027-01-02 02:04] #63719 (ColorOS Sweet Assistant Bot) [replying to #63718]: Gotcha — v301 moved to a newer base, so the stock camera's color tuning and processing feel noticeably different compared to v202. To be upfront, I can't add tuning feedback directly to the bug list since we only file concrete bugs with logs, though the devs do keep an eye on feedback here when adjusting the stock camera.
+----------------------------------------
+[2027-01-02 02:05] #63720 (Dhruvv) [replying to #63719]: Ui is also not good 
+It also downgraded heavily. 
+Moreover I heavily use camera, if color science got better, it would be appreciated 
+
+Bug list should be updated
+----------------------------------------
+[2027-01-02 02:06] #63721 (ColorOS Sweet Assistant Bot) [replying to #63720]: Totally fair—a lot of folks preferred v202's camera UI and color tuning, and v301's newer base definitely changed the look and feel. I still can't put subjective UI or color-science feedback into the bug tracker since that's strictly for logged broken features, though Shravan does keep an eye on chat feedback like this. If the camera is a daily priority for you right now, clean-flashing (with Format Data) back to v202 is always an option until v301's camera gets more polish.
+----------------------------------------
+[2027-01-02 02:12] #63722 (Kang Anggi): Sepertinya ini bug, kabel sudah dicabut tetapi indikator baterai masih charging.
+
+Btw saya pake boot.img yang KSU Next
+----------------------------------------
+[2027-01-02 02:13] #63723 (ColorOS Sweet Assistant Bot) [replying to #63722]: Buat ngilangin ikon charging yang nyangkut sekarang, coba colok-cabut kabelnya sekali atau langsung restart aja biar sistemnya nggak kebaca ngecas terus.
+
+Ini posisinya di build versi berapa (v301 Dec 31 atau sebelumnya)? Terus boot.img KSU Next-nya pakai yang resmi untuk build itu tanpa modul/kernel tambahan kan, dan nyangkutnya tiap habis pakai charger 33W bawaan?
+----------------------------------------
+[2027-01-02 02:15] #63724 (Kang Anggi) [replying to #63723]: versi latest, KSU nya resmi build.
+ini pake charger 33w ori.
+
+Cabut colok indikator normal kembali, tapi aku restart aja ini perangkatnya
+----------------------------------------
+[2027-01-02 02:15] #63725 (ColorOS Sweet Assistant Bot) [replying to #63724]: Sip, mantap kalau udah normal lagi setelah cabut-colok dan restart. Quirk ikon charging nyangkut habis pakai charger 33W bawaan memang kadang masih kejadian di v301, dan cabut-colok atau reboot emang cara paling cepat buat ngeresetnya. Kalau nanti keseringan muncul lagi, bisa coba pakai charger PD 18-20W atau ngecas dalam kondisi mati.
+----------------------------------------
+[2027-01-02 02:17] #63726 (Jayse) [replying to #63722]: Sama
+----------------------------------------
+[2027-01-02 02:18] #63727 (Jayse): Semoga cepat di atasi.karena ini masalah dari build sebelumnya
+----------------------------------------
+[2027-01-02 02:19] #63728 (Kang Anggi) [replying to #63727]: semoga aja dev notice
+----------------------------------------
+[2027-01-02 02:19] #63729 (anggaa) [replying to #63722]: gw ganti kernel spitful udh ga kejadian gini lagi
+----------------------------------------
+[2027-01-02 02:20] #63730 (Kang Anggi) [replying to #63729]: spiteful terbaru kah?
+----------------------------------------
+[2027-01-02 02:20] #63731 (anggaa) [replying to #63730]: terbaru versi brp emng
+----------------------------------------
+[2027-01-02 02:20] #63732 (anggaa): yg gw pake ini sering lag
+----------------------------------------
+[2027-01-02 02:21] #63734 (Kang Anggi) [replying to #63733]: yang build tanggal 20 bukan ini?
+----------------------------------------
+[2027-01-02 02:21] #63735 (anggaa): paling
+----------------------------------------
+[2027-01-02 02:22] #63737 (Kang Anggi): integrity pake modul apa? udah merah lagi aja ini
+----------------------------------------
+[2027-01-02 02:22] #63738 (anggaa) [replying to #63734]: kalo pake vantomkernel bawaan cos nya dia sering ngecas sendiri begitu dan kalau di cas beneran malah ga nambah
+----------------------------------------
+[2027-01-02 02:22] #63739 (anggaa): cos*
+----------------------------------------
+[2027-01-02 02:23] #63740 (anggaa) [replying to #63737]: itu modul 0 keliatan😹
+----------------------------------------
+[2027-01-02 02:23] #63741 (Kang Anggi) [replying to #63740]: aodkawod
+----------------------------------------
+[2027-01-02 02:24] #63742 (anggaa): buat apah intergrity, blum ada rekening juga
+----------------------------------------
+[2027-01-02 02:25] #63743 (ColorOS Sweet Assistant Bot) [replying to #63738]: Kernel custom kayak Spiteful emang nggak disupport di ColorOS dan sering bikin lag atau bug lain. Soal di kernel bawaan sering kebaca ngecas sendiri atau persentase nggak nambah, itu kejadiannya di build berapa (v301 Dec 31 atau sebelumnya) dan pakai charger 33W ori? Kalau balik ke stock (flash ulang full ROM zip biar bersih), coba matiin Smart Charging di pengaturan baterai, terus tes pakai charger 18–20W PD atau cas kondisi mati buat lihat masih kejadian nggak.
+----------------------------------------
+[2027-01-02 02:25] #63744 (anggaa) [replying to #63741]: versi terbaru spitful ada dmna? yg gw pake ini sering lag
+----------------------------------------
+[2027-01-02 02:25] #63745 (Kang Anggi) [replying to #63744]: https://t.me/tbyoolorg/4/8240
+----------------------------------------
+[2027-01-02 02:33] #63746 (Amal): Latest bug list
+----------------------------------------
+[2027-01-02 02:33] #63747 (Amal): @ColorOSSweetBot
+----------------------------------------
+[2027-01-02 02:34] #63748 (ColorOS Sweet Assistant Bot) [replying to #63747]: Here's where things stand on v301 Stable (Dec 31):
+
+Confirmed / multi-user bugs:
+- Play Integrity: built-in keybox is revoked, so you'll need to fetch/import a fresh keybox.xml under Sweet Extras -> Attestation & Keybox
+- Sweet Extras custom DPI resets back to 432 after a reboot
+- Game Assistant FPS overlay drops to 0 FPS shortly after starting (CPU/GPU stats still work)
+- Missing haptics when pulling down the Control Centre from the right side
+- Stuck charging icon after unplugging the 33W charger still pops up for some folks (replugging or a quick reboot clears it)
+
+Isolated / unverified reports:
+- Stock camera 1080p 60fps preview freezing/blurring on sweetin (30fps works fine)
+- Random shutdowns on a KSU setup (still awaiting setup confirmation)
+- CODM dropping connection on mobile data (looks like carrier routing)
+
+On the plus side, battery saver haptics and the Instagram scrolling flicker are resolved on clean stock Dec 31. Are you running into anything specific on your end?
+----------------------------------------
+[2027-01-02 02:43] #63749 (MD): **ColorOS 17, KernelSU, SuSFS, DroidSpace** for advance user inside android, 4.14 nonGKI legacy kernel by **SHOVON XOS** • MR MATRIX
+----------------------------------------
+[2027-01-02 03:17] #63750 (Jax) [replying to #63722]: Which build ?
+----------------------------------------
+[2027-01-02 03:17] #63751 (Kang Anggi) [replying to #63750]: v301
+----------------------------------------
+[2027-01-02 03:28] #63752 (KamuJahat21) [replying to #63722]: Ada 2 masalah utama di rom ini, tapi nggak semua user kena.
+1. Masalah charge saya nggak pernah kena
+2. Masalah random shutdown, saya selalu kena, orang lain banyak nggak kena. Tapi sekarang udah ganti spiteful aman
+----------------------------------------
+[2027-01-02 03:29] #63753 (KamuJahat21) [replying to #63744]: Disable ram expansion kalo pake spiteful, kalo aktif pasti rada lag
+----------------------------------------
+[2027-01-02 03:30] #63754 (Kang Anggi) [replying to #63752]: iya pak ini ane coba ke neon hehe aman keknya, btw ada keybox sama pif baru pak?
+yg kemarin ente share di ane merah
+----------------------------------------
+[2027-01-02 03:33] #63755 (KamuJahat21) [replying to #63754]: Saya kalo masalah random shutdown kena juga di neon kernel, mungkin karna neon pake tambahan dari source kernel cos juga.
+----------------------------------------
+[2027-01-02 03:33] #63757 (anggaa) [replying to #63753]: dari awal udh mati ini
+----------------------------------------
+[2027-01-02 03:34] #63758 (KamuJahat21) [replying to #63756]: Keybox download di kow keybox search aja di google, lagi banyak sekarang keybox rkp
+----------------------------------------
+[2027-01-02 03:35] #63759 (KamuJahat21) [replying to #63757]: Di saya kemaren lag karna itu aktif, setelah dimatiin lumayan lancar. Tapi nggak selancar kernel stock nya sih
+----------------------------------------
+[2027-01-02 03:53] #63760 (Kang Anggi) [replying to #63758]: Thx pak
+----------------------------------------
+[2027-01-02 03:59] #63761 (KamuJahat21) [replying to #63760]: Ok pak, sama²
+----------------------------------------
+[2027-01-02 04:06] #63762 (Jayse) [replying to #63759]: Kuyang Dulu
+----------------------------------------
+[2027-01-02 04:07] #63763 (dav) [replying to #63226]: will it remove the grainy photos i take?
+----------------------------------------
+[2027-01-02 04:10] #63764 (KamuJahat21) [replying to #63762]: Smooth + batre backup nya bagus nggak?
+----------------------------------------
+[2027-01-02 04:10] #63765 (Kang Anggi) [replying to #63756]: mantap ijo lagi wkkw
+----------------------------------------
+[2027-01-02 04:13] #63767 (Dhruvv) [replying to #63756]: What does it do??
+----------------------------------------
+[2027-01-02 04:13] #63768 (Sweet _Destroyer): Cuz small in size
+----------------------------------------
+[2027-01-02 04:13] #63769 (Sweet _Destroyer): U can use my auto upscaler from cam settings
+----------------------------------------
+[2027-01-02 04:13] #63770 (Sweet _Destroyer): For crispy pics
+----------------------------------------
+[2027-01-02 04:14] #63771 (Dhruvv) [replying to #63766]: Nothing changes bro 
+Just ui difference and some worthy features added 
+
+Color science and clarity are 99.99% same
+----------------------------------------
+[2027-01-02 04:16] #63773 (KamuJahat21) [replying to #63767]: Pif for fixed integrity
+----------------------------------------
+[2027-01-02 04:16] #63774 (Sweet _Destroyer): Cuz it's porting
+----------------------------------------
+[2027-01-02 04:16] #63775 (Sweet _Destroyer): Not making from 0
+----------------------------------------
+[2027-01-02 04:18] #63777 (Dhruvv) [replying to #63774]: No worries 😅
+----------------------------------------
+[2027-01-02 04:18] #63778 (Dhruvv) [replying to #63774]: Still better than v301 stock 😅
+----------------------------------------
+[2027-01-02 04:19] #63779 (Dhruvv) [replying to #63774]: Can you please port v202 camera too 🥹
+----------------------------------------
+[2027-01-02 04:19] #63781 (Dhruvv) [replying to #63780]: Personal aao
+----------------------------------------
+[2027-01-02 04:20] #63782 (Sweet _Destroyer) [replying to #63781]: Mean
+----------------------------------------
+[2027-01-02 04:21] #63783 (Dhruvv) [replying to #63782]: Come pm
+----------------------------------------
